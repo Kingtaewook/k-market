@@ -54,15 +54,17 @@ def daily_check(name, code):
     last = len(rows) - 1
     m = {n: (ma(c, n, last), ma(c, n, last - RISE_LOOKBACK)) for n in (125, 250, 500)}
     dbg(code, f"종가 {c[-1]:,.0f} · 125선 {m[125][0]:,.0f}(5일전 {m[125][1]:,.0f}) · 250선 {m[250][0]:,.0f}({m[250][1]:,.0f}) · 500선 {m[500][0]:,.0f}({m[500][1]:,.0f})")
-    if not (m[125][0] > m[250][0] > m[500][0]):
-        dbg(code, "✗ 정배열 아님")
-        return None
-    if not all(now > before for now, before in m.values()):
-        dbg(code, "✗ 이평선이 모두 상승 중은 아님")
+    # 추세 조건 (태욱 선택 C): A 정배열+상승  또는  B 현재가가 세 선 모두 위
+    trendA = m[125][0] > m[250][0] > m[500][0] and all(now > before for now, before in m.values())
+    trendB = all(c[-1] > v[0] for v in m.values())
+    if not (trendA or trendB):
+        dbg(code, "✗ 정배열·상승도 아니고 세 선 위도 아님")
         return None
     if NEED_ABOVE_125 and not c[-1] > m[125][0]:
         dbg(code, "✗ 현재가가 125일선 아래")
         return None
+    trend = "정배열+세선위" if trendA and trendB else ("정배열" if trendA else "세선위")
+    dbg(code, "추세:", trend)
     bases = []
     for i in range(max(1, len(rows) - BASE_DAYS), len(rows)):
         r, p = rows[i], rows[i - 1]["close"]
@@ -79,7 +81,7 @@ def daily_check(name, code):
     dbg(code, "✓ 일봉 조건 통과", bases)
     return {"code": code, "name": name, "close": c[-1], "date": rows[-1]["date"],
             "ma125": round(m[125][0]), "ma250": round(m[250][0]), "ma500": round(m[500][0]),
-            "above125": c[-1] > m[125][0], "bases": bases}
+            "above125": c[-1] > m[125][0], "trend": trend, "bases": bases}
 
 
 def kis_daily_amount(code, start, end):
@@ -87,12 +89,14 @@ def kis_daily_amount(code, start, end):
     j, _ = sources.kis_call("/uapi/domestic-stock/v1/quotations/inquire-daily-itemchartprice", "FHKST03010100",
                             {"FID_COND_MRKT_DIV_CODE": "J", "FID_INPUT_ISCD": code, "FID_INPUT_DATE_1": start.replace("-", ""),
                              "FID_INPUT_DATE_2": end.replace("-", ""), "FID_PERIOD_DIV_CODE": "D", "FID_ORG_ADJ_PRC": "0"})
-    out = {}
+    out, close = {}, {}
     for o in j.get("output2") or []:
         d = o.get("stck_bsop_date") or ""
         if len(d) == 8:
-            out[f"{d[:4]}-{d[4:6]}-{d[6:]}"] = float(o.get("acml_tr_pbmn") or 0)
-    return out
+            k = f"{d[:4]}-{d[4:6]}-{d[6:]}"
+            out[k] = float(o.get("acml_tr_pbmn") or 0)
+            close[k] = float(o.get("stck_clpr") or 0)
+    return out, close
 
 
 def minutes_naver(code):
@@ -181,10 +185,13 @@ def main():
     c2 = []
     for r in c1:
         try:
-            amt = kis_daily_amount(r["code"], start, ref) if sources.kis_ready() else {}
+            amt, kclose = kis_daily_amount(r["code"], start, ref) if sources.kis_ready() else ({}, {})
         except Exception as e:  # noqa: BLE001
             print(f"  [거래대금] {r['name']} 실패: {e}")
-            amt = {}
+            amt, kclose = {}, {}
+        if kclose.get(r["date"]):  # 정규장(15:30) 종가로 고정 — 저녁엔 네이버 종가에 NXT 가격이 섞임
+            r["close"] = kclose[r["date"]]
+            r["above125"] = r["close"] > r["ma125"]
         ok = []
         for b in r["bases"]:
             real = amt.get(b["date"])
@@ -218,7 +225,7 @@ def main():
         h, b = r["h60"], r["bases"][-1]
         return (f"{r['name']}({r['code']}) 종가 {r['close']:,.0f} | 기준봉 {b['date']} 고가+{b['high_pct']}% 종가{b['close_pct']:+}% "
                 f"거래대금 {b.get('amt') or b['amt_est']}억{'' if b.get('amt') else '(추정)'} | 60분 {h['bar'][4:6]}/{h['bar'][6:8]} {h['bar'][8:]}시봉 "
-                f"{h['close60']:,.0f} (5선 {h['ma5_60']:,} · 10선 {h['ma10_60']:,}, {h['from']}에서) | 125선 {'위' if r['above125'] else '아래'} [{h['src']}]")
+                f"{h['close60']:,.0f} (5선 {h['ma5_60']:,} · 10선 {h['ma10_60']:,}, {h['from']}에서) | 추세 {r['trend']} [{h['src']}]")
     print("=== 조건 모두 만족 ===")
     for r in sorted(hits, key=lambda x: -max(b["high_pct"] for b in x["bases"])):
         print(line(r))
