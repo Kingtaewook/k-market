@@ -1,6 +1,6 @@
 // 앱 껍데기는 캐시, 데이터는 항상 네트워크 우선 (오프라인이면 마지막 데이터)
-const CACHE = "kmarket-v30";
-const SHELL = ["./", "index.html", "assets/style.css?v=30", "assets/app.js?v=30", "assets/config.js?v=30", "manifest.webmanifest", "assets/icon-192.png"];
+const CACHE = "kmarket-v31";
+const SHELL = ["./", "index.html", "assets/style.css?v=31", "assets/app.js?v=31", "assets/config.js?v=31", "manifest.webmanifest", "assets/icon-192.png"];
 self.addEventListener("install", (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting())); });
 self.addEventListener("activate", (e) => { e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim())); });
 self.addEventListener("fetch", (e) => {
@@ -10,4 +10,21 @@ self.addEventListener("fetch", (e) => {
     if (r.ok) { const copy = r.clone(); caches.open(CACHE).then((c) => c.put(e.request, copy)); }
     return r;
   }).catch(() => caches.match(e.request)));
+});
+
+// 휴대폰 푸시 (눌림목 알림 등): 서버가 보낸 내용을 알림으로 띄우고, 누르면 해당 화면 열기
+self.addEventListener("push", (e) => {
+  let d = {};
+  try { d = e.data.json(); } catch { d = { title: "K-Market", body: e.data ? e.data.text() : "" }; }
+  e.waitUntil(self.registration.showNotification(d.title || "K-Market", {
+    body: d.body || "", icon: "assets/icon-192.png", badge: "assets/icon-192.png", tag: d.tag || d.title, data: { url: d.url || "#/alerts" },
+  }));
+});
+self.addEventListener("notificationclick", (e) => {
+  e.notification.close();
+  const url = new URL("./" + (e.notification.data?.url || "#/alerts"), self.registration.scope).href;
+  e.waitUntil(clients.matchAll({ type: "window", includeUncontrolled: true }).then((ws) => {
+    for (const w of ws) if (w.url.startsWith(self.registration.scope)) { w.navigate(url); return w.focus(); }
+    return clients.openWindow(url);
+  }));
 });

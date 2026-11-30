@@ -1,12 +1,15 @@
 name: 조건 검색 (눌림목)
 
-# 수동 실행(Run workflow) 또는 이 검색 파일을 고친 PR 에서 실행. 결과는 로그 + screen_result 첨부파일
+# 평일 16:05 Supabase(kis-market)가 save=yes 로 불러 눌림목 알림 후보를 저장. 수동 실행·PR 에서도 실행(저장 안 함)
 on:
   workflow_dispatch:
     inputs:
       base_days:
         description: "기준봉을 찾을 최근 거래일 수"
         default: "20"
+      save:
+        description: "yes = 눌림목 알림 후보로 저장 (평일 16:05 자동)"
+        default: "no"
   pull_request:
     paths: ["scripts/screen_pullback.py", ".github/workflows/screen.yml"]
 
@@ -26,7 +29,8 @@ jobs:
           KIS_APP_KEY: ${{ secrets.KIS_APP_KEY }}
           KIS_APP_SECRET: ${{ secrets.KIS_APP_SECRET }}
           BASE_DAYS: ${{ inputs.base_days || '20' }}
-          DEBUG_CODES: "158430"
+          SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
+          SAVE_SIGNAL: ${{ inputs.save == 'yes' && '1' || '0' }}
           PYTHONUNBUFFERED: "1"
         run: python scripts/screen_pullback.py
       - uses: actions/upload-artifact@v4

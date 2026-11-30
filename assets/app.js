@@ -1748,10 +1748,51 @@
   }
 
   // ------------------------------------------------------------ 알람 (회원은 읽고 지우기만)
-  const NICON = { notice: "📢", approval: "✅", move: "⚡", high: "🚀", news: "📰", perm: "🔓" };
+  const NICON = { notice: "📢", approval: "✅", move: "⚡", high: "🚀", news: "📰", perm: "🔓", signal: "🎯" };
+  // ---------- 눌림목 알림 (관리자가 켜 준 회원) — 휴대폰 푸시 켜기 + 오늘 후보
+  const CAN_SIGNAL = () => !!(PROFILE && PROFILE.status === "approved" && (PROFILE.can_signal || PROFILE.is_admin));
+  let PUSH_STATE = "unknown", SIGNAL_CAND = null;
+  const b64u8 = (b) => { const p = "=".repeat((4 - (b.length % 4)) % 4), r = atob((b + p).replace(/-/g, "+").replace(/_/g, "/")); return Uint8Array.from([...r].map((c) => c.charCodeAt(0))); };
+  async function pushStatus() {
+    if (!("serviceWorker" in navigator) || !("PushManager" in window) || !("Notification" in window)) return (PUSH_STATE = "unsupported");
+    if (Notification.permission === "denied") return (PUSH_STATE = "denied");
+    const reg = await navigator.serviceWorker.getRegistration();
+    const sub = reg && (await reg.pushManager.getSubscription());
+    return (PUSH_STATE = sub ? "on" : "off");
+  }
+  async function pushOn() {
+    if ((await pushStatus()) === "unsupported") return alertBox(/iPhone|iPad/.test(navigator.userAgent) ? "아이폰은 Safari 공유 버튼 → '홈 화면에 추가' 한 K-Market 앱에서 켜 주세요." : "이 브라우저는 휴대폰 알림을 지원하지 않아요.");
+    if ((await Notification.requestPermission()) !== "granted") return alertBox("알림을 허용해야 받을 수 있어요. 브라우저 설정에서 알림을 허용해 주세요.");
+    const k = await SB.from("app_public").select("val").eq("id", "vapid_public").maybeSingle();
+    if (!k.data?.val) return alertBox("알림 서버를 준비 중이에요. 잠시 뒤 다시 눌러 주세요.");
+    const reg = await navigator.serviceWorker.ready;
+    const sub = (await reg.pushManager.getSubscription()) || (await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: b64u8(k.data.val) }));
+    const j = sub.toJSON();
+    const r = await SB.from("push_subs").upsert({ endpoint: j.endpoint, p256dh: j.keys.p256dh, auth: j.keys.auth, label: DEVICE_KIND });
+    if (r.error) return alertBox("알림 등록에 실패했어요: " + r.error.message);
+    PUSH_STATE = "on"; alertBox("이 기기에서 눌림목 알림을 받아요"); rerender();
+  }
+  async function pushOff() {
+    const reg = await navigator.serviceWorker.getRegistration();
+    const sub = reg && (await reg.pushManager.getSubscription());
+    if (sub) { await SB.from("push_subs").delete().eq("endpoint", sub.endpoint); await sub.unsubscribe(); }
+    PUSH_STATE = "off"; rerender();
+  }
+  function signalCard() {
+    if (!CAN_SIGNAL()) return "";
+    if (PUSH_STATE === "unknown") pushStatus().then(rerender);
+    if (SIGNAL_CAND === null) { SIGNAL_CAND = []; SB.from("signal_cand").select("code,name,base,trend,inside,alerted_date").order("name").then((r) => { if (!r.error) { SIGNAL_CAND = r.data; rerender(); } }); }
+    const st = { on: "이 기기에서 받는 중", off: "꺼져 있음", denied: "브라우저에서 알림이 막혀 있어요", unsupported: "이 브라우저는 지원 안 함", unknown: "확인 중…" }[PUSH_STATE];
+    return `<div class="card section signal-card"><div class="card-head"><div><h2>🎯 눌림목 알림</h2><div class="muted" style="font-size:12.5px">급등 기준봉 뒤 60분봉 5·10선 사이로 들어오는 순간 알려요 · 평일 09:00~15:30 · 참고용 정보</div></div>
+        ${PUSH_STATE === "on" ? `<button class="btn sm" id="push-off">끄기</button>` : `<button class="btn primary sm" id="push-on">📲 휴대폰 알림 켜기</button>`}</div>
+      <p class="muted" style="font-size:12.5px;margin:0 0 8px">상태: <b>${st}</b>${/iPhone|iPad/.test(navigator.userAgent) ? " · 아이폰은 '홈 화면에 추가'한 앱에서만 받을 수 있어요" : ""}</p>
+      ${SIGNAL_CAND?.length ? `<div class="chips">${SIGNAL_CAND.map((c) => `<a class="chip ${c.alerted_date ? "on" : ""}" href="#/company/${c.code}" title="기준봉 ${esc(c.base?.date || "")} · ${esc(c.trend || "")}">${esc(c.name)}${c.inside ? " ●" : ""}</a>`).join("")}</div>
+        <div class="muted" style="font-size:11.5px;margin-top:6px">오늘 지켜보는 후보 ${SIGNAL_CAND.length}종목 · ● 지금 구간 안 · 진하게 = 오늘 알림 보냄 · 매일 16:05 갱신</div>` : `<div class="muted" style="font-size:12.5px">후보는 평일 16:05에 정해져요.</div>`}</div>`;
+  }
   function pageAlerts() {
     const html = `<div class="page-head"><div><h1>알람</h1><p class="lede">관리자 공지와 관심종목 알람이 여기 쌓여요. 다 본 알람은 지울 수 있어요.</p></div>
       ${NOTIF.length ? `<button class="btn" id="al-clear">모두 지우기</button>` : ""}</div>
+      ${signalCard()}
       ${!PROFILE_OK ? `<div class="empty">알람 저장소 준비 중이에요.</div>` : NOTIF.length ? `<div class="alist">${NOTIF.map((n) => `<div class="card aitem ${n.created_at > seenAt() ? "new" : ""}">
         <span class="aic">${NICON[n.kind] || "🔔"}</span>
         <div class="abody">${n.link ? `<a href="${esc(n.link)}" ${/^https?:/.test(n.link) ? 'target="_blank" rel="noopener"' : ""}><b>${esc(n.title)}</b></a>` : `<b>${esc(n.title)}</b>`}
@@ -1762,6 +1803,8 @@
     return html;
   }
   function wireAlerts() {
+    document.getElementById("push-on")?.addEventListener("click", (e) => { e.target.disabled = true; pushOn().finally(() => { e.target.disabled = false; }); });
+    document.getElementById("push-off")?.addEventListener("click", () => pushOff());
     document.querySelectorAll("[data-del]").forEach((b) => b.addEventListener("click", async () => {
       b.disabled = true;
       const r = await SB.from("notifications").delete().eq("id", b.dataset.del);
@@ -1808,12 +1851,20 @@
         ${p.is_admin ? "" : `<div class="mact">
           ${p.status !== "approved" ? `<button class="btn primary sm" data-set="approved" data-id="${p.id}">✅ 승인</button>` : `<button class="btn sm" data-set="pending" data-id="${p.id}">승인 취소</button>`}
           ${p.status !== "rejected" ? `<button class="btn sm" data-set="rejected" data-id="${p.id}">거절</button>` : `<button class="btn sm" data-set="pending" data-id="${p.id}">대기로 되돌리기</button>`}</div>
-          ${p.status === "approved" ? `<label class="pos-toggle"><input type="checkbox" data-pos="${p.id}" ${p.can_positive ? "checked" : ""}> 긍정·악재 뉴스 · 관심 테마 점수 보기 허용</label>` : ""}`}
+          ${p.status === "approved" ? `<label class="pos-toggle"><input type="checkbox" data-pos="${p.id}" ${p.can_positive ? "checked" : ""}> 긍정·악재 뉴스 · 관심 테마 점수 보기 허용</label>
+            <label class="pos-toggle"><input type="checkbox" data-sig="${p.id}" ${p.can_signal ? "checked" : ""}> 🎯 눌림목 실시간 알림 받기 허용</label>` : ""}`}
       </div>`).join("")}</div>` : `<div class="empty">${adminTab === "pending" ? "승인 대기 중인 회원이 없어요." : "없어요."}</div>`}
       <p class="muted" style="font-size:12px;margin-top:12px">회원을 완전히 삭제하려면 Supabase → Authentication → Users 에서 삭제하세요 (회원 정보도 함께 지워져요).</p>`;
   }
   let ADMIN_MEMBERS = [];
   function wireAdmin() {
+    document.querySelectorAll("[data-sig]").forEach((c) => c.addEventListener("change", async () => {
+      c.disabled = true;
+      const r = await SB.from("profiles").update({ can_signal: c.checked }).eq("id", c.dataset.sig);
+      if (r.error) { alertBox("변경하지 못했어요: " + r.error.message); c.checked = !c.checked; c.disabled = false; return; }
+      if (c.checked) await sendNotif([c.dataset.sig], "perm", "눌림목 실시간 알림이 열렸어요", "알람 화면에서 '휴대폰 알림 켜기'를 누르면 조건에 맞는 종목이 나올 때 바로 알려드려요.", "#/alerts");
+      alertBox(c.checked ? "눌림목 알림을 열어줬어요" : "눌림목 알림을 닫았어요"); c.disabled = false;
+    }));
     document.querySelectorAll("[data-pos]").forEach((c) => c.addEventListener("change", async () => {
       c.disabled = true;
       const r = await SB.from("profiles").update({ can_positive: c.checked }).eq("id", c.dataset.pos);

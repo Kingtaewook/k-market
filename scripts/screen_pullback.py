@@ -164,9 +164,37 @@ def check60(code, trade_days, day_close=None, day=None):
     lo, hi = min(m5, m10), max(m5, m10)
     inside = lo <= cl[i] <= hi
     prev_side = "위" if cl[i - 1] > max(p5, p10) else ("아래" if cl[i - 1] < min(p5, p10) else "안")
-    return {"src": src, "bar": b[-1][0], "close60": cl[i], "ma5_60": round(m5), "ma10_60": round(m10),
+    return {"src": src, "bar": b[-1][0], "close60": cl[i], "closes": cl[-12:], "ma5_60": round(m5), "ma10_60": round(m10),
             "inside": inside, "gap_pct": round((cl[i] / hi - 1) * 100, 2) if cl[i] > hi else (round((cl[i] / lo - 1) * 100, 2) if cl[i] < lo else 0.0),
             "from": prev_side, "ma5_above_10": m5 > m10}
+
+
+def save_signal(out):
+    """눌림목 후보를 Supabase signal_cand 에 저장 → 장중 1분마다 kis-market 이 진입 여부 확인·알림"""
+    import requests
+    key = os.environ.get("SUPABASE_SERVICE_KEY")
+    if not key:
+        print("[후보 저장] SUPABASE_SERVICE_KEY 없음 → 건너뜀")
+        return
+    url = "https://unqahkpxfasufcvpbeai.supabase.co/rest/v1/signal_cand"
+    h = {"apikey": key, "Authorization": f"Bearer {key}", "Content-Type": "application/json"}
+    rows = []
+    for r in out:
+        h60 = r.get("h60")
+        if not h60 or len(h60.get("closes") or []) < 10:
+            continue
+        rows.append({"code": r["code"], "name": r["name"], "base": r["bases"][-1], "trend": r["trend"],
+                     "closes60": h60["closes"], "slot": 6, "last_price": None, "inside": False, "alerted_date": None,
+                     "updated_at": dt.datetime.now(dt.timezone.utc).isoformat()})
+    if not rows and out:
+        print("[후보 저장] 60분봉이 있는 후보가 없어 이전 후보 유지")
+        return
+    d = requests.delete(url, params={"code": "neq.000000"}, headers=h, timeout=30)
+    d.raise_for_status()
+    if rows:
+        p = requests.post(url, headers={**h, "Prefer": "resolution=merge-duplicates,return=minimal"}, data=json.dumps(rows, ensure_ascii=False), timeout=30)
+        p.raise_for_status()
+    print(f"[후보 저장] signal_cand {len(rows)}종목")
 
 
 def main():
@@ -237,6 +265,8 @@ def main():
         if r not in hits and r not in near:
             h = r.get("h60")
             print(f"{r['name']}({r['code']}) " + (f"60분 {h['close60']:,.0f} 차이 {h['gap_pct']:+}%" if h else "분봉 없음"))
+    if os.environ.get("SAVE_SIGNAL") == "1":
+        save_signal(out)
     Path("screen_result.json").write_text(json.dumps({"hits": hits, "near": near, "all": out}, ensure_ascii=False, indent=1))
 
 
