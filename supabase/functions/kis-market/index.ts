@@ -71,6 +71,14 @@ Deno.serve(async (req) => {
 
     // 0) GitHub 작업을 제시간에 불러주기 (GitHub 자체 예약은 몇 시간씩 늦어서). 비밀 값 GH_DISPATCH_TOKEN 필요. 휴장일은 GitHub 쪽에서 알아서 건너뜀
     const gh = Deno.env.get("GH_DISPATCH_TOKEN");
+    // 점검용: ?check=gh → GitHub 열쇠가 통하는지 (작업은 실행하지 않음)
+    if (new URL(req.url).searchParams.get("check") === "gh") {
+      if (!gh) return json({ gh: "열쇠 없음" });
+      const g = await fetch("https://api.github.com/repos/Kingtaewook/k-market/actions/workflows", {
+        headers: { authorization: `Bearer ${gh}`, accept: "application/vnd.github+json", "user-agent": "k-market" },
+      });
+      return json({ gh: g.status, ok: g.ok });
+    }
     if (gh && day >= 1 && day <= 5) {
       const jobs: [string, Record<string, string>][] = [];
       if (hm === 538) jobs.push(["big-trades.yml", { until: "12:19" }]);   // 08:58 큰 체결 (오전)
