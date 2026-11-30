@@ -209,7 +209,7 @@ def main():
         hm = now.hour * 60 + now.minute
         label = "NXT 마감" if nxt else ("장 마감" if hm >= 15 * 60 + 30 else f"{now:%H:%M} 기준")
         out["brief"] = brief_snapshot(rows, kospi, label, now)
-        slot = "nxt" if nxt else ("close" if hm >= 15 * 60 + 30 else "am")
+        slot = "nxt" if nxt else ("close" if hm >= 15 * 60 + 30 else ("open" if hm < 10 * 60 else "am"))  # open = 09:20 장 초반
         save_journal(now, slot, label, rows, kospi, out["brief"])
     save(DATA / "live.json", out, compact=True)
     print("live.json 저장" + (" + 브리핑" if brief else ""))

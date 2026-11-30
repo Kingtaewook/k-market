@@ -1898,7 +1898,7 @@
     } catch { return {}; }
   }
   const gname = (kind, no) => (GROUPS?.[kind] || []).find((g) => g.no === no)?.name || `#${no}`;
-  const SLOT = { am: "오전장 (11시)", close: "장 마감", nxt: "NXT 마감" };
+  const SLOT = { open: "장 초반 (9시 20분)", am: "오전장 (11시)", close: "장 마감", nxt: "NXT 마감" };
   function rankTable(title, kind, list, href) {
     if (!list?.length) return "";
     return `<div class="rk"><div class="rk-h">${title}</div>${list.map(([no, chg, rise, fall], i) => `<a class="rk-row" href="#/market/g/${href}/${no}"><span class="rk-n num">${i + 1}</span><span class="rk-name">${esc(gname(kind, no))}</span>${isNum(rise) ? `<span class="rk-sub num"><span class="up">${rise}</span>/<span class="down">${fall}</span></span>` : ""}<span class="rk-v num ${cls(chg)}">${pct(chg, 1)}</span></a>`).join("")}</div>`;
@@ -1925,15 +1925,15 @@
   function pageBrief(tab = "today", day) {
     const J = JOURNAL?.days || {}, R = REVIEW || {};
     const tabs = [["today", "오늘"], ["week", "이번 주"], ["month", "이번 달"], ["flow", "흐름"], ["next", "다음 주"], ["events", "일정"]];
-    const head = `<div class="page-head"><div><h1>시장 정리</h1><p class="lede">오전장·장 마감·NXT 마감 기록과 주간·월간 흐름, 다음 주 주목할 점을 한곳에 모았어요. 참고용 정보이며 매수·매도 권유가 아니에요.</p></div></div>
+    const head = `<div class="page-head"><div><h1>시장 정리</h1><p class="lede">장 초반·오전장·장 마감·NXT 마감 기록과 주간·월간 흐름, 다음 주 주목할 점을 한곳에 모았어요. 참고용 정보이며 매수·매도 권유가 아니에요.</p></div></div>
       <div class="seg section">${tabs.map(([k, l]) => `<a class="seg-b ${k === tab ? "on" : ""}" href="#/brief/${k}">${l}</a>`).join("")}</div>`;
     let body = "";
     if (tab === "today") {
       const days = Object.keys(J).sort().reverse();
       const d = day && J[day] ? day : days[0];
-      if (!d) body = `<div class="card empty">오늘 기록은 11시 브리핑부터 쌓여요.</div>`;
+      if (!d) body = `<div class="card empty">오늘 기록은 9시 20분 브리핑부터 쌓여요.</div>`;
       else {
-        const slots = ["am", "close", "nxt"].filter((k) => J[d][k]);
+        const slots = ["open", "am", "close", "nxt"].filter((k) => J[d][k]);
         body = `<div class="day-pick section">${days.slice(0, 10).map((x) => `<a class="chip ${x === d ? "on" : ""}" href="#/brief/today/${x}">${x.slice(5).replace("-", "/")}</a>`).join("")}</div>
           ${slots.slice().reverse().map((k) => {
             const S = J[d][k], b = S.breadth || {}, tot = (b.up || 0) + (b.down || 0);

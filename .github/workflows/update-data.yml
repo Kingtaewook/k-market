@@ -2,12 +2,12 @@ name: 주가 데이터 자동 갱신
 
 on:
   # 정해진 시간 실행은 GitHub 예약(cron)이 몇 시간씩 늦게 돌아서, Supabase(kis-market, 매분)가 제때 이 작업을 불러요.
-  #   08:20 news · 09:05~15:35 15분마다 live · 11:02 brief · 15:47 close · 20:12 nxt  (평일)
+  #   08:20 news · 09:05~15:35 15분마다 live · 09:20·11:02 brief · 15:47 close · 20:12 nxt  (평일)
   # Actions 탭 'Run workflow' 버튼으로 수동 실행하면 기본값 full = 전체 갱신 + 브리핑
   workflow_dispatch:
     inputs:
       mode:
-        description: "full=전체 / news=장 전 뉴스 / live=시세만 / brief=11시 브리핑 / close=장 마감 / nxt=NXT 마감"
+        description: "full=전체 / news=장 전 뉴스 / live=시세만 / brief=09:20·11시 브리핑 / close=장 마감 / nxt=NXT 마감"
         required: false
         default: full
         type: choice
