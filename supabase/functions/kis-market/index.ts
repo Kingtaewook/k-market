@@ -77,7 +77,7 @@ Deno.serve(async (req) => {
       if (hm === 739) jobs.push(["big-trades.yml", { until: "15:35" }]);   // 12:19 큰 체결 (오후)
       if (hm === 400) jobs.push(["warnings.yml", { force: "no" }]);       // 06:40 시장 경고 종목 (40분 넘게 걸려 따로)
       if (hm === 500) jobs.push(["update-data.yml", { mode: "news" }]);    // 08:20 장 전 뉴스
-      if (hm === 662) jobs.push(["update-data.yml", { mode: "brief" }]);   // 11:02 브리핑
+      if (hm === 560 || hm === 662) jobs.push(["update-data.yml", { mode: "brief" }]);   // 09:20 장 초반 · 11:02 오전 브리핑
       else if (hm >= 545 && hm <= 935 && (hm - 545) % 15 === 0) jobs.push(["update-data.yml", { mode: "live" }]);  // 09:05~15:35 15분마다
       if (hm === 947) jobs.push(["update-data.yml", { mode: "close" }]);   // 15:47 장 마감 전체
       if (hm === 1212) jobs.push(["update-data.yml", { mode: "nxt" }]);    // 20:12 NXT 마감
