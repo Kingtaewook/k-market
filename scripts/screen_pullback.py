@@ -122,7 +122,7 @@ def bars60(mins):
     return [(k, v) for k, v in sorted(b.items())]
 
 
-def check60(code, trade_days):
+def check60(code, trade_days, day_close=None, day=None):
     src, mins = "네이버", []
     try:
         mins = minutes_naver(code)
@@ -133,6 +133,8 @@ def check60(code, trade_days):
     b = bars60(mins)
     if len(b) < 11:
         return None
+    if day_close and day and b[-1][0][:8] == day.replace("-", ""):
+        b[-1] = (b[-1][0], day_close)  # 마지막 60분봉 종가 = 그날 확정 종가 (동시호가 반영)
     cl = [v for _, v in b]
     i = len(cl) - 1
     m5, m10 = ma(cl, 5, i), ma(cl, 10, i)
@@ -181,12 +183,13 @@ def main():
     out = []
     for r in c2:
         try:
-            h = check60(r["code"], hist_days)
+            h = check60(r["code"], hist_days, r["close"], r["date"])
         except Exception as e:  # noqa: BLE001
             print(f"  [60분봉] {r['name']} 실패: {e}")
             h = None
         r["h60"] = h
         out.append(r)
+        time.sleep(0.05)
     hits = [r for r in out if r.get("h60") and r["h60"]["inside"]]
     near = [r for r in out if r.get("h60") and not r["h60"]["inside"] and abs(r["h60"]["gap_pct"]) <= 1.5]
     print(f"③ 60분봉 5·10 사이: {len(hits)}종목 (근접 ±1.5%: {len(near)}) · 총 {time.time()-t0:.0f}초\n")
