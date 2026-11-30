@@ -1075,23 +1075,44 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-01",
+   "time": null,
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "source": "DART 공시",
+   "summary": "표유경",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001793",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "07:30",
+   "title": "삼성물산, 임원ㆍ주요주주 특정증권등 소유주식수 변동",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EB%AC%BC%EC%82%B0%2C%20%EC%9E%84%EC%9B%90%E3%86%8D%EC%A3%BC%EC%9A%94%EC%A3%BC%EC%A3%BC%20%ED%8A%B9%EC%A0%95%EC%A6%9D%EA%B6%8C%EB%93%B1%20%EC%86%8C%EC%9C%A0%EC%A3%BC%EC%8B%9D%EC%88%98%20%EB%B3%80%EB%8F%99",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "00:02",
+   "title": "[Biz & Now] 빈폴, 북촌에 브랜드 체험형 팝업 오픈",
+   "source": "중앙일보",
+   "summary": "삼성물산 패션부문의 캐주얼 브랜드인 빈폴이 서울 종로구 북촌에 브랜드 체험형 팝업 공간인 ‘한옥 오브 큐리오시티’를 연다고 30일 밝혔다. 방문객이 손편지를 써서 우체통에 넣을 수 있는 공간, 한옥 마당에 눈사람·소나무를 형상화한 조형물...",
+   "url": "https://n.news.naver.com/mnews/article/025/0003569071",
+   "impact": "중립",
+   "auto": true
+  },
+  {
    "date": "2026-11-30",
    "time": null,
    "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
    "source": "DART 공시",
    "summary": "삼성물산",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001117",
-   "impact": "중립",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-11-30",
-   "time": null,
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "source": "DART 공시",
-   "summary": "이보연",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001109",
    "impact": "중립",
    "auto": true,
    "kind": "공시"
@@ -1115,27 +1136,6 @@
    "url": "https://n.news.naver.com/mnews/article/014/0005611890",
    "impact": "중립",
    "auto": true
-  },
-  {
-   "date": "2026-11-30",
-   "time": "18:00",
-   "title": "한 달 새 12% 빠진 코스피200·대형주 낙폭 23%...증안펀드 반등 불씨 되나",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%20%EB%8B%AC%20%EC%83%88%2012%25%20%EB%B9%A0%EC%A7%84%20%EC%BD%94%EC%8A%A4%ED%94%BC200%C2%B7%EB%8C%80%ED%98%95%EC%A3%BC%20%EB%82%99%ED%8F%AD%2023%25...%EC%A6%9D%EC%95%88%ED%8E%80%EB%93%9C%20%EB%B0%98%EB%93%B1%20%EB%B6%88%EC%94%A8%20%EB%90%98%EB%82%98",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-30",
-   "time": "17:38",
-   "title": "삼성물산, 베트남 까마우석유비료공사와 업무협약 체결…글로벌 비료...",
-   "source": "파이낸셜뉴스",
-   "summary": "삼성물산이 베트남 국영 산업·에너지그룹(페트로베트남) 산하 핵심 비료 계열사인 까마우석유비료공사(PVCFC)와 손잡고 글로벌 비료 시장 공략과 해외 수출 판로 확대에 나선다. 30일 현지 언론에 따르면 삼성물산과 까마우석유비료공사(PVCFC)는...",
-   "url": "https://n.news.naver.com/mnews/article/014/0005611872",
-   "impact": "중립",
-   "auto": true
   }
  ],
  "code": "028260",
@@ -1143,6 +1143,12 @@
  "market": "KOSPI",
  "as_of": "2026-11-30",
  "disclosures": [
+  {
+   "date": "2026-12-01",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001793",
+   "impact": "중립"
+  },
   {
    "date": "2026-11-30",
    "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",

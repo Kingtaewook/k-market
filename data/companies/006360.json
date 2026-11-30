@@ -1075,6 +1075,38 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-01",
+   "time": "08:12",
+   "title": "GS건설, 앤트로픽 AI 데이터센터 임차 '가시화'…\"동해 1단계 프로젝트만 연 매출 40%\"",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=GS%EA%B1%B4%EC%84%A4%2C%20%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD%20AI%20%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0%20%EC%9E%84%EC%B0%A8%20%27%EA%B0%80%EC%8B%9C%ED%99%94%27%E2%80%A6%22%EB%8F%99%ED%95%B4%201%EB%8B%A8%EA%B3%84%20%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EB%A7%8C%20%EC%97%B0%20%EB%A7%A4%EC%B6%9C%2040%25%22",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "07:45",
+   "title": "IBK투자증권 \"GS건설, 앤스로픽 임차 협상에 데이터센터 후속 착공 기대\"",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=IBK%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C%20%22GS%EA%B1%B4%EC%84%A4%2C%20%EC%95%A4%EC%8A%A4%EB%A1%9C%ED%94%BD%20%EC%9E%84%EC%B0%A8%20%ED%98%91%EC%83%81%EC%97%90%20%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0%20%ED%9B%84%EC%86%8D%20%EC%B0%A9%EA%B3%B5%20%EA%B8%B0%EB%8C%80%22",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "07:00",
+   "title": "[단독]LH 민간참여 건설사 17%는 저가 수주…일감 없어 출혈경쟁",
+   "source": "아시아경제",
+   "summary": "공공주택 민간참여형(민참) 사업 입찰에 참여하는 건설사들이 예정가보다 10% 이상 저가로 수주하는 것으로 나타났다. 건설사 영업이익률이 통상 6~7%인 점을 감안하면 손해를 감수하고 일감을 받는 셈이다. 원자재 가격 상승으로 공사비는 역대...",
+   "url": "https://n.news.naver.com/mnews/article/277/0005849910",
+   "impact": "긍정",
+   "auto": true
+  },
+  {
    "date": "2026-11-30",
    "time": null,
    "title": "단일판매ㆍ공급계약체결",
@@ -1105,39 +1137,6 @@
    "url": "https://n.news.naver.com/mnews/article/014/0005611906",
    "impact": "긍정",
    "auto": true
-  },
-  {
-   "date": "2026-11-30",
-   "time": "18:03",
-   "title": "[표] 11월 30일 애프터마켓 상승 종목 및 최근 동향",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%91%9C%5D%2011%EC%9B%94%2030%EC%9D%BC%20%EC%95%A0%ED%94%84%ED%84%B0%EB%A7%88%EC%BC%93%20%EC%83%81%EC%8A%B9%20%EC%A2%85%EB%AA%A9%20%EB%B0%8F%20%EC%B5%9C%EA%B7%BC%20%EB%8F%99%ED%96%A5",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-30",
-   "time": "16:50",
-   "title": "[법조 인사이드] “도면대로 시공했는데 하자라고?”… GS건설의 패소 이유",
-   "source": "조선경제i",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%B2%95%EC%A1%B0%20%EC%9D%B8%EC%82%AC%EC%9D%B4%EB%93%9C%5D%20%E2%80%9C%EB%8F%84%EB%A9%B4%EB%8C%80%EB%A1%9C%20%EC%8B%9C%EA%B3%B5%ED%96%88%EB%8A%94%EB%8D%B0%20%ED%95%98%EC%9E%90%EB%9D%BC%EA%B3%A0%3F%E2%80%9D%E2%80%A6%20GS%EA%B1%B4%EC%84%A4%EC%9D%98%20%ED%8C%A8%EC%86%8C%20%EC%9D%B4%EC%9C%A0",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-30",
-   "time": "16:38",
-   "title": "\"잘 짓는 건 기본...경쟁력은 속도\"…AI 인프라, 건설 공기 단축 '필살기'되나",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%22%EC%9E%98%20%EC%A7%93%EB%8A%94%20%EA%B1%B4%20%EA%B8%B0%EB%B3%B8...%EA%B2%BD%EC%9F%81%EB%A0%A5%EC%9D%80%20%EC%86%8D%EB%8F%84%22%E2%80%A6AI%20%EC%9D%B8%ED%94%84%EB%9D%BC%2C%20%EA%B1%B4%EC%84%A4%20%EA%B3%B5%EA%B8%B0%20%EB%8B%A8%EC%B6%95%20%27%ED%95%84%EC%82%B4%EA%B8%B0%27%EB%90%98%EB%82%98",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "006360",
@@ -1161,24 +1160,6 @@
    "date": "2026-11-26",
    "title": "[기재정정]타인에대한채무보증결정",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126800297",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-11-25",
-   "title": "동일인등출자계열회사와의상품ㆍ용역거래",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000771",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-11-25",
-   "title": "동일인등출자계열회사와의상품ㆍ용역거래",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000770",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-11-25",
-   "title": "특수관계인과의내부거래",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000767",
    "impact": "중립"
   }
  ],

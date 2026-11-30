@@ -1075,6 +1075,27 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-01",
+   "time": "07:00",
+   "title": "[단독]LH 민간참여 건설사 17%는 저가 수주…일감 없어 출혈경쟁",
+   "source": "아시아 경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%8B%A8%EB%8F%85%5DLH%20%EB%AF%BC%EA%B0%84%EC%B0%B8%EC%97%AC%20%EA%B1%B4%EC%84%A4%EC%82%AC%2017%25%EB%8A%94%20%EC%A0%80%EA%B0%80%20%EC%88%98%EC%A3%BC%E2%80%A6%EC%9D%BC%EA%B0%90%20%EC%97%86%EC%96%B4%20%EC%B6%9C%ED%98%88%EA%B2%BD%EC%9F%81",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "06:48",
+   "title": "현대건설, 힐스테이트 20주년 브랜드북 발간…주거 철학·입주민 일상...",
+   "source": "스포츠서울",
+   "summary": "#[스포츠서울 | 배우근 기자] 현대건설은 2006년 론칭한 힐스테이트의 디자인과 기술, 주거 서비스의 변화 과정을 기록하고 브랜드가 지향하는 미래 주거의 모습을 공유하기 위해 이번 브랜드북을 기획했다고 30일 밝혔다. 브랜드북은 힐스테이트의...",
+   "url": "https://n.news.naver.com/mnews/article/468/0001284481",
+   "impact": "중립",
+   "auto": true
+  },
+  {
    "date": "2026-11-30",
    "time": null,
    "title": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
@@ -1098,7 +1119,7 @@
   {
    "date": "2026-11-30",
    "time": "18:01",
-   "title": "시흥 거북섬, 힐스테이트 더웨이브시티 조기 준공 갈등…입주 예정자...",
+   "title": "[단독] 시흥 거북섬 힐스테이트 더웨이브시티 조기 준공 갈등…입주 ...",
    "source": "경기일보",
    "summary": "시흥시 거북섬에 조성 중인 ‘힐스테이트 더웨이브시티’의 조기 준공을 놓고 사업주체와 입주 예정자 간 갈등이 빚어지고 있다. 시공사인 현대건설과 시행사가 당초 내년 5월께로 예상했던 준공 시점을 같은 해 2월로 앞당기는 방안을 추진하자 입주...",
    "url": "https://n.news.naver.com/mnews/article/666/0000134472",
@@ -1114,28 +1135,6 @@
    "url": "https://n.news.naver.com/mnews/article/008/0005448482",
    "impact": "중립",
    "auto": true
-  },
-  {
-   "date": "2026-11-30",
-   "time": "16:38",
-   "title": "\"잘 짓는 건 기본...경쟁력은 속도\"…AI 인프라, 건설 공기 단축 '필살기'되나",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%22%EC%9E%98%20%EC%A7%93%EB%8A%94%20%EA%B1%B4%20%EA%B8%B0%EB%B3%B8...%EA%B2%BD%EC%9F%81%EB%A0%A5%EC%9D%80%20%EC%86%8D%EB%8F%84%22%E2%80%A6AI%20%EC%9D%B8%ED%94%84%EB%9D%BC%2C%20%EA%B1%B4%EC%84%A4%20%EA%B3%B5%EA%B8%B0%20%EB%8B%A8%EC%B6%95%20%27%ED%95%84%EC%82%B4%EA%B8%B0%27%EB%90%98%EB%82%98",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-30",
-   "time": "14:05",
-   "title": "현대건설, 힐스테이트 20년 담은 브랜드북 나왔다",
-   "source": "컨슈머타임스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%98%84%EB%8C%80%EA%B1%B4%EC%84%A4%2C%20%ED%9E%90%EC%8A%A4%ED%85%8C%EC%9D%B4%ED%8A%B8%2020%EB%85%84%20%EB%8B%B4%EC%9D%80%20%EB%B8%8C%EB%9E%9C%EB%93%9C%EB%B6%81%20%EB%82%98%EC%99%94%EB%8B%A4",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "000720",
@@ -1165,18 +1164,6 @@
    "date": "2026-11-26",
    "title": "특수관계인으로부터주식의취득",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000699",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-11-25",
-   "title": "단일판매ㆍ공급계약체결",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125800307",
-   "impact": "긍정"
-  },
-  {
-   "date": "2026-11-25",
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000190",
    "impact": "중립"
   }
  ],

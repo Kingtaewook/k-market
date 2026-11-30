@@ -1075,6 +1075,17 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-01",
+   "time": "05:30",
+   "title": "美 방산기업 쉴드, “韓 기업과 자율비행?무인기 협력 확대”[biz-플러스]",
+   "source": "서울경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E7%BE%8E%20%EB%B0%A9%EC%82%B0%EA%B8%B0%EC%97%85%20%EC%89%B4%EB%93%9C%2C%20%E2%80%9C%E9%9F%93%20%EA%B8%B0%EC%97%85%EA%B3%BC%20%EC%9E%90%EC%9C%A8%EB%B9%84%ED%96%89%3F%EB%AC%B4%EC%9D%B8%EA%B8%B0%20%ED%98%91%EB%A0%A5%20%ED%99%95%EB%8C%80%E2%80%9D%5Bbiz-%ED%94%8C%EB%9F%AC%EC%8A%A4%5D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-11-30",
    "time": null,
    "title": "[기재정정]단일판매ㆍ공급계약체결",
@@ -1125,17 +1136,6 @@
    "source": "거래소 공시",
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%98%EC%95%84%EC%9D%B4%EC%A7%80%EB%94%94%ED%8E%9C%EC%8A%A4%EC%95%A4%EC%97%90%EC%96%B4%EB%A1%9C%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4%28%EC%A3%BC%29%20%28%EC%A0%95%EC%A0%95%29%EB%8B%A8%EC%9D%BC%ED%8C%90%EB%A7%A4%E3%86%8D%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD%EC%B2%B4%EA%B2%B0",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-30",
-   "time": "10:24",
-   "title": "라이콤, '천광' 레이저 모듈 첫 양산 수주…55억원 규모",
-   "source": "파이낸셜",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%9D%BC%EC%9D%B4%EC%BD%A4%2C%20%27%EC%B2%9C%EA%B4%91%27%20%EB%A0%88%EC%9D%B4%EC%A0%80%20%EB%AA%A8%EB%93%88%20%EC%B2%AB%20%EC%96%91%EC%82%B0%20%EC%88%98%EC%A3%BC%E2%80%A655%EC%96%B5%EC%9B%90%20%EA%B7%9C%EB%AA%A8",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"

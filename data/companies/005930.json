@@ -1075,66 +1075,68 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-11-30",
+   "date": "2026-12-01",
    "time": null,
    "title": "임원ㆍ주요주주특정증권등소유상황보고서",
    "source": "DART 공시",
-   "summary": "이현수",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001730",
+   "summary": "박대우",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000015",
    "impact": "중립",
    "auto": true,
    "kind": "공시"
   },
   {
-   "date": "2026-11-30",
-   "time": "22:14",
-   "title": "3분기 전세계 TV 출하량 5% 감소...미니 LED TV는 160% 급증",
-   "source": "머니투데이",
+   "date": "2026-12-01",
+   "time": "08:19",
+   "title": "내년 메모리 52% 성장…美 데이터센터 규제·中 추격 '복합 변수'",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=3%EB%B6%84%EA%B8%B0%20%EC%A0%84%EC%84%B8%EA%B3%84%20TV%20%EC%B6%9C%ED%95%98%EB%9F%89%205%25%20%EA%B0%90%EC%86%8C...%EB%AF%B8%EB%8B%88%20LED%20TV%EB%8A%94%20160%25%20%EA%B8%89%EC%A6%9D",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%82%B4%EB%85%84%20%EB%A9%94%EB%AA%A8%EB%A6%AC%2052%25%20%EC%84%B1%EC%9E%A5%E2%80%A6%E7%BE%8E%20%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0%20%EA%B7%9C%EC%A0%9C%C2%B7%E4%B8%AD%20%EC%B6%94%EA%B2%A9%20%27%EB%B3%B5%ED%95%A9%20%EB%B3%80%EC%88%98%27",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-11-30",
-   "time": "21:30",
-   "title": "\"삼전닉스 지나치게 저평가\"…대만서 나온 韓증시 반등론",
-   "source": "한국경제",
-   "summary": "대만의 한국 주식 상장지수펀드(ETF) 운용사에서 한국 증시가 단기 조정을 거친 뒤 반등할 수 있다는 전망이 나왔다. 인공지능(AI) 투자 확대에 따른 반도체 수출 호조, 기업 지배구조 개선, 주주환원 강화가 한국 주식의 재평가를 이끌 수 있다는...",
-   "url": "https://n.news.naver.com/mnews/article/015/0005360172",
+   "date": "2026-12-01",
+   "time": "08:17",
+   "title": "삼성전자 플랙트그룹, MS 공급업체 프레스티지 어워드서 첫 수상",
+   "source": "연합뉴스",
+   "summary": "삼성전자는 계열사인 독일 플랙트그룹이 '2026 마이크로소프트(MS) 공급업체 프레스티지 어워드'에서 '트레일블레이저(Trailblazer) 어워드'를 수상했다고 1일 밝혔다. 마이크로소프트 글로벌 공급망 조직이 주관·운영하는 해당 프로그램은 품질·혁신...",
+   "url": "https://n.news.naver.com/mnews/article/001/0016472735",
    "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-11-30",
-   "time": "21:26",
-   "title": "[카드뉴스] 스마트폰 기술이 로봇이 된다면",
-   "source": "지디넷코리아",
-   "summary": "안녕하세요, AMEET 기자입니다. 스마트폰 경첩 기술이 로봇 손이 된다면 어떨까요? 삼성전자가 2027년 1월 CES에서 첫 휴머노이드 로봇을 공개한다고 해요. 접는 폰 경첩을 정밀하게 만들던 기술을 로봇 손에 옮겼다는 점이 눈길을 끄는데요...",
-   "url": "https://n.news.naver.com/mnews/article/092/0002447559",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-11-30",
-   "time": "21:01",
-   "title": "맥 빠진 삼전 주가…주주는 속 타고 직원은 ‘표정관리’? [재계톡톡...",
-   "source": "매경이코노미",
-   "summary": "최근 삼성전자 주가가 급락하면서 반도체(DS)부문 특별경영성과급을 둘러싼 주주와 직원 간 이해관계가 엇갈리고 있다. 삼성전자 노사는 DS부문 연간 영업이익의 10.5%를 특별성과급 재원으로 배정하고 세금과 보험료 등을 공제한 금액을 자사주로...",
-   "url": "https://n.news.naver.com/mnews/article/024/0000110002",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-11-30",
-   "time": "20:41",
-   "title": "‘1월까지 더 올라?’ 사흘 만에 30% 넘게 급등, 시총 2위까지…대장...",
-   "source": "헤럴드경제",
-   "summary": "삼성전자의 휴머노이드 공개를 앞두고 로봇주가 강세를 보이고 있다. 내년 1월 CES 2027에서 삼성전자가 자체 개발한 휴머노이드를 처음 선보일 것으로 알려지면서다. 완성 로봇 기업에 집중됐던 관심도 힌지와 로봇 핸드, 액추에이터 등 핵심 부품...",
-   "url": "https://n.news.naver.com/mnews/article/016/0002730594",
+   "date": "2026-12-01",
+   "time": "08:16",
+   "title": "美 훈풍에 삼전·SK하닉, 프리마켓서 강세…하이닉스 3%↑",
+   "source": "뉴시스",
+   "summary": "국내 반도체 '투톱' 삼성전자와 SK하이닉스가 1일 프리마켓에서 동반 강세를 보이고 있다. 간밤 미국 증시에서 인공지능(AI) 관련주가 반등을 주도한 데 힘입어 투자심리가 개선된 것으로 풀이된다. 이날 오전 8시8분 기준 넥스트레이드에서...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014354779",
    "impact": "긍정",
    "auto": true
+  },
+  {
+   "date": "2026-12-01",
+   "time": "08:12",
+   "title": "\"증시 상승 출발 예상…젠슨 황 청문회 앞둔 차익실현은 경계\"",
+   "source": "이데일리",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%22%EC%A6%9D%EC%8B%9C%20%EC%83%81%EC%8A%B9%20%EC%B6%9C%EB%B0%9C%20%EC%98%88%EC%83%81%E2%80%A6%EC%A0%A0%EC%8A%A8%20%ED%99%A9%20%EC%B2%AD%EB%AC%B8%ED%9A%8C%20%EC%95%9E%EB%91%94%20%EC%B0%A8%EC%9D%B5%EC%8B%A4%ED%98%84%EC%9D%80%20%EA%B2%BD%EA%B3%84%22",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "08:11",
+   "title": "삼성디스플레이, 日 에이조에 QD-OLED 공급",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EB%94%94%EC%8A%A4%ED%94%8C%EB%A0%88%EC%9D%B4%2C%20%E6%97%A5%20%EC%97%90%EC%9D%B4%EC%A1%B0%EC%97%90%20QD-OLED%20%EA%B3%B5%EA%B8%89",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
   }
  ],
  "code": "005930",
@@ -1143,39 +1145,39 @@
  "as_of": "2026-11-30",
  "disclosures": [
   {
-   "date": "2026-11-30",
+   "date": "2026-12-01",
    "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001730",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000015",
    "impact": "중립"
   },
   {
-   "date": "2026-11-30",
+   "date": "2026-12-01",
    "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001662",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000014",
    "impact": "중립"
   },
   {
-   "date": "2026-11-30",
+   "date": "2026-12-01",
    "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001648",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000010",
    "impact": "중립"
   },
   {
-   "date": "2026-11-30",
+   "date": "2026-12-01",
    "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001644",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000007",
    "impact": "중립"
   },
   {
-   "date": "2026-11-30",
+   "date": "2026-12-01",
    "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001637",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000004",
    "impact": "중립"
   },
   {
-   "date": "2026-11-30",
+   "date": "2026-12-01",
    "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001554",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000003",
    "impact": "중립"
   }
  ],

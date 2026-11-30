@@ -1076,6 +1076,16 @@
  "news": [
   {
    "date": "2026-11-30",
+   "time": "22:22",
+   "title": "‘스시자로’ 열풍에도 출시 한달 맞은 첫 국산 비만약 ‘에페’ 초도...",
+   "source": "문화일보",
+   "summary": "출시 한달을 맞은 한미약품의 첫 국산 글루카곤 유사 펩타이드-1(GLP-1) 계열 비만치료제 ‘에페’가 이달 초순 첫 공급 물량이 소진되는 등 인기를 끌고 있다. 최근 일본에서 마운자로 최저 용량 4주분을 10만원 안팎에도 구매할 수 있어 이른바...",
+   "url": "https://n.news.naver.com/mnews/article/021/0002836594",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-11-30",
    "time": "18:04",
    "title": "임종윤의 DXVX, 한미약품 전·현직 경영진 배임 혐의 고소",
    "source": "데일리안",
@@ -1126,17 +1136,6 @@
    "url": "https://n.news.naver.com/mnews/article/031/0001079521",
    "impact": "중립",
    "auto": true
-  },
-  {
-   "date": "2026-11-30",
-   "time": "10:18",
-   "title": "[장중수급포착] 한미약품, 기관 7일 연속 순매수행진... 주가 +2.24%",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20%ED%95%9C%EB%AF%B8%EC%95%BD%ED%92%88%2C%20%EA%B8%B0%EA%B4%80%207%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%88%9C%EB%A7%A4%EC%88%98%ED%96%89%EC%A7%84...%20%EC%A3%BC%EA%B0%80%20%2B2.24%25",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "128940",
