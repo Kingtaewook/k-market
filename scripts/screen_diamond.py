@@ -4,12 +4,12 @@
   B = (L+H+O+C)/4 × V / 1억
   B > 90  and  C > O × 1.02  and  V > 직전봉 V × 2  and  O × 1.10 >= C
 
-[황금 다이아몬드 (5분봉)]  period 250 · ratio 0.1 · ratio2 0.5
+[황금 다이아몬드 (일봉)]  period 250 · ratio 0.1 · ratio2 0.5
   기준봉 : (V >= 직전 250봉 최대 거래량  또는  V >= 직전 250봉 거래량 합 × 0.1) and 양봉
   눌림봉 : 기준봉 뒤 1~19봉 안, V <= 직전 5봉 지수평균 거래량 × 0.5, C <= 직전 5봉 최저 종가
   신호   : 눌림봉 뒤 1~9봉 안, C > 직전 5봉 최고 종가
 
-데이터: 네이버 1분봉(최근 약 5일) → 5분봉으로 묶음 (09:00~15:30 정규장)
+데이터: 다이아몬드 = 네이버 1분봉 → 5분봉 (09:00~15:30) / 황금 = 네이버 일봉 (약 1년 4개월)
 """
 from __future__ import annotations
 
@@ -23,7 +23,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-from update_data import DATA, KST, get, load  # noqa: E402
+from update_data import DATA, KST, get, history, load  # noqa: E402
 
 AMT, RISE, MULT = float(os.environ.get("D_AMT", "90")), float(os.environ.get("D_RISE", "1.02")), float(os.environ.get("D_MULT", "2"))
 PERIOD, RATIO, RATIO2 = int(os.environ.get("G_PERIOD", "250")), float(os.environ.get("G_RATIO", "0.1")), float(os.environ.get("G_RATIO2", "0.5"))
@@ -94,8 +94,8 @@ def golden(bars, day):
         c2 = None if last2 is None else i - last2
         if c2 is not None and 0 < c2 < 10 and C[i] > max(C[i - 5:i]) and bars[i][0][:8] == day:
             k = bars[i][0]
-            hits.append({"t": f"{k[8:10]}:{k[10:12]}", "close": C[i], "base": f"{bars[base_of][0][4:6]}/{bars[base_of][0][6:8]} {bars[base_of][0][8:10]}:{bars[base_of][0][10:12]}",
-                         "pull": f"{bars[last2][0][8:10]}:{bars[last2][0][10:12]}"})
+            hits.append({"t": f"{k[4:6]}/{k[6:8]}", "close": C[i], "base": f"{bars[base_of][0][4:6]}/{bars[base_of][0][6:8]}",
+                         "pull": f"{bars[last2][0][4:6]}/{bars[last2][0][6:8]}", "vbase": round(V[base_of] / max(1, sum(V[base_of - PERIOD:base_of]) / PERIOD), 1)})
     return hits
 
 
@@ -108,7 +108,15 @@ def run(row):
     if len(b) < 20:
         return None
     day = DAY or b[-1][0][:8]
-    return {"code": code, "name": name, "nbars": len(b), "day": day, "d": diamond(b, day), "g": golden(b, day) if len(b) > PERIOD + 5 else None}
+    g = None
+    try:
+        rows = [r for r in history(code, days=420) if r.get("close")]
+        db = [[r["date"].replace("-", "") + "0000", r["open"], r["high"], r["low"], r["close"], r.get("volume") or 0] for r in rows]
+        if len(db) > PERIOD + 5:
+            g = golden(db, db[-1][0][:8])
+    except Exception as e:  # noqa: BLE001
+        print(f"  [일봉] {name} 실패: {e}")
+    return {"code": code, "name": name, "nbars": len(b), "day": day, "d": diamond(b, day), "g": g}
 
 
 def main():
@@ -124,13 +132,13 @@ def main():
     if ok:
         print("검색한 날:", ok[0]["day"])
     D = sorted([r for r in ok if r["d"]], key=lambda r: -max(h["amt"] for h in r["d"]))
-    G = sorted([r for r in ok if r.get("g")], key=lambda r: r["g"][0]["t"])
+    G = sorted([r for r in ok if r.get("g")], key=lambda r: -r["g"][-1]["vbase"])
     print(f"\n=== 5분봉 다이아몬드 (B>{AMT:.0f}억 · 봉 +{(RISE-1)*100:.0f}%~+10% · 거래량 {MULT:.0f}배) : {len(D)}종목 ===")
     for r in D:
         print(f"{r['name']}({r['code']}) " + " / ".join(f"{h['t']} {h['close']:,.0f}원 봉+{h['chg_bar']}% {h['amt']}억 x{h['vx']}" for h in r["d"]))
-    print(f"\n=== 황금 다이아몬드 (5분봉 · {PERIOD}봉 · {RATIO} · {RATIO2}) : {len(G)}종목 ===")
+    print(f"\n=== 황금 다이아몬드 (일봉 · {PERIOD}일 · {RATIO} · {RATIO2}) 오늘 신호 : {len(G)}종목 ===")
     for r in G:
-        print(f"{r['name']}({r['code']}) " + " / ".join(f"{h['t']} {h['close']:,.0f}원 (기준봉 {h['base']} → 눌림 {h['pull']})" for h in r["g"]))
+        print(f"{r['name']}({r['code']}) " + " / ".join(f"{h['t']} {h['close']:,.0f}원 (기준봉 {h['base']} 거래량 평소의 {h['vbase']}배 → 눌림 {h['pull']})" for h in r["g"]))
     both = sorted({r["name"] for r in D} & {r["name"] for r in G})
     print(f"\n=== 두 신호 모두 : {', '.join(both) or '없음'} ===")
     Path("diamond_result.json").write_text(json.dumps({"diamond": D, "golden": G}, ensure_ascii=False, indent=1))

@@ -1748,7 +1748,7 @@
   }
 
   // ------------------------------------------------------------ 알람 (회원은 읽고 지우기만)
-  const NICON = { notice: "📢", approval: "✅", move: "⚡", high: "🚀", news: "📰", perm: "🔓", signal: "🎯" };
+  const NICON = { notice: "📢", approval: "✅", move: "⚡", high: "🚀", news: "📰", perm: "🔓", signal: "🎯", diamond: "💎" };
   // ---------- 눌림목 알림 (관리자가 켜 준 회원) — 휴대폰 푸시 켜기 + 오늘 후보
   const CAN_SIGNAL = () => !!(PROFILE && PROFILE.status === "approved" && (PROFILE.can_signal || PROFILE.is_admin));
   let PUSH_STATE = "unknown", SIGNAL_CAND = null;
@@ -1783,7 +1783,7 @@
     if (PUSH_STATE === "unknown") pushStatus().then(rerender);
     if (SIGNAL_CAND === null) { SIGNAL_CAND = []; SB.from("signal_cand").select("code,name,base,trend,inside,alerted_date").order("name").then((r) => { if (!r.error) { SIGNAL_CAND = r.data; rerender(); } }); }
     const st = { on: "이 기기에서 받는 중", off: "꺼져 있음", denied: "브라우저에서 알림이 막혀 있어요", unsupported: "이 브라우저는 지원 안 함", unknown: "확인 중…" }[PUSH_STATE];
-    return `<div class="card section signal-card"><div class="card-head"><div><h2>🎯 눌림목 알림</h2><div class="muted" style="font-size:12.5px">급등 기준봉 뒤 60분봉 5·10선 사이로 들어오는 순간 알려요 · 평일 09:00~15:30 · 참고용 정보</div></div>
+    return `<div class="card section signal-card"><div class="card-head"><div><h2>🎯 실시간 신호 알림</h2><div class="muted" style="font-size:12.5px">눌림목(60분봉 5·10선 진입) · 💎 5분봉 다이아몬드(봉 거래대금 90억↑ · +2%↑ · 거래량 2배↑) · 평일 09:00~15:30 · 참고용 정보</div></div>
         ${PUSH_STATE === "on" ? `<button class="btn sm" id="push-off">끄기</button>` : `<button class="btn primary sm" id="push-on">📲 휴대폰 알림 켜기</button>`}</div>
       <p class="muted" style="font-size:12.5px;margin:0 0 8px">상태: <b>${st}</b>${/iPhone|iPad/.test(navigator.userAgent) ? " · 아이폰은 '홈 화면에 추가'한 앱에서만 받을 수 있어요" : ""}</p>
       ${SIGNAL_CAND?.length ? `<div class="chips">${SIGNAL_CAND.map((c) => `<a class="chip ${c.alerted_date ? "on" : ""}" href="#/company/${c.code}" title="기준봉 ${esc(c.base?.date || "")} · ${esc(c.trend || "")}">${esc(c.name)}${c.inside ? " ●" : ""}</a>`).join("")}</div>
@@ -1852,7 +1852,7 @@
           ${p.status !== "approved" ? `<button class="btn primary sm" data-set="approved" data-id="${p.id}">✅ 승인</button>` : `<button class="btn sm" data-set="pending" data-id="${p.id}">승인 취소</button>`}
           ${p.status !== "rejected" ? `<button class="btn sm" data-set="rejected" data-id="${p.id}">거절</button>` : `<button class="btn sm" data-set="pending" data-id="${p.id}">대기로 되돌리기</button>`}</div>
           ${p.status === "approved" ? `<label class="pos-toggle"><input type="checkbox" data-pos="${p.id}" ${p.can_positive ? "checked" : ""}> 긍정·악재 뉴스 · 관심 테마 점수 보기 허용</label>
-            <label class="pos-toggle"><input type="checkbox" data-sig="${p.id}" ${p.can_signal ? "checked" : ""}> 🎯 눌림목 실시간 알림 받기 허용</label>` : ""}`}
+            <label class="pos-toggle"><input type="checkbox" data-sig="${p.id}" ${p.can_signal ? "checked" : ""}> 🎯 실시간 신호 알림 받기 허용 (눌림목 · 💎 5분봉 다이아몬드)</label>` : ""}`}
       </div>`).join("")}</div>` : `<div class="empty">${adminTab === "pending" ? "승인 대기 중인 회원이 없어요." : "없어요."}</div>`}
       <p class="muted" style="font-size:12px;margin-top:12px">회원을 완전히 삭제하려면 Supabase → Authentication → Users 에서 삭제하세요 (회원 정보도 함께 지워져요).</p>`;
   }
