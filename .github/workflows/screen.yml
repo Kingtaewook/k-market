@@ -26,6 +26,7 @@ jobs:
           KIS_APP_KEY: ${{ secrets.KIS_APP_KEY }}
           KIS_APP_SECRET: ${{ secrets.KIS_APP_SECRET }}
           BASE_DAYS: ${{ inputs.base_days || '20' }}
+          DEBUG_CODES: "158430"
           PYTHONUNBUFFERED: "1"
         run: python scripts/screen_pullback.py
       - uses: actions/upload-artifact@v4

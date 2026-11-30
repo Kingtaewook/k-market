@@ -25,6 +25,13 @@ BASE_DAYS = int(os.environ.get("BASE_DAYS", "20"))
 MIN_AMT = float(os.environ.get("MIN_AMT", "5e10"))     # 500억
 MIN_HIGH = float(os.environ.get("MIN_HIGH", "0.15"))   # 고가 +15%
 RISE_LOOKBACK = 5
+DEBUG = set(filter(None, os.environ.get("DEBUG_CODES", "").split(",")))  # 이 종목은 조건별로 왜 빠졌는지 출력
+NEED_ABOVE_125 = os.environ.get("ABOVE_125", "1") == "1"  # 현재가가 125일선 위 (태욱 확인 2026-11-30)
+
+
+def dbg(code, *a):
+    if code in DEBUG:
+        print(f"  [점검 {code}]", *a)
 
 
 def ma(vals, n, end):
@@ -41,24 +48,35 @@ def daily_check(name, code):
     except Exception as e:  # noqa: BLE001
         return {"code": code, "name": name, "error": str(e)[:80]}
     if len(rows) < 500 + RISE_LOOKBACK + 1:
+        dbg(code, f"일봉 {len(rows)}개 → 500일선 계산 불가")
         return None
     c = [r["close"] for r in rows]
     last = len(rows) - 1
     m = {n: (ma(c, n, last), ma(c, n, last - RISE_LOOKBACK)) for n in (125, 250, 500)}
+    dbg(code, f"종가 {c[-1]:,.0f} · 125선 {m[125][0]:,.0f}(5일전 {m[125][1]:,.0f}) · 250선 {m[250][0]:,.0f}({m[250][1]:,.0f}) · 500선 {m[500][0]:,.0f}({m[500][1]:,.0f})")
     if not (m[125][0] > m[250][0] > m[500][0]):
+        dbg(code, "✗ 정배열 아님")
         return None
     if not all(now > before for now, before in m.values()):
+        dbg(code, "✗ 이평선이 모두 상승 중은 아님")
+        return None
+    if NEED_ABOVE_125 and not c[-1] > m[125][0]:
+        dbg(code, "✗ 현재가가 125일선 아래")
         return None
     bases = []
     for i in range(max(1, len(rows) - BASE_DAYS), len(rows)):
         r, p = rows[i], rows[i - 1]["close"]
         hi = r["high"] / p - 1 if p else 0
         amt = (r.get("volume") or 0) * (r["high"] + r["low"] + r["close"]) / 3  # 거래대금 추정 (아래에서 증권사 값으로 확인)
+        if code in DEBUG and hi >= 0.10:
+            dbg(code, f"  {r['date']} 고가 +{hi*100:.1f}% · 거래대금(추정) {amt/1e8:,.0f}억")
         if hi >= MIN_HIGH and amt >= MIN_AMT * 0.8:
             bases.append({"date": r["date"], "high_pct": round(hi * 100, 1), "close_pct": round((r["close"] / p - 1) * 100, 1),
                           "amt_est": round(amt / 1e8)})
     if not bases:
+        dbg(code, f"✗ 최근 {BASE_DAYS}거래일 안에 기준봉(고가+{MIN_HIGH*100:.0f}%·{MIN_AMT/1e8:.0f}억) 없음")
         return None
+    dbg(code, "✓ 일봉 조건 통과", bases)
     return {"code": code, "name": name, "close": c[-1], "date": rows[-1]["date"],
             "ma125": round(m[125][0]), "ma250": round(m[250][0]), "ma500": round(m[500][0]),
             "above125": c[-1] > m[125][0], "bases": bases}
@@ -173,6 +191,7 @@ def main():
             b["amt"] = round(real / 1e8) if real else None
             if (real or b["amt_est"] * 1e8) >= MIN_AMT:
                 ok.append(b)
+        dbg(r["code"], "증권사 거래대금 확인:", [(b["date"], b.get("amt")) for b in r["bases"]], "→ 통과" if ok else "→ ✗ 500억 미만")
         if ok:
             r["bases"] = ok
             c2.append(r)
@@ -187,6 +206,7 @@ def main():
         except Exception as e:  # noqa: BLE001
             print(f"  [60분봉] {r['name']} 실패: {e}")
             h = None
+        dbg(r["code"], "60분봉:", h)
         r["h60"] = h
         out.append(r)
         time.sleep(0.05)
