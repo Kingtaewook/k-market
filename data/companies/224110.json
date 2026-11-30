@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 159.0,
+   "op_income": 19.0,
+   "net_income": 23.0,
+   "op_margin": 0.1165,
+   "roe": -0.0208,
+   "debt_ratio": 0.39
+  },
+  {
    "period": "2026.06",
    "revenue": 114.0,
    "op_income": 5.0,
@@ -35,32 +44,19 @@
    "op_margin": 0.1888,
    "roe": 0.1054,
    "debt_ratio": 0.3961
-  },
-  {
-   "period": "2025.06",
-   "revenue": 168.0,
-   "op_income": 18.0,
-   "net_income": -1.0,
-   "op_margin": 0.1045,
-   "roe": 0.1056,
-   "debt_ratio": 0.5234000000000001
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 363.0,
-  "pbr": 0.53,
-  "dividend_yield": 0.042,
-  "roe": -0.002,
-  "debt_ratio": 0.3641,
-  "op_margin": 0.0438
+  "market_cap_eok": 371.0,
+  "pbr": 0.51,
+  "dividend_yield": 0.042300000000000004,
+  "roe": -0.0208,
+  "debt_ratio": 0.39,
+  "op_margin": 0.1165
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   9730.0
-  ],
   [
    "2025-11-21",
    9600.0
@@ -274,13 +270,17 @@
    7100.0
   ],
   [
-   "2026-11-23",
-   7150.0
+   "2026-11-27",
+   6950.0
+  ],
+  [
+   "2026-11-30",
+   7300.0
   ]
  ],
  "code": "224110",
  "name": "에이텍모빌리티",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

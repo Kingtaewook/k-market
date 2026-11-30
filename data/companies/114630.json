@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 260.0,
+   "op_income": 18.0,
+   "net_income": -15.0,
+   "op_margin": 0.0682,
+   "roe": 0.0091,
+   "debt_ratio": 0.2029
+  },
+  {
    "period": "2026.06",
    "revenue": 225.0,
    "op_income": 15.0,
@@ -35,32 +44,19 @@
    "op_margin": 0.098,
    "roe": 0.0473,
    "debt_ratio": 0.0964
-  },
-  {
-   "period": "2025.06",
-   "revenue": 257.0,
-   "op_income": 17.0,
-   "net_income": 2.0,
-   "op_margin": 0.0672,
-   "roe": 0.0241,
-   "debt_ratio": 0.1036
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 253.0,
-  "per": 4.71,
-  "pbr": 0.2,
-  "roe": 0.042300000000000004,
-  "debt_ratio": 0.1954,
-  "op_margin": 0.06509999999999999
+  "market_cap_eok": 246.0,
+  "per": 21.3,
+  "pbr": 0.19,
+  "roe": 0.0091,
+  "debt_ratio": 0.2029,
+  "op_margin": 0.0682
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   2375.0
-  ],
   [
    "2025-11-21",
    2495.0
@@ -274,13 +270,17 @@
    1421.0
   ],
   [
-   "2026-11-23",
-   1470.0
+   "2026-11-27",
+   1466.0
+  ],
+  [
+   "2026-11-30",
+   1427.0
   ]
  ],
  "code": "114630",
  "name": "폴라리스우노",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

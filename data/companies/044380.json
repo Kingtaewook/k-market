@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 130.0,
+   "op_income": -2.0,
+   "net_income": -5.0,
+   "op_margin": -0.0124,
+   "roe": 0.0022,
+   "debt_ratio": 0.1929
+  },
+  {
    "period": "2026.06",
    "revenue": 148.0,
    "op_income": 1.0,
@@ -35,32 +44,19 @@
    "op_margin": -0.0225,
    "roe": -0.0786,
    "debt_ratio": 0.1611
-  },
-  {
-   "period": "2025.06",
-   "revenue": 142.0,
-   "op_income": -6.0,
-   "net_income": -6.0,
-   "op_margin": -0.0425,
-   "roe": -0.0761,
-   "debt_ratio": 0.1416
   }
  ],
  "fundamentals": {
   "market_cap_eok": 60.6,
-  "per": 33.54,
+  "per": 72.67,
   "pbr": 0.15,
-  "roe": 0.0045000000000000005,
-  "debt_ratio": 0.1773,
-  "op_margin": 0.0067
+  "roe": 0.0022,
+  "debt_ratio": 0.1929,
+  "op_margin": -0.0124
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   2465.0
-  ],
   [
    "2025-11-21",
    2380.0
@@ -274,7 +270,11 @@
    436.0
   ],
   [
-   "2026-11-23",
+   "2026-11-27",
+   436.0
+  ],
+  [
+   "2026-11-30",
    436.0
   ]
  ],
@@ -282,5 +282,5 @@
  "name": "주연테크",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 251.0,
+   "op_income": 21.0,
+   "net_income": 14.0,
+   "op_margin": 0.0833,
+   "roe": 0.0181,
+   "debt_ratio": 0.36340000000000006
+  },
+  {
    "period": "2026.06",
    "revenue": 208.0,
    "op_income": -6.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.034300000000000004,
    "roe": 0.0252,
    "debt_ratio": 0.3144
-  },
-  {
-   "period": "2025.06",
-   "revenue": 162.0,
-   "op_income": -3.0,
-   "net_income": -1.0,
-   "op_margin": -0.020499999999999997,
-   "roe": 0.022099999999999998,
-   "debt_ratio": 0.32289999999999996
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 312.0,
-  "per": 33.84,
-  "pbr": 0.35,
-  "dividend_yield": 0.0292,
-  "roe": 0.0109,
-  "debt_ratio": 0.3458,
-  "op_margin": -0.0287
+  "market_cap_eok": 331.0,
+  "per": 21.55,
+  "pbr": 0.37,
+  "dividend_yield": 0.0288,
+  "roe": 0.0181,
+  "debt_ratio": 0.36340000000000006,
+  "op_margin": 0.0833
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   6580.0
-  ],
   [
    "2025-11-21",
    6502.0
@@ -275,13 +271,17 @@
    3525.0
   ],
   [
-   "2026-11-23",
-   3350.0
+   "2026-11-27",
+   3395.0
+  ],
+  [
+   "2026-11-30",
+   3555.0
   ]
  ],
  "code": "038070",
  "name": "서린바이오",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

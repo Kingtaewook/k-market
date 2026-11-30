@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 72.0,
+   "op_income": -75.0,
+   "net_income": -84.0,
+   "op_margin": -1.0297,
+   "roe": -0.5592,
+   "debt_ratio": 0.5645
+  },
+  {
    "period": "2026.06",
    "revenue": 63.0,
    "op_income": -80.0,
@@ -35,31 +44,18 @@
    "op_margin": -1.2336,
    "roe": -0.4033,
    "debt_ratio": 0.4339
-  },
-  {
-   "period": "2025.06",
-   "revenue": 58.0,
-   "op_income": -74.0,
-   "net_income": -68.0,
-   "op_margin": -1.2756,
-   "roe": -0.39840000000000003,
-   "debt_ratio": 0.3948
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1258.0,
-  "pbr": 1.79,
-  "roe": -0.5553,
-  "debt_ratio": 0.5128,
-  "op_margin": -1.275
+  "market_cap_eok": 1357.0,
+  "pbr": 2.18,
+  "roe": -0.5592,
+  "debt_ratio": 0.5645,
+  "op_margin": -1.0297
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   3025.0
-  ],
   [
    "2025-11-21",
    2910.0
@@ -273,13 +269,17 @@
    2535.0
   ],
   [
-   "2026-11-23",
-   2340.0
+   "2026-11-27",
+   2505.0
+  ],
+  [
+   "2026-11-30",
+   2525.0
   ]
  ],
  "code": "314130",
  "name": "지놈앤컴퍼니",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

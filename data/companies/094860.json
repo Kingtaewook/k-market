@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 35.0,
+   "op_income": -10.0,
+   "net_income": -22.0,
+   "op_margin": -0.2752,
+   "roe": -0.2229,
+   "debt_ratio": 0.175
+  },
+  {
    "period": "2026.06",
    "revenue": 40.0,
    "op_income": -19.0,
@@ -20,46 +29,33 @@
   },
   {
    "period": "2025.12",
-   "revenue": 79.0,
-   "op_income": -2.0,
+   "revenue": 90.0,
+   "op_income": -21.0,
    "net_income": -58.0,
-   "op_margin": -0.0223,
+   "op_margin": -0.2341,
    "roe": -0.418,
    "debt_ratio": 0.6834
   },
   {
    "period": "2025.09",
-   "revenue": 62.0,
-   "op_income": -16.0,
+   "revenue": 58.0,
+   "op_income": -9.0,
    "net_income": -18.0,
-   "op_margin": -0.253,
+   "op_margin": -0.1535,
    "roe": -0.2236,
    "debt_ratio": 0.4249
-  },
-  {
-   "period": "2025.06",
-   "revenue": 66.0,
-   "op_income": -15.0,
-   "net_income": -31.0,
-   "op_margin": -0.2237,
-   "roe": -0.2094,
-   "debt_ratio": 0.48969999999999997
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 653.0,
-  "pbr": 1.3,
-  "roe": -0.20800000000000002,
-  "debt_ratio": 0.18109999999999998,
-  "op_margin": -0.4765
+  "market_cap_eok": 657.0,
+  "pbr": 1.39,
+  "roe": -0.2229,
+  "debt_ratio": 0.175,
+  "op_margin": -0.2752
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   1216.0
-  ],
   [
    "2025-11-21",
    1123.0
@@ -273,13 +269,17 @@
    1238.0
   ],
   [
-   "2026-11-23",
-   1229.0
+   "2026-11-27",
+   1220.0
+  ],
+  [
+   "2026-11-30",
+   1237.0
   ]
  ],
  "code": "094860",
  "name": "네오리진",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

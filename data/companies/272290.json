@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 1036.0,
+   "op_income": 73.0,
+   "net_income": -183.0,
+   "op_margin": 0.0705,
+   "roe": 0.0691,
+   "debt_ratio": 1.195
+  },
+  {
    "period": "2026.06",
    "revenue": 1087.0,
    "op_income": 104.0,
@@ -35,35 +44,22 @@
    "op_margin": 0.183,
    "roe": 0.1845,
    "debt_ratio": 0.9921
-  },
-  {
-   "period": "2025.06",
-   "revenue": 1114.0,
-   "op_income": 222.0,
-   "net_income": 127.0,
-   "op_margin": 0.1996,
-   "roe": 0.14980000000000002,
-   "debt_ratio": 0.7702
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 2771.0,
-  "per": 4.62,
-  "pbr": 0.62,
-  "dividend_yield": 0.0252,
+  "market_cap_eok": 3216.0,
+  "per": 11.23,
+  "pbr": 0.74,
+  "dividend_yield": 0.0226,
   "target": 27000.0,
   "recomm": 4.0,
-  "roe": 0.13119999999999998,
-  "debt_ratio": 1.0924,
-  "op_margin": 0.0962
+  "roe": 0.0691,
+  "debt_ratio": 1.195,
+  "op_margin": 0.0705
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   24000.0
-  ],
   [
    "2025-11-21",
    22150.0
@@ -277,13 +273,17 @@
    14260.0
   ],
   [
-   "2026-11-23",
-   13900.0
+   "2026-11-27",
+   15330.0
+  ],
+  [
+   "2026-11-30",
+   16130.0
   ]
  ],
  "code": "272290",
  "name": "이녹스첨단소재",
  "market": "KOSDAQ GLOBAL",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

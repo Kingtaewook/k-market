@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 186.0,
+   "op_income": -36.0,
+   "net_income": -10.0,
+   "op_margin": -0.1912,
+   "roe": -0.1051,
+   "debt_ratio": 0.3444
+  },
+  {
    "period": "2026.06",
    "revenue": 174.0,
    "op_income": -7.0,
@@ -35,31 +44,18 @@
    "op_margin": -0.0277,
    "roe": 0.1732,
    "debt_ratio": 0.34259999999999996
-  },
-  {
-   "period": "2025.06",
-   "revenue": 225.0,
-   "op_income": 26.0,
-   "net_income": -7.0,
-   "op_margin": 0.1143,
-   "roe": 0.1426,
-   "debt_ratio": 0.3665
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 391.0,
-  "pbr": 0.59,
-  "roe": -0.10460000000000001,
-  "debt_ratio": 0.35729999999999995,
-  "op_margin": -0.0416
+  "market_cap_eok": 414.0,
+  "pbr": 0.63,
+  "roe": -0.1051,
+  "debt_ratio": 0.3444,
+  "op_margin": -0.1912
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   3905.0
-  ],
   [
    "2025-11-21",
    3295.0
@@ -273,13 +269,17 @@
    1955.0
   ],
   [
-   "2026-11-23",
-   2015.0
+   "2026-11-27",
+   2125.0
+  ],
+  [
+   "2026-11-30",
+   2135.0
   ]
  ],
  "code": "263700",
  "name": "케어랩스",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

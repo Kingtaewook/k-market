@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 41.0,
+   "op_income": -7.0,
+   "net_income": 103.0,
+   "op_margin": -0.168,
+   "roe": -1.74,
+   "debt_ratio": 6.012899999999999
+  },
+  {
    "period": "2026.06",
    "revenue": 45.0,
    "op_income": -8.0,
@@ -35,31 +44,18 @@
    "op_margin": -0.37920000000000004,
    "roe": -4.281000000000001,
    "debt_ratio": 4.033
-  },
-  {
-   "period": "2025.06",
-   "revenue": 62.0,
-   "op_income": -27.0,
-   "net_income": -657.0,
-   "op_margin": -0.4409,
-   "roe": -4.5248,
-   "debt_ratio": 4.3707
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 227.0,
-  "pbr": 25.63,
-  "roe": -4.6482,
-  "debt_ratio": 81.9377,
-  "op_margin": -0.172
+  "market_cap_eok": 240.0,
+  "pbr": 2.15,
+  "roe": -1.74,
+  "debt_ratio": 6.012899999999999,
+  "op_margin": -0.168
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   9931.0
-  ],
   [
    "2025-11-21",
    8877.0
@@ -273,13 +269,17 @@
    1591.0
   ],
   [
-   "2026-11-23",
-   1589.0
+   "2026-11-27",
+   1649.0
+  ],
+  [
+   "2026-11-30",
+   1682.0
   ]
  ],
  "code": "377030",
  "name": "비트맥스",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

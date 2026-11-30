@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 592.0,
+   "op_income": 14.0,
+   "net_income": 11.0,
+   "op_margin": 0.0235,
+   "roe": 0.0955,
+   "debt_ratio": 1.3686
+  },
+  {
    "period": "2026.06",
    "revenue": 567.0,
    "op_income": 22.0,
@@ -35,35 +44,22 @@
    "op_margin": 0.0013,
    "roe": 0.1069,
    "debt_ratio": 1.4084
-  },
-  {
-   "period": "2025.06",
-   "revenue": 600.0,
-   "op_income": 28.0,
-   "net_income": 16.0,
-   "op_margin": 0.0458,
-   "roe": 0.1369,
-   "debt_ratio": 1.4834
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 463.0,
-  "per": 6.1,
-  "pbr": 0.48,
-  "dividend_yield": 0.0301,
+  "market_cap_eok": 507.0,
+  "per": 6.12,
+  "pbr": 0.52,
+  "dividend_yield": 0.0276,
   "target": 8000.0,
   "recomm": 4.0,
-  "roe": 0.08800000000000001,
-  "debt_ratio": 1.3737000000000001,
-  "op_margin": 0.039599999999999996
+  "roe": 0.0955,
+  "debt_ratio": 1.3686,
+  "op_margin": 0.0235
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   4145.0
-  ],
   [
    "2025-11-21",
    4455.0
@@ -277,13 +273,17 @@
    3445.0
   ],
   [
-   "2026-11-23",
-   3325.0
+   "2026-11-27",
+   3620.0
+  ],
+  [
+   "2026-11-30",
+   3645.0
   ]
  ],
  "code": "037440",
  "name": "희림",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 132.0,
+   "op_income": -5.0,
+   "net_income": -10.0,
+   "op_margin": -0.0369,
+   "roe": -0.1036,
+   "debt_ratio": 0.4836
+  },
+  {
    "period": "2026.06",
    "revenue": 119.0,
    "op_income": -2.0,
@@ -35,31 +44,18 @@
    "op_margin": -0.0313,
    "roe": -0.055099999999999996,
    "debt_ratio": 0.4755
-  },
-  {
-   "period": "2025.06",
-   "revenue": 153.0,
-   "op_income": -6.0,
-   "net_income": -7.0,
-   "op_margin": -0.0401,
-   "roe": -0.05,
-   "debt_ratio": 0.43270000000000003
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 334.0,
-  "pbr": 0.61,
-  "roe": -0.0944,
-  "debt_ratio": 0.4269,
-  "op_margin": -0.0155
+  "market_cap_eok": 526.0,
+  "pbr": 0.98,
+  "roe": -0.1036,
+  "debt_ratio": 0.4836,
+  "op_margin": -0.0369
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   8730.0
-  ],
   [
    "2025-11-21",
    9150.0
@@ -273,13 +269,17 @@
    3180.0
   ],
   [
-   "2026-11-23",
-   3100.0
+   "2026-11-27",
+   4580.0
+  ],
+  [
+   "2026-11-30",
+   4885.0
   ]
  ],
  "code": "317830",
  "name": "에스피시스템스",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

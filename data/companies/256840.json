@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 296.0,
+   "op_income": 32.0,
+   "net_income": 2.0,
+   "op_margin": 0.1092,
+   "roe": -0.0181,
+   "debt_ratio": 0.1815
+  },
+  {
    "period": "2026.06",
    "revenue": 246.0,
    "op_income": -4.0,
@@ -35,32 +44,19 @@
    "op_margin": -0.063,
    "roe": 0.0611,
    "debt_ratio": 0.1656
-  },
-  {
-   "period": "2025.06",
-   "revenue": 246.0,
-   "op_income": 16.0,
-   "net_income": 3.0,
-   "op_margin": 0.0647,
-   "roe": 0.0703,
-   "debt_ratio": 0.1606
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1443.0,
-  "pbr": 0.64,
-  "dividend_yield": 0.0332,
-  "roe": -0.0204,
-  "debt_ratio": 0.1761,
-  "op_margin": -0.0149
+  "market_cap_eok": 1679.0,
+  "pbr": 0.74,
+  "dividend_yield": 0.0292,
+  "roe": -0.0181,
+  "debt_ratio": 0.1815,
+  "op_margin": 0.1092
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   5150.0
-  ],
   [
    "2025-11-21",
    5540.0
@@ -274,13 +270,17 @@
    2135.0
   ],
   [
-   "2026-11-23",
-   2110.0
+   "2026-11-27",
+   2410.0
+  ],
+  [
+   "2026-11-30",
+   2455.0
   ]
  ],
  "code": "256840",
  "name": "한국비엔씨",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

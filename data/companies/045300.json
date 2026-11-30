@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 136.0,
+   "op_income": 15.0,
+   "net_income": 16.0,
+   "op_margin": 0.1127,
+   "roe": 0.0931,
+   "debt_ratio": 0.381
+  },
+  {
    "period": "2026.06",
    "revenue": 144.0,
    "op_income": 25.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.0706,
    "roe": 0.0509,
    "debt_ratio": 0.3214
-  },
-  {
-   "period": "2025.06",
-   "revenue": 97.0,
-   "op_income": 3.0,
-   "net_income": 9.0,
-   "op_margin": 0.0259,
-   "roe": 0.0349,
-   "debt_ratio": 0.3505
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 276.0,
-  "per": 3.86,
-  "pbr": 0.34,
-  "dividend_yield": 0.0075,
-  "roe": 0.09519999999999999,
-  "debt_ratio": 0.2964,
-  "op_margin": 0.1757
+  "market_cap_eok": 307.0,
+  "per": 4.3,
+  "pbr": 0.37,
+  "dividend_yield": 0.006999999999999999,
+  "roe": 0.0931,
+  "debt_ratio": 0.381,
+  "op_margin": 0.1127
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   3181.0
-  ],
   [
    "2025-11-21",
    3107.0
@@ -275,13 +271,17 @@
    2645.0
   ],
   [
-   "2026-11-23",
-   2620.0
+   "2026-11-27",
+   2845.0
+  ],
+  [
+   "2026-11-30",
+   2915.0
   ]
  ],
  "code": "045300",
  "name": "성우테크론",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

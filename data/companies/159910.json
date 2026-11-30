@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 56.0,
+   "op_income": 0.0,
+   "net_income": -7.0,
+   "op_margin": 0.0016,
+   "roe": -0.20129999999999998,
+   "debt_ratio": 1.8296000000000001
+  },
+  {
    "period": "2026.06",
    "revenue": 4.0,
    "op_income": -19.0,
@@ -20,46 +29,33 @@
   },
   {
    "period": "2025.12",
-   "revenue": 8.0,
-   "op_income": -10.0,
+   "revenue": 13.0,
+   "op_income": -11.0,
    "net_income": -27.0,
-   "op_margin": -1.1932,
+   "op_margin": -0.8598,
    "roe": -0.3481,
    "debt_ratio": 0.8664000000000001
   },
   {
    "period": "2025.09",
-   "revenue": 21.0,
+   "revenue": 19.0,
    "op_income": -14.0,
    "net_income": -18.0,
-   "op_margin": -0.6797,
+   "op_margin": -0.7154,
    "roe": -0.3054,
    "debt_ratio": 1.1537
-  },
-  {
-   "period": "2025.06",
-   "revenue": 32.0,
-   "op_income": -8.0,
-   "net_income": 0.0,
-   "op_margin": -0.2527,
-   "roe": -0.2895,
-   "debt_ratio": 0.9528
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 339.0,
-  "pbr": 1.68,
-  "roe": -0.2563,
-  "debt_ratio": 1.9006,
-  "op_margin": -4.3033
+  "market_cap_eok": 378.0,
+  "pbr": 1.83,
+  "roe": -0.20129999999999998,
+  "debt_ratio": 1.8296000000000001,
+  "op_margin": 0.0016
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   4585.0
-  ],
   [
    "2025-11-21",
    3445.0
@@ -273,13 +269,17 @@
    3165.0
   ],
   [
-   "2026-11-23",
-   3240.0
+   "2026-11-27",
+   3320.0
+  ],
+  [
+   "2026-11-30",
+   3295.0
   ]
  ],
  "code": "159910",
  "name": "에코글로우",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

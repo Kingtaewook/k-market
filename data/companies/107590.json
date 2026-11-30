@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 1539.0,
+   "op_income": 76.0,
+   "net_income": 30.0,
+   "op_margin": 0.0493,
+   "roe": 0.1489,
+   "debt_ratio": 0.5842
+  },
+  {
    "period": "2026.06",
    "revenue": 1605.0,
    "op_income": 175.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.053899999999999997,
    "roe": 0.0888,
    "debt_ratio": 0.6489
-  },
-  {
-   "period": "2025.06",
-   "revenue": 1181.0,
-   "op_income": 44.0,
-   "net_income": 57.0,
-   "op_margin": 0.0374,
-   "roe": 0.0784,
-   "debt_ratio": 0.6945
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1281.0,
-  "per": 2.45,
+  "market_cap_eok": 1241.0,
+  "per": 2.73,
   "pbr": 0.38,
-  "dividend_yield": 0.0127,
-  "roe": 0.17190000000000003,
-  "debt_ratio": 0.6363,
-  "op_margin": 0.109
+  "dividend_yield": 0.0131,
+  "roe": 0.1489,
+  "debt_ratio": 0.5842,
+  "op_margin": 0.0493
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   67600.0
-  ],
   [
    "2025-11-21",
    67300.0
@@ -275,13 +271,17 @@
    56800.0
   ],
   [
-   "2026-11-23",
-   55200.0
+   "2026-11-27",
+   53400.0
+  ],
+  [
+   "2026-11-30",
+   53500.0
   ]
  ],
  "code": "107590",
  "name": "미원홀딩스",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

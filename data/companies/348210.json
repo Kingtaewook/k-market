@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 102.0,
+   "op_income": -29.0,
+   "net_income": -66.0,
+   "op_margin": -0.2818,
+   "roe": -0.0637,
+   "debt_ratio": 0.8764
+  },
+  {
    "period": "2026.06",
    "revenue": 208.0,
    "op_income": -8.0,
@@ -35,36 +44,23 @@
    "op_margin": -0.3418,
    "roe": 0.08529999999999999,
    "debt_ratio": 0.3518
-  },
-  {
-   "period": "2025.06",
-   "revenue": 232.0,
-   "op_income": 26.0,
-   "net_income": -10.0,
-   "op_margin": 0.11130000000000001,
-   "roe": 0.165,
-   "debt_ratio": 0.26890000000000003
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 2321.0,
+  "market_cap_eok": 2583.0,
   "cns_per": -48.68,
   "cns_eps": -455.0,
-  "pbr": 1.53,
-  "dividend_yield": 0.023,
-  "target": 40333.0,
+  "pbr": 1.79,
+  "dividend_yield": 0.0213,
+  "target": 40500.0,
   "recomm": 4.0,
-  "roe": -0.0332,
-  "debt_ratio": 0.7613,
-  "op_margin": -0.0377
+  "roe": -0.0637,
+  "debt_ratio": 0.8764,
+  "op_margin": -0.2818
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   63200.0
-  ],
   [
    "2025-11-21",
    59400.0
@@ -278,13 +274,17 @@
    22900.0
   ],
   [
-   "2026-11-23",
-   22150.0
+   "2026-11-27",
+   23500.0
+  ],
+  [
+   "2026-11-30",
+   24650.0
   ]
  ],
  "code": "348210",
  "name": "넥스틴",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

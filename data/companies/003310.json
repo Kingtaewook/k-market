@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 231.0,
+   "op_income": -1.0,
+   "net_income": 3.0,
+   "op_margin": -0.0033,
+   "roe": 0.0475,
+   "debt_ratio": 0.3109
+  },
+  {
    "period": "2026.06",
    "revenue": 253.0,
    "op_income": 26.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.1043,
    "roe": 0.0984,
    "debt_ratio": 0.3002
-  },
-  {
-   "period": "2025.06",
-   "revenue": 249.0,
-   "op_income": 21.0,
-   "net_income": 19.0,
-   "op_margin": 0.0836,
-   "roe": 0.1026,
-   "debt_ratio": 0.3259
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 416.0,
-  "per": 6.49,
-  "pbr": 0.36,
-  "dividend_yield": 0.0315,
-  "roe": 0.064,
-  "debt_ratio": 0.2925,
-  "op_margin": 0.1012
+  "market_cap_eok": 455.0,
+  "per": 9.46,
+  "pbr": 0.4,
+  "dividend_yield": 0.03,
+  "roe": 0.0475,
+  "debt_ratio": 0.3109,
+  "op_margin": -0.0033
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   1513.0
-  ],
   [
    "2025-11-21",
    1487.0
@@ -275,13 +271,17 @@
    1200.0
   ],
   [
-   "2026-11-23",
-   1174.0
+   "2026-11-27",
+   1238.0
+  ],
+  [
+   "2026-11-30",
+   1286.0
   ]
  ],
  "code": "003310",
  "name": "대주산업",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

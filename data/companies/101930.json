@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 366.0,
+   "op_income": 64.0,
+   "net_income": 111.0,
+   "op_margin": 0.1741,
+   "roe": 0.11199999999999999,
+   "debt_ratio": 0.1912
+  },
+  {
    "period": "2026.06",
    "revenue": 318.0,
    "op_income": 51.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.16899999999999998,
    "roe": 0.035,
    "debt_ratio": 0.3954
-  },
-  {
-   "period": "2025.06",
-   "revenue": 252.0,
-   "op_income": 44.0,
-   "net_income": 192.0,
-   "op_margin": 0.1752,
-   "roe": 0.057699999999999994,
-   "debt_ratio": 0.44549999999999995
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 2751.0,
-  "per": 11.21,
-  "pbr": 0.77,
-  "dividend_yield": 0.049800000000000004,
-  "roe": 0.0748,
-  "debt_ratio": 0.2173,
-  "op_margin": 0.1613
+  "market_cap_eok": 3130.0,
+  "per": 8.08,
+  "pbr": 0.86,
+  "dividend_yield": 0.0463,
+  "roe": 0.11199999999999999,
+  "debt_ratio": 0.1912,
+  "op_margin": 0.1741
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   10060.0
-  ],
   [
    "2025-11-21",
    9580.0
@@ -275,13 +271,17 @@
    6210.0
   ],
   [
-   "2026-11-23",
-   6020.0
+   "2026-11-27",
+   6500.0
+  ],
+  [
+   "2026-11-30",
+   6850.0
   ]
  ],
  "code": "101930",
  "name": "인화정공",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

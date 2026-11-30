@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 645.0,
+   "op_income": 81.0,
+   "net_income": 60.0,
+   "op_margin": 0.12560000000000002,
+   "roe": 0.1001,
+   "debt_ratio": 0.3261
+  },
+  {
    "period": "2026.06",
    "revenue": 728.0,
    "op_income": 122.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.11199999999999999,
    "roe": 0.0843,
    "debt_ratio": 0.3468
-  },
-  {
-   "period": "2025.06",
-   "revenue": 623.0,
-   "op_income": 83.0,
-   "net_income": 63.0,
-   "op_margin": 0.1325,
-   "roe": 0.0809,
-   "debt_ratio": 0.36979999999999996
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 2979.0,
-  "per": 11.95,
-  "pbr": 1.13,
-  "dividend_yield": 0.0155,
-  "roe": 0.09849999999999999,
-  "debt_ratio": 0.2685,
-  "op_margin": 0.1674
+  "market_cap_eok": 3324.0,
+  "per": 12.84,
+  "pbr": 1.23,
+  "dividend_yield": 0.0144,
+  "roe": 0.1001,
+  "debt_ratio": 0.3261,
+  "op_margin": 0.12560000000000002
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   19250.0
-  ],
   [
    "2025-11-21",
    18000.0
@@ -275,13 +271,17 @@
    8660.0
   ],
   [
-   "2026-11-23",
-   8390.0
+   "2026-11-27",
+   9000.0
+  ],
+  [
+   "2026-11-30",
+   9360.0
   ]
  ],
  "code": "460930",
  "name": "현대힘스",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 14.0,
+   "op_income": -45.0,
+   "net_income": -59.0,
+   "op_margin": -3.2381,
+   "roe": -1.1506,
+   "debt_ratio": 6.2098
+  },
+  {
    "period": "2026.06",
    "revenue": 5.0,
    "op_income": -52.0,
@@ -35,31 +44,18 @@
    "op_margin": -2.7177,
    "roe": -0.5041,
    "debt_ratio": 1.6576
-  },
-  {
-   "period": "2025.06",
-   "revenue": 13.0,
-   "op_income": -42.0,
-   "net_income": -44.0,
-   "op_margin": -3.3369,
-   "roe": -0.49200000000000005,
-   "debt_ratio": 0.7775
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1374.0,
-  "pbr": 9.29,
-  "roe": -1.1246,
-  "debt_ratio": 3.9185000000000003,
-  "op_margin": -11.3542
+  "market_cap_eok": 1564.0,
+  "pbr": 16.35,
+  "roe": -1.1506,
+  "debt_ratio": 6.2098,
+  "op_margin": -3.2381
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   9930.0
-  ],
   [
    "2025-11-21",
    9550.0
@@ -273,13 +269,17 @@
    7190.0
   ],
   [
-   "2026-11-23",
-   7630.0
+   "2026-11-27",
+   8250.0
+  ],
+  [
+   "2026-11-30",
+   8680.0
   ]
  ],
  "code": "464080",
  "name": "에스오에스랩",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 82.0,
+   "op_income": -2.0,
+   "net_income": 0.0,
+   "op_margin": -0.0215,
+   "roe": -0.0374,
+   "debt_ratio": 0.08839999999999999
+  },
+  {
    "period": "2026.06",
    "revenue": 111.0,
    "op_income": 5.0,
@@ -35,31 +44,18 @@
    "op_margin": -0.0556,
    "roe": 0.0398,
    "debt_ratio": 0.1223
-  },
-  {
-   "period": "2025.06",
-   "revenue": 113.0,
-   "op_income": -3.0,
-   "net_income": 22.0,
-   "op_margin": -0.0298,
-   "roe": 0.0704,
-   "debt_ratio": 0.1251
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 556.0,
-  "pbr": 0.59,
-  "roe": -0.0398,
-  "debt_ratio": 0.18989999999999999,
-  "op_margin": 0.0451
+  "market_cap_eok": 639.0,
+  "pbr": 0.68,
+  "roe": -0.0374,
+  "debt_ratio": 0.08839999999999999,
+  "op_margin": -0.0215
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   10356.0
-  ],
   [
    "2025-11-21",
    9656.0
@@ -273,13 +269,17 @@
    3895.0
   ],
   [
-   "2026-11-23",
-   3865.0
+   "2026-11-27",
+   4235.0
+  ],
+  [
+   "2026-11-30",
+   4440.0
   ]
  ],
  "code": "039980",
  "name": "폴라리스AI",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 143.0,
+   "op_income": -1.0,
+   "net_income": -3.0,
+   "op_margin": -0.0097,
+   "roe": -0.0458,
+   "debt_ratio": 1.2041
+  },
+  {
    "period": "2026.06",
    "revenue": 192.0,
    "op_income": -6.0,
@@ -35,31 +44,18 @@
    "op_margin": -0.1593,
    "roe": 0.0189,
    "debt_ratio": 1.2154
-  },
-  {
-   "period": "2025.06",
-   "revenue": 197.0,
-   "op_income": 4.0,
-   "net_income": 4.0,
-   "op_margin": 0.0183,
-   "roe": 0.016,
-   "debt_ratio": 1.263
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 206.0,
-  "pbr": 0.64,
-  "roe": -0.1002,
-  "debt_ratio": 1.3548,
-  "op_margin": -0.0313
+  "market_cap_eok": 208.0,
+  "pbr": 0.65,
+  "roe": -0.0458,
+  "debt_ratio": 1.2041,
+  "op_margin": -0.0097
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   5780.0
-  ],
   [
    "2025-11-21",
    5550.0
@@ -273,13 +269,17 @@
    2870.0
   ],
   [
-   "2026-11-23",
-   2800.0
+   "2026-11-27",
+   2780.0
+  ],
+  [
+   "2026-11-30",
+   2835.0
   ]
  ],
  "code": "303530",
  "name": "이노뎁",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

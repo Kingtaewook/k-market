@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 28.0,
+   "op_income": -6.0,
+   "net_income": -10.0,
+   "op_margin": -0.21719999999999998,
+   "roe": -0.1349,
+   "debt_ratio": 0.3081
+  },
+  {
    "period": "2026.06",
    "revenue": 27.0,
    "op_income": -7.0,
@@ -35,31 +44,18 @@
    "op_margin": -0.28190000000000004,
    "roe": 0.0011,
    "debt_ratio": 0.2896
-  },
-  {
-   "period": "2025.06",
-   "revenue": 29.0,
-   "op_income": -8.0,
-   "net_income": -9.0,
-   "op_margin": -0.2812,
-   "roe": 0.0092,
-   "debt_ratio": 0.2899
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 369.0,
-  "pbr": 2.25,
-  "roe": -0.0554,
-  "debt_ratio": 0.4263,
-  "op_margin": -0.2724
+  "market_cap_eok": 388.0,
+  "pbr": 2.53,
+  "roe": -0.1349,
+  "debt_ratio": 0.3081,
+  "op_margin": -0.21719999999999998
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   7340.0
-  ],
   [
    "2025-11-21",
    6920.0
@@ -273,13 +269,17 @@
    6870.0
   ],
   [
-   "2026-11-23",
-   6790.0
+   "2026-11-27",
+   7240.0
+  ],
+  [
+   "2026-11-30",
+   7120.0
   ]
  ],
  "code": "360350",
  "name": "코셈",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

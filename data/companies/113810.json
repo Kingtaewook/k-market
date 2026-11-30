@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 187.0,
+   "op_income": 5.0,
+   "net_income": 3.0,
+   "op_margin": 0.026600000000000002,
+   "roe": 0.105,
+   "debt_ratio": 1.0949
+  },
+  {
    "period": "2026.06",
    "revenue": 235.0,
    "op_income": 22.0,
@@ -35,32 +44,19 @@
    "op_margin": -0.018500000000000003,
    "roe": 0.1576,
    "debt_ratio": 1.4404
-  },
-  {
-   "period": "2025.06",
-   "revenue": 228.0,
-   "op_income": 8.0,
-   "net_income": 6.0,
-   "op_margin": 0.0339,
-   "roe": 0.138,
-   "debt_ratio": 1.5714
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 198.0,
-  "per": 7.4,
-  "pbr": 0.71,
-  "roe": 0.0874,
-  "debt_ratio": 1.2588,
-  "op_margin": 0.09449999999999999
+  "market_cap_eok": 206.0,
+  "per": 7.68,
+  "pbr": 0.74,
+  "roe": 0.105,
+  "debt_ratio": 1.0949,
+  "op_margin": 0.026600000000000002
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   4415.0
-  ],
   [
    "2025-11-21",
    4115.0
@@ -274,13 +270,17 @@
    3025.0
   ],
   [
-   "2026-11-23",
-   3035.0
+   "2026-11-27",
+   3040.0
+  ],
+  [
+   "2026-11-30",
+   3150.0
   ]
  ],
  "code": "113810",
  "name": "디젠스",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 377.0,
+   "op_income": -7.0,
+   "net_income": 6.0,
+   "op_margin": -0.0179,
+   "roe": -0.0066,
+   "debt_ratio": 0.4464
+  },
+  {
    "period": "2026.06",
    "revenue": 437.0,
    "op_income": -3.0,
@@ -35,31 +44,18 @@
    "op_margin": -0.009000000000000001,
    "roe": 0.005,
    "debt_ratio": 0.4119
-  },
-  {
-   "period": "2025.06",
-   "revenue": 330.0,
-   "op_income": -18.0,
-   "net_income": -22.0,
-   "op_margin": -0.056100000000000004,
-   "roe": -0.0536,
-   "debt_ratio": 0.3689
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 230.0,
-  "pbr": 0.33,
-  "roe": -0.012,
-  "debt_ratio": 0.4643,
-  "op_margin": -0.0072
+  "market_cap_eok": 265.0,
+  "pbr": 0.37,
+  "roe": -0.0066,
+  "debt_ratio": 0.4464,
+  "op_margin": -0.0179
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   5680.0
-  ],
   [
    "2025-11-21",
    5170.0
@@ -273,13 +269,17 @@
    2890.0
   ],
   [
-   "2026-11-23",
-   2650.0
+   "2026-11-27",
+   2835.0
+  ],
+  [
+   "2026-11-30",
+   3045.0
   ]
  ],
  "code": "039290",
  "name": "인포뱅크",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

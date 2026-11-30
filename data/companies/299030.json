@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 181.0,
+   "op_income": -62.0,
+   "net_income": -229.0,
+   "op_margin": -0.3404,
+   "roe": -0.298,
+   "debt_ratio": 3.5855
+  },
+  {
    "period": "2026.06",
    "revenue": 53.0,
    "op_income": -64.0,
@@ -35,32 +44,19 @@
    "op_margin": 0.0814,
    "roe": -0.1114,
    "debt_ratio": 1.5952000000000002
-  },
-  {
-   "period": "2025.06",
-   "revenue": 172.0,
-   "op_income": -31.0,
-   "net_income": -85.0,
-   "op_margin": -0.1771,
-   "roe": -0.2529,
-   "debt_ratio": 1.571
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 699.0,
+  "market_cap_eok": 859.0,
   "per": 31.55,
-  "pbr": 0.71,
-  "roe": 0.023799999999999998,
-  "debt_ratio": 2.4182,
-  "op_margin": -1.2035
+  "pbr": 1.14,
+  "roe": -0.298,
+  "debt_ratio": 3.5855,
+  "op_margin": -0.3404
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   32200.0
-  ],
   [
    "2025-11-21",
    31500.0
@@ -274,13 +270,17 @@
    8890.0
   ],
   [
-   "2026-11-23",
-   8740.0
+   "2026-11-27",
+   10280.0
+  ],
+  [
+   "2026-11-30",
+   10750.0
   ]
  ],
  "code": "299030",
  "name": "하나기술",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

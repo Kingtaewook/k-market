@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 9473.0,
+   "op_income": 260.0,
+   "net_income": -477.0,
+   "op_margin": 0.0274,
+   "roe": 0.0462,
+   "debt_ratio": 1.1598
+  },
+  {
    "period": "2026.06",
    "revenue": 10086.0,
    "op_income": 491.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.062400000000000004,
    "roe": 0.0736,
    "debt_ratio": 1.2778
-  },
-  {
-   "period": "2025.06",
-   "revenue": 9047.0,
-   "op_income": 503.0,
-   "net_income": 237.0,
-   "op_margin": 0.0556,
-   "roe": 0.053399999999999996,
-   "debt_ratio": 1.2770000000000001
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 3126.0,
-  "per": 5.29,
-  "pbr": 0.21,
-  "dividend_yield": 0.0294,
-  "roe": 0.0836,
-  "debt_ratio": 1.149,
-  "op_margin": 0.0487
+  "market_cap_eok": 3258.0,
+  "per": 5.51,
+  "pbr": 0.23,
+  "dividend_yield": 0.0288,
+  "roe": 0.0462,
+  "debt_ratio": 1.1598,
+  "op_margin": 0.0274
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   5770.0
-  ],
   [
    "2025-11-21",
    5680.0
@@ -275,13 +271,17 @@
    5880.0
   ],
   [
-   "2026-11-23",
-   5950.0
+   "2026-11-27",
+   6050.0
+  ],
+  [
+   "2026-11-30",
+   6200.0
   ]
  ],
  "code": "005720",
  "name": "넥센",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

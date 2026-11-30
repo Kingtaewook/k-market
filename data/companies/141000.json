@@ -1,12 +1,21 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 125.0,
+   "op_income": -3.0,
+   "net_income": -54.0,
+   "op_margin": -0.0277,
+   "roe": 0.028300000000000002,
+   "debt_ratio": 0.13720000000000002
+  },
+  {
    "period": "2026.06",
    "revenue": 257.0,
    "op_income": 35.0,
    "net_income": 49.0,
    "op_margin": 0.136,
-   "roe": 0.0572,
+   "roe": 0.0576,
    "debt_ratio": 0.1326
   },
   {
@@ -15,7 +24,7 @@
    "op_income": -20.0,
    "net_income": 12.0,
    "op_margin": -0.1268,
-   "roe": 0.0256,
+   "roe": 0.0262,
    "debt_ratio": 0.1466
   },
   {
@@ -24,7 +33,7 @@
    "op_income": 4.0,
    "net_income": 41.0,
    "op_margin": 0.033,
-   "roe": 0.06,
+   "roe": 0.060599999999999994,
    "debt_ratio": 0.1309
   },
   {
@@ -33,35 +42,22 @@
    "op_income": -25.0,
    "net_income": 1.0,
    "op_margin": -0.6493000000000001,
-   "roe": 0.0739,
+   "roe": 0.0737,
    "debt_ratio": 0.1316
-  },
-  {
-   "period": "2025.06",
-   "revenue": 225.0,
-   "op_income": 29.0,
-   "net_income": -10.0,
-   "op_margin": 0.129,
-   "roe": 0.08869999999999999,
-   "debt_ratio": 0.1303
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1180.0,
-  "per": 11.29,
-  "pbr": 0.53,
-  "dividend_yield": 0.0103,
-  "roe": 0.0572,
-  "debt_ratio": 0.1326,
-  "op_margin": 0.136
+  "market_cap_eok": 1467.0,
+  "per": 28.83,
+  "pbr": 0.67,
+  "dividend_yield": 0.0096,
+  "roe": 0.028300000000000002,
+  "debt_ratio": 0.13720000000000002,
+  "op_margin": -0.0277
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   7650.0
-  ],
   [
    "2025-11-21",
    7220.0
@@ -275,13 +271,17 @@
    10250.0
   ],
   [
-   "2026-11-23",
-   9740.0
+   "2026-11-27",
+   10420.0
+  ],
+  [
+   "2026-11-30",
+   12110.0
   ]
  ],
  "code": "141000",
  "name": "비아트론",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

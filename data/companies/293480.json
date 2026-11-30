@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 594.0,
+   "op_income": 64.0,
+   "net_income": 46.0,
+   "op_margin": 0.1075,
+   "roe": 0.0819,
+   "debt_ratio": 0.3771
+  },
+  {
    "period": "2026.06",
    "revenue": 609.0,
    "op_income": 73.0,
@@ -35,35 +44,22 @@
    "op_margin": 0.1307,
    "roe": 0.0433,
    "debt_ratio": 0.3233
-  },
-  {
-   "period": "2025.06",
-   "revenue": 579.0,
-   "op_income": 60.0,
-   "net_income": 55.0,
-   "op_margin": 0.10400000000000001,
-   "roe": 0.0676,
-   "debt_ratio": 0.2523
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1418.0,
-  "per": 5.39,
+  "market_cap_eok": 1454.0,
+  "per": 5.53,
   "pbr": 0.43,
-  "dividend_yield": 0.0326,
+  "dividend_yield": 0.0317,
   "target": 14000.0,
   "recomm": 4.0,
-  "roe": 0.054400000000000004,
-  "debt_ratio": 0.3465,
-  "op_margin": 0.11960000000000001
+  "roe": 0.0819,
+  "debt_ratio": 0.3771,
+  "op_margin": 0.1075
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   11600.0
-  ],
   [
    "2025-11-21",
    11380.0
@@ -277,13 +273,17 @@
    8210.0
   ],
   [
-   "2026-11-23",
-   7980.0
+   "2026-11-27",
+   8210.0
+  ],
+  [
+   "2026-11-30",
+   8180.0
   ]
  ],
  "code": "293480",
  "name": "하나제약",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

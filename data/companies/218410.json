@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 711.0,
+   "op_income": 217.0,
+   "net_income": 174.0,
+   "op_margin": 0.3049,
+   "roe": 0.1197,
+   "debt_ratio": 0.298
+  },
+  {
    "period": "2026.06",
    "revenue": 515.0,
    "op_income": 112.0,
@@ -35,37 +44,24 @@
    "op_margin": 0.1818,
    "roe": 0.05,
    "debt_ratio": 0.3482
-  },
-  {
-   "period": "2025.06",
-   "revenue": 446.0,
-   "op_income": 83.0,
-   "net_income": 84.0,
-   "op_margin": 0.1861,
-   "roe": 0.0378,
-   "debt_ratio": 0.3362
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 15335.0,
-  "per": 46.12,
-  "cns_per": 31.95,
+  "market_cap_eok": 19322.0,
+  "per": 45.64,
+  "cns_per": 40.25,
   "cns_eps": 1806.0,
-  "pbr": 4.09,
-  "dividend_yield": 0.0069,
+  "pbr": 4.99,
+  "dividend_yield": 0.006,
   "target": 93714.0,
   "recomm": 4.0,
-  "roe": 0.0967,
-  "debt_ratio": 0.33590000000000003,
-  "op_margin": 0.21719999999999998
+  "roe": 0.1197,
+  "debt_ratio": 0.298,
+  "op_margin": 0.3049
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   30400.0
-  ],
   [
    "2025-11-21",
    27300.0
@@ -279,13 +275,17 @@
    51600.0
   ],
   [
-   "2026-11-23",
-   57700.0
+   "2026-11-27",
+   66400.0
+  ],
+  [
+   "2026-11-30",
+   72700.0
   ]
  ],
  "code": "218410",
  "name": "RFHIC",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

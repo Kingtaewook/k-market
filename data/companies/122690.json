@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 7209.0,
+   "op_income": -58.0,
+   "net_income": -446.0,
+   "op_margin": -0.008,
+   "roe": -0.2107,
+   "debt_ratio": 4.5273
+  },
+  {
    "period": "2026.06",
    "revenue": 7461.0,
    "op_income": 230.0,
@@ -35,31 +44,18 @@
    "op_margin": 0.006,
    "roe": -0.022799999999999997,
    "debt_ratio": 3.3855
-  },
-  {
-   "period": "2025.06",
-   "revenue": 8101.0,
-   "op_income": 175.0,
-   "net_income": -225.0,
-   "op_margin": 0.0216,
-   "roe": -0.0808,
-   "debt_ratio": 3.4718
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 267.0,
-  "pbr": 0.17,
-  "roe": -0.0883,
-  "debt_ratio": 3.9438,
-  "op_margin": 0.0308
+  "market_cap_eok": 283.0,
+  "pbr": 0.21,
+  "roe": -0.2107,
+  "debt_ratio": 4.5273,
+  "op_margin": -0.008
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   2240.0
-  ],
   [
    "2025-11-21",
    1906.0
@@ -273,13 +269,17 @@
    1207.0
   ],
   [
-   "2026-11-23",
-   1155.0
+   "2026-11-27",
+   1196.0
+  ],
+  [
+   "2026-11-30",
+   1228.0
   ]
  ],
  "code": "122690",
  "name": "서진오토모티브",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

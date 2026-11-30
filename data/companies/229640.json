@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 3515.0,
+   "op_income": 222.0,
+   "net_income": 140.0,
+   "op_margin": 0.06309999999999999,
+   "roe": 0.2101,
+   "debt_ratio": 1.385
+  },
+  {
    "period": "2026.06",
    "revenue": 3503.0,
    "op_income": 253.0,
@@ -35,37 +44,24 @@
    "op_margin": 0.0634,
    "roe": 0.2285,
    "debt_ratio": 1.1505
-  },
-  {
-   "period": "2025.06",
-   "revenue": 2502.0,
-   "op_income": 236.0,
-   "net_income": 182.0,
-   "op_margin": 0.0943,
-   "roe": 0.22690000000000002,
-   "debt_ratio": 1.2119
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 10979.0,
-  "per": 23.46,
-  "cns_per": 20.53,
+  "market_cap_eok": 11791.0,
+  "per": 25.2,
+  "cns_per": 22.05,
   "cns_eps": 1746.0,
-  "pbr": 4.37,
-  "dividend_yield": 0.006999999999999999,
+  "pbr": 4.79,
+  "dividend_yield": 0.0070999999999999995,
   "target": 71333.0,
   "recomm": 4.0,
-  "roe": 0.2027,
-  "debt_ratio": 1.1482999999999999,
-  "op_margin": 0.0721
+  "roe": 0.2101,
+  "debt_ratio": 1.385,
+  "op_margin": 0.06309999999999999
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   37650.0
-  ],
   [
    "2025-11-21",
    34750.0
@@ -279,13 +275,17 @@
    36050.0
   ],
   [
-   "2026-11-23",
-   35850.0
+   "2026-11-27",
+   35200.0
+  ],
+  [
+   "2026-11-30",
+   38500.0
   ]
  ],
  "code": "229640",
  "name": "LS에코에너지",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

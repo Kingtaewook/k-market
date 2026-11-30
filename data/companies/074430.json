@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 74.0,
+   "op_income": 19.0,
+   "net_income": -3.0,
+   "op_margin": 0.2522,
+   "roe": 0.0264,
+   "debt_ratio": 0.5273
+  },
+  {
    "period": "2026.06",
    "revenue": 82.0,
    "op_income": 20.0,
@@ -35,32 +44,19 @@
    "op_margin": 0.2335,
    "roe": 0.0353,
    "debt_ratio": 0.4805
-  },
-  {
-   "period": "2025.06",
-   "revenue": 48.0,
-   "op_income": 2.0,
-   "net_income": 1.0,
-   "op_margin": 0.0453,
-   "roe": -0.017,
-   "debt_ratio": 0.5834
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 817.0,
-  "per": 25.39,
-  "pbr": 1.38,
-  "roe": 0.0558,
-  "debt_ratio": 0.5354,
-  "op_margin": 0.24050000000000002
+  "market_cap_eok": 812.0,
+  "per": 53.47,
+  "pbr": 1.36,
+  "roe": 0.0264,
+  "debt_ratio": 0.5273,
+  "op_margin": 0.2522
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   926.0
-  ],
   [
    "2025-11-21",
    907.0
@@ -274,13 +270,17 @@
    915.0
   ],
   [
-   "2026-11-23",
-   914.0
+   "2026-11-27",
+   912.0
+  ],
+  [
+   "2026-11-30",
+   909.0
   ]
  ],
  "code": "074430",
  "name": "아미노로직스",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

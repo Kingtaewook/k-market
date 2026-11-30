@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 82.0,
+   "op_income": -4.0,
+   "net_income": 6.0,
+   "op_margin": -0.0536,
+   "roe": 0.015,
+   "debt_ratio": 1.082
+  },
+  {
    "period": "2026.06",
    "revenue": 79.0,
    "op_income": -10.0,
@@ -35,32 +44,19 @@
    "op_margin": -0.0323,
    "roe": -0.4349,
    "debt_ratio": 1.5556
-  },
-  {
-   "period": "2025.06",
-   "revenue": 98.0,
-   "op_income": -10.0,
-   "net_income": -15.0,
-   "op_margin": -0.0987,
-   "roe": -0.4999,
-   "debt_ratio": 1.5592
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 806.0,
-  "per": 162.31,
-  "pbr": 2.89,
-  "roe": -0.0018,
-  "debt_ratio": 1.2281,
-  "op_margin": -0.1304
+  "market_cap_eok": 818.0,
+  "per": 164.87,
+  "pbr": 2.12,
+  "roe": 0.015,
+  "debt_ratio": 1.082,
+  "op_margin": -0.0536
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   3165.0
-  ],
   [
    "2025-11-21",
    3050.0
@@ -274,13 +270,17 @@
    6380.0
   ],
   [
-   "2026-11-23",
-   6330.0
+   "2026-11-27",
+   6260.0
+  ],
+  [
+   "2026-11-30",
+   6430.0
   ]
  ],
  "code": "001210",
  "name": "금호전기",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

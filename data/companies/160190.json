@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 169.0,
+   "op_income": -31.0,
+   "net_income": -34.0,
+   "op_margin": -0.1812,
+   "roe": -0.1017,
+   "debt_ratio": 0.4918
+  },
+  {
    "period": "2026.06",
    "revenue": 208.0,
    "op_income": -15.0,
@@ -35,31 +44,18 @@
    "op_margin": -0.1315,
    "roe": -0.11689999999999999,
    "debt_ratio": 0.8097
-  },
-  {
-   "period": "2025.06",
-   "revenue": 167.0,
-   "op_income": -14.0,
-   "net_income": -17.0,
-   "op_margin": -0.0833,
-   "roe": -0.084,
-   "debt_ratio": 0.7478
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 4547.0,
-  "pbr": 4.12,
-  "roe": -0.0851,
-  "debt_ratio": 0.5082,
-  "op_margin": -0.0704
+  "market_cap_eok": 6610.0,
+  "pbr": 6.22,
+  "roe": -0.1017,
+  "debt_ratio": 0.4918,
+  "op_margin": -0.1812
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   48500.0
-  ],
   [
    "2025-11-21",
    45700.0
@@ -273,13 +269,17 @@
    13780.0
   ],
   [
-   "2026-11-23",
-   14720.0
+   "2026-11-27",
+   19260.0
+  ],
+  [
+   "2026-11-30",
+   21400.0
   ]
  ],
  "code": "160190",
  "name": "하이젠알앤엠",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

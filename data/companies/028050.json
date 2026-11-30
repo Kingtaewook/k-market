@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-20",
-   25700.0
-  ],
-  [
    "2025-11-21",
    25250.0
   ],
@@ -999,17 +995,21 @@
   [
    "2026-11-27",
    58600.0
+  ],
+  [
+   "2026-11-30",
+   61400.0
   ]
  ],
  "price": {
-  "close": 58600.0,
-  "r1m": -0.0757097791798107,
-  "r3m": 0.2020512820512821,
-  "pos52": 0.7518557794273595,
+  "close": 61400.0,
+  "r1m": 0.013201320132013139,
+  "r3m": 0.30360934182590227,
+  "pos52": 0.8112407211028632,
   "hi52": 70300.0,
   "lo52": 23150.0,
-  "vol20": 2518942.4,
-  "last_date": "2026-11-27"
+  "vol20": 2495849.85,
+  "last_date": "2026-11-30"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 114856.0,
-  "per": 15.54,
-  "pbr": 2.26,
-  "dividend_yield": 0.0139,
+  "market_cap_eok": 120344.0,
+  "per": 16.28,
+  "pbr": 2.37,
+  "dividend_yield": 0.013500000000000002,
   "roe": 0.1536,
   "debt_ratio": 1.2987,
   "op_margin": 0.172,
-  "cns_per": 13.17,
+  "cns_per": 13.8,
   "cns_eps": 4449.0,
   "target": 82455.0,
   "recomm": 4.0
@@ -1075,34 +1075,56 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-11-30",
+   "time": null,
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "source": "DART 공시",
+   "summary": "삼성E&A",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800849",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-11-30",
+   "time": null,
+   "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
+   "source": "DART 공시",
+   "summary": "삼성E&A",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000355",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "16:24",
+   "title": "삼성이앤에이(주) (정정)단일판매ㆍ공급계약체결",
+   "source": "거래소 공시",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%9D%B4%EC%95%A4%EC%97%90%EC%9D%B4%28%EC%A3%BC%29%20%28%EC%A0%95%EC%A0%95%29%EB%8B%A8%EC%9D%BC%ED%8C%90%EB%A7%A4%E3%86%8D%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD%EC%B2%B4%EA%B2%B0",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-11-28",
+   "time": "09:00",
+   "title": "널뛰기 증시에도 달렸다…현대오토에버 29%·키움증권 24%↑[김근희의 증시랩업]",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%84%90%EB%9B%B0%EA%B8%B0%20%EC%A6%9D%EC%8B%9C%EC%97%90%EB%8F%84%20%EB%8B%AC%EB%A0%B8%EB%8B%A4%E2%80%A6%ED%98%84%EB%8C%80%EC%98%A4%ED%86%A0%EC%97%90%EB%B2%84%2029%25%C2%B7%ED%82%A4%EC%9B%80%EC%A6%9D%EA%B6%8C%2024%25%E2%86%91%5B%EA%B9%80%EA%B7%BC%ED%9D%AC%EC%9D%98%20%EC%A6%9D%EC%8B%9C%EB%9E%A9%EC%97%85%5D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-11-27",
    "time": null,
    "title": "기타경영사항(자율공시)",
    "source": "DART 공시",
    "summary": "삼성E&A",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127800798",
-   "impact": "중립",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-11-27",
-   "time": null,
-   "title": "특수관계인과의보험거래",
-   "source": "DART 공시",
-   "summary": "삼성E&A",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001579",
-   "impact": "중립",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-11-27",
-   "time": null,
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "source": "DART 공시",
-   "summary": "황진호",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000848",
    "impact": "중립",
    "auto": true,
    "kind": "공시"
@@ -1117,35 +1139,31 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-27",
-   "time": "17:56",
-   "title": "'주주환원 발표=상승'…수급 공백이 만든 공식",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%27%EC%A3%BC%EC%A3%BC%ED%99%98%EC%9B%90%20%EB%B0%9C%ED%91%9C%3D%EC%83%81%EC%8A%B9%27%E2%80%A6%EC%88%98%EA%B8%89%20%EA%B3%B5%EB%B0%B1%EC%9D%B4%20%EB%A7%8C%EB%93%A0%20%EA%B3%B5%EC%8B%9D",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-27",
-   "time": "16:24",
-   "title": "삼성이앤에이(주) 기타 경영사항(자율공시)",
-   "source": "거래소 공시",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%9D%B4%EC%95%A4%EC%97%90%EC%9D%B4%28%EC%A3%BC%29%20%EA%B8%B0%ED%83%80%20%EA%B2%BD%EC%98%81%EC%82%AC%ED%95%AD%28%EC%9E%90%EC%9C%A8%EA%B3%B5%EC%8B%9C%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "028050",
  "name": "삼성E&A",
  "market": "KOSPI",
- "as_of": "2026-11-27",
+ "as_of": "2026-11-30",
  "disclosures": [
+  {
+   "date": "2026-11-30",
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800849",
+   "impact": "긍정"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800722",
+   "impact": "긍정"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000355",
+   "impact": "중립"
+  },
   {
    "date": "2026-11-27",
    "title": "기타경영사항(자율공시)",
@@ -1163,35 +1181,9 @@
    "title": "특수관계인과의보험거래",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001568",
    "impact": "중립"
-  },
-  {
-   "date": "2026-11-27",
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000848",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-11-26",
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000180",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-11-25",
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000725",
-   "impact": "중립"
   }
  ],
  "flows": [
-  [
-   "2026-11-02",
-   33429.0,
-   -34251.0,
-   -241406.0,
-   63400.0,
-   0.41869999999999996
-  ],
   [
    "2026-11-03",
    -142520.0,
@@ -1343,6 +1335,14 @@
    -111427.0,
    58600.0,
    0.40240000000000004
+  ],
+  [
+   "2026-11-30",
+   115458.0,
+   -249954.0,
+   -115552.0,
+   61400.0,
+   0.40299999999999997
   ]
  ],
  "tracked": true

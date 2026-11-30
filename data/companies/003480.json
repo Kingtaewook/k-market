@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 1806.0,
+   "op_income": 95.0,
+   "net_income": 30.0,
+   "op_margin": 0.0528,
+   "roe": 0.1427,
+   "debt_ratio": 2.2942
+  },
+  {
    "period": "2026.06",
    "revenue": 2057.0,
    "op_income": 31.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.0647,
    "roe": 0.1726,
    "debt_ratio": 2.6927999999999996
-  },
-  {
-   "period": "2025.06",
-   "revenue": 2012.0,
-   "op_income": 8.0,
-   "net_income": -7.0,
-   "op_margin": 0.0040999999999999995,
-   "roe": 0.1668,
-   "debt_ratio": 2.8176
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1259.0,
-  "per": 1.88,
-  "pbr": 0.23,
-  "dividend_yield": 0.0281,
-  "roe": 0.15109999999999998,
-  "debt_ratio": 2.3219,
-  "op_margin": 0.015
+  "market_cap_eok": 1342.0,
+  "per": 2.1,
+  "pbr": 0.25,
+  "dividend_yield": 0.026699999999999998,
+  "roe": 0.1427,
+  "debt_ratio": 2.2942,
+  "op_margin": 0.0528
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   4780.0
-  ],
   [
    "2025-11-21",
    4520.0
@@ -275,13 +271,17 @@
    4350.0
   ],
   [
-   "2026-11-23",
-   4265.0
+   "2026-11-27",
+   4485.0
+  ],
+  [
+   "2026-11-30",
+   4545.0
   ]
  ],
  "code": "003480",
  "name": "한진중공업홀딩스",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

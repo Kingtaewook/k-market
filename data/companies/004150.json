@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 6330.0,
+   "op_income": 196.0,
+   "net_income": 58.0,
+   "op_margin": 0.030899999999999997,
+   "roe": 0.0688,
+   "debt_ratio": 0.8275
+  },
+  {
    "period": "2026.06",
    "revenue": 4167.0,
    "op_income": 199.0,
@@ -35,35 +44,22 @@
    "op_margin": 0.0265,
    "roe": 0.0128,
    "debt_ratio": 0.3638
-  },
-  {
-   "period": "2025.06",
-   "revenue": 2786.0,
-   "op_income": 74.0,
-   "net_income": 166.0,
-   "op_margin": 0.026600000000000002,
-   "roe": 0.0086,
-   "debt_ratio": 0.3599
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1192.0,
-  "per": 2.72,
-  "pbr": 0.2,
-  "dividend_yield": 0.044800000000000006,
-  "target": 5500.0,
+  "market_cap_eok": 1268.0,
+  "per": 3.17,
+  "pbr": 0.21,
+  "dividend_yield": 0.0434,
+  "target": 5050.0,
   "recomm": 4.0,
-  "roe": 0.07400000000000001,
-  "debt_ratio": 0.8192,
-  "op_margin": 0.047599999999999996
+  "roe": 0.0688,
+  "debt_ratio": 0.8275,
+  "op_margin": 0.030899999999999997
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   3260.0
-  ],
   [
    "2025-11-21",
    3080.0
@@ -277,13 +273,17 @@
    2895.0
   ],
   [
-   "2026-11-23",
-   2905.0
+   "2026-11-27",
+   2985.0
+  ],
+  [
+   "2026-11-30",
+   3090.0
   ]
  ],
  "code": "004150",
  "name": "한솔홀딩스",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 681.0,
+   "op_income": 28.0,
+   "net_income": -70.0,
+   "op_margin": 0.0415,
+   "roe": 0.1219,
+   "debt_ratio": 0.1512
+  },
+  {
    "period": "2026.06",
    "revenue": 772.0,
    "op_income": 133.0,
@@ -35,33 +44,22 @@
    "op_margin": 0.16820000000000002,
    "roe": 0.1027,
    "debt_ratio": 0.1518
-  },
-  {
-   "period": "2025.06",
-   "revenue": 704.0,
-   "op_income": 108.0,
-   "net_income": 12.0,
-   "op_margin": 0.15289999999999998,
-   "roe": 0.0837,
-   "debt_ratio": 0.1572
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 2495.0,
-  "per": 6.69,
-  "pbr": 0.5,
-  "dividend_yield": 0.038900000000000004,
-  "roe": 0.1672,
-  "debt_ratio": 0.1481,
-  "op_margin": 0.1722
+  "market_cap_eok": 2668.0,
+  "per": 4.85,
+  "pbr": 0.54,
+  "dividend_yield": 0.0365,
+  "roe": 0.1219,
+  "debt_ratio": 0.1512,
+  "op_margin": 0.0415,
+  "target": 27000.0,
+  "recomm": 4.0
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   19700.0
-  ],
   [
    "2025-11-21",
    19440.0
@@ -275,13 +273,17 @@
    16230.0
   ],
   [
-   "2026-11-23",
-   15680.0
+   "2026-11-27",
+   16660.0
+  ],
+  [
+   "2026-11-30",
+   16770.0
   ]
  ],
  "code": "033270",
  "name": "유나이티드제약",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

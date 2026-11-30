@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 26.0,
+   "op_income": -17.0,
+   "net_income": -23.0,
+   "op_margin": -0.6758,
+   "roe": -0.8028,
+   "debt_ratio": 3.457
+  },
+  {
    "period": "2026.06",
    "revenue": 15.0,
    "op_income": -30.0,
@@ -35,31 +44,18 @@
    "op_margin": -0.84,
    "roe": -0.2999,
    "debt_ratio": 1.1842
-  },
-  {
-   "period": "2025.06",
-   "revenue": 42.0,
-   "op_income": 3.0,
-   "net_income": 1.0,
-   "op_margin": 0.0721,
-   "roe": -0.3995,
-   "debt_ratio": 0.9364
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 816.0,
-  "pbr": 7.7,
-  "roe": -0.8805,
-  "debt_ratio": 2.5361000000000002,
-  "op_margin": -2.0331
+  "market_cap_eok": 925.0,
+  "pbr": 11.05,
+  "roe": -0.8028,
+  "debt_ratio": 3.457,
+  "op_margin": -0.6758
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   4000.0
-  ],
   [
    "2025-11-21",
    3785.0
@@ -273,13 +269,17 @@
    2520.0
   ],
   [
-   "2026-11-23",
-   2650.0
+   "2026-11-27",
+   2780.0
+  ],
+  [
+   "2026-11-30",
+   3005.0
   ]
  ],
  "code": "418420",
  "name": "라온텍",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

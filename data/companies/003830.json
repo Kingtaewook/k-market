@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 283.0,
+   "op_income": -35.0,
+   "net_income": -23.0,
+   "op_margin": -0.12269999999999999,
+   "roe": 0.015,
+   "debt_ratio": 0.2064
+  },
+  {
    "period": "2026.06",
    "revenue": 277.0,
    "op_income": -11.0,
@@ -35,33 +44,20 @@
    "op_margin": -0.0821,
    "roe": 0.0109,
    "debt_ratio": 0.1736
-  },
-  {
-   "period": "2025.06",
-   "revenue": 271.0,
-   "op_income": -6.0,
-   "net_income": -7.0,
-   "op_margin": -0.023399999999999997,
-   "roe": -0.0008,
-   "debt_ratio": 0.1887
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1364.0,
-  "per": 12.91,
-  "pbr": 0.15,
-  "dividend_yield": 0.0073,
-  "roe": 0.0219,
-  "debt_ratio": 0.1775,
-  "op_margin": -0.041299999999999996
+  "market_cap_eok": 1417.0,
+  "per": 13.42,
+  "pbr": 0.16,
+  "dividend_yield": 0.0072,
+  "roe": 0.015,
+  "debt_ratio": 0.2064,
+  "op_margin": -0.12269999999999999
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   117100.0
-  ],
   [
    "2025-11-21",
    117300.0
@@ -275,13 +271,17 @@
    104300.0
   ],
   [
-   "2026-11-23",
-   102700.0
+   "2026-11-27",
+   104300.0
+  ],
+  [
+   "2026-11-30",
+   106700.0
   ]
  ],
  "code": "003830",
  "name": "대한화섬",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

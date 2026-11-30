@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 183.0,
+   "op_income": 23.0,
+   "net_income": 20.0,
+   "op_margin": 0.12279999999999999,
+   "roe": 0.019,
+   "debt_ratio": 0.2316
+  },
+  {
    "period": "2026.06",
    "revenue": 176.0,
    "op_income": 27.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.1201,
    "roe": 0.034300000000000004,
    "debt_ratio": 0.1729
-  },
-  {
-   "period": "2025.06",
-   "revenue": 149.0,
-   "op_income": 22.0,
-   "net_income": 20.0,
-   "op_margin": 0.15,
-   "roe": 0.0453,
-   "debt_ratio": 0.1421
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 309.0,
-  "per": 20.78,
+  "market_cap_eok": 322.0,
+  "per": 20.93,
   "pbr": 0.39,
-  "dividend_yield": 0.0642,
-  "roe": 0.018799999999999997,
-  "debt_ratio": 0.2548,
-  "op_margin": 0.1512
+  "dividend_yield": 0.0637,
+  "roe": 0.019,
+  "debt_ratio": 0.2316,
+  "op_margin": 0.12279999999999999
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   4405.0
-  ],
   [
    "2025-11-21",
    4365.0
@@ -275,13 +271,17 @@
    2865.0
   ],
   [
-   "2026-11-23",
-   2805.0
+   "2026-11-27",
+   2905.0
+  ],
+  [
+   "2026-11-30",
+   2930.0
   ]
  ],
  "code": "014570",
  "name": "고려제약",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

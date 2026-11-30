@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 101.0,
+   "op_income": -16.0,
+   "net_income": -2.0,
+   "op_margin": -0.1562,
+   "roe": -0.231,
+   "debt_ratio": 0.6375
+  },
+  {
    "period": "2026.06",
    "revenue": 121.0,
    "op_income": -23.0,
@@ -35,31 +44,18 @@
    "op_margin": -0.21789999999999998,
    "roe": -0.1834,
    "debt_ratio": 0.5748
-  },
-  {
-   "period": "2025.06",
-   "revenue": 107.0,
-   "op_income": -17.0,
-   "net_income": -45.0,
-   "op_margin": -0.1543,
-   "roe": -0.1275,
-   "debt_ratio": 0.7184
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 290.0,
-  "pbr": 0.37,
-  "roe": -0.31129999999999997,
-  "debt_ratio": 0.7544,
-  "op_margin": -0.1931
+  "market_cap_eok": 307.0,
+  "pbr": 0.41,
+  "roe": -0.231,
+  "debt_ratio": 0.6375,
+  "op_margin": -0.1562
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   1399.0
-  ],
   [
    "2025-11-21",
    1264.0
@@ -273,13 +269,17 @@
    1121.0
   ],
   [
-   "2026-11-23",
-   1057.0
+   "2026-11-27",
+   1102.0
+  ],
+  [
+   "2026-11-30",
+   1117.0
   ]
  ],
  "code": "106240",
  "name": "파인테크닉스",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

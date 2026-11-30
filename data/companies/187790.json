@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 165.0,
+   "op_income": -49.0,
+   "net_income": -89.0,
+   "op_margin": -0.2998,
+   "roe": -0.3139,
+   "debt_ratio": 2.0343999999999998
+  },
+  {
    "period": "2026.06",
    "revenue": 260.0,
    "op_income": 6.0,
@@ -35,32 +44,19 @@
    "op_margin": 0.16010000000000002,
    "roe": 0.6688,
    "debt_ratio": 1.1222
-  },
-  {
-   "period": "2025.06",
-   "revenue": 158.0,
-   "op_income": 0.0,
-   "net_income": 12.0,
-   "op_margin": 0.0009,
-   "roe": 0.7452,
-   "debt_ratio": 1.479
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 464.0,
+  "market_cap_eok": 500.0,
   "per": 29.51,
-  "pbr": 1.12,
-  "roe": 0.039,
-  "debt_ratio": 1.6641,
-  "op_margin": 0.0225
+  "pbr": 1.44,
+  "roe": -0.3139,
+  "debt_ratio": 2.0343999999999998,
+  "op_margin": -0.2998
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   2970.0
-  ],
   [
    "2025-11-21",
    2645.0
@@ -274,13 +270,17 @@
    1369.0
   ],
   [
-   "2026-11-23",
-   1505.0
+   "2026-11-27",
+   1592.0
+  ],
+  [
+   "2026-11-30",
+   1620.0
   ]
  ],
  "code": "187790",
  "name": "나노",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

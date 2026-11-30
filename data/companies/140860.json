@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 620.0,
+   "op_income": 121.0,
+   "net_income": 41.0,
+   "op_margin": 0.1946,
+   "roe": 0.0633,
+   "debt_ratio": 0.40149999999999997
+  },
+  {
    "period": "2026.06",
    "revenue": 530.0,
    "op_income": 42.0,
@@ -35,37 +44,24 @@
    "op_margin": 0.1893,
    "roe": 0.2559,
    "debt_ratio": 0.4803
-  },
-  {
-   "period": "2025.06",
-   "revenue": 523.0,
-   "op_income": 120.0,
-   "net_income": 40.0,
-   "op_margin": 0.2288,
-   "roe": 0.2506,
-   "debt_ratio": 0.46159999999999995
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 12534.0,
-  "per": 54.0,
-  "cns_per": 32.1,
-  "cns_eps": 5576.0,
-  "pbr": 3.66,
-  "dividend_yield": 0.0028000000000000004,
+  "market_cap_eok": 14705.0,
+  "per": 83.33,
+  "cns_per": 39.19,
+  "cns_eps": 5359.0,
+  "pbr": 4.31,
+  "dividend_yield": 0.0025,
   "target": 324286.0,
   "recomm": 4.0,
-  "roe": 0.08470000000000001,
-  "debt_ratio": 0.3926,
-  "op_margin": 0.0795
+  "roe": 0.0633,
+  "debt_ratio": 0.40149999999999997,
+  "op_margin": 0.1946
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   252000.0
-  ],
   [
    "2025-11-21",
    246500.0
@@ -279,13 +275,17 @@
    177000.0
   ],
   [
-   "2026-11-23",
-   179000.0
+   "2026-11-27",
+   199200.0
+  ],
+  [
+   "2026-11-30",
+   210000.0
   ]
  ],
  "code": "140860",
  "name": "파크시스템스",
  "market": "KOSDAQ GLOBAL",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

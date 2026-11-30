@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 6132.0,
+   "op_income": 339.0,
+   "net_income": -125.0,
+   "op_margin": 0.0553,
+   "roe": 0.183,
+   "debt_ratio": 1.9897
+  },
+  {
    "period": "2026.06",
    "revenue": 6928.0,
    "op_income": 845.0,
@@ -35,35 +44,22 @@
    "op_margin": 0.085,
    "roe": 0.26039999999999996,
    "debt_ratio": 1.5668
-  },
-  {
-   "period": "2025.06",
-   "revenue": 6375.0,
-   "op_income": 555.0,
-   "net_income": 525.0,
-   "op_margin": 0.087,
-   "roe": 0.1997,
-   "debt_ratio": 1.5638999999999998
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 21926.0,
-  "per": 8.94,
-  "pbr": 1.99,
-  "dividend_yield": 0.2339,
-  "target": 95000.0,
+  "market_cap_eok": 23867.0,
+  "per": 12.1,
+  "pbr": 2.34,
+  "dividend_yield": 0.2386,
+  "target": 102500.0,
   "recomm": 4.0,
-  "roe": 0.3243,
-  "debt_ratio": 1.9118000000000002,
-  "op_margin": 0.1219
+  "roe": 0.183,
+  "debt_ratio": 1.9897,
+  "op_margin": 0.0553
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   81800.0
-  ],
   [
    "2025-11-21",
    79100.0
@@ -277,13 +273,17 @@
    61500.0
   ],
   [
-   "2026-11-23",
-   59900.0
+   "2026-11-27",
+   62800.0
+  ],
+  [
+   "2026-11-30",
+   65200.0
   ]
  ],
  "code": "017800",
  "name": "현대엘리베이터",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 762.0,
+   "op_income": -28.0,
+   "net_income": -244.0,
+   "op_margin": -0.0363,
+   "roe": 0.0636,
+   "debt_ratio": 1.0641
+  },
+  {
    "period": "2026.06",
    "revenue": 972.0,
    "op_income": 71.0,
@@ -35,35 +44,24 @@
    "op_margin": 0.030699999999999998,
    "roe": -0.013999999999999999,
    "debt_ratio": 0.9593
-  },
-  {
-   "period": "2025.06",
-   "revenue": 747.0,
-   "op_income": 18.0,
-   "net_income": -41.0,
-   "op_margin": 0.0236,
-   "roe": -0.07440000000000001,
-   "debt_ratio": 0.8878
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 4370.0,
-  "per": 9.96,
-  "pbr": 1.45,
-  "dividend_yield": 0.0049,
-  "target": 110000.0,
+  "market_cap_eok": 6281.0,
+  "per": 38.9,
+  "pbr": 2.3,
+  "dividend_yield": 0.0036,
+  "target": 99600.0,
   "recomm": 4.0,
-  "roe": 0.16579999999999998,
-  "debt_ratio": 0.8963,
-  "op_margin": 0.07339999999999999
+  "roe": 0.0636,
+  "debt_ratio": 1.0641,
+  "op_margin": -0.0363,
+  "cns_per": 23.59,
+  "cns_eps": 2480.0
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   40450.0
-  ],
   [
    "2025-11-21",
    40600.0
@@ -277,13 +275,17 @@
    40600.0
   ],
   [
-   "2026-11-23",
-   40700.0
+   "2026-11-27",
+   55800.0
+  ],
+  [
+   "2026-11-30",
+   58500.0
   ]
  ],
  "code": "189300",
  "name": "인텔리안테크",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

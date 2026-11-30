@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 195.0,
+   "op_income": 3.0,
+   "net_income": -9.0,
+   "op_margin": 0.0134,
+   "roe": -0.0022,
+   "debt_ratio": 0.345
+  },
+  {
    "period": "2026.06",
    "revenue": 256.0,
    "op_income": 8.0,
@@ -35,32 +44,19 @@
    "op_margin": -0.045,
    "roe": 0.0335,
    "debt_ratio": 0.3882
-  },
-  {
-   "period": "2025.06",
-   "revenue": 218.0,
-   "op_income": 4.0,
-   "net_income": 1.0,
-   "op_margin": 0.0181,
-   "roe": 0.0484,
-   "debt_ratio": 0.3552
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 528.0,
+  "market_cap_eok": 579.0,
   "per": 2535.0,
-  "pbr": 0.54,
-  "roe": 0.0002,
-  "debt_ratio": 0.35509999999999997,
-  "op_margin": 0.0297
+  "pbr": 0.6,
+  "roe": -0.0022,
+  "debt_ratio": 0.345,
+  "op_margin": 0.0134
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   8170.0
-  ],
   [
    "2025-11-21",
    7620.0
@@ -274,13 +270,17 @@
    5200.0
   ],
   [
-   "2026-11-23",
-   5070.0
+   "2026-11-27",
+   5380.0
+  ],
+  [
+   "2026-11-30",
+   5560.0
   ]
  ],
  "code": "039610",
  "name": "화성밸브",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

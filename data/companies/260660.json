@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 531.0,
+   "op_income": -8.0,
+   "net_income": -11.0,
+   "op_margin": -0.0151,
+   "roe": -0.0446,
+   "debt_ratio": 1.3163999999999998
+  },
+  {
    "period": "2026.06",
    "revenue": 469.0,
    "op_income": -46.0,
@@ -35,32 +44,19 @@
    "op_margin": 0.0001,
    "roe": -0.0169,
    "debt_ratio": 1.1974
-  },
-  {
-   "period": "2025.06",
-   "revenue": 503.0,
-   "op_income": 17.0,
-   "net_income": 5.0,
-   "op_margin": 0.0331,
-   "roe": 0.0032,
-   "debt_ratio": 1.1859
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 261.0,
-  "pbr": 0.34,
-  "dividend_yield": 0.0441,
-  "roe": -0.036699999999999997,
-  "debt_ratio": 1.2496,
-  "op_margin": -0.0975
+  "market_cap_eok": 280.0,
+  "pbr": 0.37,
+  "dividend_yield": 0.0416,
+  "roe": -0.0446,
+  "debt_ratio": 1.3163999999999998,
+  "op_margin": -0.0151
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   3885.0
-  ],
   [
    "2025-11-21",
    3690.0
@@ -274,13 +270,17 @@
    1835.0
   ],
   [
-   "2026-11-23",
-   1701.0
+   "2026-11-27",
+   1806.0
+  ],
+  [
+   "2026-11-30",
+   1825.0
   ]
  ],
  "code": "260660",
  "name": "알리코제약",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 4337.0,
+   "op_income": 121.0,
+   "net_income": 149.0,
+   "op_margin": 0.0279,
+   "roe": 0.0799,
+   "debt_ratio": 1.3880000000000001
+  },
+  {
    "period": "2026.06",
    "revenue": 4890.0,
    "op_income": 252.0,
@@ -20,50 +29,37 @@
   },
   {
    "period": "2025.12",
-   "revenue": 4071.0,
-   "op_income": 100.0,
+   "revenue": 4981.0,
+   "op_income": 88.0,
    "net_income": 100.0,
-   "op_margin": 0.0246,
+   "op_margin": 0.0177,
    "roe": 0.0037,
    "debt_ratio": 1.5302
   },
   {
    "period": "2025.09",
-   "revenue": 3769.0,
-   "op_income": -64.0,
+   "revenue": 3517.0,
+   "op_income": -45.0,
    "net_income": -79.0,
-   "op_margin": -0.0171,
+   "op_margin": -0.0129,
    "roe": -0.031400000000000004,
    "debt_ratio": 1.4450999999999998
-  },
-  {
-   "period": "2025.06",
-   "revenue": 3007.0,
-   "op_income": 88.0,
-   "net_income": 63.0,
-   "op_margin": 0.0291,
-   "roe": -0.0231,
-   "debt_ratio": 1.4881
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 2415.0,
-  "per": 10.41,
-  "pbr": 0.55,
+  "market_cap_eok": 2663.0,
+  "per": 7.73,
+  "pbr": 0.61,
   "dividend_yield": 0.012199999999999999,
   "target": 29500.0,
   "recomm": 4.0,
-  "roe": 0.0565,
-  "debt_ratio": 1.5208000000000002,
-  "op_margin": 0.0516
+  "roe": 0.0799,
+  "debt_ratio": 1.3880000000000001,
+  "op_margin": 0.0279
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   8790.0
-  ],
   [
    "2025-11-21",
    7860.0
@@ -277,13 +273,17 @@
    9690.0
   ],
   [
-   "2026-11-23",
-   9830.0
+   "2026-11-27",
+   9910.0
+  ],
+  [
+   "2026-11-30",
+   10840.0
   ]
  ],
  "code": "033160",
  "name": "엠케이전자",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

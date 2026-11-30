@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 1.0,
+   "op_income": -29.0,
+   "net_income": -36.0,
+   "op_margin": -31.8623,
+   "roe": -0.5371,
+   "debt_ratio": 1.2695
+  },
+  {
    "period": "2026.06",
    "revenue": 1.0,
    "op_income": -27.0,
@@ -35,31 +44,18 @@
    "op_margin": -81.0451,
    "roe": -0.5844,
    "debt_ratio": 0.982
-  },
-  {
-   "period": "2025.06",
-   "revenue": 1.0,
-   "op_income": -19.0,
-   "net_income": -18.0,
-   "op_margin": -13.563699999999999,
-   "roe": -0.4939,
-   "debt_ratio": 0.07
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 334.0,
-  "pbr": 2.3,
-  "roe": -0.4257,
-  "debt_ratio": 1.3833000000000002,
-  "op_margin": -46.42
+  "market_cap_eok": 422.0,
+  "pbr": 3.01,
+  "roe": -0.5371,
+  "debt_ratio": 1.2695,
+  "op_margin": -31.8623
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   12170.0
-  ],
   [
    "2025-11-21",
    11570.0
@@ -273,13 +269,17 @@
    2765.0
   ],
   [
-   "2026-11-23",
-   2560.0
+   "2026-11-27",
+   3050.0
+  ],
+  [
+   "2026-11-30",
+   3235.0
   ]
  ],
  "code": "382150",
  "name": "온코크로스",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

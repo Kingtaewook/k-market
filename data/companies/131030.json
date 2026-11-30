@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 236.0,
+   "op_income": 12.0,
+   "net_income": 10.0,
+   "op_margin": 0.0525,
+   "roe": 0.0699,
+   "debt_ratio": 0.1002
+  },
+  {
    "period": "2026.06",
    "revenue": 246.0,
    "op_income": 23.0,
@@ -35,32 +44,19 @@
    "op_margin": 0.1338,
    "roe": 0.0771,
    "debt_ratio": 0.16699999999999998
-  },
-  {
-   "period": "2025.06",
-   "revenue": 218.0,
-   "op_income": 31.0,
-   "net_income": 29.0,
-   "op_margin": 0.1411,
-   "roe": 0.0667,
-   "debt_ratio": 0.1664
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 912.0,
-  "per": 6.44,
-  "pbr": 0.5,
-  "roe": 0.084,
-  "debt_ratio": 0.0981,
-  "op_margin": 0.0942
+  "market_cap_eok": 1022.0,
+  "per": 8.75,
+  "pbr": 0.56,
+  "roe": 0.0699,
+  "debt_ratio": 0.1002,
+  "op_margin": 0.0525
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   6820.0
-  ],
   [
    "2025-11-21",
    6750.0
@@ -274,13 +270,17 @@
    5340.0
   ],
   [
-   "2026-11-23",
-   5170.0
+   "2026-11-27",
+   5710.0
+  ],
+  [
+   "2026-11-30",
+   5790.0
   ]
  ],
  "code": "131030",
  "name": "옵투스제약",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

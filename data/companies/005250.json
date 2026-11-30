@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 7023.0,
+   "op_income": 600.0,
+   "net_income": 1876.0,
+   "op_margin": 0.08539999999999999,
+   "roe": -0.0481,
+   "debt_ratio": 1.249
+  },
+  {
    "period": "2026.06",
    "revenue": 5963.0,
    "op_income": 66.0,
@@ -35,32 +44,19 @@
    "op_margin": 0.0353,
    "roe": 0.1338,
    "debt_ratio": 1.2722
-  },
-  {
-   "period": "2025.06",
-   "revenue": 6006.0,
-   "op_income": 217.0,
-   "net_income": 629.0,
-   "op_margin": 0.0361,
-   "roe": 0.1234,
-   "debt_ratio": 1.2277
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 4162.0,
-  "pbr": 0.46,
-  "dividend_yield": 0.0339,
-  "roe": -0.1311,
-  "debt_ratio": 1.3977000000000002,
-  "op_margin": 0.0111
+  "market_cap_eok": 4407.0,
+  "pbr": 0.45,
+  "dividend_yield": 0.0327,
+  "roe": -0.0481,
+  "debt_ratio": 1.249,
+  "op_margin": 0.08539999999999999
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   16780.0
-  ],
   [
    "2025-11-21",
    15850.0
@@ -274,13 +270,17 @@
    9260.0
   ],
   [
-   "2026-11-23",
-   8850.0
+   "2026-11-27",
+   9140.0
+  ],
+  [
+   "2026-11-30",
+   9370.0
   ]
  ],
  "code": "005250",
  "name": "녹십자홀딩스",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

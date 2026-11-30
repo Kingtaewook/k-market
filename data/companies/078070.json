@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 523.0,
+   "op_income": 118.0,
+   "net_income": 7.0,
+   "op_margin": 0.2254,
+   "roe": 0.0986,
+   "debt_ratio": 0.1002
+  },
+  {
    "period": "2026.06",
    "revenue": 433.0,
    "op_income": 106.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.20679999999999998,
    "roe": 0.0608,
    "debt_ratio": 0.0922
-  },
-  {
-   "period": "2025.06",
-   "revenue": 435.0,
-   "op_income": 79.0,
-   "net_income": 79.0,
-   "op_margin": 0.18059999999999998,
-   "roe": 0.0404,
-   "debt_ratio": 0.084
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1305.0,
-  "per": 4.04,
-  "pbr": 0.44,
-  "dividend_yield": 0.031400000000000004,
-  "roe": 0.1223,
-  "debt_ratio": 0.0951,
-  "op_margin": 0.244
+  "market_cap_eok": 1363.0,
+  "per": 5.15,
+  "pbr": 0.46,
+  "dividend_yield": 0.0323,
+  "roe": 0.0986,
+  "debt_ratio": 0.1002,
+  "op_margin": 0.2254
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   10800.0
-  ],
   [
    "2025-11-21",
    10600.0
@@ -275,13 +271,17 @@
    7700.0
   ],
   [
-   "2026-11-23",
-   7650.0
+   "2026-11-27",
+   7400.0
+  ],
+  [
+   "2026-11-30",
+   7990.0
   ]
  ],
  "code": "078070",
  "name": "유비쿼스홀딩스",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

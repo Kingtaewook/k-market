@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 228.0,
+   "op_income": 92.0,
+   "net_income": -74.0,
+   "op_margin": 0.40299999999999997,
+   "roe": 0.09359999999999999,
+   "debt_ratio": 0.2433
+  },
+  {
    "period": "2026.06",
    "revenue": 234.0,
    "op_income": 94.0,
@@ -35,37 +44,24 @@
    "op_margin": 0.3907,
    "roe": 0.0708,
    "debt_ratio": 0.1441
-  },
-  {
-   "period": "2025.06",
-   "revenue": 202.0,
-   "op_income": 74.0,
-   "net_income": -66.0,
-   "op_margin": 0.36869999999999997,
-   "roe": 0.0381,
-   "debt_ratio": 0.1336
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 4843.0,
-  "per": 13.33,
-  "cns_per": 19.62,
-  "cns_eps": 1040.0,
-  "pbr": 2.21,
-  "dividend_yield": 0.0155,
-  "target": 29917.0,
+  "market_cap_eok": 5412.0,
+  "per": 28.25,
+  "cns_per": 22.16,
+  "cns_eps": 1029.0,
+  "pbr": 2.59,
+  "dividend_yield": 0.013999999999999999,
+  "target": 29929.0,
   "recomm": 4.0,
-  "roe": 0.1773,
-  "debt_ratio": 0.2645,
-  "op_margin": 0.4028
+  "roe": 0.09359999999999999,
+  "debt_ratio": 0.2433,
+  "op_margin": 0.40299999999999997
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   33150.0
-  ],
   [
    "2025-11-21",
    31950.0
@@ -279,13 +275,17 @@
    22000.0
   ],
   [
-   "2026-11-23",
-   20400.0
+   "2026-11-27",
+   22600.0
+  ],
+  [
+   "2026-11-30",
+   22800.0
   ]
  ],
  "code": "376300",
  "name": "디어유",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

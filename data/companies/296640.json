@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 81.0,
+   "op_income": 2.0,
+   "net_income": 44.0,
+   "op_margin": 0.023399999999999997,
+   "roe": 0.24480000000000002,
+   "debt_ratio": 0.14550000000000002
+  },
+  {
    "period": "2026.06",
    "revenue": 79.0,
    "op_income": 3.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.053,
    "roe": 0.0768,
    "debt_ratio": 0.23
-  },
-  {
-   "period": "2025.06",
-   "revenue": 53.0,
-   "op_income": 1.0,
-   "net_income": 2.0,
-   "op_margin": 0.0147,
-   "roe": 0.0906,
-   "debt_ratio": 0.3286
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 322.0,
-  "per": 6.19,
-  "pbr": 0.86,
-  "dividend_yield": 0.0354,
-  "roe": 0.1503,
-  "debt_ratio": 0.1789,
-  "op_margin": 0.036699999999999997
+  "market_cap_eok": 342.0,
+  "per": 3.78,
+  "pbr": 0.82,
+  "dividend_yield": 0.0864,
+  "roe": 0.24480000000000002,
+  "debt_ratio": 0.14550000000000002,
+  "op_margin": 0.023399999999999997
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   5820.0
-  ],
   [
    "2025-11-21",
    5600.0
@@ -275,13 +271,17 @@
    6390.0
   ],
   [
-   "2026-11-23",
-   6210.0
+   "2026-11-27",
+   6490.0
+  ],
+  [
+   "2026-11-30",
+   6610.0
   ]
  ],
  "code": "296640",
  "name": "이노에이엑스",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

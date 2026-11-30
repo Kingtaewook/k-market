@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 12247.0,
+   "op_income": 689.0,
+   "net_income": 449.0,
+   "op_margin": 0.056299999999999996,
+   "roe": 0.099,
+   "debt_ratio": 0.9486
+  },
+  {
    "period": "2026.06",
    "revenue": 12507.0,
    "op_income": 905.0,
@@ -35,37 +44,24 @@
    "op_margin": 0.06709999999999999,
    "roe": 0.10400000000000001,
    "debt_ratio": 0.8156
-  },
-  {
-   "period": "2025.06",
-   "revenue": 10421.0,
-   "op_income": 814.0,
-   "net_income": 597.0,
-   "op_margin": 0.0781,
-   "roe": 0.10220000000000001,
-   "debt_ratio": 0.7896
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 77336.0,
-  "per": 42.22,
-  "cns_per": 38.19,
-  "cns_eps": 7384.0,
-  "pbr": 4.09,
-  "dividend_yield": 0.0067,
-  "target": 468571.0,
-  "recomm": 3.86,
-  "roe": 0.1052,
-  "debt_ratio": 0.8321,
-  "op_margin": 0.0724
+  "market_cap_eok": 107091.0,
+  "per": 58.46,
+  "cns_per": 52.88,
+  "cns_eps": 7385.0,
+  "pbr": 5.61,
+  "dividend_yield": 0.0051,
+  "target": 468750.0,
+  "recomm": 3.88,
+  "roe": 0.099,
+  "debt_ratio": 0.9486,
+  "op_margin": 0.056299999999999996
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   181000.0
-  ],
   [
    "2025-11-21",
    186100.0
@@ -279,13 +275,17 @@
    289500.0
   ],
   [
-   "2026-11-23",
-   282000.0
+   "2026-11-27",
+   377000.0
+  ],
+  [
+   "2026-11-30",
+   390500.0
   ]
  ],
  "code": "307950",
  "name": "현대오토에버",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

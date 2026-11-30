@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 186.0,
+   "op_income": 23.0,
+   "net_income": 28.0,
+   "op_margin": 0.1229,
+   "roe": 0.0385,
+   "debt_ratio": 0.2488
+  },
+  {
    "period": "2026.06",
    "revenue": 343.0,
    "op_income": 70.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.1032,
    "roe": 0.0263,
    "debt_ratio": 0.2585
-  },
-  {
-   "period": "2025.06",
-   "revenue": 321.0,
-   "op_income": 40.0,
-   "net_income": 41.0,
-   "op_margin": 0.1247,
-   "roe": 0.0353,
-   "debt_ratio": 0.25730000000000003
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1625.0,
-  "per": 9.05,
+  "market_cap_eok": 1630.0,
+  "per": 8.82,
   "pbr": 0.32,
-  "dividend_yield": 0.0775,
-  "roe": 0.039,
-  "debt_ratio": 0.256,
-  "op_margin": 0.2036
+  "dividend_yield": 0.0774,
+  "roe": 0.0385,
+  "debt_ratio": 0.2488,
+  "op_margin": 0.1229
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   14520.0
-  ],
   [
    "2025-11-21",
    14250.0
@@ -275,13 +271,17 @@
    10520.0
   ],
   [
-   "2026-11-23",
-   10320.0
+   "2026-11-27",
+   10330.0
+  ],
+  [
+   "2026-11-30",
+   10350.0
   ]
  ],
  "code": "036560",
  "name": "KZ정밀",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

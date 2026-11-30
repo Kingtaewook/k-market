@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 1032.0,
+   "op_income": 98.0,
+   "net_income": 13.0,
+   "op_margin": 0.0953,
+   "roe": 0.0892,
+   "debt_ratio": 3.0509
+  },
+  {
    "period": "2026.06",
    "revenue": 1083.0,
    "op_income": 82.0,
@@ -35,32 +44,19 @@
    "op_margin": 0.053200000000000004,
    "roe": 0.12869999999999998,
    "debt_ratio": 2.8649
-  },
-  {
-   "period": "2025.06",
-   "revenue": 749.0,
-   "op_income": 25.0,
-   "net_income": -6.0,
-   "op_margin": 0.033,
-   "roe": 0.0987,
-   "debt_ratio": 2.7011000000000003
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1931.0,
-  "per": 13.86,
-  "pbr": 1.44,
-  "roe": 0.1099,
-  "debt_ratio": 2.9238,
-  "op_margin": 0.0754
+  "market_cap_eok": 2868.0,
+  "per": 24.96,
+  "pbr": 2.07,
+  "roe": 0.0892,
+  "debt_ratio": 3.0509,
+  "op_margin": 0.0953
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   1754.0
-  ],
   [
    "2025-11-21",
    1617.0
@@ -274,13 +270,17 @@
    1930.0
   ],
   [
-   "2026-11-23",
-   1899.0
+   "2026-11-27",
+   2255.0
+  ],
+  [
+   "2026-11-30",
+   2820.0
   ]
  ],
  "code": "203650",
  "name": "드림시큐리티",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

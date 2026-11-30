@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-20",
-   2020000.0
-  ],
-  [
    "2025-11-21",
    1910000.0
   ],
@@ -999,17 +995,21 @@
   [
    "2026-11-27",
    1710000.0
+  ],
+  [
+   "2026-11-30",
+   1884000.0
   ]
  ],
  "price": {
-  "close": 1710000.0,
-  "r1m": -0.15472071181413738,
-  "r3m": -0.4576593720266413,
-  "pos52": 0.06793728865662466,
+  "close": 1884000.0,
+  "r1m": 0.04492512479201327,
+  "r3m": -0.3641579480256497,
+  "pos52": 0.12142637565324316,
   "hi52": 4742000.0,
   "lo52": 1489000.0,
-  "vol20": 53688.9,
-  "last_date": "2026-11-27"
+  "vol20": 52430.7,
+  "last_date": "2026-11-30"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 159450.0,
-  "per": 24.36,
-  "pbr": 5.9,
-  "dividend_yield": 0.004699999999999999,
+  "market_cap_eok": 175674.0,
+  "per": 26.84,
+  "pbr": 6.5,
+  "dividend_yield": 0.0044,
   "roe": 0.2683,
   "debt_ratio": 2.0894999999999997,
   "op_margin": 0.1399,
-  "cns_per": 20.83,
+  "cns_per": 22.95,
   "cns_eps": 82076.0,
   "target": 3441176.0,
   "recomm": 4.0
@@ -1075,68 +1075,68 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-11-27",
-   "time": null,
-   "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
-   "source": "DART 공시",
-   "summary": "효성중공업",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001720",
+   "date": "2026-11-30",
+   "time": "21:27",
+   "title": "'60돌' 효성 대규모 승진인사…김광오·구명신 사장 등 37명",
+   "source": "파이낸셜",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%2760%EB%8F%8C%27%20%ED%9A%A8%EC%84%B1%20%EB%8C%80%EA%B7%9C%EB%AA%A8%20%EC%8A%B9%EC%A7%84%EC%9D%B8%EC%82%AC%E2%80%A6%EA%B9%80%EA%B4%91%EC%98%A4%C2%B7%EA%B5%AC%EB%AA%85%EC%8B%A0%20%EC%82%AC%EC%9E%A5%20%EB%93%B1%2037%EB%AA%85",
    "impact": "중립",
    "auto": true,
-   "kind": "공시"
+   "kind": "뉴스"
   },
   {
-   "date": "2026-11-27",
-   "time": "11:32",
-   "title": "효성중공업(298040) 소폭 상승세 +5.77%",
+   "date": "2026-11-30",
+   "time": "19:36",
+   "title": "효성, 창립 60주년 맞아 임원 37명 승진…김광오 대표 내정",
+   "source": "파이낸셜",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%9A%A8%EC%84%B1%2C%20%EC%B0%BD%EB%A6%BD%2060%EC%A3%BC%EB%85%84%20%EB%A7%9E%EC%95%84%20%EC%9E%84%EC%9B%90%2037%EB%AA%85%20%EC%8A%B9%EC%A7%84%E2%80%A6%EA%B9%80%EA%B4%91%EC%98%A4%20%EB%8C%80%ED%91%9C%20%EB%82%B4%EC%A0%95",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "18:31",
+   "title": "“성과에 보상” 효성, 창립 60돌 맞아 최대 규모 인사",
+   "source": "서울경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%9C%EC%84%B1%EA%B3%BC%EC%97%90%20%EB%B3%B4%EC%83%81%E2%80%9D%20%ED%9A%A8%EC%84%B1%2C%20%EC%B0%BD%EB%A6%BD%2060%EB%8F%8C%20%EB%A7%9E%EC%95%84%20%EC%B5%9C%EB%8C%80%20%EA%B7%9C%EB%AA%A8%20%EC%9D%B8%EC%82%AC",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "16:35",
+   "title": "[인사] 효성그룹",
+   "source": "아시아 경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9D%B8%EC%82%AC%5D%20%ED%9A%A8%EC%84%B1%EA%B7%B8%EB%A3%B9",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "16:14",
+   "title": "[인사] 효성중공업 15명 대거 승진·발탁…효성 60주년 '성과=보상' 공식 드러냈다",
    "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%9A%A8%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85%28298040%29%20%EC%86%8C%ED%8F%AD%20%EC%83%81%EC%8A%B9%EC%84%B8%20%2B5.77%25",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9D%B8%EC%82%AC%5D%20%ED%9A%A8%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85%2015%EB%AA%85%20%EB%8C%80%EA%B1%B0%20%EC%8A%B9%EC%A7%84%C2%B7%EB%B0%9C%ED%83%81%E2%80%A6%ED%9A%A8%EC%84%B1%2060%EC%A3%BC%EB%85%84%20%27%EC%84%B1%EA%B3%BC%3D%EB%B3%B4%EC%83%81%27%20%EA%B3%B5%EC%8B%9D%20%EB%93%9C%EB%9F%AC%EB%83%88%EB%8B%A4",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "15:51",
+   "title": "코스피 외국인 순매수,도 상위20종목",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%8420%EC%A2%85%EB%AA%A9",
    "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-27",
-   "time": "08:00",
-   "title": "투자금 추가하여 수익율을 최대 4배 늘리는 전략, 연 5.2%부터?30억까지 가능한?-씽크풀스탁론-",
-   "source": "딜사이트",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%88%AC%EC%9E%90%EA%B8%88%20%EC%B6%94%EA%B0%80%ED%95%98%EC%97%AC%20%EC%88%98%EC%9D%B5%EC%9C%A8%EC%9D%84%20%EC%B5%9C%EB%8C%80%204%EB%B0%B0%20%EB%8A%98%EB%A6%AC%EB%8A%94%20%EC%A0%84%EB%9E%B5%2C%20%EC%97%B0%205.2%25%EB%B6%80%ED%84%B0%3F30%EC%96%B5%EA%B9%8C%EC%A7%80%20%EA%B0%80%EB%8A%A5%ED%95%9C%3F-%EC%94%BD%ED%81%AC%ED%92%80%EC%8A%A4%ED%83%81%EB%A1%A0-",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-26",
-   "time": "18:13",
-   "title": "HS효성, 성과주의 중심 인재 중용",
-   "source": "파이낸셜",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=HS%ED%9A%A8%EC%84%B1%2C%20%EC%84%B1%EA%B3%BC%EC%A3%BC%EC%9D%98%20%EC%A4%91%EC%8B%AC%20%EC%9D%B8%EC%9E%AC%20%EC%A4%91%EC%9A%A9",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-26",
-   "time": "14:37",
-   "title": "성과주의 초점 HS효성그룹 인사..안성훈·성낙양 사장 승진",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%84%B1%EA%B3%BC%EC%A3%BC%EC%9D%98%20%EC%B4%88%EC%A0%90%20HS%ED%9A%A8%EC%84%B1%EA%B7%B8%EB%A3%B9%20%EC%9D%B8%EC%82%AC..%EC%95%88%EC%84%B1%ED%9B%88%C2%B7%EC%84%B1%EB%82%99%EC%96%91%20%EC%82%AC%EC%9E%A5%20%EC%8A%B9%EC%A7%84",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-26",
-   "time": "14:20",
-   "title": "HS효성, 안성훈·성낙양 사장 승진…12명 정기 임원인사",
-   "source": "파이낸셜",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=HS%ED%9A%A8%EC%84%B1%2C%20%EC%95%88%EC%84%B1%ED%9B%88%C2%B7%EC%84%B1%EB%82%99%EC%96%91%20%EC%82%AC%EC%9E%A5%20%EC%8A%B9%EC%A7%84%E2%80%A612%EB%AA%85%20%EC%A0%95%EA%B8%B0%20%EC%9E%84%EC%9B%90%EC%9D%B8%EC%82%AC",
-   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1144,7 +1144,7 @@
  "code": "298040",
  "name": "효성중공업",
  "market": "KOSPI",
- "as_of": "2026-11-27",
+ "as_of": "2026-11-30",
  "disclosures": [
   {
    "date": "2026-11-27",
@@ -1154,14 +1154,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-02",
-   1154.0,
-   23038.0,
-   -23842.0,
-   2028000.0,
-   0.2531
-  ],
   [
    "2026-11-03",
    -1297.0,
@@ -1312,7 +1304,15 @@
    3121.0,
    -13719.0,
    1710000.0,
-   0.2529
+   0.2531
+  ],
+  [
+   "2026-11-30",
+   14272.0,
+   5737.0,
+   -19892.0,
+   1884000.0,
+   0.2546
   ]
  ],
  "tracked": true

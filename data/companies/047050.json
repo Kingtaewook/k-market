@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 90268.0,
+   "op_income": 4007.0,
+   "net_income": 4018.0,
+   "op_margin": 0.0444,
+   "roe": 0.1535,
+   "debt_ratio": 1.5018
+  },
+  {
    "period": "2026.06",
    "revenue": 96232.0,
    "op_income": 4290.0,
@@ -20,52 +29,39 @@
   },
   {
    "period": "2025.12",
-   "revenue": 78275.0,
-   "op_income": 2656.0,
+   "revenue": 78691.0,
+   "op_income": 2286.0,
    "net_income": 1328.0,
-   "op_margin": 0.0339,
+   "op_margin": 0.0291,
    "roe": 0.09269999999999999,
    "debt_ratio": 1.4003
   },
   {
    "period": "2025.09",
-   "revenue": 82483.0,
-   "op_income": 3159.0,
+   "revenue": 82383.0,
+   "op_income": 3233.0,
    "net_income": 2097.0,
-   "op_margin": 0.0383,
+   "op_margin": 0.0392,
    "roe": 0.0613,
    "debt_ratio": 1.3456000000000001
-  },
-  {
-   "period": "2025.06",
-   "revenue": 81288.0,
-   "op_income": 3381.0,
-   "net_income": 905.0,
-   "op_margin": 0.0416,
-   "roe": 0.0683,
-   "debt_ratio": 1.3322
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 80045.0,
-  "per": 9.66,
-  "cns_per": 7.7,
+  "market_cap_eok": 84619.0,
+  "per": 8.3,
+  "cns_per": 8.14,
   "cns_eps": 5911.0,
-  "pbr": 1.11,
-  "dividend_yield": 0.0407,
+  "pbr": 1.22,
+  "dividend_yield": 0.0519,
   "target": 88933.0,
   "recomm": 4.0,
-  "roe": 0.1234,
-  "debt_ratio": 1.5575999999999999,
-  "op_margin": 0.0446
+  "roe": 0.1535,
+  "debt_ratio": 1.5018,
+  "op_margin": 0.0444
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   52900.0
-  ],
   [
    "2025-11-21",
    52800.0
@@ -279,13 +275,17 @@
    46500.0
   ],
   [
-   "2026-11-23",
-   45500.0
+   "2026-11-27",
+   47850.0
+  ],
+  [
+   "2026-11-30",
+   48100.0
   ]
  ],
  "code": "047050",
  "name": "포스코인터내셔널",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

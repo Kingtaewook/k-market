@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 8.0,
+   "op_income": -1.0,
+   "net_income": -2.0,
+   "op_margin": -0.1265,
+   "roe": -0.6446,
+   "debt_ratio": 1.2275
+  },
+  {
    "period": "2026.06",
    "revenue": 16.0,
    "op_income": -6.0,
@@ -35,31 +44,18 @@
    "op_margin": -4.5046,
    "roe": -1.0765,
    "debt_ratio": 0.32549999999999996
-  },
-  {
-   "period": "2025.06",
-   "revenue": 2.0,
-   "op_income": -18.0,
-   "net_income": -18.0,
-   "op_margin": -11.3268,
-   "roe": -1.0434999999999999,
-   "debt_ratio": 0.2847
   }
  ],
  "fundamentals": {
   "market_cap_eok": 500.0,
-  "pbr": 17.47,
-  "roe": -0.7167,
-  "debt_ratio": 1.2519,
-  "op_margin": -0.3858
+  "pbr": 18.66,
+  "roe": -0.6446,
+  "debt_ratio": 1.2275,
+  "op_margin": -0.1265
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   6550.0
-  ],
   [
    "2025-11-21",
    6550.0
@@ -273,7 +269,11 @@
    6550.0
   ],
   [
-   "2026-11-23",
+   "2026-11-27",
+   6550.0
+  ],
+  [
+   "2026-11-30",
    6550.0
   ]
  ],
@@ -281,5 +281,5 @@
  "name": "시큐레터",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 3.0,
+   "op_income": -51.0,
+   "net_income": -58.0,
+   "op_margin": -17.3974,
+   "roe": -4.1408,
+   "debt_ratio": 2.8807
+  },
+  {
    "period": "2026.06",
    "revenue": 15.0,
    "op_income": -38.0,
@@ -35,31 +44,18 @@
    "op_margin": -2.835,
    "roe": -0.5167,
    "debt_ratio": 2.7429
-  },
-  {
-   "period": "2025.06",
-   "revenue": 12.0,
-   "op_income": -15.0,
-   "net_income": -23.0,
-   "op_margin": -1.2838,
-   "roe": -0.3417,
-   "debt_ratio": 0.1445
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1163.0,
-  "pbr": 6.75,
-  "roe": -2.9787,
-  "debt_ratio": 1.9184,
-  "op_margin": -2.4487
+  "market_cap_eok": 1376.0,
+  "pbr": 11.61,
+  "roe": -4.1408,
+  "debt_ratio": 2.8807,
+  "op_margin": -17.3974
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   25100.0
-  ],
   [
    "2025-11-21",
    22900.0
@@ -273,13 +269,17 @@
    7720.0
   ],
   [
-   "2026-11-23",
-   7550.0
+   "2026-11-27",
+   8930.0
+  ],
+  [
+   "2026-11-30",
+   8930.0
   ]
  ],
  "code": "338840",
  "name": "와이바이오로직스",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

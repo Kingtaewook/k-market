@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 364.0,
+   "op_income": -53.0,
+   "net_income": -86.0,
+   "op_margin": -0.1446,
+   "roe": -0.0339,
+   "debt_ratio": 1.4066
+  },
+  {
    "period": "2026.06",
    "revenue": 552.0,
    "op_income": 26.0,
@@ -35,34 +44,21 @@
    "op_margin": 0.050499999999999996,
    "roe": 0.016,
    "debt_ratio": 1.0609
-  },
-  {
-   "period": "2025.06",
-   "revenue": 485.0,
-   "op_income": 28.0,
-   "net_income": -5.0,
-   "op_margin": 0.057699999999999994,
-   "roe": -0.0083,
-   "debt_ratio": 1.1568
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1854.0,
+  "market_cap_eok": 2589.0,
   "per": 56.97,
-  "pbr": 1.18,
+  "pbr": 1.73,
   "target": 100000.0,
   "recomm": 4.0,
-  "roe": 0.0217,
-  "debt_ratio": 1.2431,
-  "op_margin": 0.0471
+  "roe": -0.0339,
+  "debt_ratio": 1.4066,
+  "op_margin": -0.1446
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   20350.0
-  ],
   [
    "2025-11-21",
    19100.0
@@ -276,13 +272,17 @@
    28400.0
   ],
   [
-   "2026-11-23",
-   29000.0
+   "2026-11-27",
+   37700.0
+  ],
+  [
+   "2026-11-30",
+   40500.0
   ]
  ],
  "code": "354320",
  "name": "알멕",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

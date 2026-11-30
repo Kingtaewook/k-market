@@ -1,12 +1,21 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 34415.0,
+   "op_income": 1708.0,
+   "net_income": 3346.0,
+   "op_margin": 0.0496,
+   "roe": 0.1128,
+   "debt_ratio": 1.2722
+  },
+  {
    "period": "2026.06",
    "revenue": 30556.0,
    "op_income": -304.0,
    "net_income": -586.0,
    "op_margin": -0.009899999999999999,
-   "roe": 0.0587,
+   "roe": 0.055999999999999994,
    "debt_ratio": 1.3500999999999999
   },
   {
@@ -15,55 +24,42 @@
    "op_income": 1898.0,
    "net_income": 2123.0,
    "op_margin": 0.057699999999999994,
-   "roe": 0.08710000000000001,
+   "roe": 0.0842,
    "debt_ratio": 1.5278999999999998
   },
   {
    "period": "2025.12",
    "revenue": 26588.0,
    "op_income": -55.0,
-   "net_income": -122.0,
+   "net_income": -309.0,
    "op_margin": -0.0021,
-   "roe": 0.0478,
+   "roe": 0.0449,
    "debt_ratio": 1.3791
   },
   {
    "period": "2025.09",
    "revenue": 26013.0,
    "op_income": 1681.0,
-   "net_income": 613.0,
+   "net_income": 686.0,
    "op_margin": 0.0646,
-   "roe": 0.0282,
+   "roe": 0.0301,
    "debt_ratio": 1.3441
-  },
-  {
-   "period": "2025.06",
-   "revenue": 24978.0,
-   "op_income": 880.0,
-   "net_income": 281.0,
-   "op_margin": 0.0352,
-   "roe": 0.036699999999999997,
-   "debt_ratio": 1.3722
   }
  ],
  "fundamentals": {
   "market_cap_eok": 493.0,
-  "per": 6.11,
-  "pbr": 0.2,
-  "dividend_yield": 0.0513,
+  "per": 2.07,
+  "pbr": 0.19,
+  "dividend_yield": 0.051699999999999996,
   "target": 85000.0,
   "recomm": 4.0,
-  "roe": 0.0587,
-  "debt_ratio": 1.3500999999999999,
-  "op_margin": -0.009899999999999999
+  "roe": 0.1128,
+  "debt_ratio": 1.2722,
+  "op_margin": 0.0496
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   39700.0
-  ],
   [
    "2025-11-21",
    39650.0
@@ -277,7 +273,11 @@
    40000.0
   ],
   [
-   "2026-11-23",
+   "2026-11-27",
+   39650.0
+  ],
+  [
+   "2026-11-30",
    40000.0
   ]
  ],
@@ -285,5 +285,5 @@
  "name": "SK디스커버리우",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

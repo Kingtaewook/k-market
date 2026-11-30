@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 1606.0,
+   "op_income": -257.0,
+   "net_income": -137.0,
+   "op_margin": -0.1598,
+   "roe": -1.1716,
+   "debt_ratio": 11.021300000000002
+  },
+  {
    "period": "2026.06",
    "revenue": 1379.0,
    "op_income": -395.0,
@@ -35,32 +44,19 @@
    "op_margin": -0.1576,
    "roe": -0.12990000000000002,
    "debt_ratio": 1.2799
-  },
-  {
-   "period": "2025.06",
-   "revenue": 1054.0,
-   "op_income": -19.0,
-   "net_income": -34.0,
-   "op_margin": -0.018000000000000002,
-   "roe": -0.0079,
-   "debt_ratio": 1.0036
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 429.0,
-  "pbr": 0.54,
-  "dividend_yield": 0.0417,
-  "roe": -1.0463,
-  "debt_ratio": 6.5445,
-  "op_margin": -0.2868
+  "market_cap_eok": 460.0,
+  "pbr": 0.91,
+  "dividend_yield": 0.0388,
+  "roe": -1.1716,
+  "debt_ratio": 11.021300000000002,
+  "op_margin": -0.1598
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   5730.0
-  ],
   [
    "2025-11-21",
    5670.0
@@ -274,13 +270,17 @@
    2540.0
   ],
   [
-   "2026-11-23",
-   2400.0
+   "2026-11-27",
+   2565.0
+  ],
+  [
+   "2026-11-30",
+   2575.0
   ]
  ],
  "code": "044340",
  "name": "위닉스",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

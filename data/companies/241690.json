@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 364.0,
+   "op_income": 24.0,
+   "net_income": -17.0,
+   "op_margin": 0.0672,
+   "roe": -0.012199999999999999,
+   "debt_ratio": 0.8261
+  },
+  {
    "period": "2026.06",
    "revenue": 342.0,
    "op_income": 28.0,
@@ -35,32 +44,19 @@
    "op_margin": 0.014499999999999999,
    "roe": 0.030600000000000002,
    "debt_ratio": 0.7474
-  },
-  {
-   "period": "2025.06",
-   "revenue": 280.0,
-   "op_income": 10.0,
-   "net_income": 5.0,
-   "op_margin": 0.0366,
-   "roe": 0.0472,
-   "debt_ratio": 0.6920999999999999
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 563.0,
-  "pbr": 0.39,
-  "dividend_yield": 0.0074,
-  "roe": -0.0008,
-  "debt_ratio": 0.7940999999999999,
-  "op_margin": 0.0824
+  "market_cap_eok": 626.0,
+  "pbr": 0.45,
+  "dividend_yield": 0.016,
+  "roe": -0.012199999999999999,
+  "debt_ratio": 0.8261,
+  "op_margin": 0.0672
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   3720.0
-  ],
   [
    "2025-11-21",
    3455.0
@@ -274,13 +270,17 @@
    2390.0
   ],
   [
-   "2026-11-23",
-   2300.0
+   "2026-11-27",
+   2520.0
+  ],
+  [
+   "2026-11-30",
+   2560.0
   ]
  ],
  "code": "241690",
  "name": "유니테크노",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

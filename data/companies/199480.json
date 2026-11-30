@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 180.0,
+   "op_income": -7.0,
+   "net_income": -18.0,
+   "op_margin": -0.0405,
+   "roe": -0.1294,
+   "debt_ratio": 1.6603999999999999
+  },
+  {
    "period": "2026.06",
    "revenue": 172.0,
    "op_income": -1.0,
@@ -35,31 +44,18 @@
    "op_margin": -0.013600000000000001,
    "roe": -0.3505,
    "debt_ratio": 1.8261
-  },
-  {
-   "period": "2025.06",
-   "revenue": 149.0,
-   "op_income": -6.0,
-   "net_income": -10.0,
-   "op_margin": -0.0407,
-   "roe": null,
-   "debt_ratio": 1.9881
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 307.0,
-  "pbr": 1.74,
-  "roe": -0.0163,
-  "debt_ratio": 1.556,
-  "op_margin": -0.004699999999999999
+  "market_cap_eok": 304.0,
+  "pbr": 1.92,
+  "roe": -0.1294,
+  "debt_ratio": 1.6603999999999999,
+  "op_margin": -0.0405
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   6540.0
-  ],
   [
    "2025-11-21",
    6390.0
@@ -273,13 +269,17 @@
    3010.0
   ],
   [
-   "2026-11-23",
-   3015.0
+   "2026-11-27",
+   2985.0
+  ],
+  [
+   "2026-11-30",
+   2985.0
   ]
  ],
  "code": "199480",
  "name": "뱅크웨어글로벌",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

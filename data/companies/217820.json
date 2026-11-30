@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 547.0,
+   "op_income": -16.0,
+   "net_income": -61.0,
+   "op_margin": -0.0285,
+   "roe": -0.2426,
+   "debt_ratio": 2.7276
+  },
+  {
    "period": "2026.06",
    "revenue": 432.0,
    "op_income": -9.0,
@@ -35,31 +44,18 @@
    "op_margin": 0.0407,
    "roe": 0.1097,
    "debt_ratio": 2.6250999999999998
-  },
-  {
-   "period": "2025.06",
-   "revenue": 668.0,
-   "op_income": -17.0,
-   "net_income": -57.0,
-   "op_margin": -0.026000000000000002,
-   "roe": -0.1557,
-   "debt_ratio": 3.3239
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 778.0,
-  "pbr": 0.76,
-  "roe": -0.1104,
-  "debt_ratio": 2.5945,
-  "op_margin": -0.0217
+  "market_cap_eok": 842.0,
+  "pbr": 0.89,
+  "roe": -0.2426,
+  "debt_ratio": 2.7276,
+  "op_margin": -0.0285
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   3275.0
-  ],
   [
    "2025-11-21",
    3300.0
@@ -273,13 +269,17 @@
    1625.0
   ],
   [
-   "2026-11-23",
-   1640.0
+   "2026-11-27",
+   1725.0
+  ],
+  [
+   "2026-11-30",
+   1775.0
   ]
  ],
  "code": "217820",
  "name": "원익피앤이",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

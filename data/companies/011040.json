@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 531.0,
+   "op_income": 39.0,
+   "net_income": -18.0,
+   "op_margin": 0.0731,
+   "roe": 0.0521,
+   "debt_ratio": 0.3272
+  },
+  {
    "period": "2026.06",
    "revenue": 523.0,
    "op_income": 37.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.0632,
    "roe": 0.038,
    "debt_ratio": 0.34159999999999996
-  },
-  {
-   "period": "2025.06",
-   "revenue": 494.0,
-   "op_income": 5.0,
-   "net_income": -4.0,
-   "op_margin": 0.0097,
-   "roe": 0.0182,
-   "debt_ratio": 0.4227
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1492.0,
-  "per": 8.36,
-  "pbr": 0.58,
-  "dividend_yield": 0.061900000000000004,
-  "roe": 0.0802,
-  "debt_ratio": 0.3293,
-  "op_margin": 0.0709
+  "market_cap_eok": 1525.0,
+  "per": 13.14,
+  "pbr": 0.6,
+  "dividend_yield": 0.061,
+  "roe": 0.0521,
+  "debt_ratio": 0.3272,
+  "op_margin": 0.0731
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   5870.0
-  ],
   [
    "2025-11-21",
    5900.0
@@ -275,13 +271,17 @@
    4965.0
   ],
   [
-   "2026-11-23",
-   4850.0
+   "2026-11-27",
+   4990.0
+  ],
+  [
+   "2026-11-30",
+   4955.0
   ]
  ],
  "code": "011040",
  "name": "경동제약",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

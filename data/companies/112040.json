@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 1460.0,
+   "op_income": 264.0,
+   "net_income": 52.0,
+   "op_margin": 0.1807,
+   "roe": 0.0388,
+   "debt_ratio": 0.8449
+  },
+  {
    "period": "2026.06",
    "revenue": 1083.0,
    "op_income": -210.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.16079999999999997,
    "roe": 0.6114,
    "debt_ratio": 1.035
-  },
-  {
-   "period": "2025.06",
-   "revenue": 1168.0,
-   "op_income": -285.0,
-   "net_income": -283.0,
-   "op_margin": -0.2444,
-   "roe": 0.6338,
-   "debt_ratio": 1.1638
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 4692.0,
-  "per": 7.29,
-  "pbr": 1.18,
-  "dividend_yield": 0.021400000000000002,
-  "roe": 0.16190000000000002,
-  "debt_ratio": 1.0818,
-  "op_margin": -0.1936
+  "market_cap_eok": 5276.0,
+  "per": 30.12,
+  "pbr": 1.16,
+  "dividend_yield": 0.0189,
+  "roe": 0.0388,
+  "debt_ratio": 0.8449,
+  "op_margin": 0.1807
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   28700.0
-  ],
   [
    "2025-11-21",
    24600.0
@@ -275,13 +271,17 @@
    14450.0
   ],
   [
-   "2026-11-23",
-   13820.0
+   "2026-11-27",
+   15600.0
+  ],
+  [
+   "2026-11-30",
+   15540.0
   ]
  ],
  "code": "112040",
  "name": "위메이드",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

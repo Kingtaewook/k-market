@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 106.0,
+   "op_income": 1.0,
+   "net_income": 2.0,
+   "op_margin": 0.0055000000000000005,
+   "roe": 0.0453,
+   "debt_ratio": 0.3834
+  },
+  {
    "period": "2026.06",
    "revenue": 118.0,
    "op_income": 5.0,
@@ -35,24 +44,15 @@
    "op_margin": 0.0751,
    "roe": 0.07629999999999999,
    "debt_ratio": 1.1081999999999999
-  },
-  {
-   "period": "2025.06",
-   "revenue": 125.0,
-   "op_income": 16.0,
-   "net_income": 17.0,
-   "op_margin": 0.1294,
-   "roe": 0.0533,
-   "debt_ratio": 1.3391
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 938.0,
-  "per": 26.85,
-  "pbr": 2.47,
-  "roe": 0.1014,
-  "debt_ratio": 0.9894,
-  "op_margin": 0.0444
+  "market_cap_eok": 1069.0,
+  "per": 38.83,
+  "pbr": 1.42,
+  "roe": 0.0453,
+  "debt_ratio": 0.3834,
+  "op_margin": 0.0055000000000000005
  },
  "source": "네이버 증권",
  "unit": "억원",
@@ -90,13 +90,17 @@
    4970.0
   ],
   [
-   "2026-11-23",
-   4940.0
+   "2026-11-27",
+   5300.0
+  ],
+  [
+   "2026-11-30",
+   5630.0
   ]
  ],
  "code": "266690",
  "name": "덕산넵코어스",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 650.0,
+   "op_income": 33.0,
+   "net_income": 35.0,
+   "op_margin": 0.0506,
+   "roe": 0.0861,
+   "debt_ratio": 0.8956999999999999
+  },
+  {
    "period": "2026.06",
    "revenue": 573.0,
    "op_income": 30.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.010700000000000001,
    "roe": 0.0692,
    "debt_ratio": 0.9111
-  },
-  {
-   "period": "2025.06",
-   "revenue": 634.0,
-   "op_income": 42.0,
-   "net_income": 35.0,
-   "op_margin": 0.0655,
-   "roe": 0.0877,
-   "debt_ratio": 0.883
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 527.0,
-  "per": 6.72,
-  "pbr": 0.4,
-  "dividend_yield": 0.061399999999999996,
-  "roe": 0.061900000000000004,
-  "debt_ratio": 0.8264,
-  "op_margin": 0.053
+  "market_cap_eok": 562.0,
+  "per": 5.06,
+  "pbr": 0.41,
+  "dividend_yield": 0.0583,
+  "roe": 0.0861,
+  "debt_ratio": 0.8956999999999999,
+  "op_margin": 0.0506
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   5660.0
-  ],
   [
    "2025-11-21",
    5600.0
@@ -275,13 +271,17 @@
    4405.0
   ],
   [
-   "2026-11-23",
-   4400.0
+   "2026-11-27",
+   4680.0
+  ],
+  [
+   "2026-11-30",
+   4690.0
   ]
  ],
  "code": "010470",
  "name": "오리콤",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

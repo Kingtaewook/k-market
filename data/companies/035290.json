@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 66.0,
+   "op_income": 5.0,
+   "net_income": 5.0,
+   "op_margin": 0.069,
+   "roe": 0.1558,
+   "debt_ratio": 0.8722
+  },
+  {
    "period": "2026.06",
    "revenue": 58.0,
    "op_income": 2.0,
@@ -35,32 +44,19 @@
    "op_margin": -0.125,
    "roe": -0.0676,
    "debt_ratio": 0.4379
-  },
-  {
-   "period": "2025.06",
-   "revenue": 21.0,
-   "op_income": -4.0,
-   "net_income": -4.0,
-   "op_margin": -0.2025,
-   "roe": -0.0484,
-   "debt_ratio": 0.4219
   }
  ],
  "fundamentals": {
   "market_cap_eok": 18.3,
-  "per": 1.41,
-  "pbr": 0.14,
-  "roe": 0.1014,
-  "debt_ratio": 0.9284,
-  "op_margin": 0.0325
+  "per": 0.91,
+  "pbr": 0.13,
+  "roe": 0.1558,
+  "debt_ratio": 0.8722,
+  "op_margin": 0.069
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   3570.0
-  ],
   [
    "2025-11-21",
    3585.0
@@ -274,7 +270,11 @@
    384.0
   ],
   [
-   "2026-11-23",
+   "2026-11-27",
+   384.0
+  ],
+  [
+   "2026-11-30",
    384.0
   ]
  ],
@@ -282,5 +282,5 @@
  "name": "골드앤에스",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

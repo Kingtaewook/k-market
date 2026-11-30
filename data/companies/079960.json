@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 1451.0,
+   "op_income": 57.0,
+   "net_income": -94.0,
+   "op_margin": 0.0391,
+   "roe": 0.0564,
+   "debt_ratio": 0.2253
+  },
+  {
    "period": "2026.06",
    "revenue": 1057.0,
    "op_income": 27.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.0984,
    "roe": 0.1839,
    "debt_ratio": 0.1894
-  },
-  {
-   "period": "2025.06",
-   "revenue": 1412.0,
-   "op_income": 135.0,
-   "net_income": 3.0,
-   "op_margin": 0.0956,
-   "roe": 0.1457,
-   "debt_ratio": 0.2026
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 927.0,
-  "per": 1.71,
-  "pbr": 0.2,
-  "dividend_yield": 0.0366,
-  "roe": 0.1305,
-  "debt_ratio": 0.15,
-  "op_margin": 0.025699999999999997
+  "market_cap_eok": 1004.0,
+  "per": 4.28,
+  "pbr": 0.23,
+  "dividend_yield": 0.0339,
+  "roe": 0.0564,
+  "debt_ratio": 0.2253,
+  "op_margin": 0.0391
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   22800.0
-  ],
   [
    "2025-11-21",
    24700.0
@@ -275,13 +271,17 @@
    12600.0
   ],
   [
-   "2026-11-23",
-   12280.0
+   "2026-11-27",
+   13280.0
+  ],
+  [
+   "2026-11-30",
+   13300.0
   ]
  ],
  "code": "079960",
  "name": "동양이엔피",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

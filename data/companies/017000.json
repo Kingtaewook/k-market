@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 677.0,
+   "op_income": 46.0,
+   "net_income": 43.0,
+   "op_margin": 0.0683,
+   "roe": 0.07490000000000001,
+   "debt_ratio": 0.9941
+  },
+  {
    "period": "2026.06",
    "revenue": 655.0,
    "op_income": 44.0,
@@ -35,32 +44,19 @@
    "op_margin": 0.06509999999999999,
    "roe": 0.0316,
    "debt_ratio": 0.9556
-  },
-  {
-   "period": "2025.06",
-   "revenue": 479.0,
-   "op_income": 13.0,
-   "net_income": 13.0,
-   "op_margin": 0.027000000000000003,
-   "roe": 0.0128,
-   "debt_ratio": 0.9739
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 227.0,
-  "per": 2.7,
+  "market_cap_eok": 233.0,
+  "per": 2.61,
   "pbr": 0.18,
-  "roe": 0.0733,
-  "debt_ratio": 1.0067,
-  "op_margin": 0.067
+  "roe": 0.07490000000000001,
+  "debt_ratio": 0.9941,
+  "op_margin": 0.0683
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   2710.0
-  ],
   [
    "2025-11-21",
    2635.0
@@ -274,13 +270,17 @@
    1974.0
   ],
   [
-   "2026-11-23",
-   1949.0
+   "2026-11-27",
+   1954.0
+  ],
+  [
+   "2026-11-30",
+   1994.0
   ]
  ],
  "code": "017000",
  "name": "신원종합개발",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

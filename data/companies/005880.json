@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 3425.0,
+   "op_income": 588.0,
+   "net_income": 472.0,
+   "op_margin": 0.1716,
+   "roe": 0.0824,
+   "debt_ratio": 0.6194
+  },
+  {
    "period": "2026.06",
    "revenue": 3128.0,
    "op_income": 629.0,
@@ -35,36 +44,23 @@
    "op_margin": 0.1865,
    "roe": 0.0738,
    "debt_ratio": 0.7576
-  },
-  {
-   "period": "2025.06",
-   "revenue": 3322.0,
-   "op_income": 330.0,
-   "net_income": 494.0,
-   "op_margin": 0.09939999999999999,
-   "roe": 0.0786,
-   "debt_ratio": 0.8201
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 5919.0,
-  "per": 3.28,
-  "cns_per": 3.08,
-  "cns_eps": 595.0,
-  "pbr": 0.24,
+  "market_cap_eok": 6600.0,
+  "per": 3.75,
+  "cns_per": 3.41,
+  "cns_eps": 599.0,
+  "pbr": 0.3,
   "target": 2725.0,
   "recomm": 4.0,
-  "roe": 0.0805,
-  "debt_ratio": 0.6381,
-  "op_margin": 0.2011
+  "roe": 0.0824,
+  "debt_ratio": 0.6194,
+  "op_margin": 0.1716
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   1769.0
-  ],
   [
    "2025-11-21",
    1728.0
@@ -278,13 +274,17 @@
    1940.0
   ],
   [
-   "2026-11-23",
-   1834.0
+   "2026-11-27",
+   1979.0
+  ],
+  [
+   "2026-11-30",
+   2045.0
   ]
  ],
  "code": "005880",
  "name": "대한해운",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

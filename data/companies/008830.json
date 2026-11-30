@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 530.0,
+   "op_income": -20.0,
+   "net_income": -25.0,
+   "op_margin": -0.0378,
+   "roe": -0.035,
+   "debt_ratio": 1.8557
+  },
+  {
    "period": "2026.06",
    "revenue": 670.0,
    "op_income": 16.0,
@@ -35,32 +44,19 @@
    "op_margin": -0.0103,
    "roe": -0.0495,
    "debt_ratio": 2.2979
-  },
-  {
-   "period": "2025.06",
-   "revenue": 591.0,
-   "op_income": 4.0,
-   "net_income": -12.0,
-   "op_margin": 0.006,
-   "roe": -0.0599,
-   "debt_ratio": 2.04
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1011.0,
-  "pbr": 1.03,
-  "dividend_yield": 0.0045000000000000005,
-  "roe": -0.0311,
-  "debt_ratio": 2.7749,
-  "op_margin": 0.0246
+  "market_cap_eok": 1166.0,
+  "pbr": 1.02,
+  "dividend_yield": 0.0040999999999999995,
+  "roe": -0.035,
+  "debt_ratio": 1.8557,
+  "op_margin": -0.0378
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   9702.0
-  ],
   [
    "2025-11-21",
    10356.0
@@ -274,13 +270,17 @@
    5480.0
   ],
   [
-   "2026-11-23",
-   5270.0
+   "2026-11-27",
+   5890.0
+  ],
+  [
+   "2026-11-30",
+   6080.0
   ]
  ],
  "code": "008830",
  "name": "대동기어",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

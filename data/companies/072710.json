@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 2675.0,
+   "op_income": 180.0,
+   "net_income": 125.0,
+   "op_margin": 0.0673,
+   "roe": 0.059800000000000006,
+   "debt_ratio": 0.47369999999999995
+  },
+  {
    "period": "2026.06",
    "revenue": 2551.0,
    "op_income": 346.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.0857,
    "roe": 0.085,
    "debt_ratio": 0.3995
-  },
-  {
-   "period": "2025.06",
-   "revenue": 1744.0,
-   "op_income": 185.0,
-   "net_income": 155.0,
-   "op_margin": 0.1059,
-   "roe": 0.0475,
-   "debt_ratio": 0.3589
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 3617.0,
-  "per": 2.74,
-  "pbr": 0.26,
-  "dividend_yield": 0.0385,
-  "roe": 0.1009,
-  "debt_ratio": 0.4465,
-  "op_margin": 0.13570000000000002
+  "market_cap_eok": 3798.0,
+  "per": 4.78,
+  "pbr": 0.28,
+  "dividend_yield": 0.0368,
+  "roe": 0.059800000000000006,
+  "debt_ratio": 0.47369999999999995,
+  "op_margin": 0.0673
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   92600.0
-  ],
   [
    "2025-11-21",
    94000.0
@@ -275,13 +271,17 @@
    79900.0
   ],
   [
-   "2026-11-23",
-   78000.0
+   "2026-11-27",
+   81100.0
+  ],
+  [
+   "2026-11-30",
+   81900.0
   ]
  ],
  "code": "072710",
  "name": "농심홀딩스",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

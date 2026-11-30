@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 227.0,
+   "op_income": 6.0,
+   "net_income": 10.0,
+   "op_margin": 0.0255,
+   "roe": 0.056799999999999996,
+   "debt_ratio": 0.508
+  },
+  {
    "period": "2026.06",
    "revenue": 249.0,
    "op_income": 11.0,
@@ -35,33 +44,20 @@
    "op_margin": -0.029500000000000002,
    "roe": -0.0115,
    "debt_ratio": 0.5383
-  },
-  {
-   "period": "2025.06",
-   "revenue": 209.0,
-   "op_income": 4.0,
-   "net_income": 6.0,
-   "op_margin": 0.0176,
-   "roe": -0.005699999999999999,
-   "debt_ratio": 0.5817
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 117.0,
-  "per": 11.38,
-  "pbr": 0.24,
-  "dividend_yield": 0.0479,
-  "roe": 0.0223,
-  "debt_ratio": 0.5378000000000001,
-  "op_margin": 0.0425
+  "market_cap_eok": 134.0,
+  "per": 5.26,
+  "pbr": 0.28,
+  "dividend_yield": 0.0478,
+  "roe": 0.056799999999999996,
+  "debt_ratio": 0.508,
+  "op_margin": 0.0255
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   1105.0
-  ],
   [
    "2025-11-21",
    988.0
@@ -275,13 +271,17 @@
    738.0
   ],
   [
-   "2026-11-23",
-   626.0
+   "2026-11-27",
+   628.0
+  ],
+  [
+   "2026-11-30",
+   716.0
   ]
  ],
  "code": "048830",
  "name": "엔피케이",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

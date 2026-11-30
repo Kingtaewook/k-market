@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 2587.0,
+   "op_income": 238.0,
+   "net_income": 143.0,
+   "op_margin": 0.0919,
+   "roe": 0.10289999999999999,
+   "debt_ratio": 0.3864
+  },
+  {
    "period": "2026.06",
    "revenue": 2589.0,
    "op_income": 261.0,
@@ -35,37 +44,24 @@
    "op_margin": 0.1093,
    "roe": 0.09949999999999999,
    "debt_ratio": 0.3954
-  },
-  {
-   "period": "2025.06",
-   "revenue": 2335.0,
-   "op_income": 221.0,
-   "net_income": 181.0,
-   "op_margin": 0.09480000000000001,
-   "roe": 0.1016,
-   "debt_ratio": 0.38299999999999995
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 11285.0,
-  "per": 14.79,
-  "cns_per": 13.92,
+  "market_cap_eok": 11805.0,
+  "per": 16.94,
+  "cns_per": 14.56,
   "cns_eps": 1792.0,
-  "pbr": 1.62,
-  "dividend_yield": 0.008,
+  "pbr": 1.66,
+  "dividend_yield": 0.0079,
   "target": 30800.0,
   "recomm": 4.0,
-  "roe": 0.11539999999999999,
-  "debt_ratio": 0.4012,
-  "op_margin": 0.1008
+  "roe": 0.10289999999999999,
+  "debt_ratio": 0.3864,
+  "op_margin": 0.0919
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   18000.0
-  ],
   [
    "2025-11-21",
    18250.0
@@ -279,13 +275,17 @@
    25150.0
   ],
   [
-   "2026-11-23",
-   24950.0
+   "2026-11-27",
+   25350.0
+  ],
+  [
+   "2026-11-30",
+   26100.0
   ]
  ],
  "code": "086450",
  "name": "동국제약",
  "market": "KOSDAQ GLOBAL",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 98.0,
+   "op_income": -11.0,
+   "net_income": -19.0,
+   "op_margin": -0.10779999999999999,
+   "roe": -0.0658,
+   "debt_ratio": 0.239
+  },
+  {
    "period": "2026.06",
    "revenue": 92.0,
    "op_income": -12.0,
@@ -35,31 +44,18 @@
    "op_margin": -0.1144,
    "roe": -0.1093,
    "debt_ratio": 0.2536
-  },
-  {
-   "period": "2025.06",
-   "revenue": 67.0,
-   "op_income": -14.0,
-   "net_income": -16.0,
-   "op_margin": -0.2075,
-   "roe": -0.11199999999999999,
-   "debt_ratio": 0.1561
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 209.0,
-  "pbr": 0.48,
-  "roe": -0.0446,
-  "debt_ratio": 0.2638,
-  "op_margin": -0.1333
+  "market_cap_eok": 204.0,
+  "pbr": 0.53,
+  "roe": -0.0658,
+  "debt_ratio": 0.239,
+  "op_margin": -0.10779999999999999
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   1896.0
-  ],
   [
    "2025-11-21",
    1769.0
@@ -273,13 +269,17 @@
    1390.0
   ],
   [
-   "2026-11-23",
-   1379.0
+   "2026-11-27",
+   1355.0
+  ],
+  [
+   "2026-11-30",
+   1344.0
   ]
  ],
  "code": "101400",
  "name": "엔시트론",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

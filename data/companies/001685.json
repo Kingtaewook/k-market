@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 11793.0,
+   "op_income": 413.0,
+   "net_income": 58.0,
+   "op_margin": 0.035,
+   "roe": -0.2547,
+   "debt_ratio": 2.0848
+  },
+  {
    "period": "2026.06",
    "revenue": 11658.0,
    "op_income": 465.0,
@@ -20,49 +29,36 @@
   },
   {
    "period": "2025.12",
-   "revenue": 10494.0,
-   "op_income": 203.0,
+   "revenue": 10492.0,
+   "op_income": 251.0,
    "net_income": -3721.0,
-   "op_margin": 0.019299999999999998,
+   "op_margin": 0.0239,
    "roe": -0.2441,
    "debt_ratio": 2.1717
   },
   {
    "period": "2025.09",
-   "revenue": 11454.0,
-   "op_income": 509.0,
+   "revenue": 11455.0,
+   "op_income": 474.0,
    "net_income": 224.0,
-   "op_margin": 0.0444,
+   "op_margin": 0.0414,
    "roe": 0.0592,
    "debt_ratio": 1.4019
-  },
-  {
-   "period": "2025.06",
-   "revenue": 10762.0,
-   "op_income": 400.0,
-   "net_income": 182.0,
-   "op_margin": 0.037200000000000004,
-   "roe": 0.0713,
-   "debt_ratio": 1.4115
   }
  ],
  "fundamentals": {
   "market_cap_eok": 190.0,
-  "pbr": 0.45,
+  "pbr": 0.47,
   "dividend_yield": 0.0621,
   "target": 35000.0,
   "recomm": 4.0,
-  "roe": -0.2389,
-  "debt_ratio": 2.0341,
-  "op_margin": 0.0398
+  "roe": -0.2547,
+  "debt_ratio": 2.0848,
+  "op_margin": 0.035
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   16930.0
-  ],
   [
    "2025-11-21",
    16820.0
@@ -276,13 +272,17 @@
    13900.0
   ],
   [
-   "2026-11-23",
+   "2026-11-27",
    13850.0
+  ],
+  [
+   "2026-11-30",
+   13900.0
   ]
  ],
  "code": "001685",
  "name": "대상우",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

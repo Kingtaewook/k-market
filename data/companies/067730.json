@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 126.0,
+   "op_income": 9.0,
+   "net_income": 5.0,
+   "op_margin": 0.07,
+   "roe": 0.16449999999999998,
+   "debt_ratio": 0.4075
+  },
+  {
    "period": "2026.06",
    "revenue": 121.0,
    "op_income": 8.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.0689,
    "roe": 0.1678,
    "debt_ratio": 0.4545
-  },
-  {
-   "period": "2025.06",
-   "revenue": 116.0,
-   "op_income": 8.0,
-   "net_income": 7.0,
-   "op_margin": 0.0716,
-   "roe": 0.16820000000000002,
-   "debt_ratio": 0.48469999999999996
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 201.0,
-  "per": 5.45,
-  "pbr": 0.93,
-  "dividend_yield": 0.0721,
-  "roe": 0.1809,
-  "debt_ratio": 0.4425,
-  "op_margin": 0.0645
+  "market_cap_eok": 210.0,
+  "per": 6.08,
+  "pbr": 0.96,
+  "dividend_yield": 0.0704,
+  "roe": 0.16449999999999998,
+  "debt_ratio": 0.4075,
+  "op_margin": 0.07
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   2725.0
-  ],
   [
    "2025-11-21",
    2655.0
@@ -275,13 +271,17 @@
    2125.0
   ],
   [
-   "2026-11-23",
-   2080.0
+   "2026-11-27",
+   2130.0
+  ],
+  [
+   "2026-11-30",
+   2170.0
   ]
  ],
  "code": "067730",
  "name": "로지시스",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

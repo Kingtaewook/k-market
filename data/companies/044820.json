@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 2410.0,
+   "op_income": 118.0,
+   "net_income": 156.0,
+   "op_margin": 0.0489,
+   "roe": 0.2842,
+   "debt_ratio": 2.0078
+  },
+  {
    "period": "2026.06",
    "revenue": 2390.0,
    "op_income": 163.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.0207,
    "roe": 0.05,
    "debt_ratio": 2.662
-  },
-  {
-   "period": "2025.06",
-   "revenue": 1637.0,
-   "op_income": 99.0,
-   "net_income": 73.0,
-   "op_margin": 0.0605,
-   "roe": 0.0669,
-   "debt_ratio": 2.5968
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 2214.0,
-  "per": 7.58,
-  "pbr": 0.68,
-  "dividend_yield": 0.0338,
-  "roe": 0.2245,
-  "debt_ratio": 2.0441,
-  "op_margin": 0.068
+  "market_cap_eok": 2444.0,
+  "per": 3.03,
+  "pbr": 0.76,
+  "dividend_yield": 0.0313,
+  "roe": 0.2842,
+  "debt_ratio": 2.0078,
+  "op_margin": 0.0489
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   14000.0
-  ],
   [
    "2025-11-21",
    14630.0
@@ -275,13 +271,17 @@
    23050.0
   ],
   [
-   "2026-11-23",
-   23050.0
+   "2026-11-27",
+   25000.0
+  ],
+  [
+   "2026-11-30",
+   25450.0
   ]
  ],
  "code": "044820",
  "name": "코스맥스비티아이",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

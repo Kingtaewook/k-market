@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 174.0,
+   "op_income": 11.0,
+   "net_income": 7.0,
+   "op_margin": 0.0629,
+   "roe": -0.020099999999999996,
+   "debt_ratio": 2.0783
+  },
+  {
    "period": "2026.06",
    "revenue": 212.0,
    "op_income": 50.0,
@@ -35,31 +44,18 @@
    "op_margin": 0.4508,
    "roe": -0.40159999999999996,
    "debt_ratio": 2.51
-  },
-  {
-   "period": "2025.06",
-   "revenue": 194.0,
-   "op_income": 0.0,
-   "net_income": 36.0,
-   "op_margin": 0.0002,
-   "roe": -0.4512,
-   "debt_ratio": 2.5402
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 476.0,
-  "pbr": 0.43,
-  "roe": -0.0126,
-  "debt_ratio": 2.093,
-  "op_margin": 0.2341
+  "market_cap_eok": 516.0,
+  "pbr": 0.46,
+  "roe": -0.020099999999999996,
+  "debt_ratio": 2.0783,
+  "op_margin": 0.0629
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   994.0
-  ],
   [
    "2025-11-21",
    1000.0
@@ -273,13 +269,17 @@
    1050.0
   ],
   [
-   "2026-11-23",
-   1080.0
+   "2026-11-27",
+   1175.0
+  ],
+  [
+   "2026-11-30",
+   1171.0
   ]
  ],
  "code": "127710",
  "name": "아시아경제",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

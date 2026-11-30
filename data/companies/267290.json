@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 4309.0,
+   "op_income": 71.0,
+   "net_income": 74.0,
+   "op_margin": 0.016399999999999998,
+   "roe": 0.08,
+   "debt_ratio": 0.8140999999999999
+  },
+  {
    "period": "2026.06",
    "revenue": 4475.0,
    "op_income": 71.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.0123,
    "roe": 0.0682,
    "debt_ratio": 0.6523
-  },
-  {
-   "period": "2025.06",
-   "revenue": 3367.0,
-   "op_income": 29.0,
-   "net_income": 46.0,
-   "op_margin": 0.0086,
-   "roe": 0.0643,
-   "debt_ratio": 0.6767
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1253.0,
-  "per": 3.38,
-  "pbr": 0.25,
-  "dividend_yield": 0.0412,
-  "roe": 0.0774,
-  "debt_ratio": 0.8797,
-  "op_margin": 0.0158
+  "market_cap_eok": 1285.0,
+  "per": 3.22,
+  "pbr": 0.26,
+  "dividend_yield": 0.0401,
+  "roe": 0.08,
+  "debt_ratio": 0.8140999999999999,
+  "op_margin": 0.016399999999999998
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   21300.0
-  ],
   [
    "2025-11-21",
    21150.0
@@ -275,13 +271,17 @@
    21600.0
   ],
   [
-   "2026-11-23",
-   21250.0
+   "2026-11-27",
+   21950.0
+  ],
+  [
+   "2026-11-30",
+   21800.0
   ]
  ],
  "code": "267290",
  "name": "경동도시가스",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 4343.0,
+   "op_income": 220.0,
+   "net_income": 193.0,
+   "op_margin": 0.0508,
+   "roe": 0.0793,
+   "debt_ratio": 0.8157
+  },
+  {
    "period": "2026.06",
    "revenue": 4785.0,
    "op_income": 186.0,
@@ -35,37 +44,24 @@
    "op_margin": 0.048799999999999996,
    "roe": 0.0645,
    "debt_ratio": 0.6096
-  },
-  {
-   "period": "2025.06",
-   "revenue": 4348.0,
-   "op_income": 236.0,
-   "net_income": 194.0,
-   "op_margin": 0.054400000000000004,
-   "roe": 0.0683,
-   "debt_ratio": 0.6409999999999999
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 8075.0,
-  "per": 10.16,
-  "cns_per": 12.82,
+  "market_cap_eok": 8282.0,
+  "per": 10.59,
+  "cns_per": 13.15,
   "cns_eps": 4564.0,
-  "pbr": 0.76,
-  "dividend_yield": 0.0086,
-  "target": 94667.0,
+  "pbr": 0.77,
+  "dividend_yield": 0.0085,
+  "target": 84800.0,
   "recomm": 4.0,
-  "roe": 0.0824,
-  "debt_ratio": 0.8326,
-  "op_margin": 0.038900000000000004
+  "roe": 0.0793,
+  "debt_ratio": 0.8157,
+  "op_margin": 0.0508
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   86700.0
-  ],
   [
    "2025-11-21",
    84900.0
@@ -279,13 +275,17 @@
    61200.0
   ],
   [
-   "2026-11-23",
-   58500.0
+   "2026-11-27",
+   58200.0
+  ],
+  [
+   "2026-11-30",
+   60000.0
   ]
  ],
  "code": "185750",
  "name": "종근당",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

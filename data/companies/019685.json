@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 1633.0,
+   "op_income": -14.0,
+   "net_income": -96.0,
+   "op_margin": -0.0084,
+   "roe": -0.1668,
+   "debt_ratio": 1.1681
+  },
+  {
    "period": "2026.06",
    "revenue": 1586.0,
    "op_income": -37.0,
@@ -35,32 +44,19 @@
    "op_margin": -0.0002,
    "roe": -0.0381,
    "debt_ratio": 0.9533
-  },
-  {
-   "period": "2025.06",
-   "revenue": 1625.0,
-   "op_income": 0.0,
-   "net_income": -28.0,
-   "op_margin": 0.0003,
-   "roe": -0.022799999999999997,
-   "debt_ratio": 0.9501999999999999
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 94.0,
-  "pbr": 0.15,
-  "dividend_yield": 0.124,
-  "roe": -0.1329,
-  "debt_ratio": 1.1539,
-  "op_margin": -0.0235
+  "market_cap_eok": 95.5,
+  "pbr": 0.16,
+  "dividend_yield": 0.1231,
+  "roe": -0.1668,
+  "debt_ratio": 1.1681,
+  "op_margin": -0.0084
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   2440.0
-  ],
   [
    "2025-11-21",
    2434.0
@@ -274,13 +270,17 @@
    998.0
   ],
   [
-   "2026-11-23",
-   968.0
+   "2026-11-27",
+   971.0
+  ],
+  [
+   "2026-11-30",
+   983.0
   ]
  ],
  "code": "019685",
  "name": "대교우B",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

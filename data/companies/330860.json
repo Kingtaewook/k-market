@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 312.0,
+   "op_income": 44.0,
+   "net_income": 90.0,
+   "op_margin": 0.1421,
+   "roe": 0.1382,
+   "debt_ratio": 0.8957999999999999
+  },
+  {
    "period": "2026.06",
    "revenue": 309.0,
    "op_income": 51.0,
@@ -35,34 +44,21 @@
    "op_margin": 0.0381,
    "roe": -0.0518,
    "debt_ratio": 0.7802
-  },
-  {
-   "period": "2025.06",
-   "revenue": 325.0,
-   "op_income": 46.0,
-   "net_income": 16.0,
-   "op_margin": 0.14029999999999998,
-   "roe": -0.0756,
-   "debt_ratio": 0.7184
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1923.0,
-  "per": 12.86,
-  "pbr": 1.06,
+  "market_cap_eok": 2119.0,
+  "per": 8.64,
+  "pbr": 1.12,
   "target": 47000.0,
   "recomm": 4.0,
-  "roe": 0.0863,
-  "debt_ratio": 0.6615000000000001,
-  "op_margin": 0.165
+  "roe": 0.1382,
+  "debt_ratio": 0.8957999999999999,
+  "op_margin": 0.1421
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   18400.0
-  ],
   [
    "2025-11-21",
    16800.0
@@ -276,13 +272,17 @@
    16660.0
   ],
   [
-   "2026-11-23",
-   15780.0
+   "2026-11-27",
+   16000.0
+  ],
+  [
+   "2026-11-30",
+   17390.0
   ]
  ],
  "code": "330860",
  "name": "네패스아크",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

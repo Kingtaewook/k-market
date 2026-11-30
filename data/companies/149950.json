@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 153.0,
+   "op_income": 7.0,
+   "net_income": 2.0,
+   "op_margin": 0.0472,
+   "roe": 0.0345,
+   "debt_ratio": 0.0616
+  },
+  {
    "period": "2026.06",
    "revenue": 169.0,
    "op_income": 3.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.1448,
    "roe": 0.0155,
    "debt_ratio": 0.0702
-  },
-  {
-   "period": "2025.06",
-   "revenue": 184.0,
-   "op_income": 13.0,
-   "net_income": 16.0,
-   "op_margin": 0.0717,
-   "roe": -0.0005,
-   "debt_ratio": 0.0617
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1117.0,
-  "per": 14.41,
-  "pbr": 0.74,
-  "dividend_yield": 0.0245,
-  "roe": 0.0542,
-  "debt_ratio": 0.0572,
-  "op_margin": 0.0199
+  "market_cap_eok": 1312.0,
+  "per": 25.26,
+  "pbr": 0.87,
+  "dividend_yield": 0.0218,
+  "roe": 0.0345,
+  "debt_ratio": 0.0616,
+  "op_margin": 0.0472
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   9050.0
-  ],
   [
    "2025-11-21",
    8990.0
@@ -275,13 +271,17 @@
    8220.0
   ],
   [
-   "2026-11-23",
-   8170.0
+   "2026-11-27",
+   9110.0
+  ],
+  [
+   "2026-11-30",
+   9600.0
   ]
  ],
  "code": "149950",
  "name": "아바텍",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

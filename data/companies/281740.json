@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 398.0,
+   "op_income": 53.0,
+   "net_income": 9.0,
+   "op_margin": 0.1324,
+   "roe": 0.0993,
+   "debt_ratio": 1.7416
+  },
+  {
    "period": "2026.06",
    "revenue": 372.0,
    "op_income": 61.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.0382,
    "roe": 0.1013,
    "debt_ratio": 1.7228999999999999
-  },
-  {
-   "period": "2025.06",
-   "revenue": 312.0,
-   "op_income": 43.0,
-   "net_income": 11.0,
-   "op_margin": 0.139,
-   "roe": 0.12269999999999999,
-   "debt_ratio": 1.7630000000000001
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 6238.0,
-  "per": 45.41,
-  "pbr": 4.1,
-  "dividend_yield": 0.0032,
-  "roe": 0.0974,
-  "debt_ratio": 1.6562000000000001,
-  "op_margin": 0.1634
+  "market_cap_eok": 8644.0,
+  "per": 61.74,
+  "pbr": 5.66,
+  "dividend_yield": 0.0024,
+  "roe": 0.0993,
+  "debt_ratio": 1.7416,
+  "op_margin": 0.1324
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   13810.0
-  ],
   [
    "2025-11-21",
    12630.0
@@ -275,13 +271,17 @@
    9700.0
   ],
   [
-   "2026-11-23",
-   9490.0
+   "2026-11-27",
+   12320.0
+  ],
+  [
+   "2026-11-30",
+   13150.0
   ]
  ],
  "code": "281740",
  "name": "레이크머티리얼즈",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

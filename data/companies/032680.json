@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 172.0,
+   "op_income": 3.0,
+   "net_income": -25.0,
+   "op_margin": 0.015300000000000001,
+   "roe": -0.0334,
+   "debt_ratio": 0.3271
+  },
+  {
    "period": "2026.06",
    "revenue": 132.0,
    "op_income": 5.0,
@@ -35,31 +44,18 @@
    "op_margin": 0.0207,
    "roe": -0.1246,
    "debt_ratio": 0.4673
-  },
-  {
-   "period": "2025.06",
-   "revenue": 103.0,
-   "op_income": 3.0,
-   "net_income": -12.0,
-   "op_margin": 0.0297,
-   "roe": -0.10800000000000001,
-   "debt_ratio": 0.414
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 213.0,
-  "pbr": 0.35,
-  "roe": -0.0045000000000000005,
-  "debt_ratio": 0.354,
-  "op_margin": 0.0354
+  "market_cap_eok": 199.0,
+  "pbr": 0.4,
+  "roe": -0.0334,
+  "debt_ratio": 0.3271,
+  "op_margin": 0.015300000000000001
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   1345.0
-  ],
   [
    "2025-11-21",
    1335.0
@@ -273,13 +269,17 @@
    929.0
   ],
   [
-   "2026-11-23",
-   924.0
+   "2026-11-27",
+   855.0
+  ],
+  [
+   "2026-11-30",
+   861.0
   ]
  ],
  "code": "032680",
  "name": "소프트센",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

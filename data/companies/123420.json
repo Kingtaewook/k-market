@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 303.0,
+   "op_income": 21.0,
+   "net_income": -24.0,
+   "op_margin": 0.0679,
+   "roe": 0.0191,
+   "debt_ratio": 0.1736
+  },
+  {
    "period": "2026.06",
    "revenue": 322.0,
    "op_income": 26.0,
@@ -35,32 +44,19 @@
    "op_margin": 0.10890000000000001,
    "roe": 0.185,
    "debt_ratio": 0.14859999999999998
-  },
-  {
-   "period": "2025.06",
-   "revenue": 296.0,
-   "op_income": 25.0,
-   "net_income": 136.0,
-   "op_margin": 0.08289999999999999,
-   "roe": 0.1678,
-   "debt_ratio": 0.1114
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 496.0,
-  "per": 4.57,
-  "pbr": 0.18,
-  "roe": 0.0421,
-  "debt_ratio": 0.1769,
-  "op_margin": 0.0806
+  "market_cap_eok": 529.0,
+  "per": 10.41,
+  "pbr": 0.19,
+  "roe": 0.0191,
+  "debt_ratio": 0.1736,
+  "op_margin": 0.0679
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   8820.0
-  ],
   [
    "2025-11-21",
    8060.0
@@ -274,13 +270,17 @@
    5110.0
   ],
   [
-   "2026-11-23",
-   4765.0
+   "2026-11-27",
+   4990.0
+  ],
+  [
+   "2026-11-30",
+   5090.0
   ]
  ],
  "code": "123420",
  "name": "위메이드플레이",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 148.0,
+   "op_income": 19.0,
+   "net_income": 40.0,
+   "op_margin": 0.1298,
+   "roe": 0.086,
+   "debt_ratio": 0.1975
+  },
+  {
    "period": "2026.06",
    "revenue": 134.0,
    "op_income": 14.0,
@@ -35,32 +44,19 @@
    "op_margin": 0.113,
    "roe": null,
    "debt_ratio": 0.20199999999999999
-  },
-  {
-   "period": "2025.06",
-   "revenue": 48.0,
-   "op_income": 2.0,
-   "net_income": 17.0,
-   "op_margin": 0.033,
-   "roe": null,
-   "debt_ratio": 0.2102
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1246.0,
-  "per": 10.97,
-  "pbr": 0.88,
-  "roe": 0.085,
-  "debt_ratio": 0.2122,
-  "op_margin": 0.1035
+  "market_cap_eok": 1424.0,
+  "per": 12.08,
+  "pbr": 0.98,
+  "roe": 0.086,
+  "debt_ratio": 0.1975,
+  "op_margin": 0.1298
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   897.0
-  ],
   [
    "2025-11-21",
    890.0
@@ -274,13 +270,17 @@
    2000.0
   ],
   [
-   "2026-11-23",
-   2030.0
+   "2026-11-27",
+   2220.0
+  ],
+  [
+   "2026-11-30",
+   2320.0
   ]
  ],
  "code": "036170",
  "name": "에이치엠넥스",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 21331.0,
+   "op_income": 1102.0,
+   "net_income": 558.0,
+   "op_margin": 0.051699999999999996,
+   "roe": 0.0867,
+   "debt_ratio": 1.7687
+  },
+  {
    "period": "2026.06",
    "revenue": 24162.0,
    "op_income": 1888.0,
@@ -35,37 +44,24 @@
    "op_margin": 0.0279,
    "roe": 0.043899999999999995,
    "debt_ratio": 1.9487
-  },
-  {
-   "period": "2025.06",
-   "revenue": 18892.0,
-   "op_income": 733.0,
-   "net_income": 214.0,
-   "op_margin": 0.0388,
-   "roe": 0.0574,
-   "debt_ratio": 2.1439
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 10451.0,
-  "per": 7.48,
-  "cns_per": 4.36,
+  "market_cap_eok": 11663.0,
+  "per": 8.34,
+  "cns_per": 4.87,
   "cns_eps": 55374.0,
-  "pbr": 0.59,
-  "dividend_yield": 0.0418,
+  "pbr": 0.7,
+  "dividend_yield": 0.0385,
   "target": 428000.0,
   "recomm": 4.0,
-  "roe": 0.0719,
-  "debt_ratio": 1.8818000000000001,
-  "op_margin": 0.0781
+  "roe": 0.0867,
+  "debt_ratio": 1.7687,
+  "op_margin": 0.051699999999999996
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   222000.0
-  ],
   [
    "2025-11-21",
    222000.0
@@ -279,13 +275,17 @@
    253500.0
   ],
   [
-   "2026-11-23",
-   241500.0
+   "2026-11-27",
+   263500.0
+  ],
+  [
+   "2026-11-30",
+   269500.0
   ]
  ],
  "code": "298020",
  "name": "효성티앤씨",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

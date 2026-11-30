@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 249.0,
+   "op_income": -10.0,
+   "net_income": -23.0,
+   "op_margin": -0.0384,
+   "roe": 0.4989,
+   "debt_ratio": 1.1553
+  },
+  {
    "period": "2026.06",
    "revenue": 263.0,
    "op_income": 4.0,
@@ -35,32 +44,19 @@
    "op_margin": -0.3701,
    "roe": -0.12960000000000002,
    "debt_ratio": 1.3448
-  },
-  {
-   "period": "2025.06",
-   "revenue": 45.0,
-   "op_income": -2.0,
-   "net_income": 2.0,
-   "op_margin": -0.051399999999999994,
-   "roe": -0.1459,
-   "debt_ratio": 1.7226
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 204.0,
-  "per": 0.6,
-  "pbr": 0.25,
-  "roe": 0.5483,
-  "debt_ratio": 1.3407,
-  "op_margin": 0.0165
+  "market_cap_eok": 215.0,
+  "per": 0.66,
+  "pbr": 0.29,
+  "roe": 0.4989,
+  "debt_ratio": 1.1553,
+  "op_margin": -0.0384
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   2420.0
-  ],
   [
    "2025-11-21",
    2355.0
@@ -274,13 +270,17 @@
    1074.0
   ],
   [
-   "2026-11-23",
-   1038.0
+   "2026-11-27",
+   1056.0
+  ],
+  [
+   "2026-11-30",
+   1093.0
   ]
  ],
  "code": "000040",
  "name": "다이나맥",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

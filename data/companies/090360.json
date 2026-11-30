@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-20",
-   67000.0
-  ],
-  [
    "2025-11-21",
    63400.0
   ],
@@ -999,17 +995,21 @@
   [
    "2026-11-27",
    65100.0
+  ],
+  [
+   "2026-11-30",
+   70100.0
   ]
  ],
  "price": {
-  "close": 65100.0,
-  "r1m": 0.020376175548589393,
-  "r3m": -0.1643132220795892,
-  "pos52": 0.14492171818546767,
+  "close": 70100.0,
+  "r1m": 0.21280276816609,
+  "r3m": -0.1035805626598465,
+  "pos52": 0.1850662384584504,
   "hi52": 171600.0,
   "lo52": 47050.0,
-  "vol20": 59570.3,
-  "last_date": "2026-11-27"
+  "vol20": 66708.7,
+  "last_date": "2026-11-30"
  },
  "quarters": [
   {
@@ -1059,9 +1059,9 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 6347.0,
+  "market_cap_eok": 6835.0,
   "per": 1530.0,
-  "pbr": 7.14,
+  "pbr": 7.82,
   "roe": -0.0052,
   "debt_ratio": 0.2863,
   "op_margin": 0.0077
@@ -1069,6 +1069,61 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-11-30",
+   "time": null,
+   "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
+   "source": "DART 공시",
+   "summary": "로보스타",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000521",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "17:30",
+   "title": "연말만 되면 주가 들썩이더니…일주일 새 30% 뛴 '이 종목'",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%B0%EB%A7%90%EB%A7%8C%20%EB%90%98%EB%A9%B4%20%EC%A3%BC%EA%B0%80%20%EB%93%A4%EC%8D%A9%EC%9D%B4%EB%8D%94%EB%8B%88%E2%80%A6%EC%9D%BC%EC%A3%BC%EC%9D%BC%20%EC%83%88%2030%25%20%EB%9B%B4%20%27%EC%9D%B4%20%EC%A2%85%EB%AA%A9%27",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "09:06",
+   "title": "원익홀딩스(030530) +10.10%, 더코디 +8.94%, 로보스타 +7.98%, 주성엔지니어링 +7.52%, 이엘씨 +7.38%",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9B%90%EC%9D%B5%ED%99%80%EB%94%A9%EC%8A%A4%28030530%29%20%2B10.10%25%2C%20%EB%8D%94%EC%BD%94%EB%94%94%20%2B8.94%25%2C%20%EB%A1%9C%EB%B3%B4%EC%8A%A4%ED%83%80%20%2B7.98%25%2C%20%EC%A3%BC%EC%84%B1%EC%97%94%EC%A7%80%EB%8B%88%EC%96%B4%EB%A7%81%20%2B7.5",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "09:05",
+   "title": "예선테크(250930) +26.12%, 파인텍 +26.33%, 엘디티 +17.20%, 베셀 +11.24%, 로보스타 +8.74%",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%88%EC%84%A0%ED%85%8C%ED%81%AC%28250930%29%20%2B26.12%25%2C%20%ED%8C%8C%EC%9D%B8%ED%85%8D%20%2B26.33%25%2C%20%EC%97%98%EB%94%94%ED%8B%B0%20%2B17.20%25%2C%20%EB%B2%A0%EC%85%80%20%2B11.24%25%2C%20",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "09:03",
+   "title": "더코디(224060) +8.87%, 로보스타 +8.44%, 피에스케이홀딩스 +7.47%, 원익홀딩스 +7.67%, 엑시콘 +5.73%",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%8D%94%EC%BD%94%EB%94%94%28224060%29%20%2B8.87%25%2C%20%EB%A1%9C%EB%B3%B4%EC%8A%A4%ED%83%80%20%2B8.44%25%2C%20%ED%94%BC%EC%97%90%EC%8A%A4%EC%BC%80%EC%9D%B4%ED%99%80%EB%94%A9%EC%8A%A4%20%2B7.47%25%2C%20%EC%9B%90%EC%9D%B5%ED%99%80%EB%94%A9%EC%8A%A4%20%2B7.6",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-11-27",
    "time": null,
@@ -1079,68 +1134,19 @@
    "impact": "중립",
    "auto": true,
    "kind": "공시"
-  },
-  {
-   "date": "2026-11-27",
-   "time": "16:36",
-   "title": "로보스타, 주식등의 대량보유자 소유주식수 변동",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%A1%9C%EB%B3%B4%EC%8A%A4%ED%83%80%2C%20%EC%A3%BC%EC%8B%9D%EB%93%B1%EC%9D%98%20%EB%8C%80%EB%9F%89%EB%B3%B4%EC%9C%A0%EC%9E%90%20%EC%86%8C%EC%9C%A0%EC%A3%BC%EC%8B%9D%EC%88%98%20%EB%B3%80%EB%8F%99",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-24",
-   "time": "09:12",
-   "title": "유진로봇(056080) +9.11%, 로보스타 +8.80%, 클로봇 +8.02%, 씨이랩 +7.44%, 고영 +7.31%",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9C%A0%EC%A7%84%EB%A1%9C%EB%B4%87%28056080%29%20%2B9.11%25%2C%20%EB%A1%9C%EB%B3%B4%EC%8A%A4%ED%83%80%20%2B8.80%25%2C%20%ED%81%B4%EB%A1%9C%EB%B4%87%20%2B8.02%25%2C%20%EC%94%A8%EC%9D%B4%EB%9E%A9%20%2B7.44%25%2C%20%EA%B3%A0%EC%98%81",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-23",
-   "time": "09:27",
-   "title": "찬바람 불자 주가 들썩…21% 급등한 '의외의 종목'",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%B0%AC%EB%B0%94%EB%9E%8C%20%EB%B6%88%EC%9E%90%20%EC%A3%BC%EA%B0%80%20%EB%93%A4%EC%8D%A9%E2%80%A621%25%20%EA%B8%89%EB%93%B1%ED%95%9C%20%27%EC%9D%98%EC%99%B8%EC%9D%98%20%EC%A2%85%EB%AA%A9%27",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-18",
-   "time": "16:05",
-   "title": "하루 만에 ‘5천피’ 탈환…엔비디아 호실적 훈풍에 삼전닉스 ‘쑥’",
-   "source": "매일경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%98%EB%A3%A8%20%EB%A7%8C%EC%97%90%20%E2%80%985%EC%B2%9C%ED%94%BC%E2%80%99%20%ED%83%88%ED%99%98%E2%80%A6%EC%97%94%EB%B9%84%EB%94%94%EC%95%84%20%ED%98%B8%EC%8B%A4%EC%A0%81%20%ED%9B%88%ED%92%8D%EC%97%90%20%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4%20%E2%80%98%EC%91%A5%E2%80%99",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-18",
-   "time": "12:59",
-   "title": "변동성완화장치(VI) 발동 종목, 발동시간 기준",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B3%80%EB%8F%99%EC%84%B1%EC%99%84%ED%99%94%EC%9E%A5%EC%B9%98%28VI%29%20%EB%B0%9C%EB%8F%99%20%EC%A2%85%EB%AA%A9%2C%20%EB%B0%9C%EB%8F%99%EC%8B%9C%EA%B0%84%20%EA%B8%B0%EC%A4%80",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "090360",
  "name": "로보스타",
  "market": "KOSDAQ",
- "as_of": "2026-11-27",
+ "as_of": "2026-11-30",
  "disclosures": [
+  {
+   "date": "2026-11-30",
+   "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000521",
+   "impact": "중립"
+  },
   {
    "date": "2026-11-27",
    "title": "주식등의대량보유상황보고서(약식)",
@@ -1149,14 +1155,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-02",
-   -1978.0,
-   3261.0,
-   -1253.0,
-   59000.0,
-   0.0576
-  ],
   [
    "2026-11-03",
    -6003.0,
@@ -1307,7 +1305,15 @@
    27817.0,
    -33336.0,
    65100.0,
-   0.0556
+   0.058899999999999994
+  ],
+  [
+   "2026-11-30",
+   -32772.0,
+   15905.0,
+   17049.0,
+   70100.0,
+   0.0555
   ]
  ],
  "tracked": true

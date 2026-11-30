@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 3449.0,
+   "op_income": 506.0,
+   "net_income": 348.0,
+   "op_margin": 0.1467,
+   "roe": 0.1229,
+   "debt_ratio": 0.21969999999999998
+  },
+  {
    "period": "2026.06",
    "revenue": 3120.0,
    "op_income": 460.0,
@@ -35,37 +44,24 @@
    "op_margin": 0.1426,
    "roe": 0.066,
    "debt_ratio": 0.2722
-  },
-  {
-   "period": "2025.06",
-   "revenue": 2288.0,
-   "op_income": 202.0,
-   "net_income": 126.0,
-   "op_margin": 0.0882,
-   "roe": 0.07150000000000001,
-   "debt_ratio": 0.2585
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 18552.0,
-  "per": 14.53,
-  "cns_per": 11.06,
-  "cns_eps": 21572.0,
-  "pbr": 1.59,
-  "dividend_yield": 0.009899999999999999,
-  "target": 513333.0,
+  "market_cap_eok": 21430.0,
+  "per": 16.0,
+  "cns_per": 12.85,
+  "cns_eps": 21439.0,
+  "pbr": 1.85,
+  "dividend_yield": 0.0089,
+  "target": 500000.0,
   "recomm": 4.0,
-  "roe": 0.11810000000000001,
-  "debt_ratio": 0.21989999999999998,
-  "op_margin": 0.1475
+  "roe": 0.1229,
+  "debt_ratio": 0.21969999999999998,
+  "op_margin": 0.1467
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   268000.0
-  ],
   [
    "2025-11-21",
    230000.0
@@ -279,13 +275,17 @@
    238000.0
   ],
   [
-   "2026-11-23",
-   238500.0
+   "2026-11-27",
+   265000.0
+  ],
+  [
+   "2026-11-30",
+   275500.0
   ]
  ],
  "code": "357780",
  "name": "솔브레인",
  "market": "KOSDAQ GLOBAL",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

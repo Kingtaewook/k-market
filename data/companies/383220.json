@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 4521.0,
+   "op_income": 1084.0,
+   "net_income": 659.0,
+   "op_margin": 0.2398,
+   "roe": 0.2556,
+   "debt_ratio": 0.2863
+  },
+  {
    "period": "2026.06",
    "revenue": 3996.0,
    "op_income": 865.0,
@@ -35,37 +44,24 @@
    "op_margin": 0.2699,
    "roe": 0.21989999999999998,
    "debt_ratio": 0.4285
-  },
-  {
-   "period": "2025.06",
-   "revenue": 3789.0,
-   "op_income": 840.0,
-   "net_income": 626.0,
-   "op_margin": 0.2218,
-   "roe": 0.223,
-   "debt_ratio": 0.30519999999999997
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 22065.0,
-  "per": 4.22,
-  "cns_per": 5.05,
+  "market_cap_eok": 23023.0,
+  "per": 4.69,
+  "cns_per": 5.27,
   "cns_eps": 11407.0,
-  "pbr": 1.05,
-  "dividend_yield": 0.046900000000000004,
+  "pbr": 1.07,
+  "dividend_yield": 0.0447,
   "target": 90875.0,
   "recomm": 4.0,
-  "roe": 0.2834,
-  "debt_ratio": 0.2667,
-  "op_margin": 0.2164
+  "roe": 0.2556,
+  "debt_ratio": 0.2863,
+  "op_margin": 0.2398
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   75200.0
-  ],
   [
    "2025-11-21",
    76200.0
@@ -279,13 +275,17 @@
    60700.0
   ],
   [
-   "2026-11-23",
-   57600.0
+   "2026-11-27",
+   60300.0
+  ],
+  [
+   "2026-11-30",
+   60100.0
   ]
  ],
  "code": "383220",
  "name": "F&F",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

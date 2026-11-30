@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 1040.0,
+   "op_income": 26.0,
+   "net_income": 22.0,
+   "op_margin": 0.025099999999999997,
+   "roe": 0.1522,
+   "debt_ratio": 1.6069
+  },
+  {
    "period": "2026.06",
    "revenue": 1014.0,
    "op_income": 23.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.0063,
    "roe": 0.0344,
    "debt_ratio": 1.6019999999999999
-  },
-  {
-   "period": "2025.06",
-   "revenue": 897.0,
-   "op_income": 3.0,
-   "net_income": 4.0,
-   "op_margin": 0.0029,
-   "roe": 0.0077,
-   "debt_ratio": 1.8038999999999998
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 205.0,
-  "per": 5.05,
-  "pbr": 0.46,
-  "dividend_yield": 0.052300000000000006,
-  "roe": 0.1024,
-  "debt_ratio": 1.8721,
-  "op_margin": 0.022400000000000003
+  "market_cap_eok": 230.0,
+  "per": 3.73,
+  "pbr": 0.49,
+  "dividend_yield": 0.0483,
+  "roe": 0.1522,
+  "debt_ratio": 1.6069,
+  "op_margin": 0.025099999999999997
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   2060.0
-  ],
   [
    "2025-11-21",
    1984.0
@@ -275,13 +271,17 @@
    1394.0
   ],
   [
-   "2026-11-23",
-   1339.0
+   "2026-11-27",
+   1444.0
+  ],
+  [
+   "2026-11-30",
+   1501.0
   ]
  ],
  "code": "051380",
  "name": "피씨디렉트",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

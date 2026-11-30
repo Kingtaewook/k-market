@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 127.0,
+   "op_income": 8.0,
+   "net_income": 8.0,
+   "op_margin": 0.0664,
+   "roe": 0.0178,
+   "debt_ratio": 0.6133
+  },
+  {
    "period": "2026.06",
    "revenue": 90.0,
    "op_income": 3.0,
@@ -35,32 +44,19 @@
    "op_margin": 0.278,
    "roe": -0.0124,
    "debt_ratio": 0.4537
-  },
-  {
-   "period": "2025.06",
-   "revenue": 144.0,
-   "op_income": 35.0,
-   "net_income": 35.0,
-   "op_margin": 0.2412,
-   "roe": -0.10060000000000001,
-   "debt_ratio": 0.6468
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 933.0,
-  "per": 41.76,
-  "pbr": 2.33,
-  "roe": 0.063,
-  "debt_ratio": 0.4506,
-  "op_margin": 0.0388
+  "market_cap_eok": 1070.0,
+  "per": 161.89,
+  "pbr": 2.62,
+  "roe": 0.0178,
+  "debt_ratio": 0.6133,
+  "op_margin": 0.0664
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   2385.0
-  ],
   [
    "2025-11-21",
    2200.0
@@ -274,13 +270,17 @@
    5010.0
   ],
   [
-   "2026-11-23",
-   5220.0
+   "2026-11-27",
+   5740.0
+  ],
+  [
+   "2026-11-30",
+   5990.0
   ]
  ],
  "code": "052860",
  "name": "아이앤씨",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 37.0,
+   "op_income": -14.0,
+   "net_income": -6.0,
+   "op_margin": -0.3699,
+   "roe": -0.33909999999999996,
+   "debt_ratio": 0.6709999999999999
+  },
+  {
    "period": "2026.06",
    "revenue": 78.0,
    "op_income": -5.0,
@@ -15,52 +24,39 @@
    "op_income": 5.0,
    "net_income": 6.0,
    "op_margin": 0.0478,
-   "roe": 0.09570000000000001,
+   "roe": 0.1293,
    "debt_ratio": 1.4051
   },
   {
    "period": "2025.12",
-   "revenue": 98.0,
-   "op_income": -5.0,
-   "net_income": -96.0,
-   "op_margin": -0.04650000000000001,
-   "roe": 0.0731,
+   "revenue": 222.0,
+   "op_income": 10.0,
+   "net_income": -88.0,
+   "op_margin": 0.0463,
+   "roe": 0.10710000000000001,
    "debt_ratio": 1.3588
   },
   {
    "period": "2025.09",
-   "revenue": 82.0,
-   "op_income": -9.0,
-   "net_income": 131.0,
-   "op_margin": -0.11019999999999999,
-   "roe": 0.447,
+   "revenue": 43.0,
+   "op_income": -12.0,
+   "net_income": 123.0,
+   "op_margin": -0.2725,
+   "roe": 0.4154,
    "debt_ratio": 1.1456
-  },
-  {
-   "period": "2025.06",
-   "revenue": 73.0,
-   "op_income": -9.0,
-   "net_income": -19.0,
-   "op_margin": -0.1258,
-   "roe": -0.1409,
-   "debt_ratio": 2.2954
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 371.0,
+  "market_cap_eok": 434.0,
   "per": 9.3,
-  "pbr": 1.28,
-  "roe": 0.162,
-  "debt_ratio": 1.4537,
-  "op_margin": -0.061900000000000004
+  "pbr": 1.61,
+  "roe": -0.33909999999999996,
+  "debt_ratio": 0.6709999999999999,
+  "op_margin": -0.3699
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   1373.0
-  ],
   [
    "2025-11-21",
    1590.0
@@ -274,13 +270,17 @@
    2230.0
   ],
   [
-   "2026-11-23",
-   2390.0
+   "2026-11-27",
+   2895.0
+  ],
+  [
+   "2026-11-30",
+   2795.0
   ]
  ],
  "code": "191410",
  "name": "육일씨엔에쓰",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

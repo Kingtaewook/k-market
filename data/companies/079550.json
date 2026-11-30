@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-20",
-   416500.0
-  ],
-  [
    "2025-11-21",
    402000.0
   ],
@@ -999,17 +995,21 @@
   [
    "2026-11-27",
    419000.0
+  ],
+  [
+   "2026-11-30",
+   435000.0
   ]
  ],
  "price": {
-  "close": 419000.0,
-  "r1m": -0.06263982102908272,
-  "r3m": -0.4291553133514986,
-  "pos52": 0.1658711217183771,
+  "close": 435000.0,
+  "r1m": 0.0635696821515892,
+  "r3m": -0.37319884726224783,
+  "pos52": 0.18496420047732698,
   "hi52": 1118000.0,
   "lo52": 280000.0,
-  "vol20": 160921.85,
-  "last_date": "2026-11-27"
+  "vol20": 163991.5,
+  "last_date": "2026-11-30"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 92180.0,
-  "per": 41.43,
-  "pbr": 5.81,
-  "dividend_yield": 0.0076,
+  "market_cap_eok": 95700.0,
+  "per": 43.01,
+  "pbr": 6.04,
+  "dividend_yield": 0.0070999999999999995,
   "roe": 0.1491,
   "debt_ratio": 4.5409,
   "op_margin": 0.06309999999999999,
-  "cns_per": 33.11,
+  "cns_per": 34.37,
   "cns_eps": 12655.0,
   "target": 677857.0,
   "recomm": 4.0
@@ -1075,68 +1075,68 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-11-27",
+   "date": "2026-11-30",
    "time": null,
-   "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
    "source": "DART 공시",
    "summary": "LIG디펜스앤에어로스페이스",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000716",
-   "impact": "중립",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800435",
+   "impact": "긍정",
    "auto": true,
    "kind": "공시"
   },
   {
-   "date": "2026-11-27",
-   "time": "23:43",
-   "title": "LIG D&A, 네덜란드 참전용사 방문…사진 기록?기념품 전달",
+   "date": "2026-11-30",
+   "time": "18:34",
+   "title": "美 쉴드 “韓기업과 자율비행?무인기 협력 확대”",
    "source": "서울경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=LIG%20D%26A%2C%20%EB%84%A4%EB%8D%9C%EB%9E%80%EB%93%9C%20%EC%B0%B8%EC%A0%84%EC%9A%A9%EC%82%AC%20%EB%B0%A9%EB%AC%B8%E2%80%A6%EC%82%AC%EC%A7%84%20%EA%B8%B0%EB%A1%9D%3F%EA%B8%B0%EB%85%90%ED%92%88%20%EC%A0%84%EB%8B%AC",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E7%BE%8E%20%EC%89%B4%EB%93%9C%20%E2%80%9C%E9%9F%93%EA%B8%B0%EC%97%85%EA%B3%BC%20%EC%9E%90%EC%9C%A8%EB%B9%84%ED%96%89%3F%EB%AC%B4%EC%9D%B8%EA%B8%B0%20%ED%98%91%EB%A0%A5%20%ED%99%95%EB%8C%80%E2%80%9D",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-11-27",
-   "time": "13:19",
-   "title": "[카드] 네덜란드 한국전 참전용사 찾은 LIG D&A",
-   "source": "인포스탁",
+   "date": "2026-11-30",
+   "time": "15:21",
+   "title": "기업공시 [11월 30일]",
+   "source": "서울경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%B9%B4%EB%93%9C%5D%20%EB%84%A4%EB%8D%9C%EB%9E%80%EB%93%9C%20%ED%95%9C%EA%B5%AD%EC%A0%84%20%EC%B0%B8%EC%A0%84%EC%9A%A9%EC%82%AC%20%EC%B0%BE%EC%9D%80%20LIG%20D%26A",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B8%B0%EC%97%85%EA%B3%B5%EC%8B%9C%20%5B11%EC%9B%94%2030%EC%9D%BC%5D",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-11-27",
-   "time": "11:06",
-   "title": "코스피 하락률 상위 20종목(직전 30분 기준)",
+   "date": "2026-11-30",
+   "time": "13:50",
+   "title": "라인메탈 목표치 22% 낮췄는데 주가는 3.3%↑…증권가 “방산주 추가 디레이팅 제한”",
    "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%ED%95%98%EB%9D%BD%EB%A5%A0%20%EC%83%81%EC%9C%84%2020%EC%A2%85%EB%AA%A9%28%EC%A7%81%EC%A0%84%2030%EB%B6%84%20%EA%B8%B0%EC%A4%80%29",
-   "impact": "주의",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%9D%BC%EC%9D%B8%EB%A9%94%ED%83%88%20%EB%AA%A9%ED%91%9C%EC%B9%98%2022%25%20%EB%82%AE%EC%B7%84%EB%8A%94%EB%8D%B0%20%EC%A3%BC%EA%B0%80%EB%8A%94%203.3%25%E2%86%91%E2%80%A6%EC%A6%9D%EA%B6%8C%EA%B0%80%20%E2%80%9C%EB%B0%A9%EC%82%B0%EC%A3%BC%20%EC%B6%94%EA%B0%80%20%EB%94%94%EB%A0%88%EC%9D%B4%ED%8C%85%20%EC%A0%9C%ED%95%9C%E2%80%9D",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-11-27",
-   "time": "10:40",
-   "title": "[특징주] 사우디 정유시설 피격에 방산·에너지株 '강세'",
-   "source": "뉴스핌",
+   "date": "2026-11-30",
+   "time": "13:23",
+   "title": "엘아이지디펜스앤에어로스페이스(주) (정정)단일판매ㆍ공급계약체결",
+   "source": "거래소 공시",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%8A%B9%EC%A7%95%EC%A3%BC%5D%20%EC%82%AC%EC%9A%B0%EB%94%94%20%EC%A0%95%EC%9C%A0%EC%8B%9C%EC%84%A4%20%ED%94%BC%EA%B2%A9%EC%97%90%20%EB%B0%A9%EC%82%B0%C2%B7%EC%97%90%EB%84%88%EC%A7%80%E6%A0%AA%20%27%EA%B0%95%EC%84%B8%27",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%98%EC%95%84%EC%9D%B4%EC%A7%80%EB%94%94%ED%8E%9C%EC%8A%A4%EC%95%A4%EC%97%90%EC%96%B4%EB%A1%9C%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4%28%EC%A3%BC%29%20%28%EC%A0%95%EC%A0%95%29%EB%8B%A8%EC%9D%BC%ED%8C%90%EB%A7%A4%E3%86%8D%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD%EC%B2%B4%EA%B2%B0",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-11-27",
-   "time": "10:39",
-   "title": "LIG D&A, 네덜란드 한국전 참전용사 방문…보훈활동 확대",
-   "source": "뉴스핌",
+   "date": "2026-11-30",
+   "time": "10:24",
+   "title": "라이콤, '천광' 레이저 모듈 첫 양산 수주…55억원 규모",
+   "source": "파이낸셜",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=LIG%20D%26A%2C%20%EB%84%A4%EB%8D%9C%EB%9E%80%EB%93%9C%20%ED%95%9C%EA%B5%AD%EC%A0%84%20%EC%B0%B8%EC%A0%84%EC%9A%A9%EC%82%AC%20%EB%B0%A9%EB%AC%B8%E2%80%A6%EB%B3%B4%ED%9B%88%ED%99%9C%EB%8F%99%20%ED%99%95%EB%8C%80",
-   "impact": "중립",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%9D%BC%EC%9D%B4%EC%BD%A4%2C%20%27%EC%B2%9C%EA%B4%91%27%20%EB%A0%88%EC%9D%B4%EC%A0%80%20%EB%AA%A8%EB%93%88%20%EC%B2%AB%20%EC%96%91%EC%82%B0%20%EC%88%98%EC%A3%BC%E2%80%A655%EC%96%B5%EC%9B%90%20%EA%B7%9C%EB%AA%A8",
+   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1144,8 +1144,14 @@
  "code": "079550",
  "name": "LIG넥스원",
  "market": "KOSPI",
- "as_of": "2026-11-27",
+ "as_of": "2026-11-30",
  "disclosures": [
+  {
+   "date": "2026-11-30",
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800435",
+   "impact": "긍정"
+  },
   {
    "date": "2026-11-27",
    "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
@@ -1154,14 +1160,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-02",
-   9485.0,
-   1317.0,
-   -10615.0,
-   422000.0,
-   0.2734
-  ],
   [
    "2026-11-03",
    10388.0,
@@ -1312,7 +1310,15 @@
    13986.0,
    -28824.0,
    419000.0,
-   0.27940000000000004
+   0.2793
+  ],
+  [
+   "2026-11-30",
+   16589.0,
+   -12031.0,
+   -3571.0,
+   435000.0,
+   0.2801
   ]
  ],
  "tracked": true

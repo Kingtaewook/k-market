@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 4772.0,
+   "op_income": 202.0,
+   "net_income": -28.0,
+   "op_margin": 0.0424,
+   "roe": 0.0547,
+   "debt_ratio": 0.77
+  },
+  {
    "period": "2026.06",
    "revenue": 4952.0,
    "op_income": 349.0,
@@ -35,37 +44,24 @@
    "op_margin": -0.015600000000000001,
    "roe": null,
    "debt_ratio": 0.5505
-  },
-  {
-   "period": "2025.06",
-   "revenue": 4149.0,
-   "op_income": 209.0,
-   "net_income": 87.0,
-   "op_margin": 0.0504,
-   "roe": null,
-   "debt_ratio": 0.5888
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 2879.0,
-  "per": 4.63,
-  "cns_per": 4.04,
+  "market_cap_eok": 2967.0,
+  "per": 4.77,
+  "cns_per": 4.17,
   "cns_eps": 25103.0,
-  "pbr": 0.25,
-  "dividend_yield": 0.0542,
+  "pbr": 0.26,
+  "dividend_yield": 0.0525,
   "target": 192800.0,
   "recomm": 4.0,
-  "roe": 0.049,
-  "debt_ratio": 0.8142,
-  "op_margin": 0.0705
+  "roe": 0.0547,
+  "debt_ratio": 0.77,
+  "op_margin": 0.0424
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   126500.0
-  ],
   [
    "2025-11-21",
    116300.0
@@ -279,13 +275,17 @@
    107500.0
   ],
   [
-   "2026-11-23",
-   101500.0
+   "2026-11-27",
+   105600.0
+  ],
+  [
+   "2026-11-30",
+   104600.0
   ]
  ],
  "code": "306200",
  "name": "세아제강",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

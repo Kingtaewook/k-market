@@ -1,12 +1,21 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 75.0,
+   "op_income": -4.0,
+   "net_income": -9.0,
+   "op_margin": -0.0536,
+   "roe": -0.057,
+   "debt_ratio": 0.6687000000000001
+  },
+  {
    "period": "2026.06",
    "revenue": 78.0,
    "op_income": -19.0,
    "net_income": -47.0,
    "op_margin": -0.2445,
-   "roe": -0.023,
+   "roe": 0.0040999999999999995,
    "debt_ratio": 0.6654000000000001
   },
   {
@@ -15,52 +24,39 @@
    "op_income": 3.0,
    "net_income": 2.0,
    "op_margin": 0.0196,
-   "roe": 0.10949999999999999,
+   "roe": 0.13419999999999999,
    "debt_ratio": 0.6402
   },
   {
    "period": "2025.12",
-   "revenue": 132.0,
-   "op_income": 5.0,
-   "net_income": 19.0,
-   "op_margin": 0.0401,
-   "roe": 0.1217,
+   "revenue": 169.0,
+   "op_income": 41.0,
+   "net_income": 37.0,
+   "op_margin": 0.23989999999999997,
+   "roe": 0.1474,
    "debt_ratio": 0.5958
   },
   {
    "period": "2025.09",
-   "revenue": 103.0,
-   "op_income": 42.0,
+   "revenue": 89.0,
+   "op_income": 8.0,
    "net_income": 29.0,
-   "op_margin": 0.41229999999999994,
+   "op_margin": 0.09029999999999999,
    "roe": -2.5892,
    "debt_ratio": 0.8957999999999999
-  },
-  {
-   "period": "2025.06",
-   "revenue": 56.0,
-   "op_income": -20.0,
-   "net_income": 6.0,
-   "op_margin": -0.3538,
-   "roe": -2.5228,
-   "debt_ratio": 1.2509000000000001
   }
  ],
  "fundamentals": {
   "market_cap_eok": 1740.0,
   "per": 1400.0,
-  "pbr": 5.61,
-  "roe": -0.023,
-  "debt_ratio": 0.6654000000000001,
-  "op_margin": -0.2445
+  "pbr": 5.81,
+  "roe": -0.057,
+  "debt_ratio": 0.6687000000000001,
+  "op_margin": -0.0536
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   4200.0
-  ],
   [
    "2025-11-21",
    4200.0
@@ -274,7 +270,11 @@
    4200.0
   ],
   [
-   "2026-11-23",
+   "2026-11-27",
+   4200.0
+  ],
+  [
+   "2026-11-30",
    4200.0
   ]
  ],
@@ -282,5 +282,5 @@
  "name": "DH오토넥스",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

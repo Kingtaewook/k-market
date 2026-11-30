@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 276.0,
+   "op_income": 25.0,
+   "net_income": 15.0,
+   "op_margin": 0.0913,
+   "roe": -0.0109,
+   "debt_ratio": 1.0153
+  },
+  {
    "period": "2026.06",
    "revenue": 256.0,
    "op_income": -4.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.1586,
    "roe": 0.0862,
    "debt_ratio": 0.8537
-  },
-  {
-   "period": "2025.06",
-   "revenue": 292.0,
-   "op_income": 50.0,
-   "net_income": 33.0,
-   "op_margin": 0.1703,
-   "roe": 0.0784,
-   "debt_ratio": 0.8626999999999999
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 435.0,
+  "market_cap_eok": 436.0,
   "per": 50.0,
   "pbr": 0.45,
-  "dividend_yield": 0.0149,
-  "roe": 0.009300000000000001,
-  "debt_ratio": 0.9831,
-  "op_margin": -0.015700000000000002
+  "dividend_yield": 0.0151,
+  "roe": -0.0109,
+  "debt_ratio": 1.0153,
+  "op_margin": 0.0913
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   6825.0
-  ],
   [
    "2025-11-21",
    6668.0
@@ -275,13 +271,17 @@
    2850.0
   ],
   [
-   "2026-11-23",
-   3000.0
+   "2026-11-27",
+   2970.0
+  ],
+  [
+   "2026-11-30",
+   3010.0
   ]
  ],
  "code": "072990",
  "name": "에이치시티",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

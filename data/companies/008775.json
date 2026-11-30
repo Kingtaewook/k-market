@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 9590.0,
+   "op_income": 552.0,
+   "net_income": 384.0,
+   "op_margin": 0.0575,
+   "roe": 0.0434,
+   "debt_ratio": 1.9966
+  },
+  {
    "period": "2026.06",
    "revenue": 9718.0,
    "op_income": 611.0,
@@ -35,35 +44,23 @@
    "op_margin": 0.0111,
    "roe": -0.2528,
    "debt_ratio": 2.1927000000000003
-  },
-  {
-   "period": "2025.06",
-   "revenue": 10254.0,
-   "op_income": 87.0,
-   "net_income": -9.0,
-   "op_margin": 0.0084,
-   "roe": -0.0989,
-   "debt_ratio": 2.0029
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 205.0,
-  "cns_per": 11.6,
+  "market_cap_eok": 202.0,
+  "cns_per": 11.43,
   "cns_eps": 2345.0,
-  "pbr": 0.9,
+  "pbr": 0.89,
   "target": 57500.0,
   "recomm": 4.0,
-  "roe": -0.1148,
-  "debt_ratio": 2.0704,
-  "op_margin": 0.0629
+  "roe": 0.0434,
+  "debt_ratio": 1.9966,
+  "op_margin": 0.0575,
+  "per": 21.77
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   39000.0
-  ],
   [
    "2025-11-21",
    39250.0
@@ -277,13 +274,17 @@
    27400.0
   ],
   [
-   "2026-11-23",
-   27200.0
+   "2026-11-27",
+   27000.0
+  ],
+  [
+   "2026-11-30",
+   26800.0
   ]
  ],
  "code": "008775",
  "name": "호텔신라우",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

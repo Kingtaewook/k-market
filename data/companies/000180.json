@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 306.0,
+   "op_income": -8.0,
+   "net_income": -11.0,
+   "op_margin": -0.0258,
+   "roe": -0.0265,
+   "debt_ratio": 0.2696
+  },
+  {
    "period": "2026.06",
    "revenue": 347.0,
    "op_income": 4.0,
@@ -35,31 +44,18 @@
    "op_margin": -0.0364,
    "roe": -0.018500000000000003,
    "debt_ratio": 0.2481
-  },
-  {
-   "period": "2025.06",
-   "revenue": 326.0,
-   "op_income": -14.0,
-   "net_income": -32.0,
-   "op_margin": -0.0418,
-   "roe": -0.0075,
-   "debt_ratio": 0.2484
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 773.0,
-  "pbr": 0.11,
-  "roe": -0.0263,
-  "debt_ratio": 0.271,
-  "op_margin": 0.0113
+  "market_cap_eok": 829.0,
+  "pbr": 0.12,
+  "roe": -0.0265,
+  "debt_ratio": 0.2696,
+  "op_margin": -0.0258
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   7250.0
-  ],
   [
    "2025-11-21",
    7250.0
@@ -273,13 +269,17 @@
    5640.0
   ],
   [
-   "2026-11-23",
-   5540.0
+   "2026-11-27",
+   5950.0
+  ],
+  [
+   "2026-11-30",
+   5940.0
   ]
  ],
  "code": "000180",
  "name": "성창기업지주",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

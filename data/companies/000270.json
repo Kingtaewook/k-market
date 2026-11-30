@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 315974.0,
+   "op_income": 18183.0,
+   "net_income": 12855.0,
+   "op_margin": 0.0575,
+   "roe": 0.1144,
+   "debt_ratio": 0.5993999999999999
+  },
+  {
    "period": "2026.06",
    "revenue": 330371.0,
    "op_income": 26286.0,
@@ -35,37 +44,24 @@
    "op_margin": 0.051,
    "roe": 0.141,
    "debt_ratio": 0.6675
-  },
-  {
-   "period": "2025.06",
-   "revenue": 293496.0,
-   "op_income": 27648.0,
-   "net_income": 22682.0,
-   "op_margin": 0.0942,
-   "roe": 0.161,
-   "debt_ratio": 0.6457999999999999
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 338098.0,
-  "per": 4.81,
-  "cns_per": 4.87,
-  "cns_eps": 17800.0,
-  "pbr": 0.52,
-  "dividend_yield": 0.0785,
-  "target": 157130.0,
+  "market_cap_eok": 382214.0,
+  "per": 5.53,
+  "cns_per": 5.5,
+  "cns_eps": 17804.0,
+  "pbr": 0.61,
+  "dividend_yield": 0.0718,
+  "target": 155583.0,
   "recomm": 4.0,
-  "roe": 0.1161,
-  "debt_ratio": 0.6514,
-  "op_margin": 0.0796
+  "roe": 0.1144,
+  "debt_ratio": 0.5993999999999999,
+  "op_margin": 0.0575
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   117000.0
-  ],
   [
    "2025-11-21",
    114000.0
@@ -279,13 +275,17 @@
    87400.0
   ],
   [
-   "2026-11-23",
-   86600.0
+   "2026-11-27",
+   95100.0
+  ],
+  [
+   "2026-11-30",
+   97900.0
   ]
  ],
  "code": "000270",
  "name": "기아",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

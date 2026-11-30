@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 360.0,
+   "op_income": 45.0,
+   "net_income": 31.0,
+   "op_margin": 0.1243,
+   "roe": 0.15960000000000002,
+   "debt_ratio": 0.1689
+  },
+  {
    "period": "2026.06",
    "revenue": 380.0,
    "op_income": 56.0,
@@ -35,34 +44,21 @@
    "op_margin": 0.1423,
    "roe": 0.1382,
    "debt_ratio": 0.21280000000000002
-  },
-  {
-   "period": "2025.06",
-   "revenue": 307.0,
-   "op_income": 43.0,
-   "net_income": 35.0,
-   "op_margin": 0.1399,
-   "roe": null,
-   "debt_ratio": 0.32020000000000004
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1825.0,
-  "per": 8.94,
-  "pbr": 1.38,
+  "market_cap_eok": 1979.0,
+  "per": 9.9,
+  "pbr": 1.46,
   "target": 18500.0,
   "recomm": 4.0,
-  "roe": 0.1681,
-  "debt_ratio": 0.1928,
-  "op_margin": 0.147
+  "roe": 0.15960000000000002,
+  "debt_ratio": 0.1689,
+  "op_margin": 0.1243
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   8990.0
-  ],
   [
    "2025-11-21",
    8460.0
@@ -276,13 +272,17 @@
    8420.0
   ],
   [
-   "2026-11-23",
-   8340.0
+   "2026-11-27",
+   8720.0
+  ],
+  [
+   "2026-11-30",
+   9040.0
   ]
  ],
  "code": "482630",
  "name": "삼양엔씨켐",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

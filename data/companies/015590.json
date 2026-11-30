@@ -1,12 +1,21 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 134.0,
+   "op_income": 1.0,
+   "net_income": -58.0,
+   "op_margin": 0.011000000000000001,
+   "roe": -0.0984,
+   "debt_ratio": 0.4301
+  },
+  {
    "period": "2026.06",
    "revenue": 165.0,
    "op_income": -55.0,
    "net_income": -58.0,
    "op_margin": -0.3328,
-   "roe": -0.0302,
+   "roe": -0.03,
    "debt_ratio": 0.4686
   },
   {
@@ -15,7 +24,7 @@
    "op_income": 12.0,
    "net_income": 46.0,
    "op_margin": 0.060599999999999994,
-   "roe": 0.008199999999999999,
+   "roe": 0.0084,
    "debt_ratio": 0.5273
   },
   {
@@ -24,42 +33,29 @@
    "op_income": 4.0,
    "net_income": -59.0,
    "op_margin": 0.0131,
-   "roe": -0.0002,
+   "roe": -0.0001,
    "debt_ratio": 0.4988
   },
   {
    "period": "2025.09",
-   "revenue": 334.0,
+   "revenue": 333.0,
    "op_income": 3.0,
-   "net_income": 31.0,
-   "op_margin": 0.0087,
-   "roe": 0.0803,
+   "net_income": 32.0,
+   "op_margin": 0.009300000000000001,
+   "roe": 0.08039999999999999,
    "debt_ratio": 0.4972
-  },
-  {
-   "period": "2025.06",
-   "revenue": 356.0,
-   "op_income": 49.0,
-   "net_income": -7.0,
-   "op_margin": 0.1376,
-   "roe": 0.0246,
-   "debt_ratio": 0.5158
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1057.0,
-  "pbr": 0.76,
-  "roe": -0.0302,
-  "debt_ratio": 0.4686,
-  "op_margin": -0.3328
+  "market_cap_eok": 1076.0,
+  "pbr": 0.81,
+  "roe": -0.0984,
+  "debt_ratio": 0.4301,
+  "op_margin": 0.011000000000000001
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   2575.0
-  ],
   [
    "2025-11-21",
    2575.0
@@ -273,13 +269,17 @@
    2035.0
   ],
   [
-   "2026-11-23",
-   1980.0
+   "2026-11-27",
+   2085.0
+  ],
+  [
+   "2026-11-30",
+   2015.0
   ]
  ],
  "code": "015590",
  "name": "DKME",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

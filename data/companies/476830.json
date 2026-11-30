@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 4.0,
+   "op_income": -69.0,
+   "net_income": -64.0,
+   "op_margin": -15.4013,
+   "roe": null,
+   "debt_ratio": 0.09570000000000001
+  },
+  {
    "period": "2026.06",
    "revenue": 8.0,
    "op_income": -69.0,
@@ -33,25 +42,16 @@
    "op_income": -81.0,
    "net_income": -82.0,
    "op_margin": null,
-   "roe": 2.9720999999999997,
-   "debt_ratio": 0.28559999999999997
-  },
-  {
-   "period": "2025.06",
-   "revenue": 71.0,
-   "op_income": 31.0,
-   "net_income": -851.0,
-   "op_margin": 0.431,
-   "roe": 0.7544,
-   "debt_ratio": -1.1464
+   "roe": null,
+   "debt_ratio": null
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 6074.0,
-  "pbr": 12.97,
+  "market_cap_eok": 8216.0,
+  "pbr": 20.08,
   "roe": 0.4053,
-  "debt_ratio": 0.10619999999999999,
-  "op_margin": -8.4817
+  "debt_ratio": 0.09570000000000001,
+  "op_margin": -15.4013
  },
  "source": "네이버 증권",
  "unit": "억원",
@@ -253,13 +253,17 @@
    20700.0
   ],
   [
-   "2026-11-23",
-   21550.0
+   "2026-11-27",
+   27450.0
+  ],
+  [
+   "2026-11-30",
+   29150.0
   ]
  ],
  "code": "476830",
  "name": "알지노믹스",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

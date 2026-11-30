@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 747.0,
+   "op_income": 78.0,
+   "net_income": -110.0,
+   "op_margin": 0.1041,
+   "roe": -0.06570000000000001,
+   "debt_ratio": 1.2521
+  },
+  {
    "period": "2026.06",
    "revenue": 551.0,
    "op_income": -54.0,
@@ -35,31 +44,18 @@
    "op_margin": 0.1252,
    "roe": -0.0605,
    "debt_ratio": 1.165
-  },
-  {
-   "period": "2025.06",
-   "revenue": 619.0,
-   "op_income": -25.0,
-   "net_income": -295.0,
-   "op_margin": -0.0405,
-   "roe": -0.0558,
-   "debt_ratio": 1.3532
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 2968.0,
-  "pbr": 0.41,
-  "roe": -0.0431,
-  "debt_ratio": 1.1597,
-  "op_margin": -0.0973
+  "market_cap_eok": 3809.0,
+  "pbr": 0.54,
+  "roe": -0.06570000000000001,
+  "debt_ratio": 1.2521,
+  "op_margin": 0.1041
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   6840.0
-  ],
   [
    "2025-11-21",
    6980.0
@@ -273,13 +269,17 @@
    3305.0
   ],
   [
-   "2026-11-23",
-   3050.0
+   "2026-11-27",
+   3420.0
+  ],
+  [
+   "2026-11-30",
+   3915.0
   ]
  ],
  "code": "025980",
  "name": "아난티",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

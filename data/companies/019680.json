@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 1633.0,
+   "op_income": -14.0,
+   "net_income": -96.0,
+   "op_margin": -0.0084,
+   "roe": -0.1668,
+   "debt_ratio": 1.1681
+  },
+  {
    "period": "2026.06",
    "revenue": 1586.0,
    "op_income": -37.0,
@@ -35,32 +44,19 @@
    "op_margin": -0.0002,
    "roe": -0.0381,
    "debt_ratio": 0.9533
-  },
-  {
-   "period": "2025.06",
-   "revenue": 1625.0,
-   "op_income": 0.0,
-   "net_income": -28.0,
-   "op_margin": 0.0003,
-   "roe": -0.022799999999999997,
-   "debt_ratio": 0.9501999999999999
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 590.0,
+  "market_cap_eok": 582.0,
   "pbr": 0.23,
-  "dividend_yield": 0.0819,
-  "roe": -0.1329,
-  "debt_ratio": 1.1539,
-  "op_margin": -0.0235
+  "dividend_yield": 0.0821,
+  "roe": -0.1668,
+  "debt_ratio": 1.1681,
+  "op_margin": -0.0084
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   3906.0
-  ],
   [
    "2025-11-21",
    3986.0
@@ -274,13 +270,17 @@
    1455.0
   ],
   [
-   "2026-11-23",
-   1466.0
+   "2026-11-27",
+   1459.0
+  ],
+  [
+   "2026-11-30",
+   1447.0
   ]
  ],
  "code": "019680",
  "name": "대교",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

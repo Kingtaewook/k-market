@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-20",
-   19110.0
-  ],
-  [
    "2025-11-21",
    18800.0
   ],
@@ -999,17 +995,21 @@
   [
    "2026-11-27",
    26950.0
+  ],
+  [
+   "2026-11-30",
+   28900.0
   ]
  ],
  "price": {
-  "close": 26950.0,
-  "r1m": -0.10909090909090913,
-  "r3m": -0.2745625841184388,
-  "pos52": 0.3278257604205783,
+  "close": 28900.0,
+  "r1m": 0.12890625,
+  "r3m": -0.20385674931129472,
+  "pos52": 0.4010514457378896,
   "hi52": 44850.0,
   "lo52": 18220.0,
-  "vol20": 1102202.2,
-  "last_date": "2026-11-27"
+  "vol20": 1141786.6,
+  "last_date": "2026-11-30"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 23064.0,
-  "per": 16.97,
-  "pbr": 0.49,
-  "dividend_yield": 0.019799999999999998,
+  "market_cap_eok": 24733.0,
+  "per": 18.2,
+  "pbr": 0.52,
+  "dividend_yield": 0.018600000000000002,
   "roe": 0.0294,
   "debt_ratio": 2.1815,
   "op_margin": 0.0348,
-  "cns_per": 14.57,
+  "cns_per": 15.62,
   "cns_eps": 1850.0,
   "target": 43182.0,
   "recomm": 4.0
@@ -1075,63 +1075,66 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-11-28",
-   "time": "08:00",
-   "title": "[주末머니]원전이 끌어올린 건설株, 내년 승부처는 00000",
-   "source": "아시아경제",
-   "summary": "올해 건설주의 주가 상승 동력이 원전 수주 기대감이었다면 내년엔 데이터센터 착공이 될 것으로 보인다. DS투자증권은 데이터센터 수주 가시성이 가장 높은 시공사로 GS건설을 꼽았다. 강태호 DS투자증권 연구원은 최근 보고서에서 \"지난해...",
-   "url": "https://n.news.naver.com/mnews/article/277/0005849032",
+   "date": "2026-11-30",
+   "time": null,
+   "title": "단일판매ㆍ공급계약체결",
+   "source": "DART 공시",
+   "summary": "GS건설",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800436",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-11-30",
+   "time": null,
+   "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
+   "source": "DART 공시",
+   "summary": "GS건설",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000825",
    "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "18:16",
+   "title": "여의도 재건축 지도 윤곽… 17곳중 10곳 시공사 선정 가시권",
+   "source": "파이낸셜뉴스",
+   "summary": "서울 영등포구 여의도 재건축 퍼즐이 하나둘 맞춰지고 있다. 삼성물산과 현대건설이 주요 사업장을 선점한 가운데 다른 대형 건설사들도 시공권 확보에 나서면서 전체 17개 사업장 중 절반 이상이 시공사를 확정했거나 선정 절차를 밟고 있다. 30일...",
+   "url": "https://n.news.naver.com/mnews/article/014/0005611906",
+   "impact": "긍정",
    "auto": true
   },
   {
-   "date": "2026-11-28",
-   "time": "06:00",
-   "title": "일감은 넘치고 경쟁은 줄었다…달라진 건설사 셈법[목동의 미래①]",
-   "source": "뉴시스",
-   "summary": "서울 양천구 목동신시가지 재건축 사업은 공사비만 30조원에 달하는 대형 사업이지만, 건설사들의 수주 경쟁은 오히려 잠잠하다. 대형 건설사들이 현장설명회에는 참석하고도 정작 입찰에는 나서지 않는 사례가 잇따르고 있다. 서울 주요 재건축...",
-   "url": "https://n.news.naver.com/mnews/article/003/0014350374",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-11-27",
-   "time": "17:39",
-   "title": "GS건설, 자이 견본주택 '하우징 갤러로'로 변화…\"자이 브랜드 직접 체...",
-   "source": "TV조선",
-   "summary": "GS건설 기존 견본주택을 고객이 공간에 머무르며 자이(XI)가 제안하는 주거 문화를 직접 체험할 수 있는 체험형 하우징 갤러리(Housing Gallery)'로 변화를 추진하고 있다고 27일 밝혔다. 견본주택의 개념을 ‘집을 파는 곳’에서 ‘브랜드의 철학과 미래의...",
-   "url": "https://n.news.naver.com/mnews/article/448/0000653863",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-11-27",
-   "time": "17:12",
-   "title": "집 파는 모델하우스에서 '미래 주거' 체험 공간으로",
-   "source": "한국경제",
-   "summary": "GS건설이 견본주택을 미래 주거생활을 미리 경험하는 새로운 공간으로 바꾸고 있다. 예술작품 전시부터 커뮤니티 시설과 주거 서비스 체험까지 선보이며 차별화에 나섰다. GS건설은 자이의 주거 철학과 라이프스타일을 경험할 수 있는 ‘체험형 하우징...",
-   "url": "https://n.news.naver.com/mnews/article/015/0005359118",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-11-27",
-   "time": "17:02",
-   "title": "GS건설, 자이 견본주택 분양상담서 브랜드 체험 공간으로 변화",
-   "source": "컨슈머타임스",
+   "date": "2026-11-30",
+   "time": "18:03",
+   "title": "[표] 11월 30일 애프터마켓 상승 종목 및 최근 동향",
+   "source": "뉴스핌",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=GS%EA%B1%B4%EC%84%A4%2C%20%EC%9E%90%EC%9D%B4%20%EA%B2%AC%EB%B3%B8%EC%A3%BC%ED%83%9D%20%EB%B6%84%EC%96%91%EC%83%81%EB%8B%B4%EC%84%9C%20%EB%B8%8C%EB%9E%9C%EB%93%9C%20%EC%B2%B4%ED%97%98%20%EA%B3%B5%EA%B0%84%EC%9C%BC%EB%A1%9C%20%EB%B3%80%ED%99%94",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%91%9C%5D%2011%EC%9B%94%2030%EC%9D%BC%20%EC%95%A0%ED%94%84%ED%84%B0%EB%A7%88%EC%BC%93%20%EC%83%81%EC%8A%B9%20%EC%A2%85%EB%AA%A9%20%EB%B0%8F%20%EC%B5%9C%EA%B7%BC%20%EB%8F%99%ED%96%A5",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "16:50",
+   "title": "[법조 인사이드] “도면대로 시공했는데 하자라고?”… GS건설의 패소 이유",
+   "source": "조선경제i",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%B2%95%EC%A1%B0%20%EC%9D%B8%EC%82%AC%EC%9D%B4%EB%93%9C%5D%20%E2%80%9C%EB%8F%84%EB%A9%B4%EB%8C%80%EB%A1%9C%20%EC%8B%9C%EA%B3%B5%ED%96%88%EB%8A%94%EB%8D%B0%20%ED%95%98%EC%9E%90%EB%9D%BC%EA%B3%A0%3F%E2%80%9D%E2%80%A6%20GS%EA%B1%B4%EC%84%A4%EC%9D%98%20%ED%8C%A8%EC%86%8C%20%EC%9D%B4%EC%9C%A0",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-11-27",
-   "time": "16:39",
-   "title": "GS건설 폐배터리 갈등 '심화'…\"주주간 계약 위반\" Vs. \"적법 절차\"",
+   "date": "2026-11-30",
+   "time": "16:38",
+   "title": "\"잘 짓는 건 기본...경쟁력은 속도\"…AI 인프라, 건설 공기 단축 '필살기'되나",
    "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=GS%EA%B1%B4%EC%84%A4%20%ED%8F%90%EB%B0%B0%ED%84%B0%EB%A6%AC%20%EA%B0%88%EB%93%B1%20%27%EC%8B%AC%ED%99%94%27%E2%80%A6%22%EC%A3%BC%EC%A3%BC%EA%B0%84%20%EA%B3%84%EC%95%BD%20%EC%9C%84%EB%B0%98%22%20Vs.%20%22%EC%A0%81%EB%B2%95%20%EC%A0%88%EC%B0%A8%22",
+   "url": "https://search.naver.com/search.naver?where=news&query=%22%EC%9E%98%20%EC%A7%93%EB%8A%94%20%EA%B1%B4%20%EA%B8%B0%EB%B3%B8...%EA%B2%BD%EC%9F%81%EB%A0%A5%EC%9D%80%20%EC%86%8D%EB%8F%84%22%E2%80%A6AI%20%EC%9D%B8%ED%94%84%EB%9D%BC%2C%20%EA%B1%B4%EC%84%A4%20%EA%B3%B5%EA%B8%B0%20%EB%8B%A8%EC%B6%95%20%27%ED%95%84%EC%82%B4%EA%B8%B0%27%EB%90%98%EB%82%98",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
@@ -1140,8 +1143,20 @@
  "code": "006360",
  "name": "GS건설",
  "market": "KOSPI",
- "as_of": "2026-11-27",
+ "as_of": "2026-11-30",
  "disclosures": [
+  {
+   "date": "2026-11-30",
+   "title": "단일판매ㆍ공급계약체결",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800436",
+   "impact": "긍정"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000825",
+   "impact": "중립"
+  },
   {
    "date": "2026-11-26",
    "title": "[기재정정]타인에대한채무보증결정",
@@ -1165,29 +1180,9 @@
    "title": "특수관계인과의내부거래",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000767",
    "impact": "중립"
-  },
-  {
-   "date": "2026-11-25",
-   "title": "특수관계인에대한출자",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000764",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-11-23",
-   "title": "투자판단관련주요경영사항",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123800215",
-   "impact": "중립"
   }
  ],
  "flows": [
-  [
-   "2026-11-02",
-   263269.0,
-   112943.0,
-   -363389.0,
-   28850.0,
-   0.2224
-  ],
   [
    "2026-11-03",
    -134155.0,
@@ -1338,7 +1333,15 @@
    37179.0,
    -197124.0,
    26950.0,
-   0.2243
+   0.22440000000000002
+  ],
+  [
+   "2026-11-30",
+   -217915.0,
+   -4143.0,
+   223341.0,
+   28900.0,
+   0.22190000000000001
   ]
  ],
  "tracked": true

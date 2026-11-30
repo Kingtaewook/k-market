@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 232.0,
+   "op_income": 14.0,
+   "net_income": 14.0,
+   "op_margin": 0.0622,
+   "roe": 0.07980000000000001,
+   "debt_ratio": 0.2288
+  },
+  {
    "period": "2026.06",
    "revenue": 207.0,
    "op_income": 14.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.0676,
    "roe": 0.0818,
    "debt_ratio": 0.2357
-  },
-  {
-   "period": "2025.06",
-   "revenue": 163.0,
-   "op_income": 7.0,
-   "net_income": 6.0,
-   "op_margin": 0.0415,
-   "roe": 0.08900000000000001,
-   "debt_ratio": 0.2273
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1353.0,
-  "per": 33.07,
-  "pbr": 2.46,
-  "dividend_yield": 0.011200000000000002,
-  "roe": 0.0775,
-  "debt_ratio": 0.2648,
-  "op_margin": 0.066
+  "market_cap_eok": 1803.0,
+  "per": 41.61,
+  "pbr": 3.19,
+  "dividend_yield": 0.0092,
+  "roe": 0.07980000000000001,
+  "debt_ratio": 0.2288,
+  "op_margin": 0.0622
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   5050.0
-  ],
   [
    "2025-11-21",
    4940.0
@@ -275,13 +271,17 @@
    4435.0
   ],
   [
-   "2026-11-23",
-   4465.0
+   "2026-11-27",
+   5470.0
+  ],
+  [
+   "2026-11-30",
+   5950.0
   ]
  ],
  "code": "264850",
  "name": "이랜시스",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

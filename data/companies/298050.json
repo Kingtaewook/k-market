@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 8998.0,
+   "op_income": 516.0,
+   "net_income": 164.0,
+   "op_margin": 0.0574,
+   "roe": 0.07490000000000001,
+   "debt_ratio": 3.4383
+  },
+  {
    "period": "2026.06",
    "revenue": 9527.0,
    "op_income": 776.0,
@@ -35,37 +44,24 @@
    "op_margin": 0.0241,
    "roe": -0.008,
    "debt_ratio": 2.6338
-  },
-  {
-   "period": "2025.06",
-   "revenue": 8430.0,
-   "op_income": 587.0,
-   "net_income": 14.0,
-   "op_margin": 0.0697,
-   "roe": 0.0028000000000000004,
-   "debt_ratio": 2.654
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 6671.0,
-  "per": 9.91,
-  "cns_per": 8.51,
-  "cns_eps": 17493.0,
-  "pbr": 0.74,
-  "dividend_yield": 0.0168,
-  "target": 219167.0,
+  "market_cap_eok": 7549.0,
+  "per": 11.22,
+  "cns_per": 9.55,
+  "cns_eps": 17653.0,
+  "pbr": 0.91,
+  "dividend_yield": 0.0151,
+  "target": 219286.0,
   "recomm": 4.0,
-  "roe": 0.0398,
-  "debt_ratio": 3.4783999999999997,
-  "op_margin": 0.0814
+  "roe": 0.07490000000000001,
+  "debt_ratio": 3.4383,
+  "op_margin": 0.0574
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   201500.0
-  ],
   [
    "2025-11-21",
    198200.0
@@ -279,13 +275,17 @@
    156900.0
   ],
   [
-   "2026-11-23",
-   148900.0
+   "2026-11-27",
+   165100.0
+  ],
+  [
+   "2026-11-30",
+   168500.0
   ]
  ],
  "code": "298050",
  "name": "HS효성첨단소재",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 66.0,
+   "op_income": 21.0,
+   "net_income": 17.0,
+   "op_margin": 0.3094,
+   "roe": 0.083,
+   "debt_ratio": 0.0968
+  },
+  {
    "period": "2026.06",
    "revenue": 67.0,
    "op_income": 22.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.33149999999999996,
    "roe": 0.065,
    "debt_ratio": 0.10439999999999999
-  },
-  {
-   "period": "2025.06",
-   "revenue": 73.0,
-   "op_income": -3.0,
-   "net_income": 0.0,
-   "op_margin": -0.043899999999999995,
-   "roe": 0.0641,
-   "debt_ratio": 0.1222
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1238.0,
-  "per": 16.83,
-  "pbr": 0.69,
-  "dividend_yield": 0.026600000000000002,
-  "roe": 0.0919,
-  "debt_ratio": 0.09720000000000001,
-  "op_margin": 0.3245
+  "market_cap_eok": 1193.0,
+  "per": 17.32,
+  "pbr": 0.66,
+  "dividend_yield": 0.0275,
+  "roe": 0.083,
+  "debt_ratio": 0.0968,
+  "op_margin": 0.3094
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   14400.0
-  ],
   [
    "2025-11-21",
    13500.0
@@ -275,13 +271,17 @@
    8860.0
   ],
   [
-   "2026-11-23",
-   9040.0
+   "2026-11-27",
+   8780.0
+  ],
+  [
+   "2026-11-30",
+   8710.0
   ]
  ],
  "code": "115310",
  "name": "인포바인",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

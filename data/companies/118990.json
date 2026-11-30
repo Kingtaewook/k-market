@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 2795.0,
+   "op_income": 100.0,
+   "net_income": 177.0,
+   "op_margin": 0.0359,
+   "roe": 0.1186,
+   "debt_ratio": 2.2107
+  },
+  {
    "period": "2026.06",
    "revenue": 1864.0,
    "op_income": 183.0,
@@ -35,32 +44,19 @@
    "op_margin": 0.0481,
    "roe": 0.0708,
    "debt_ratio": 2.0816
-  },
-  {
-   "period": "2025.06",
-   "revenue": 1767.0,
-   "op_income": 129.0,
-   "net_income": 34.0,
-   "op_margin": 0.0728,
-   "roe": 0.0461,
-   "debt_ratio": 2.1521
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1220.0,
-  "per": 7.01,
-  "pbr": 0.41,
-  "roe": 0.0647,
-  "debt_ratio": 1.7838,
-  "op_margin": 0.09820000000000001
+  "market_cap_eok": 1352.0,
+  "per": 4.14,
+  "pbr": 0.44,
+  "roe": 0.1186,
+  "debt_ratio": 2.2107,
+  "op_margin": 0.0359
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   7800.0
-  ],
   [
    "2025-11-21",
    7500.0
@@ -274,13 +270,17 @@
    5130.0
   ],
   [
-   "2026-11-23",
-   4970.0
+   "2026-11-27",
+   5350.0
+  ],
+  [
+   "2026-11-30",
+   5510.0
   ]
  ],
  "code": "118990",
  "name": "모트렉스",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

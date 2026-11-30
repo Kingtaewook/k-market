@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 428.0,
+   "op_income": -12.0,
+   "net_income": -61.0,
+   "op_margin": -0.0273,
+   "roe": 0.0364,
+   "debt_ratio": 0.0647
+  },
+  {
    "period": "2026.06",
    "revenue": 641.0,
    "op_income": 100.0,
@@ -35,37 +44,24 @@
    "op_margin": 0.18170000000000003,
    "roe": 0.0642,
    "debt_ratio": 0.0758
-  },
-  {
-   "period": "2025.06",
-   "revenue": 581.0,
-   "op_income": 108.0,
-   "net_income": 65.0,
-   "op_margin": 0.18539999999999998,
-   "roe": 0.051500000000000004,
-   "debt_ratio": 0.078
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 4648.0,
-  "per": 12.63,
-  "cns_per": 24.65,
-  "cns_eps": 710.0,
-  "pbr": 0.83,
-  "dividend_yield": 0.011399999999999999,
-  "target": 38333.0,
+  "market_cap_eok": 5070.0,
+  "per": 25.45,
+  "cns_per": 25.49,
+  "cns_eps": 749.0,
+  "pbr": 0.91,
+  "dividend_yield": 0.0109,
+  "target": 35750.0,
   "recomm": 4.0,
-  "roe": 0.0674,
-  "debt_ratio": 0.068,
-  "op_margin": 0.156
+  "roe": 0.0364,
+  "debt_ratio": 0.0647,
+  "op_margin": -0.0273
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   28800.0
-  ],
   [
    "2025-11-21",
    26450.0
@@ -279,13 +275,17 @@
    17930.0
   ],
   [
-   "2026-11-23",
-   17500.0
+   "2026-11-27",
+   18390.0
+  ],
+  [
+   "2026-11-30",
+   19090.0
   ]
  ],
  "code": "014620",
  "name": "성광벤드",
  "market": "KOSDAQ GLOBAL",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-20",
-   26450.0
-  ],
-  [
    "2025-11-21",
    25350.0
   ],
@@ -999,17 +995,21 @@
   [
    "2026-11-27",
    14620.0
+  ],
+  [
+   "2026-11-30",
+   15070.0
   ]
  ],
  "price": {
-  "close": 14620.0,
-  "r1m": -0.11768255884127943,
-  "r3m": -0.310377358490566,
-  "pos52": 0.04995417048579285,
+  "close": 15070.0,
+  "r1m": -0.05398618957940993,
+  "r3m": -0.2789473684210526,
+  "pos52": 0.07057745187901009,
   "hi52": 35350.0,
   "lo52": 13530.0,
-  "vol20": 3718034.0,
-  "last_date": "2026-11-27"
+  "vol20": 3708691.75,
+  "last_date": "2026-11-30"
  },
  "quarters": [
   {
@@ -1059,112 +1059,128 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 128656.0,
-  "per": 14.39,
-  "pbr": 2.99,
+  "market_cap_eok": 132616.0,
+  "per": 14.83,
+  "pbr": 3.08,
   "roe": 0.2187,
   "debt_ratio": 2.8879,
   "op_margin": 0.1074,
-  "cns_per": 11.78,
+  "cns_per": 12.14,
   "cns_eps": 1241.0,
-  "target": 28524.0,
+  "target": 28333.0,
   "recomm": 4.0
  },
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
   {
-   "date": "2026-11-27",
+   "date": "2026-11-30",
    "time": null,
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "title": "특수관계인과의보험거래",
    "source": "DART 공시",
-   "summary": "정경찬",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001445",
+   "summary": "삼성중공업",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001406",
    "impact": "중립",
    "auto": true,
    "kind": "공시"
   },
   {
-   "date": "2026-11-27",
-   "time": "18:05",
-   "title": "주식대차거래 잔고감소 상위종목(코스피)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A3%BC%EC%8B%9D%EB%8C%80%EC%B0%A8%EA%B1%B0%EB%9E%98%20%EC%9E%94%EA%B3%A0%EA%B0%90%EC%86%8C%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "date": "2026-11-30",
+   "time": null,
+   "title": "[기재정정]특수관계인과의보험거래",
+   "source": "DART 공시",
+   "summary": "삼성중공업",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001398",
    "impact": "중립",
    "auto": true,
-   "kind": "뉴스"
+   "kind": "공시"
   },
   {
-   "date": "2026-11-27",
-   "time": "18:05",
-   "title": "주식대차거래 상환 상위종목(코스피)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A3%BC%EC%8B%9D%EB%8C%80%EC%B0%A8%EA%B1%B0%EB%9E%98%20%EC%83%81%ED%99%98%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-27",
-   "time": "15:31",
-   "title": "삼성중공업, 임원ㆍ주요주주 특정증권등 소유주식수 변동",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85%2C%20%EC%9E%84%EC%9B%90%E3%86%8D%EC%A3%BC%EC%9A%94%EC%A3%BC%EC%A3%BC%20%ED%8A%B9%EC%A0%95%EC%A6%9D%EA%B6%8C%EB%93%B1%20%EC%86%8C%EC%9C%A0%EC%A3%BC%EC%8B%9D%EC%88%98%20%EB%B3%80%EB%8F%99",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-27",
-   "time": "15:07",
-   "title": "LNG선 넘어 컨테이너선까지…삼성重, 원자력 추진선 상용화 속도",
-   "source": "이데일리",
-   "summary": "삼성중공업이 한국원자력연구원, 선박해양플랜트연구소와 공동 개발한 SMR 추진 컨테이너선 개념도. (사진=한국원자력연구원) 삼성중공업이 액화천연가스(LNG) 운반선을 넘어 컨테이너선까지 원자력 추진 기술 적용 확대를 모색하고 있다. 글로벌...",
-   "url": "https://n.news.naver.com/mnews/article/018/0006416625",
+   "date": "2026-11-30",
+   "time": "18:26",
+   "title": "\"주주가치 제고\" 삼성重 자사주 전량 소각",
+   "source": "파이낸셜뉴스",
+   "summary": "삼성중공업이 조선업황 개선에 따른 재무 안정성 회복을 바탕으로 9703억원 규모의 자사주 전량을 소각한다. 삼성중공업은 30일 이사회를 열고 보유 중인 자기주식 전량을 소각하기로 결정했다고 공시했다. 소각 대상은 보통주 2596만4429주로 전체...",
+   "url": "https://n.news.naver.com/mnews/article/014/0005611923",
    "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-11-27",
-   "time": "14:10",
-   "title": "나신평, 삼성중공업 신용등급 'A' 상향…\"재무안정성 개선\"",
-   "source": "뉴시스",
-   "summary": "나이스신용평가가 27일 삼성중공업에 대한 장기신용등급을 'A- 긍정적'에서 'A 안정적'으로 상향 조정했다. 단기신용등급도 'A2-'에서 'A2'로 높였다. 고선가 상선과 부유식 액화천연가스 생산설비(FLNG) 매출 증가에 따른 수익성 개선, 양호한 수주...",
-   "url": "https://n.news.naver.com/mnews/article/003/0014349545",
-   "impact": "긍정",
+   "date": "2026-11-30",
+   "time": "18:00",
+   "title": "한 달 새 12% 빠진 코스피200·대형주 낙폭 23%...증안펀드 반등 불씨 되나",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%20%EB%8B%AC%20%EC%83%88%2012%25%20%EB%B9%A0%EC%A7%84%20%EC%BD%94%EC%8A%A4%ED%94%BC200%C2%B7%EB%8C%80%ED%98%95%EC%A3%BC%20%EB%82%99%ED%8F%AD%2023%25...%EC%A6%9D%EC%95%88%ED%8E%80%EB%93%9C%20%EB%B0%98%EB%93%B1%20%EB%B6%88%EC%94%A8%20%EB%90%98%EB%82%98",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "17:08",
+   "title": "증시요약(7) - 기술적 분석 특징주 A(코스피)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%8B%9C%EC%9A%94%EC%95%BD%287%29%20-%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20A%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "17:04",
+   "title": "삼성중공업, 9703억원 자기주식 전량 소각⋯\"주주가치 제고\"",
+   "source": "아이뉴스24",
+   "summary": "삼성중공업이 주주가치 제고를 위해 장부가액 9700억원 규모의 자기주식을 전량 소각한다. 조선업 시황 회복에 맞춰 재무 건전성이 개선되자 장기간 보유해 온 자사주를 털어내 주식 가치를 높이겠다는 취지다. 삼성중공업은 30일 이사회를 열고...",
+   "url": "https://n.news.naver.com/mnews/article/031/0001079686",
+   "impact": "중립",
    "auto": true
   }
  ],
  "code": "010140",
  "name": "삼성중공업",
  "market": "KOSPI",
- "as_of": "2026-11-27",
+ "as_of": "2026-11-30",
  "disclosures": [
   {
-   "date": "2026-11-27",
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001445",
+   "date": "2026-11-30",
+   "title": "특수관계인과의보험거래",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001406",
    "impact": "중립"
   },
   {
-   "date": "2026-11-27",
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001416",
+   "date": "2026-11-30",
+   "title": "특수관계인과의보험거래",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001404",
+   "impact": "중립"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "특수관계인과의보험거래",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001402",
+   "impact": "중립"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "[기재정정]특수관계인과의보험거래",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001398",
+   "impact": "중립"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "특수관계인과의보험거래",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001387",
+   "impact": "중립"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "특수관계인과의보험거래",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001384",
    "impact": "중립"
   }
  ],
  "flows": [
-  [
-   "2026-11-02",
-   479338.0,
-   1084872.0,
-   -1553065.0,
-   17180.0,
-   0.2826
-  ],
   [
    "2026-11-03",
    252089.0,
@@ -1315,6 +1331,14 @@
    154848.0,
    -874283.0,
    14620.0,
+   0.2887
+  ],
+  [
+   "2026-11-30",
+   -223521.0,
+   -406058.0,
+   630847.0,
+   15070.0,
    0.2884
   ]
  ],

@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 143.0,
+   "op_income": -9.0,
+   "net_income": -26.0,
+   "op_margin": -0.06,
+   "roe": -0.0909,
+   "debt_ratio": 0.0562
+  },
+  {
    "period": "2026.06",
    "revenue": 163.0,
    "op_income": -20.0,
@@ -35,32 +44,19 @@
    "op_margin": -0.1512,
    "roe": 0.0143,
    "debt_ratio": 0.0421
-  },
-  {
-   "period": "2025.06",
-   "revenue": 174.0,
-   "op_income": 1.0,
-   "net_income": 21.0,
-   "op_margin": 0.0037,
-   "roe": 0.0223,
-   "debt_ratio": 0.049400000000000006
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 315.0,
-  "pbr": 0.2,
-  "dividend_yield": 0.0417,
-  "roe": -0.07780000000000001,
-  "debt_ratio": 0.0843,
-  "op_margin": -0.12210000000000001
+  "market_cap_eok": 350.0,
+  "pbr": 0.23,
+  "dividend_yield": 0.0377,
+  "roe": -0.0909,
+  "debt_ratio": 0.0562,
+  "op_margin": -0.06
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   2425.0
-  ],
   [
    "2025-11-21",
    2495.0
@@ -274,13 +270,17 @@
    1255.0
   ],
   [
-   "2026-11-23",
-   1200.0
+   "2026-11-27",
+   1324.0
+  ],
+  [
+   "2026-11-30",
+   1332.0
   ]
  ],
  "code": "352700",
  "name": "씨앤투스",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

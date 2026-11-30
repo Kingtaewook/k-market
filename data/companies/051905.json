@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 15774.0,
+   "op_income": 704.0,
+   "net_income": 128.0,
+   "op_margin": 0.0446,
+   "roe": -0.015300000000000001,
+   "debt_ratio": 0.22210000000000002
+  },
+  {
    "period": "2026.06",
    "revenue": 16574.0,
    "op_income": 1028.0,
@@ -35,36 +44,23 @@
    "op_margin": 0.0292,
    "roe": 0.0116,
    "debt_ratio": 0.2495
-  },
-  {
-   "period": "2025.06",
-   "revenue": 16049.0,
-   "op_income": 548.0,
-   "net_income": 386.0,
-   "op_margin": 0.0342,
-   "roe": 0.0206,
-   "debt_ratio": 0.26280000000000003
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1874.0,
-  "cns_per": 9.6,
-  "cns_eps": 9308.0,
-  "pbr": 0.26,
-  "dividend_yield": 0.0229,
-  "target": 307188.0,
-  "recomm": 3.63,
-  "roe": -0.0134,
-  "debt_ratio": 0.2505,
-  "op_margin": 0.062
+  "market_cap_eok": 1920.0,
+  "cns_per": 10.25,
+  "cns_eps": 8939.0,
+  "pbr": 0.28,
+  "dividend_yield": 0.0279,
+  "target": 301563.0,
+  "recomm": 3.56,
+  "roe": -0.015300000000000001,
+  "debt_ratio": 0.22210000000000002,
+  "op_margin": 0.0446
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   118400.0
-  ],
   [
    "2025-11-21",
    117500.0
@@ -278,13 +274,17 @@
    89900.0
   ],
   [
-   "2026-11-23",
-   89400.0
+   "2026-11-27",
+   91300.0
+  ],
+  [
+   "2026-11-30",
+   91600.0
   ]
  ],
  "code": "051905",
  "name": "LG생활건강우",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

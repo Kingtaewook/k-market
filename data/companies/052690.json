@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 1446.0,
+   "op_income": 108.0,
+   "net_income": -10.0,
+   "op_margin": 0.075,
+   "roe": 0.0392,
+   "debt_ratio": 0.33240000000000003
+  },
+  {
    "period": "2026.06",
    "revenue": 1033.0,
    "op_income": 30.0,
@@ -20,52 +29,39 @@
   },
   {
    "period": "2025.12",
-   "revenue": 2055.0,
-   "op_income": 264.0,
+   "revenue": 1943.0,
+   "op_income": 152.0,
    "net_income": 79.0,
-   "op_margin": 0.1286,
+   "op_margin": 0.0782,
    "roe": 0.142,
    "debt_ratio": 0.41700000000000004
   },
   {
    "period": "2025.09",
-   "revenue": 1146.0,
-   "op_income": 123.0,
+   "revenue": 1183.0,
+   "op_income": 160.0,
    "net_income": 113.0,
-   "op_margin": 0.107,
+   "op_margin": 0.1353,
    "roe": 0.1784,
    "debt_ratio": 0.39020000000000005
-  },
-  {
-   "period": "2025.06",
-   "revenue": 1062.0,
-   "op_income": -5.0,
-   "net_income": 3.0,
-   "op_margin": -0.0048,
-   "roe": 0.17300000000000001,
-   "debt_ratio": 0.43579999999999997
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 23047.0,
-  "per": 26.99,
-  "cns_per": 50.12,
-  "cns_eps": 1203.0,
-  "pbr": 3.87,
-  "dividend_yield": 0.0223,
-  "target": 138100.0,
+  "market_cap_eok": 26448.0,
+  "per": 111.79,
+  "cns_per": 59.35,
+  "cns_eps": 1166.0,
+  "pbr": 4.43,
+  "dividend_yield": 0.020499999999999997,
+  "target": 134000.0,
   "recomm": 4.0,
-  "roe": 0.0602,
-  "debt_ratio": 0.3354,
-  "op_margin": 0.028999999999999998
+  "roe": 0.0392,
+  "debt_ratio": 0.33240000000000003,
+  "op_margin": 0.075
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   92000.0
-  ],
   [
    "2025-11-21",
    88900.0
@@ -279,13 +275,17 @@
    62400.0
   ],
   [
-   "2026-11-23",
-   60300.0
+   "2026-11-27",
+   65600.0
+  ],
+  [
+   "2026-11-30",
+   69200.0
   ]
  ],
  "code": "052690",
  "name": "한전기술",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

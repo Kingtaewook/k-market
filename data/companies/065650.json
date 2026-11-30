@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 232.0,
+   "op_income": -1.0,
+   "net_income": -17.0,
+   "op_margin": -0.0037,
+   "roe": -0.3961,
+   "debt_ratio": 1.8184
+  },
+  {
    "period": "2026.06",
    "revenue": 187.0,
    "op_income": -25.0,
@@ -35,31 +44,18 @@
    "op_margin": -0.0374,
    "roe": -1.102,
    "debt_ratio": 3.2076
-  },
-  {
-   "period": "2025.06",
-   "revenue": 146.0,
-   "op_income": 1.0,
-   "net_income": 54.0,
-   "op_margin": 0.0073,
-   "roe": null,
-   "debt_ratio": 1.9128999999999998
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 141.0,
-  "pbr": 0.59,
-  "roe": -0.47,
-  "debt_ratio": 1.1362999999999999,
-  "op_margin": -0.1335
+  "market_cap_eok": 166.0,
+  "pbr": 0.72,
+  "roe": -0.3961,
+  "debt_ratio": 1.8184,
+  "op_margin": -0.0037
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   6160.0
-  ],
   [
    "2025-11-21",
    4110.0
@@ -273,13 +269,17 @@
    1323.0
   ],
   [
-   "2026-11-23",
-   1290.0
+   "2026-11-27",
+   1409.0
+  ],
+  [
+   "2026-11-30",
+   1519.0
   ]
  ],
  "code": "065650",
  "name": "하이퍼코퍼레이션",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

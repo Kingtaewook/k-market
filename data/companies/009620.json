@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 931.0,
+   "op_income": 41.0,
+   "net_income": 33.0,
+   "op_margin": 0.0436,
+   "roe": -0.1422,
+   "debt_ratio": 8.8386
+  },
+  {
    "period": "2026.06",
    "revenue": 995.0,
    "op_income": 72.0,
@@ -35,31 +44,18 @@
    "op_margin": 0.0375,
    "roe": -1.5629,
    "debt_ratio": 8.3116
-  },
-  {
-   "period": "2025.06",
-   "revenue": 757.0,
-   "op_income": 43.0,
-   "net_income": 19.0,
-   "op_margin": 0.0574,
-   "roe": -1.3603999999999998,
-   "debt_ratio": 7.9224
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 159.0,
-  "pbr": 3.66,
-  "roe": -0.7757,
-  "debt_ratio": 10.423900000000001,
-  "op_margin": 0.0726
+  "market_cap_eok": 165.0,
+  "pbr": 2.45,
+  "roe": -0.1422,
+  "debt_ratio": 8.8386,
+  "op_margin": 0.0436
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   9500.0
-  ],
   [
    "2025-11-21",
    9500.0
@@ -273,13 +269,17 @@
    4760.0
   ],
   [
-   "2026-11-23",
-   4550.0
+   "2026-11-27",
+   4585.0
+  ],
+  [
+   "2026-11-30",
+   4715.0
   ]
  ],
  "code": "009620",
  "name": "삼보산업",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

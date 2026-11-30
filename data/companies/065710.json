@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 234.0,
+   "op_income": 59.0,
+   "net_income": -2.0,
+   "op_margin": 0.2536,
+   "roe": 0.1585,
+   "debt_ratio": 0.44
+  },
+  {
    "period": "2026.06",
    "revenue": 240.0,
    "op_income": 42.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.20149999999999998,
    "roe": 0.2211,
    "debt_ratio": 0.36450000000000005
-  },
-  {
-   "period": "2025.06",
-   "revenue": 312.0,
-   "op_income": 51.0,
-   "net_income": 4.0,
-   "op_margin": 0.1649,
-   "roe": 0.1431,
-   "debt_ratio": 0.39020000000000005
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 2101.0,
-  "per": 9.38,
-  "pbr": 1.94,
-  "dividend_yield": 0.1471,
-  "roe": 0.23190000000000002,
-  "debt_ratio": 0.3249,
-  "op_margin": 0.1753
+  "market_cap_eok": 2173.0,
+  "per": 15.13,
+  "pbr": 2.24,
+  "dividend_yield": 0.1429,
+  "roe": 0.1585,
+  "debt_ratio": 0.44,
+  "op_margin": 0.2536
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   41200.0
-  ],
   [
    "2025-11-21",
    42850.0
@@ -275,13 +271,17 @@
    40100.0
   ],
   [
-   "2026-11-23",
-   40800.0
+   "2026-11-27",
+   42050.0
+  ],
+  [
+   "2026-11-30",
+   42200.0
   ]
  ],
  "code": "065710",
  "name": "서호전기",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

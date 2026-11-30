@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 1108.0,
+   "op_income": 89.0,
+   "net_income": -159.0,
+   "op_margin": 0.08,
+   "roe": -0.0054,
+   "debt_ratio": 0.179
+  },
+  {
    "period": "2026.06",
    "revenue": 1038.0,
    "op_income": 82.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.20829999999999999,
    "roe": 0.0776,
    "debt_ratio": 0.2057
-  },
-  {
-   "period": "2025.06",
-   "revenue": 1104.0,
-   "op_income": 172.0,
-   "net_income": 259.0,
-   "op_margin": 0.1557,
-   "roe": 0.0195,
-   "debt_ratio": 0.2214
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1355.0,
+  "market_cap_eok": 1406.0,
   "per": 6.4,
-  "pbr": 0.29,
-  "dividend_yield": 0.0292,
-  "roe": 0.0632,
-  "debt_ratio": 0.1889,
-  "op_margin": 0.0793
+  "pbr": 0.3,
+  "dividend_yield": 0.0286,
+  "roe": -0.0054,
+  "debt_ratio": 0.179,
+  "op_margin": 0.08
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   25150.0
-  ],
   [
    "2025-11-21",
    26950.0
@@ -275,13 +271,17 @@
    17850.0
   ],
   [
-   "2026-11-23",
-   16640.0
+   "2026-11-27",
+   17200.0
+  ],
+  [
+   "2026-11-30",
+   17270.0
   ]
  ],
  "code": "042420",
  "name": "네오위즈홀딩스",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

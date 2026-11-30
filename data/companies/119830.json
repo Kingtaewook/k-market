@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 155.0,
+   "op_income": 11.0,
+   "net_income": -51.0,
+   "op_margin": 0.07,
+   "roe": -0.09390000000000001,
+   "debt_ratio": 0.3031
+  },
+  {
    "period": "2026.06",
    "revenue": 142.0,
    "op_income": 11.0,
@@ -20,46 +29,33 @@
   },
   {
    "period": "2025.12",
-   "revenue": 48.0,
-   "op_income": 33.0,
+   "revenue": 129.0,
+   "op_income": 10.0,
    "net_income": -73.0,
-   "op_margin": 0.6773,
+   "op_margin": 0.0745,
    "roe": -0.0275,
    "debt_ratio": 0.2237
   },
   {
    "period": "2025.09",
-   "revenue": 143.0,
-   "op_income": -4.0,
+   "revenue": 125.0,
+   "op_income": 8.0,
    "net_income": 7.0,
-   "op_margin": -0.0264,
+   "op_margin": 0.061200000000000004,
    "roe": 0.0699,
    "debt_ratio": 0.2763
-  },
-  {
-   "period": "2025.06",
-   "revenue": 115.0,
-   "op_income": -9.0,
-   "net_income": 14.0,
-   "op_margin": -0.0775,
-   "roe": 0.0892,
-   "debt_ratio": 0.28
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1818.0,
+  "market_cap_eok": 1757.0,
   "pbr": 0.93,
-  "roe": -0.0582,
-  "debt_ratio": 0.36560000000000004,
-  "op_margin": 0.076
+  "roe": -0.09390000000000001,
+  "debt_ratio": 0.3031,
+  "op_margin": 0.07
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   5650.0
-  ],
   [
    "2025-11-21",
    5290.0
@@ -273,13 +269,17 @@
    6980.0
   ],
   [
-   "2026-11-23",
-   6850.0
+   "2026-11-27",
+   6480.0
+  ],
+  [
+   "2026-11-30",
+   6620.0
   ]
  ],
  "code": "119830",
  "name": "아이텍",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

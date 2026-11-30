@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 2180.0,
+   "op_income": 367.0,
+   "net_income": 108.0,
+   "op_margin": 0.16829999999999998,
+   "roe": 0.1241,
+   "debt_ratio": 1.1438
+  },
+  {
    "period": "2026.06",
    "revenue": 2088.0,
    "op_income": 273.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.04,
    "roe": 0.0863,
    "debt_ratio": 1.3169
-  },
-  {
-   "period": "2025.06",
-   "revenue": 1633.0,
-   "op_income": 122.0,
-   "net_income": 1.0,
-   "op_margin": 0.0747,
-   "roe": 0.0608,
-   "debt_ratio": 1.5197
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 5182.0,
-  "per": 14.52,
-  "pbr": 1.51,
-  "dividend_yield": 0.0042,
-  "roe": 0.1191,
-  "debt_ratio": 1.1541,
-  "op_margin": 0.1307
+  "market_cap_eok": 4439.0,
+  "per": 11.52,
+  "pbr": 1.27,
+  "dividend_yield": 0.0052,
+  "roe": 0.1241,
+  "debt_ratio": 1.1438,
+  "op_margin": 0.16829999999999998
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   5450.0
-  ],
   [
    "2025-11-21",
    4850.0
@@ -275,13 +271,17 @@
    10740.0
   ],
   [
-   "2026-11-23",
-   11860.0
+   "2026-11-27",
+   9660.0
+  ],
+  [
+   "2026-11-30",
+   10160.0
   ]
  ],
  "code": "144960",
  "name": "뉴파워프라즈마",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

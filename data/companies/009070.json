@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 3062.0,
+   "op_income": 96.0,
+   "net_income": 23.0,
+   "op_margin": 0.031200000000000002,
+   "roe": 0.0647,
+   "debt_ratio": 1.3183
+  },
+  {
    "period": "2026.06",
    "revenue": 2909.0,
    "op_income": 156.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.050300000000000004,
    "roe": 0.0731,
    "debt_ratio": 1.4119
-  },
-  {
-   "period": "2025.06",
-   "revenue": 2628.0,
-   "op_income": 148.0,
-   "net_income": 81.0,
-   "op_margin": 0.0564,
-   "roe": 0.0705,
-   "debt_ratio": 1.5171000000000001
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 962.0,
-  "per": 4.55,
-  "pbr": 0.29,
-  "dividend_yield": 0.023399999999999997,
-  "roe": 0.0897,
-  "debt_ratio": 1.3073,
-  "op_margin": 0.0537
+  "market_cap_eok": 1067.0,
+  "per": 5.12,
+  "pbr": 0.32,
+  "dividend_yield": 0.0216,
+  "roe": 0.0647,
+  "debt_ratio": 1.3183,
+  "op_margin": 0.031200000000000002
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   5110.0
-  ],
   [
    "2025-11-21",
    5100.0
@@ -275,13 +271,17 @@
    3335.0
   ],
   [
-   "2026-11-23",
-   3205.0
+   "2026-11-27",
+   3460.0
+  ],
+  [
+   "2026-11-30",
+   3555.0
   ]
  ],
  "code": "009070",
  "name": "KCTC",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

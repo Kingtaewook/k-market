@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 1604.0,
+   "op_income": 283.0,
+   "net_income": 192.0,
+   "op_margin": 0.1761,
+   "roe": 0.1751,
+   "debt_ratio": 0.3265
+  },
+  {
    "period": "2026.06",
    "revenue": 1632.0,
    "op_income": 329.0,
@@ -35,35 +44,22 @@
    "op_margin": 0.1787,
    "roe": 0.2014,
    "debt_ratio": 0.36469999999999997
-  },
-  {
-   "period": "2025.06",
-   "revenue": 1513.0,
-   "op_income": 276.0,
-   "net_income": 226.0,
-   "op_margin": 0.1822,
-   "roe": 0.2024,
-   "debt_ratio": 0.34409999999999996
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 9346.0,
-  "per": 12.35,
-  "pbr": 1.94,
-  "dividend_yield": 0.0318,
+  "market_cap_eok": 10098.0,
+  "per": 12.33,
+  "pbr": 2.03,
+  "dividend_yield": 0.029500000000000002,
   "target": 25000.0,
   "recomm": 4.0,
-  "roe": 0.19079999999999997,
-  "debt_ratio": 0.322,
-  "op_margin": 0.2014
+  "roe": 0.1751,
+  "debt_ratio": 0.3265,
+  "op_margin": 0.1761
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   16130.0
-  ],
   [
    "2025-11-21",
    17020.0
@@ -277,13 +273,17 @@
    16550.0
   ],
   [
-   "2026-11-23",
-   16040.0
+   "2026-11-27",
+   17350.0
+  ],
+  [
+   "2026-11-30",
+   17330.0
   ]
  ],
  "code": "030190",
  "name": "NICE평가정보",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

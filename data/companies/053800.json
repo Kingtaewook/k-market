@@ -47,10 +47,10 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 19360.0,
-  "per": 43.25,
-  "pbr": 4.09,
-  "dividend_yield": 0.0085,
+  "market_cap_eok": 19705.0,
+  "per": 44.02,
+  "pbr": 4.17,
+  "dividend_yield": 0.008,
   "roe": 0.11689999999999999,
   "debt_ratio": 0.3397,
   "op_margin": 0.1376
@@ -283,12 +283,8 @@
  "name": "안랩",
  "market": "KOSDAQ",
  "tracked": true,
- "as_of": "2026-11-27",
+ "as_of": "2026-11-30",
  "history": [
-  [
-   "2025-11-20",
-   60500.0
-  ],
   [
    "2025-11-21",
    60200.0
@@ -1284,17 +1280,21 @@
   [
    "2026-11-27",
    174000.0
+  ],
+  [
+   "2026-11-30",
+   177100.0
   ]
  ],
  "price": {
-  "close": 174000.0,
-  "r1m": 0.5591397849462365,
-  "r3m": 1.9243697478991595,
-  "pos52": 0.8979591836734694,
+  "close": 177100.0,
+  "r1m": 0.4624277456647399,
+  "r3m": 1.996615905245347,
+  "pos52": 0.9205539358600583,
   "hi52": 188000.0,
   "lo52": 50800.0,
-  "vol20": 756249.65,
-  "last_date": "2026-11-27"
+  "vol20": 768949.25,
+  "last_date": "2026-11-30"
  },
  "disclosures": [
   {
@@ -1329,14 +1329,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-02",
-   -96890.0,
-   -5882.0,
-   98116.0,
-   115900.0,
-   0.294
-  ],
   [
    "2026-11-03",
    -51733.0,
@@ -1487,72 +1479,80 @@
    12607.0,
    -7788.0,
    174000.0,
-   0.2804
+   0.2825
+  ],
+  [
+   "2026-11-30",
+   86997.0,
+   53756.0,
+   -138382.0,
+   177100.0,
+   0.2903
   ]
  ],
  "news": [
   {
-   "date": "2026-11-27",
-   "time": "20:00",
-   "title": "(주)안랩 [투자주의]투자경고종목 지정예고",
-   "source": "코스닥 공시",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EC%95%88%EB%9E%A9%20%5B%ED%88%AC%EC%9E%90%EC%A3%BC%EC%9D%98%5D%ED%88%AC%EC%9E%90%EA%B2%BD%EA%B3%A0%EC%A2%85%EB%AA%A9%20%EC%A7%80%EC%A0%95%EC%98%88%EA%B3%A0",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-27",
-   "time": "17:07",
-   "title": "52주 신고가 종목",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=52%EC%A3%BC%20%EC%8B%A0%EA%B3%A0%EA%B0%80%20%EC%A2%85%EB%AA%A9",
+   "date": "2026-11-30",
+   "time": "16:15",
+   "title": "금보원 이어 한국거래소도 해킹…국내 보안주 연이어 강세",
+   "source": "디지털데일리",
+   "summary": "국내 전담 기관을 노린 해킹 사고가 이어진 가운데 증권시장에서 보안주가 강세를 보였다. 30일 국내 대표 보안주로 꼽히는 안랩은 전거래일 대비 2.01% 오른 17만8000원에 장을 마감했다. 지니언스는 16.73% 오른 4만7800원, 엑스게이트는 29.99% 오른...",
+   "url": "https://n.news.naver.com/mnews/article/138/0002250379",
    "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-27",
-   "time": "15:41",
-   "title": "오늘의 인기검색 20종목",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EB%8A%98%EC%9D%98%20%EC%9D%B8%EA%B8%B0%EA%B2%80%EC%83%89%2020%EC%A2%85%EB%AA%A9",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-27",
-   "time": "15:07",
-   "title": "저점서 ‘41억 베팅’하더니…‘돈방석’ 앉은 안철수, 차익이 무려",
-   "source": "헤럴드경제",
-   "summary": "국내외에서 해킹 사고가 잇따르면서 사이버 보안에 대한 중요성이 부각되자 정보보안 기업 안랩의 주가가 무섭게 치솟고 있다. 특히 안랩 창업자인 안철수 국민의힘 의원은 올 6월 안랩 주가가 연저점으로 주저앉았을 때 무려 41억원 어치를...",
-   "url": "https://n.news.naver.com/mnews/article/016/0002729603",
-   "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-11-27",
-   "time": "14:46",
-   "title": "[특징주] 정보 유출 잇따르자 보안株 '라온시큐어·안랩' 급등",
-   "source": "뉴스핌",
+   "date": "2026-11-30",
+   "time": "15:51",
+   "title": "코스닥 외국인 순매수,도 상위20종목",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%8A%B9%EC%A7%95%EC%A3%BC%5D%20%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%EC%9E%87%EB%94%B0%EB%A5%B4%EC%9E%90%20%EB%B3%B4%EC%95%88%E6%A0%AA%20%27%EB%9D%BC%EC%98%A8%EC%8B%9C%ED%81%90%EC%96%B4%C2%B7%EC%95%88%EB%9E%A9%27%20%EA%B8%89%EB%93%B1",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%8420%EC%A2%85%EB%AA%A9",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-11-27",
+   "date": "2026-11-30",
    "time": "14:20",
    "title": "1억원 이상 매수체결 상위 20 종목(코스닥)",
    "source": "인포스탁",
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EC%88%98%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
    "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "12:04",
+   "title": "안랩(053800) 소폭 상승세 +5.73%, 6거래일 연속 상승",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%95%88%EB%9E%A9%28053800%29%20%EC%86%8C%ED%8F%AD%20%EC%83%81%EC%8A%B9%EC%84%B8%20%2B5.73%25%2C%206%EA%B1%B0%EB%9E%98%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%83%81%EC%8A%B9",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "10:21",
+   "title": "[장중수급포착] 안랩, 기관 8일 연속 순매수행진... 주가 +4.93%",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20%EC%95%88%EB%9E%A9%2C%20%EA%B8%B0%EA%B4%80%208%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%88%9C%EB%A7%A4%EC%88%98%ED%96%89%EC%A7%84...%20%EC%A3%BC%EA%B0%80%20%2B4.93%25",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "09:30",
+   "title": "딜사이트S, 10월 월간 베스트 전문가에 ‘황금맥·나영호’ 전문가 공동 선정… 시장 통찰력과 압도적 수익률 동시 입증",
+   "source": "딜사이트",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%94%9C%EC%82%AC%EC%9D%B4%ED%8A%B8S%2C%2010%EC%9B%94%20%EC%9B%94%EA%B0%84%20%EB%B2%A0%EC%8A%A4%ED%8A%B8%20%EC%A0%84%EB%AC%B8%EA%B0%80%EC%97%90%20%E2%80%98%ED%99%A9%EA%B8%88%EB%A7%A5%C2%B7%EB%82%98%EC%98%81%ED%98%B8%E2%80%99%20%EC%A0%84%EB%AC%B8%EA%B0%80%20%EA%B3%B5%EB%8F%99%20%EC%84%A0%EC%A0%95%E2%80%A6%20%EC%8B%9C%EC%9E%A5%20%ED%86%B5%EC%B0%B0%EB%A0%A5%EA%B3%BC%20%EC%95%95%EB%8F%84%EC%A0%81%20%EC%88%98%EC%9D%B5%EB%A5%A0%20",
+   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   }

@@ -1,12 +1,21 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 19653.0,
+   "op_income": 653.0,
+   "net_income": 658.0,
+   "op_margin": 0.0332,
+   "roe": 0.0593,
+   "debt_ratio": 0.4561
+  },
+  {
    "period": "2026.06",
    "revenue": 20557.0,
    "op_income": 853.0,
    "net_income": 1322.0,
    "op_margin": 0.0415,
-   "roe": 0.0781,
+   "roe": 0.0782,
    "debt_ratio": 0.44920000000000004
   },
   {
@@ -30,42 +39,29 @@
   {
    "period": "2025.09",
    "revenue": 19252.0,
-   "op_income": 748.0,
-   "net_income": 1638.0,
-   "op_margin": 0.0388,
-   "roe": 0.1493,
+   "op_income": 761.0,
+   "net_income": 1649.0,
+   "op_margin": 0.0395,
+   "roe": 0.1495,
    "debt_ratio": 0.46649999999999997
-  },
-  {
-   "period": "2025.06",
-   "revenue": 19988.0,
-   "op_income": 738.0,
-   "net_income": 1027.0,
-   "op_margin": 0.0369,
-   "roe": 0.122,
-   "debt_ratio": 0.4487
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 20229.0,
-  "per": 4.88,
-  "cns_per": 6.16,
+  "market_cap_eok": 20027.0,
+  "per": 6.63,
+  "cns_per": 6.1,
   "cns_eps": 1791.0,
-  "pbr": 0.32,
-  "dividend_yield": 0.027200000000000002,
+  "pbr": 0.38,
+  "dividend_yield": 0.0276,
   "target": 18875.0,
   "recomm": 4.0,
-  "roe": 0.0781,
-  "debt_ratio": 0.44920000000000004,
-  "op_margin": 0.0415
+  "roe": 0.0593,
+  "debt_ratio": 0.4561,
+  "op_margin": 0.0332
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   8490.0
-  ],
   [
    "2025-11-21",
    8240.0
@@ -279,13 +275,17 @@
    11510.0
   ],
   [
-   "2026-11-23",
-   11030.0
+   "2026-11-27",
+   10860.0
+  ],
+  [
+   "2026-11-30",
+   10920.0
   ]
  ],
  "code": "005440",
  "name": "현대지에프홀딩스",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

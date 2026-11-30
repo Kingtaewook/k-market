@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 117.0,
+   "op_income": -17.0,
+   "net_income": -55.0,
+   "op_margin": -0.1437,
+   "roe": null,
+   "debt_ratio": 2.2727
+  },
+  {
    "period": "2026.06",
    "revenue": 141.0,
    "op_income": -34.0,
@@ -20,10 +29,10 @@
   },
   {
    "period": "2025.12",
-   "revenue": 115.0,
-   "op_income": -50.0,
-   "net_income": -219.0,
-   "op_margin": -0.4404,
+   "revenue": 60.0,
+   "op_income": -2.0,
+   "net_income": -138.0,
+   "op_margin": -0.030299999999999997,
    "roe": null,
    "debt_ratio": 1.8549
   },
@@ -33,33 +42,20 @@
    "op_income": -14.0,
    "net_income": -22.0,
    "op_margin": -0.7589,
-   "roe": -0.4233,
-   "debt_ratio": 0.3136
-  },
-  {
-   "period": "2025.06",
-   "revenue": 14.0,
-   "op_income": -18.0,
-   "net_income": -35.0,
-   "op_margin": -1.2614,
    "roe": null,
    "debt_ratio": null
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 339.0,
-  "pbr": 1.64,
+  "market_cap_eok": 369.0,
+  "pbr": 2.27,
   "roe": -0.4233,
-  "debt_ratio": 3.2656,
-  "op_margin": -0.2376
+  "debt_ratio": 2.2727,
+  "op_margin": -0.1437
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   10782.0
-  ],
   [
    "2025-11-21",
    10131.0
@@ -273,13 +269,17 @@
    4570.0
   ],
   [
-   "2026-11-23",
-   4730.0
+   "2026-11-27",
+   4905.0
+  ],
+  [
+   "2026-11-30",
+   5150.0
   ]
  ],
  "code": "320000",
  "name": "한울반도체",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

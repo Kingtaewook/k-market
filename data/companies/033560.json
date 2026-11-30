@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 19.0,
+   "op_income": 7.0,
+   "net_income": 26.0,
+   "op_margin": 0.3553,
+   "roe": 0.0397,
+   "debt_ratio": 0.1414
+  },
+  {
    "period": "2026.06",
    "revenue": 19.0,
    "op_income": 2.0,
@@ -20,47 +29,34 @@
   },
   {
    "period": "2025.12",
-   "revenue": 6.0,
-   "op_income": 15.0,
+   "revenue": 19.0,
+   "op_income": 16.0,
    "net_income": 20.0,
-   "op_margin": 2.397,
+   "op_margin": 0.8101,
    "roe": 0.0992,
    "debt_ratio": 0.18059999999999998
   },
   {
    "period": "2025.09",
-   "revenue": 17.0,
-   "op_income": 2.0,
+   "revenue": 13.0,
+   "op_income": 0.0,
    "net_income": 36.0,
-   "op_margin": 0.114,
+   "op_margin": -0.0384,
    "roe": 0.0949,
    "debt_ratio": 0.1856
-  },
-  {
-   "period": "2025.06",
-   "revenue": 13.0,
-   "op_income": -8.0,
-   "net_income": -27.0,
-   "op_margin": -0.621,
-   "roe": 0.0758,
-   "debt_ratio": 0.1752
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 994.0,
-  "per": 12.88,
-  "pbr": 0.5,
-  "roe": 0.045599999999999995,
-  "debt_ratio": 0.1586,
-  "op_margin": 0.0817
+  "market_cap_eok": 985.0,
+  "per": 14.55,
+  "pbr": 0.49,
+  "roe": 0.0397,
+  "debt_ratio": 0.1414,
+  "op_margin": 0.3553
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   2895.0
-  ],
   [
    "2025-11-21",
    2860.0
@@ -274,13 +270,17 @@
    5790.0
   ],
   [
-   "2026-11-23",
+   "2026-11-27",
    5810.0
+  ],
+  [
+   "2026-11-30",
+   5760.0
   ]
  ],
  "code": "033560",
  "name": "블루콤",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

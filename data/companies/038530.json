@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 111.0,
+   "op_income": 0.0,
+   "net_income": -109.0,
+   "op_margin": 0.0,
+   "roe": -0.2722,
+   "debt_ratio": 0.2138
+  },
+  {
    "period": "2026.06",
    "revenue": 122.0,
    "op_income": 5.0,
@@ -35,31 +44,18 @@
    "op_margin": -0.0070999999999999995,
    "roe": -0.2072,
    "debt_ratio": 0.0784
-  },
-  {
-   "period": "2025.06",
-   "revenue": 100.0,
-   "op_income": 1.0,
-   "net_income": -33.0,
-   "op_margin": 0.0064,
-   "roe": -0.1997,
-   "debt_ratio": 0.0833
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 95.0,
-  "pbr": 0.21,
-  "roe": -0.3147,
-  "debt_ratio": 0.1769,
-  "op_margin": 0.0425
+  "market_cap_eok": 91.0,
+  "pbr": 0.29,
+  "roe": -0.2722,
+  "debt_ratio": 0.2138,
+  "op_margin": 0.0
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   6900.0
-  ],
   [
    "2025-11-21",
    6125.0
@@ -273,13 +269,17 @@
    2025.0
   ],
   [
-   "2026-11-23",
-   1834.0
+   "2026-11-27",
+   1604.0
+  ],
+  [
+   "2026-11-30",
+   1758.0
   ]
  ],
  "code": "038530",
  "name": "케이바이오랩스",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

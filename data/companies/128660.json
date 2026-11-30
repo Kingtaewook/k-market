@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 1034.0,
+   "op_income": -29.0,
+   "net_income": -5.0,
+   "op_margin": -0.0282,
+   "roe": 0.20199999999999999,
+   "debt_ratio": 0.9801000000000001
+  },
+  {
    "period": "2026.06",
    "revenue": 1228.0,
    "op_income": 118.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.0281,
    "roe": 0.0553,
    "debt_ratio": 1.0895000000000001
-  },
-  {
-   "period": "2025.06",
-   "revenue": 872.0,
-   "op_income": -8.0,
-   "net_income": 11.0,
-   "op_margin": -0.0096,
-   "roe": 0.0678,
-   "debt_ratio": 0.914
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 513.0,
-  "per": 3.56,
-  "pbr": 0.63,
-  "dividend_yield": 0.0821,
-  "roe": 0.1902,
-  "debt_ratio": 1.1098000000000001,
-  "op_margin": 0.096
+  "market_cap_eok": 556.0,
+  "per": 3.59,
+  "pbr": 0.67,
+  "dividend_yield": 0.0771,
+  "roe": 0.20199999999999999,
+  "debt_ratio": 0.9801000000000001,
+  "op_margin": -0.0282
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   2725.0
-  ],
   [
    "2025-11-21",
    2660.0
@@ -275,13 +271,17 @@
    2090.0
   ],
   [
-   "2026-11-23",
-   2070.0
+   "2026-11-27",
+   2215.0
+  ],
+  [
+   "2026-11-30",
+   2240.0
   ]
  ],
  "code": "128660",
  "name": "피제이메탈",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 115.0,
+   "op_income": 16.0,
+   "net_income": -1.0,
+   "op_margin": 0.1384,
+   "roe": 0.057800000000000004,
+   "debt_ratio": 0.1534
+  },
+  {
    "period": "2026.06",
    "revenue": 119.0,
    "op_income": 11.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.141,
    "roe": 0.0645,
    "debt_ratio": 0.1726
-  },
-  {
-   "period": "2025.06",
-   "revenue": 120.0,
-   "op_income": 15.0,
-   "net_income": 7.0,
-   "op_margin": 0.1245,
-   "roe": 0.057800000000000004,
-   "debt_ratio": 0.1907
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 807.0,
-  "per": 10.43,
-  "pbr": 0.75,
-  "dividend_yield": 0.0229,
-  "roe": 0.0757,
-  "debt_ratio": 0.161,
-  "op_margin": 0.09609999999999999
+  "market_cap_eok": 835.0,
+  "per": 13.88,
+  "pbr": 0.77,
+  "dividend_yield": 0.022400000000000003,
+  "roe": 0.057800000000000004,
+  "debt_ratio": 0.1534,
+  "op_margin": 0.1384
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   9930.0
-  ],
   [
    "2025-11-21",
    9750.0
@@ -275,13 +271,17 @@
    8880.0
   ],
   [
-   "2026-11-23",
-   8720.0
+   "2026-11-27",
+   8920.0
+  ],
+  [
+   "2026-11-30",
+   9020.0
   ]
  ],
  "code": "072020",
  "name": "중앙백신",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

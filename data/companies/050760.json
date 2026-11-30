@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 172.0,
+   "op_income": -12.0,
+   "net_income": -41.0,
+   "op_margin": -0.0723,
+   "roe": -0.0833,
+   "debt_ratio": 0.9372
+  },
+  {
    "period": "2026.06",
    "revenue": 199.0,
    "op_income": 14.0,
@@ -35,31 +44,18 @@
    "op_margin": -0.077,
    "roe": -0.0069,
    "debt_ratio": 0.8798
-  },
-  {
-   "period": "2025.06",
-   "revenue": 173.0,
-   "op_income": -5.0,
-   "net_income": -29.0,
-   "op_margin": -0.0292,
-   "roe": -0.0323,
-   "debt_ratio": 0.8664000000000001
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 193.0,
-  "pbr": 0.3,
-  "roe": -0.017,
-  "debt_ratio": 0.8451000000000001,
-  "op_margin": 0.0692
+  "market_cap_eok": 192.0,
+  "pbr": 0.32,
+  "roe": -0.0833,
+  "debt_ratio": 0.9372,
+  "op_margin": -0.0723
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   1391.0
-  ],
   [
    "2025-11-21",
    1391.0
@@ -273,13 +269,17 @@
    1212.0
   ],
   [
-   "2026-11-23",
-   1180.0
+   "2026-11-27",
+   1171.0
+  ],
+  [
+   "2026-11-30",
+   1178.0
   ]
  ],
  "code": "050760",
  "name": "에스폴리텍",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

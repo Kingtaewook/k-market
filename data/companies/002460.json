@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 932.0,
+   "op_income": -31.0,
+   "net_income": -28.0,
+   "op_margin": -0.033,
+   "roe": 0.0036,
+   "debt_ratio": 0.7082999999999999
+  },
+  {
    "period": "2026.06",
    "revenue": 816.0,
    "op_income": -54.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.1144,
    "roe": 0.0843,
    "debt_ratio": 0.7906
-  },
-  {
-   "period": "2025.06",
-   "revenue": 1161.0,
-   "op_income": 24.0,
-   "net_income": 33.0,
-   "op_margin": 0.0202,
-   "roe": 0.0239,
-   "debt_ratio": 1.1828
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1061.0,
-  "per": 69.67,
-  "pbr": 0.23,
-  "dividend_yield": 0.0718,
-  "roe": 0.060899999999999996,
-  "debt_ratio": 0.7104,
-  "op_margin": -0.0667
+  "market_cap_eok": 1088.0,
+  "per": 71.47,
+  "pbr": 0.24,
+  "dividend_yield": 0.069,
+  "roe": 0.0036,
+  "debt_ratio": 0.7082999999999999,
+  "op_margin": -0.033
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   11000.0
-  ],
   [
    "2025-11-21",
    11930.0
@@ -275,13 +271,17 @@
    10600.0
   ],
   [
-   "2026-11-23",
-   10450.0
+   "2026-11-27",
+   10740.0
+  ],
+  [
+   "2026-11-30",
+   10720.0
   ]
  ],
  "code": "002460",
  "name": "HS화성",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 146.0,
+   "op_income": -14.0,
+   "net_income": -85.0,
+   "op_margin": -0.0942,
+   "roe": 0.0417,
+   "debt_ratio": 0.262
+  },
+  {
    "period": "2026.06",
    "revenue": 250.0,
    "op_income": 30.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.13019999999999998,
    "roe": 0.0518,
    "debt_ratio": 0.40590000000000004
-  },
-  {
-   "period": "2025.06",
-   "revenue": 259.0,
-   "op_income": 6.0,
-   "net_income": -50.0,
-   "op_margin": 0.023399999999999997,
-   "roe": -0.0219,
-   "debt_ratio": 0.4521
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 168.0,
-  "per": 1.08,
-  "pbr": 0.22,
-  "dividend_yield": 0.047400000000000005,
-  "roe": 0.2207,
-  "debt_ratio": 0.2722,
-  "op_margin": 0.11800000000000001
+  "market_cap_eok": 173.0,
+  "per": 5.98,
+  "pbr": 0.24,
+  "dividend_yield": 0.049100000000000005,
+  "roe": 0.0417,
+  "debt_ratio": 0.262,
+  "op_margin": -0.0942
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   3045.0
-  ],
   [
    "2025-11-21",
    3210.0
@@ -275,13 +271,17 @@
    2070.0
   ],
   [
-   "2026-11-23",
-   2110.0
+   "2026-11-27",
+   2070.0
+  ],
+  [
+   "2026-11-30",
+   2170.0
   ]
  ],
  "code": "115570",
  "name": "스타플렉스",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

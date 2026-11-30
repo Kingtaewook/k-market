@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 1379.0,
+   "op_income": 270.0,
+   "net_income": 198.0,
+   "op_margin": 0.1957,
+   "roe": 0.1985,
+   "debt_ratio": 0.2847
+  },
+  {
    "period": "2026.06",
    "revenue": 992.0,
    "op_income": 155.0,
@@ -20,50 +29,37 @@
   },
   {
    "period": "2025.12",
-   "revenue": 922.0,
-   "op_income": 156.0,
+   "revenue": 994.0,
+   "op_income": 147.0,
    "net_income": 129.0,
-   "op_margin": 0.16879999999999998,
+   "op_margin": 0.1474,
    "roe": 0.16149999999999998,
    "debt_ratio": 0.268
   },
   {
    "period": "2025.09",
-   "revenue": 808.0,
-   "op_income": 167.0,
+   "revenue": 779.0,
+   "op_income": 165.0,
    "net_income": 134.0,
-   "op_margin": 0.2064,
+   "op_margin": 0.2118,
    "roe": 0.1567,
    "debt_ratio": 0.2371
-  },
-  {
-   "period": "2025.06",
-   "revenue": 974.0,
-   "op_income": 181.0,
-   "net_income": 114.0,
-   "op_margin": 0.1859,
-   "roe": 0.1664,
-   "debt_ratio": 0.213
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 8469.0,
-  "per": 15.22,
-  "pbr": 2.56,
-  "dividend_yield": 0.014199999999999999,
+  "market_cap_eok": 8376.0,
+  "per": 13.52,
+  "pbr": 2.41,
+  "dividend_yield": 0.0152,
   "target": 58000.0,
   "recomm": 4.0,
-  "roe": 0.1867,
-  "debt_ratio": 0.2973,
-  "op_margin": 0.1558
+  "roe": 0.1985,
+  "debt_ratio": 0.2847,
+  "op_margin": 0.1957
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   27500.0
-  ],
   [
    "2025-11-21",
    25200.0
@@ -277,13 +273,17 @@
    46250.0
   ],
   [
-   "2026-11-23",
-   45950.0
+   "2026-11-27",
+   42500.0
+  ],
+  [
+   "2026-11-30",
+   45450.0
   ]
  ],
  "code": "083450",
  "name": "GST",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

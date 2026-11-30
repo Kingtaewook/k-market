@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 245.0,
+   "op_income": -29.0,
+   "net_income": -19.0,
+   "op_margin": -0.11630000000000001,
+   "roe": -0.0814,
+   "debt_ratio": 0.8306
+  },
+  {
    "period": "2026.06",
    "revenue": 290.0,
    "op_income": 5.0,
@@ -35,32 +44,19 @@
    "op_margin": -0.1303,
    "roe": -0.047599999999999996,
    "debt_ratio": 0.746
-  },
-  {
-   "period": "2025.06",
-   "revenue": 225.0,
-   "op_income": 2.0,
-   "net_income": 13.0,
-   "op_margin": 0.0103,
-   "roe": -0.0125,
-   "debt_ratio": 0.3931
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 290.0,
-  "pbr": 0.19,
-  "dividend_yield": 0.0733,
-  "roe": -0.0968,
-  "debt_ratio": 0.9124,
-  "op_margin": 0.016200000000000003
+  "market_cap_eok": 361.0,
+  "pbr": 0.25,
+  "dividend_yield": 0.0587,
+  "roe": -0.0814,
+  "debt_ratio": 0.8306,
+  "op_margin": -0.11630000000000001
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   5020.0
-  ],
   [
    "2025-11-21",
    4770.0
@@ -274,13 +270,17 @@
    1478.0
   ],
   [
-   "2026-11-23",
-   1500.0
+   "2026-11-27",
+   1853.0
+  ],
+  [
+   "2026-11-30",
+   1868.0
   ]
  ],
  "code": "260930",
  "name": "씨티케이",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

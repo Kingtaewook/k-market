@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 415.0,
+   "op_income": -5.0,
+   "net_income": -43.0,
+   "op_margin": -0.0121,
+   "roe": -0.0753,
+   "debt_ratio": 2.1317
+  },
+  {
    "period": "2026.06",
    "revenue": 458.0,
    "op_income": 3.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.0435,
    "roe": 0.1063,
    "debt_ratio": 1.7997
-  },
-  {
-   "period": "2025.06",
-   "revenue": 460.0,
-   "op_income": 5.0,
-   "net_income": -4.0,
-   "op_margin": 0.0116,
-   "roe": 0.0758,
-   "debt_ratio": 1.7538
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 396.0,
+  "market_cap_eok": 373.0,
   "per": 13.68,
-  "pbr": 0.68,
-  "dividend_yield": 0.0113,
-  "roe": 0.053399999999999996,
-  "debt_ratio": 1.9915,
-  "op_margin": 0.0060999999999999995
+  "pbr": 0.71,
+  "dividend_yield": 0.0118,
+  "roe": -0.0753,
+  "debt_ratio": 2.1317,
+  "op_margin": -0.0121
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   2775.0
-  ],
   [
    "2025-11-21",
    2800.0
@@ -275,13 +271,17 @@
    1745.0
   ],
   [
-   "2026-11-23",
-   1778.0
+   "2026-11-27",
+   1676.0
+  ],
+  [
+   "2026-11-30",
+   1675.0
   ]
  ],
  "code": "007530",
  "name": "와이엠",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

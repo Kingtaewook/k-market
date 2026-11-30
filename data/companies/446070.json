@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 321.0,
+   "op_income": -61.0,
+   "net_income": -56.0,
+   "op_margin": -0.1884,
+   "roe": -0.045700000000000005,
+   "debt_ratio": 0.191
+  },
+  {
    "period": "2026.06",
    "revenue": 430.0,
    "op_income": 20.0,
@@ -35,31 +44,18 @@
    "op_margin": -0.0379,
    "roe": 0.0034999999999999996,
    "debt_ratio": 0.1378
-  },
-  {
-   "period": "2025.06",
-   "revenue": 412.0,
-   "op_income": -6.0,
-   "net_income": 6.0,
-   "op_margin": -0.0139,
-   "roe": 0.0131,
-   "debt_ratio": 0.1743
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 392.0,
-  "pbr": 0.2,
-  "roe": -0.0174,
-  "debt_ratio": 0.2168,
-  "op_margin": 0.047
+  "market_cap_eok": 387.0,
+  "pbr": 0.18,
+  "roe": -0.045700000000000005,
+  "debt_ratio": 0.191,
+  "op_margin": -0.1884
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   3470.0
-  ],
   [
    "2025-11-21",
    3355.0
@@ -273,13 +269,17 @@
    3640.0
   ],
   [
-   "2026-11-23",
-   3690.0
+   "2026-11-27",
+   3655.0
+  ],
+  [
+   "2026-11-30",
+   3650.0
   ]
  ],
  "code": "446070",
  "name": "유니드비티플러스",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

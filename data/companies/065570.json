@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 80.0,
+   "op_income": 11.0,
+   "net_income": 7.0,
+   "op_margin": 0.1338,
+   "roe": -0.1937,
+   "debt_ratio": 2.3349
+  },
+  {
    "period": "2026.06",
    "revenue": 61.0,
    "op_income": 9.0,
@@ -35,31 +44,18 @@
    "op_margin": -0.0537,
    "roe": -0.705,
    "debt_ratio": 1.3908
-  },
-  {
-   "period": "2025.06",
-   "revenue": 81.0,
-   "op_income": 14.0,
-   "net_income": 11.0,
-   "op_margin": 0.1761,
-   "roe": -0.7574,
-   "debt_ratio": 1.8171000000000002
   }
  ],
  "fundamentals": {
   "market_cap_eok": 123.0,
-  "pbr": 0.85,
-  "roe": -0.2762,
-  "debt_ratio": 1.8602,
-  "op_margin": 0.1419
+  "pbr": 0.81,
+  "roe": -0.1937,
+  "debt_ratio": 2.3349,
+  "op_margin": 0.1338
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   764.0
-  ],
   [
    "2025-11-21",
    764.0
@@ -273,7 +269,11 @@
    764.0
   ],
   [
-   "2026-11-23",
+   "2026-11-27",
+   764.0
+  ],
+  [
+   "2026-11-30",
    764.0
   ]
  ],
@@ -281,5 +281,5 @@
  "name": "삼영이엔씨",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 270.0,
+   "op_income": 11.0,
+   "net_income": -15.0,
+   "op_margin": 0.0421,
+   "roe": -0.1033,
+   "debt_ratio": 0.893
+  },
+  {
    "period": "2026.06",
    "revenue": 271.0,
    "op_income": 7.0,
@@ -35,31 +44,18 @@
    "op_margin": 0.035699999999999996,
    "roe": 0.1353,
    "debt_ratio": 1.065
-  },
-  {
-   "period": "2025.06",
-   "revenue": 304.0,
-   "op_income": 11.0,
-   "net_income": 24.0,
-   "op_margin": 0.0348,
-   "roe": 0.11220000000000001,
-   "debt_ratio": 1.3056
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 642.0,
-  "pbr": 1.19,
-  "roe": -0.0444,
-  "debt_ratio": 0.7287,
-  "op_margin": 0.0274
+  "market_cap_eok": 712.0,
+  "pbr": 1.35,
+  "roe": -0.1033,
+  "debt_ratio": 0.893,
+  "op_margin": 0.0421
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   4245.0
-  ],
   [
    "2025-11-21",
    4040.0
@@ -273,13 +269,17 @@
    2595.0
   ],
   [
-   "2026-11-23",
-   2680.0
+   "2026-11-27",
+   2940.0
+  ],
+  [
+   "2026-11-30",
+   2970.0
   ]
  ],
  "code": "142280",
  "name": "녹십자엠에스",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

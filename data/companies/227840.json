@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 821.0,
+   "op_income": 77.0,
+   "net_income": 93.0,
+   "op_margin": 0.0935,
+   "roe": 0.15990000000000001,
+   "debt_ratio": 0.2163
+  },
+  {
    "period": "2026.06",
    "revenue": 746.0,
    "op_income": 75.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.0735,
    "roe": 0.1128,
    "debt_ratio": 0.2236
-  },
-  {
-   "period": "2025.06",
-   "revenue": 612.0,
-   "op_income": 54.0,
-   "net_income": 72.0,
-   "op_margin": 0.0888,
-   "roe": 0.1251,
-   "debt_ratio": 0.243
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1095.0,
-  "per": 2.06,
-  "pbr": 0.3,
-  "dividend_yield": 0.0416,
-  "roe": 0.1606,
-  "debt_ratio": 0.22940000000000002,
-  "op_margin": 0.1009
+  "market_cap_eok": 1154.0,
+  "per": 2.17,
+  "pbr": 0.32,
+  "dividend_yield": 0.0394,
+  "roe": 0.15990000000000001,
+  "debt_ratio": 0.2163,
+  "op_margin": 0.0935
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   12090.0
-  ],
   [
    "2025-11-21",
    12120.0
@@ -275,13 +271,17 @@
    12260.0
   ],
   [
-   "2026-11-23",
-   12030.0
+   "2026-11-27",
+   12680.0
+  ],
+  [
+   "2026-11-30",
+   12680.0
   ]
  ],
  "code": "227840",
  "name": "현대코퍼레이션홀딩스",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

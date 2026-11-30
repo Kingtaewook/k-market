@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 177.0,
+   "op_income": 7.0,
+   "net_income": -19.0,
+   "op_margin": 0.0414,
+   "roe": -0.0038,
+   "debt_ratio": 0.4788
+  },
+  {
    "period": "2026.06",
    "revenue": 174.0,
    "op_income": 32.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.22699999999999998,
    "roe": 0.0641,
    "debt_ratio": 0.3012
-  },
-  {
-   "period": "2025.06",
-   "revenue": 197.0,
-   "op_income": 16.0,
-   "net_income": 1.0,
-   "op_margin": 0.0832,
-   "roe": 0.0944,
-   "debt_ratio": 0.3422
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 965.0,
+  "market_cap_eok": 1623.0,
   "per": 27.36,
-  "pbr": 0.87,
-  "dividend_yield": 0.0127,
-  "roe": 0.0337,
-  "debt_ratio": 0.6018,
-  "op_margin": 0.1807
+  "pbr": 1.5,
+  "dividend_yield": 0.0096,
+  "roe": -0.0038,
+  "debt_ratio": 0.4788,
+  "op_margin": 0.0414
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   6560.0
-  ],
   [
    "2025-11-21",
    6150.0
@@ -275,13 +271,17 @@
    4010.0
   ],
   [
-   "2026-11-23",
-   3940.0
+   "2026-11-27",
+   5100.0
+  ],
+  [
+   "2026-11-30",
+   6630.0
   ]
  ],
  "code": "158430",
  "name": "아톤",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

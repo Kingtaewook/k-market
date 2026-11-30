@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 2232.0,
+   "op_income": 14.0,
+   "net_income": -139.0,
+   "op_margin": 0.0062,
+   "roe": -0.0144,
+   "debt_ratio": 0.9336
+  },
+  {
    "period": "2026.06",
    "revenue": 2185.0,
    "op_income": 112.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.06280000000000001,
    "roe": 0.029900000000000003,
    "debt_ratio": 0.8031999999999999
-  },
-  {
-   "period": "2025.06",
-   "revenue": 2053.0,
-   "op_income": 44.0,
-   "net_income": -40.0,
-   "op_margin": 0.0213,
-   "roe": 0.0008,
-   "debt_ratio": 0.8486
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 690.0,
+  "market_cap_eok": 763.0,
   "per": 5.94,
-  "pbr": 0.16,
-  "dividend_yield": 0.022400000000000003,
-  "roe": 0.0294,
-  "debt_ratio": 0.8804000000000001,
-  "op_margin": 0.0512
+  "pbr": 0.19,
+  "dividend_yield": 0.021,
+  "roe": -0.0144,
+  "debt_ratio": 0.9336,
+  "op_margin": 0.0062
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   4500.0
-  ],
   [
    "2025-11-21",
    4780.0
@@ -275,13 +271,17 @@
    3700.0
   ],
   [
-   "2026-11-23",
-   3580.0
+   "2026-11-27",
+   3850.0
+  ],
+  [
+   "2026-11-30",
+   3960.0
   ]
  ],
  "code": "004840",
  "name": "DRB동일",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

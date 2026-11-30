@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 155.0,
+   "op_income": -34.0,
+   "net_income": -54.0,
+   "op_margin": -0.2181,
+   "roe": -0.1917,
+   "debt_ratio": 1.4284999999999999
+  },
+  {
    "period": "2026.06",
    "revenue": 174.0,
    "op_income": -25.0,
@@ -35,31 +44,18 @@
    "op_margin": -0.0646,
    "roe": -0.1059,
    "debt_ratio": 1.0467
-  },
-  {
-   "period": "2025.06",
-   "revenue": 220.0,
-   "op_income": -8.0,
-   "net_income": -22.0,
-   "op_margin": -0.0378,
-   "roe": -0.0535,
-   "debt_ratio": 1.0467
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 227.0,
-  "pbr": 0.31,
-  "roe": -0.1322,
-  "debt_ratio": 1.2659,
-  "op_margin": -0.1417
+  "market_cap_eok": 230.0,
+  "pbr": 0.35,
+  "roe": -0.1917,
+  "debt_ratio": 1.4284999999999999,
+  "op_margin": -0.2181
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   2225.0
-  ],
   [
    "2025-11-21",
    2115.0
@@ -273,13 +269,17 @@
    1913.0
   ],
   [
-   "2026-11-23",
-   1899.0
+   "2026-11-27",
+   2000.0
+  ],
+  [
+   "2026-11-30",
+   1924.0
   ]
  ],
  "code": "192390",
  "name": "윈하이텍",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

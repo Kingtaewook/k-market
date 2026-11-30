@@ -1,12 +1,21 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 312.0,
+   "op_income": -13.0,
+   "net_income": -11.0,
+   "op_margin": -0.0425,
+   "roe": -1.13,
+   "debt_ratio": 0.4742
+  },
+  {
    "period": "2026.06",
    "revenue": 337.0,
    "op_income": -17.0,
    "net_income": -19.0,
    "op_margin": -0.0499,
-   "roe": -1.4353,
+   "roe": -1.7265000000000001,
    "debt_ratio": 0.42810000000000004
   },
   {
@@ -15,16 +24,16 @@
    "op_income": -26.0,
    "net_income": -27.0,
    "op_margin": -0.0916,
-   "roe": -1.3115,
+   "roe": -1.3351,
    "debt_ratio": 0.36329999999999996
   },
   {
    "period": "2025.12",
-   "revenue": 85.0,
-   "op_income": -34.0,
-   "net_income": -143.0,
-   "op_margin": -0.39520000000000005,
-   "roe": -1.141,
+   "revenue": 74.0,
+   "op_income": -36.0,
+   "net_income": -147.0,
+   "op_margin": -0.4869,
+   "roe": -1.1616,
    "debt_ratio": 0.5909
   },
   {
@@ -35,31 +44,18 @@
    "op_margin": -3.9711000000000003,
    "roe": -1.2146,
    "debt_ratio": 0.3055
-  },
-  {
-   "period": "2025.06",
-   "revenue": 5.0,
-   "op_income": -20.0,
-   "net_income": -42.0,
-   "op_margin": -4.0037,
-   "roe": -1.1972,
-   "debt_ratio": 0.7029000000000001
   }
  ],
  "fundamentals": {
   "market_cap_eok": 192.0,
-  "pbr": 1.69,
-  "roe": -1.4353,
-  "debt_ratio": 0.42810000000000004,
-  "op_margin": -0.0499
+  "pbr": 1.86,
+  "roe": -1.13,
+  "debt_ratio": 0.4742,
+  "op_margin": -0.0425
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   3650.0
-  ],
   [
    "2025-11-21",
    3445.0
@@ -273,7 +269,11 @@
    2290.0
   ],
   [
-   "2026-11-23",
+   "2026-11-27",
+   2290.0
+  ],
+  [
+   "2026-11-30",
    2290.0
   ]
  ],
@@ -281,5 +281,5 @@
  "name": "롤링스톤",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

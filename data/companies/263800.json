@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 589.0,
+   "op_income": 12.0,
+   "net_income": 18.0,
+   "op_margin": 0.0197,
+   "roe": 0.1704,
+   "debt_ratio": 7.8025
+  },
+  {
    "period": "2026.06",
    "revenue": 301.0,
    "op_income": 12.0,
@@ -35,32 +44,19 @@
    "op_margin": -0.0166,
    "roe": -0.0032,
    "debt_ratio": 1.05
-  },
-  {
-   "period": "2025.06",
-   "revenue": 226.0,
-   "op_income": 3.0,
-   "net_income": 6.0,
-   "op_margin": 0.015,
-   "roe": 0.0005,
-   "debt_ratio": 0.9737
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 518.0,
-  "per": 13.46,
-  "pbr": 1.45,
-  "roe": 0.1139,
-  "debt_ratio": 1.3707,
-  "op_margin": 0.0414
+  "market_cap_eok": 591.0,
+  "per": 10.01,
+  "pbr": 1.57,
+  "roe": 0.1704,
+  "debt_ratio": 7.8025,
+  "op_margin": 0.0197
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   5350.0
-  ],
   [
    "2025-11-21",
    4905.0
@@ -274,13 +270,17 @@
    3350.0
   ],
   [
-   "2026-11-23",
-   3190.0
+   "2026-11-27",
+   3560.0
+  ],
+  [
+   "2026-11-30",
+   3645.0
   ]
  ],
  "code": "263800",
  "name": "데이타솔루션",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

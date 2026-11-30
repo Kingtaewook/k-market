@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 141.0,
+   "op_income": 15.0,
+   "net_income": 14.0,
+   "op_margin": 0.105,
+   "roe": 0.0925,
+   "debt_ratio": 0.4172
+  },
+  {
    "period": "2026.06",
    "revenue": 148.0,
    "op_income": 20.0,
@@ -35,32 +44,19 @@
    "op_margin": 0.18600000000000003,
    "roe": 0.1261,
    "debt_ratio": 0.6956
-  },
-  {
-   "period": "2025.06",
-   "revenue": 138.0,
-   "op_income": 24.0,
-   "net_income": 13.0,
-   "op_margin": 0.1711,
-   "roe": 0.12279999999999999,
-   "debt_ratio": 0.6823
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 503.0,
-  "per": 9.48,
-  "pbr": 0.97,
-  "roe": 0.1085,
-  "debt_ratio": 0.4093,
-  "op_margin": 0.13470000000000001
+  "market_cap_eok": 524.0,
+  "per": 11.73,
+  "pbr": 1.04,
+  "roe": 0.0925,
+  "debt_ratio": 0.4172,
+  "op_margin": 0.105
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   9530.0
-  ],
   [
    "2025-11-21",
    9930.0
@@ -274,13 +270,17 @@
    4865.0
   ],
   [
-   "2026-11-23",
-   4655.0
+   "2026-11-27",
+   4890.0
+  ],
+  [
+   "2026-11-30",
+   4845.0
   ]
  ],
  "code": "443250",
  "name": "레뷰코퍼레이션",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

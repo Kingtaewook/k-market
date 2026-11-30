@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 816.0,
+   "op_income": -18.0,
+   "net_income": 9.0,
+   "op_margin": -0.0225,
+   "roe": 0.0001,
+   "debt_ratio": 0.43079999999999996
+  },
+  {
    "period": "2026.06",
    "revenue": 760.0,
    "op_income": -6.0,
@@ -20,46 +29,33 @@
   },
   {
    "period": "2025.12",
-   "revenue": 695.0,
+   "revenue": 809.0,
    "op_income": 5.0,
    "net_income": 0.0,
-   "op_margin": 0.0067,
+   "op_margin": 0.0058,
    "roe": 0.0137,
    "debt_ratio": 0.4512
   },
   {
    "period": "2025.09",
-   "revenue": 872.0,
+   "revenue": 829.0,
    "op_income": 4.0,
    "net_income": 9.0,
-   "op_margin": 0.0043,
+   "op_margin": 0.0045000000000000005,
    "roe": 0.0722,
    "debt_ratio": 0.4733
-  },
-  {
-   "period": "2025.06",
-   "revenue": 706.0,
-   "op_income": -1.0,
-   "net_income": 12.0,
-   "op_margin": -0.002,
-   "roe": 0.060599999999999994,
-   "debt_ratio": 0.4357
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 519.0,
-  "pbr": 0.3,
-  "roe": 0.0002,
-  "debt_ratio": 0.4446,
-  "op_margin": -0.0083
+  "market_cap_eok": 550.0,
+  "pbr": 0.31,
+  "roe": 0.0001,
+  "debt_ratio": 0.43079999999999996,
+  "op_margin": -0.0225
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   1404.0
-  ],
   [
    "2025-11-21",
    1374.0
@@ -273,13 +269,17 @@
    985.0
   ],
   [
-   "2026-11-23",
-   967.0
+   "2026-11-27",
+   1023.0
+  ],
+  [
+   "2026-11-30",
+   1024.0
   ]
  ],
  "code": "014470",
  "name": "부방",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

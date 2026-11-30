@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 329.0,
+   "op_income": 0.0,
+   "net_income": -84.0,
+   "op_margin": 0.0006,
+   "roe": -0.36619999999999997,
+   "debt_ratio": 2.5705
+  },
+  {
    "period": "2026.06",
    "revenue": 231.0,
    "op_income": -22.0,
@@ -35,31 +44,18 @@
    "op_margin": -0.0189,
    "roe": -0.1844,
    "debt_ratio": 2.0578
-  },
-  {
-   "period": "2025.06",
-   "revenue": 289.0,
-   "op_income": -15.0,
-   "net_income": -48.0,
-   "op_margin": -0.052199999999999996,
-   "roe": -0.2484,
-   "debt_ratio": 2.4044
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 713.0,
-  "pbr": 1.03,
-  "roe": -0.2218,
-  "debt_ratio": 1.9427,
-  "op_margin": -0.0947
+  "market_cap_eok": 1521.0,
+  "pbr": 2.49,
+  "roe": -0.36619999999999997,
+  "debt_ratio": 2.5705,
+  "op_margin": 0.0006
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   3780.0
-  ],
   [
    "2025-11-21",
    3585.0
@@ -273,13 +269,17 @@
    4305.0
   ],
   [
-   "2026-11-23",
-   4325.0
+   "2026-11-27",
+   7950.0
+  ],
+  [
+   "2026-11-30",
+   9230.0
   ]
  ],
  "code": "129920",
  "name": "대성하이텍",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

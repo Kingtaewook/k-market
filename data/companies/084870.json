@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 369.0,
+   "op_income": -3.0,
+   "net_income": 11.0,
+   "op_margin": -0.008,
+   "roe": 0.06309999999999999,
+   "debt_ratio": 0.8236
+  },
+  {
    "period": "2026.06",
    "revenue": 533.0,
    "op_income": 36.0,
@@ -35,33 +44,20 @@
    "op_margin": -0.042699999999999995,
    "roe": -0.0091,
    "debt_ratio": 0.7447
-  },
-  {
-   "period": "2025.06",
-   "revenue": 478.0,
-   "op_income": 38.0,
-   "net_income": 39.0,
-   "op_margin": 0.0785,
-   "roe": -0.0075,
-   "debt_ratio": 0.6396999999999999
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 447.0,
-  "per": 52.02,
+  "market_cap_eok": 455.0,
+  "per": 12.64,
   "pbr": 0.74,
-  "dividend_yield": 0.0229,
-  "roe": -0.0021,
-  "debt_ratio": 0.7866,
-  "op_margin": 0.0673
+  "dividend_yield": 0.0227,
+  "roe": 0.06309999999999999,
+  "debt_ratio": 0.8236,
+  "op_margin": -0.008
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   1359.0
-  ],
   [
    "2025-11-21",
    1295.0
@@ -275,13 +271,17 @@
    2185.0
   ],
   [
-   "2026-11-23",
-   2185.0
+   "2026-11-27",
+   2175.0
+  ],
+  [
+   "2026-11-30",
+   2225.0
   ]
  ],
  "code": "084870",
  "name": "TBH글로벌",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

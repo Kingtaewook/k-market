@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 14700.0,
+   "op_income": 1740.0,
+   "net_income": 1650.0,
+   "op_margin": 0.1184,
+   "roe": 0.064,
+   "debt_ratio": 1.3532
+  },
+  {
    "period": "2026.06",
    "revenue": 16679.0,
    "op_income": 2565.0,
@@ -35,34 +44,21 @@
    "op_margin": 0.0788,
    "roe": -0.0069,
    "debt_ratio": 1.4613
-  },
-  {
-   "period": "2025.06",
-   "revenue": 13217.0,
-   "op_income": 720.0,
-   "net_income": -843.0,
-   "op_margin": 0.0545,
-   "roe": -0.0076,
-   "debt_ratio": 1.6356
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 7754.0,
-  "per": 3.24,
-  "pbr": 0.19,
+  "market_cap_eok": 8466.0,
+  "per": 3.53,
+  "pbr": 0.22,
   "target": 82000.0,
   "recomm": 4.0,
-  "roe": 0.0344,
-  "debt_ratio": 1.4439,
-  "op_margin": 0.15380000000000002
+  "roe": 0.064,
+  "debt_ratio": 1.3532,
+  "op_margin": 0.1184
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   41700.0
-  ],
   [
    "2025-11-21",
    38850.0
@@ -276,13 +272,17 @@
    39850.0
   ],
   [
-   "2026-11-23",
-   37000.0
+   "2026-11-27",
+   43850.0
+  ],
+  [
+   "2026-11-30",
+   40400.0
   ]
  ],
  "code": "000210",
  "name": "DL",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

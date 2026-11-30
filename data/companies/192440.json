@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 1383.0,
+   "op_income": 186.0,
+   "net_income": 165.0,
+   "op_margin": 0.1344,
+   "roe": 0.1039,
+   "debt_ratio": 0.0942
+  },
+  {
    "period": "2026.06",
    "revenue": 1103.0,
    "op_income": 126.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.0707,
    "roe": 0.059000000000000004,
    "debt_ratio": 0.1082
-  },
-  {
-   "period": "2025.06",
-   "revenue": 959.0,
-   "op_income": 10.0,
-   "net_income": -18.0,
-   "op_margin": 0.01,
-   "roe": 0.0475,
-   "debt_ratio": 0.076
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1915.0,
-  "per": 3.67,
-  "pbr": 0.31,
-  "dividend_yield": 0.016200000000000003,
-  "roe": 0.0973,
-  "debt_ratio": 0.0794,
-  "op_margin": 0.114
+  "market_cap_eok": 2238.0,
+  "per": 3.98,
+  "pbr": 0.37,
+  "dividend_yield": 0.0159,
+  "roe": 0.1039,
+  "debt_ratio": 0.0942,
+  "op_margin": 0.1344
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   22900.0
-  ],
   [
    "2025-11-21",
    23000.0
@@ -275,13 +271,17 @@
    29750.0
   ],
   [
-   "2026-11-23",
-   30800.0
+   "2026-11-27",
+   31650.0
+  ],
+  [
+   "2026-11-30",
+   36000.0
   ]
  ],
  "code": "192440",
  "name": "슈피겐코리아",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

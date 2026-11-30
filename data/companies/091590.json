@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 181.0,
+   "op_income": 6.0,
+   "net_income": 12.0,
+   "op_margin": 0.0347,
+   "roe": 0.0673,
+   "debt_ratio": 0.133
+  },
+  {
    "period": "2026.06",
    "revenue": 186.0,
    "op_income": 1.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.0406,
    "roe": 0.0171,
    "debt_ratio": 0.11779999999999999
-  },
-  {
-   "period": "2025.06",
-   "revenue": 154.0,
-   "op_income": 3.0,
-   "net_income": 14.0,
-   "op_margin": 0.0207,
-   "roe": 0.0176,
-   "debt_ratio": 0.1252
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 475.0,
-  "per": 4.32,
-  "pbr": 0.28,
-  "dividend_yield": 0.024700000000000003,
-  "roe": 0.066,
-  "debt_ratio": 0.1277,
-  "op_margin": 0.0027
+  "market_cap_eok": 510.0,
+  "per": 4.52,
+  "pbr": 0.3,
+  "dividend_yield": 0.023799999999999998,
+  "roe": 0.0673,
+  "debt_ratio": 0.133,
+  "op_margin": 0.0347
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   3730.0
-  ],
   [
    "2025-11-21",
    3715.0
@@ -275,13 +271,17 @@
    4140.0
   ],
   [
-   "2026-11-23",
-   4050.0
+   "2026-11-27",
+   4200.0
+  ],
+  [
+   "2026-11-30",
+   4345.0
   ]
  ],
  "code": "091590",
  "name": "남화토건",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

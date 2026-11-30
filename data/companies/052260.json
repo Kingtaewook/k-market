@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 378.0,
+   "op_income": 60.0,
+   "net_income": 42.0,
+   "op_margin": 0.1597,
+   "roe": 0.09449999999999999,
+   "debt_ratio": 0.2452
+  },
+  {
    "period": "2026.06",
    "revenue": 403.0,
    "op_income": 70.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.1329,
    "roe": -0.0222,
    "debt_ratio": 0.2023
-  },
-  {
-   "period": "2025.06",
-   "revenue": 346.0,
-   "op_income": 55.0,
-   "net_income": 51.0,
-   "op_margin": 0.1591,
-   "roe": -0.0291,
-   "debt_ratio": 0.166
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1020.0,
-  "per": 7.64,
-  "pbr": 0.7,
-  "dividend_yield": 0.0206,
-  "roe": 0.0953,
-  "debt_ratio": 0.1424,
-  "op_margin": 0.17489999999999997
+  "market_cap_eok": 1056.0,
+  "per": 7.77,
+  "pbr": 0.71,
+  "dividend_yield": 0.019799999999999998,
+  "roe": 0.09449999999999999,
+  "debt_ratio": 0.2452,
+  "op_margin": 0.1597
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   4350.0
-  ],
   [
    "2025-11-21",
    4390.0
@@ -275,13 +271,17 @@
    3515.0
   ],
   [
-   "2026-11-23",
-   3400.0
+   "2026-11-27",
+   3560.0
+  ],
+  [
+   "2026-11-30",
+   3520.0
   ]
  ],
  "code": "052260",
  "name": "현대바이오랜드",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

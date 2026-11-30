@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 938.0,
+   "op_income": 115.0,
+   "net_income": 111.0,
+   "op_margin": 0.12279999999999999,
+   "roe": 0.1369,
+   "debt_ratio": 0.5675
+  },
+  {
    "period": "2026.06",
    "revenue": 964.0,
    "op_income": 127.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.11779999999999999,
    "roe": 0.1478,
    "debt_ratio": 0.6135
-  },
-  {
-   "period": "2025.06",
-   "revenue": 1001.0,
-   "op_income": 139.0,
-   "net_income": 133.0,
-   "op_margin": 0.1391,
-   "roe": 0.1213,
-   "debt_ratio": 0.5891
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 2353.0,
-  "per": 5.31,
+  "market_cap_eok": 2461.0,
+  "per": 5.78,
   "pbr": 0.76,
-  "dividend_yield": 0.0583,
-  "roe": 0.1482,
-  "debt_ratio": 0.5457,
-  "op_margin": 0.132
+  "dividend_yield": 0.0574,
+  "roe": 0.1369,
+  "debt_ratio": 0.5675,
+  "op_margin": 0.12279999999999999
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   5670.0
-  ],
   [
    "2025-11-21",
    5760.0
@@ -275,13 +271,17 @@
    4820.0
   ],
   [
-   "2026-11-23",
-   4800.0
+   "2026-11-27",
+   4905.0
+  ],
+  [
+   "2026-11-30",
+   5020.0
   ]
  ],
  "code": "036030",
  "name": "케이티알파",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

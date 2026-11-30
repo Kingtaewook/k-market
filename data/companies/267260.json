@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-20",
-   815000.0
-  ],
-  [
    "2025-11-21",
    751000.0
   ],
@@ -999,17 +995,21 @@
   [
    "2026-11-27",
    418000.0
+  ],
+  [
+   "2026-11-30",
+   453000.0
   ]
  ],
  "price": {
-  "close": 418000.0,
-  "r1m": -0.10396570203644162,
-  "r3m": -0.4864864864864865,
-  "pos52": 0.06642066420664207,
+  "close": 453000.0,
+  "r1m": 0.08243727598566308,
+  "r3m": -0.41997439180537777,
+  "pos52": 0.09870848708487084,
   "hi52": 1430000.0,
   "lo52": 346000.0,
-  "vol20": 167326.85,
-  "last_date": "2026-11-27"
+  "vol20": 170269.7,
+  "last_date": "2026-11-30"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 150677.0,
-  "per": 17.87,
-  "pbr": 6.53,
-  "dividend_yield": 0.0235,
+  "market_cap_eok": 163294.0,
+  "per": 19.37,
+  "pbr": 7.07,
+  "dividend_yield": 0.0217,
   "roe": 0.4128,
   "debt_ratio": 1.347,
   "op_margin": 0.24109999999999998,
-  "cns_per": 17.37,
+  "cns_per": 18.82,
   "cns_eps": 24065.0,
   "target": 837889.0,
   "recomm": 4.0
@@ -1075,67 +1075,68 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-11-27",
+   "date": "2026-11-30",
    "time": null,
-   "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
    "source": "DART 공시",
-   "summary": "HD현대일렉트릭",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001644",
+   "summary": "이찬주",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001611",
    "impact": "중립",
    "auto": true,
    "kind": "공시"
   },
   {
-   "date": "2026-11-27",
-   "time": "11:33",
-   "title": "[장중수급포착] HD현대일렉트릭, 외국인/기관 동시 순매수… 주가 +6.39%",
-   "source": "뉴스핌",
+   "date": "2026-11-30",
+   "time": "17:08",
+   "title": "증시요약(7) - 기술적 분석 특징주 A(코스피)",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20HD%ED%98%84%EB%8C%80%EC%9D%BC%EB%A0%89%ED%8A%B8%EB%A6%AD%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8/%EA%B8%B0%EA%B4%80%20%EB%8F%99%EC%8B%9C%20%EC%88%9C%EB%A7%A4%EC%88%98%E2%80%A6%20%EC%A3%BC%EA%B0%80%20%2B6.39%25",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%8B%9C%EC%9A%94%EC%95%BD%287%29%20-%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20A%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "16:41",
+   "title": "HD현대일렉트릭, 임원ㆍ주요주주 특정증권등 소유주식수 변동",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=HD%ED%98%84%EB%8C%80%EC%9D%BC%EB%A0%89%ED%8A%B8%EB%A6%AD%2C%20%EC%9E%84%EC%9B%90%E3%86%8D%EC%A3%BC%EC%9A%94%EC%A3%BC%EC%A3%BC%20%ED%8A%B9%EC%A0%95%EC%A6%9D%EA%B6%8C%EB%93%B1%20%EC%86%8C%EC%9C%A0%EC%A3%BC%EC%8B%9D%EC%88%98%20%EB%B3%80%EB%8F%99",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "14:08",
+   "title": "오후장 기술적 분석 특징주 A(코스피)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%ED%9B%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20A%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "12:08",
+   "title": "오전장 기술적 분석 특징주 A(코스피)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EC%A0%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20A%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "12:04",
+   "title": "코스피, 외국인 매수세에 3%대 상승 유지…5080선 등락",
+   "source": "아시아 경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EB%A7%A4%EC%88%98%EC%84%B8%EC%97%90%203%25%EB%8C%80%20%EC%83%81%EC%8A%B9%20%EC%9C%A0%EC%A7%80%E2%80%A65080%EC%84%A0%20%EB%93%B1%EB%9D%BD",
    "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-27",
-   "time": "09:07",
-   "title": "HD현대일렉트릭(267260) +4.26%, 두산에너빌리티 +3.70%, LS ELECTRIC +2.91%, 선도전기 +2.88%, 서남 +2.85%",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=HD%ED%98%84%EB%8C%80%EC%9D%BC%EB%A0%89%ED%8A%B8%EB%A6%AD%28267260%29%20%2B4.26%25%2C%20%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0%20%2B3.70%25%2C%20LS%20ELECTRIC%20%2B2.91%25%2C",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-27",
-   "time": "09:05",
-   "title": "엔켐(348370) +8.71%, 알에스오토메이션 +5.59%, HT로보틱스 +5.27%, 디와이덕양 +3.84%, HD현대일렉트릭 +3.74%",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%94%EC%BC%90%28348370%29%20%2B8.71%25%2C%20%EC%95%8C%EC%97%90%EC%8A%A4%EC%98%A4%ED%86%A0%EB%A9%94%EC%9D%B4%EC%85%98%20%2B5.59%25%2C%20HT%EB%A1%9C%EB%B3%B4%ED%8B%B1%EC%8A%A4%20%2B5.27%25%2C%20%EB%94%94%EC%99%80%EC%9D%B4%EB%8D%95%EC%96%91%20%2B3.",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-25",
-   "time": "16:31",
-   "title": "HD현대일렉트릭, 첫 영업익 1조 눈앞…수익성 강화 효과",
-   "source": "동행미디어 시대",
-   "summary": "HD현대일렉트릭이 올해 사상 처음으로 연간 영업이익 1조원 돌파를 눈앞에 두고 있다. 북미 전력 인프라 투자 확대에 힘입어 실적 상승세를 이어가는 가운데 신규 수주와 수주잔고도 높은 수준을 유지하며 중장기 성장 기반을 강화하고 있다....",
-   "url": "https://n.news.naver.com/mnews/article/417/0001165628",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-11-25",
-   "time": "09:51",
-   "title": "정기선 HD현대 회장, 자사주 150억원어치 산다…“책임 경영 강화”",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A0%95%EA%B8%B0%EC%84%A0%20HD%ED%98%84%EB%8C%80%20%ED%9A%8C%EC%9E%A5%2C%20%EC%9E%90%EC%82%AC%EC%A3%BC%20150%EC%96%B5%EC%9B%90%EC%96%B4%EC%B9%98%20%EC%82%B0%EB%8B%A4%E2%80%A6%E2%80%9C%EC%B1%85%EC%9E%84%20%EA%B2%BD%EC%98%81%20%EA%B0%95%ED%99%94%E2%80%9D",
-   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1143,42 +1144,22 @@
  "code": "267260",
  "name": "HD현대일렉트릭",
  "market": "KOSPI",
- "as_of": "2026-11-27",
+ "as_of": "2026-11-30",
  "disclosures": [
+  {
+   "date": "2026-11-30",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001611",
+   "impact": "중립"
+  },
   {
    "date": "2026-11-27",
    "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001644",
    "impact": "중립"
-  },
-  {
-   "date": "2026-11-24",
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000242",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-11-24",
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000102",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-11-24",
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000101",
-   "impact": "중립"
   }
  ],
  "flows": [
-  [
-   "2026-11-02",
-   3303.0,
-   6218.0,
-   -9555.0,
-   446500.0,
-   0.33590000000000003
-  ],
   [
    "2026-11-03",
    18892.0,
@@ -1329,6 +1310,14 @@
    12306.0,
    -11424.0,
    418000.0,
+   0.3381
+  ],
+  [
+   "2026-11-30",
+   -1889.0,
+   8237.0,
+   -7438.0,
+   453000.0,
    0.3381
   ]
  ],

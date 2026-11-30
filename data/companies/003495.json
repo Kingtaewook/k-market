@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 73196.0,
+   "op_income": 3492.0,
+   "net_income": 12644.0,
+   "op_margin": 0.04769999999999999,
+   "roe": 0.0864,
+   "debt_ratio": 3.5883
+  },
+  {
    "period": "2026.06",
    "revenue": 72301.0,
    "op_income": -2071.0,
@@ -35,37 +44,24 @@
    "op_margin": 0.026099999999999998,
    "roe": 0.08990000000000001,
    "debt_ratio": 3.326
-  },
-  {
-   "period": "2025.06",
-   "revenue": 62107.0,
-   "op_income": 3701.0,
-   "net_income": 5573.0,
-   "op_margin": 0.0596,
-   "roe": 0.12990000000000002,
-   "debt_ratio": 3.1050999999999997
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 273.0,
-  "per": 9.44,
-  "cns_per": 16.33,
-  "cns_eps": 1506.0,
-  "pbr": 0.86,
-  "dividend_yield": 0.0325,
-  "target": 39583.0,
+  "market_cap_eok": 283.0,
+  "per": 9.78,
+  "cns_per": 16.41,
+  "cns_eps": 1554.0,
+  "pbr": 0.82,
+  "dividend_yield": 0.0318,
+  "target": 40000.0,
   "recomm": 3.92,
-  "roe": -0.0239,
-  "debt_ratio": 3.9069,
-  "op_margin": -0.0286
+  "roe": 0.0864,
+  "debt_ratio": 3.5883,
+  "op_margin": 0.04769999999999999
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   24050.0
-  ],
   [
    "2025-11-21",
    23650.0
@@ -279,13 +275,17 @@
    27150.0
   ],
   [
-   "2026-11-23",
-   24600.0
+   "2026-11-27",
+   24900.0
+  ],
+  [
+   "2026-11-30",
+   25500.0
   ]
  ],
  "code": "003495",
  "name": "대한항공우",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

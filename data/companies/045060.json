@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 390.0,
+   "op_income": -3.0,
+   "net_income": 1.0,
+   "op_margin": -0.0077,
+   "roe": 0.059800000000000006,
+   "debt_ratio": 0.1655
+  },
+  {
    "period": "2026.06",
    "revenue": 453.0,
    "op_income": 49.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.0441,
    "roe": 0.0495,
    "debt_ratio": 0.2073
-  },
-  {
-   "period": "2025.06",
-   "revenue": 406.0,
-   "op_income": 14.0,
-   "net_income": 14.0,
-   "op_margin": 0.0337,
-   "roe": 0.053099999999999994,
-   "debt_ratio": 0.1924
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 300.0,
-  "per": 3.4,
+  "market_cap_eok": 301.0,
+  "per": 4.09,
   "pbr": 0.24,
-  "dividend_yield": 0.028300000000000002,
-  "roe": 0.0721,
-  "debt_ratio": 0.1912,
-  "op_margin": 0.109
+  "dividend_yield": 0.028999999999999998,
+  "roe": 0.059800000000000006,
+  "debt_ratio": 0.1655,
+  "op_margin": -0.0077
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   2340.0
-  ],
   [
    "2025-11-21",
    2310.0
@@ -275,13 +271,17 @@
    1827.0
   ],
   [
-   "2026-11-23",
-   1768.0
+   "2026-11-27",
+   1723.0
+  ],
+  [
+   "2026-11-30",
+   1779.0
   ]
  ],
  "code": "045060",
  "name": "오공",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

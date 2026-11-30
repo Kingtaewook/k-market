@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 230.0,
+   "op_income": 56.0,
+   "net_income": 8.0,
+   "op_margin": 0.2446,
+   "roe": 0.1041,
+   "debt_ratio": 0.056799999999999996
+  },
+  {
    "period": "2026.06",
    "revenue": 237.0,
    "op_income": 99.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.26239999999999997,
    "roe": 0.1127,
    "debt_ratio": 0.022400000000000003
-  },
-  {
-   "period": "2025.06",
-   "revenue": 183.0,
-   "op_income": 43.0,
-   "net_income": 68.0,
-   "op_margin": 0.23600000000000002,
-   "roe": 0.1017,
-   "debt_ratio": 0.0281
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1495.0,
-  "per": 5.5,
-  "pbr": 0.61,
-  "dividend_yield": 0.0374,
-  "roe": 0.1244,
-  "debt_ratio": 0.0521,
-  "op_margin": 0.4165
+  "market_cap_eok": 1538.0,
+  "per": 6.87,
+  "pbr": 0.63,
+  "dividend_yield": 0.0366,
+  "roe": 0.1041,
+  "debt_ratio": 0.056799999999999996,
+  "op_margin": 0.2446
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   11450.0
-  ],
   [
    "2025-11-21",
    12550.0
@@ -275,13 +271,17 @@
    19200.0
   ],
   [
-   "2026-11-23",
-   18720.0
+   "2026-11-27",
+   19100.0
+  ],
+  [
+   "2026-11-30",
+   19250.0
   ]
  ],
  "code": "049430",
  "name": "코메론",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

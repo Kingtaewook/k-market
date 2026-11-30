@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 66.0,
+   "op_income": -5.0,
+   "net_income": -6.0,
+   "op_margin": -0.0765,
+   "roe": -0.043,
+   "debt_ratio": 0.4068
+  },
+  {
    "period": "2026.06",
    "revenue": 76.0,
    "op_income": 8.0,
@@ -35,31 +44,18 @@
    "op_margin": -0.1826,
    "roe": -0.013300000000000001,
    "debt_ratio": 0.4539
-  },
-  {
-   "period": "2025.06",
-   "revenue": 53.0,
-   "op_income": -7.0,
-   "net_income": -7.0,
-   "op_margin": -0.13140000000000002,
-   "roe": -0.0105,
-   "debt_ratio": 0.4043
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 400.0,
-  "pbr": 1.26,
-  "roe": -0.0584,
-  "debt_ratio": 0.46659999999999996,
-  "op_margin": 0.1067
+  "market_cap_eok": 458.0,
+  "pbr": 1.46,
+  "roe": -0.043,
+  "debt_ratio": 0.4068,
+  "op_margin": -0.0765
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   5180.0
-  ],
   [
    "2025-11-21",
    4850.0
@@ -273,13 +269,17 @@
    3700.0
   ],
   [
-   "2026-11-23",
-   3670.0
+   "2026-11-27",
+   3980.0
+  ],
+  [
+   "2026-11-30",
+   4200.0
   ]
  ],
  "code": "430690",
  "name": "한싹",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

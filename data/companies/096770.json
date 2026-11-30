@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 287738.0,
+   "op_income": 37043.0,
+   "net_income": 26413.0,
+   "op_margin": 0.12869999999999998,
+   "roe": 0.06,
+   "debt_ratio": 1.7013
+  },
+  {
    "period": "2026.06",
    "revenue": 291572.0,
    "op_income": 34873.0,
@@ -20,50 +29,38 @@
   },
   {
    "period": "2025.12",
-   "revenue": 193097.0,
-   "op_income": 3374.0,
+   "revenue": 190540.0,
+   "op_income": 2954.0,
    "net_income": -41844.0,
-   "op_margin": 0.0175,
+   "op_margin": 0.0155,
    "roe": -0.1442,
    "debt_ratio": 1.902
   },
   {
    "period": "2025.09",
-   "revenue": 205332.0,
-   "op_income": 5735.0,
+   "revenue": 205919.0,
+   "op_income": 5856.0,
    "net_income": -943.0,
-   "op_margin": 0.0279,
+   "op_margin": 0.028399999999999998,
    "roe": -0.0907,
    "debt_ratio": 1.7806
-  },
-  {
-   "period": "2025.06",
-   "revenue": 194532.0,
-   "op_income": -4016.0,
-   "net_income": -10322.0,
-   "op_margin": -0.0206,
-   "roe": -0.1182,
-   "debt_ratio": 2.0265
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 155021.0,
-  "cns_per": 3.72,
-  "cns_eps": 24645.0,
-  "pbr": 0.6,
-  "target": 203364.0,
+  "market_cap_eok": 164826.0,
+  "cns_per": 3.96,
+  "cns_eps": 24643.0,
+  "pbr": 0.65,
+  "target": 197909.0,
   "recomm": 4.0,
-  "roe": -0.048799999999999996,
-  "debt_ratio": 1.6972999999999998,
-  "op_margin": 0.11960000000000001
+  "roe": 0.06,
+  "debt_ratio": 1.7013,
+  "op_margin": 0.12869999999999998,
+  "per": 10.88
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   122700.0
-  ],
   [
    "2025-11-21",
    113500.0
@@ -277,13 +274,17 @@
    94200.0
   ],
   [
-   "2026-11-23",
-   91700.0
+   "2026-11-27",
+   96500.0
+  ],
+  [
+   "2026-11-30",
+   97500.0
   ]
  ],
  "code": "096770",
  "name": "SK이노베이션",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

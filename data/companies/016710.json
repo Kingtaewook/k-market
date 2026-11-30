@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 1785.0,
+   "op_income": -63.0,
+   "net_income": -49.0,
+   "op_margin": -0.035,
+   "roe": 0.0495,
+   "debt_ratio": 0.7328
+  },
+  {
    "period": "2026.06",
    "revenue": 2033.0,
    "op_income": 27.0,
@@ -35,33 +44,20 @@
    "op_margin": -0.050300000000000004,
    "roe": 0.0567,
    "debt_ratio": 0.7837000000000001
-  },
-  {
-   "period": "2025.06",
-   "revenue": 2143.0,
-   "op_income": 2.0,
-   "net_income": -56.0,
-   "op_margin": 0.0008,
-   "roe": 0.053099999999999994,
-   "debt_ratio": 0.823
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1057.0,
-  "per": 6.16,
-  "pbr": 0.22,
-  "dividend_yield": 0.0381,
-  "roe": 0.053399999999999996,
-  "debt_ratio": 0.7620999999999999,
-  "op_margin": 0.0134
+  "market_cap_eok": 1109.0,
+  "per": 4.85,
+  "pbr": 0.24,
+  "dividend_yield": 0.0366,
+  "roe": 0.0495,
+  "debt_ratio": 0.7328,
+  "op_margin": -0.035
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   8650.0
-  ],
   [
    "2025-11-21",
    8340.0
@@ -275,13 +271,17 @@
    6640.0
   ],
   [
-   "2026-11-23",
-   6570.0
+   "2026-11-27",
+   6800.0
+  ],
+  [
+   "2026-11-30",
+   6890.0
   ]
  ],
  "code": "016710",
  "name": "대성홀딩스",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

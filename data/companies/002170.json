@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 393.0,
+   "op_income": 22.0,
+   "net_income": 41.0,
+   "op_margin": 0.0559,
+   "roe": 0.0483,
+   "debt_ratio": 0.053899999999999997
+  },
+  {
    "period": "2026.06",
    "revenue": 353.0,
    "op_income": 16.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.1001,
    "roe": 0.0301,
    "debt_ratio": 0.043
-  },
-  {
-   "period": "2025.06",
-   "revenue": 459.0,
-   "op_income": 49.0,
-   "net_income": 52.0,
-   "op_margin": 0.10710000000000001,
-   "roe": 0.0375,
-   "debt_ratio": 0.0401
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1436.0,
-  "per": 5.71,
-  "pbr": 0.27,
-  "dividend_yield": 0.0481,
-  "roe": 0.0562,
-  "debt_ratio": 0.057999999999999996,
-  "op_margin": 0.045599999999999995
+  "market_cap_eok": 1416.0,
+  "per": 6.51,
+  "pbr": 0.26,
+  "dividend_yield": 0.0487,
+  "roe": 0.0483,
+  "debt_ratio": 0.053899999999999997,
+  "op_margin": 0.0559
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   53500.0
-  ],
   [
    "2025-11-21",
    53600.0
@@ -275,13 +271,17 @@
    48400.0
   ],
   [
-   "2026-11-23",
-   47850.0
+   "2026-11-27",
+   47300.0
+  ],
+  [
+   "2026-11-30",
+   47200.0
   ]
  ],
  "code": "002170",
  "name": "SYTS",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

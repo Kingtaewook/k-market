@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 4034.0,
+   "op_income": 900.0,
+   "net_income": 225.0,
+   "op_margin": 0.2232,
+   "roe": 0.1257,
+   "debt_ratio": 0.23370000000000002
+  },
+  {
    "period": "2026.06",
    "revenue": 4145.0,
    "op_income": 1052.0,
@@ -20,52 +29,39 @@
   },
   {
    "period": "2025.12",
-   "revenue": 3878.0,
-   "op_income": 704.0,
+   "revenue": 4086.0,
+   "op_income": 665.0,
    "net_income": 559.0,
-   "op_margin": 0.1815,
+   "op_margin": 0.16269999999999998,
    "roe": 0.1252,
    "debt_ratio": 0.3336
   },
   {
    "period": "2025.09",
-   "revenue": 3746.0,
-   "op_income": 806.0,
+   "revenue": 3538.0,
+   "op_income": 845.0,
    "net_income": 907.0,
-   "op_margin": 0.2151,
+   "op_margin": 0.23870000000000002,
    "roe": 0.12380000000000001,
    "debt_ratio": 0.31370000000000003
-  },
-  {
-   "period": "2025.06",
-   "revenue": 3374.0,
-   "op_income": 738.0,
-   "net_income": 600.0,
-   "op_margin": 0.2188,
-   "roe": 0.1201,
-   "debt_ratio": 0.19010000000000002
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 29453.0,
-  "per": 8.58,
-  "cns_per": 8.7,
+  "market_cap_eok": 32672.0,
+  "per": 11.53,
+  "cns_per": 9.65,
   "cns_eps": 7784.0,
-  "pbr": 1.2,
-  "dividend_yield": 0.012,
+  "pbr": 1.31,
+  "dividend_yield": 0.0115,
   "target": 166667.0,
   "recomm": 4.0,
-  "roe": 0.1588,
-  "debt_ratio": 0.2937,
-  "op_margin": 0.2539
+  "roe": 0.1257,
+  "debt_ratio": 0.23370000000000002,
+  "op_margin": 0.2232
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   67600.0
-  ],
   [
    "2025-11-21",
    61900.0
@@ -279,13 +275,17 @@
    67300.0
   ],
   [
-   "2026-11-23",
-   67700.0
+   "2026-11-27",
+   70700.0
+  ],
+  [
+   "2026-11-30",
+   75100.0
   ]
  ],
  "code": "000990",
  "name": "DB하이텍",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

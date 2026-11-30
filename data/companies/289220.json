@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 103.0,
+   "op_income": -2.0,
+   "net_income": -8.0,
+   "op_margin": -0.0176,
+   "roe": -0.1963,
+   "debt_ratio": 0.402
+  },
+  {
    "period": "2026.06",
    "revenue": 66.0,
    "op_income": -28.0,
@@ -35,31 +44,18 @@
    "op_margin": -0.5402,
    "roe": -0.42560000000000003,
    "debt_ratio": 0.3615
-  },
-  {
-   "period": "2025.06",
-   "revenue": 78.0,
-   "op_income": -84.0,
-   "net_income": -81.0,
-   "op_margin": -1.0787,
-   "roe": -0.4204,
-   "debt_ratio": 0.3553
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 242.0,
-  "pbr": 0.55,
-  "roe": -0.2613,
-  "debt_ratio": 0.33909999999999996,
-  "op_margin": -0.4326
+  "market_cap_eok": 272.0,
+  "pbr": 0.62,
+  "roe": -0.1963,
+  "debt_ratio": 0.402,
+  "op_margin": -0.0176
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   4815.0
-  ],
   [
    "2025-11-21",
    4545.0
@@ -273,13 +269,17 @@
    1173.0
   ],
   [
-   "2026-11-23",
-   1086.0
+   "2026-11-27",
+   1216.0
+  ],
+  [
+   "2026-11-30",
+   1217.0
   ]
  ],
  "code": "289220",
  "name": "자이언트스텝",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

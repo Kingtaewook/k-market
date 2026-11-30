@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 396.0,
+   "op_income": -6.0,
+   "net_income": 19.0,
+   "op_margin": -0.0161,
+   "roe": null,
+   "debt_ratio": 0.5216
+  },
+  {
    "period": "2026.06",
    "revenue": 376.0,
    "op_income": -27.0,
@@ -21,11 +30,11 @@
   {
    "period": "2025.12",
    "revenue": 269.0,
-   "op_income": -29.0,
-   "net_income": -21.0,
-   "op_margin": -0.1063,
-   "roe": -0.0277,
-   "debt_ratio": 0.2657
+   "op_income": -30.0,
+   "net_income": -22.0,
+   "op_margin": -0.1105,
+   "roe": null,
+   "debt_ratio": 0.2658
   },
   {
    "period": "2025.09",
@@ -33,33 +42,20 @@
    "op_income": -2.0,
    "net_income": -6.0,
    "op_margin": -0.0115,
-   "roe": 0.013500000000000002,
-   "debt_ratio": 0.2108
-  },
-  {
-   "period": "2025.06",
-   "revenue": 250.0,
-   "op_income": 2.0,
-   "net_income": 2.0,
-   "op_margin": 0.0096,
    "roe": null,
    "debt_ratio": null
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 718.0,
-  "pbr": 0.79,
+  "market_cap_eok": 791.0,
+  "pbr": 0.86,
   "roe": -0.0277,
-  "debt_ratio": 0.6877,
-  "op_margin": -0.0704
+  "debt_ratio": 0.5216,
+  "op_margin": -0.0161
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   3280.0
-  ],
   [
    "2025-11-21",
    3390.0
@@ -273,13 +269,17 @@
    1517.0
   ],
   [
-   "2026-11-23",
-   1432.0
+   "2026-11-27",
+   1519.0
+  ],
+  [
+   "2026-11-30",
+   1576.0
   ]
  ],
  "code": "365330",
  "name": "에스와이스틸텍",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

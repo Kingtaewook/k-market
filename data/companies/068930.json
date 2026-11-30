@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 890.0,
+   "op_income": 275.0,
+   "net_income": 239.0,
+   "op_margin": 0.3086,
+   "roe": 0.27140000000000003,
+   "debt_ratio": 0.7298
+  },
+  {
    "period": "2026.06",
    "revenue": 690.0,
    "op_income": 151.0,
@@ -35,35 +44,22 @@
    "op_margin": 0.2645,
    "roe": 0.14800000000000002,
    "debt_ratio": 0.9473
-  },
-  {
-   "period": "2025.06",
-   "revenue": 593.0,
-   "op_income": 101.0,
-   "net_income": 82.0,
-   "op_margin": 0.1699,
-   "roe": 0.1425,
-   "debt_ratio": 1.1079999999999999
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 2567.0,
-  "per": 7.19,
-  "pbr": 1.64,
-  "dividend_yield": 0.0548,
+  "market_cap_eok": 2824.0,
+  "per": 6.85,
+  "pbr": 1.6,
+  "dividend_yield": 0.0496,
   "target": 13000.0,
   "recomm": 4.0,
-  "roe": 0.263,
-  "debt_ratio": 0.8631,
-  "op_margin": 0.2189
+  "roe": 0.27140000000000003,
+  "debt_ratio": 0.7298,
+  "op_margin": 0.3086
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   7350.0
-  ],
   [
    "2025-11-21",
    7600.0
@@ -277,13 +273,17 @@
    9700.0
   ],
   [
-   "2026-11-23",
-   9490.0
+   "2026-11-27",
+   10580.0
+  ],
+  [
+   "2026-11-30",
+   10440.0
   ]
  ],
  "code": "068930",
  "name": "디지털대성",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

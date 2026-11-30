@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 351.0,
+   "op_income": -16.0,
+   "net_income": -40.0,
+   "op_margin": -0.0444,
+   "roe": -0.1025,
+   "debt_ratio": 0.9843000000000001
+  },
+  {
    "period": "2026.06",
    "revenue": 379.0,
    "op_income": 0.0,
@@ -35,32 +44,19 @@
    "op_margin": 0.0203,
    "roe": 0.0455,
    "debt_ratio": 1.0525
-  },
-  {
-   "period": "2025.06",
-   "revenue": 332.0,
-   "op_income": 12.0,
-   "net_income": -10.0,
-   "op_margin": 0.0355,
-   "roe": 0.0334,
-   "debt_ratio": 1.1004
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 249.0,
-  "pbr": 0.33,
-  "dividend_yield": 0.0364,
-  "roe": -0.052199999999999996,
-  "debt_ratio": 1.3177,
-  "op_margin": 0.0008
+  "market_cap_eok": 253.0,
+  "pbr": 0.27,
+  "dividend_yield": 0.0366,
+  "roe": -0.1025,
+  "debt_ratio": 0.9843000000000001,
+  "op_margin": -0.0444
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   2915.0
-  ],
   [
    "2025-11-21",
    2875.0
@@ -274,13 +270,17 @@
    2250.0
   ],
   [
-   "2026-11-23",
-   2200.0
+   "2026-11-27",
+   2080.0
+  ],
+  [
+   "2026-11-30",
+   2230.0
   ]
  ],
  "code": "177830",
  "name": "파버나인",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

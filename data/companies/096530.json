@@ -1,12 +1,21 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 1231.0,
+   "op_income": 116.0,
+   "net_income": -188.0,
+   "op_margin": 0.0946,
+   "roe": 0.0587,
+   "debt_ratio": 0.21710000000000002
+  },
+  {
    "period": "2026.06",
    "revenue": 1360.0,
    "op_income": 216.0,
    "net_income": 260.0,
    "op_margin": 0.1588,
-   "roe": 0.079,
+   "roe": 0.0904,
    "debt_ratio": 0.2181
   },
   {
@@ -15,16 +24,16 @@
    "op_income": 236.0,
    "net_income": 347.0,
    "op_margin": 0.18239999999999998,
-   "roe": 0.053399999999999996,
+   "roe": 0.06480000000000001,
    "debt_ratio": 0.2271
   },
   {
    "period": "2025.12",
    "revenue": 1306.0,
    "op_income": 69.0,
-   "net_income": 50.0,
+   "net_income": 166.0,
    "op_margin": 0.053200000000000004,
-   "roe": 0.0366,
+   "roe": 0.0481,
    "debt_ratio": 0.21660000000000001
   },
   {
@@ -35,37 +44,24 @@
    "op_margin": 0.08460000000000001,
    "roe": -0.0006,
    "debt_ratio": 0.2137
-  },
-  {
-   "period": "2025.06",
-   "revenue": 1141.0,
-   "op_income": 31.0,
-   "net_income": -1.0,
-   "op_margin": 0.0276,
-   "roe": -0.013300000000000001,
-   "debt_ratio": 0.2202
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 11170.0,
-  "per": 13.6,
-  "cns_per": 20.12,
+  "market_cap_eok": 12385.0,
+  "per": 23.49,
+  "cns_per": 22.31,
   "cns_eps": 1188.0,
-  "pbr": 1.05,
-  "dividend_yield": 0.0418,
+  "pbr": 1.22,
+  "dividend_yield": 0.0484,
   "target": 40667.0,
   "recomm": 4.0,
-  "roe": 0.079,
-  "debt_ratio": 0.2181,
-  "op_margin": 0.1588
+  "roe": 0.0587,
+  "debt_ratio": 0.21710000000000002,
+  "op_margin": 0.0946
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   25600.0
-  ],
   [
    "2025-11-21",
    24350.0
@@ -279,13 +275,17 @@
    23850.0
   ],
   [
-   "2026-11-23",
-   23900.0
+   "2026-11-27",
+   26900.0
+  ],
+  [
+   "2026-11-30",
+   26500.0
   ]
  ],
  "code": "096530",
  "name": "씨젠",
  "market": "KOSDAQ GLOBAL",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 78.0,
+   "op_income": -35.0,
+   "net_income": -70.0,
+   "op_margin": -0.45030000000000003,
+   "roe": -1.864,
+   "debt_ratio": 0.6574
+  },
+  {
    "period": "2026.06",
    "revenue": 59.0,
    "op_income": -13.0,
@@ -35,31 +44,18 @@
    "op_margin": -1.3903,
    "roe": -4.782,
    "debt_ratio": -6.7389
-  },
-  {
-   "period": "2025.06",
-   "revenue": 102.0,
-   "op_income": -29.0,
-   "net_income": -41.0,
-   "op_margin": -0.2851,
-   "roe": -1.6546,
-   "debt_ratio": 41.2593
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1924.0,
-  "pbr": 1.4,
-  "roe": -1.3786,
-  "debt_ratio": 1.3041,
-  "op_margin": -0.2107
+  "market_cap_eok": 1933.0,
+  "pbr": 6.15,
+  "roe": -1.864,
+  "debt_ratio": 0.6574,
+  "op_margin": -0.45030000000000003
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   2410.0
-  ],
   [
    "2025-11-21",
    2410.0
@@ -273,7 +269,11 @@
    2410.0
   ],
   [
-   "2026-11-23",
+   "2026-11-27",
+   2410.0
+  ],
+  [
+   "2026-11-30",
    2410.0
   ]
  ],
@@ -281,5 +281,5 @@
  "name": "한국유니온제약",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

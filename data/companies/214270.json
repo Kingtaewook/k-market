@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 666.0,
+   "op_income": 29.0,
+   "net_income": -8.0,
+   "op_margin": 0.0432,
+   "roe": -0.3923,
+   "debt_ratio": 2.3247
+  },
+  {
    "period": "2026.06",
    "revenue": 767.0,
    "op_income": 120.0,
@@ -35,31 +44,18 @@
    "op_margin": 0.12380000000000001,
    "roe": -0.1291,
    "debt_ratio": 2.1368
-  },
-  {
-   "period": "2025.06",
-   "revenue": 721.0,
-   "op_income": 95.0,
-   "net_income": 45.0,
-   "op_margin": 0.1318,
-   "roe": -0.2286,
-   "debt_ratio": 2.1758
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 510.0,
-  "pbr": 0.84,
-  "roe": -0.26899999999999996,
-  "debt_ratio": 2.3407,
-  "op_margin": 0.1561
+  "market_cap_eok": 547.0,
+  "pbr": 0.96,
+  "roe": -0.3923,
+  "debt_ratio": 2.3247,
+  "op_margin": 0.0432
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   2175.0
-  ],
   [
    "2025-11-21",
    1898.0
@@ -273,13 +269,17 @@
    1167.0
   ],
   [
-   "2026-11-23",
-   1126.0
+   "2026-11-27",
+   1202.0
+  ],
+  [
+   "2026-11-30",
+   1208.0
   ]
  ],
  "code": "214270",
  "name": "FSN",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 4674.0,
+   "op_income": 381.0,
+   "net_income": 257.0,
+   "op_margin": 0.0815,
+   "roe": 0.1264,
+   "debt_ratio": 0.782
+  },
+  {
    "period": "2026.06",
    "revenue": 4309.0,
    "op_income": 358.0,
@@ -20,48 +29,35 @@
   },
   {
    "period": "2025.12",
-   "revenue": 1937.0,
-   "op_income": 122.0,
+   "revenue": 3320.0,
+   "op_income": 107.0,
    "net_income": 89.0,
-   "op_margin": 0.06309999999999999,
+   "op_margin": 0.0323,
    "roe": 0.0368,
    "debt_ratio": 0.7391
   },
   {
    "period": "2025.09",
-   "revenue": 4087.0,
-   "op_income": 127.0,
+   "revenue": 3631.0,
+   "op_income": 147.0,
    "net_income": 56.0,
-   "op_margin": 0.030899999999999997,
+   "op_margin": 0.0405,
    "roe": 0.024300000000000002,
    "debt_ratio": 0.9156
-  },
-  {
-   "period": "2025.06",
-   "revenue": 3451.0,
-   "op_income": 89.0,
-   "net_income": 59.0,
-   "op_margin": 0.0258,
-   "roe": null,
-   "debt_ratio": 0.97
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1654.0,
-  "per": 3.37,
-  "pbr": 0.29,
-  "dividend_yield": 0.0225,
-  "roe": 0.0883,
-  "debt_ratio": 0.8342,
-  "op_margin": 0.083
+  "market_cap_eok": 1753.0,
+  "per": 2.54,
+  "pbr": 0.32,
+  "dividend_yield": 0.0218,
+  "roe": 0.1264,
+  "debt_ratio": 0.782,
+  "op_margin": 0.0815
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   64700.0
-  ],
   [
    "2025-11-21",
    65300.0
@@ -275,13 +271,17 @@
    44950.0
   ],
   [
-   "2026-11-23",
-   44400.0
+   "2026-11-27",
+   45750.0
+  ],
+  [
+   "2026-11-30",
+   47050.0
   ]
  ],
  "code": "487570",
  "name": "HS효성",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

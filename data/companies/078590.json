@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 122.0,
+   "op_income": -14.0,
+   "net_income": -41.0,
+   "op_margin": -0.1115,
+   "roe": -0.2475,
+   "debt_ratio": 0.21489999999999998
+  },
+  {
    "period": "2026.06",
    "revenue": 146.0,
    "op_income": -6.0,
@@ -35,31 +44,18 @@
    "op_margin": -0.0115,
    "roe": 0.0363,
    "debt_ratio": 0.508
-  },
-  {
-   "period": "2025.06",
-   "revenue": 166.0,
-   "op_income": 1.0,
-   "net_income": 15.0,
-   "op_margin": 0.0075,
-   "roe": 0.1002,
-   "debt_ratio": 0.5211
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 276.0,
-  "pbr": 0.37,
-  "roe": -0.23260000000000003,
-  "debt_ratio": 0.2263,
-  "op_margin": -0.0401
+  "market_cap_eok": 400.0,
+  "pbr": 0.56,
+  "roe": -0.2475,
+  "debt_ratio": 0.21489999999999998,
+  "op_margin": -0.1115
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   7479.0
-  ],
   [
    "2025-11-21",
    7989.0
@@ -273,13 +269,17 @@
    2155.0
   ],
   [
-   "2026-11-23",
-   2765.0
+   "2026-11-27",
+   4405.0
+  ],
+  [
+   "2026-11-30",
+   4005.0
   ]
  ],
  "code": "078590",
  "name": "휴림에이텍",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

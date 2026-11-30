@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 75.0,
+   "op_income": 0.0,
+   "net_income": -7.0,
+   "op_margin": -0.0009,
+   "roe": null,
+   "debt_ratio": 0.7362000000000001
+  },
+  {
    "period": "2026.06",
    "revenue": 68.0,
    "op_income": -3.0,
@@ -35,32 +44,19 @@
    "op_margin": 0.11560000000000001,
    "roe": 0.079,
    "debt_ratio": 0.6548
-  },
-  {
-   "period": "2025.06",
-   "revenue": 56.0,
-   "op_income": -2.0,
-   "net_income": -6.0,
-   "op_margin": -0.0361,
-   "roe": 0.049100000000000005,
-   "debt_ratio": 0.7539
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 176.0,
+  "market_cap_eok": 182.0,
   "per": 15.06,
-  "pbr": 0.7,
+  "pbr": 0.74,
   "roe": 0.047,
-  "debt_ratio": 0.7321,
-  "op_margin": -0.038900000000000004
+  "debt_ratio": 0.7362000000000001,
+  "op_margin": -0.0009
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   2000.0
-  ],
   [
    "2025-11-21",
    2100.0
@@ -274,13 +270,17 @@
    1460.0
   ],
   [
-   "2026-11-23",
-   1461.0
+   "2026-11-27",
+   1521.0
+  ],
+  [
+   "2026-11-30",
+   1507.0
   ]
  ],
  "code": "154030",
  "name": "아시아종묘",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

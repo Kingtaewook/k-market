@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 109.0,
+   "op_income": 13.0,
+   "net_income": 6.0,
+   "op_margin": 0.11960000000000001,
+   "roe": -0.0444,
+   "debt_ratio": 0.9397
+  },
+  {
    "period": "2026.06",
    "revenue": 112.0,
    "op_income": 11.0,
@@ -35,31 +44,18 @@
    "op_margin": -0.1142,
    "roe": -0.1373,
    "debt_ratio": 0.8146
-  },
-  {
-   "period": "2025.06",
-   "revenue": 54.0,
-   "op_income": -11.0,
-   "net_income": -14.0,
-   "op_margin": -0.21230000000000002,
-   "roe": -0.1329,
-   "debt_ratio": 0.7686
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 353.0,
-  "pbr": 1.28,
-  "roe": -0.0906,
-  "debt_ratio": 0.8898,
-  "op_margin": 0.1013
+  "market_cap_eok": 394.0,
+  "pbr": 1.4,
+  "roe": -0.0444,
+  "debt_ratio": 0.9397,
+  "op_margin": 0.11960000000000001
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   9610.0
-  ],
   [
    "2025-11-21",
    8350.0
@@ -273,13 +269,17 @@
    5980.0
   ],
   [
-   "2026-11-23",
-   5960.0
+   "2026-11-27",
+   6350.0
+  ],
+  [
+   "2026-11-30",
+   6650.0
   ]
  ],
  "code": "424980",
  "name": "마이크로투나노",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

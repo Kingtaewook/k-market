@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 33.0,
+   "op_income": 6.0,
+   "net_income": 43.0,
+   "op_margin": 0.171,
+   "roe": 0.11109999999999999,
+   "debt_ratio": 0.376
+  },
+  {
    "period": "2026.06",
    "revenue": 42.0,
    "op_income": 11.0,
@@ -35,31 +44,19 @@
    "op_margin": 0.2775,
    "roe": 0.1361,
    "debt_ratio": 0.099
-  },
-  {
-   "period": "2025.06",
-   "revenue": 32.0,
-   "op_income": 7.0,
-   "net_income": 6.0,
-   "op_margin": 0.22949999999999998,
-   "roe": 0.121,
-   "debt_ratio": 0.10279999999999999
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 196.0,
-  "pbr": 0.69,
-  "roe": -0.0051,
-  "debt_ratio": 0.2184,
-  "op_margin": 0.2655
+  "market_cap_eok": 189.0,
+  "pbr": 0.49,
+  "roe": 0.11109999999999999,
+  "debt_ratio": 0.376,
+  "op_margin": 0.171,
+  "per": 5.36
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   2605.0
-  ],
   [
    "2025-11-21",
    2709.0
@@ -273,13 +270,17 @@
    1806.0
   ],
   [
-   "2026-11-23",
-   1750.0
+   "2026-11-27",
+   1635.0
+  ],
+  [
+   "2026-11-30",
+   1693.0
   ]
  ],
  "code": "290560",
  "name": "파라택시스이더리움",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

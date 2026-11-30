@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 11.0,
+   "op_income": 0.0,
+   "net_income": -2.0,
+   "op_margin": 0.028999999999999998,
+   "roe": -0.9538,
+   "debt_ratio": 0.7108
+  },
+  {
    "period": "2026.06",
    "revenue": 7.0,
    "op_income": -5.0,
@@ -35,31 +44,18 @@
    "op_margin": -0.5543,
    "roe": -0.243,
    "debt_ratio": 0.5105
-  },
-  {
-   "period": "2025.06",
-   "revenue": 18.0,
-   "op_income": -6.0,
-   "net_income": -9.0,
-   "op_margin": -0.31829999999999997,
-   "roe": -0.2177,
-   "debt_ratio": 0.5342
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 356.0,
-  "pbr": 4.29,
-  "roe": -0.9834999999999999,
-  "debt_ratio": 1.0446,
-  "op_margin": -0.6774
+  "market_cap_eok": 413.0,
+  "pbr": 5.0,
+  "roe": -0.9538,
+  "debt_ratio": 0.7108,
+  "op_margin": 0.028999999999999998
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   656.0
-  ],
   [
    "2025-11-21",
    618.0
@@ -273,13 +269,17 @@
    1317.0
   ],
   [
-   "2026-11-23",
-   1277.0
+   "2026-11-27",
+   1421.0
+  ],
+  [
+   "2026-11-30",
+   1480.0
   ]
  ],
  "code": "065170",
  "name": "비엘팜텍",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

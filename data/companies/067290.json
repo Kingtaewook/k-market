@@ -1,12 +1,21 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 213.0,
+   "op_income": 26.0,
+   "net_income": 25.0,
+   "op_margin": 0.12279999999999999,
+   "roe": 0.0629,
+   "debt_ratio": 0.4218
+  },
+  {
    "period": "2026.06",
    "revenue": 215.0,
    "op_income": 36.0,
    "net_income": 36.0,
    "op_margin": 0.1664,
-   "roe": 0.272,
+   "roe": 0.053,
    "debt_ratio": 0.5197999999999999
   },
   {
@@ -15,7 +24,7 @@
    "op_income": 29.0,
    "net_income": 27.0,
    "op_margin": 0.1348,
-   "roe": 0.2615,
+   "roe": 0.04190000000000001,
    "debt_ratio": 0.46490000000000004
   },
   {
@@ -35,32 +44,19 @@
    "op_margin": 0.1309,
    "roe": 0.322,
    "debt_ratio": 0.6717
-  },
-  {
-   "period": "2025.06",
-   "revenue": 197.0,
-   "op_income": 27.0,
-   "net_income": 31.0,
-   "op_margin": 0.1355,
-   "roe": 0.5007,
-   "debt_ratio": 0.6705
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1191.0,
-  "per": 11.61,
-  "pbr": 2.91,
-  "roe": 0.272,
-  "debt_ratio": 0.5197999999999999,
-  "op_margin": 0.1664
+  "market_cap_eok": 1311.0,
+  "per": 12.19,
+  "pbr": 3.05,
+  "roe": 0.0629,
+  "debt_ratio": 0.4218,
+  "op_margin": 0.12279999999999999
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   1353.0
-  ],
   [
    "2025-11-21",
    1322.0
@@ -274,13 +270,17 @@
    2120.0
   ],
   [
-   "2026-11-23",
-   2125.0
+   "2026-11-27",
+   2320.0
+  ],
+  [
+   "2026-11-30",
+   2340.0
   ]
  ],
  "code": "067290",
  "name": "JW신약",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

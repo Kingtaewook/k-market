@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 1160.0,
+   "op_income": 216.0,
+   "net_income": 108.0,
+   "op_margin": 0.1863,
+   "roe": 0.025,
+   "debt_ratio": 0.8563
+  },
+  {
    "period": "2026.06",
    "revenue": 1120.0,
    "op_income": 252.0,
@@ -35,32 +44,19 @@
    "op_margin": 0.2227,
    "roe": 0.009300000000000001,
    "debt_ratio": 0.8158
-  },
-  {
-   "period": "2025.06",
-   "revenue": 1002.0,
-   "op_income": 182.0,
-   "net_income": 164.0,
-   "op_margin": 0.1819,
-   "roe": 0.2625,
-   "debt_ratio": 0.8584999999999999
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 941.0,
-  "per": 5.38,
-  "pbr": 0.25,
-  "roe": 0.0472,
-  "debt_ratio": 0.8568000000000001,
-  "op_margin": 0.2245
+  "market_cap_eok": 1044.0,
+  "per": 10.84,
+  "pbr": 0.27,
+  "roe": 0.025,
+  "debt_ratio": 0.8563,
+  "op_margin": 0.1863
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   3835.0
-  ],
   [
    "2025-11-21",
    3845.0
@@ -274,13 +270,17 @@
    2150.0
   ],
   [
-   "2026-11-23",
-   2100.0
+   "2026-11-27",
+   2185.0
+  ],
+  [
+   "2026-11-30",
+   2330.0
   ]
  ],
  "code": "122450",
  "name": "KX",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

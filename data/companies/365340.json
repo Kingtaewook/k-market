@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 753.0,
+   "op_income": -93.0,
+   "net_income": -295.0,
+   "op_margin": -0.1229,
+   "roe": -0.4236,
+   "debt_ratio": 3.764
+  },
+  {
    "period": "2026.06",
    "revenue": 768.0,
    "op_income": 63.0,
@@ -35,35 +44,22 @@
    "op_margin": -0.2805,
    "roe": -0.6296,
    "debt_ratio": 3.255
-  },
-  {
-   "period": "2025.06",
-   "revenue": 640.0,
-   "op_income": -174.0,
-   "net_income": -343.0,
-   "op_margin": -0.2723,
-   "roe": -0.5934,
-   "debt_ratio": 2.8772
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 2675.0,
-  "cns_per": -7.01,
+  "market_cap_eok": 3101.0,
+  "cns_per": -8.13,
   "cns_eps": -2952.0,
-  "pbr": 1.69,
+  "pbr": 2.46,
   "target": 29333.0,
   "recomm": 4.0,
-  "roe": -0.2706,
-  "debt_ratio": 3.0814,
-  "op_margin": 0.0824
+  "roe": -0.4236,
+  "debt_ratio": 3.764,
+  "op_margin": -0.1229
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   40500.0
-  ],
   [
    "2025-11-21",
    39150.0
@@ -277,13 +273,17 @@
    21750.0
   ],
   [
-   "2026-11-23",
-   20700.0
+   "2026-11-27",
+   22900.0
+  ],
+  [
+   "2026-11-30",
+   24000.0
   ]
  ],
  "code": "365340",
  "name": "성일하이텍",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

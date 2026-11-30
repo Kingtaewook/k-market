@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 8282.0,
+   "op_income": 819.0,
+   "net_income": 517.0,
+   "op_margin": 0.0989,
+   "roe": 0.2036,
+   "debt_ratio": 1.0816
+  },
+  {
    "period": "2026.06",
    "revenue": 8613.0,
    "op_income": 1103.0,
@@ -35,37 +44,24 @@
    "op_margin": 0.08539999999999999,
    "roe": 0.1391,
    "debt_ratio": 1.1841
-  },
-  {
-   "period": "2025.06",
-   "revenue": 7308.0,
-   "op_income": 735.0,
-   "net_income": 418.0,
-   "op_margin": 0.1005,
-   "roe": 0.1226,
-   "debt_ratio": 1.0995
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 27476.0,
-  "per": 14.19,
-  "cns_per": 14.42,
-  "cns_eps": 8074.0,
-  "pbr": 2.74,
-  "dividend_yield": 0.0074,
-  "target": 167050.0,
+  "market_cap_eok": 30757.0,
+  "per": 15.88,
+  "cns_per": 16.11,
+  "cns_eps": 8086.0,
+  "pbr": 2.95,
+  "dividend_yield": 0.0067,
+  "target": 166300.0,
   "recomm": 4.0,
-  "roe": 0.20190000000000002,
-  "debt_ratio": 1.0486,
-  "op_margin": 0.1281
+  "roe": 0.2036,
+  "debt_ratio": 1.0816,
+  "op_margin": 0.0989
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   64200.0
-  ],
   [
    "2025-11-21",
    67200.0
@@ -279,13 +275,17 @@
    115600.0
   ],
   [
-   "2026-11-23",
-   116400.0
+   "2026-11-27",
+   129400.0
+  ],
+  [
+   "2026-11-30",
+   130300.0
   ]
  ],
  "code": "161890",
  "name": "한국콜마",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

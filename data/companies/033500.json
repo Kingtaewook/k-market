@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 2055.0,
+   "op_income": 243.0,
+   "net_income": 188.0,
+   "op_margin": 0.11810000000000001,
+   "roe": 0.2815,
+   "debt_ratio": 0.674
+  },
+  {
    "period": "2026.06",
    "revenue": 2245.0,
    "op_income": 359.0,
@@ -35,35 +44,24 @@
    "op_margin": 0.11689999999999999,
    "roe": 0.2879,
    "debt_ratio": 0.9793999999999999
-  },
-  {
-   "period": "2025.06",
-   "revenue": 1933.0,
-   "op_income": 169.0,
-   "net_income": 110.0,
-   "op_margin": 0.0876,
-   "roe": 0.2498,
-   "debt_ratio": 1.1254
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 3197.0,
-  "per": 4.02,
-  "pbr": 1.1,
-  "dividend_yield": 0.0375,
-  "target": 27500.0,
+  "market_cap_eok": 3815.0,
+  "per": 4.9,
+  "pbr": 1.23,
+  "dividend_yield": 0.0326,
+  "target": 23667.0,
   "recomm": 4.0,
-  "roe": 0.3095,
-  "debt_ratio": 0.7462000000000001,
-  "op_margin": 0.16010000000000002
+  "roe": 0.2815,
+  "debt_ratio": 0.674,
+  "op_margin": 0.11810000000000001,
+  "cns_per": 4.58,
+  "cns_eps": 2780.0
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   31750.0
-  ],
   [
    "2025-11-21",
    26500.0
@@ -277,13 +275,17 @@
    10950.0
   ],
   [
-   "2026-11-23",
-   10660.0
+   "2026-11-27",
+   12220.0
+  ],
+  [
+   "2026-11-30",
+   12720.0
   ]
  ],
  "code": "033500",
  "name": "동성화인텍",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

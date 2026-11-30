@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 55.0,
+   "op_income": -6.0,
+   "net_income": -45.0,
+   "op_margin": -0.1176,
+   "roe": -1.9415,
+   "debt_ratio": 231.0729
+  },
+  {
    "period": "2026.06",
    "revenue": 81.0,
    "op_income": -3.0,
@@ -35,31 +44,18 @@
    "op_margin": -0.5303,
    "roe": -0.2907,
    "debt_ratio": 8.6296
-  },
-  {
-   "period": "2025.06",
-   "revenue": 70.0,
-   "op_income": -27.0,
-   "net_income": -21.0,
-   "op_margin": -0.38439999999999996,
-   "roe": -0.304,
-   "debt_ratio": 7.8852
   }
  ],
  "fundamentals": {
   "market_cap_eok": 54.8,
-  "pbr": 0.95,
-  "roe": -1.4923,
-  "debt_ratio": 39.7248,
-  "op_margin": -0.0344
+  "pbr": 5.54,
+  "roe": -1.9415,
+  "debt_ratio": 231.0729,
+  "op_margin": -0.1176
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   599.0
-  ],
   [
    "2025-11-21",
    539.0
@@ -273,7 +269,11 @@
    205.0
   ],
   [
-   "2026-11-23",
+   "2026-11-27",
+   205.0
+  ],
+  [
+   "2026-11-30",
    205.0
   ]
  ],
@@ -281,5 +281,5 @@
  "name": "KD",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

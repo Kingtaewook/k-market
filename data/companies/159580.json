@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 159.0,
+   "op_income": 2.0,
+   "net_income": -8.0,
+   "op_margin": 0.0151,
+   "roe": 0.042199999999999994,
+   "debt_ratio": 0.1324
+  },
+  {
    "period": "2026.06",
    "revenue": 207.0,
    "op_income": 18.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.0256,
    "roe": 0.0226,
    "debt_ratio": 0.11960000000000001
-  },
-  {
-   "period": "2025.06",
-   "revenue": 195.0,
-   "op_income": 8.0,
-   "net_income": 9.0,
-   "op_margin": 0.0409,
-   "roe": 0.0179,
-   "debt_ratio": 0.1226
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 344.0,
-  "per": 7.64,
-  "pbr": 0.4,
-  "dividend_yield": 0.0291,
-  "roe": 0.0547,
-  "debt_ratio": 0.1282,
-  "op_margin": 0.08529999999999999
+  "market_cap_eok": 364.0,
+  "per": 10.51,
+  "pbr": 0.43,
+  "dividend_yield": 0.028399999999999998,
+  "roe": 0.042199999999999994,
+  "debt_ratio": 0.1324,
+  "op_margin": 0.0151
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   4060.0
-  ],
   [
    "2025-11-21",
    3990.0
@@ -275,13 +271,17 @@
    1777.0
   ],
   [
-   "2026-11-23",
-   1719.0
+   "2026-11-27",
+   1755.0
+  ],
+  [
+   "2026-11-30",
+   1819.0
   ]
  ],
  "code": "159580",
  "name": "제로투세븐",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

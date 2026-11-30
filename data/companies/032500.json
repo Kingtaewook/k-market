@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 207.0,
+   "op_income": -52.0,
+   "net_income": -68.0,
+   "op_margin": -0.2495,
+   "roe": -0.2096,
+   "debt_ratio": 0.6895
+  },
+  {
    "period": "2026.06",
    "revenue": 243.0,
    "op_income": -63.0,
@@ -35,33 +44,20 @@
    "op_margin": -0.3425,
    "roe": -0.20679999999999998,
    "debt_ratio": 0.9499
-  },
-  {
-   "period": "2025.06",
-   "revenue": 253.0,
-   "op_income": -46.0,
-   "net_income": -144.0,
-   "op_margin": -0.183,
-   "roe": -0.24559999999999998,
-   "debt_ratio": 1.0943
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 8113.0,
-  "pbr": 5.42,
+  "market_cap_eok": 11223.0,
+  "pbr": 8.3,
   "target": 48000.0,
   "recomm": 4.0,
-  "roe": -0.2006,
-  "debt_ratio": 0.6295000000000001,
-  "op_margin": -0.2575
+  "roe": -0.2096,
+  "debt_ratio": 0.6895,
+  "op_margin": -0.2495
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   15000.0
-  ],
   [
    "2025-11-21",
    14440.0
@@ -275,13 +271,17 @@
    19090.0
   ],
   [
-   "2026-11-23",
-   19230.0
+   "2026-11-27",
+   25600.0
+  ],
+  [
+   "2026-11-30",
+   26600.0
   ]
  ],
  "code": "032500",
  "name": "케이엠더블유",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 120.0,
+   "op_income": -7.0,
+   "net_income": -16.0,
+   "op_margin": -0.0616,
+   "roe": -0.028900000000000002,
+   "debt_ratio": 0.6242
+  },
+  {
    "period": "2026.06",
    "revenue": 138.0,
    "op_income": -4.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.0358,
    "roe": 0.1326,
    "debt_ratio": 0.5196999999999999
-  },
-  {
-   "period": "2025.06",
-   "revenue": 118.0,
-   "op_income": -3.0,
-   "net_income": -2.0,
-   "op_margin": -0.0271,
-   "roe": 0.1358,
-   "debt_ratio": 0.5091
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 345.0,
+  "market_cap_eok": 348.0,
   "per": 27.84,
-  "pbr": 0.73,
-  "dividend_yield": 0.036699999999999997,
-  "roe": 0.0304,
-  "debt_ratio": 0.6106,
-  "op_margin": -0.025699999999999997
+  "pbr": 0.76,
+  "dividend_yield": 0.0369,
+  "roe": -0.028900000000000002,
+  "debt_ratio": 0.6242,
+  "op_margin": -0.0616
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   3005.0
-  ],
   [
    "2025-11-21",
    3045.0
@@ -275,13 +271,17 @@
    2520.0
   ],
   [
-   "2026-11-23",
-   2450.0
+   "2026-11-27",
+   2440.0
+  ],
+  [
+   "2026-11-30",
+   2470.0
   ]
  ],
  "code": "203450",
  "name": "유니온바이오메트릭스",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

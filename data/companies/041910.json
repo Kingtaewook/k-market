@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 119.0,
+   "op_income": 1.0,
+   "net_income": -3.0,
+   "op_margin": 0.0044,
+   "roe": 0.0742,
+   "debt_ratio": 0.3154
+  },
+  {
    "period": "2026.06",
    "revenue": 147.0,
    "op_income": 8.0,
@@ -35,32 +44,19 @@
    "op_margin": 0.1069,
    "roe": 0.0553,
    "debt_ratio": 0.4296
-  },
-  {
-   "period": "2025.06",
-   "revenue": 138.0,
-   "op_income": 13.0,
-   "net_income": 13.0,
-   "op_margin": 0.09230000000000001,
-   "roe": 0.0369,
-   "debt_ratio": 0.0592
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 614.0,
-  "per": 4.35,
-  "pbr": 0.42,
-  "roe": 0.1025,
-  "debt_ratio": 0.3301,
-  "op_margin": 0.053
+  "market_cap_eok": 650.0,
+  "per": 6.27,
+  "pbr": 0.44,
+  "roe": 0.0742,
+  "debt_ratio": 0.3154,
+  "op_margin": 0.0044
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   6340.0
-  ],
   [
    "2025-11-21",
    6050.0
@@ -274,13 +270,17 @@
    4775.0
   ],
   [
-   "2026-11-23",
-   4625.0
+   "2026-11-27",
+   4930.0
+  ],
+  [
+   "2026-11-30",
+   4890.0
   ]
  ],
  "code": "041910",
  "name": "폴라리스AI파마",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

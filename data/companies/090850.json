@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 378.0,
+   "op_income": 23.0,
+   "net_income": 27.0,
+   "op_margin": 0.0617,
+   "roe": 0.13849999999999998,
+   "debt_ratio": 1.1936
+  },
+  {
    "period": "2026.06",
    "revenue": 301.0,
    "op_income": 35.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.1429,
    "roe": 0.1566,
    "debt_ratio": 1.3521
-  },
-  {
-   "period": "2025.06",
-   "revenue": 296.0,
-   "op_income": 66.0,
-   "net_income": 87.0,
-   "op_margin": 0.2234,
-   "roe": 0.1548,
-   "debt_ratio": 1.2134
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 869.0,
-  "per": 5.47,
-  "pbr": 0.76,
-  "dividend_yield": 0.056900000000000006,
-  "roe": 0.1506,
-  "debt_ratio": 1.2541,
-  "op_margin": 0.1158
+  "market_cap_eok": 909.0,
+  "per": 6.1,
+  "pbr": 0.78,
+  "dividend_yield": 0.053899999999999997,
+  "roe": 0.13849999999999998,
+  "debt_ratio": 1.1936,
+  "op_margin": 0.0617
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   5050.0
-  ],
   [
    "2025-11-21",
    4980.0
@@ -275,13 +271,17 @@
    3945.0
   ],
   [
-   "2026-11-23",
-   3865.0
+   "2026-11-27",
+   4050.0
+  ],
+  [
+   "2026-11-30",
+   4045.0
   ]
  ],
  "code": "090850",
  "name": "현대이지웰",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

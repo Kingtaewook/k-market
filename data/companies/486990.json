@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 46.0,
+   "op_income": -37.0,
+   "net_income": -37.0,
+   "op_margin": -0.8089,
+   "roe": -1.7062,
+   "debt_ratio": 1.0929
+  },
+  {
    "period": "2026.06",
    "revenue": 38.0,
    "op_income": -62.0,
@@ -35,33 +44,20 @@
    "op_margin": -1.415,
    "roe": null,
    "debt_ratio": 3.5652
-  },
-  {
-   "period": "2025.06",
-   "revenue": 5.0,
-   "op_income": -39.0,
-   "net_income": -39.0,
-   "op_margin": -7.728,
-   "roe": null,
-   "debt_ratio": 1.9356
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 2370.0,
-  "pbr": 13.0,
+  "market_cap_eok": 2986.0,
+  "pbr": 19.25,
   "target": 17000.0,
   "recomm": 4.0,
-  "roe": -1.3278999999999999,
-  "debt_ratio": 0.8782,
-  "op_margin": -1.6193
+  "roe": -1.7062,
+  "debt_ratio": 1.0929,
+  "op_margin": -0.8089
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   35600.0
-  ],
   [
    "2025-11-21",
    34200.0
@@ -275,13 +271,17 @@
    11340.0
   ],
   [
-   "2026-11-23",
-   11050.0
+   "2026-11-27",
+   12990.0
+  ],
+  [
+   "2026-11-30",
+   13920.0
   ]
  ],
  "code": "486990",
  "name": "노타",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

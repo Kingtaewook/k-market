@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 802.0,
+   "op_income": -39.0,
+   "net_income": -74.0,
+   "op_margin": -0.048499999999999995,
+   "roe": -1.9241,
+   "debt_ratio": -30.7346
+  },
+  {
    "period": "2026.06",
    "revenue": 670.0,
    "op_income": -83.0,
@@ -20,46 +29,33 @@
   },
   {
    "period": "2025.12",
-   "revenue": 1669.0,
-   "op_income": -18.0,
+   "revenue": 4081.0,
+   "op_income": -113.0,
    "net_income": -691.0,
-   "op_margin": -0.011000000000000001,
+   "op_margin": -0.0277,
    "roe": -0.6476000000000001,
    "debt_ratio": 4.1793000000000005
   },
   {
    "period": "2025.09",
-   "revenue": 1636.0,
-   "op_income": 1.0,
+   "revenue": 725.0,
+   "op_income": 19.0,
    "net_income": 5.0,
-   "op_margin": 0.0005,
+   "op_margin": 0.026000000000000002,
    "roe": -0.0699,
    "debt_ratio": 2.5941
-  },
-  {
-   "period": "2025.06",
-   "revenue": 670.0,
-   "op_income": 44.0,
-   "net_income": -144.0,
-   "op_margin": 0.0661,
-   "roe": -0.1186,
-   "debt_ratio": 2.386
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 955.0,
+  "market_cap_eok": 1638.0,
   "pbr": 3.15,
-  "roe": -1.4719,
-  "debt_ratio": 12.825099999999999,
-  "op_margin": -0.1234
+  "roe": -1.9241,
+  "debt_ratio": -30.7346,
+  "op_margin": -0.048499999999999995
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   12040.0
-  ],
   [
    "2025-11-21",
    10640.0
@@ -273,13 +269,17 @@
    4400.0
   ],
   [
-   "2026-11-23",
-   4210.0
+   "2026-11-27",
+   6770.0
+  ],
+  [
+   "2026-11-30",
+   7220.0
   ]
  ],
  "code": "084850",
  "name": "아이티엠반도체",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

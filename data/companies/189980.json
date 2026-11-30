@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 263.0,
+   "op_income": 11.0,
+   "net_income": 0.0,
+   "op_margin": 0.043,
+   "roe": 0.0231,
+   "debt_ratio": 1.11
+  },
+  {
    "period": "2026.06",
    "revenue": 261.0,
    "op_income": 14.0,
@@ -35,32 +44,19 @@
    "op_margin": 0.1066,
    "roe": 0.0582,
    "debt_ratio": 1.379
-  },
-  {
-   "period": "2025.06",
-   "revenue": 254.0,
-   "op_income": 28.0,
-   "net_income": 27.0,
-   "op_margin": 0.1109,
-   "roe": 0.0661,
-   "debt_ratio": 1.228
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 411.0,
-  "per": 9.31,
-  "pbr": 0.4,
-  "roe": 0.045,
-  "debt_ratio": 1.3776,
-  "op_margin": 0.0547
+  "market_cap_eok": 430.0,
+  "per": 16.48,
+  "pbr": 0.33,
+  "roe": 0.0231,
+  "debt_ratio": 1.11,
+  "op_margin": 0.043
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   1630.0
-  ],
   [
    "2025-11-21",
    1614.0
@@ -274,13 +270,17 @@
    1069.0
   ],
   [
-   "2026-11-23",
-   1024.0
+   "2026-11-27",
+   1057.0
+  ],
+  [
+   "2026-11-30",
+   1071.0
   ]
  ],
  "code": "189980",
  "name": "흥국에프엔비",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

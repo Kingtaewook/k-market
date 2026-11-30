@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 134.0,
+   "op_income": -13.0,
+   "net_income": -35.0,
+   "op_margin": -0.0975,
+   "roe": -0.33899999999999997,
+   "debt_ratio": 1.9553
+  },
+  {
    "period": "2026.06",
    "revenue": 125.0,
    "op_income": -12.0,
@@ -35,31 +44,18 @@
    "op_margin": -0.3035,
    "roe": -1.074,
    "debt_ratio": 1.7787
-  },
-  {
-   "period": "2025.06",
-   "revenue": 18.0,
-   "op_income": -27.0,
-   "net_income": -61.0,
-   "op_margin": -1.4519,
-   "roe": -1.07,
-   "debt_ratio": 0.7746
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 106.0,
-  "pbr": 0.37,
-  "roe": -0.2727,
-  "debt_ratio": 2.7794,
-  "op_margin": -0.09519999999999999
+  "market_cap_eok": 141.0,
+  "pbr": 0.61,
+  "roe": -0.33899999999999997,
+  "debt_ratio": 1.9553,
+  "op_margin": -0.0975
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   3925.0
-  ],
   [
    "2025-11-21",
    4120.0
@@ -273,13 +269,17 @@
    734.0
   ],
   [
-   "2026-11-23",
-   661.0
+   "2026-11-27",
+   730.0
+  ],
+  [
+   "2026-11-30",
+   878.0
   ]
  ],
  "code": "354200",
  "name": "엔젠바이오",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

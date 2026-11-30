@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 12.0,
+   "op_income": -13.0,
+   "net_income": -9.0,
+   "op_margin": -1.083,
+   "roe": -0.0358,
+   "debt_ratio": 0.0788
+  },
+  {
    "period": "2026.06",
    "revenue": 15.0,
    "op_income": -9.0,
@@ -35,32 +44,19 @@
    "op_margin": -1.8096,
    "roe": null,
    "debt_ratio": 0.061900000000000004
-  },
-  {
-   "period": "2025.06",
-   "revenue": 37.0,
-   "op_income": -14.0,
-   "net_income": 4.0,
-   "op_margin": -0.3786,
-   "roe": null,
-   "debt_ratio": 0.059800000000000006
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 823.0,
-  "pbr": 1.67,
-  "dividend_yield": 0.0278,
-  "roe": -0.036699999999999997,
-  "debt_ratio": 0.07440000000000001,
-  "op_margin": -0.56
+  "market_cap_eok": 1044.0,
+  "pbr": 2.16,
+  "dividend_yield": 0.024300000000000002,
+  "roe": -0.0358,
+  "debt_ratio": 0.0788,
+  "op_margin": -1.083
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   7770.0
-  ],
   [
    "2025-11-21",
    7230.0
@@ -274,13 +270,17 @@
    5330.0
   ],
   [
-   "2026-11-23",
-   5390.0
+   "2026-11-27",
+   6170.0
+  ],
+  [
+   "2026-11-30",
+   6840.0
   ]
  ],
  "code": "411080",
  "name": "샌즈랩",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

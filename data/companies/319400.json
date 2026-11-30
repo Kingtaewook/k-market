@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 939.0,
+   "op_income": 43.0,
+   "net_income": -42.0,
+   "op_margin": 0.045899999999999996,
+   "roe": 0.0513,
+   "debt_ratio": 1.1548
+  },
+  {
    "period": "2026.06",
    "revenue": 1004.0,
    "op_income": 32.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.065,
    "roe": 0.1624,
    "debt_ratio": 0.6037
-  },
-  {
-   "period": "2025.06",
-   "revenue": 989.0,
-   "op_income": 45.0,
-   "net_income": 41.0,
-   "op_margin": 0.045,
-   "roe": 0.16390000000000002,
-   "debt_ratio": 0.6436
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 17798.0,
-  "per": 101.78,
-  "pbr": 10.67,
-  "dividend_yield": 0.0031,
-  "roe": 0.1099,
-  "debt_ratio": 1.0584,
-  "op_margin": 0.0319
+  "market_cap_eok": 21830.0,
+  "per": 264.86,
+  "pbr": 13.45,
+  "dividend_yield": 0.0026,
+  "roe": 0.0513,
+  "debt_ratio": 1.1548,
+  "op_margin": 0.045899999999999996
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   8840.0
-  ],
   [
    "2025-11-21",
    8270.0
@@ -275,13 +271,17 @@
    14880.0
   ],
   [
-   "2026-11-23",
-   15980.0
+   "2026-11-27",
+   19180.0
+  ],
+  [
+   "2026-11-30",
+   19600.0
   ]
  ],
  "code": "319400",
  "name": "현대무벡스",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-20",
-   107300.0
-  ],
-  [
    "2025-11-21",
    106600.0
   ],
@@ -999,17 +995,21 @@
   [
    "2026-11-27",
    103500.0
+  ],
+  [
+   "2026-11-30",
+   106000.0
   ]
  ],
  "price": {
-  "close": 103500.0,
-  "r1m": 0.016699410609037235,
-  "r3m": -0.222389181066867,
-  "pos52": 0.08496732026143791,
+  "close": 106000.0,
+  "r1m": 0.09958506224066399,
+  "r3m": -0.19083969465648853,
+  "pos52": 0.1053921568627451,
   "hi52": 215500.0,
   "lo52": 93100.0,
-  "vol20": 283311.65,
-  "last_date": "2026-11-27"
+  "vol20": 290869.7,
+  "last_date": "2026-11-30"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 100887.0,
-  "per": 63.5,
-  "pbr": 5.27,
-  "dividend_yield": 0.0051,
+  "market_cap_eok": 103324.0,
+  "per": 65.03,
+  "pbr": 5.4,
+  "dividend_yield": 0.0048,
   "roe": 0.086,
   "debt_ratio": 4.5624,
   "op_margin": 0.0746,
-  "cns_per": 49.26,
+  "cns_per": 50.45,
   "cns_eps": 2101.0,
   "target": 159130.0,
   "recomm": 4.0
@@ -1075,90 +1075,89 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-11-27",
-   "time": "16:51",
-   "title": "KAI, '2026 항공우주논문상' 개최…미래 항공우주산업 이끌 인재 발굴",
-   "source": "디지털데일리",
-   "summary": "한국항공우주산업(KAI)이 미래 항공우주산업을 이끌 연구인재 발굴과 학술 연구 활성화를 위한 논문 공모전을 24회째 이어가고 있다. KAI는 지난 26일 경남 사천 본사 개발센터에서 '2026년 항공우주논문상' 시상식을 개최했다고 27일 밝혔다....",
-   "url": "https://n.news.naver.com/mnews/article/138/0002250191",
+   "date": "2026-11-30",
+   "time": null,
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "source": "DART 공시",
+   "summary": "김종출",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001471",
    "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-11-27",
-   "time": "15:37",
-   "title": "[특징주] 방산주, 사우디 정유 시설 공격 소식에 강세(종합)",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%8A%B9%EC%A7%95%EC%A3%BC%5D%20%EB%B0%A9%EC%82%B0%EC%A3%BC%2C%20%EC%82%AC%EC%9A%B0%EB%94%94%20%EC%A0%95%EC%9C%A0%20%EC%8B%9C%EC%84%A4%20%EA%B3%B5%EA%B2%A9%20%EC%86%8C%EC%8B%9D%EC%97%90%20%EA%B0%95%EC%84%B8%28%EC%A2%85%ED%95%A9%29",
-   "impact": "긍정",
    "auto": true,
-   "kind": "뉴스"
+   "kind": "공시"
   },
   {
-   "date": "2026-11-27",
-   "time": "14:15",
-   "title": "KAI, 품질경영 7개상 수상…“K-방산 성장 이끌것”",
+   "date": "2026-11-30",
+   "time": null,
+   "title": "대규모기업집단현황공시[분기별공시(대표회사용)]",
+   "source": "DART 공시",
+   "summary": "한국항공우주",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001442",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "18:34",
+   "title": "美 쉴드 “韓기업과 자율비행?무인기 협력 확대”",
    "source": "서울경제",
-   "summary": "한국항공우주(047810)산업(KAI)은 25일 개최된 ‘제52회 국가품질경영대회’에서 기업·단체 부문과 개인 유공 포상 등 주요 부문에서 수상했다고 27일 밝혔다. 1975년부터 열린 국가품질경영대회는 150만 명의 현장 근로자를 주축으로 하는 국내 최대...",
-   "url": "https://n.news.naver.com/mnews/article/011/0004686899",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-11-27",
-   "time": "13:44",
-   "title": "KAI 항공우주논문상 시상…장학금 3800만원 수여",
-   "source": "머니투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=KAI%20%ED%95%AD%EA%B3%B5%EC%9A%B0%EC%A3%BC%EB%85%BC%EB%AC%B8%EC%83%81%20%EC%8B%9C%EC%83%81%E2%80%A6%EC%9E%A5%ED%95%99%EA%B8%88%203800%EB%A7%8C%EC%9B%90%20%EC%88%98%EC%97%AC",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E7%BE%8E%20%EC%89%B4%EB%93%9C%20%E2%80%9C%E9%9F%93%EA%B8%B0%EC%97%85%EA%B3%BC%20%EC%9E%90%EC%9C%A8%EB%B9%84%ED%96%89%3F%EB%AC%B4%EC%9D%B8%EA%B8%B0%20%ED%98%91%EB%A0%A5%20%ED%99%95%EB%8C%80%E2%80%9D",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-11-27",
-   "time": "13:37",
-   "title": "KAI, 항공우주논문상 6편 선정…“우수인재 발굴 및 연구 장려 지속”",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=KAI%2C%20%ED%95%AD%EA%B3%B5%EC%9A%B0%EC%A3%BC%EB%85%BC%EB%AC%B8%EC%83%81%206%ED%8E%B8%20%EC%84%A0%EC%A0%95%E2%80%A6%E2%80%9C%EC%9A%B0%EC%88%98%EC%9D%B8%EC%9E%AC%20%EB%B0%9C%EA%B5%B4%20%EB%B0%8F%20%EC%97%B0%EA%B5%AC%20%EC%9E%A5%EB%A0%A4%20%EC%A7%80%EC%86%8D%E2%80%9D",
+   "date": "2026-11-30",
+   "time": "18:03",
+   "title": "[클릭 e종목]\"한국항공우주, 양산에 수주까지…목표가↑\"",
+   "source": "아시아경제",
+   "summary": "현대차증권은 30일 한국항공우주의 목표주가를 기존 15만1000원에서 15만8000원으로 상향하고 투자의견 '매수'를 유지했다. 백주호 현대차증권 연구원은 한국항공우주에 대해 \"KF-21 국내 양산 확대와 2026년 이연된 LAH 납품 정상화, 폴란드...",
+   "url": "https://n.news.naver.com/mnews/article/277/0005849841",
    "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
+   "auto": true
   },
   {
-   "date": "2026-11-27",
-   "time": "13:29",
-   "title": "성호전자, UAM용 필름콘덴서 공급…KAI 기체 장착",
-   "source": "블로터",
-   "summary": "성호전자가 한국항공우주산업(KAI)의 도심항공교통(UAM) 기체에 전용 필름콘덴서 공급을 시작했다. 전기차 분야에서도 대만 폭스콘 자회사 폭스트론의 공급업체로 선정되며 고부가가치 부품 비중을 늘리고 있다. ​27일 업계에 따르면 성호전자는...",
-   "url": "https://n.news.naver.com/mnews/article/293/0000093926",
+   "date": "2026-11-30",
+   "time": "16:08",
+   "title": "군용기 수출 넘어 민항기로…1.5조원 투자 승부수 띄운 KAI, 전망은",
+   "source": "매일경제",
+   "summary": "한국항공우주산업(KAI)이 1조5000억원을 투입해 민항기와 항공부품 사업 확대에 나서기로 했다. 군용기 수출로 성장 기반을 넓힌 데 이어 민간 항공기 시장에서도 새 매출원을 확보하겠단 전략이다. 글로벌 항공기 제작사 공급망에서 입지를...",
+   "url": "https://n.news.naver.com/mnews/article/009/0005771016",
    "impact": "중립",
    "auto": true
+  },
+  {
+   "date": "2026-11-30",
+   "time": "15:57",
+   "title": "한국항공우주, 임원ㆍ주요주주 특정증권등 소유주식수 변동",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EA%B5%AD%ED%95%AD%EA%B3%B5%EC%9A%B0%EC%A3%BC%2C%20%EC%9E%84%EC%9B%90%E3%86%8D%EC%A3%BC%EC%9A%94%EC%A3%BC%EC%A3%BC%20%ED%8A%B9%EC%A0%95%EC%A6%9D%EA%B6%8C%EB%93%B1%20%EC%86%8C%EC%9C%A0%EC%A3%BC%EC%8B%9D%EC%88%98%20%EB%B3%80%EB%8F%99",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
   }
  ],
  "code": "047810",
  "name": "한국항공우주",
  "market": "KOSPI",
- "as_of": "2026-11-27",
+ "as_of": "2026-11-30",
  "disclosures": [
   {
-   "date": "2026-11-23",
-   "title": "[기재정정]단일판매ㆍ공급계약체결",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123800180",
-   "impact": "긍정"
+   "date": "2026-11-30",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001471",
+   "impact": "중립"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "대규모기업집단현황공시[분기별공시(대표회사용)]",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001442",
+   "impact": "중립"
   }
  ],
  "flows": [
-  [
-   "2026-11-02",
-   -8796.0,
-   32784.0,
-   -24014.0,
-   99400.0,
-   0.2416
-  ],
   [
    "2026-11-03",
    6462.0,
@@ -1309,6 +1308,14 @@
    -9728.0,
    -31192.0,
    103500.0,
+   0.23579999999999998
+  ],
+  [
+   "2026-11-30",
+   -14874.0,
+   6577.0,
+   9554.0,
+   106000.0,
    0.2357
   ]
  ],

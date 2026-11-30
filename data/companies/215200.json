@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 2601.0,
+   "op_income": 537.0,
+   "net_income": 427.0,
+   "op_margin": 0.2064,
+   "roe": 0.16670000000000001,
+   "debt_ratio": 0.7364
+  },
+  {
    "period": "2026.06",
    "revenue": 2047.0,
    "op_income": 284.0,
@@ -35,35 +44,22 @@
    "op_margin": 0.213,
    "roe": 0.09789999999999999,
    "debt_ratio": 0.6747
-  },
-  {
-   "period": "2025.06",
-   "revenue": 2010.0,
-   "op_income": 327.0,
-   "net_income": 257.0,
-   "op_margin": 0.1625,
-   "roe": 0.10890000000000001,
-   "debt_ratio": 0.8175
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 4099.0,
-  "per": 4.92,
+  "market_cap_eok": 4374.0,
+  "per": 5.15,
   "pbr": 0.81,
-  "dividend_yield": 0.0759,
+  "dividend_yield": 0.095,
   "target": 60000.0,
   "recomm": 4.0,
-  "roe": 0.17329999999999998,
-  "debt_ratio": 0.8118000000000001,
-  "op_margin": 0.1388
+  "roe": 0.16670000000000001,
+  "debt_ratio": 0.7364,
+  "op_margin": 0.2064
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   43250.0
-  ],
   [
    "2025-11-21",
    42050.0
@@ -277,13 +273,17 @@
    40800.0
   ],
   [
-   "2026-11-23",
-   39550.0
+   "2026-11-27",
+   41800.0
+  ],
+  [
+   "2026-11-30",
+   42200.0
   ]
  ],
  "code": "215200",
  "name": "메가스터디교육",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

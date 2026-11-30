@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 859.0,
+   "op_income": 74.0,
+   "net_income": 1.0,
+   "op_margin": 0.0858,
+   "roe": 0.1672,
+   "debt_ratio": 0.6323
+  },
+  {
    "period": "2026.06",
    "revenue": 1881.0,
    "op_income": 158.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.1007,
    "roe": 0.2036,
    "debt_ratio": 0.8803
-  },
-  {
-   "period": "2025.06",
-   "revenue": 1664.0,
-   "op_income": 183.0,
-   "net_income": 112.0,
-   "op_margin": 0.11019999999999999,
-   "roe": 0.2359,
-   "debt_ratio": 0.9456
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1001.0,
-  "per": 3.97,
-  "pbr": 0.53,
-  "dividend_yield": 0.0327,
-  "roe": 0.19079999999999997,
-  "debt_ratio": 0.8293,
-  "op_margin": 0.08410000000000001
+  "market_cap_eok": 1010.0,
+  "per": 3.72,
+  "pbr": 0.47,
+  "dividend_yield": 0.0329,
+  "roe": 0.1672,
+  "debt_ratio": 0.6323,
+  "op_margin": 0.0858
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   9530.0
-  ],
   [
    "2025-11-21",
    8790.0
@@ -275,13 +271,17 @@
    10880.0
   ],
   [
-   "2026-11-23",
-   10690.0
+   "2026-11-27",
+   10630.0
+  ],
+  [
+   "2026-11-30",
+   10790.0
   ]
  ],
  "code": "051360",
  "name": "토비스",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 452.0,
+   "op_income": 18.0,
+   "net_income": 3.0,
+   "op_margin": 0.0388,
+   "roe": 0.0361,
+   "debt_ratio": 0.7783
+  },
+  {
    "period": "2026.06",
    "revenue": 484.0,
    "op_income": 11.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.0418,
    "roe": 0.0387,
    "debt_ratio": 0.8606999999999999
-  },
-  {
-   "period": "2025.06",
-   "revenue": 430.0,
-   "op_income": 21.0,
-   "net_income": 9.0,
-   "op_margin": 0.0481,
-   "roe": 0.047400000000000005,
-   "debt_ratio": 0.7915000000000001
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 556.0,
-  "per": 13.01,
-  "pbr": 0.42,
-  "dividend_yield": 0.04650000000000001,
-  "roe": 0.0426,
-  "debt_ratio": 0.8118000000000001,
-  "op_margin": 0.0223
+  "market_cap_eok": 582.0,
+  "per": 13.62,
+  "pbr": 0.44,
+  "dividend_yield": 0.0447,
+  "roe": 0.0361,
+  "debt_ratio": 0.7783,
+  "op_margin": 0.0388
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   33450.0
-  ],
   [
    "2025-11-21",
    29900.0
@@ -275,13 +271,17 @@
    25700.0
   ],
   [
-   "2026-11-23",
-   25800.0
+   "2026-11-27",
+   26850.0
+  ],
+  [
+   "2026-11-30",
+   27000.0
   ]
  ],
  "code": "004450",
  "name": "삼화왕관",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 112.0,
+   "op_income": -9.0,
+   "net_income": -12.0,
+   "op_margin": -0.077,
+   "roe": -0.3197,
+   "debt_ratio": 2.1333
+  },
+  {
    "period": "2026.06",
    "revenue": 133.0,
    "op_income": -11.0,
@@ -35,31 +44,18 @@
    "op_margin": -0.023700000000000002,
    "roe": -0.2446,
    "debt_ratio": 1.4833
-  },
-  {
-   "period": "2025.06",
-   "revenue": 166.0,
-   "op_income": 6.0,
-   "net_income": 2.0,
-   "op_margin": 0.0355,
-   "roe": -0.1884,
-   "debt_ratio": 1.7599
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 178.0,
-  "pbr": 1.06,
-  "roe": -0.3143,
-  "debt_ratio": 2.0509,
-  "op_margin": -0.08410000000000001
+  "market_cap_eok": 198.0,
+  "pbr": 1.27,
+  "roe": -0.3197,
+  "debt_ratio": 2.1333,
+  "op_margin": -0.077
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   3035.0
-  ],
   [
    "2025-11-21",
    3050.0
@@ -273,13 +269,17 @@
    1410.0
   ],
   [
-   "2026-11-23",
-   1384.0
+   "2026-11-27",
+   1452.0
+  ],
+  [
+   "2026-11-30",
+   1539.0
   ]
  ],
  "code": "353590",
  "name": "오토앤",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

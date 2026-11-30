@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 904.0,
+   "op_income": 41.0,
+   "net_income": 23.0,
+   "op_margin": 0.044800000000000006,
+   "roe": -0.0364,
+   "debt_ratio": 1.5466
+  },
+  {
    "period": "2026.06",
    "revenue": 777.0,
    "op_income": 17.0,
@@ -35,32 +44,19 @@
    "op_margin": -0.2051,
    "roe": -0.2366,
    "debt_ratio": 1.6852
-  },
-  {
-   "period": "2025.06",
-   "revenue": 529.0,
-   "op_income": -69.0,
-   "net_income": -271.0,
-   "op_margin": -0.12960000000000002,
-   "roe": -0.1816,
-   "debt_ratio": 1.5775
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1449.0,
-  "pbr": 0.95,
-  "dividend_yield": 0.0070999999999999995,
-  "roe": -0.09720000000000001,
-  "debt_ratio": 1.5944,
-  "op_margin": 0.0218
+  "market_cap_eok": 1726.0,
+  "pbr": 1.12,
+  "dividend_yield": 0.0064,
+  "roe": -0.0364,
+  "debt_ratio": 1.5466,
+  "op_margin": 0.044800000000000006
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   13000.0
-  ],
   [
    "2025-11-21",
    13000.0
@@ -274,13 +270,17 @@
    7080.0
   ],
   [
-   "2026-11-23",
-   7000.0
+   "2026-11-27",
+   7870.0
+  ],
+  [
+   "2026-11-30",
+   8340.0
   ]
  ],
  "code": "004380",
  "name": "삼익THK",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

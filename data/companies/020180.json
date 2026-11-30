@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 492.0,
+   "op_income": 15.0,
+   "net_income": 7.0,
+   "op_margin": 0.031,
+   "roe": 0.28059999999999996,
+   "debt_ratio": 2.4901
+  },
+  {
    "period": "2026.06",
    "revenue": 421.0,
    "op_income": -8.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.0451,
    "roe": 0.33130000000000004,
    "debt_ratio": 3.0498000000000003
-  },
-  {
-   "period": "2025.06",
-   "revenue": 386.0,
-   "op_income": -2.0,
-   "net_income": -7.0,
-   "op_margin": -0.004699999999999999,
-   "roe": 0.2397,
-   "debt_ratio": 3.2911
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 289.0,
-  "per": 2.33,
-  "pbr": 0.6,
-  "dividend_yield": 0.0665,
-  "roe": 0.2991,
-  "debt_ratio": 2.4865,
-  "op_margin": -0.0197
+  "market_cap_eok": 278.0,
+  "per": 2.34,
+  "pbr": 0.57,
+  "dividend_yield": 0.0696,
+  "roe": 0.28059999999999996,
+  "debt_ratio": 2.4901,
+  "op_margin": 0.031
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   5075.0
-  ],
   [
    "2025-11-21",
    5020.0
@@ -275,13 +271,17 @@
    3695.0
   ],
   [
-   "2026-11-23",
-   3760.0
+   "2026-11-27",
+   3530.0
+  ],
+  [
+   "2026-11-30",
+   3615.0
   ]
  ],
  "code": "020180",
  "name": "대신정보통신",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 16.0,
+   "op_income": 0.0,
+   "net_income": -24.0,
+   "op_margin": -0.0274,
+   "roe": -0.1606,
+   "debt_ratio": 0.2962
+  },
+  {
    "period": "2026.06",
    "revenue": 28.0,
    "op_income": -7.0,
@@ -35,31 +44,18 @@
    "op_margin": -0.365,
    "roe": -0.2275,
    "debt_ratio": 0.2309
-  },
-  {
-   "period": "2025.06",
-   "revenue": 25.0,
-   "op_income": -18.0,
-   "net_income": -21.0,
-   "op_margin": -0.7303000000000001,
-   "roe": -0.2939,
-   "debt_ratio": 0.2452
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 193.0,
+  "market_cap_eok": 181.0,
   "pbr": 0.27,
-  "roe": -0.1454,
-  "debt_ratio": 0.21030000000000001,
-  "op_margin": -0.2705
+  "roe": -0.1606,
+  "debt_ratio": 0.2962,
+  "op_margin": -0.0274
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   13574.0
-  ],
   [
    "2025-11-21",
    14642.0
@@ -273,13 +269,17 @@
    2975.0
   ],
   [
-   "2026-11-23",
-   3125.0
+   "2026-11-27",
+   2890.0
+  ],
+  [
+   "2026-11-30",
+   2930.0
   ]
  ],
  "code": "078860",
  "name": "아이오케이이엔엠",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

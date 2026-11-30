@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 235.0,
+   "op_income": 30.0,
+   "net_income": -37.0,
+   "op_margin": 0.1267,
+   "roe": -0.0802,
+   "debt_ratio": 0.9041
+  },
+  {
    "period": "2026.06",
    "revenue": 263.0,
    "op_income": 51.0,
@@ -35,31 +44,18 @@
    "op_margin": 0.0066,
    "roe": -0.0633,
    "debt_ratio": 0.8212
-  },
-  {
-   "period": "2025.06",
-   "revenue": 233.0,
-   "op_income": 17.0,
-   "net_income": -174.0,
-   "op_margin": 0.0717,
-   "roe": -0.081,
-   "debt_ratio": 0.7859999999999999
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 830.0,
+  "market_cap_eok": 823.0,
   "pbr": 0.1,
-  "roe": -0.09480000000000001,
-  "debt_ratio": 0.8774,
-  "op_margin": 0.19519999999999998
+  "roe": -0.0802,
+  "debt_ratio": 0.9041,
+  "op_margin": 0.1267
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   2700.0
-  ],
   [
    "2025-11-21",
    2530.0
@@ -273,13 +269,17 @@
    1782.0
   ],
   [
-   "2026-11-23",
-   1825.0
+   "2026-11-27",
+   1798.0
+  ],
+  [
+   "2026-11-30",
+   1808.0
   ]
  ],
  "code": "363280",
  "name": "티와이홀딩스",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

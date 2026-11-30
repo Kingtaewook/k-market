@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 552.0,
+   "op_income": 14.0,
+   "net_income": 24.0,
+   "op_margin": 0.025,
+   "roe": -0.21239999999999998,
+   "debt_ratio": 1.4366999999999999
+  },
+  {
    "period": "2026.06",
    "revenue": 554.0,
    "op_income": 20.0,
@@ -35,32 +44,19 @@
    "op_margin": -0.0969,
    "roe": 0.1343,
    "debt_ratio": 0.8918
-  },
-  {
-   "period": "2025.06",
-   "revenue": 482.0,
-   "op_income": 0.0,
-   "net_income": -7.0,
-   "op_margin": -0.0004,
-   "roe": 0.1764,
-   "debt_ratio": 0.8765999999999999
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 541.0,
-  "pbr": 0.6,
-  "dividend_yield": 0.009399999999999999,
-  "roe": -0.2799,
-  "debt_ratio": 1.3354,
-  "op_margin": 0.0359
+  "market_cap_eok": 568.0,
+  "pbr": 0.62,
+  "dividend_yield": 0.0091,
+  "roe": -0.21239999999999998,
+  "debt_ratio": 1.4366999999999999,
+  "op_margin": 0.025
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   5450.0
-  ],
   [
    "2025-11-21",
    5650.0
@@ -274,13 +270,17 @@
    3215.0
   ],
   [
-   "2026-11-23",
-   3085.0
+   "2026-11-27",
+   3180.0
+  ],
+  [
+   "2026-11-30",
+   3235.0
   ]
  ],
  "code": "026150",
  "name": "특수건설",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

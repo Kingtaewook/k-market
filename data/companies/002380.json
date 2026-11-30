@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 16733.0,
+   "op_income": 852.0,
+   "net_income": -16718.0,
+   "op_margin": 0.0509,
+   "roe": 0.2018,
+   "debt_ratio": 1.0562
+  },
+  {
    "period": "2026.06",
    "revenue": 18060.0,
    "op_income": 1289.0,
@@ -20,52 +29,39 @@
   },
   {
    "period": "2025.12",
-   "revenue": 15564.0,
-   "op_income": 665.0,
+   "revenue": 16100.0,
+   "op_income": 438.0,
    "net_income": 2748.0,
-   "op_margin": 0.042699999999999995,
+   "op_margin": 0.027200000000000002,
    "roe": 0.2351,
    "debt_ratio": 1.1476
   },
   {
    "period": "2025.09",
-   "revenue": 16228.0,
-   "op_income": 1173.0,
+   "revenue": 16068.0,
+   "op_income": 1257.0,
    "net_income": 3263.0,
-   "op_margin": 0.0723,
+   "op_margin": 0.0782,
    "roe": 0.193,
    "debt_ratio": 1.1759
-  },
-  {
-   "period": "2025.06",
-   "revenue": 16852.0,
-   "op_income": 1482.0,
-   "net_income": 8933.0,
-   "op_margin": 0.08800000000000001,
-   "roe": 0.13720000000000002,
-   "debt_ratio": 1.2053
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 28786.0,
-  "per": 1.77,
-  "cns_per": 2.19,
-  "cns_eps": 153290.0,
-  "pbr": 0.22,
-  "dividend_yield": 0.044800000000000006,
+  "market_cap_eok": 31579.0,
+  "per": 1.94,
+  "cns_per": 2.39,
+  "cns_eps": 153702.0,
+  "pbr": 0.3,
+  "dividend_yield": 0.042800000000000005,
   "target": 601333.0,
   "recomm": 4.0,
-  "roe": 0.4044,
-  "debt_ratio": 0.9173,
-  "op_margin": 0.07139999999999999
+  "roe": 0.2018,
+  "debt_ratio": 1.0562,
+  "op_margin": 0.0509
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   407000.0
-  ],
   [
    "2025-11-21",
    400500.0
@@ -279,13 +275,17 @@
    342500.0
   ],
   [
-   "2026-11-23",
-   335000.0
+   "2026-11-27",
+   350000.0
+  ],
+  [
+   "2026-11-30",
+   367500.0
   ]
  ],
  "code": "002380",
  "name": "KCC",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

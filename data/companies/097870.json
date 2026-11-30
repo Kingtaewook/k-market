@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 39.0,
+   "op_income": 1.0,
+   "net_income": -2.0,
+   "op_margin": 0.0126,
+   "roe": 0.0084,
+   "debt_ratio": 0.1108
+  },
+  {
    "period": "2026.06",
    "revenue": 41.0,
    "op_income": -7.0,
@@ -35,33 +44,20 @@
    "op_margin": -0.0909,
    "roe": 0.0365,
    "debt_ratio": 0.1232
-  },
-  {
-   "period": "2025.06",
-   "revenue": 30.0,
-   "op_income": 2.0,
-   "net_income": -5.0,
-   "op_margin": 0.0834,
-   "roe": 0.0361,
-   "debt_ratio": 0.1452
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 330.0,
-  "per": 38.9,
-  "pbr": 0.39,
-  "dividend_yield": 0.051399999999999994,
-  "roe": 0.010700000000000001,
-  "debt_ratio": 0.1508,
-  "op_margin": -0.1777
+  "market_cap_eok": 312.0,
+  "per": 47.73,
+  "pbr": 0.38,
+  "dividend_yield": 0.0552,
+  "roe": 0.0084,
+  "debt_ratio": 0.1108,
+  "op_margin": 0.0126
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   6230.0
-  ],
   [
    "2025-11-21",
    6170.0
@@ -275,13 +271,17 @@
    3840.0
   ],
   [
-   "2026-11-23",
-   3890.0
+   "2026-11-27",
+   3670.0
+  ],
+  [
+   "2026-11-30",
+   3675.0
   ]
  ],
  "code": "097870",
  "name": "효성오앤비",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

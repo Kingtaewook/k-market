@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 107.0,
+   "op_income": 3.0,
+   "net_income": -1.0,
+   "op_margin": 0.0269,
+   "roe": -0.0512,
+   "debt_ratio": 0.6104999999999999
+  },
+  {
    "period": "2026.06",
    "revenue": 91.0,
    "op_income": 3.0,
@@ -35,31 +44,18 @@
    "op_margin": -0.0369,
    "roe": -0.0509,
    "debt_ratio": 0.48560000000000003
-  },
-  {
-   "period": "2025.06",
-   "revenue": 125.0,
-   "op_income": 1.0,
-   "net_income": -16.0,
-   "op_margin": 0.0095,
-   "roe": -0.0625,
-   "debt_ratio": 0.5303
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 283.0,
-  "pbr": 0.34,
-  "roe": -0.0591,
-  "debt_ratio": 0.5621,
-  "op_margin": 0.032
+  "market_cap_eok": 286.0,
+  "pbr": 0.35,
+  "roe": -0.0512,
+  "debt_ratio": 0.6104999999999999,
+  "op_margin": 0.0269
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   6210.0
-  ],
   [
    "2025-11-21",
    6150.0
@@ -273,13 +269,17 @@
    2550.0
   ],
   [
-   "2026-11-23",
-   2500.0
+   "2026-11-27",
+   2550.0
+  ],
+  [
+   "2026-11-30",
+   2525.0
   ]
  ],
  "code": "043910",
  "name": "자연과환경",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

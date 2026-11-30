@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 118.0,
+   "op_income": -1.0,
+   "net_income": 6.0,
+   "op_margin": -0.0079,
+   "roe": -0.0885,
+   "debt_ratio": 0.0861
+  },
+  {
    "period": "2026.06",
    "revenue": 95.0,
    "op_income": -4.0,
@@ -35,31 +44,18 @@
    "op_margin": -0.08,
    "roe": null,
    "debt_ratio": 0.054000000000000006
-  },
-  {
-   "period": "2025.06",
-   "revenue": 78.0,
-   "op_income": -14.0,
-   "net_income": 140.0,
-   "op_margin": -0.1793,
-   "roe": null,
-   "debt_ratio": null
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1169.0,
-  "pbr": 0.74,
-  "roe": 0.0227,
-  "debt_ratio": 0.0751,
-  "op_margin": -0.0455
+  "market_cap_eok": 1075.0,
+  "pbr": 0.68,
+  "roe": -0.0885,
+  "debt_ratio": 0.0861,
+  "op_margin": -0.0079
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   8900.0
-  ],
   [
    "2025-11-21",
    8720.0
@@ -273,13 +269,17 @@
    5320.0
   ],
   [
-   "2026-11-23",
-   5310.0
+   "2026-11-27",
+   4140.0
+  ],
+  [
+   "2026-11-30",
+   4880.0
   ]
  ],
  "code": "053350",
  "name": "이니텍",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

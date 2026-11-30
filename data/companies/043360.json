@@ -1,12 +1,21 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 37.0,
+   "op_income": -8.0,
+   "net_income": -11.0,
+   "op_margin": -0.2064,
+   "roe": -0.0588,
+   "debt_ratio": 0.17629999999999998
+  },
+  {
    "period": "2026.06",
    "revenue": 45.0,
    "op_income": -3.0,
    "net_income": -1.0,
    "op_margin": -0.0758,
-   "roe": -0.0067,
+   "roe": -0.0362,
    "debt_ratio": 0.1813
   },
   {
@@ -15,16 +24,16 @@
    "op_income": -3.0,
    "net_income": 0.0,
    "op_margin": -0.06509999999999999,
-   "roe": 0.0288,
+   "roe": -0.0106,
    "debt_ratio": 0.08349999999999999
   },
   {
    "period": "2025.12",
    "revenue": 50.0,
-   "op_income": -4.0,
-   "net_income": -3.0,
-   "op_margin": -0.0733,
-   "roe": 0.0242,
+   "op_income": -5.0,
+   "net_income": -19.0,
+   "op_margin": -0.09380000000000001,
+   "roe": -0.0152,
    "debt_ratio": 0.0859
   },
   {
@@ -32,34 +41,21 @@
    "revenue": 53.0,
    "op_income": 0.0,
    "net_income": 1.0,
-   "op_margin": -0.0068000000000000005,
-   "roe": -0.0124,
+   "op_margin": 0.0,
+   "roe": -0.0128,
    "debt_ratio": 0.1094
-  },
-  {
-   "period": "2025.06",
-   "revenue": 62.0,
-   "op_income": 0.0,
-   "net_income": 14.0,
-   "op_margin": 0.0026,
-   "roe": -0.0219,
-   "debt_ratio": 0.09789999999999999
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 183.0,
-  "pbr": 0.26,
-  "roe": -0.0067,
-  "debt_ratio": 0.1813,
-  "op_margin": -0.0758
+  "market_cap_eok": 193.0,
+  "pbr": 0.28,
+  "roe": -0.0588,
+  "debt_ratio": 0.17629999999999998,
+  "op_margin": -0.2064
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   2040.0
-  ],
   [
    "2025-11-21",
    2050.0
@@ -273,13 +269,17 @@
    2050.0
   ],
   [
-   "2026-11-23",
-   2030.0
+   "2026-11-27",
+   2140.0
+  ],
+  [
+   "2026-11-30",
+   2145.0
   ]
  ],
  "code": "043360",
  "name": "디지아이",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

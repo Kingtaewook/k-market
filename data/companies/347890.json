@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 382.0,
+   "op_income": -22.0,
+   "net_income": -73.0,
+   "op_margin": -0.0582,
+   "roe": 0.009000000000000001,
+   "debt_ratio": 0.9804999999999999
+  },
+  {
    "period": "2026.06",
    "revenue": 404.0,
    "op_income": 3.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.009399999999999999,
    "roe": null,
    "debt_ratio": 0.5085000000000001
-  },
-  {
-   "period": "2025.06",
-   "revenue": 92.0,
-   "op_income": 12.0,
-   "net_income": 15.0,
-   "op_margin": 0.1275,
-   "roe": null,
-   "debt_ratio": null
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 555.0,
-  "per": 23.62,
-  "pbr": 0.72,
-  "dividend_yield": 0.0184,
-  "roe": 0.0232,
-  "debt_ratio": 0.7031999999999999,
-  "op_margin": 0.006999999999999999
+  "market_cap_eok": 601.0,
+  "per": 73.54,
+  "pbr": 0.8,
+  "dividend_yield": 0.0175,
+  "roe": 0.009000000000000001,
+  "debt_ratio": 0.9804999999999999,
+  "op_margin": -0.0582
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   5980.0
-  ],
   [
    "2025-11-21",
    6200.0
@@ -275,13 +271,17 @@
    3205.0
   ],
   [
-   "2026-11-23",
-   3260.0
+   "2026-11-27",
+   3435.0
+  ],
+  [
+   "2026-11-30",
+   3530.0
   ]
  ],
  "code": "347890",
  "name": "엠엑스온",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

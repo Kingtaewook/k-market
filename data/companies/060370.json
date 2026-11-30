@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 736.0,
+   "op_income": 69.0,
+   "net_income": 62.0,
+   "op_margin": 0.0933,
+   "roe": 0.032,
+   "debt_ratio": 0.1598
+  },
+  {
    "period": "2026.06",
    "revenue": 954.0,
    "op_income": 61.0,
@@ -35,37 +44,24 @@
    "op_margin": 0.026699999999999998,
    "roe": null,
    "debt_ratio": 0.1274
-  },
-  {
-   "period": "2025.06",
-   "revenue": 670.0,
-   "op_income": 34.0,
-   "net_income": 14.0,
-   "op_margin": 0.051,
-   "roe": null,
-   "debt_ratio": 0.3223
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 11910.0,
-  "per": 64.41,
-  "cns_per": 50.78,
-  "cns_eps": 449.0,
-  "pbr": 1.83,
-  "dividend_yield": 0.006999999999999999,
-  "target": 42000.0,
+  "market_cap_eok": 13399.0,
+  "per": 66.11,
+  "cns_per": 56.13,
+  "cns_eps": 457.0,
+  "pbr": 2.04,
+  "dividend_yield": 0.0066,
+  "target": 41500.0,
   "recomm": 4.0,
-  "roe": 0.0412,
-  "debt_ratio": 0.2412,
-  "op_margin": 0.0641
+  "roe": 0.032,
+  "debt_ratio": 0.1598,
+  "op_margin": 0.0933
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   25650.0
-  ],
   [
    "2025-11-21",
    25650.0
@@ -279,13 +275,17 @@
    22550.0
   ],
   [
-   "2026-11-23",
-   22800.0
+   "2026-11-27",
+   24650.0
+  ],
+  [
+   "2026-11-30",
+   25650.0
   ]
  ],
  "code": "060370",
  "name": "LS마린솔루션",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

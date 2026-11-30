@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 260.0,
+   "op_income": 8.0,
+   "net_income": -36.0,
+   "op_margin": 0.032,
+   "roe": -0.0724,
+   "debt_ratio": 0.4117
+  },
+  {
    "period": "2026.06",
    "revenue": 285.0,
    "op_income": 12.0,
@@ -35,31 +44,18 @@
    "op_margin": -0.2425,
    "roe": -0.0658,
    "debt_ratio": 0.45130000000000003
-  },
-  {
-   "period": "2025.06",
-   "revenue": 216.0,
-   "op_income": -18.0,
-   "net_income": -26.0,
-   "op_margin": -0.0834,
-   "roe": -0.050499999999999996,
-   "debt_ratio": 0.3962
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1102.0,
-  "pbr": 0.64,
-  "roe": -0.0649,
-  "debt_ratio": 0.3893,
-  "op_margin": 0.0416
+  "market_cap_eok": 1295.0,
+  "pbr": 0.81,
+  "roe": -0.0724,
+  "debt_ratio": 0.4117,
+  "op_margin": 0.032
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   10700.0
-  ],
   [
    "2025-11-21",
    10320.0
@@ -273,13 +269,17 @@
    7920.0
   ],
   [
-   "2026-11-23",
-   8000.0
+   "2026-11-27",
+   9170.0
+  ],
+  [
+   "2026-11-30",
+   9400.0
   ]
  ],
  "code": "274090",
  "name": "켄코아에어로스페이스",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

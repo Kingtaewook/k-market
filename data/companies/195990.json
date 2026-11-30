@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 103.0,
+   "op_income": -18.0,
+   "net_income": -32.0,
+   "op_margin": -0.1743,
+   "roe": -0.1481,
+   "debt_ratio": 0.4875
+  },
+  {
    "period": "2026.06",
    "revenue": 90.0,
    "op_income": -41.0,
@@ -35,31 +44,18 @@
    "op_margin": -0.2161,
    "roe": -0.7329000000000001,
    "debt_ratio": 0.3431
-  },
-  {
-   "period": "2025.06",
-   "revenue": 91.0,
-   "op_income": -25.0,
-   "net_income": -444.0,
-   "op_margin": -0.27690000000000003,
-   "roe": -0.6631,
-   "debt_ratio": 0.4337
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 130.0,
-  "pbr": 0.25,
-  "roe": -0.08869999999999999,
-  "debt_ratio": 0.462,
-  "op_margin": -0.4559
+  "market_cap_eok": 203.0,
+  "pbr": 0.43,
+  "roe": -0.1481,
+  "debt_ratio": 0.4875,
+  "op_margin": -0.1743
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   6456.0
-  ],
   [
    "2025-11-21",
    5360.0
@@ -273,13 +269,17 @@
    819.0
   ],
   [
-   "2026-11-23",
-   797.0
+   "2026-11-27",
+   1184.0
+  ],
+  [
+   "2026-11-30",
+   1248.0
   ]
  ],
  "code": "195990",
  "name": "루트K",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

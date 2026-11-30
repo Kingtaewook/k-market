@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 95.0,
+   "op_income": -15.0,
+   "net_income": -13.0,
+   "op_margin": -0.1588,
+   "roe": -0.011399999999999999,
+   "debt_ratio": 0.9407
+  },
+  {
    "period": "2026.06",
    "revenue": 150.0,
    "op_income": 24.0,
@@ -35,33 +44,20 @@
    "op_margin": -0.053,
    "roe": -0.0355,
    "debt_ratio": 0.8756999999999999
-  },
-  {
-   "period": "2025.06",
-   "revenue": 102.0,
-   "op_income": 0.0,
-   "net_income": 3.0,
-   "op_margin": 0.0002,
-   "roe": -0.04190000000000001,
-   "debt_ratio": 0.8210999999999999
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 738.0,
+  "market_cap_eok": 770.0,
   "per": 225.56,
-  "pbr": 0.81,
-  "dividend_yield": 0.0246,
-  "roe": 0.0034999999999999996,
-  "debt_ratio": 0.9534,
-  "op_margin": 0.1598
+  "pbr": 0.86,
+  "dividend_yield": 0.0231,
+  "roe": -0.011399999999999999,
+  "debt_ratio": 0.9407,
+  "op_margin": -0.1588
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   2890.0
-  ],
   [
    "2025-11-21",
    2815.0
@@ -275,13 +271,17 @@
    2090.0
   ],
   [
-   "2026-11-23",
-   2030.0
+   "2026-11-27",
+   2135.0
+  ],
+  [
+   "2026-11-30",
+   2120.0
   ]
  ],
  "code": "225530",
  "name": "HC보광산업",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

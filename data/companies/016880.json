@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 3125.0,
+   "op_income": 330.0,
+   "net_income": -23.0,
+   "op_margin": 0.1056,
+   "roe": 0.19920000000000002,
+   "debt_ratio": 15.6054
+  },
+  {
    "period": "2026.06",
    "revenue": 3423.0,
    "op_income": 536.0,
@@ -35,32 +44,19 @@
    "op_margin": 0.1175,
    "roe": 0.7289,
    "debt_ratio": 13.5767
-  },
-  {
-   "period": "2025.06",
-   "revenue": 2788.0,
-   "op_income": 259.0,
-   "net_income": 81.0,
-   "op_margin": 0.0929,
-   "roe": 0.7284,
-   "debt_ratio": 13.3543
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1025.0,
-  "per": 0.85,
-  "pbr": 0.56,
-  "roe": 0.2779,
-  "debt_ratio": 15.040799999999999,
-  "op_margin": 0.1564
+  "market_cap_eok": 1197.0,
+  "per": 3.32,
+  "pbr": 0.68,
+  "roe": 0.19920000000000002,
+  "debt_ratio": 15.6054,
+  "op_margin": 0.1056
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   4180.0
-  ],
   [
    "2025-11-21",
    2995.0
@@ -274,13 +270,17 @@
    1336.0
   ],
   [
-   "2026-11-23",
-   1282.0
+   "2026-11-27",
+   1398.0
+  ],
+  [
+   "2026-11-30",
+   1498.0
   ]
  ],
  "code": "016880",
  "name": "웅진",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 220.0,
+   "op_income": 50.0,
+   "net_income": -10.0,
+   "op_margin": 0.228,
+   "roe": 0.0789,
+   "debt_ratio": 0.4011
+  },
+  {
    "period": "2026.06",
    "revenue": 161.0,
    "op_income": 35.0,
@@ -35,34 +44,21 @@
    "op_margin": 0.19649999999999998,
    "roe": null,
    "debt_ratio": 0.13949999999999999
-  },
-  {
-   "period": "2025.06",
-   "revenue": 160.0,
-   "op_income": 42.0,
-   "net_income": 30.0,
-   "op_margin": 0.2631,
-   "roe": 0.2036,
-   "debt_ratio": 0.16649999999999998
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1274.0,
-  "per": 8.19,
-  "pbr": 1.15,
+  "market_cap_eok": 1340.0,
+  "per": 15.35,
+  "pbr": 1.09,
   "target": 16500.0,
   "recomm": 4.0,
-  "roe": 0.1533,
-  "debt_ratio": 0.1382,
-  "op_margin": 0.2198
+  "roe": 0.0789,
+  "debt_ratio": 0.4011,
+  "op_margin": 0.228
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   21300.0
-  ],
   [
    "2025-11-21",
    20100.0
@@ -276,13 +272,17 @@
    12270.0
   ],
   [
-   "2026-11-23",
-   11710.0
+   "2026-11-27",
+   12450.0
+  ],
+  [
+   "2026-11-30",
+   12310.0
   ]
  ],
  "code": "473980",
  "name": "노머스",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

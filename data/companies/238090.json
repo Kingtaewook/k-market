@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 111.0,
+   "op_income": -3.0,
+   "net_income": -18.0,
+   "op_margin": -0.0229,
+   "roe": -0.0235,
+   "debt_ratio": 0.33640000000000003
+  },
+  {
    "period": "2026.06",
    "revenue": 107.0,
    "op_income": -15.0,
@@ -35,32 +44,19 @@
    "op_margin": 0.132,
    "roe": -0.1355,
    "debt_ratio": 0.1533
-  },
-  {
-   "period": "2025.06",
-   "revenue": 108.0,
-   "op_income": -11.0,
-   "net_income": -13.0,
-   "op_margin": -0.1008,
-   "roe": -0.1818,
-   "debt_ratio": 0.1555
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 281.0,
+  "market_cap_eok": 346.0,
   "per": 7.1,
-  "pbr": 0.25,
-  "roe": 0.0332,
-  "debt_ratio": 0.4014,
-  "op_margin": -0.1389
+  "pbr": 0.32,
+  "roe": -0.0235,
+  "debt_ratio": 0.33640000000000003,
+  "op_margin": -0.0229
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   1654.0
-  ],
   [
    "2025-11-21",
    1864.0
@@ -274,13 +270,17 @@
    1217.0
   ],
   [
-   "2026-11-23",
-   923.0
+   "2026-11-27",
+   1155.0
+  ],
+  [
+   "2026-11-30",
+   1134.0
   ]
  ],
  "code": "238090",
  "name": "앤디포스",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

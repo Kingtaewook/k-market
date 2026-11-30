@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 908.0,
+   "op_income": 91.0,
+   "net_income": 82.0,
+   "op_margin": 0.10039999999999999,
+   "roe": 0.1063,
+   "debt_ratio": 0.35600000000000004
+  },
+  {
    "period": "2026.06",
    "revenue": 876.0,
    "op_income": 88.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.0942,
    "roe": 0.1274,
    "debt_ratio": 0.37439999999999996
-  },
-  {
-   "period": "2025.06",
-   "revenue": 849.0,
-   "op_income": 88.0,
-   "net_income": 71.0,
-   "op_margin": 0.1036,
-   "roe": 0.1386,
-   "debt_ratio": 0.3892
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1642.0,
-  "per": 7.16,
+  "market_cap_eok": 1689.0,
+  "per": 6.96,
   "pbr": 0.71,
-  "dividend_yield": 0.0487,
-  "roe": 0.10300000000000001,
-  "debt_ratio": 0.3525,
-  "op_margin": 0.1005
+  "dividend_yield": 0.0473,
+  "roe": 0.1063,
+  "debt_ratio": 0.35600000000000004,
+  "op_margin": 0.10039999999999999
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   32850.0
-  ],
   [
    "2025-11-21",
    32500.0
@@ -275,13 +271,17 @@
    28000.0
   ],
   [
-   "2026-11-23",
-   27700.0
+   "2026-11-27",
+   28350.0
+  ],
+  [
+   "2026-11-30",
+   28500.0
   ]
  ],
  "code": "067280",
  "name": "멀티캠퍼스",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

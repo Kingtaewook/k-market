@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 904.0,
+   "op_income": 11.0,
+   "net_income": 9.0,
+   "op_margin": 0.012,
+   "roe": 0.11960000000000001,
+   "debt_ratio": 1.4713
+  },
+  {
    "period": "2026.06",
    "revenue": 550.0,
    "op_income": 2.0,
@@ -35,32 +44,19 @@
    "op_margin": 0.0067,
    "roe": -0.1393,
    "debt_ratio": 1.6439
-  },
-  {
-   "period": "2025.06",
-   "revenue": 457.0,
-   "op_income": -8.0,
-   "net_income": -25.0,
-   "op_margin": -0.0175,
-   "roe": null,
-   "debt_ratio": 1.6441
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 544.0,
-  "per": 12.85,
-  "pbr": 1.1,
-  "roe": 0.0917,
-  "debt_ratio": 1.3113,
-  "op_margin": 0.0033
+  "market_cap_eok": 620.0,
+  "per": 11.04,
+  "pbr": 1.24,
+  "roe": 0.11960000000000001,
+  "debt_ratio": 1.4713,
+  "op_margin": 0.012
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   4920.0
-  ],
   [
    "2025-11-21",
    4405.0
@@ -274,13 +270,17 @@
    1624.0
   ],
   [
-   "2026-11-23",
-   1606.0
+   "2026-11-27",
+   1805.0
+  ],
+  [
+   "2026-11-30",
+   1832.0
   ]
  ],
  "code": "439580",
  "name": "블루엠텍",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

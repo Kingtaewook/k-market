@@ -1,12 +1,21 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 54.0,
+   "op_income": 14.0,
+   "net_income": 0.0,
+   "op_margin": 0.2646,
+   "roe": -0.0409,
+   "debt_ratio": 0.051
+  },
+  {
    "period": "2026.06",
    "revenue": 61.0,
    "op_income": 11.0,
    "net_income": 13.0,
    "op_margin": 0.1716,
-   "roe": -0.0553,
+   "roe": -0.04650000000000001,
    "debt_ratio": 0.0554
   },
   {
@@ -15,16 +24,16 @@
    "op_income": 10.0,
    "net_income": 15.0,
    "op_margin": 0.1401,
-   "roe": -0.1388,
+   "roe": -0.1405,
    "debt_ratio": 0.0885
   },
   {
    "period": "2025.12",
-   "revenue": 109.0,
-   "op_income": -23.0,
-   "net_income": -47.0,
-   "op_margin": -0.2163,
-   "roe": -0.2207,
+   "revenue": 93.0,
+   "op_income": -22.0,
+   "net_income": -48.0,
+   "op_margin": -0.2408,
+   "roe": -0.2223,
    "debt_ratio": 0.0707
   },
   {
@@ -35,31 +44,18 @@
    "op_margin": -0.0824,
    "roe": -0.207,
    "debt_ratio": 0.08220000000000001
-  },
-  {
-   "period": "2025.06",
-   "revenue": 103.0,
-   "op_income": -27.0,
-   "net_income": -32.0,
-   "op_margin": -0.2591,
-   "roe": -0.2609,
-   "debt_ratio": 0.114
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 409.0,
-  "pbr": 0.8,
-  "roe": -0.0553,
-  "debt_ratio": 0.0554,
-  "op_margin": 0.1716
+  "market_cap_eok": 429.0,
+  "pbr": 0.79,
+  "roe": -0.0409,
+  "debt_ratio": 0.051,
+  "op_margin": 0.2646
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   3585.0
-  ],
   [
    "2025-11-21",
    3530.0
@@ -273,13 +269,17 @@
    4400.0
   ],
   [
-   "2026-11-23",
-   4255.0
+   "2026-11-27",
+   4380.0
+  ],
+  [
+   "2026-11-30",
+   4465.0
   ]
  ],
  "code": "348030",
  "name": "모비릭스",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 24182.0,
+   "op_income": 50.0,
+   "net_income": -1055.0,
+   "op_margin": 0.0021,
+   "roe": 0.0489,
+   "debt_ratio": 1.5769
+  },
+  {
    "period": "2026.06",
    "revenue": 25812.0,
    "op_income": 909.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.0366,
    "roe": 0.08039999999999999,
    "debt_ratio": 1.1941
-  },
-  {
-   "period": "2025.06",
-   "revenue": 21812.0,
-   "op_income": 789.0,
-   "net_income": 582.0,
-   "op_margin": 0.0362,
-   "roe": 0.0658,
-   "debt_ratio": 1.1926
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1972.0,
-  "per": 2.17,
-  "pbr": 0.19,
-  "dividend_yield": 0.050499999999999996,
-  "roe": 0.09140000000000001,
-  "debt_ratio": 1.2704,
-  "op_margin": 0.0352
+  "market_cap_eok": 2055.0,
+  "per": 4.22,
+  "pbr": 0.2,
+  "dividend_yield": 0.0489,
+  "roe": 0.0489,
+  "debt_ratio": 1.5769,
+  "op_margin": 0.0021
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   5710.0
-  ],
   [
    "2025-11-21",
    5300.0
@@ -275,13 +271,17 @@
    3045.0
   ],
   [
-   "2026-11-23",
-   2970.0
+   "2026-11-27",
+   3100.0
+  ],
+  [
+   "2026-11-30",
+   3095.0
   ]
  ],
  "code": "001390",
  "name": "KG케미칼",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

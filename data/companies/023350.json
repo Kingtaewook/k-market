@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 892.0,
+   "op_income": -118.0,
+   "net_income": -91.0,
+   "op_margin": -0.1321,
+   "roe": 0.0154,
+   "debt_ratio": 1.619
+  },
+  {
    "period": "2026.06",
    "revenue": 996.0,
    "op_income": 4.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.011899999999999999,
    "roe": null,
    "debt_ratio": 1.5066
-  },
-  {
-   "period": "2025.06",
-   "revenue": 1018.0,
-   "op_income": 31.0,
-   "net_income": 25.0,
-   "op_margin": 0.03,
-   "roe": null,
-   "debt_ratio": 1.7629
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 358.0,
-  "per": 2.67,
-  "pbr": 0.19,
-  "dividend_yield": 0.045899999999999996,
-  "roe": 0.0806,
-  "debt_ratio": 1.5372,
-  "op_margin": 0.0037
+  "market_cap_eok": 374.0,
+  "per": 14.93,
+  "pbr": 0.21,
+  "dividend_yield": 0.044800000000000006,
+  "roe": 0.0154,
+  "debt_ratio": 1.619,
+  "op_margin": -0.1321
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   4500.0
-  ],
   [
    "2025-11-21",
    4505.0
@@ -275,13 +271,17 @@
    3260.0
   ],
   [
-   "2026-11-23",
-   3265.0
+   "2026-11-27",
+   3435.0
+  ],
+  [
+   "2026-11-30",
+   3420.0
   ]
  ],
  "code": "023350",
  "name": "한국종합기술",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

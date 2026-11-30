@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 215.0,
+   "op_income": 23.0,
+   "net_income": 26.0,
+   "op_margin": 0.10830000000000001,
+   "roe": 0.0794,
+   "debt_ratio": 0.22210000000000002
+  },
+  {
    "period": "2026.06",
    "revenue": 216.0,
    "op_income": 21.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.10890000000000001,
    "roe": 0.0974,
    "debt_ratio": 0.2445
-  },
-  {
-   "period": "2025.06",
-   "revenue": 190.0,
-   "op_income": 17.0,
-   "net_income": 14.0,
-   "op_margin": 0.08900000000000001,
-   "roe": 0.0768,
-   "debt_ratio": 0.2352
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 266.0,
-  "per": 7.44,
-  "pbr": 0.58,
-  "dividend_yield": 0.0351,
-  "roe": 0.0799,
-  "debt_ratio": 0.2507,
-  "op_margin": 0.0956
+  "market_cap_eok": 290.0,
+  "per": 7.88,
+  "pbr": 0.61,
+  "dividend_yield": 0.0338,
+  "roe": 0.0794,
+  "debt_ratio": 0.22210000000000002,
+  "op_margin": 0.10830000000000001
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   4630.0
-  ],
   [
    "2025-11-21",
    4850.0
@@ -275,13 +271,17 @@
    3565.0
   ],
   [
-   "2026-11-23",
-   3565.0
+   "2026-11-27",
+   3610.0
+  ],
+  [
+   "2026-11-30",
+   3885.0
   ]
  ],
  "code": "131220",
  "name": "대한과학",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

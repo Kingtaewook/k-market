@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 2174.0,
+   "op_income": 527.0,
+   "net_income": 206.0,
+   "op_margin": 0.2426,
+   "roe": 0.2557,
+   "debt_ratio": 0.4758
+  },
+  {
    "period": "2026.06",
    "revenue": 1888.0,
    "op_income": 525.0,
@@ -35,37 +44,24 @@
    "op_margin": 0.11,
    "roe": 0.1206,
    "debt_ratio": 0.3077
-  },
-  {
-   "period": "2025.06",
-   "revenue": 1176.0,
-   "op_income": 148.0,
-   "net_income": 46.0,
-   "op_margin": 0.1259,
-   "roe": 0.12990000000000002,
-   "debt_ratio": 0.2825
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 19037.0,
-  "per": 18.19,
-  "cns_per": 14.62,
+  "market_cap_eok": 18893.0,
+  "per": 17.02,
+  "cns_per": 14.51,
   "cns_eps": 11771.0,
-  "pbr": 4.02,
-  "dividend_yield": 0.0026,
+  "pbr": 3.68,
+  "dividend_yield": 0.0028000000000000004,
   "target": 348000.0,
   "recomm": 4.0,
-  "roe": 0.256,
-  "debt_ratio": 0.35700000000000004,
-  "op_margin": 0.2781
+  "roe": 0.2557,
+  "debt_ratio": 0.4758,
+  "op_margin": 0.2426
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   51000.0
-  ],
   [
    "2025-11-21",
    46100.0
@@ -279,13 +275,17 @@
    166800.0
   ],
   [
-   "2026-11-23",
-   172100.0
+   "2026-11-27",
+   163100.0
+  ],
+  [
+   "2026-11-30",
+   170800.0
   ]
  ],
  "code": "131290",
  "name": "티에스이",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

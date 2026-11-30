@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 1290.0,
+   "op_income": 100.0,
+   "net_income": 3.0,
+   "op_margin": 0.0776,
+   "roe": 0.0022,
+   "debt_ratio": 0.7381
+  },
+  {
    "period": "2026.06",
    "revenue": 1147.0,
    "op_income": 78.0,
@@ -35,32 +44,19 @@
    "op_margin": 0.06570000000000001,
    "roe": -0.0032,
    "debt_ratio": 0.7582
-  },
-  {
-   "period": "2025.06",
-   "revenue": 1251.0,
-   "op_income": 95.0,
-   "net_income": 74.0,
-   "op_margin": 0.0761,
-   "roe": 0.0403,
-   "debt_ratio": 0.7824
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 448.0,
-  "per": 11.32,
-  "pbr": 0.3,
-  "roe": 0.027000000000000003,
-  "debt_ratio": 0.7094,
-  "op_margin": 0.0681
+  "market_cap_eok": 475.0,
+  "per": 159.43,
+  "pbr": 0.31,
+  "roe": 0.0022,
+  "debt_ratio": 0.7381,
+  "op_margin": 0.0776
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   1920.0
-  ],
   [
    "2025-11-21",
    1769.0
@@ -274,13 +270,17 @@
    1066.0
   ],
   [
-   "2026-11-23",
-   1053.0
+   "2026-11-27",
+   1108.0
+  ],
+  [
+   "2026-11-30",
+   1116.0
   ]
  ],
  "code": "036090",
  "name": "위지트",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

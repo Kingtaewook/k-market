@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 456.0,
+   "op_income": 79.0,
+   "net_income": 64.0,
+   "op_margin": 0.17370000000000002,
+   "roe": 0.2487,
+   "debt_ratio": 0.22649999999999998
+  },
+  {
    "period": "2026.06",
    "revenue": 469.0,
    "op_income": 90.0,
@@ -20,47 +29,34 @@
   },
   {
    "period": "2025.12",
-   "revenue": 297.0,
-   "op_income": 74.0,
+   "revenue": 448.0,
+   "op_income": 70.0,
    "net_income": 138.0,
-   "op_margin": 0.24850000000000003,
+   "op_margin": 0.1564,
    "roe": 0.2781,
    "debt_ratio": 0.316
   },
   {
    "period": "2025.09",
-   "revenue": 451.0,
-   "op_income": 83.0,
+   "revenue": 400.0,
+   "op_income": 85.0,
    "net_income": 61.0,
-   "op_margin": 0.18309999999999998,
+   "op_margin": 0.2118,
    "roe": 0.1928,
    "debt_ratio": 0.3579
-  },
-  {
-   "period": "2025.06",
-   "revenue": 400.0,
-   "op_income": 84.0,
-   "net_income": 99.0,
-   "op_margin": 0.20879999999999999,
-   "roe": 0.1796,
-   "debt_ratio": 0.3239
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 4168.0,
-  "per": 11.34,
-  "pbr": 2.53,
-  "roe": 0.25429999999999997,
-  "debt_ratio": 0.243,
-  "op_margin": 0.19269999999999998
+  "market_cap_eok": 4618.0,
+  "per": 12.37,
+  "pbr": 2.73,
+  "roe": 0.2487,
+  "debt_ratio": 0.22649999999999998,
+  "op_margin": 0.17370000000000002
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   5670.0
-  ],
   [
    "2025-11-21",
    6770.0
@@ -274,13 +270,17 @@
    6100.0
   ],
   [
-   "2026-11-23",
-   5930.0
+   "2026-11-27",
+   6610.0
+  ],
+  [
+   "2026-11-30",
+   6570.0
   ]
  ],
  "code": "204620",
  "name": "글로벌텍스프리",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

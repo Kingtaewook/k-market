@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 344.0,
+   "op_income": -5.0,
+   "net_income": -2.0,
+   "op_margin": -0.013300000000000001,
+   "roe": 0.0546,
+   "debt_ratio": 0.4573
+  },
+  {
    "period": "2026.06",
    "revenue": 468.0,
    "op_income": 34.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.054900000000000004,
    "roe": 0.0548,
    "debt_ratio": 0.3502
-  },
-  {
-   "period": "2025.06",
-   "revenue": 481.0,
-   "op_income": 34.0,
-   "net_income": 44.0,
-   "op_margin": 0.07,
-   "roe": 0.0738,
-   "debt_ratio": 0.40380000000000005
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 356.0,
-  "per": 4.71,
+  "market_cap_eok": 364.0,
+  "per": 5.69,
   "pbr": 0.28,
-  "dividend_yield": 0.050300000000000004,
-  "roe": 0.0649,
-  "debt_ratio": 0.3527,
-  "op_margin": 0.07200000000000001
+  "dividend_yield": 0.05,
+  "roe": 0.0546,
+  "debt_ratio": 0.4573,
+  "op_margin": -0.013300000000000001
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   4430.0
-  ],
   [
    "2025-11-21",
    4350.0
@@ -275,13 +271,17 @@
    2780.0
   ],
   [
-   "2026-11-23",
-   2785.0
+   "2026-11-27",
+   2800.0
+  ],
+  [
+   "2026-11-30",
+   2845.0
   ]
  ],
  "code": "066130",
  "name": "하츠",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

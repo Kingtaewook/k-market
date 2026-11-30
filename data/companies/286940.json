@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 2840.0,
+   "op_income": 124.0,
+   "net_income": -71.0,
+   "op_margin": 0.0438,
+   "roe": 0.0171,
+   "debt_ratio": 0.9629000000000001
+  },
+  {
    "period": "2026.06",
    "revenue": 2745.0,
    "op_income": 124.0,
@@ -35,37 +44,24 @@
    "op_margin": 0.0239,
    "roe": 0.0256,
    "debt_ratio": 1.0059
-  },
-  {
-   "period": "2025.06",
-   "revenue": 2808.0,
-   "op_income": 80.0,
-   "net_income": 26.0,
-   "op_margin": 0.0286,
-   "roe": 0.0273,
-   "debt_ratio": 0.9932
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 2356.0,
-  "per": 32.57,
-  "cns_per": 9.65,
+  "market_cap_eok": 2483.0,
+  "per": 34.33,
+  "cns_per": 10.17,
   "cns_eps": 1613.0,
-  "pbr": 0.55,
-  "dividend_yield": 0.045,
+  "pbr": 0.58,
+  "dividend_yield": 0.0426,
   "target": 28000.0,
   "recomm": 4.0,
-  "roe": 0.0409,
-  "debt_ratio": 0.8723000000000001,
-  "op_margin": 0.0451
+  "roe": 0.0171,
+  "debt_ratio": 0.9629000000000001,
+  "op_margin": 0.0438
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   19830.0
-  ],
   [
    "2025-11-21",
    19100.0
@@ -279,13 +275,17 @@
    16020.0
   ],
   [
-   "2026-11-23",
-   15570.0
+   "2026-11-27",
+   16340.0
+  ],
+  [
+   "2026-11-30",
+   16410.0
   ]
  ],
  "code": "286940",
  "name": "롯데이노베이트",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-20",
-   21200.0
-  ],
-  [
    "2025-11-21",
    20100.0
   ],
@@ -999,17 +995,21 @@
   [
    "2026-11-27",
    11030.0
+  ],
+  [
+   "2026-11-30",
+   11490.0
   ]
  ],
  "price": {
-  "close": 11030.0,
-  "r1m": -0.10179153094462545,
-  "r3m": -0.35722610722610726,
-  "pos52": 0.05085452271779908,
+  "close": 11490.0,
+  "r1m": 0.0,
+  "r3m": -0.31688466111771696,
+  "pos52": 0.07002917882451021,
   "hi52": 33800.0,
   "lo52": 9810.0,
-  "vol20": 234000.6,
-  "last_date": "2026-11-27"
+  "vol20": 230721.55,
+  "last_date": "2026-11-30"
  },
  "quarters": [
   {
@@ -1059,9 +1059,9 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 9960.0,
-  "per": 5.56,
-  "pbr": 1.25,
+  "market_cap_eok": 10375.0,
+  "per": 5.79,
+  "pbr": 1.3,
   "roe": 0.3127,
   "debt_ratio": 2.3275,
   "op_margin": 0.09
@@ -1070,67 +1070,68 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-11-27",
-   "time": "10:18",
-   "title": "[장중수급포착] HJ중공업, 외국인 5일 연속 순매수행진... 주가 +7.69%",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20HJ%EC%A4%91%EA%B3%B5%EC%97%85%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%205%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%88%9C%EB%A7%A4%EC%88%98%ED%96%89%EC%A7%84...%20%EC%A3%BC%EA%B0%80%20%2B7.69%25",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-26",
+   "date": "2026-11-30",
    "time": null,
-   "title": "단일판매ㆍ공급계약체결",
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
    "source": "DART 공시",
    "summary": "HJ중공업",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126800200",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130801117",
    "impact": "긍정",
    "auto": true,
    "kind": "공시"
   },
   {
-   "date": "2026-11-26",
-   "time": "16:38",
-   "title": "기업 공시 [11월 26일]",
-   "source": "서울경제",
-   "summary": "▲삼성SDI(006400)=3451억 원 규모 자사주 소각 결정 ▲HJ중공업(097230)=부천 원종동 유림·신영·소망·명진 가로주택정비사업조합과 518억 원 규모 공사계약 체결 ▲유니테스트(086390)=마이크론 인도와 반도체 123억 원 규모 공급계약...",
-   "url": "https://n.news.naver.com/mnews/article/011/0004686548",
+   "date": "2026-11-30",
+   "time": null,
+   "title": "투자판단관련주요경영사항",
+   "source": "DART 공시",
+   "summary": "HJ중공업",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800674",
    "impact": "중립",
-   "auto": true
+   "auto": true,
+   "kind": "공시"
   },
   {
-   "date": "2026-11-26",
-   "time": "13:56",
-   "title": "HJ중공업, 세종~청주 고속도로 4공구 수주...2499억 규모",
-   "source": "뉴스핌",
+   "date": "2026-11-30",
+   "time": "17:21",
+   "title": "(주)에이치제이중공업 (정정)단일판매ㆍ공급계약체결",
+   "source": "거래소 공시",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=HJ%EC%A4%91%EA%B3%B5%EC%97%85%2C%20%EC%84%B8%EC%A2%85~%EC%B2%AD%EC%A3%BC%20%EA%B3%A0%EC%86%8D%EB%8F%84%EB%A1%9C%204%EA%B3%B5%EA%B5%AC%20%EC%88%98%EC%A3%BC...2499%EC%96%B5%20%EA%B7%9C%EB%AA%A8",
+   "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EC%97%90%EC%9D%B4%EC%B9%98%EC%A0%9C%EC%9D%B4%EC%A4%91%EA%B3%B5%EC%97%85%20%28%EC%A0%95%EC%A0%95%29%EB%8B%A8%EC%9D%BC%ED%8C%90%EB%A7%A4%E3%86%8D%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD%EC%B2%B4%EA%B2%B0",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-11-26",
-   "time": "11:30",
-   "title": "HJ중공업 수주공시 - 부천 원종동 유림·신영·소망·명진 가로주택 정비사업 518.1억원 (매출액대비 2.60 %)",
-   "source": "한국경제신문",
+   "date": "2026-11-30",
+   "time": "15:44",
+   "title": "(주)에이치제이중공업 투자판단 관련 주요경영사항",
+   "source": "거래소 공시",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=HJ%EC%A4%91%EA%B3%B5%EC%97%85%20%EC%88%98%EC%A3%BC%EA%B3%B5%EC%8B%9C%20-%20%EB%B6%80%EC%B2%9C%20%EC%9B%90%EC%A2%85%EB%8F%99%20%EC%9C%A0%EB%A6%BC%C2%B7%EC%8B%A0%EC%98%81%C2%B7%EC%86%8C%EB%A7%9D%C2%B7%EB%AA%85%EC%A7%84%20%EA%B0%80%EB%A1%9C%EC%A3%BC%ED%83%9D%20%EC%A0%95%EB%B9%84%EC%82%AC%EC%97%85%20518.1%EC%96%B5%EC%9B%90%20%28%EB%A7%A4%EC%B6%9C%EC%95%A1%EB%8C%80%EB%B9%84%202.6",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EC%97%90%EC%9D%B4%EC%B9%98%EC%A0%9C%EC%9D%B4%EC%A4%91%EA%B3%B5%EC%97%85%20%ED%88%AC%EC%9E%90%ED%8C%90%EB%8B%A8%20%EA%B4%80%EB%A0%A8%20%EC%A3%BC%EC%9A%94%EA%B2%BD%EC%98%81%EC%82%AC%ED%95%AD",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-11-26",
-   "time": "11:22",
-   "title": "HJ중공업, 518.12억원 규모 공급계약(부천 원종동 유림·신영·소망·명진 가로주택 정비사업) 체결",
+   "date": "2026-11-30",
+   "time": "12:31",
+   "title": "HJ중공업(097230) 소폭 상승세 +3.17%",
    "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=HJ%EC%A4%91%EA%B3%B5%EC%97%85%2C%20518.12%EC%96%B5%EC%9B%90%20%EA%B7%9C%EB%AA%A8%20%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD%28%EB%B6%80%EC%B2%9C%20%EC%9B%90%EC%A2%85%EB%8F%99%20%EC%9C%A0%EB%A6%BC%C2%B7%EC%8B%A0%EC%98%81%C2%B7%EC%86%8C%EB%A7%9D%C2%B7%EB%AA%85%EC%A7%84%20%EA%B0%80%EB%A1%9C%EC%A3%BC%ED%83%9D%20%EC%A0%95%EB%B9%84%EC%82%AC%EC%97%85%29%20%EC%B2%B4%EA%B2%B0",
+   "url": "https://search.naver.com/search.naver?where=news&query=HJ%EC%A4%91%EA%B3%B5%EC%97%85%28097230%29%20%EC%86%8C%ED%8F%AD%20%EC%83%81%EC%8A%B9%EC%84%B8%20%2B3.17%25",
    "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "06:00",
+   "title": "가덕도신공항 BS한양 지분 5% ‘안분’ 가닥?사업 정상화 신호",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B0%80%EB%8D%95%EB%8F%84%EC%8B%A0%EA%B3%B5%ED%95%AD%20BS%ED%95%9C%EC%96%91%20%EC%A7%80%EB%B6%84%205%25%20%E2%80%98%EC%95%88%EB%B6%84%E2%80%99%20%EA%B0%80%EB%8B%A5%3F%EC%82%AC%EC%97%85%20%EC%A0%95%EC%83%81%ED%99%94%20%EC%8B%A0%ED%98%B8",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1138,36 +1139,40 @@
  "code": "097230",
  "name": "HJ중공업",
  "market": "KOSPI",
- "as_of": "2026-11-27",
+ "as_of": "2026-11-30",
  "disclosures": [
+  {
+   "date": "2026-11-30",
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130801117",
+   "impact": "긍정"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "투자판단관련주요경영사항",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800674",
+   "impact": "중립"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "투자판단관련주요경영사항",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800672",
+   "impact": "중립"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800566",
+   "impact": "긍정"
+  },
   {
    "date": "2026-11-26",
    "title": "단일판매ㆍ공급계약체결",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126800200",
    "impact": "긍정"
-  },
-  {
-   "date": "2026-11-24",
-   "title": "투자판단관련주요경영사항",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124800972",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-11-24",
-   "title": "[기재정정]단일판매ㆍ공급계약체결",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124800613",
-   "impact": "긍정"
   }
  ],
  "flows": [
-  [
-   "2026-11-02",
-   62717.0,
-   2622.0,
-   -65039.0,
-   12240.0,
-   0.0625
-  ],
   [
    "2026-11-03",
    29841.0,
@@ -1319,6 +1324,14 @@
    -166860.0,
    11030.0,
    0.066
+  ],
+  [
+   "2026-11-30",
+   29466.0,
+   -7797.0,
+   -21767.0,
+   11490.0,
+   0.0663
   ]
  ],
  "tracked": true

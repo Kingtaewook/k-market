@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 1015.0,
+   "op_income": 207.0,
+   "net_income": 108.0,
+   "op_margin": 0.2036,
+   "roe": 0.2852,
+   "debt_ratio": 0.24710000000000001
+  },
+  {
    "period": "2026.06",
    "revenue": 1926.0,
    "op_income": 676.0,
@@ -20,49 +29,38 @@
   },
   {
    "period": "2025.12",
-   "revenue": 955.0,
-   "op_income": -84.0,
+   "revenue": 1610.0,
+   "op_income": -463.0,
    "net_income": -152.0,
-   "op_margin": -0.08800000000000001,
+   "op_margin": -0.2875,
    "roe": -0.0105,
    "debt_ratio": 0.43799999999999994
   },
   {
    "period": "2025.09",
-   "revenue": 1068.0,
-   "op_income": 106.0,
+   "revenue": 860.0,
+   "op_income": 227.0,
    "net_income": 290.0,
-   "op_margin": 0.09939999999999999,
+   "op_margin": 0.2642,
    "roe": 0.0682,
    "debt_ratio": 0.3951
-  },
-  {
-   "period": "2025.06",
-   "revenue": 554.0,
-   "op_income": 9.0,
-   "net_income": -227.0,
-   "op_margin": 0.0163,
-   "roe": 0.021099999999999997,
-   "debt_ratio": 0.4065
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 16968.0,
-  "per": 6.39,
-  "pbr": 1.57,
-  "target": 50000.0,
+  "market_cap_eok": 19670.0,
+  "per": 7.89,
+  "pbr": 1.89,
+  "target": 44333.0,
   "recomm": 4.0,
-  "roe": 0.2977,
-  "debt_ratio": 0.2241,
-  "op_margin": 0.35109999999999997
+  "roe": 0.2852,
+  "debt_ratio": 0.24710000000000001,
+  "op_margin": 0.2036,
+  "cns_per": 6.77,
+  "cns_eps": 4622.0
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   39100.0
-  ],
   [
    "2025-11-21",
    37750.0
@@ -276,13 +274,17 @@
    27950.0
   ],
   [
-   "2026-11-23",
-   27000.0
+   "2026-11-27",
+   30300.0
+  ],
+  [
+   "2026-11-30",
+   31300.0
   ]
  ],
  "code": "263750",
  "name": "펄어비스",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

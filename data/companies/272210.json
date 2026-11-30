@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-20",
-   50500.0
-  ],
-  [
    "2025-11-21",
    48600.0
   ],
@@ -999,17 +995,21 @@
   [
    "2026-11-27",
    55600.0
+  ],
+  [
+   "2026-11-30",
+   57900.0
   ]
  ],
  "price": {
-  "close": 55600.0,
-  "r1m": -0.16390977443609023,
-  "r3m": -0.26649076517150394,
-  "pos52": 0.08481824661439771,
+  "close": 57900.0,
+  "r1m": -0.03338898163606008,
+  "r3m": -0.2090163934426229,
+  "pos52": 0.10121168923734854,
   "hi52": 184000.0,
   "lo52": 43700.0,
-  "vol20": 598290.1,
-  "last_date": "2026-11-27"
+  "vol20": 596758.0,
+  "last_date": "2026-11-30"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 105039.0,
-  "per": 142.56,
-  "pbr": 2.54,
-  "dividend_yield": 0.0102,
+  "market_cap_eok": 109384.0,
+  "per": 148.46,
+  "pbr": 2.64,
+  "dividend_yield": 0.009000000000000001,
   "roe": 0.0166,
   "debt_ratio": 1.4071,
   "op_margin": 0.1192,
-  "cns_per": 88.68,
+  "cns_per": 92.34,
   "cns_eps": 627.0,
   "target": 96563.0,
   "recomm": 3.88
@@ -1075,66 +1075,67 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-11-27",
-   "time": "17:46",
-   "title": "한화시스템, 나토 품질인증 획득…글로벌 수출 경쟁력 강화",
-   "source": "노컷뉴스",
-   "summary": "한화시스템이 북대서양조약기구(나토)의 품질보증시스템 인증을 획득하며 글로벌 방산 시장 공략의 기반을 마련했다. 한화시스템은 국방기술품질원으로부터 나토의 품질보증시스템 인증 'AQAP-2110'을 획득했다고 27일 밝혔다. AQAP-2110은 나토가...",
-   "url": "https://n.news.naver.com/mnews/article/079/0004214764",
-   "impact": "중립",
-   "auto": true
+   "date": "2026-11-30",
+   "time": null,
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "source": "DART 공시",
+   "summary": "한화시스템",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800843",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "공시"
   },
   {
-   "date": "2026-11-27",
-   "time": "17:08",
-   "title": "한화시스템, 나토 품질인증 인증 획득…유럽 방산 시장 공략",
-   "source": "디지털데일리",
-   "summary": "한화시스템이 북대서양조약기구(NATO·나토)의 방산 분야 품질보증 기준을 충족하며 유럽을 비롯한 글로벌 방산 시장 진출 확대에 나선다. 한화시스템은 국방기술품질원으로부터 나토 품질보증시스템 인증인 'AQAP-2110'을 획득했다고 27일 밝혔다. AQAP...",
-   "url": "https://n.news.naver.com/mnews/article/138/0002250196",
+   "date": "2026-11-30",
+   "time": null,
+   "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
+   "source": "DART 공시",
+   "summary": "한화시스템",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001338",
    "impact": "중립",
-   "auto": true
+   "auto": true,
+   "kind": "공시"
   },
   {
-   "date": "2026-11-27",
-   "time": "15:21",
-   "title": "한화시스템, 나토 품질인증 획득…유럽 방산시장 공략 강화",
-   "source": "뉴스핌",
+   "date": "2026-11-30",
+   "time": "17:30",
+   "title": "제주창경, 4년간 37개사 실증 77건…첫 오픈이노베이션 펀드도 결성",
+   "source": "머니투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%8B%9C%EC%8A%A4%ED%85%9C%2C%20%EB%82%98%ED%86%A0%20%ED%92%88%EC%A7%88%EC%9D%B8%EC%A6%9D%20%ED%9A%8D%EB%93%9D%E2%80%A6%EC%9C%A0%EB%9F%BD%20%EB%B0%A9%EC%82%B0%EC%8B%9C%EC%9E%A5%20%EA%B3%B5%EB%9E%B5%20%EA%B0%95%ED%99%94",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A0%9C%EC%A3%BC%EC%B0%BD%EA%B2%BD%2C%204%EB%85%84%EA%B0%84%2037%EA%B0%9C%EC%82%AC%20%EC%8B%A4%EC%A6%9D%2077%EA%B1%B4%E2%80%A6%EC%B2%AB%20%EC%98%A4%ED%94%88%EC%9D%B4%EB%85%B8%EB%B2%A0%EC%9D%B4%EC%85%98%20%ED%8E%80%EB%93%9C%EB%8F%84%20%EA%B2%B0%EC%84%B1",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-11-27",
-   "time": "14:30",
-   "title": "코스피 상승률 상위 50종목",
-   "source": "인포스탁",
+   "date": "2026-11-30",
+   "time": "16:23",
+   "title": "한화시스템(주) (정정)단일판매ㆍ공급계약체결",
+   "source": "거래소 공시",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%83%81%EC%8A%B9%EB%A5%A0%20%EC%83%81%EC%9C%84%2050%EC%A2%85%EB%AA%A9",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%8B%9C%EC%8A%A4%ED%85%9C%28%EC%A3%BC%29%20%28%EC%A0%95%EC%A0%95%29%EB%8B%A8%EC%9D%BC%ED%8C%90%EB%A7%A4%E3%86%8D%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD%EC%B2%B4%EA%B2%B0",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-11-27",
-   "time": "14:26",
-   "title": "한화시스템, 나토 품질인증 획득…유럽 방산 수출 기반 넓힌다",
-   "source": "파이낸셜",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%8B%9C%EC%8A%A4%ED%85%9C%2C%20%EB%82%98%ED%86%A0%20%ED%92%88%EC%A7%88%EC%9D%B8%EC%A6%9D%20%ED%9A%8D%EB%93%9D%E2%80%A6%EC%9C%A0%EB%9F%BD%20%EB%B0%A9%EC%82%B0%20%EC%88%98%EC%B6%9C%20%EA%B8%B0%EB%B0%98%20%EB%84%93%ED%9E%8C%EB%8B%A4",
+   "date": "2026-11-30",
+   "time": "15:22",
+   "title": "대전 국방반도체 산·학·연 간담회",
+   "source": "연합뉴스",
+   "summary": "30일 대전시청에서 열린 '국방반도체 산·학·연 간담회'에 참석한 허태정 대전시장(왼쪽 네 번째)과 한화시스템, LIG D&A, 웨이브피아, 디에스전자, 한국전자통신연구원(ETRI), 한국표준과학연구원, 국방기술진흥연구소, 국방기술품질원 등...",
+   "url": "https://n.news.naver.com/mnews/article/001/0016471816",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
+   "auto": true
   },
   {
-   "date": "2026-11-27",
-   "time": "13:55",
-   "title": "한화시스템, 나토 품질보증 표준 규격 획득…\"수출 경쟁력 높인다\"",
-   "source": "아시아 경제",
+   "date": "2026-11-30",
+   "time": "10:20",
+   "title": "[장중수급포착] 한화시스템, 기관 5일 연속 순매수행진... 주가 +1.61%",
+   "source": "뉴스핌",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%8B%9C%EC%8A%A4%ED%85%9C%2C%20%EB%82%98%ED%86%A0%20%ED%92%88%EC%A7%88%EB%B3%B4%EC%A6%9D%20%ED%91%9C%EC%A4%80%20%EA%B7%9C%EA%B2%A9%20%ED%9A%8D%EB%93%9D%E2%80%A6%22%EC%88%98%EC%B6%9C%20%EA%B2%BD%EC%9F%81%EB%A0%A5%20%EB%86%92%EC%9D%B8%EB%8B%A4%22",
-   "impact": "중립",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20%ED%95%9C%ED%99%94%EC%8B%9C%EC%8A%A4%ED%85%9C%2C%20%EA%B8%B0%EA%B4%80%205%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%88%9C%EB%A7%A4%EC%88%98%ED%96%89%EC%A7%84...%20%EC%A3%BC%EA%B0%80%20%2B1.61%25",
+   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1142,24 +1143,22 @@
  "code": "272210",
  "name": "한화시스템",
  "market": "KOSPI",
- "as_of": "2026-11-27",
+ "as_of": "2026-11-30",
  "disclosures": [
   {
-   "date": "2026-11-23",
+   "date": "2026-11-30",
    "title": "[기재정정]단일판매ㆍ공급계약체결",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123800641",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800843",
    "impact": "긍정"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001338",
+   "impact": "중립"
   }
  ],
  "flows": [
-  [
-   "2026-11-02",
-   12703.0,
-   165693.0,
-   -177379.0,
-   65200.0,
-   0.0907
-  ],
   [
    "2026-11-03",
    -22593.0,
@@ -1310,7 +1309,15 @@
    293095.0,
    -230168.0,
    55600.0,
-   0.09699999999999999
+   0.0973
+  ],
+  [
+   "2026-11-30",
+   31135.0,
+   25091.0,
+   -57561.0,
+   57900.0,
+   0.0975
   ]
  ],
  "tracked": true

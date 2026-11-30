@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 656.0,
+   "op_income": 16.0,
+   "net_income": -16.0,
+   "op_margin": 0.024700000000000003,
+   "roe": -0.256,
+   "debt_ratio": 3.2233
+  },
+  {
    "period": "2026.06",
    "revenue": 720.0,
    "op_income": 22.0,
@@ -35,32 +44,19 @@
    "op_margin": -0.1464,
    "roe": -0.0779,
    "debt_ratio": 2.5591
-  },
-  {
-   "period": "2025.06",
-   "revenue": 640.0,
-   "op_income": 8.0,
-   "net_income": -56.0,
-   "op_margin": 0.0132,
-   "roe": -0.122,
-   "debt_ratio": 2.3722
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 282.0,
-  "pbr": 0.63,
-  "dividend_yield": 0.02,
-  "roe": -0.2511,
-  "debt_ratio": 3.2207,
-  "op_margin": 0.030299999999999997
+  "market_cap_eok": 296.0,
+  "pbr": 0.68,
+  "dividend_yield": 0.020099999999999996,
+  "roe": -0.256,
+  "debt_ratio": 3.2233,
+  "op_margin": 0.024700000000000003
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   1781.0
-  ],
   [
    "2025-11-21",
    1760.0
@@ -274,13 +270,17 @@
    995.0
   ],
   [
-   "2026-11-23",
-   998.0
+   "2026-11-27",
+   992.0
+  ],
+  [
+   "2026-11-30",
+   1048.0
   ]
  ],
  "code": "065950",
  "name": "웰크론",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

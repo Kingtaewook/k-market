@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 78.0,
+   "op_income": -20.0,
+   "net_income": -23.0,
+   "op_margin": -0.262,
+   "roe": -0.2784,
+   "debt_ratio": 0.5952000000000001
+  },
+  {
    "period": "2026.06",
    "revenue": 82.0,
    "op_income": -30.0,
@@ -20,46 +29,33 @@
   },
   {
    "period": "2025.12",
-   "revenue": 204.0,
-   "op_income": 20.0,
+   "revenue": 220.0,
+   "op_income": 4.0,
    "net_income": -1.0,
-   "op_margin": 0.0968,
+   "op_margin": 0.0166,
    "roe": -0.2168,
    "debt_ratio": 0.873
   },
   {
    "period": "2025.09",
-   "revenue": 35.0,
-   "op_income": -17.0,
+   "revenue": 29.0,
+   "op_income": -11.0,
    "net_income": -16.0,
-   "op_margin": -0.48469999999999996,
+   "op_margin": -0.3795,
    "roe": -0.2144,
    "debt_ratio": 1.0856999999999999
-  },
-  {
-   "period": "2025.06",
-   "revenue": 23.0,
-   "op_income": -22.0,
-   "net_income": -29.0,
-   "op_margin": -0.968,
-   "roe": -0.20620000000000002,
-   "debt_ratio": 0.7992
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 3063.0,
-  "pbr": 7.81,
-  "roe": -0.24480000000000002,
-  "debt_ratio": 0.5399,
-  "op_margin": -0.3601
+  "market_cap_eok": 3938.0,
+  "pbr": 10.65,
+  "roe": -0.2784,
+  "debt_ratio": 0.5952000000000001,
+  "op_margin": -0.262
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   11780.0
-  ],
   [
    "2025-11-21",
    11380.0
@@ -273,13 +269,17 @@
    7600.0
   ],
   [
-   "2026-11-23",
-   8010.0
+   "2026-11-27",
+   10050.0
+  ],
+  [
+   "2026-11-30",
+   10300.0
   ]
  ],
  "code": "056080",
  "name": "유진로봇",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

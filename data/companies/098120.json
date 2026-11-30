@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 478.0,
+   "op_income": 118.0,
+   "net_income": 65.0,
+   "op_margin": 0.2481,
+   "roe": 0.33159999999999995,
+   "debt_ratio": 0.2642
+  },
+  {
    "period": "2026.06",
    "revenue": 419.0,
    "op_income": 139.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.1537,
    "roe": 0.23329999999999998,
    "debt_ratio": 0.2025
-  },
-  {
-   "period": "2025.06",
-   "revenue": 224.0,
-   "op_income": 37.0,
-   "net_income": 22.0,
-   "op_margin": 0.16510000000000002,
-   "roe": 0.2127,
-   "debt_ratio": 0.1771
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 2781.0,
-  "per": 10.25,
-  "pbr": 2.86,
-  "dividend_yield": 0.003,
-  "roe": 0.3224,
-  "debt_ratio": 0.2671,
-  "op_margin": 0.3319
+  "market_cap_eok": 2826.0,
+  "per": 9.54,
+  "pbr": 2.72,
+  "dividend_yield": 0.0031,
+  "roe": 0.33159999999999995,
+  "debt_ratio": 0.2642,
+  "op_margin": 0.2481
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   18550.0
-  ],
   [
    "2025-11-21",
    17190.0
@@ -275,13 +271,17 @@
    34000.0
   ],
   [
-   "2026-11-23",
-   33450.0
+   "2026-11-27",
+   32350.0
+  ],
+  [
+   "2026-11-30",
+   34000.0
   ]
  ],
  "code": "098120",
  "name": "마이크로컨텍솔",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

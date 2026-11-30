@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 1146.0,
+   "op_income": 9.0,
+   "net_income": -15.0,
+   "op_margin": 0.0077,
+   "roe": -0.0617,
+   "debt_ratio": 0.9448000000000001
+  },
+  {
    "period": "2026.06",
    "revenue": 874.0,
    "op_income": 7.0,
@@ -35,31 +44,18 @@
    "op_margin": -0.020099999999999996,
    "roe": -0.0475,
    "debt_ratio": 0.3539
-  },
-  {
-   "period": "2025.06",
-   "revenue": 321.0,
-   "op_income": -14.0,
-   "net_income": -48.0,
-   "op_margin": -0.0435,
-   "roe": null,
-   "debt_ratio": null
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 866.0,
-  "pbr": 0.87,
-  "roe": -0.09230000000000001,
-  "debt_ratio": 1.2095,
-  "op_margin": 0.0076
+  "market_cap_eok": 1004.0,
+  "pbr": 1.03,
+  "roe": -0.0617,
+  "debt_ratio": 0.9448000000000001,
+  "op_margin": 0.0077
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   2715.0
-  ],
   [
    "2025-11-21",
    2900.0
@@ -273,13 +269,17 @@
    2435.0
   ],
   [
-   "2026-11-23",
-   2360.0
+   "2026-11-27",
+   2485.0
+  ],
+  [
+   "2026-11-30",
+   2735.0
   ]
  ],
  "code": "011690",
  "name": "와이투솔루션",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

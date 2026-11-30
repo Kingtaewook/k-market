@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 92.0,
+   "op_income": -15.0,
+   "net_income": -18.0,
+   "op_margin": -0.1671,
+   "roe": -0.1226,
+   "debt_ratio": 0.2097
+  },
+  {
    "period": "2026.06",
    "revenue": 35.0,
    "op_income": -25.0,
@@ -35,31 +44,18 @@
    "op_margin": -0.32420000000000004,
    "roe": -0.1209,
    "debt_ratio": 0.1931
-  },
-  {
-   "period": "2025.06",
-   "revenue": 39.0,
-   "op_income": -12.0,
-   "net_income": -17.0,
-   "op_margin": -0.3204,
-   "roe": -0.1388,
-   "debt_ratio": 0.20679999999999998
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 190.0,
-  "pbr": 0.39,
-  "roe": -0.09449999999999999,
-  "debt_ratio": 0.0858,
-  "op_margin": -0.7287
+  "market_cap_eok": 199.0,
+  "pbr": 0.42,
+  "roe": -0.1226,
+  "debt_ratio": 0.2097,
+  "op_margin": -0.1671
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   7200.0
-  ],
   [
    "2025-11-21",
    7000.0
@@ -273,13 +269,17 @@
    1991.0
   ],
   [
-   "2026-11-23",
-   1995.0
+   "2026-11-27",
+   2100.0
+  ],
+  [
+   "2026-11-30",
+   2085.0
   ]
  ],
  "code": "241840",
  "name": "에이스토리",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

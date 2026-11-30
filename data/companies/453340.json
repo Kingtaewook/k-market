@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 6520.0,
+   "op_income": 448.0,
+   "net_income": 345.0,
+   "op_margin": 0.0687,
+   "roe": 0.13390000000000002,
+   "debt_ratio": 0.358
+  },
+  {
    "period": "2026.06",
    "revenue": 5950.0,
    "op_income": 381.0,
@@ -35,35 +44,22 @@
    "op_margin": 0.0721,
    "roe": 0.1186,
    "debt_ratio": 0.5049
-  },
-  {
-   "period": "2025.06",
-   "revenue": 5521.0,
-   "op_income": 309.0,
-   "net_income": 234.0,
-   "op_margin": 0.055999999999999994,
-   "roe": 0.1121,
-   "debt_ratio": 0.4021
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 6559.0,
-  "per": 6.48,
-  "pbr": 0.83,
-  "dividend_yield": 0.0335,
+  "market_cap_eok": 6413.0,
+  "per": 6.33,
+  "pbr": 0.79,
+  "dividend_yield": 0.0361,
   "target": 29000.0,
   "recomm": 4.0,
-  "roe": 0.1413,
-  "debt_ratio": 0.3639,
-  "op_margin": 0.0641
+  "roe": 0.13390000000000002,
+  "debt_ratio": 0.358,
+  "op_margin": 0.0687
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   16440.0
-  ],
   [
    "2025-11-21",
    16230.0
@@ -277,13 +273,17 @@
    20700.0
   ],
   [
-   "2026-11-23",
-   20200.0
+   "2026-11-27",
+   18890.0
+  ],
+  [
+   "2026-11-30",
+   19750.0
   ]
  ],
  "code": "453340",
  "name": "현대그린푸드",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

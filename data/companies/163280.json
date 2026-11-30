@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 94.0,
+   "op_income": 8.0,
+   "net_income": -18.0,
+   "op_margin": 0.085,
+   "roe": 0.0754,
+   "debt_ratio": 0.4608
+  },
+  {
    "period": "2026.06",
    "revenue": 76.0,
    "op_income": 8.0,
@@ -35,32 +44,19 @@
    "op_margin": 0.0814,
    "roe": null,
    "debt_ratio": 0.48090000000000005
-  },
-  {
-   "period": "2025.06",
-   "revenue": 89.0,
-   "op_income": 11.0,
-   "net_income": 1.0,
-   "op_margin": 0.12359999999999999,
-   "roe": 0.0404,
-   "debt_ratio": 0.2366
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 517.0,
-  "per": 7.48,
-  "pbr": 0.69,
-  "roe": 0.1075,
-  "debt_ratio": 0.4456,
-  "op_margin": 0.1081
+  "market_cap_eok": 500.0,
+  "per": 9.8,
+  "pbr": 0.68,
+  "roe": 0.0754,
+  "debt_ratio": 0.4608,
+  "op_margin": 0.085
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   9015.0
-  ],
   [
    "2025-11-21",
    7750.0
@@ -274,13 +270,17 @@
    3885.0
   ],
   [
-   "2026-11-23",
-   3800.0
+   "2026-11-27",
+   3600.0
+  ],
+  [
+   "2026-11-30",
+   3675.0
   ]
  ],
  "code": "163280",
  "name": "에어레인",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

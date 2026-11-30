@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 10390.0,
+   "op_income": 770.0,
+   "net_income": 456.0,
+   "op_margin": 0.0741,
+   "roe": 0.13369999999999999,
+   "debt_ratio": 1.0678
+  },
+  {
    "period": "2026.06",
    "revenue": 10745.0,
    "op_income": 927.0,
@@ -35,37 +44,24 @@
    "op_margin": 0.0806,
    "roe": 0.1283,
    "debt_ratio": 1.3029
-  },
-  {
-   "period": "2025.06",
-   "revenue": 11188.0,
-   "op_income": 921.0,
-   "net_income": 512.0,
-   "op_margin": 0.0823,
-   "roe": 0.1322,
-   "debt_ratio": 1.2444
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 18534.0,
-  "per": 9.57,
-  "cns_per": 10.83,
-  "cns_eps": 1690.0,
-  "pbr": 1.15,
-  "dividend_yield": 0.0672,
+  "market_cap_eok": 19830.0,
+  "per": 11.25,
+  "cns_per": 11.57,
+  "cns_eps": 1693.0,
+  "pbr": 1.31,
+  "dividend_yield": 0.0626,
   "target": 23045.0,
   "recomm": 3.91,
-  "roe": 0.1467,
-  "debt_ratio": 1.1253,
-  "op_margin": 0.0863
+  "roe": 0.13369999999999999,
+  "debt_ratio": 1.0678,
+  "op_margin": 0.0741
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   22000.0
-  ],
   [
    "2025-11-21",
    22200.0
@@ -279,13 +275,17 @@
    18840.0
   ],
   [
-   "2026-11-23",
-   18300.0
+   "2026-11-27",
+   19670.0
+  ],
+  [
+   "2026-11-30",
+   19580.0
   ]
  ],
  "code": "030000",
  "name": "제일기획",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

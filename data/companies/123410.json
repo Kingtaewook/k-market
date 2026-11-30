@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 2090.0,
+   "op_income": 169.0,
+   "net_income": 64.0,
+   "op_margin": 0.08070000000000001,
+   "roe": 0.1368,
+   "debt_ratio": 0.9351999999999999
+  },
+  {
    "period": "2026.06",
    "revenue": 2170.0,
    "op_income": 144.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.0672,
    "roe": 0.2077,
    "debt_ratio": 0.9671
-  },
-  {
-   "period": "2025.06",
-   "revenue": 2026.0,
-   "op_income": 158.0,
-   "net_income": 124.0,
-   "op_margin": 0.07780000000000001,
-   "roe": 0.1855,
-   "debt_ratio": 1.0247
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1293.0,
-  "per": 3.09,
-  "pbr": 0.45,
-  "dividend_yield": 0.0431,
-  "roe": 0.1578,
-  "debt_ratio": 0.9826,
-  "op_margin": 0.0664
+  "market_cap_eok": 1381.0,
+  "per": 3.85,
+  "pbr": 0.5,
+  "dividend_yield": 0.040999999999999995,
+  "roe": 0.1368,
+  "debt_ratio": 0.9351999999999999,
+  "op_margin": 0.08070000000000001
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   6400.0
-  ],
   [
    "2025-11-21",
    6290.0
@@ -275,13 +271,17 @@
    4715.0
   ],
   [
-   "2026-11-23",
-   4645.0
+   "2026-11-27",
+   4920.0
+  ],
+  [
+   "2026-11-30",
+   4960.0
   ]
  ],
  "code": "123410",
  "name": "코리아에프티",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

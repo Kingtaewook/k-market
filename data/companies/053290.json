@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 93.0,
+   "op_income": -17.0,
+   "net_income": -14.0,
+   "op_margin": -0.1861,
+   "roe": -0.134,
+   "debt_ratio": 0.2743
+  },
+  {
    "period": "2026.06",
    "revenue": 36.0,
    "op_income": 16.0,
@@ -35,31 +44,18 @@
    "op_margin": -0.0146,
    "roe": -0.0327,
    "debt_ratio": 0.2025
-  },
-  {
-   "period": "2025.06",
-   "revenue": 93.0,
-   "op_income": -35.0,
-   "net_income": -41.0,
-   "op_margin": -0.37560000000000004,
-   "roe": -0.0369,
-   "debt_ratio": 0.2072
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 230.0,
-  "pbr": 0.33,
-  "roe": -0.11130000000000001,
-  "debt_ratio": 0.2807,
-  "op_margin": 0.456
+  "market_cap_eok": 249.0,
+  "pbr": 0.36,
+  "roe": -0.134,
+  "debt_ratio": 0.2743,
+  "op_margin": -0.1861
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   1974.0
-  ],
   [
    "2025-11-21",
    1872.0
@@ -273,13 +269,17 @@
    1400.0
   ],
   [
-   "2026-11-23",
-   1391.0
+   "2026-11-27",
+   1460.0
+  ],
+  [
+   "2026-11-30",
+   1505.0
   ]
  ],
  "code": "053290",
  "name": "NE능률",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

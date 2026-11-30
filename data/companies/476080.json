@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 976.0,
+   "op_income": 88.0,
+   "net_income": 65.0,
+   "op_margin": 0.0898,
+   "roe": 0.0891,
+   "debt_ratio": 1.1152
+  },
+  {
    "period": "2026.06",
    "revenue": 490.0,
    "op_income": 16.0,
@@ -35,31 +44,19 @@
    "op_margin": -0.0661,
    "roe": -0.0962,
    "debt_ratio": 0.9543
-  },
-  {
-   "period": "2025.06",
-   "revenue": 317.0,
-   "op_income": -18.0,
-   "net_income": -19.0,
-   "op_margin": -0.0555,
-   "roe": null,
-   "debt_ratio": 0.7312000000000001
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 373.0,
+  "market_cap_eok": 428.0,
   "pbr": 0.83,
-  "roe": -0.0812,
-  "debt_ratio": 1.5427000000000002,
-  "op_margin": 0.0325
+  "roe": 0.0891,
+  "debt_ratio": 1.1152,
+  "op_margin": 0.0898,
+  "per": 9.85
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   10730.0
-  ],
   [
    "2025-11-21",
    9890.0
@@ -273,13 +270,17 @@
    4850.0
   ],
   [
-   "2026-11-23",
-   4615.0
+   "2026-11-27",
+   5180.0
+  ],
+  [
+   "2026-11-30",
+   5300.0
   ]
  ],
  "code": "476080",
  "name": "M83",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

@@ -1,12 +1,21 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 1043.0,
+   "op_income": 38.0,
+   "net_income": 1037.0,
+   "op_margin": 0.0364,
+   "roe": 0.11539999999999999,
+   "debt_ratio": 0.2039
+  },
+  {
    "period": "2026.06",
    "revenue": 1295.0,
    "op_income": 215.0,
    "net_income": 411.0,
    "op_margin": 0.16570000000000001,
-   "roe": 0.0441,
+   "roe": 0.049,
    "debt_ratio": 0.2036
   },
   {
@@ -15,16 +24,16 @@
    "op_income": 56.0,
    "net_income": 73.0,
    "op_margin": 0.0536,
-   "roe": 0.0508,
+   "roe": 0.0558,
    "debt_ratio": 0.2084
   },
   {
    "period": "2025.12",
    "revenue": 746.0,
    "op_income": 12.0,
-   "net_income": -107.0,
+   "net_income": -46.0,
    "op_margin": 0.016,
-   "roe": 0.0942,
+   "roe": 0.09939999999999999,
    "debt_ratio": 0.2021
   },
   {
@@ -35,32 +44,19 @@
    "op_margin": 0.0254,
    "roe": -0.09359999999999999,
    "debt_ratio": 0.1957
-  },
-  {
-   "period": "2025.06",
-   "revenue": 921.0,
-   "op_income": 4.0,
-   "net_income": 481.0,
-   "op_margin": 0.0048,
-   "roe": -0.0385,
-   "debt_ratio": 0.2048
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1482.0,
-  "per": 2.41,
-  "pbr": 0.11,
-  "roe": 0.0441,
-  "debt_ratio": 0.2036,
-  "op_margin": 0.16570000000000001
+  "market_cap_eok": 1691.0,
+  "per": 1.15,
+  "pbr": 0.13,
+  "roe": 0.11539999999999999,
+  "debt_ratio": 0.2039,
+  "op_margin": 0.0364
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   1705.0
-  ],
   [
    "2025-11-21",
    1663.0
@@ -274,13 +270,17 @@
    1669.0
   ],
   [
-   "2026-11-23",
-   1630.0
+   "2026-11-27",
+   1800.0
+  ],
+  [
+   "2026-11-30",
+   1860.0
   ]
  ],
  "code": "104480",
  "name": "티케이케미칼",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

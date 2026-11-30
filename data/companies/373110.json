@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 11.0,
+   "op_income": -30.0,
+   "net_income": -31.0,
+   "op_margin": -2.8035,
+   "roe": -8.3712,
+   "debt_ratio": 7.2493
+  },
+  {
    "period": "2026.06",
    "revenue": 19.0,
    "op_income": -28.0,
@@ -35,31 +44,18 @@
    "op_margin": -7.0987,
    "roe": -1.5465,
    "debt_ratio": 5.507999999999999
-  },
-  {
-   "period": "2025.06",
-   "revenue": 2.0,
-   "op_income": -27.0,
-   "net_income": -27.0,
-   "op_margin": -12.0317,
-   "roe": -9.8105,
-   "debt_ratio": 1.9887000000000001
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 123.0,
-  "pbr": 2.84,
-  "roe": -2.7141,
-  "debt_ratio": 1.9188,
-  "op_margin": -1.4219
+  "market_cap_eok": 139.0,
+  "pbr": 10.88,
+  "roe": -8.3712,
+  "debt_ratio": 7.2493,
+  "op_margin": -2.8035
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   2085.0
-  ],
   [
    "2025-11-21",
    1893.0
@@ -273,13 +269,17 @@
    710.0
   ],
   [
-   "2026-11-23",
-   711.0
+   "2026-11-27",
+   775.0
+  ],
+  [
+   "2026-11-30",
+   805.0
   ]
  ],
  "code": "373110",
  "name": "엑셀세라퓨틱스",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

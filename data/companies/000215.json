@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 14700.0,
+   "op_income": 1740.0,
+   "net_income": 1650.0,
+   "op_margin": 0.1184,
+   "roe": 0.064,
+   "debt_ratio": 1.3532
+  },
+  {
    "period": "2026.06",
    "revenue": 16679.0,
    "op_income": 2565.0,
@@ -35,34 +44,21 @@
    "op_margin": 0.0788,
    "roe": -0.0069,
    "debt_ratio": 1.4613
-  },
-  {
-   "period": "2025.06",
-   "revenue": 13217.0,
-   "op_income": 720.0,
-   "net_income": -843.0,
-   "op_margin": 0.0545,
-   "roe": -0.0076,
-   "debt_ratio": 1.6356
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 312.0,
-  "per": 1.62,
-  "pbr": 0.1,
+  "market_cap_eok": 345.0,
+  "per": 1.79,
+  "pbr": 0.11,
   "target": 82000.0,
   "recomm": 4.0,
-  "roe": 0.0344,
-  "debt_ratio": 1.4439,
-  "op_margin": 0.15380000000000002
+  "roe": 0.064,
+  "debt_ratio": 1.3532,
+  "op_margin": 0.1184
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   27350.0
-  ],
   [
    "2025-11-21",
    26050.0
@@ -276,13 +272,17 @@
    19660.0
   ],
   [
-   "2026-11-23",
-   18530.0
+   "2026-11-27",
+   20450.0
+  ],
+  [
+   "2026-11-30",
+   20450.0
   ]
  ],
  "code": "000215",
  "name": "DL우",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-20",
-   916000.0
-  ],
-  [
    "2025-11-21",
    869000.0
   ],
@@ -999,17 +995,21 @@
   [
    "2026-11-27",
    661000.0
+  ],
+  [
+   "2026-11-30",
+   676000.0
   ]
  ],
  "price": {
-  "close": 661000.0,
-  "r1m": -0.15903307888040707,
-  "r3m": -0.4286949006050129,
-  "pos52": 0.08639705882352941,
+  "close": 676000.0,
+  "r1m": -0.008797653958944274,
+  "r3m": -0.38656987295825773,
+  "pos52": 0.10018382352941177,
   "hi52": 1655000.0,
   "lo52": 567000.0,
-  "vol20": 164494.0,
-  "last_date": "2026-11-27"
+  "vol20": 159999.0,
+  "last_date": "2026-11-30"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 340834.0,
-  "per": 23.3,
-  "pbr": 3.05,
-  "dividend_yield": 0.011200000000000002,
+  "market_cap_eok": 348569.0,
+  "per": 23.83,
+  "pbr": 3.12,
+  "dividend_yield": 0.0106,
   "roe": 0.1452,
   "debt_ratio": 2.0522,
   "op_margin": 0.0747,
-  "cns_per": 20.24,
+  "cns_per": 20.7,
   "cns_eps": 32651.0,
   "target": 1219524.0,
   "recomm": 4.0
@@ -1075,74 +1075,82 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-11-27",
+   "date": "2026-11-30",
    "time": null,
-   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
    "source": "DART 공시",
    "summary": "한화에어로스페이스",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127800994",
-   "impact": "긍정",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001232",
+   "impact": "중립",
    "auto": true,
    "kind": "공시"
   },
   {
-   "date": "2026-11-27",
-   "time": "17:55",
-   "title": "재무·기획통 지고 현장·기술통 뜬다…신임 CEO 63%가 이공계",
-   "source": "한국경제",
-   "summary": "방위산업 기업 한화에어로스페이스는 지난 6월 대전 사업장에서 일어난 폭발 사고로 큰 위기를 겪었다. 이후 이어진 최고경영자(CEO) 인사에서 큰 변화가 나타났다. 4년간 회사를 이끈 ‘기획통’ 손재일 대표가 물러나고, 방산 연구소와 유럽...",
-   "url": "https://n.news.naver.com/mnews/article/015/0005359186",
+   "date": "2026-11-30",
+   "time": "18:16",
+   "title": "특수 세라믹이 장갑차 '갑옷'으로… 철갑탄 맞아도 거뜬 [르포]",
+   "source": "파이낸셜",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%8A%B9%EC%88%98%20%EC%84%B8%EB%9D%BC%EB%AF%B9%EC%9D%B4%20%EC%9E%A5%EA%B0%91%EC%B0%A8%20%27%EA%B0%91%EC%98%B7%27%EC%9C%BC%EB%A1%9C%E2%80%A6%20%EC%B2%A0%EA%B0%91%ED%83%84%20%EB%A7%9E%EC%95%84%EB%8F%84%20%EA%B1%B0%EB%9C%AC%20%5B%EB%A5%B4%ED%8F%AC%5D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "17:05",
+   "title": "한화에어로, 1700억 'K9 탄도수정신관' 개발 맡는다",
+   "source": "아이뉴스24",
+   "summary": "K9 자주포가 쏜 포탄이 날아가는 도중 스스로 궤도를 바로잡도록 하는 '탄도수정신관' 개발을 한화에어로스페이스가 맡는다. 방위사업청은 30일 탄도수정신관 체계개발사업을 한화에어로스페이스에 맡기는 1700억원짜리 계약에 서명한다고 밝혔다....",
+   "url": "https://n.news.naver.com/mnews/article/031/0001079695",
    "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-11-27",
-   "time": "17:25",
-   "title": "\"이젠 전차 부품까지\"… 현대로템 방산사업 확대",
-   "source": "매일경제",
-   "summary": "현대위아 주포·포신사업 인수 성능개량·원가부담 감소 기대 현대로템이 K2 전차의 주포를 직접 만들고, 경쟁사 한화에어로스페이스의 K9 자주포에 들어가는 포신까지 공급하는 방산 부품 공급자로 영역을 넓힌다. 27일 방산업계에 따르면...",
-   "url": "https://n.news.naver.com/mnews/article/009/0005770097",
+   "date": "2026-11-30",
+   "time": "15:07",
+   "title": "세라믹 블록 모여 장갑차 외피로 '변신' 30㎜ 철갑탄도 '거뜬'[르포]",
+   "source": "파이낸셜",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%84%B8%EB%9D%BC%EB%AF%B9%20%EB%B8%94%EB%A1%9D%20%EB%AA%A8%EC%97%AC%20%EC%9E%A5%EA%B0%91%EC%B0%A8%20%EC%99%B8%ED%94%BC%EB%A1%9C%20%27%EB%B3%80%EC%8B%A0%27%2030%E3%8E%9C%20%EC%B2%A0%EA%B0%91%ED%83%84%EB%8F%84%20%27%EA%B1%B0%EB%9C%AC%27%5B%EB%A5%B4%ED%8F%AC%5D",
    "impact": "중립",
-   "auto": true
+   "auto": true,
+   "kind": "뉴스"
   },
   {
-   "date": "2026-11-27",
-   "time": "17:09",
-   "title": "증시요약(3) - 특징 테마",
+   "date": "2026-11-30",
+   "time": "13:50",
+   "title": "라인메탈 목표치 22% 낮췄는데 주가는 3.3%↑…증권가 “방산주 추가 디레이팅 제한”",
    "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%8B%9C%EC%9A%94%EC%95%BD%283%29%20-%20%ED%8A%B9%EC%A7%95%20%ED%85%8C%EB%A7%88",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%9D%BC%EC%9D%B8%EB%A9%94%ED%83%88%20%EB%AA%A9%ED%91%9C%EC%B9%98%2022%25%20%EB%82%AE%EC%B7%84%EB%8A%94%EB%8D%B0%20%EC%A3%BC%EA%B0%80%EB%8A%94%203.3%25%E2%86%91%E2%80%A6%EC%A6%9D%EA%B6%8C%EA%B0%80%20%E2%80%9C%EB%B0%A9%EC%82%B0%EC%A3%BC%20%EC%B6%94%EA%B0%80%20%EB%94%94%EB%A0%88%EC%9D%B4%ED%8C%85%20%EC%A0%9C%ED%95%9C%E2%80%9D",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-11-27",
-   "time": "17:04",
-   "title": "한화에어로스페이스(주) (정정)단일판매ㆍ공급계약체결",
-   "source": "거래소 공시",
+   "date": "2026-11-30",
+   "time": "10:35",
+   "title": "'방탄판 1위' 웰크론, 장갑차 방호장비로 수출 넓힌다",
+   "source": "파이낸셜",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%97%90%EC%96%B4%EB%A1%9C%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4%28%EC%A3%BC%29%20%28%EC%A0%95%EC%A0%95%29%EB%8B%A8%EC%9D%BC%ED%8C%90%EB%A7%A4%E3%86%8D%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD%EC%B2%B4%EA%B2%B0",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=%27%EB%B0%A9%ED%83%84%ED%8C%90%201%EC%9C%84%27%20%EC%9B%B0%ED%81%AC%EB%A1%A0%2C%20%EC%9E%A5%EA%B0%91%EC%B0%A8%20%EB%B0%A9%ED%98%B8%EC%9E%A5%EB%B9%84%EB%A1%9C%20%EC%88%98%EC%B6%9C%20%EB%84%93%ED%9E%8C%EB%8B%A4",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-27",
-   "time": "15:37",
-   "title": "[특징주] 방산주, 사우디 정유 시설 공격 소식에 강세(종합)",
-   "source": "연합뉴스",
-   "summary": "사우디아라비아의 정유 시설이 공격을 받았다는 소식에 27일 방산주가 강세로 마감했다. 한국거래소에 따르면 이날 한화에어로스페이스는 전 거래일 대비 5.74% 상승한 66만3천원에 정규장 거래를 마쳤다. LIG디펜스앤에어로스페이스(7.31...",
-   "url": "https://n.news.naver.com/mnews/article/001/0016468053",
-   "impact": "긍정",
-   "auto": true
   }
  ],
  "code": "012450",
  "name": "한화에어로스페이스",
  "market": "KOSPI",
- "as_of": "2026-11-27",
+ "as_of": "2026-11-30",
  "disclosures": [
+  {
+   "date": "2026-11-30",
+   "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001232",
+   "impact": "중립"
+  },
   {
    "date": "2026-11-27",
    "title": "[기재정정]단일판매ㆍ공급계약체결",
@@ -1163,14 +1171,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-02",
-   -12701.0,
-   46896.0,
-   -34040.0,
-   737000.0,
-   0.451
-  ],
   [
    "2026-11-03",
    13365.0,
@@ -1322,6 +1322,14 @@
    -3902.0,
    661000.0,
    0.4483
+  ],
+  [
+   "2026-11-30",
+   5190.0,
+   -2643.0,
+   -2348.0,
+   676000.0,
+   0.4484
   ]
  ],
  "tracked": true

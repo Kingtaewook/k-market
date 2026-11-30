@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 109.0,
+   "op_income": 26.0,
+   "net_income": 21.0,
+   "op_margin": 0.2352,
+   "roe": 0.1005,
+   "debt_ratio": 0.3429
+  },
+  {
    "period": "2026.06",
    "revenue": 105.0,
    "op_income": 16.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.21030000000000001,
    "roe": 0.1128,
    "debt_ratio": 0.327
-  },
-  {
-   "period": "2025.06",
-   "revenue": 94.0,
-   "op_income": 12.0,
-   "net_income": 9.0,
-   "op_margin": 0.1329,
-   "roe": 0.09449999999999999,
-   "debt_ratio": 0.3335
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 531.0,
-  "per": 9.6,
-  "pbr": 0.79,
-  "dividend_yield": 0.0333,
-  "roe": 0.091,
-  "debt_ratio": 0.3505,
-  "op_margin": 0.1542
+  "market_cap_eok": 604.0,
+  "per": 9.78,
+  "pbr": 0.88,
+  "dividend_yield": 0.03,
+  "roe": 0.1005,
+  "debt_ratio": 0.3429,
+  "op_margin": 0.2352
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   3660.0
-  ],
   [
    "2025-11-21",
    3530.0
@@ -275,13 +271,17 @@
    2900.0
   ],
   [
-   "2026-11-23",
-   2880.0
+   "2026-11-27",
+   3195.0
+  ],
+  [
+   "2026-11-30",
+   3275.0
   ]
  ],
  "code": "041460",
  "name": "한국전자인증",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

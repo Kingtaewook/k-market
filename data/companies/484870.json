@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 717.0,
+   "op_income": 95.0,
+   "net_income": 78.0,
+   "op_margin": 0.1328,
+   "roe": 0.2223,
+   "debt_ratio": 0.8329000000000001
+  },
+  {
    "period": "2026.06",
    "revenue": 935.0,
    "op_income": 125.0,
@@ -35,35 +44,22 @@
    "op_margin": 0.1311,
    "roe": 0.3308,
    "debt_ratio": 1.3304
-  },
-  {
-   "period": "2025.06",
-   "revenue": 974.0,
-   "op_income": 134.0,
-   "net_income": 108.0,
-   "op_margin": 0.138,
-   "roe": null,
-   "debt_ratio": 1.3711000000000002
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 3018.0,
-  "per": 7.34,
-  "pbr": 1.61,
-  "dividend_yield": 0.0756,
+  "market_cap_eok": 3573.0,
+  "per": 8.69,
+  "pbr": 1.86,
+  "dividend_yield": 0.0666,
   "target": 18000.0,
   "recomm": 4.0,
-  "roe": 0.23920000000000002,
-  "debt_ratio": 0.9442,
-  "op_margin": 0.1338
+  "roe": 0.2223,
+  "debt_ratio": 0.8329000000000001,
+  "op_margin": 0.1328
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   54133.0
-  ],
   [
    "2025-11-21",
    45466.0
@@ -277,13 +273,17 @@
    11130.0
   ],
   [
-   "2026-11-23",
-   10990.0
+   "2026-11-27",
+   12850.0
+  ],
+  [
+   "2026-11-30",
+   13010.0
   ]
  ],
  "code": "484870",
  "name": "엠앤씨솔루션",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

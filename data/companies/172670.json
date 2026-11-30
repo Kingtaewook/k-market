@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 157.0,
+   "op_income": 11.0,
+   "net_income": 1.0,
+   "op_margin": 0.0688,
+   "roe": 0.0269,
+   "debt_ratio": 1.2152
+  },
+  {
    "period": "2026.06",
    "revenue": 164.0,
    "op_income": 21.0,
@@ -35,31 +44,19 @@
    "op_margin": -0.2371,
    "roe": -0.14880000000000002,
    "debt_ratio": 1.2509000000000001
-  },
-  {
-   "period": "2025.06",
-   "revenue": 112.0,
-   "op_income": -22.0,
-   "net_income": -45.0,
-   "op_margin": -0.2,
-   "roe": -0.1333,
-   "debt_ratio": 1.1975
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 552.0,
-  "pbr": 0.59,
-  "roe": -0.015,
-  "debt_ratio": 1.1093000000000002,
-  "op_margin": 0.1297
+  "market_cap_eok": 650.0,
+  "pbr": 0.7,
+  "roe": 0.0269,
+  "debt_ratio": 1.2152,
+  "op_margin": 0.0688,
+  "per": 26.75
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   10130.0
-  ],
   [
    "2025-11-21",
    10250.0
@@ -273,13 +270,17 @@
    6190.0
   ],
   [
-   "2026-11-23",
-   6160.0
+   "2026-11-27",
+   6760.0
+  ],
+  [
+   "2026-11-30",
+   7250.0
   ]
  ],
  "code": "172670",
  "name": "에이엘티",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

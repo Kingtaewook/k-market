@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 117.0,
+   "op_income": -1.0,
+   "net_income": -9.0,
+   "op_margin": -0.0058,
+   "roe": -0.0345,
+   "debt_ratio": 0.3407
+  },
+  {
    "period": "2026.06",
    "revenue": 143.0,
    "op_income": 11.0,
@@ -35,32 +44,19 @@
    "op_margin": 0.08460000000000001,
    "roe": -0.0028000000000000004,
    "debt_ratio": 0.3968
-  },
-  {
-   "period": "2025.06",
-   "revenue": 135.0,
-   "op_income": -2.0,
-   "net_income": 2.0,
-   "op_margin": -0.0176,
-   "roe": -0.0108,
-   "debt_ratio": 0.29719999999999996
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 578.0,
-  "pbr": 0.66,
-  "dividend_yield": 0.011200000000000002,
-  "roe": -0.003,
-  "debt_ratio": 0.3704,
-  "op_margin": 0.0779
+  "market_cap_eok": 648.0,
+  "pbr": 0.76,
+  "dividend_yield": 0.0106,
+  "roe": -0.0345,
+  "debt_ratio": 0.3407,
+  "op_margin": -0.0058
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   3050.0
-  ],
   [
    "2025-11-21",
    2940.0
@@ -274,13 +270,17 @@
    1762.0
   ],
   [
-   "2026-11-23",
-   1780.0
+   "2026-11-27",
+   1909.0
+  ],
+  [
+   "2026-11-30",
+   1998.0
   ]
  ],
  "code": "011700",
  "name": "한신기계",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

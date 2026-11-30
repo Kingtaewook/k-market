@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 172.0,
+   "op_income": -8.0,
+   "net_income": -6.0,
+   "op_margin": -0.0493,
+   "roe": -0.0111,
+   "debt_ratio": 0.6119
+  },
+  {
    "period": "2026.06",
    "revenue": 199.0,
    "op_income": -8.0,
@@ -35,32 +44,19 @@
    "op_margin": -0.0151,
    "roe": 0.0097,
    "debt_ratio": 0.7165
-  },
-  {
-   "period": "2025.06",
-   "revenue": 144.0,
-   "op_income": 1.0,
-   "net_income": -1.0,
-   "op_margin": 0.006500000000000001,
-   "roe": null,
-   "debt_ratio": 0.6611
   }
  ],
  "fundamentals": {
   "market_cap_eok": 179.0,
   "per": 62.02,
-  "pbr": 0.77,
-  "roe": 0.0128,
-  "debt_ratio": 0.5982,
-  "op_margin": -0.0401
+  "pbr": 0.79,
+  "roe": -0.0111,
+  "debt_ratio": 0.6119,
+  "op_margin": -0.0493
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   4570.0
-  ],
   [
    "2025-11-21",
    4400.0
@@ -274,13 +270,17 @@
    2590.0
   ],
   [
-   "2026-11-23",
-   2605.0
+   "2026-11-27",
+   2550.0
+  ],
+  [
+   "2026-11-30",
+   2615.0
   ]
  ],
  "code": "328380",
  "name": "솔트웨어",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

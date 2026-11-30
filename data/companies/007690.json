@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 4399.0,
+   "op_income": 48.0,
+   "net_income": -71.0,
+   "op_margin": 0.0109,
+   "roe": 0.0458,
+   "debt_ratio": 1.1331
+  },
+  {
    "period": "2026.06",
    "revenue": 5343.0,
    "op_income": 480.0,
@@ -35,35 +44,22 @@
    "op_margin": 0.0304,
    "roe": 0.0302,
    "debt_ratio": 1.0146
-  },
-  {
-   "period": "2025.06",
-   "revenue": 3487.0,
-   "op_income": 168.0,
-   "net_income": 86.0,
-   "op_margin": 0.0483,
-   "roe": 0.0226,
-   "debt_ratio": 0.9018999999999999
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 2551.0,
-  "per": 11.7,
-  "pbr": 0.26,
-  "dividend_yield": 0.0472,
+  "market_cap_eok": 2672.0,
+  "per": 6.71,
+  "pbr": 0.28,
+  "dividend_yield": 0.0451,
   "target": 42000.0,
   "recomm": 4.0,
-  "roe": 0.0604,
-  "debt_ratio": 1.2519,
-  "op_margin": 0.0898
+  "roe": 0.0458,
+  "debt_ratio": 1.1331,
+  "op_margin": 0.0109
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   33350.0
-  ],
   [
    "2025-11-21",
    31100.0
@@ -277,13 +273,17 @@
    28550.0
   ],
   [
-   "2026-11-23",
-   27550.0
+   "2026-11-27",
+   29000.0
+  ],
+  [
+   "2026-11-30",
+   28850.0
   ]
  ],
  "code": "007690",
  "name": "국도화학",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 209.0,
+   "op_income": 20.0,
+   "net_income": 43.0,
+   "op_margin": 0.0947,
+   "roe": 0.0298,
+   "debt_ratio": 2.0872
+  },
+  {
    "period": "2026.06",
    "revenue": 197.0,
    "op_income": 25.0,
@@ -35,32 +44,19 @@
    "op_margin": 0.1242,
    "roe": -0.0885,
    "debt_ratio": 2.2228
-  },
-  {
-   "period": "2025.06",
-   "revenue": 193.0,
-   "op_income": 28.0,
-   "net_income": 15.0,
-   "op_margin": 0.1471,
-   "roe": -0.061799999999999994,
-   "debt_ratio": 2.2555
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 661.0,
-  "per": 98.55,
-  "pbr": 0.49,
-  "roe": 0.0051,
-  "debt_ratio": 2.1766,
-  "op_margin": 0.125
+  "market_cap_eok": 757.0,
+  "per": 18.55,
+  "pbr": 0.55,
+  "roe": 0.0298,
+  "debt_ratio": 2.0872,
+  "op_margin": 0.0947
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   1080.0
-  ],
   [
    "2025-11-21",
    1021.0
@@ -274,13 +270,17 @@
    1101.0
   ],
   [
-   "2026-11-23",
-   1084.0
+   "2026-11-27",
+   1190.0
+  ],
+  [
+   "2026-11-30",
+   1243.0
   ]
  ],
  "code": "198440",
  "name": "강동씨앤엘",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

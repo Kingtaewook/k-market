@@ -47,12 +47,12 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 19397.0,
-  "per": 22.51,
-  "cns_per": 18.53,
+  "market_cap_eok": 20755.0,
+  "per": 24.09,
+  "cns_per": 19.83,
   "cns_eps": 3238.0,
-  "pbr": 1.23,
-  "dividend_yield": 0.0096,
+  "pbr": 1.32,
+  "dividend_yield": 0.0083,
   "target": 95833.0,
   "recomm": 4.0,
   "roe": 0.0594,
@@ -287,12 +287,8 @@
  "name": "NHN",
  "market": "KOSPI",
  "tracked": true,
- "as_of": "2026-11-27",
+ "as_of": "2026-11-30",
  "history": [
-  [
-   "2025-11-20",
-   32750.0
-  ],
   [
    "2025-11-21",
    32750.0
@@ -1288,35 +1284,55 @@
   [
    "2026-11-27",
    60000.0
+  ],
+  [
+   "2026-11-30",
+   64200.0
   ]
  ],
  "price": {
-  "close": 60000.0,
-  "r1m": 0.21212121212121215,
-  "r3m": -0.13916786226685796,
-  "pos52": 0.5221674876847291,
+  "close": 64200.0,
+  "r1m": 0.39413680781758953,
+  "r3m": -0.1359353970390309,
+  "pos52": 0.5911330049261084,
   "hi52": 89100.0,
   "lo52": 28200.0,
-  "vol20": 459642.6,
-  "last_date": "2026-11-27"
+  "vol20": 469416.95,
+  "last_date": "2026-11-30"
  },
  "disclosures": [
   {
+   "date": "2026-11-25",
+   "title": "엔에이치엔(주) [투자주의]투자경고종목 지정해제 및 재지정 예고",
+   "id": 201928982
+  },
+  {
    "date": "2026-11-23",
-   "title": "[기재정정]타인에대한채무보증결정",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123800697",
-   "impact": "중립"
+   "title": "엔에이치엔(주) (정정)타인에대한채무보증결정",
+   "id": 199160596
+  },
+  {
+   "date": "2026-11-16",
+   "title": "엔에이치엔(주) 기업설명회(IR) 개최(안내공시)",
+   "id": 192045390
+  },
+  {
+   "date": "2026-11-11",
+   "title": "엔에이치엔(주) 투자경고종목 지정",
+   "id": 186602736
+  },
+  {
+   "date": "2026-11-10",
+   "title": "엔에이치엔(주) [투자주의]투자경고종목 지정예고",
+   "id": 185245507
+  },
+  {
+   "date": "2026-11-10",
+   "title": "엔에이치엔(주) 연결재무제표기준영업(잠정)실적(공정공시)",
+   "id": 184800252
   }
  ],
  "flows": [
-  [
-   "2026-11-02",
-   -9623.0,
-   16363.0,
-   -6750.0,
-   47650.0,
-   0.1475
-  ],
   [
    "2026-11-03",
    -18670.0,
@@ -1467,72 +1483,80 @@
    241330.0,
    -155964.0,
    60000.0,
-   0.1463
+   0.1475
+  ],
+  [
+   "2026-11-30",
+   -54235.0,
+   60571.0,
+   -4881.0,
+   64200.0,
+   0.1459
   ]
  ],
  "news": [
   {
-   "date": "2026-11-27",
-   "time": "17:58",
-   "title": "하향 리포트 1000개 쏟아질 때 목표가 오른 '알짜 종목'은",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%98%ED%96%A5%20%EB%A6%AC%ED%8F%AC%ED%8A%B8%201000%EA%B0%9C%20%EC%8F%9F%EC%95%84%EC%A7%88%20%EB%95%8C%20%EB%AA%A9%ED%91%9C%EA%B0%80%20%EC%98%A4%EB%A5%B8%20%27%EC%95%8C%EC%A7%9C%20%EC%A2%85%EB%AA%A9%27%EC%9D%80",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-27",
-   "time": "15:36",
-   "title": "코스피 상승률 상위 50종목",
+   "date": "2026-11-30",
+   "time": "17:06",
+   "title": "증시요약(4) - 특징 종목(코스피)",
    "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%83%81%EC%8A%B9%EB%A5%A0%20%EC%83%81%EC%9C%84%2050%EC%A2%85%EB%AA%A9",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-27",
-   "time": "14:01",
-   "title": "오후 2:00 현재 코스피는 52:48으로 매도우위, 매도강세 업종은 의약품업(2.47%↑)",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%ED%9B%84%202%3A00%20%ED%98%84%EC%9E%AC%20%EC%BD%94%EC%8A%A4%ED%94%BC%EB%8A%94%2052%3A48%EC%9C%BC%EB%A1%9C%20%EB%A7%A4%EB%8F%84%EC%9A%B0%EC%9C%84%2C%20%EB%A7%A4%EB%8F%84%EA%B0%95%EC%84%B8%20%EC%97%85%EC%A2%85%EC%9D%80%20%EC%9D%98%EC%95%BD%ED%92%88%EC%97%85%282.47%25%E2%86%91%29",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%8B%9C%EC%9A%94%EC%95%BD%284%29%20-%20%ED%8A%B9%EC%A7%95%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-11-27",
-   "time": "14:01",
-   "title": "증권업(+10.17%↑)이 강세인 가운데, 코스피도 상승 흐름(+3.56%↑)",
-   "source": "서울경제",
+   "date": "2026-11-30",
+   "time": "11:36",
+   "title": "코스피 하락률 상위 20종목(직전 30분 기준)",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EA%B6%8C%EC%97%85%28%2B10.17%25%E2%86%91%29%EC%9D%B4%20%EA%B0%95%EC%84%B8%EC%9D%B8%20%EA%B0%80%EC%9A%B4%EB%8D%B0%2C%20%EC%BD%94%EC%8A%A4%ED%94%BC%EB%8F%84%20%EC%83%81%EC%8A%B9%20%ED%9D%90%EB%A6%84%28%2B3.56%25%E2%86%91%29",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%ED%95%98%EB%9D%BD%EB%A5%A0%20%EC%83%81%EC%9C%84%2020%EC%A2%85%EB%AA%A9%28%EC%A7%81%EC%A0%84%2030%EB%B6%84%20%EA%B8%B0%EC%A4%80%29",
+   "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-11-27",
-   "time": "13:01",
-   "title": "오후 1:00 현재 코스피는 53:47으로 매도우위, 매도강세 업종은 기계업(6.10%↑)",
-   "source": "서울경제",
+   "date": "2026-11-30",
+   "time": "11:22",
+   "title": "[1130시황레이더] NHN, 네오클라우드 기업으로 사업구조 개편 기대감 등",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%ED%9B%84%201%3A00%20%ED%98%84%EC%9E%AC%20%EC%BD%94%EC%8A%A4%ED%94%BC%EB%8A%94%2053%3A47%EC%9C%BC%EB%A1%9C%20%EB%A7%A4%EB%8F%84%EC%9A%B0%EC%9C%84%2C%20%EB%A7%A4%EB%8F%84%EA%B0%95%EC%84%B8%20%EC%97%85%EC%A2%85%EC%9D%80%20%EA%B8%B0%EA%B3%84%EC%97%85%286.10%25%E2%86%91%29",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B1130%EC%8B%9C%ED%99%A9%EB%A0%88%EC%9D%B4%EB%8D%94%5D%20NHN%2C%20%EB%84%A4%EC%98%A4%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C%20%EA%B8%B0%EC%97%85%EC%9C%BC%EB%A1%9C%20%EC%82%AC%EC%97%85%EA%B5%AC%EC%A1%B0%20%EA%B0%9C%ED%8E%B8%20%EA%B8%B0%EB%8C%80%EA%B0%90%20%EB%93%B1",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-11-27",
-   "time": "12:30",
-   "title": "오후 12:30 현재 코스피는 51:49으로 매도우위, 매도강세 업종은 의료정밀업(7.66%↑)",
-   "source": "서울경제",
+   "date": "2026-11-30",
+   "time": "11:19",
+   "title": "오전장 특징주★(코스피)",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%ED%9B%84%2012%3A30%20%ED%98%84%EC%9E%AC%20%EC%BD%94%EC%8A%A4%ED%94%BC%EB%8A%94%2051%3A49%EC%9C%BC%EB%A1%9C%20%EB%A7%A4%EB%8F%84%EC%9A%B0%EC%9C%84%2C%20%EB%A7%A4%EB%8F%84%EA%B0%95%EC%84%B8%20%EC%97%85%EC%A2%85%EC%9D%80%20%EC%9D%98%EB%A3%8C%EC%A0%95%EB%B0%80%EC%97%85%287.66%25%E2%86%91%29",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EC%A0%84%EC%9E%A5%20%ED%8A%B9%EC%A7%95%EC%A3%BC%E2%98%85%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "10:33",
+   "title": "NHN(181710) 소폭 상승세 +4.62%",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=NHN%28181710%29%20%EC%86%8C%ED%8F%AD%20%EC%83%81%EC%8A%B9%EC%84%B8%20%2B4.62%25",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "09:10",
+   "title": "대신證, \"NHN, 클라우드 재투자 사업성 높아?내년 영업익 24.9%↑ 전망\"",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%8C%80%EC%8B%A0%E8%AD%89%2C%20%22NHN%2C%20%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C%20%EC%9E%AC%ED%88%AC%EC%9E%90%20%EC%82%AC%EC%97%85%EC%84%B1%20%EB%86%92%EC%95%84%3F%EB%82%B4%EB%85%84%20%EC%98%81%EC%97%85%EC%9D%B5%2024.9%25%E2%86%91%20%EC%A0%84%EB%A7%9D%22",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"

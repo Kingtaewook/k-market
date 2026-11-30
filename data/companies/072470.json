@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 1660.0,
+   "op_income": 41.0,
+   "net_income": -99.0,
+   "op_margin": 0.0248,
+   "roe": 0.0161,
+   "debt_ratio": 1.6977000000000002
+  },
+  {
    "period": "2026.06",
    "revenue": 1773.0,
    "op_income": 15.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.0567,
    "roe": 0.0576,
    "debt_ratio": 1.6256
-  },
-  {
-   "period": "2025.06",
-   "revenue": 1831.0,
-   "op_income": 120.0,
-   "net_income": 23.0,
-   "op_margin": 0.06559999999999999,
-   "roe": -0.006,
-   "debt_ratio": 1.6503
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 390.0,
-  "per": 3.25,
-  "pbr": 0.27,
-  "dividend_yield": 0.0291,
-  "roe": 0.086,
-  "debt_ratio": 1.7123,
-  "op_margin": 0.008199999999999999
+  "market_cap_eok": 322.0,
+  "per": 14.19,
+  "pbr": 0.23,
+  "dividend_yield": 0.0366,
+  "roe": 0.0161,
+  "debt_ratio": 1.6977000000000002,
+  "op_margin": 0.0248
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   3575.0
-  ],
   [
    "2025-11-21",
    3305.0
@@ -275,13 +271,17 @@
    1951.0
   ],
   [
-   "2026-11-23",
-   2065.0
+   "2026-11-27",
+   1657.0
+  ],
+  [
+   "2026-11-30",
+   1703.0
   ]
  ],
  "code": "072470",
  "name": "우리산업홀딩스",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

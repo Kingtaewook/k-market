@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 349.0,
+   "op_income": -9.0,
+   "net_income": -27.0,
+   "op_margin": -0.0256,
+   "roe": 0.0473,
+   "debt_ratio": 1.3234000000000001
+  },
+  {
    "period": "2026.06",
    "revenue": 422.0,
    "op_income": -9.0,
@@ -35,34 +44,21 @@
    "op_margin": -0.0919,
    "roe": 0.2391,
    "debt_ratio": 2.1502
-  },
-  {
-   "period": "2025.06",
-   "revenue": 397.0,
-   "op_income": 27.0,
-   "net_income": 67.0,
-   "op_margin": 0.0677,
-   "roe": 0.27699999999999997,
-   "debt_ratio": 1.6533000000000002
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1871.0,
-  "per": 34.86,
-  "pbr": 1.87,
+  "market_cap_eok": 1975.0,
+  "per": 47.5,
+  "pbr": 2.05,
   "target": 10500.0,
   "recomm": 4.0,
-  "roe": 0.0594,
-  "debt_ratio": 1.1188,
-  "op_margin": -0.0203
+  "roe": 0.0473,
+  "debt_ratio": 1.3234000000000001,
+  "op_margin": -0.0256
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   10450.0
-  ],
   [
    "2025-11-21",
    10710.0
@@ -276,13 +272,17 @@
    10030.0
   ],
   [
-   "2026-11-23",
-   9900.0
+   "2026-11-27",
+   10140.0
+  ],
+  [
+   "2026-11-30",
+   10450.0
   ]
  ],
  "code": "080160",
  "name": "모두투어",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

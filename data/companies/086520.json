@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-20",
-   83100.0
-  ],
-  [
    "2025-11-21",
    78800.0
   ],
@@ -999,17 +995,21 @@
   [
    "2026-11-27",
    73400.0
+  ],
+  [
+   "2026-11-30",
+   75800.0
   ]
  ],
  "price": {
-  "close": 73400.0,
-  "r1m": -0.04551365409622887,
-  "r3m": -0.1862527716186253,
-  "pos52": 0.10445468509984639,
+  "close": 75800.0,
+  "r1m": 0.07062146892655363,
+  "r3m": -0.1697699890470975,
+  "pos52": 0.1228878648233487,
   "hi52": 190000.0,
   "lo52": 59800.0,
-  "vol20": 848140.85,
-  "last_date": "2026-11-27"
+  "vol20": 874306.15,
+  "last_date": "2026-11-30"
  },
  "quarters": [
   {
@@ -1059,10 +1059,10 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 99660.0,
+  "market_cap_eok": 102918.0,
   "per": 70.85,
-  "pbr": 4.46,
-  "dividend_yield": 0.0023,
+  "pbr": 4.61,
+  "dividend_yield": 0.0021,
   "roe": 0.07519999999999999,
   "debt_ratio": 1.2455,
   "op_margin": 0.0409
@@ -1071,67 +1071,67 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-11-27",
-   "time": "17:11",
-   "title": "증시요약(9) - 기술적 분석 특징주 A(코스닥)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%8B%9C%EC%9A%94%EC%95%BD%289%29%20-%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20A%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-27",
-   "time": "17:08",
-   "title": "증시요약(2) - 코스닥 마감시황",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%8B%9C%EC%9A%94%EC%95%BD%282%29%20-%20%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EB%A7%88%EA%B0%90%EC%8B%9C%ED%99%A9",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-27",
-   "time": "16:29",
-   "title": "증안펀드 기대감에 뛴 국내 증시…\"美 반도체주 뛰는지 확인 필요\"",
+   "date": "2026-11-30",
+   "time": "17:30",
+   "title": "제주창경, 4년간 37개사 실증 77건…첫 오픈이노베이션 펀드도 결성",
    "source": "머니투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%95%88%ED%8E%80%EB%93%9C%20%EA%B8%B0%EB%8C%80%EA%B0%90%EC%97%90%20%EB%9B%B4%20%EA%B5%AD%EB%82%B4%20%EC%A6%9D%EC%8B%9C%E2%80%A6%22%E7%BE%8E%20%EB%B0%98%EB%8F%84%EC%B2%B4%EC%A3%BC%20%EB%9B%B0%EB%8A%94%EC%A7%80%20%ED%99%95%EC%9D%B8%20%ED%95%84%EC%9A%94%22",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A0%9C%EC%A3%BC%EC%B0%BD%EA%B2%BD%2C%204%EB%85%84%EA%B0%84%2037%EA%B0%9C%EC%82%AC%20%EC%8B%A4%EC%A6%9D%2077%EA%B1%B4%E2%80%A6%EC%B2%AB%20%EC%98%A4%ED%94%88%EC%9D%B4%EB%85%B8%EB%B2%A0%EC%9D%B4%EC%85%98%20%ED%8E%80%EB%93%9C%EB%8F%84%20%EA%B2%B0%EC%84%B1",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-11-27",
-   "time": "16:07",
-   "title": "코스닥 8% 급등해 700선 탈환…외국인 1조 매수에 코스피도 4900선 [fn마감시황]",
-   "source": "파이낸셜",
+   "date": "2026-11-30",
+   "time": "17:00",
+   "title": "외국인 2.9조 ‘폭풍 매수’에 코스피 6% 급등…SK하이닉스 11%↑ [투자360]",
+   "source": "헤럴드경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%EB%8B%A5%208%25%20%EA%B8%89%EB%93%B1%ED%95%B4%20700%EC%84%A0%20%ED%83%88%ED%99%98%E2%80%A6%EC%99%B8%EA%B5%AD%EC%9D%B8%201%EC%A1%B0%20%EB%A7%A4%EC%88%98%EC%97%90%20%EC%BD%94%EC%8A%A4%ED%94%BC%EB%8F%84%204900%EC%84%A0%20%5Bfn%EB%A7%88%EA%B0%90%EC%8B%9C%ED%99%A9%5D",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EC%9D%B8%202.9%EC%A1%B0%20%E2%80%98%ED%8F%AD%ED%92%8D%20%EB%A7%A4%EC%88%98%E2%80%99%EC%97%90%20%EC%BD%94%EC%8A%A4%ED%94%BC%206%25%20%EA%B8%89%EB%93%B1%E2%80%A6SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%2011%25%E2%86%91%20%5B%ED%88%AC%EC%9E%90360%5D",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-11-27",
-   "time": "15:56",
-   "title": "\"코스닥 8%, 코스피 4% 쭉쭉\" 증안펀드 기대, 외인도 올라탔다",
+   "date": "2026-11-30",
+   "time": "16:55",
+   "title": "MSCI가 끌어올린 외인 매수…증안펀드가 바통 이어받을까",
    "source": "머니투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%22%EC%BD%94%EC%8A%A4%EB%8B%A5%208%25%2C%20%EC%BD%94%EC%8A%A4%ED%94%BC%204%25%20%EC%AD%89%EC%AD%89%22%20%EC%A6%9D%EC%95%88%ED%8E%80%EB%93%9C%20%EA%B8%B0%EB%8C%80%2C%20%EC%99%B8%EC%9D%B8%EB%8F%84%20%EC%98%AC%EB%9D%BC%ED%83%94%EB%8B%A4",
+   "url": "https://search.naver.com/search.naver?where=news&query=MSCI%EA%B0%80%20%EB%81%8C%EC%96%B4%EC%98%AC%EB%A6%B0%20%EC%99%B8%EC%9D%B8%20%EB%A7%A4%EC%88%98%E2%80%A6%EC%A6%9D%EC%95%88%ED%8E%80%EB%93%9C%EA%B0%80%20%EB%B0%94%ED%86%B5%20%EC%9D%B4%EC%96%B4%EB%B0%9B%EC%9D%84%EA%B9%8C",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-11-27",
-   "time": "15:53",
-   "title": "“빠져도 너무 빠졌다”…‘저가매수 유입’ 코스피 4%?코스닥 8% ‘쑥’ [줍줍 리포트]",
-   "source": "서울경제",
+   "date": "2026-11-30",
+   "time": "16:18",
+   "title": "\"장 막판 무슨 일\" 외인 폭풍매수, 코스피 6% 급등...뭐 샀나 보니",
+   "source": "머니투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%9C%EB%B9%A0%EC%A0%B8%EB%8F%84%20%EB%84%88%EB%AC%B4%20%EB%B9%A0%EC%A1%8C%EB%8B%A4%E2%80%9D%E2%80%A6%E2%80%98%EC%A0%80%EA%B0%80%EB%A7%A4%EC%88%98%20%EC%9C%A0%EC%9E%85%E2%80%99%20%EC%BD%94%EC%8A%A4%ED%94%BC%204%25%3F%EC%BD%94%EC%8A%A4%EB%8B%A5%208%25%20%E2%80%98%EC%91%A5%E2%80%99%20%5B%EC%A4%8D%EC%A4%8D%20%EB%A6%AC%ED%8F%AC%ED%8A%B8%5D",
+   "url": "https://search.naver.com/search.naver?where=news&query=%22%EC%9E%A5%20%EB%A7%89%ED%8C%90%20%EB%AC%B4%EC%8A%A8%20%EC%9D%BC%22%20%EC%99%B8%EC%9D%B8%20%ED%8F%AD%ED%92%8D%EB%A7%A4%EC%88%98%2C%20%EC%BD%94%EC%8A%A4%ED%94%BC%206%25%20%EA%B8%89%EB%93%B1...%EB%AD%90%20%EC%83%80%EB%82%98%20%EB%B3%B4%EB%8B%88",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "16:16",
+   "title": "코스피, 증안펀드 기대감에 6.2% 급등…'5천피' 탈환(종합)",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%A6%9D%EC%95%88%ED%8E%80%EB%93%9C%20%EA%B8%B0%EB%8C%80%EA%B0%90%EC%97%90%206.2%25%20%EA%B8%89%EB%93%B1%E2%80%A6%275%EC%B2%9C%ED%94%BC%27%20%ED%83%88%ED%99%98%28%EC%A2%85%ED%95%A9%29",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "15:45",
+   "title": "로봇주 약진에 코스닥 시총 순위 변동…1\u001a2위 격차 약 2조원(종합)",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%A1%9C%EB%B4%87%EC%A3%BC%20%EC%95%BD%EC%A7%84%EC%97%90%20%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EC%8B%9C%EC%B4%9D%20%EC%88%9C%EC%9C%84%20%EB%B3%80%EB%8F%99%E2%80%A61%1A2%EC%9C%84%20%EA%B2%A9%EC%B0%A8%20%EC%95%BD%202%EC%A1%B0%EC%9B%90%28%EC%A2%85%ED%95%A9%29",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
@@ -1140,36 +1140,16 @@
  "code": "086520",
  "name": "에코프로",
  "market": "KOSDAQ GLOBAL",
- "as_of": "2026-11-27",
+ "as_of": "2026-11-30",
  "disclosures": [
   {
    "date": "2026-11-26",
    "title": "대규모기업집단현황공시[분기별공시(대표회사용)]",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000428",
    "impact": "중립"
-  },
-  {
-   "date": "2026-11-24",
-   "title": "유상증자결정(종속회사의주요경영사항)",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124900892",
-   "impact": "주의"
-  },
-  {
-   "date": "2026-11-24",
-   "title": "[기재정정]유상증자결정(종속회사의주요경영사항)",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124900874",
-   "impact": "주의"
   }
  ],
  "flows": [
-  [
-   "2026-11-02",
-   -64554.0,
-   96463.0,
-   -32019.0,
-   74000.0,
-   0.18710000000000002
-  ],
   [
    "2026-11-03",
    -139081.0,
@@ -1320,7 +1300,15 @@
    359004.0,
    -582274.0,
    73400.0,
-   0.1757
+   0.1773
+  ],
+  [
+   "2026-11-30",
+   -93846.0,
+   82903.0,
+   9253.0,
+   75800.0,
+   0.1766
   ]
  ],
  "tracked": true

@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 1028.0,
+   "op_income": 16.0,
+   "net_income": -47.0,
+   "op_margin": 0.016,
+   "roe": 0.0611,
+   "debt_ratio": 1.0392000000000001
+  },
+  {
    "period": "2026.06",
    "revenue": 1190.0,
    "op_income": 133.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.013600000000000001,
    "roe": 0.0323,
    "debt_ratio": 1.0637999999999999
-  },
-  {
-   "period": "2025.06",
-   "revenue": 1003.0,
-   "op_income": 54.0,
-   "net_income": -19.0,
-   "op_margin": 0.054000000000000006,
-   "roe": 0.0271,
-   "debt_ratio": 1.0613
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1103.0,
-  "per": 19.49,
-  "pbr": 0.43,
-  "dividend_yield": 0.0189,
-  "roe": 0.0821,
-  "debt_ratio": 1.0428,
-  "op_margin": 0.11220000000000001
+  "market_cap_eok": 1201.0,
+  "per": 8.06,
+  "pbr": 0.47,
+  "dividend_yield": 0.0179,
+  "roe": 0.0611,
+  "debt_ratio": 1.0392000000000001,
+  "op_margin": 0.016
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   2890.0
-  ],
   [
    "2025-11-21",
    2790.0
@@ -275,13 +271,17 @@
    2750.0
   ],
   [
-   "2026-11-23",
-   2650.0
+   "2026-11-27",
+   2825.0
+  ],
+  [
+   "2026-11-30",
+   2885.0
   ]
  ],
  "code": "012610",
  "name": "경인양행",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

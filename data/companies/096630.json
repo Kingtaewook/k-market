@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 367.0,
+   "op_income": -36.0,
+   "net_income": -43.0,
+   "op_margin": -0.098,
+   "roe": 0.1636,
+   "debt_ratio": 0.7281
+  },
+  {
    "period": "2026.06",
    "revenue": 375.0,
    "op_income": -26.0,
@@ -20,47 +29,34 @@
   },
   {
    "period": "2025.12",
-   "revenue": 649.0,
-   "op_income": 42.0,
+   "revenue": 659.0,
+   "op_income": 25.0,
    "net_income": 219.0,
-   "op_margin": 0.064,
+   "op_margin": 0.0378,
    "roe": 0.49770000000000003,
    "debt_ratio": 0.9244
   },
   {
    "period": "2025.09",
-   "revenue": 668.0,
-   "op_income": 33.0,
+   "revenue": 664.0,
+   "op_income": 41.0,
    "net_income": 36.0,
-   "op_margin": 0.0493,
+   "op_margin": 0.062,
    "roe": 0.07150000000000001,
    "debt_ratio": 1.7178
-  },
-  {
-   "period": "2025.06",
-   "revenue": 630.0,
-   "op_income": 17.0,
-   "net_income": -41.0,
-   "op_margin": 0.0264,
-   "roe": -0.1182,
-   "debt_ratio": 1.9499000000000002
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 212.0,
-  "per": 1.09,
-  "pbr": 0.24,
-  "roe": 0.265,
-  "debt_ratio": 0.6572,
-  "op_margin": -0.06860000000000001
+  "market_cap_eok": 251.0,
+  "per": 2.16,
+  "pbr": 0.32,
+  "roe": 0.1636,
+  "debt_ratio": 0.7281,
+  "op_margin": -0.098
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   3010.0
-  ],
   [
    "2025-11-21",
    3085.0
@@ -274,13 +270,17 @@
    1364.0
   ],
   [
-   "2026-11-23",
-   1334.0
+   "2026-11-27",
+   1492.0
+  ],
+  [
+   "2026-11-30",
+   1578.0
   ]
  ],
  "code": "096630",
  "name": "에스코넥",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-20",
-   583000.0
-  ],
-  [
    "2025-11-21",
    555000.0
   ],
@@ -999,17 +995,21 @@
   [
    "2026-11-27",
    250000.0
+  ],
+  [
+   "2026-11-30",
+   256500.0
   ]
  ],
  "price": {
-  "close": 250000.0,
-  "r1m": -0.12126537785588754,
-  "r3m": -0.4529540481400438,
-  "pos52": 0.027384324834749764,
+  "close": 256500.0,
+  "r1m": -0.04646840148698883,
+  "r3m": -0.4293659621802002,
+  "pos52": 0.039660056657223795,
   "hi52": 765000.0,
   "lo52": 235500.0,
-  "vol20": 254515.65,
-  "last_date": "2026-11-27"
+  "vol20": 242378.0,
+  "last_date": "2026-11-30"
  },
  "quarters": [
   {
@@ -1059,83 +1059,83 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 262403.0,
-  "per": 10.48,
-  "pbr": 2.57,
-  "dividend_yield": 0.042300000000000004,
+  "market_cap_eok": 269226.0,
+  "per": 10.75,
+  "pbr": 2.63,
+  "dividend_yield": 0.04019999999999999,
   "roe": 0.2925,
   "debt_ratio": 1.7353999999999998,
   "op_margin": 0.1563,
-  "cns_per": 9.42,
+  "cns_per": 9.67,
   "cns_eps": 26531.0,
-  "target": 565565.0,
+  "target": 562522.0,
   "recomm": 4.0
  },
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
   {
-   "date": "2026-11-27",
-   "time": null,
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "source": "DART 공시",
-   "summary": "박용열",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000956",
-   "impact": "중립",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-11-27",
-   "time": null,
-   "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
-   "source": "DART 공시",
-   "summary": "HD현대중공업",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000039",
-   "impact": "중립",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-11-27",
-   "time": "16:22",
-   "title": "77억 깎아도 과하다…대법, HD현대중공업 과징금 소송 파기환송",
-   "source": "뉴스핌",
+   "date": "2026-11-30",
+   "time": "14:36",
+   "title": "HD현대중공업·한화오션 과징금 절반 깎았는데도… 대법, 공정위에 또 제동",
+   "source": "조선경제i",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=77%EC%96%B5%20%EA%B9%8E%EC%95%84%EB%8F%84%20%EA%B3%BC%ED%95%98%EB%8B%A4%E2%80%A6%EB%8C%80%EB%B2%95%2C%20HD%ED%98%84%EB%8C%80%EC%A4%91%EA%B3%B5%EC%97%85%20%EA%B3%BC%EC%A7%95%EA%B8%88%20%EC%86%8C%EC%86%A1%20%ED%8C%8C%EA%B8%B0%ED%99%98%EC%86%A1",
+   "url": "https://search.naver.com/search.naver?where=news&query=HD%ED%98%84%EB%8C%80%EC%A4%91%EA%B3%B5%EC%97%85%C2%B7%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98%20%EA%B3%BC%EC%A7%95%EA%B8%88%20%EC%A0%88%EB%B0%98%20%EA%B9%8E%EC%95%98%EB%8A%94%EB%8D%B0%EB%8F%84%E2%80%A6%20%EB%8C%80%EB%B2%95%2C%20%EA%B3%B5%EC%A0%95%EC%9C%84%EC%97%90%20%EB%98%90%20%EC%A0%9C%EB%8F%99",
    "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-11-27",
-   "time": "16:08",
-   "title": "대법 \"공정위, HD현대중공업 과징금 127억 원도 과중\" 제동",
-   "source": "연합뉴스TV",
-   "summary": "공정거래위원회가 HD현대중공업의 하도급법 위반에 대해 과징금을 줄여 다시 부과했지만, 대법원이 여전히 과중하다며 재판을 다시 하라고 판단했습니다. 법조계에 따르면 대법원 2부는 지난달 30일 HD현대중공업이 공정위를 상대로 낸 과징금...",
-   "url": "https://n.news.naver.com/mnews/article/422/0000930582",
-   "impact": "주의",
+   "date": "2026-11-30",
+   "time": "14:16",
+   "title": "HD하이드로젠, 국민성장펀드 수소 분야 1호 선정…4000억원 투자 유치",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=HD%ED%95%98%EC%9D%B4%EB%93%9C%EB%A1%9C%EC%A0%A0%2C%20%EA%B5%AD%EB%AF%BC%EC%84%B1%EC%9E%A5%ED%8E%80%EB%93%9C%20%EC%88%98%EC%86%8C%20%EB%B6%84%EC%95%BC%201%ED%98%B8%20%EC%84%A0%EC%A0%95%E2%80%A64000%EC%96%B5%EC%9B%90%20%ED%88%AC%EC%9E%90%20%EC%9C%A0%EC%B9%98",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "06:30",
+   "title": "\"이럴 거면 목표주가 왜 내놓나\"…증권사 '뒷북'에 개미들 황당 [한경우의 돈 되는 데이터]",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%22%EC%9D%B4%EB%9F%B4%20%EA%B1%B0%EB%A9%B4%20%EB%AA%A9%ED%91%9C%EC%A3%BC%EA%B0%80%20%EC%99%9C%20%EB%82%B4%EB%86%93%EB%82%98%22%E2%80%A6%EC%A6%9D%EA%B6%8C%EC%82%AC%20%27%EB%92%B7%EB%B6%81%27%EC%97%90%20%EA%B0%9C%EB%AF%B8%EB%93%A4%20%ED%99%A9%EB%8B%B9%20%5B%ED%95%9C%EA%B2%BD%EC%9A%B0%EC%9D%98%20%EB%8F%88%20%EB%90%98%EB%8A%94%20%EB%8D%B0%EC%9D%B4%ED%84%B0%5D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-11-29",
+   "time": "17:06",
+   "title": "'마스가'에 취했던 조선업…눈높이 하향",
+   "source": "매일경제",
+   "summary": "삼성중공업·HD현대중공업 증권가, 잇따라 목표가 낮춰 조선 업황 우려·中 공세 부담 조선주를 바라보는 눈높이가 낮아지는 분위기다. 중국 조선업체의 공격적인 행보에 대한 우려가 원인이다. 29일 증권업계에 따르면 신영증권은 최근...",
+   "url": "https://n.news.naver.com/mnews/article/009/0005770502",
+   "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-11-27",
-   "time": "13:57",
-   "title": "HD현대중공업, 임원ㆍ주요주주 특정증권등 소유주식수 변동",
-   "source": "인포스탁",
+   "date": "2026-11-29",
+   "time": "17:00",
+   "title": "조선주, 하루 5~8% 반등에도 11월은 ‘마이너스’…회복 열쇠는 본업",
+   "source": "이투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=HD%ED%98%84%EB%8C%80%EC%A4%91%EA%B3%B5%EC%97%85%2C%20%EC%9E%84%EC%9B%90%E3%86%8D%EC%A3%BC%EC%9A%94%EC%A3%BC%EC%A3%BC%20%ED%8A%B9%EC%A0%95%EC%A6%9D%EA%B6%8C%EB%93%B1%20%EC%86%8C%EC%9C%A0%EC%A3%BC%EC%8B%9D%EC%88%98%20%EB%B3%80%EB%8F%99",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A1%B0%EC%84%A0%EC%A3%BC%2C%20%ED%95%98%EB%A3%A8%205~8%25%20%EB%B0%98%EB%93%B1%EC%97%90%EB%8F%84%2011%EC%9B%94%EC%9D%80%20%E2%80%98%EB%A7%88%EC%9D%B4%EB%84%88%EC%8A%A4%E2%80%99%E2%80%A6%ED%9A%8C%EB%B3%B5%20%EC%97%B4%EC%87%A0%EB%8A%94%20%EB%B3%B8%EC%97%85",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-11-27",
-   "time": "12:39",
-   "title": "대법, HD현대중공업 ‘하도급법 위반’ 127억 과징금에 제동…시행령 개정 전후 과징금 격차 과도",
-   "source": "서울경제",
+   "date": "2026-11-28",
+   "time": "07:30",
+   "title": "50년 쌓은 HD현대 해양방산 '풀라인업' 전세계 누빈다[K방산 체크리스트]",
+   "source": "머니투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%8C%80%EB%B2%95%2C%20HD%ED%98%84%EB%8C%80%EC%A4%91%EA%B3%B5%EC%97%85%20%E2%80%98%ED%95%98%EB%8F%84%EA%B8%89%EB%B2%95%20%EC%9C%84%EB%B0%98%E2%80%99%20127%EC%96%B5%20%EA%B3%BC%EC%A7%95%EA%B8%88%EC%97%90%20%EC%A0%9C%EB%8F%99%E2%80%A6%EC%8B%9C%ED%96%89%EB%A0%B9%20%EA%B0%9C%EC%A0%95%20%EC%A0%84%ED%9B%84%20%EA%B3%BC%EC%A7%95%EA%B8%88%20%EA%B2%A9%EC%B0%A8%20%EA%B3%BC%EB%8F%84",
-   "impact": "주의",
+   "url": "https://search.naver.com/search.naver?where=news&query=50%EB%85%84%20%EC%8C%93%EC%9D%80%20HD%ED%98%84%EB%8C%80%20%ED%95%B4%EC%96%91%EB%B0%A9%EC%82%B0%20%27%ED%92%80%EB%9D%BC%EC%9D%B8%EC%97%85%27%20%EC%A0%84%EC%84%B8%EA%B3%84%20%EB%88%84%EB%B9%88%EB%8B%A4%5BK%EB%B0%A9%EC%82%B0%20%EC%B2%B4%ED%81%AC%EB%A6%AC%EC%8A%A4%ED%8A%B8%5D",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1143,7 +1143,7 @@
  "code": "329180",
  "name": "HD현대중공업",
  "market": "KOSPI",
- "as_of": "2026-11-27",
+ "as_of": "2026-11-30",
  "disclosures": [
   {
    "date": "2026-11-27",
@@ -1183,14 +1183,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-02",
-   -28710.0,
-   51739.0,
-   -24525.0,
-   287500.0,
-   0.1406
-  ],
   [
    "2026-11-03",
    -49050.0,
@@ -1341,7 +1333,15 @@
    6891.0,
    -3313.0,
    250000.0,
-   0.1386
+   0.1379
+  ],
+  [
+   "2026-11-30",
+   8660.0,
+   -17231.0,
+   8901.0,
+   256500.0,
+   0.138
   ]
  ],
  "tracked": true

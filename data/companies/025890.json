@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 138.0,
+   "op_income": -1.0,
+   "net_income": -2.0,
+   "op_margin": -0.0105,
+   "roe": -0.011899999999999999,
+   "debt_ratio": 0.3759
+  },
+  {
    "period": "2026.06",
    "revenue": 111.0,
    "op_income": 2.0,
@@ -35,31 +44,18 @@
    "op_margin": -0.0335,
    "roe": 0.030299999999999997,
    "debt_ratio": 0.1989
-  },
-  {
-   "period": "2025.06",
-   "revenue": 117.0,
-   "op_income": 4.0,
-   "net_income": 2.0,
-   "op_margin": 0.0304,
-   "roe": 0.0292,
-   "debt_ratio": 0.1673
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 288.0,
-  "pbr": 0.86,
-  "roe": -0.0146,
-  "debt_ratio": 0.2965,
-  "op_margin": 0.0138
+  "market_cap_eok": 279.0,
+  "pbr": 0.82,
+  "roe": -0.011899999999999999,
+  "debt_ratio": 0.3759,
+  "op_margin": -0.0105
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   1801.0
-  ],
   [
    "2025-11-21",
    1651.0
@@ -273,13 +269,17 @@
    2655.0
   ],
   [
-   "2026-11-23",
-   2585.0
+   "2026-11-27",
+   2515.0
+  ],
+  [
+   "2026-11-30",
+   2505.0
   ]
  ],
  "code": "025890",
  "name": "한국주강",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }

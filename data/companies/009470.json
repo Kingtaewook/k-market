@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 552.0,
+   "op_income": 18.0,
+   "net_income": 28.0,
+   "op_margin": 0.033,
+   "roe": 0.0707,
+   "debt_ratio": 0.46880000000000005
+  },
+  {
    "period": "2026.06",
    "revenue": 536.0,
    "op_income": 14.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.0572,
    "roe": 0.09789999999999999,
    "debt_ratio": 0.4838
-  },
-  {
-   "period": "2025.06",
-   "revenue": 592.0,
-   "op_income": 53.0,
-   "net_income": 58.0,
-   "op_margin": 0.0901,
-   "roe": 0.1423,
-   "debt_ratio": 0.5550999999999999
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1617.0,
-  "per": 17.13,
-  "pbr": 1.37,
-  "dividend_yield": 0.0245,
-  "roe": 0.059000000000000004,
-  "debt_ratio": 0.4526,
-  "op_margin": 0.0255
+  "market_cap_eok": 2030.0,
+  "per": 27.56,
+  "pbr": 1.75,
+  "dividend_yield": 0.0208,
+  "roe": 0.0707,
+  "debt_ratio": 0.46880000000000005,
+  "op_margin": 0.033
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   31850.0
-  ],
   [
    "2025-11-21",
    28200.0
@@ -275,13 +271,17 @@
    24700.0
   ],
   [
-   "2026-11-23",
-   24450.0
+   "2026-11-27",
+   28450.0
+  ],
+  [
+   "2026-11-30",
+   30700.0
   ]
  ],
  "code": "009470",
  "name": "삼화전기",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-23"
+ "as_of": "2026-11-30"
 }
