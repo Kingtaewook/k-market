@@ -1217,7 +1217,7 @@
     if (!el) return;
     if (!SB) { el.innerHTML = ""; return; }
     el.innerHTML = USER
-      ? `<a class="btn sm admin-btn bell" href="#/alerts" title="알람">🔔${UNREAD() ? `<b class="dot num">${UNREAD()}</b>` : ""}</a>${IS_ADMIN() ? `<button class="btn sm admin-btn ${PREVIEW() ? "primary" : ""}" id="preview" title="회원 화면 미리보기">👁<span class="lbl"> ${PREVIEW() ? "회원 화면 보는 중" : "회원 화면"}</span></button>` : ""}${IS_ADMIN() ? `<a class="btn sm admin-btn ${PENDING_N ? "primary" : ""}" href="#/admin" title="회원 관리">👥<span class="lbl"> 회원 관리</span>${PENDING_N ? ` <b class="num">${PENDING_N}</b>` : ""}</a>` : ""}<a class="btn sm" href="#/my">내 투자</a><button class="btn sm ghost" id="logout" title="${esc(USER.email)}">로그아웃</button>`
+      ? `${CAN_SIGNAL() ? `<a class="btn sm admin-btn" href="#/signals" title="신호">🎯</a>` : ""}<a class="btn sm admin-btn bell" href="#/alerts" title="알람">🔔${UNREAD() ? `<b class="dot num">${UNREAD()}</b>` : ""}</a>${IS_ADMIN() ? `<button class="btn sm admin-btn ${PREVIEW() ? "primary" : ""}" id="preview" title="회원 화면 미리보기">👁<span class="lbl"> ${PREVIEW() ? "회원 화면 보는 중" : "회원 화면"}</span></button>` : ""}${IS_ADMIN() ? `<a class="btn sm admin-btn ${PENDING_N ? "primary" : ""}" href="#/admin" title="회원 관리">👥<span class="lbl"> 회원 관리</span>${PENDING_N ? ` <b class="num">${PENDING_N}</b>` : ""}</a>` : ""}<a class="btn sm" href="#/my">내 투자</a><button class="btn sm ghost" id="logout" title="${esc(USER.email)}">로그아웃</button>`
       : `${APPROVAL() ? `<button class="btn sm" id="signup">회원가입</button>` : ""}<button class="btn sm primary" id="login">로그인</button>`;
     document.getElementById("signup")?.addEventListener("click", () => openAuth("signup"));
     document.getElementById("login")?.addEventListener("click", () => openAuth("login"));
@@ -1792,7 +1792,7 @@
   function pageAlerts() {
     const html = `<div class="page-head"><div><h1>알람</h1><p class="lede">관리자 공지와 관심종목 알람이 여기 쌓여요. 다 본 알람은 지울 수 있어요.</p></div>
       ${NOTIF.length ? `<button class="btn" id="al-clear">모두 지우기</button>` : ""}</div>
-      ${signalCard()}
+      ${CAN_SIGNAL() ? `<a class="card section" href="#/signals" style="display:block"><b>🎯 신호 모음 보기 →</b> <span class="muted" style="font-size:12.5px">눌림목 · 💎 다이아몬드 · 🥇 황금 다이아몬드 · 휴대폰 알림 켜기</span></a>` : ""}
       ${!PROFILE_OK ? `<div class="empty">알람 저장소 준비 중이에요.</div>` : NOTIF.length ? `<div class="alist">${NOTIF.map((n) => `<div class="card aitem ${n.created_at > seenAt() ? "new" : ""}">
         <span class="aic">${NICON[n.kind] || "🔔"}</span>
         <div class="abody">${n.link ? `<a href="${esc(n.link)}" ${/^https?:/.test(n.link) ? 'target="_blank" rel="noopener"' : ""}><b>${esc(n.title)}</b></a>` : `<b>${esc(n.title)}</b>`}
@@ -1820,6 +1820,60 @@
   async function sendNotif(userIds, kind, title, body, link) {
     if (!userIds.length) return { error: null };
     return SB.from("notifications").insert(userIds.map((u) => ({ user_id: u, kind, title, body: body || null, link: link || null })));
+  }
+
+
+  // ------------------------------------------------------------ 신호 모음 (실시간 신호 알림 허용 회원 + 관리자)
+  // 눌림목 · 💎 5분봉 다이아몬드 · 🥇 황금 다이아몬드(일봉)를 날짜·종류별로 정리. 휴대폰엔 "모였어요" 요약만 와요
+  const SIG_KIND = { diamond: ["💎", "5분봉 다이아몬드"], pullback: ["🎯", "눌림목"], golden: ["🥇", "황금 다이아몬드"] };
+  let SIGNALS = null, SIG_AT = 0;
+  async function loadSignals(force) {
+    if (!force && SIGNALS && Date.now() - SIG_AT < 60_000) return;
+    const since = new Date(Date.now() - 20 * 864e5).toISOString().slice(0, 10);
+    const r = await SB.from("signals").select("date,at,kind,code,name,price,info").gte("date", since).order("at", { ascending: false }).limit(1000);
+    if (!r.error) { SIGNALS = r.data; SIG_AT = Date.now(); }
+    else if (!SIGNALS) SIGNALS = [];
+  }
+  function sigDesc(x) {
+    const i = x.info || {}, b = i.base || {};
+    if (x.kind === "diamond") return `${esc(i.bar || "")}봉 <b class="up">+${i.rise}%</b> · 거래대금 ${i.amt}억 · 직전 봉 ${i.x}배`;
+    if (x.kind === "pullback") return `60분봉 5·10선 ${won(i.lo)}~${won(i.hi)} · 기준봉 ${esc(String(b.date || "").slice(5).replace("-", "/"))} 고가 +${b.high_pct ?? "?"}% · ${esc(i.trend || "")}`;
+    if (x.kind === "golden") return `기준봉 ${esc(i.base || "")} (거래량 평소의 ${i.vbase}배) → 눌림 ${esc(i.pull || "")} → 5일 고가 돌파`;
+    return "";
+  }
+  async function pageSignals(kind, day) {
+    if (!CAN_SIGNAL()) return `<div class="card empty" style="padding:28px">🎯 실시간 신호는 <b>관리자가 열어 준 회원</b>만 볼 수 있어요.</div>`;
+    await loadSignals();
+    const K = SIG_KIND[kind] ? kind : "all";
+    const days = [...new Set(SIGNALS.map((x) => x.date))].sort().reverse();
+    const d = day && days.includes(day) ? day : days[0];
+    const list = SIGNALS.filter((x) => x.date === d && (K === "all" || x.kind === K));
+    const cnt = (k) => SIGNALS.filter((x) => x.date === d && (k === "all" || x.kind === k)).length;
+    const tabs = [["all", "전체"], ...Object.entries(SIG_KIND).map(([k, [ic, l]]) => [k, `${ic} ${l}`]), ["watch", "👀 눌림목 관찰 후보"]];
+    let body;
+    if (kind === "watch") {
+      if (SIGNAL_CAND === null) { SIGNAL_CAND = []; SB.from("signal_cand").select("code,name,base,trend,inside,alerted_date,last_price").order("name").then((r) => { if (!r.error) { SIGNAL_CAND = r.data; rerender(); } }); }
+      body = SIGNAL_CAND.length ? `<div class="table-wrap"><table><thead><tr><th>종목</th><th class="r">현재가</th><th class="r">오늘</th><th>기준봉</th><th>추세</th><th>상태</th></tr></thead><tbody>
+        ${SIGNAL_CAND.map((c) => { const q = ALL[c.code] || {}; return `<tr class="link" data-go="#/company/${c.code}"><td>${logoMark(c.code, c.name)}<span class="stock-name">${esc(c.name)}</span></td>
+          <td class="r num">${isNum(q.close) ? won(q.close) : ""}</td><td class="r num ${cls(q.chg)}">${pct(q.chg, 2)}</td>
+          <td class="num">${esc(String(c.base?.date || "").slice(5).replace("-", "/"))} 고가 +${c.base?.high_pct ?? ""}%</td><td>${esc(c.trend || "")}</td>
+          <td>${c.alerted_date ? `<span class="badge acc">오늘 신호</span>` : c.inside ? `<span class="badge">구간 안</span>` : ""}</td></tr>`; }).join("")}</tbody></table></div>
+        <p class="muted" style="font-size:12px;margin-top:8px">매일 16:05 조건 검색으로 정해지고, 장중 1분마다 60분봉 5·10선 진입을 확인해요.</p>` : `<div class="empty">후보는 평일 16:05에 정해져요.</div>`;
+    } else {
+      body = list.length ? `<div class="table-wrap"><table><thead><tr><th>시각</th><th>신호</th><th>종목</th><th class="r">신호 가격</th><th class="r">지금</th><th class="r">신호 뒤</th><th>내용</th></tr></thead><tbody>
+        ${list.map((x) => { const q = ALL[x.code] || {}, after = isNum(q.close) && x.price ? q.close / x.price - 1 : null, [ic, l] = SIG_KIND[x.kind] || ["", x.kind];
+          return `<tr class="link" data-go="#/company/${x.code}"><td class="num muted">${x.kind === "golden" ? "장 마감" : esc(new Date(x.at).toLocaleTimeString("ko-KR", { hour: "2-digit", minute: "2-digit", hour12: false }))}</td>
+          <td><span class="badge">${ic} ${l}</span></td><td>${logoMark(x.code, x.name)}<span class="stock-name">${esc(x.name)}</span></td>
+          <td class="r num">${won(x.price)}</td><td class="r num">${isNum(q.close) ? won(q.close) : ""} <span class="${cls(q.chg)}">${pct(q.chg, 2)}</span></td>
+          <td class="r num ${cls(after)}"><b>${after === null ? "" : pct(after, 2)}</b></td><td style="font-size:12.5px">${sigDesc(x)}</td></tr>`; }).join("")}</tbody></table></div>`
+        : `<div class="empty">${d ? "이 날은 이 종류 신호가 없어요." : "아직 쌓인 신호가 없어요. 평일 장중에 조건이 맞으면 여기에 모여요."}</div>`;
+    }
+    return `<div class="page-head"><div><h1>🎯 신호</h1><p class="lede">조건에 맞은 종목이 종류별로 모여요. 휴대폰에는 "새 신호가 모였어요" 요약만 가요. 참고용 정보이며 매수·매도 권유가 아니에요.</p></div>
+        <button class="btn sm" id="sig-refresh">새로고침</button></div>
+      ${signalCard()}
+      <div class="seg" style="display:flex;flex-wrap:wrap;gap:4px">${tabs.map(([k, l]) => `<a class="${(kind === "watch" ? "watch" : K) === k ? "on" : ""}" href="#/signals/${k}${k !== "watch" && d ? "/" + d : ""}" style="padding:6px 10px">${l}${k !== "watch" ? ` <b class="num">${cnt(k)}</b>` : ""}</a>`).join("")}</div>
+      ${kind !== "watch" && days.length ? `<div class="chips section" style="margin-top:10px">${days.slice(0, 10).map((x) => `<a class="chip ${x === d ? "on" : ""}" href="#/signals/${K}/${x}">${x.slice(5).replace("-", "/")}</a>`).join("")}</div>` : ""}
+      <div class="card section">${body}</div>`;
   }
 
   // ------------------------------------------------------------ 관리자: 회원 관리
@@ -2073,6 +2127,7 @@
     else if (page === "news") html = pageNews();
     else if (page === "admin") html = await pageAdmin();
     else if (page === "alerts") html = USER ? pageAlerts() : gateCard("알람");
+    else if (page === "signals") html = USER ? await pageSignals(parts[1], parts[2]) : gateCard("신호");
     else if (page === "my") html = await pageMy(parts[1]);
     else if (page === "terms") html = pageTerms();
     else if (page === "brief") { if (!JOURNAL) { const m = await memberData(); if (m.journal || m.review) [JOURNAL, REVIEW] = [m.journal || { days: {} }, m.review || {}]; } html = pageBrief(parts[1], parts[2]); }
@@ -2080,7 +2135,8 @@
     $app.innerHTML = html;
     wireSearch("home-q"); wireSearch("q"); wireSearch("cq"); wireInstall(); wireGate();
     if (page === "admin") wireAdmin();
-    if (page === "alerts" && USER) wireAlerts();
+    if ((page === "alerts" || page === "signals") && USER) wireAlerts();
+    document.getElementById("sig-refresh")?.addEventListener("click", async () => { await loadSignals(true); SIGNAL_CAND = null; rerender(); });
     if (page === "market") wireMarket();
     if (page === "sectors" && !parts[1]) wireSectors();
     document.getElementById("tstar")?.addEventListener("click", (e) => toggleTheme(e.currentTarget).then(rerender));

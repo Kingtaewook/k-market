@@ -119,18 +119,11 @@ async function signalStep(admin: ReturnType<typeof createClient>, token: string,
     }).eq("code", c.code);
   }
   if (!hits.length) return { signal: 0 };
-  const { data: members } = await admin.from("profiles").select("id").eq("status", "approved").or("can_signal.eq.true,is_admin.eq.true");
-  const ids = (members || []).map((m) => m.id as string);
-  const won = (v: number) => Math.round(v).toLocaleString("ko-KR");
-  for (const { c, px, lo, hi } of hits) {
-    const b = c.base || {};
-    const title = `눌림목 진입: ${c.name} ${won(px)}원`;
-    const body = `60분봉 5·10선 사이(${won(lo)}~${won(hi)}) · 기준봉 ${String(b.date || "").slice(5).replace("-", "/")} 고가 +${b.high_pct ?? "?"}% · ${c.trend} · 참고용 정보예요`;
-    const link = `#/company/${c.code}`;
-    if (ids.length) await admin.from("notifications").insert(ids.map((u) => ({ user_id: u, kind: "signal", title, body, link })));
-    const sent = await sendPush(admin, ids, { title, body, url: link });
-    console.log("signal", c.code, c.name, px, "push", sent);
-  }
+  const now = new Date().toISOString();
+  await admin.from("signals").upsert(hits.map(({ c, px, lo, hi }) => ({
+    date, at: now, kind: "pullback", code: c.code, name: c.name, price: px,
+    info: { lo: Math.round(lo), hi: Math.round(hi), base: c.base, trend: c.trend },
+  })), { onConflict: "date,kind,code", ignoreDuplicates: true });
   return { signal: hits.length };
 }
 
@@ -166,20 +159,34 @@ async function diamondStep(admin: ReturnType<typeof createClient>, rows: Record<
   if (!top.length) return { diamond: 0 };
   const list: unknown[][] = await (await fetch(STOCKS_URL, { cache: "no-store" })).json().catch(() => []);
   const nameOf = Object.fromEntries(list.map((r) => [String(r[1]), String(r[0])]));
+  const t0 = `${String(Math.floor((hm - 5) / 60)).padStart(2, "0")}:${String((hm - 5) % 60).padStart(2, "0")}`;
+  const now = new Date().toISOString();
+  await admin.from("signals").upsert(top.map((h) => ({
+    date, at: now, kind: "diamond", code: h.code, name: nameOf[h.code] || h.code, price: h.px,
+    info: { bar: t0, rise: +((h.px / h.o - 1) * 100).toFixed(1), amt: Math.round(h.b / 1e8), x: +h.x.toFixed(1) },
+  })), { onConflict: "date,kind,code", ignoreDuplicates: true });
+  return { diamond: top.length };
+}
+
+// ---------------------------------------------------------------- 신호 요약 알림
+// 새 신호(아직 안 알린 것)가 있으면 "모였어요" 한 번만 → 사이트 알람 + 휴대폰 푸시. 10분에 한 번까지
+const KIND_LABEL: Record<string, string> = { diamond: "💎 다이아몬드", pullback: "🎯 눌림목", golden: "🥇 황금 다이아몬드" };
+async function flushSummary(admin: ReturnType<typeof createClient>, date: string) {
+  const { data: fresh } = await admin.from("signals").select("id, kind, name").eq("date", date).is("notified_at", null).order("at");
+  if (!fresh?.length) return 0;
+  const { data: last } = await admin.from("signals").select("notified_at").eq("date", date).not("notified_at", "is", null).order("notified_at", { ascending: false }).limit(1);
+  if (last?.[0]?.notified_at && Date.now() - new Date(last[0].notified_at).getTime() < 10 * 60_000) return 0;
+  const by: Record<string, string[]> = {};
+  for (const f of fresh) (by[f.kind] ||= []).push(f.name);
+  const title = `📊 새 신호 ${fresh.length}개가 모였어요`;
+  const body = Object.entries(by).map(([k, ns]) => `${KIND_LABEL[k] || k} ${ns.length} (${ns.slice(0, 3).join(", ")}${ns.length > 3 ? " 외" : ""})`).join(" · ") + " — 신호 화면에서 확인";
   const { data: members } = await admin.from("profiles").select("id").eq("status", "approved").or("can_signal.eq.true,is_admin.eq.true");
   const ids = (members || []).map((m) => m.id as string);
-  const won = (v: number) => Math.round(v).toLocaleString("ko-KR");
-  const t0 = `${String(Math.floor((hm - 5) / 60)).padStart(2, "0")}:${String((hm - 5) % 60).padStart(2, "0")}`;
-  for (const h of top) {
-    const name = nameOf[h.code] || h.code;
-    const title = `💎 5분봉 다이아몬드: ${name} ${won(h.px)}원`;
-    const body = `${t0}봉 +${((h.px / h.o - 1) * 100).toFixed(1)}% · 거래대금 ${won(h.b / 1e8)}억 · 직전 봉의 ${h.x.toFixed(1)}배 · 참고용 정보예요`;
-    const link = `#/company/${h.code}`;
-    if (ids.length) await admin.from("notifications").insert(ids.map((u) => ({ user_id: u, kind: "diamond", title, body, link })));
-    const sent = await sendPush(admin, ids, { title, body, url: link });
-    console.log("diamond", h.code, name, h.px, Math.round(h.b / 1e8), "push", sent);
-  }
-  return { diamond: top.length };
+  if (ids.length) await admin.from("notifications").insert(ids.map((u) => ({ user_id: u, kind: "signal", title, body, link: "#/signals" })));
+  const sent = await sendPush(admin, ids, { title, body, url: "#/signals", tag: "signals" });
+  await admin.from("signals").update({ notified_at: new Date().toISOString() }).in("id", fresh.map((f) => f.id));
+  console.log("summary", fresh.length, "push", sent);
+  return fresh.length;
 }
 
 Deno.serve(async (req) => {
@@ -240,6 +247,7 @@ Deno.serve(async (req) => {
     const market = nxt ? "NX" : "J";
     const date = kst.toISOString().slice(0, 10);
     const hhmm = kst.toISOString().slice(11, 16);
+    try { await flushSummary(admin, date); } catch (e) { console.log("summary 실패", String(e)); }  // 지난 분에 생긴 신호 요약 알림
 
     const nowIso = new Date().toISOString();
     const stamp = new Date(Date.now() + 9 * 3600_000).toISOString().slice(0, 16) + "+09:00";
