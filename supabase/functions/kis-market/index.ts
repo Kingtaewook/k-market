@@ -5,6 +5,7 @@
 // - 5분마다(정각 기준 0·5·10…분): 전 종목 시세 → live_cache id=1
 // 비밀 값: KIS_APP_KEY, KIS_APP_SECRET (kis-quote 와 같음). 예약 작업 확인용 열쇠는 DB 의 app_secret 표에만 있음
 import { createClient } from "jsr:@supabase/supabase-js@2";
+import webpush from "npm:web-push@3.6.7";
 
 const KIS = "https://openapi.koreainvestment.com:9443";
 const STOCKS_URL = "https://kingtaewook.github.io/k-market/data/stocks.json";
@@ -57,6 +58,82 @@ async function usdkrw(): Promise<{ rate: number; chg: number | null } | null> {
   return null;
 }
 
+// ---------------------------------------------------------------- 눌림목 실시간 알림
+// 후보(signal_cand: 매일 16:05 GitHub 작업이 저장) 의 현재가를 1분마다 받아
+// 60분봉 5·10 이동평균(확정 봉 + 지금 만들어지는 봉) 사이로 "들어오는 순간" 알림 → 사이트 알람 + 휴대폰 푸시
+// 받는 사람: 승인 회원 중 관리자가 '눌림목 알림'을 켜 준 회원 (+ 관리자). 한 종목은 하루 한 번만
+async function vapidKeys(admin: ReturnType<typeof createClient>) {
+  const { data } = await admin.from("app_secret").select("val").eq("id", "vapid_private").maybeSingle();
+  const { data: pub } = await admin.from("app_public").select("val").eq("id", "vapid_public").maybeSingle();
+  if (data?.val && pub?.val) return { publicKey: pub.val as string, privateKey: data.val as string };
+  const k = webpush.generateVAPIDKeys(); // 처음 한 번만 서버 안에서 만들고 보관 (사람이 볼 필요 없음)
+  await admin.from("app_secret").upsert({ id: "vapid_private", val: k.privateKey });
+  await admin.from("app_public").upsert({ id: "vapid_public", val: k.publicKey });
+  return k;
+}
+
+async function sendPush(admin: ReturnType<typeof createClient>, userIds: string[], payload: Record<string, string>) {
+  if (!userIds.length) return 0;
+  const keys = await vapidKeys(admin);
+  webpush.setVapidDetails("https://kingtaewook.github.io/k-market/", keys.publicKey, keys.privateKey);
+  const { data: subs } = await admin.from("push_subs").select("endpoint, p256dh, auth").in("user_id", userIds);
+  let ok = 0;
+  for (const s of subs || []) {
+    try {
+      await webpush.sendNotification({ endpoint: s.endpoint, keys: { p256dh: s.p256dh, auth: s.auth } }, JSON.stringify(payload), { TTL: 900 });
+      ok++;
+    } catch (e) {
+      const code = (e as { statusCode?: number }).statusCode;
+      if (code === 404 || code === 410) await admin.from("push_subs").delete().eq("endpoint", s.endpoint); // 해지된 기기
+      else console.log("push 실패", code, String(e).slice(0, 120));
+    }
+  }
+  return ok;
+}
+
+async function signalStep(admin: ReturnType<typeof createClient>, token: string, hm: number, date: string) {
+  const { data: cands } = await admin.from("signal_cand").select("*");
+  if (!cands?.length) return { signal: 0 };
+  const price: Record<string, number> = {};
+  for (let i = 0; i < cands.length; i += 30) {
+    const p: Record<string, string> = {};
+    cands.slice(i, i + 30).forEach((c, n) => { p[`FID_COND_MRKT_DIV_CODE_${n + 1}`] = "J"; p[`FID_INPUT_ISCD_${n + 1}`] = c.code; });
+    const j = await kisGet(token, "/uapi/domestic-stock/v1/quotations/intstock-multprice", "FHKST11300006", p);
+    for (const o of j.output || []) { const px = num(o.inter2_prpr); if (o.inter_shrn_iscd && px) price[o.inter_shrn_iscd] = px; }
+  }
+  const slot = Math.min(6, Math.max(0, Math.floor((hm - 540) / 60)));   // 0=9시봉 … 6=15시봉
+  const hits: { c: Record<string, any>; px: number; lo: number; hi: number }[] = [];
+  for (const c of cands) {
+    const px = price[c.code];
+    if (!px) continue;
+    let closes: number[] = Array.isArray(c.closes60) ? c.closes60.map(Number) : [];
+    if (c.slot !== null && c.slot !== slot && c.last_price && slot > c.slot) closes = [...closes, Number(c.last_price)].slice(-12); // 지난 봉 확정
+    if (closes.length < 9) continue;
+    const ma = (n: number) => (closes.slice(-(n - 1)).reduce((a, b) => a + b, 0) + px) / n;     // 지금 봉 = 현재가
+    const m5 = ma(5), m10 = ma(10), lo = Math.min(m5, m10), hi = Math.max(m5, m10);
+    const inside = px >= lo && px <= hi;
+    if (inside && !c.inside && c.alerted_date !== date) hits.push({ c, px, lo, hi });
+    await admin.from("signal_cand").update({
+      closes60: closes, slot, last_price: px, inside,
+      ...(inside && !c.inside && c.alerted_date !== date ? { alerted_date: date } : {}),
+    }).eq("code", c.code);
+  }
+  if (!hits.length) return { signal: 0 };
+  const { data: members } = await admin.from("profiles").select("id").eq("status", "approved").or("can_signal.eq.true,is_admin.eq.true");
+  const ids = (members || []).map((m) => m.id as string);
+  const won = (v: number) => Math.round(v).toLocaleString("ko-KR");
+  for (const { c, px, lo, hi } of hits) {
+    const b = c.base || {};
+    const title = `눌림목 진입: ${c.name} ${won(px)}원`;
+    const body = `60분봉 5·10선 사이(${won(lo)}~${won(hi)}) · 기준봉 ${String(b.date || "").slice(5).replace("-", "/")} 고가 +${b.high_pct ?? "?"}% · ${c.trend} · 참고용 정보예요`;
+    const link = `#/company/${c.code}`;
+    if (ids.length) await admin.from("notifications").insert(ids.map((u) => ({ user_id: u, kind: "signal", title, body, link })));
+    const sent = await sendPush(admin, ids, { title, body, url: link });
+    console.log("signal", c.code, c.name, px, "push", sent);
+  }
+  return { signal: hits.length };
+}
+
 Deno.serve(async (req) => {
   try {
     const admin = createClient(Deno.env.get("SUPABASE_URL")!, Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!);
@@ -71,6 +148,21 @@ Deno.serve(async (req) => {
 
     // 0) GitHub 작업을 제시간에 불러주기 (GitHub 자체 예약은 몇 시간씩 늦어서). 비밀 값 GH_DISPATCH_TOKEN 필요. 휴장일은 GitHub 쪽에서 알아서 건너뜀
     const gh = Deno.env.get("GH_DISPATCH_TOKEN");
+    // 점검용: ?check=gh → GitHub 열쇠가 통하는지 (작업은 실행하지 않음)
+    if (new URL(req.url).searchParams.get("check") === "gh") {
+      if (!gh) return json({ gh: "열쇠 없음" });
+      const g = await fetch("https://api.github.com/repos/Kingtaewook/k-market/actions/workflows", {
+        headers: { authorization: `Bearer ${gh}`, accept: "application/vnd.github+json", "user-agent": "k-market" },
+      });
+      return json({ gh: g.status, ok: g.ok });
+    }
+    // 점검용: ?check=push → 푸시 열쇠 준비(처음 한 번 만듦) + 관리자 기기로 시험 알림
+    if (new URL(req.url).searchParams.get("check") === "push") {
+      await vapidKeys(admin);
+      const { data: ad } = await admin.from("profiles").select("id").eq("is_admin", true);
+      const sent = await sendPush(admin, (ad || []).map((a) => a.id as string), { title: "K-Market 시험 알림", body: "휴대폰 알림이 잘 와요 👍", url: "#/alerts" });
+      return json({ push: "ready", sent });
+    }
     if (gh && day >= 1 && day <= 5) {
       const jobs: [string, Record<string, string>][] = [];
       if (hm === 538) jobs.push(["big-trades.yml", { until: "12:19" }]);   // 08:58 큰 체결 (오전)
@@ -81,6 +173,7 @@ Deno.serve(async (req) => {
       else if (hm >= 545 && hm <= 935 && (hm - 545) % 15 === 0) jobs.push(["update-data.yml", { mode: "live" }]);  // 09:05~15:35 15분마다
       if (hm === 947) jobs.push(["update-data.yml", { mode: "close" }]);   // 15:47 장 마감 전체
       if (hm === 1212) jobs.push(["update-data.yml", { mode: "nxt" }]);    // 20:12 NXT 마감
+      if (hm === 965) jobs.push(["screen.yml", { save: "yes" }]);          // 16:05 내일 눌림목 알림 후보 저장
       for (const [wf, inputs] of jobs) {
         try {
           const g = await fetch(`https://api.github.com/repos/Kingtaewook/k-market/actions/workflows/${wf}/dispatches`, {
@@ -126,6 +219,12 @@ Deno.serve(async (req) => {
       }
     }
     await admin.from("live_cache").upsert({ id: 2, data: { updated_at: stamp, date, idx, fx, series }, updated_at: nowIso });
+
+    // 3-1) [매분, 정규장 09:00~15:30] 눌림목 후보 확인 → 진입하면 알림
+    if (hm >= 540 && hm <= 930 && day >= 1 && day <= 5) {
+      try { const r = await signalStep(admin, token, hm, date); if (r.signal) console.log("signal hits", r.signal); }
+      catch (e) { console.log("signal 실패", String(e)); }
+    }
 
     // 4) [5분마다] 전 종목 시세 → live_cache id=1
     const { data: prevRow } = await admin.from("live_cache").select("data").eq("id", 1).maybeSingle();
