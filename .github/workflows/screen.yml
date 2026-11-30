@@ -33,6 +33,14 @@ jobs:
           SAVE_SIGNAL: ${{ inputs.save == 'yes' && '1' || '0' }}
           PYTHONUNBUFFERED: "1"
         run: python scripts/screen_pullback.py
+      - name: 황금 다이아몬드 (일봉) 저장
+        if: ${{ inputs.save == 'yes' }}
+        env:
+          SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
+          SAVE_SIGNAL: "1"
+          GOLDEN_ONLY: "1"
+          PYTHONUNBUFFERED: "1"
+        run: python scripts/screen_diamond.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:

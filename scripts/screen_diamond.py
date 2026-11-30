@@ -99,15 +99,21 @@ def golden(bars, day):
     return hits
 
 
+GOLDEN_ONLY = os.environ.get("GOLDEN_ONLY") == "1"  # 장 마감 뒤 저장용: 일봉 황금 다이아몬드만
+
+
 def run(row):
     name, code = row[0], row[1]
-    try:
-        b = bars5(minutes(code))
-    except Exception as e:  # noqa: BLE001
-        return {"code": code, "name": name, "error": str(e)[:60]}
-    if len(b) < 20:
-        return None
-    day = DAY or b[-1][0][:8]
+    if GOLDEN_ONLY:
+        b, day = [], ""
+    else:
+        try:
+            b = bars5(minutes(code))
+        except Exception as e:  # noqa: BLE001
+            return {"code": code, "name": name, "error": str(e)[:60]}
+        if len(b) < 20:
+            return None
+        day = DAY or b[-1][0][:8]
     g = None
     try:
         rows = [r for r in history(code, days=420) if r.get("close")]
@@ -116,7 +122,33 @@ def run(row):
             g = golden(db, db[-1][0][:8])
     except Exception as e:  # noqa: BLE001
         print(f"  [일봉] {name} 실패: {e}")
-    return {"code": code, "name": name, "nbars": len(b), "day": day, "d": diamond(b, day), "g": g}
+    return {"code": code, "name": name, "nbars": len(b), "day": day, "d": diamond(b, day) if b else [], "g": g}
+
+
+def save_golden(G):
+    """오늘 황금 다이아몬드(일봉)를 Supabase signals 표에 → kis-market 이 요약 알림"""
+    import requests
+    key = os.environ.get("SUPABASE_SERVICE_KEY")
+    if not key or not G:
+        print("[황금 저장] 건너뜀", "키 없음" if not key else "신호 없음")
+        return
+    today = dt.datetime.now(KST).date()
+    rows = []
+    for r in G:
+        h = r["g"][-1]
+        if h["t"] != f"{today:%m/%d}":
+            continue
+        rows.append({"date": today.isoformat(), "kind": "golden", "code": r["code"], "name": r["name"], "price": h["close"],
+                     "info": {"base": h["base"], "pull": h["pull"], "vbase": h["vbase"]}})
+    if not rows:
+        print("[황금 저장] 오늘 날짜 신호 없음")
+        return
+    p = requests.post("https://unqahkpxfasufcvpbeai.supabase.co/rest/v1/signals?on_conflict=date,kind,code",
+                      headers={"apikey": key, "Authorization": f"Bearer {key}", "Content-Type": "application/json",
+                               "Prefer": "resolution=ignore-duplicates,return=minimal"},
+                      data=json.dumps(rows, ensure_ascii=False), timeout=30)
+    p.raise_for_status()
+    print(f"[황금 저장] signals {len(rows)}종목")
 
 
 def main():
@@ -128,6 +160,8 @@ def main():
     ok = [r for r in res if not r.get("error")]
     short = [r for r in ok if r.get("g") is None]
     nb = sorted(r["nbars"] for r in ok)
+    if GOLDEN_ONLY:
+        ok = [r for r in res if not r.get("error")]
     print(f"대상 {len(listing)} · 분봉 받음 {len(ok)} · 오류 {len(errs)} · 5분봉 개수 중간값 {nb[len(nb)//2] if nb else 0} · 황금 계산 불가(봉 부족) {len(short)} · {time.time()-t0:.0f}초")
     if ok:
         print("검색한 날:", ok[0]["day"])
@@ -141,6 +175,8 @@ def main():
         print(f"{r['name']}({r['code']}) " + " / ".join(f"{h['t']} {h['close']:,.0f}원 (기준봉 {h['base']} 거래량 평소의 {h['vbase']}배 → 눌림 {h['pull']})" for h in r["g"]))
     both = sorted({r["name"] for r in D} & {r["name"] for r in G})
     print(f"\n=== 두 신호 모두 : {', '.join(both) or '없음'} ===")
+    if os.environ.get("SAVE_SIGNAL") == "1":
+        save_golden(G)
     Path("diamond_result.json").write_text(json.dumps({"diamond": D, "golden": G}, ensure_ascii=False, indent=1))
 
 
