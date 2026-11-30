@@ -134,6 +134,54 @@ async function signalStep(admin: ReturnType<typeof createClient>, token: string,
   return { signal: hits.length };
 }
 
+// ---------------------------------------------------------------- 5분봉 다이아몬드 실시간 (태욱 키움 수식)
+// 5분마다 받는 전 종목 시세(현재가·누적 거래대금) 두 번을 비교해 5분봉을 만듦 → 증권사 호출 추가 없음
+//   봉 거래대금 > 90억  and  현재가 > 5분 전 가격 × 1.02  and  현재가 <= 5분 전 가격 × 1.10  and  봉 거래대금 > 직전 봉 × 2
+// 상태는 live_cache id=3 (회원 화면은 읽지 않음). 09:05~09:10 봉부터 15:15~15:20 봉까지. 종목당 하루 한 번 알림
+const D_AMT = 90e8, D_RISE = 1.02, D_MULT = 2, D_MAX = 1.10, D_TOP = 10;
+async function diamondStep(admin: ReturnType<typeof createClient>, rows: Record<string, (number | null)[]>, hm: number, date: string) {
+  if (hm % 5 !== 0) return { diamond: 0 };
+  const { data: row } = await admin.from("live_cache").select("data").eq("id", 3).maybeSingle();
+  const st = (row?.data || {}) as Record<string, any>;
+  const same = st.date === date && hm - st.t === 5;
+  const px: Record<string, number> = {}, amt: Record<string, number> = {}, bar: Record<string, number> = {};
+  const hits: { code: string; px: number; o: number; b: number; x: number }[] = [];
+  for (const [code, r] of Object.entries(rows)) {
+    const p = r[0], a = r[2];
+    if (!p || a === null || a === undefined) continue;
+    px[code] = p; amt[code] = a;
+    if (!same || st.amt?.[code] === undefined) continue;
+    const b = a - st.amt[code], o = st.px[code];
+    if (b < 0 || !o) continue;
+    bar[code] = b;
+    const prev = st.bar?.[code];
+    if (hm >= 550 && hm <= 920 && prev > 0 && b > D_AMT && p > o * D_RISE && p <= o * D_MAX && b > prev * D_MULT && st.alerted?.[code] !== date)
+      hits.push({ code, px: p, o, b, x: b / prev });
+  }
+  hits.sort((a, b) => b.b - a.b);
+  const top = hits.slice(0, D_TOP);
+  const alerted = st.date === date ? { ...(st.alerted || {}) } : {};
+  for (const h of top) alerted[h.code] = date;
+  await admin.from("live_cache").upsert({ id: 3, data: { date, t: hm, px, amt, bar, alerted }, updated_at: new Date().toISOString() });
+  if (!top.length) return { diamond: 0 };
+  const list: unknown[][] = await (await fetch(STOCKS_URL, { cache: "no-store" })).json().catch(() => []);
+  const nameOf = Object.fromEntries(list.map((r) => [String(r[1]), String(r[0])]));
+  const { data: members } = await admin.from("profiles").select("id").eq("status", "approved").or("can_signal.eq.true,is_admin.eq.true");
+  const ids = (members || []).map((m) => m.id as string);
+  const won = (v: number) => Math.round(v).toLocaleString("ko-KR");
+  const t0 = `${String(Math.floor((hm - 5) / 60)).padStart(2, "0")}:${String((hm - 5) % 60).padStart(2, "0")}`;
+  for (const h of top) {
+    const name = nameOf[h.code] || h.code;
+    const title = `💎 5분봉 다이아몬드: ${name} ${won(h.px)}원`;
+    const body = `${t0}봉 +${((h.px / h.o - 1) * 100).toFixed(1)}% · 거래대금 ${won(h.b / 1e8)}억 · 직전 봉의 ${h.x.toFixed(1)}배 · 참고용 정보예요`;
+    const link = `#/company/${h.code}`;
+    if (ids.length) await admin.from("notifications").insert(ids.map((u) => ({ user_id: u, kind: "diamond", title, body, link })));
+    const sent = await sendPush(admin, ids, { title, body, url: link });
+    console.log("diamond", h.code, name, h.px, Math.round(h.b / 1e8), "push", sent);
+  }
+  return { diamond: top.length };
+}
+
 Deno.serve(async (req) => {
   try {
     const admin = createClient(Deno.env.get("SUPABASE_URL")!, Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!);
@@ -263,6 +311,11 @@ Deno.serve(async (req) => {
       try { await fetchChunk(k); } catch (e) { fails++; console.log("chunk", k, String(e)); }
     }
     if (got < 300 && !nxt) return json({ error: `받은 종목이 너무 적음(${got})`, fails }, 502);
+    // 5분봉 다이아몬드 (정규장 · 평일)
+    if (!nxt && day >= 1 && day <= 5) {
+      try { const d = await diamondStep(admin, rows, hm, date); if (d.diamond) console.log("diamond hits", d.diamond); }
+      catch (e) { console.log("diamond 실패", String(e)); }
+    }
     const data = {
       updated_at: stamp, date, session: nxt ? "nxt" : "regular", source: "한국투자증권" + (nxt ? " · NXT" : "") + " · 5분",
       kospi: idx.kospi || prev.kospi || null, idx, fx,
