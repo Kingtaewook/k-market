@@ -1076,6 +1076,28 @@
  "news": [
   {
    "date": "2026-12-01",
+   "time": "19:43",
+   "title": "[리포트 브리핑]산일전기, 'AI 논쟁 조정 과도. 4Q26 실적 집중, 상대적 밸류 매력' 목표가 185,000원 - LS증권",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%A6%AC%ED%8F%AC%ED%8A%B8%20%EB%B8%8C%EB%A6%AC%ED%95%91%5D%EC%82%B0%EC%9D%BC%EC%A0%84%EA%B8%B0%2C%20%27AI%20%EB%85%BC%EC%9F%81%20%EC%A1%B0%EC%A0%95%20%EA%B3%BC%EB%8F%84.%204Q26%20%EC%8B%A4%EC%A0%81%20%EC%A7%91%EC%A4%91%2C%20%EC%83%81%EB%8C%80%EC%A0%81%20%EB%B0%B8%EB%A5%98%20%EB%A7%A4%EB%A0%A5%27%20%EB%AA%A9%ED%91%9C%EA%B0%80%20185%2C",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "17:06",
+   "title": "증시요약(3) - 특징 테마",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%8B%9C%EC%9A%94%EC%95%BD%283%29%20-%20%ED%8A%B9%EC%A7%95%20%ED%85%8C%EB%A7%88",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-01",
    "time": "15:36",
    "title": "코스피 상승률 상위 50종목",
    "source": "인포스탁",
@@ -1113,28 +1135,6 @@
    "source": "공시",
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%B0%EC%9D%BC%EC%A0%84%EA%B8%B0%28%EC%A3%BC%29%20%EC%A3%BC%EC%8B%9D%EC%84%A0%EB%AC%BC%202%EB%8B%A8%EA%B3%84%20%EA%B0%80%EA%B2%A9%EC%A0%9C%ED%95%9C%ED%8F%AD%20%ED%99%95%EB%8C%80%EC%9A%94%EA%B1%B4%20%EB%8F%84%EB%8B%AC%28%EC%83%81%EC%8A%B9%29",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "09:02",
-   "title": "산일전기(062040) +6.98%, 지엔씨에너지 +5.20%, LS ELECTRIC +3.34%, 두산에너빌리티 +2.46%, 지투파워 +2.51%",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%B0%EC%9D%BC%EC%A0%84%EA%B8%B0%28062040%29%20%2B6.98%25%2C%20%EC%A7%80%EC%97%94%EC%94%A8%EC%97%90%EB%84%88%EC%A7%80%20%2B5.20%25%2C%20LS%20ELECTRIC%20%2B3.34%25%2C%20%EB%91%90%EC%82%B0%EC%97%90%EB%84%88",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-30",
-   "time": "11:31",
-   "title": "[장중수급포착] 산일전기, 외국인 6일 연속 순매수행진... 주가 +8.89%",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20%EC%82%B0%EC%9D%BC%EC%A0%84%EA%B8%B0%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%206%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%88%9C%EB%A7%A4%EC%88%98%ED%96%89%EC%A7%84...%20%EC%A3%BC%EA%B0%80%20%2B8.89%25",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"

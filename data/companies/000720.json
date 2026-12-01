@@ -1075,6 +1075,38 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-02",
+   "time": "06:20",
+   "title": "20대 집주인 줄었지만…공시가 12억 넘는 ‘영리치’ 40% 급증",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=20%EB%8C%80%20%EC%A7%91%EC%A3%BC%EC%9D%B8%20%EC%A4%84%EC%97%88%EC%A7%80%EB%A7%8C%E2%80%A6%EA%B3%B5%EC%8B%9C%EA%B0%80%2012%EC%96%B5%20%EB%84%98%EB%8A%94%20%E2%80%98%EC%98%81%EB%A6%AC%EC%B9%98%E2%80%99%2040%25%20%EA%B8%89%EC%A6%9D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "00:31",
+   "title": "공사장 위험구역 로봇이 점검… 500kg 자재 운반도",
+   "source": "동아일보",
+   "summary": "난달 12일 오후 경기 용인시 HMG건설기술연구원 마북연구단지. 현대건설과 현대엔지니어링의 연구개발(R&D) 조직인 이 연구원 내 기계실에서 사족(四足)보행 로봇 ‘스폿’이 정남철 책임연구원의 리모컨 조작에 따라 기계실 곳곳을 활보하기...",
+   "url": "https://n.news.naver.com/mnews/article/020/0003766674",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-01",
+   "time": null,
+   "title": "기타경영사항(자율공시)",
+   "source": "DART 공시",
+   "summary": "현대건설",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800508",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
    "date": "2026-12-01",
    "time": null,
    "title": "임원ㆍ주요주주특정증권등소유상황보고서",
@@ -1087,56 +1119,23 @@
   },
   {
    "date": "2026-12-01",
-   "time": "15:20",
-   "title": "GS건설·현대건설·현대엔지니어링, 건설로봇 현장 도입 확대 맞손",
-   "source": "아이뉴스24",
-   "summary": "GS건설과 현대건설, 현대엔지니어링이 건설로봇의 현장 도입을 확대하기 위해 손을 잡았다. 각 사가 보유한 기술과 현장 운영 경험을 공유하고 공동 실증부터 운영 모델 개발, 제도 개선까지 협력해 건설현장의 안전성과 생산성을 높인다는 방침이다....",
-   "url": "https://n.news.naver.com/mnews/article/031/0001080067",
+   "time": "18:10",
+   "title": "현대건설, 건설로봇 생태계 육성",
+   "source": "파이낸셜뉴스",
+   "summary": "원격 타워크레인과 무인 자재운반로봇을 현장에 투입해 온 현대건설이 건설로봇 확산을 위해 경쟁사와 손을 잡았다. 1일 건설업계에 따르면 현대건설은 현대엔지니어링과 함께 GS건설과 건설로봇 도입·확산 및 생태계 구축을 위한 업무협약(MOU)을...",
+   "url": "https://n.news.naver.com/mnews/article/014/0005612590",
    "impact": "중립",
    "auto": true
   },
   {
    "date": "2026-12-01",
-   "time": "13:07",
-   "title": "[TOP's Pick] [건설] IPARK현대산업개발, 강민석 대표 첫 행보 순천 방문 外",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5BTOP%27s%20Pick%5D%20%5B%EA%B1%B4%EC%84%A4%5D%20IPARK%ED%98%84%EB%8C%80%EC%82%B0%EC%97%85%EA%B0%9C%EB%B0%9C%2C%20%EA%B0%95%EB%AF%BC%EC%84%9D%20%EB%8C%80%ED%91%9C%20%EC%B2%AB%20%ED%96%89%EB%B3%B4%20%EC%88%9C%EC%B2%9C%20%EB%B0%A9%EB%AC%B8%20%E5%A4%96",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "11:03",
-   "title": "GS건설, 현대건설·현대엔지니어링과 건설로봇 협력",
-   "source": "디지털타임스",
-   "summary": "GS건설은 현대건설, 현대엔지니어링과 건설 로봇 도입·확산을 위한 업무협약(MOU)을 맺었다고 1일 밝혔다. 세 회사는 각자 보유한 시설과 건설 현장을 연계해 기술검증과 현장 실증을 공동으로 진행하고 다양한 현장에 대응할 수 있도록 건설 로봇...",
-   "url": "https://n.news.naver.com/mnews/article/029/0003062085",
-   "impact": "중립",
+   "time": "17:54",
+   "title": "현대건설, 1조7167억 ‘철산주공13단지’ 우선협상대상자 선정",
+   "source": "조선비즈",
+   "summary": "현대건설이 경기 광명시 철산주공13단지 재건축정비사업 우선협상대상자로 선정됐다고 1일 공시했다. 공사 예정 금액은 약 1조7167억원으로 현대건설 지분은 100%다. 철산주공13단지 재건축은 경기 광명시 철산동 241번지 일대 16만4632㎡ 부지에...",
+   "url": "https://n.news.naver.com/mnews/article/366/0001208651",
+   "impact": "긍정",
    "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "time": "10:32",
-   "title": "\"건설로봇 현장 도입 확산\"…GS건설·현대건설·현대ENG '맞손'",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%22%EA%B1%B4%EC%84%A4%EB%A1%9C%EB%B4%87%20%ED%98%84%EC%9E%A5%20%EB%8F%84%EC%9E%85%20%ED%99%95%EC%82%B0%22%E2%80%A6GS%EA%B1%B4%EC%84%A4%C2%B7%ED%98%84%EB%8C%80%EA%B1%B4%EC%84%A4%C2%B7%ED%98%84%EB%8C%80ENG%20%27%EB%A7%9E%EC%86%90%27",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "10:02",
-   "title": "현대건설, 임원ㆍ주요주주 특정증권등 소유주식수 변동",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%98%84%EB%8C%80%EA%B1%B4%EC%84%A4%2C%20%EC%9E%84%EC%9B%90%E3%86%8D%EC%A3%BC%EC%9A%94%EC%A3%BC%EC%A3%BC%20%ED%8A%B9%EC%A0%95%EC%A6%9D%EA%B6%8C%EB%93%B1%20%EC%86%8C%EC%9C%A0%EC%A3%BC%EC%8B%9D%EC%88%98%20%EB%B3%80%EB%8F%99",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "000720",
@@ -1144,6 +1143,12 @@
  "market": "KOSPI",
  "as_of": "2026-12-01",
  "disclosures": [
+  {
+   "date": "2026-12-01",
+   "title": "기타경영사항(자율공시)",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800508",
+   "impact": "중립"
+  },
   {
    "date": "2026-12-01",
    "title": "임원ㆍ주요주주특정증권등소유상황보고서",
@@ -1166,12 +1171,6 @@
    "date": "2026-11-27",
    "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000839",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-11-26",
-   "title": "특수관계인으로부터주식의취득",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000699",
    "impact": "중립"
   }
  ],

@@ -1076,6 +1076,17 @@
  "news": [
   {
    "date": "2026-12-01",
+   "time": "18:58",
+   "title": "86조 규모 ETF 종목 대이동…연말 증시수급 ‘변수’ 급부상",
+   "source": "파이낸셜",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=86%EC%A1%B0%20%EA%B7%9C%EB%AA%A8%20ETF%20%EC%A2%85%EB%AA%A9%20%EB%8C%80%EC%9D%B4%EB%8F%99%E2%80%A6%EC%97%B0%EB%A7%90%20%EC%A6%9D%EC%8B%9C%EC%88%98%EA%B8%89%20%E2%80%98%EB%B3%80%EC%88%98%E2%80%99%20%EA%B8%89%EB%B6%80%EC%83%81",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-01",
    "time": "09:01",
    "title": "LS에코에너지(229640) +9.22%, 가온전선 +3.48%, KBI메탈 +2.77%, LS +2.08%, 일진전기 +2.07%",
    "source": "인포스탁",
@@ -1126,17 +1137,6 @@
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20%EC%9D%BC%EC%A7%84%EC%A0%84%EA%B8%B0%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%205%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%88%9C%EB%A7%A4%EC%88%98%ED%96%89%EC%A7%84...%20%EC%A3%BC%EA%B0%80%20%2B1.97%25",
    "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-26",
-   "time": "09:02",
-   "title": "일진전기(103590) +3.94%, LS에코에너지 +3.75%, 가온전선 +3.44%, 대한전선 +2.91%, 대원전선 +2.63%",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%BC%EC%A7%84%EC%A0%84%EA%B8%B0%28103590%29%20%2B3.94%25%2C%20LS%EC%97%90%EC%BD%94%EC%97%90%EB%84%88%EC%A7%80%20%2B3.75%25%2C%20%EA%B0%80%EC%98%A8%EC%A0%84%EC%84%A0%20%2B3.44%25%2C%20%EB%8C%80%ED%95%9C%EC%A0%84%EC%84%A0%20%2B2.91",
-   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   }

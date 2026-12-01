@@ -1076,6 +1076,50 @@
  "news": [
   {
    "date": "2026-12-01",
+   "time": null,
+   "title": "최대주주등소유주식변동신고서",
+   "source": "DART 공시",
+   "summary": "삼성E&A",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800633",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "17:47",
+   "title": "자사주로 코스피 매물 9.6조 소화…‘매입 한도 완화’에 반등 탄력받나",
+   "source": "서울경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9E%90%EC%82%AC%EC%A3%BC%EB%A1%9C%20%EC%BD%94%EC%8A%A4%ED%94%BC%20%EB%A7%A4%EB%AC%BC%209.6%EC%A1%B0%20%EC%86%8C%ED%99%94%E2%80%A6%E2%80%98%EB%A7%A4%EC%9E%85%20%ED%95%9C%EB%8F%84%20%EC%99%84%ED%99%94%E2%80%99%EC%97%90%20%EB%B0%98%EB%93%B1%20%ED%83%84%EB%A0%A5%EB%B0%9B%EB%82%98",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "16:13",
+   "title": "삼성E&A, 최대주주등 소유주식수 15,504주 감소",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1E%26A%2C%20%EC%B5%9C%EB%8C%80%EC%A3%BC%EC%A3%BC%EB%93%B1%20%EC%86%8C%EC%9C%A0%EC%A3%BC%EC%8B%9D%EC%88%98%2015%2C504%EC%A3%BC%20%EA%B0%90%EC%86%8C",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "15:52",
+   "title": "코스피 외국인 순매수,도 상위20종목",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%8420%EC%A2%85%EB%AA%A9",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-01",
    "time": "10:55",
    "title": "MSCI 리밸런싱에 외인 '뭉칫돈'…내년 한진칼·삼성E&A 편입 가시권",
    "source": "뉴스핌",
@@ -1095,50 +1139,6 @@
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-30",
-   "time": null,
-   "title": "[기재정정]단일판매ㆍ공급계약체결",
-   "source": "DART 공시",
-   "summary": "삼성E&A",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800849",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-11-30",
-   "time": null,
-   "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
-   "source": "DART 공시",
-   "summary": "삼성E&A",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000355",
-   "impact": "중립",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-11-30",
-   "time": "16:24",
-   "title": "삼성이앤에이(주) (정정)단일판매ㆍ공급계약체결",
-   "source": "거래소 공시",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%9D%B4%EC%95%A4%EC%97%90%EC%9D%B4%28%EC%A3%BC%29%20%28%EC%A0%95%EC%A0%95%29%EB%8B%A8%EC%9D%BC%ED%8C%90%EB%A7%A4%E3%86%8D%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD%EC%B2%B4%EA%B2%B0",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-28",
-   "time": "09:00",
-   "title": "널뛰기 증시에도 달렸다…현대오토에버 29%·키움증권 24%↑[김근희의 증시랩업]",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%84%90%EB%9B%B0%EA%B8%B0%20%EC%A6%9D%EC%8B%9C%EC%97%90%EB%8F%84%20%EB%8B%AC%EB%A0%B8%EB%8B%A4%E2%80%A6%ED%98%84%EB%8C%80%EC%98%A4%ED%86%A0%EC%97%90%EB%B2%84%2029%25%C2%B7%ED%82%A4%EC%9B%80%EC%A6%9D%EA%B6%8C%2024%25%E2%86%91%5B%EA%B9%80%EA%B7%BC%ED%9D%AC%EC%9D%98%20%EC%A6%9D%EC%8B%9C%EB%9E%A9%EC%97%85%5D",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "028050",
@@ -1146,6 +1146,12 @@
  "market": "KOSPI",
  "as_of": "2026-12-01",
  "disclosures": [
+  {
+   "date": "2026-12-01",
+   "title": "최대주주등소유주식변동신고서",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800633",
+   "impact": "중립"
+  },
   {
    "date": "2026-11-30",
    "title": "[기재정정]단일판매ㆍ공급계약체결",
@@ -1162,12 +1168,6 @@
    "date": "2026-11-30",
    "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000355",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-11-27",
-   "title": "기타경영사항(자율공시)",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127800798",
    "impact": "중립"
   },
   {

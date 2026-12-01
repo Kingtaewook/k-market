@@ -1075,12 +1075,56 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-02",
+   "time": "06:00",
+   "title": "4거래일 12.5% 반등한 코스피, 5300선 안착 조건은?",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=4%EA%B1%B0%EB%9E%98%EC%9D%BC%2012.5%25%20%EB%B0%98%EB%93%B1%ED%95%9C%20%EC%BD%94%EC%8A%A4%ED%94%BC%2C%205300%EC%84%A0%20%EC%95%88%EC%B0%A9%20%EC%A1%B0%EA%B1%B4%EC%9D%80%3F",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "19:43",
+   "title": "[리포트 브리핑]효성중공업, 'AI 논쟁 조정 과도. 4Q26 실적 집중, 상대적 밸류 매력' 목표가 3,050,000원 - LS증권",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%A6%AC%ED%8F%AC%ED%8A%B8%20%EB%B8%8C%EB%A6%AC%ED%95%91%5D%ED%9A%A8%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85%2C%20%27AI%20%EB%85%BC%EC%9F%81%20%EC%A1%B0%EC%A0%95%20%EA%B3%BC%EB%8F%84.%204Q26%20%EC%8B%A4%EC%A0%81%20%EC%A7%91%EC%A4%91%2C%20%EC%83%81%EB%8C%80%EC%A0%81%20%EB%B0%B8%EB%A5%98%20%EB%A7%A4%EB%A0%A5%27%20%EB%AA%A9%ED%91%9C%EA%B0%80%203%2C0",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "16:02",
+   "title": "외국인 '사자' 지속…코스피, 1.2% 올라 4거래일째 상승(종합)",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EC%9D%B8%20%27%EC%82%AC%EC%9E%90%27%20%EC%A7%80%EC%86%8D%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%2C%201.2%25%20%EC%98%AC%EB%9D%BC%204%EA%B1%B0%EB%9E%98%EC%9D%BC%EC%A7%B8%20%EC%83%81%EC%8A%B9%28%EC%A2%85%ED%95%A9%29",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "15:52",
+   "title": "코스피 기관 순매수,도 상위20종목",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EA%B8%B0%EA%B4%80%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%8420%EC%A2%85%EB%AA%A9",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-01",
    "time": "15:43",
-   "title": "코스피, 美 훈풍·증안펀드 기대감에 4거래일째 상승",
+   "title": "코스피, 4거래일째 상승…외국인 9000억 넘게 쓸어 담았다",
    "source": "한국경제신문",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%E7%BE%8E%20%ED%9B%88%ED%92%8D%C2%B7%EC%A6%9D%EC%95%88%ED%8E%80%EB%93%9C%20%EA%B8%B0%EB%8C%80%EA%B0%90%EC%97%90%204%EA%B1%B0%EB%9E%98%EC%9D%BC%EC%A7%B8%20%EC%83%81%EC%8A%B9",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%204%EA%B1%B0%EB%9E%98%EC%9D%BC%EC%A7%B8%20%EC%83%81%EC%8A%B9%E2%80%A6%EC%99%B8%EA%B5%AD%EC%9D%B8%209000%EC%96%B5%20%EB%84%98%EA%B2%8C%20%EC%93%B8%EC%96%B4%20%EB%8B%B4%EC%95%98%EB%8B%A4",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
@@ -1092,50 +1136,6 @@
    "source": "뉴스핌",
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%ED%9A%A8%EC%84%B1%EA%B7%B8%EB%A3%B9%2C%20%EC%B0%BD%EB%A6%BD%2060%EC%A3%BC%EB%85%84%20%EB%A7%9E%EC%95%84%20%EC%B5%9C%EB%8C%80%20%EC%88%98%EC%A4%80%20%EC%8A%B9%EC%A7%84%20%EC%9D%B8%EC%82%AC%E2%80%A637%EB%AA%85%20%EC%8A%B9%EC%A7%84",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-30",
-   "time": "21:27",
-   "title": "'60돌' 효성 대규모 승진인사…김광오·구명신 사장 등 37명",
-   "source": "파이낸셜",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%2760%EB%8F%8C%27%20%ED%9A%A8%EC%84%B1%20%EB%8C%80%EA%B7%9C%EB%AA%A8%20%EC%8A%B9%EC%A7%84%EC%9D%B8%EC%82%AC%E2%80%A6%EA%B9%80%EA%B4%91%EC%98%A4%C2%B7%EA%B5%AC%EB%AA%85%EC%8B%A0%20%EC%82%AC%EC%9E%A5%20%EB%93%B1%2037%EB%AA%85",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-30",
-   "time": "19:36",
-   "title": "효성, 창립 60주년 맞아 임원 37명 승진…김광오 대표 내정",
-   "source": "파이낸셜",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%9A%A8%EC%84%B1%2C%20%EC%B0%BD%EB%A6%BD%2060%EC%A3%BC%EB%85%84%20%EB%A7%9E%EC%95%84%20%EC%9E%84%EC%9B%90%2037%EB%AA%85%20%EC%8A%B9%EC%A7%84%E2%80%A6%EA%B9%80%EA%B4%91%EC%98%A4%20%EB%8C%80%ED%91%9C%20%EB%82%B4%EC%A0%95",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-30",
-   "time": "18:31",
-   "title": "“성과에 보상” 효성, 창립 60돌 맞아 최대 규모 인사",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%9C%EC%84%B1%EA%B3%BC%EC%97%90%20%EB%B3%B4%EC%83%81%E2%80%9D%20%ED%9A%A8%EC%84%B1%2C%20%EC%B0%BD%EB%A6%BD%2060%EB%8F%8C%20%EB%A7%9E%EC%95%84%20%EC%B5%9C%EB%8C%80%20%EA%B7%9C%EB%AA%A8%20%EC%9D%B8%EC%82%AC",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-30",
-   "time": "16:35",
-   "title": "[인사] 효성그룹",
-   "source": "아시아 경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9D%B8%EC%82%AC%5D%20%ED%9A%A8%EC%84%B1%EA%B7%B8%EB%A3%B9",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"

@@ -1087,6 +1087,36 @@
   },
   {
    "date": "2026-12-01",
+   "time": "18:42",
+   "title": "“헤리티지 팝업” 빈폴, ‘한옥 오브 큐리오시티’ 운영",
+   "source": "스포츠동아",
+   "summary": "삼성물산 패션부문 ‘빈폴’이 내년 1월 10일까지 서울 종로구 소재 북촌에서 ‘한옥 오브 큐리오시티’를 운영한다. ‘서울 클래식’의 가치와 헤리티지를 집약한 팝업스토어로, 브랜드 정체성과 역사를 입체적으로 경험할 수 있다. ‘빈폴의...",
+   "url": "https://n.news.naver.com/mnews/article/382/0001307903",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-01",
+   "time": "16:29",
+   "title": "이촌동 209가구 재건축 수주전…IPARK현산, 에버랜드 조경 내세워",
+   "source": "머니투데이",
+   "summary": "IPARK현대산업개발이 서울 용산구 이촌동 강변강서아파트 재건축 수주전에서 삼성물산 리조트부문과 손잡았다. 용산정비창 전면1구역과 숙대입구역세권에 이어 한강변 재건축 단지로 조경 협업을 넓힌다. 1일 IPARK현대산업개발에 따르면 강변강서...",
+   "url": "https://n.news.naver.com/mnews/article/008/0005449088",
+   "impact": "긍정",
+   "auto": true
+  },
+  {
+   "date": "2026-12-01",
+   "time": "15:58",
+   "title": "삼성, 28년째 연말 이웃사랑..23개 관계사 임직원 힘 보탰다",
+   "source": "파이낸셜뉴스",
+   "summary": "삼성이 1999년 시작한 연말 이웃사랑 나눔을 28년째 이어갔다. 올해도 삼성전자와 삼성디스플레이, 삼성생명, 삼성물산 등 23개 관계사와 임직원이 힘을 보탠 가운데 첫해 100억원이던 성금은 2012년부터 매년 500억원으로 늘었고, 올해까지 누적...",
+   "url": "https://n.news.naver.com/mnews/article/014/0005612488",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-01",
    "time": "15:49",
    "title": "[테크스냅] 대한노인회\u001a시니어세상, 노인 복지제공 등 협력",
    "source": "연합뉴스",
@@ -1104,39 +1134,6 @@
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%202%25%EB%8C%80%20%EA%B0%95%EC%84%B8%EC%97%90%205300%EC%84%A0%E2%80%A6%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EB%A7%A4%EC%88%98%EC%84%B8",
    "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "13:32",
-   "title": "삼성, 연말 이웃사랑 성금 기탁…23개 관계사?임직원 기부 동참",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%2C%20%EC%97%B0%EB%A7%90%20%EC%9D%B4%EC%9B%83%EC%82%AC%EB%9E%91%20%EC%84%B1%EA%B8%88%20%EA%B8%B0%ED%83%81%E2%80%A623%EA%B0%9C%20%EA%B4%80%EA%B3%84%EC%82%AC%3F%EC%9E%84%EC%A7%81%EC%9B%90%20%EA%B8%B0%EB%B6%80%20%EB%8F%99%EC%B0%B8",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "13:12",
-   "title": "코스피, 외국인 ‘사자’에 2%대 상승…SK하닉 5%↑",
-   "source": "이데일리",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%E2%80%98%EC%82%AC%EC%9E%90%E2%80%99%EC%97%90%202%25%EB%8C%80%20%EC%83%81%EC%8A%B9%E2%80%A6SK%ED%95%98%EB%8B%89%205%25%E2%86%91",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "12:00",
-   "title": "삼성, 28년째 변함없는 ‘온정’…연말 이웃사랑성금 전달",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%2C%2028%EB%85%84%EC%A7%B8%20%EB%B3%80%ED%95%A8%EC%97%86%EB%8A%94%20%E2%80%98%EC%98%A8%EC%A0%95%E2%80%99%E2%80%A6%EC%97%B0%EB%A7%90%20%EC%9D%B4%EC%9B%83%EC%82%AC%EB%9E%91%EC%84%B1%EA%B8%88%20%EC%A0%84%EB%8B%AC",
-   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   }

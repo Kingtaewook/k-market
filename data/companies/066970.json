@@ -1073,6 +1073,50 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-02",
+   "time": null,
+   "title": "주요사항보고서(전환사채권발행결정)",
+   "source": "DART 공시",
+   "summary": "엘앤에프",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000440",
+   "impact": "주의",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-01",
+   "time": null,
+   "title": "자기교환사채만기전취득결정",
+   "source": "DART 공시",
+   "summary": "엘앤에프",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800887",
+   "impact": "주의",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "18:33",
+   "title": "(주)엘앤에프 전환사채권발행결정",
+   "source": "거래소 공시",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EC%97%98%EC%95%A4%EC%97%90%ED%94%84%20%EC%A0%84%ED%99%98%EC%82%AC%EC%B1%84%EA%B6%8C%EB%B0%9C%ED%96%89%EA%B2%B0%EC%A0%95",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "18:22",
+   "title": "(주)엘앤에프 자기 교환사채 만기전 취득 결정",
+   "source": "거래소 공시",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EC%97%98%EC%95%A4%EC%97%90%ED%94%84%20%EC%9E%90%EA%B8%B0%20%EA%B5%90%ED%99%98%EC%82%AC%EC%B1%84%20%EB%A7%8C%EA%B8%B0%EC%A0%84%20%EC%B7%A8%EB%93%9D%20%EA%B2%B0%EC%A0%95",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-01",
    "time": "09:08",
    "title": "삼성SDI(006400) +5.42%, 삼아알미늄 +5.22%, 상아프론테크 +4.65%, 대주전자재료 +4.66%, 엘앤에프 +2.94%",
@@ -1093,50 +1137,6 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-27",
-   "time": null,
-   "title": "유상증자또는주식관련사채등의발행결과(자율공시)",
-   "source": "DART 공시",
-   "summary": "엘앤에프",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127800945",
-   "impact": "주의",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-11-27",
-   "time": "17:10",
-   "title": "증시요약(4) - 특징 종목(코스피)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%8B%9C%EC%9A%94%EC%95%BD%284%29%20-%20%ED%8A%B9%EC%A7%95%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-27",
-   "time": "16:48",
-   "title": "(주)엘앤에프 유상증자 또는 주식관련사채 등의 발행결과(자율공시)",
-   "source": "거래소 공시",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EC%97%98%EC%95%A4%EC%97%90%ED%94%84%20%EC%9C%A0%EC%83%81%EC%A6%9D%EC%9E%90%20%EB%98%90%EB%8A%94%20%EC%A3%BC%EC%8B%9D%EA%B4%80%EB%A0%A8%EC%82%AC%EC%B1%84%20%EB%93%B1%EC%9D%98%20%EB%B0%9C%ED%96%89%EA%B2%B0%EA%B3%BC%28%EC%9E%90%EC%9C%A8%EA%B3%B5%EC%8B%9C%29",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-27",
-   "time": "11:39",
-   "title": "[1127시황레이더] 엘앤에프, 총 200억원 규모 CB 발행 결정 등에 급등",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B1127%EC%8B%9C%ED%99%A9%EB%A0%88%EC%9D%B4%EB%8D%94%5D%20%EC%97%98%EC%95%A4%EC%97%90%ED%94%84%2C%20%EC%B4%9D%20200%EC%96%B5%EC%9B%90%20%EA%B7%9C%EB%AA%A8%20CB%20%EB%B0%9C%ED%96%89%20%EA%B2%B0%EC%A0%95%20%EB%93%B1%EC%97%90%20%EA%B8%89%EB%93%B1",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "066970",
@@ -1144,6 +1144,18 @@
  "market": "KOSPI",
  "as_of": "2026-12-01",
  "disclosures": [
+  {
+   "date": "2026-12-02",
+   "title": "주요사항보고서(전환사채권발행결정)",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000440",
+   "impact": "주의"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "자기교환사채만기전취득결정",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800887",
+   "impact": "주의"
+  },
   {
    "date": "2026-11-27",
    "title": "유상증자또는주식관련사채등의발행결과(자율공시)",
@@ -1154,30 +1166,6 @@
    "date": "2026-11-27",
    "title": "유상증자또는주식관련사채등의발행결과(자율공시)",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127800938",
-   "impact": "주의"
-  },
-  {
-   "date": "2026-11-26",
-   "title": "주요사항보고서(전환사채권발행결정)",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000731",
-   "impact": "주의"
-  },
-  {
-   "date": "2026-11-26",
-   "title": "주요사항보고서(자본으로인정되는채무증권발행결정)",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000749",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-11-26",
-   "title": "주요사항보고서(전환사채권발행결정)",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000724",
-   "impact": "주의"
-  },
-  {
-   "date": "2026-11-26",
-   "title": "[기재정정]주요사항보고서(전환사채권발행결정)",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000706",
    "impact": "주의"
   }
  ],

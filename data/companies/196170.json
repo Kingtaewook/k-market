@@ -1075,68 +1075,67 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-01",
-   "time": "15:43",
-   "title": "코스피, 美 훈풍·증안펀드 기대감에 4거래일째 상승",
-   "source": "한국경제신문",
+   "date": "2026-12-02",
+   "time": "08:15",
+   "title": "[AI MY 증시전망] 美 기술주 훈풍에 코스피 상승 기대",
+   "source": "뉴스핌",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%E7%BE%8E%20%ED%9B%88%ED%92%8D%C2%B7%EC%A6%9D%EC%95%88%ED%8E%80%EB%93%9C%20%EA%B8%B0%EB%8C%80%EA%B0%90%EC%97%90%204%EA%B1%B0%EB%9E%98%EC%9D%BC%EC%A7%B8%20%EC%83%81%EC%8A%B9",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5BAI%20MY%20%EC%A6%9D%EC%8B%9C%EC%A0%84%EB%A7%9D%5D%20%E7%BE%8E%20%EA%B8%B0%EC%88%A0%EC%A3%BC%20%ED%9B%88%ED%92%8D%EC%97%90%20%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%83%81%EC%8A%B9%20%EA%B8%B0%EB%8C%80",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-01",
-   "time": "15:00",
-   "title": "제18회 대한민국코스닥대상 국무총리상에 파마리서치",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A0%9C18%ED%9A%8C%20%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%BD%94%EC%8A%A4%EB%8B%A5%EB%8C%80%EC%83%81%20%EA%B5%AD%EB%AC%B4%EC%B4%9D%EB%A6%AC%EC%83%81%EC%97%90%20%ED%8C%8C%EB%A7%88%EB%A6%AC%EC%84%9C%EC%B9%98",
+   "time": "18:25",
+   "title": "코스닥협회, '대한민국코스닥대상 시상식' 개최",
+   "source": "한국경제TV",
+   "summary": "S> 코스닥협회·중소기업벤처부 주최 S> 국무총리상에 파마리서치 S> 중기부 장관상에 알테오젠 S> 9개부문 14개 기업 시상 S> 기술개발·ESG경영 등 심사 S> 수상 기업에 우대금리 등 금융혜택 제18회 대한민국코스닥대상에서 '파마리서치'가 최고상인...",
+   "url": "https://n.news.naver.com/mnews/article/215/0001274635",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
+   "auto": true
   },
   {
    "date": "2026-12-01",
-   "time": "15:00",
-   "title": "파마리서치, 코스닥대상 국무총리상…올해 최고 코스닥 기업",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%8C%8C%EB%A7%88%EB%A6%AC%EC%84%9C%EC%B9%98%2C%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EB%8C%80%EC%83%81%20%EA%B5%AD%EB%AC%B4%EC%B4%9D%EB%A6%AC%EC%83%81%E2%80%A6%EC%98%AC%ED%95%B4%20%EC%B5%9C%EA%B3%A0%20%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EA%B8%B0%EC%97%85",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "14:20",
-   "title": "1억원 이상 매도체결 상위 20 종목(코스닥)",
+   "time": "18:05",
+   "title": "주식대차거래 상환 상위종목(코스닥)",
    "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EB%8F%84%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A3%BC%EC%8B%9D%EB%8C%80%EC%B0%A8%EA%B1%B0%EB%9E%98%20%EC%83%81%ED%99%98%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-01",
-   "time": "13:47",
-   "title": "코스피, 2%대 강세에 5300선…외국인 매수세",
-   "source": "아시아 경제",
+   "time": "17:20",
+   "title": "증안펀드 '20조+α' 기대감 속 코스닥 바이오 대형주도 들썩",
+   "source": "파이낸셜",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%202%25%EB%8C%80%20%EA%B0%95%EC%84%B8%EC%97%90%205300%EC%84%A0%E2%80%A6%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EB%A7%A4%EC%88%98%EC%84%B8",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%95%88%ED%8E%80%EB%93%9C%20%2720%EC%A1%B0%2B%CE%B1%27%20%EA%B8%B0%EB%8C%80%EA%B0%90%20%EC%86%8D%20%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EB%B0%94%EC%9D%B4%EC%98%A4%20%EB%8C%80%ED%98%95%EC%A3%BC%EB%8F%84%20%EB%93%A4%EC%8D%A9",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "17:06",
+   "title": "증시요약(2) - 코스닥 마감시황",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%8B%9C%EC%9A%94%EC%95%BD%282%29%20-%20%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EB%A7%88%EA%B0%90%EC%8B%9C%ED%99%A9",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "17:01",
+   "title": "코스피 4거래일 연속 상승…외국인 ‘사자’에 5280선 회복 [투자360]",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%204%EA%B1%B0%EB%9E%98%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%83%81%EC%8A%B9%E2%80%A6%EC%99%B8%EA%B5%AD%EC%9D%B8%20%E2%80%98%EC%82%AC%EC%9E%90%E2%80%99%EC%97%90%205280%EC%84%A0%20%ED%9A%8C%EB%B3%B5%20%5B%ED%88%AC%EC%9E%90360%5D",
    "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "11:32",
-   "title": "\"버티면 구조대 올까요\" 코스피 추가 반등 vs 차익실현...애타는 개미",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%22%EB%B2%84%ED%8B%B0%EB%A9%B4%20%EA%B5%AC%EC%A1%B0%EB%8C%80%20%EC%98%AC%EA%B9%8C%EC%9A%94%22%20%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%B6%94%EA%B0%80%20%EB%B0%98%EB%93%B1%20vs%20%EC%B0%A8%EC%9D%B5%EC%8B%A4%ED%98%84...%EC%95%A0%ED%83%80%EB%8A%94%20%EA%B0%9C%EB%AF%B8",
-   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1147,10 +1146,34 @@
  "as_of": "2026-12-01",
  "disclosures": [
   {
+   "date": "2026-11-27",
+   "title": "(주)알테오젠 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(상승)",
+   "id": 206007503
+  },
+  {
    "date": "2026-11-26",
-   "title": "투자판단관련주요경영사항 (ALTB4 라이선스 계약 파트너사 MSD로부터 판매 마일스톤 수령 예정)",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126900206",
-   "impact": "중립"
+   "title": "(주)알테오젠 투자판단 관련 주요경영사항(ALTB4 라이선스 계약 파트너사 MSD로부터 판매 마일스톤 수령 예정)",
+   "id": 203257828
+  },
+  {
+   "date": "2026-11-20",
+   "title": "(주)알테오젠 (정정)전환주식의 전환가액 조정",
+   "id": 197674029
+  },
+  {
+   "date": "2026-11-20",
+   "title": "(주)알테오젠 전환주식의 전환가액 조정",
+   "id": 197332527
+  },
+  {
+   "date": "2026-11-19",
+   "title": "(주)알테오젠 추가상장(주식매수선택권행사)",
+   "id": 195859913
+  },
+  {
+   "date": "2026-11-12",
+   "title": "(주)알테오젠 (정정)회사합병 결정(소규모합병)",
+   "id": 187873145
   }
  ],
  "flows": [

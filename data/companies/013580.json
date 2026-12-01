@@ -1074,6 +1074,16 @@
  "news": [
   {
    "date": "2026-12-01",
+   "time": "16:19",
+   "title": "계룡건설, 연말 맞아 희망 나눔캠페인 동참…성금 2억원 전달",
+   "source": "이데일리",
+   "summary": "계룡건설이 연말을 맞아 지역사회 취약계층을 위한 성금을 기탁했다. 이승찬(가운데) 계룡건설 회장이 1일 대전시청 남문광장에서 열린 '희망 2027 나눔캠페인 출범식 및 사랑의 온도탑 제막식'에서 성금 2억원을 전달하고 기념 사진을 촬영하고 있다....",
+   "url": "https://n.news.naver.com/mnews/article/018/0006418367",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-01",
    "time": "13:33",
    "title": "계룡건설(013580) 소폭 상승세 +5.62%",
    "source": "인포스탁",
@@ -1124,17 +1134,6 @@
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%ED%95%98%EB%9D%BD%EB%A5%A0%20%EC%83%81%EC%9C%84%2020%EC%A2%85%EB%AA%A9%28%EC%A7%81%EC%A0%84%2030%EB%B6%84%20%EA%B8%B0%EC%A4%80%29",
    "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-26",
-   "time": "12:00",
-   "title": "코스피 상승률 상위 50종목",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%83%81%EC%8A%B9%EB%A5%A0%20%EC%83%81%EC%9C%84%2050%EC%A2%85%EB%AA%A9",
-   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   }

@@ -1074,6 +1074,37 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-02",
+   "time": "08:12",
+   "title": "[증시키워드] 스페이스X 호재에 24% 뛴 비나텍…SK하이닉스, 美 공장 연내 착공 부인",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%A6%9D%EC%8B%9C%ED%82%A4%EC%9B%8C%EB%93%9C%5D%20%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4X%20%ED%98%B8%EC%9E%AC%EC%97%90%2024%25%20%EB%9B%B4%20%EB%B9%84%EB%82%98%ED%85%8D%E2%80%A6SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%2C%20%E7%BE%8E%20%EA%B3%B5%EC%9E%A5%20%EC%97%B0%EB%82%B4%20%EC%B0%A9%EA%B3%B5%20%EB%B6%80%EC%9D%B8",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "06:01",
+   "title": "[테크다이브] 다가오는 전고체 시대, 아직 해결 못한 난제는 '가압'",
+   "source": "디지털데일리",
+   "summary": "오랜 기간 '꿈의 배터리'로 불려왔던 전고체 배터리의 상용화가 머지않았습니다. 삼성SDI는 내년 하반기 양산을 목표로 준비에 나서고 있고, LG에너지솔루션과 SK온 등 국내 배터리 업체들의 개발에도 속도가 붙고 있는 상황이죠. 전고체 배터리는 기존...",
+   "url": "https://n.news.naver.com/mnews/article/138/0002250596",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-02",
+   "time": "05:29",
+   "title": "\"삼성SDI, 전기차 배터리 넘어 ESS로…내년 영업익 1.7兆\" iM증권",
+   "source": "파이낸셜뉴스",
+   "summary": "삼성SDI의 에너지저장장치(ESS) 사업이 전기차용 배터리를 넘어 새로운 주력 사업으로 부상하고 있다. 올해 4·4분기 ESS 매출이 처음으로 자동차 전지 매출을 추월할 것으로 예상되는 가운데 연말 대규모 추가 수주도 기대된다. 인공지능(AI)...",
+   "url": "https://n.news.naver.com/mnews/article/014/0005612764",
+   "impact": "중립",
+   "auto": true
+  },
+  {
    "date": "2026-12-01",
    "time": null,
    "title": "임원ㆍ주요주주특정증권등소유상황보고서",
@@ -1086,56 +1117,25 @@
   },
   {
    "date": "2026-12-01",
-   "time": "15:12",
-   "title": "삼성SDI ‘소금 배터리’ 수명 늘렸다",
-   "source": "국제신문",
-   "summary": "글로벌 배터리 업체인 삼성SDI가 ‘소금 배터리’로 일컬어지는 차세대 소듐 배터리의 수명을 대폭 향상하는 기술을 개발했다. 삼성SDI는 독자 설계한 ‘초박막층 코팅 기술’로 ‘무음극 소듐 메탈 배터리’의 수명과 성능을 동시에 확보하는...",
-   "url": "https://n.news.naver.com/mnews/article/658/0000162763",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "time": "14:56",
-   "title": "[법조 인사이드] 수첩 필사·인재 포섭·협력사 우회… 007 작전 뺨치는 기술 유출",
-   "source": "조선경제i",
+   "time": "19:43",
+   "title": "[리포트 브리핑]삼성SDI, '연말 연초 ESS 수주 모멘텀 이어질 전망' 목표가 800,000원 - iM증권",
+   "source": "뉴스핌",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%B2%95%EC%A1%B0%20%EC%9D%B8%EC%82%AC%EC%9D%B4%EB%93%9C%5D%20%EC%88%98%EC%B2%A9%20%ED%95%84%EC%82%AC%C2%B7%EC%9D%B8%EC%9E%AC%20%ED%8F%AC%EC%84%AD%C2%B7%ED%98%91%EB%A0%A5%EC%82%AC%20%EC%9A%B0%ED%9A%8C%E2%80%A6%20007%20%EC%9E%91%EC%A0%84%20%EB%BA%A8%EC%B9%98%EB%8A%94%20%EA%B8%B0%EC%88%A0%20%EC%9C%A0%EC%B6%9C",
-   "impact": "중립",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%A6%AC%ED%8F%AC%ED%8A%B8%20%EB%B8%8C%EB%A6%AC%ED%95%91%5D%EC%82%BC%EC%84%B1SDI%2C%20%27%EC%97%B0%EB%A7%90%20%EC%97%B0%EC%B4%88%20ESS%20%EC%88%98%EC%A3%BC%20%EB%AA%A8%EB%A9%98%ED%85%80%20%EC%9D%B4%EC%96%B4%EC%A7%88%20%EC%A0%84%EB%A7%9D%27%20%EB%AA%A9%ED%91%9C%EA%B0%80%20800%2C000%EC%9B%90%20-%20iM%EC%A6%9D",
+   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-01",
-   "time": "14:44",
-   "title": "삼성, 이웃사랑성금 500억원 쾌척…28년째 연말 나눔",
-   "source": "인포스탁",
+   "time": "18:58",
+   "title": "86조 규모 ETF 종목 대이동…연말 증시수급 ‘변수’ 급부상",
+   "source": "파이낸셜",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%2C%20%EC%9D%B4%EC%9B%83%EC%82%AC%EB%9E%91%EC%84%B1%EA%B8%88%20500%EC%96%B5%EC%9B%90%20%EC%BE%8C%EC%B2%99%E2%80%A628%EB%85%84%EC%A7%B8%20%EC%97%B0%EB%A7%90%20%EB%82%98%EB%88%94",
+   "url": "https://search.naver.com/search.naver?where=news&query=86%EC%A1%B0%20%EA%B7%9C%EB%AA%A8%20ETF%20%EC%A2%85%EB%AA%A9%20%EB%8C%80%EC%9D%B4%EB%8F%99%E2%80%A6%EC%97%B0%EB%A7%90%20%EC%A6%9D%EC%8B%9C%EC%88%98%EA%B8%89%20%E2%80%98%EB%B3%80%EC%88%98%E2%80%99%20%EA%B8%89%EB%B6%80%EC%83%81",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "14:20",
-   "title": "1억원 이상 매도체결 상위 20 종목(코스피)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EB%8F%84%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "14:17",
-   "title": "삼성SDI, 소듐 배터리 수명 18배 늘렸다",
-   "source": "노컷뉴스",
-   "summary": "삼성SDI가 소듐 배터리의 수명을 최대 18배 늘릴 수 있는 독자 기술을 개발했다. 삼성SDI는 자체 개발한 초박막층 코팅 기술을 적용해 무음극 소듐 메탈 배터리의 수명과 성능을 동시에 개선하는 데 성공했다고 1일 밝혔다. 관련 연구 결과는 국제학술지...",
-   "url": "https://n.news.naver.com/mnews/article/079/0004215730",
-   "impact": "중립",
-   "auto": true
   }
  ],
  "code": "006400",
@@ -1166,18 +1166,6 @@
    "title": "임원ㆍ주요주주특정증권등소유상황보고서",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000671",
    "impact": "중립"
-  },
-  {
-   "date": "2026-11-26",
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000319",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-11-26",
-   "title": "주식소각결정",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126800186",
-   "impact": "긍정"
   }
  ],
  "flows": [

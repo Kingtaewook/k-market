@@ -1075,6 +1075,17 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-02",
+   "time": "08:08",
+   "title": "울산시, ‘2026 울산 원자력산업 전주기 학술토론회’ 개최",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9A%B8%EC%82%B0%EC%8B%9C%2C%20%E2%80%982026%20%EC%9A%B8%EC%82%B0%20%EC%9B%90%EC%9E%90%EB%A0%A5%EC%82%B0%EC%97%85%20%EC%A0%84%EC%A3%BC%EA%B8%B0%20%ED%95%99%EC%88%A0%ED%86%A0%EB%A1%A0%ED%9A%8C%E2%80%99%20%EA%B0%9C%EC%B5%9C",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-01",
    "time": null,
    "title": "임원ㆍ주요주주특정증권등소유상황보고서",
@@ -1087,53 +1098,42 @@
   },
   {
    "date": "2026-12-01",
-   "time": "15:12",
-   "title": "HD현대중공업 외국인 노동자 10여명 재계약 불발 논란...노조 \"표적해...",
-   "source": "세계일보",
-   "summary": "민주노총 울산지역본부와 HD현대중공업 노조 사내하청지회 등은 1일 울산시청 프레스센터에서 기자회견을 열고 일부 외국인 노동자가 부당하게 해고됐다고 주장했다. 이보람 기자 HD현대중공업 울산조선소에서 일하는 직고용 외국인 노동자 중...",
-   "url": "https://n.news.naver.com/mnews/article/022/0004179556",
-   "impact": "주의",
+   "time": "22:03",
+   "title": "‘HD현대重 나만의 우표’ 전국 판매량 1위…전시회 열려",
+   "source": "KBS",
+   "summary": "HD현대중공업과 동울산우체국이 공동으로 제작한 'HD현대중공업 나만의 우표'가 올해 발행된 나만의 우표 가운데 최고 판매 실적을 기록했습니다. 이 우표는 HD현대중공업의 주요 역사와 성과, 대표 선박 등을 담은 것으로 우리나라 조선산업과...",
+   "url": "https://n.news.naver.com/mnews/article/056/0012305039",
+   "impact": "중립",
    "auto": true
   },
   {
    "date": "2026-12-01",
-   "time": "14:29",
-   "title": "HD현대중공업, 우표·사진으로 '조선 반세기 역사' 조명",
+   "time": "18:18",
+   "title": "\"집회 나가면 잘린다\"…HD현대중 이주노동자 계약 해지 논란 격화",
    "source": "뉴스핌",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=HD%ED%98%84%EB%8C%80%EC%A4%91%EA%B3%B5%EC%97%85%2C%20%EC%9A%B0%ED%91%9C%C2%B7%EC%82%AC%EC%A7%84%EC%9C%BC%EB%A1%9C%20%27%EC%A1%B0%EC%84%A0%20%EB%B0%98%EC%84%B8%EA%B8%B0%20%EC%97%AD%EC%82%AC%27%20%EC%A1%B0%EB%AA%85",
-   "impact": "중립",
+   "url": "https://search.naver.com/search.naver?where=news&query=%22%EC%A7%91%ED%9A%8C%20%EB%82%98%EA%B0%80%EB%A9%B4%20%EC%9E%98%EB%A6%B0%EB%8B%A4%22%E2%80%A6HD%ED%98%84%EB%8C%80%EC%A4%91%20%EC%9D%B4%EC%A3%BC%EB%85%B8%EB%8F%99%EC%9E%90%20%EA%B3%84%EC%95%BD%20%ED%95%B4%EC%A7%80%20%EB%85%BC%EB%9E%80%20%EA%B2%A9%ED%99%94",
+   "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-01",
-   "time": "14:12",
-   "title": "HD현대중, K-조선 발자취 조명한 우표·사진전",
-   "source": "연합뉴스",
-   "summary": "HD현대중공업은 1일 울산 동구 HD아트센터에서 '우표전시회·사진전'을 열었다. 이번 전시회는 기념 우표첩 '더 강한 조선, 더 넓은 미래' 발행을 계기로 마련됐으며, HD현대중공업 주요 역사와 성과, 대표 선박 등을 담은 우표와 사진을 통해 대한민국...",
-   "url": "https://n.news.naver.com/mnews/article/001/0016473932",
+   "time": "17:27",
+   "title": "\"집회 나갔다고 재계약 거부\"… HD현대중, 이주노동자 노조 탄압 논란",
+   "source": "한국일보",
+   "summary": "HD현대중공업이 노동조합 활동을 이유로 직고용 이주노동자 재계약을 거부했다는 의혹이 제기돼 논란이 일고 있다. 전국금속노조 현대중공업지부 사내하청지회는 1일 울산시청에서 기자회견을 열고 “HD현대중공업이 노조 활동에 참여한...",
+   "url": "https://n.news.naver.com/mnews/article/469/0000968893",
    "impact": "중립",
    "auto": true
   },
   {
    "date": "2026-12-01",
-   "time": "08:57",
-   "title": "HD현대중공업, 임원ㆍ주요주주 특정증권등 소유주식수 변동",
+   "time": "16:22",
+   "title": "HD현대중공업 합병 1년···몸집 키웠지만 방산은 숙제",
    "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=HD%ED%98%84%EB%8C%80%EC%A4%91%EA%B3%B5%EC%97%85%2C%20%EC%9E%84%EC%9B%90%E3%86%8D%EC%A3%BC%EC%9A%94%EC%A3%BC%EC%A3%BC%20%ED%8A%B9%EC%A0%95%EC%A6%9D%EA%B6%8C%EB%93%B1%20%EC%86%8C%EC%9C%A0%EC%A3%BC%EC%8B%9D%EC%88%98%20%EB%B3%80%EB%8F%99",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "06:33",
-   "title": "\"물 위 데이터센터 띄운다\"…오픈AI·앤스로픽 만난 삼성중공업",
-   "source": "이데일리",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%22%EB%AC%BC%20%EC%9C%84%20%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0%20%EB%9D%84%EC%9A%B4%EB%8B%A4%22%E2%80%A6%EC%98%A4%ED%94%88AI%C2%B7%EC%95%A4%EC%8A%A4%EB%A1%9C%ED%94%BD%20%EB%A7%8C%EB%82%9C%20%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85",
+   "url": "https://search.naver.com/search.naver?where=news&query=HD%ED%98%84%EB%8C%80%EC%A4%91%EA%B3%B5%EC%97%85%20%ED%95%A9%EB%B3%91%201%EB%85%84%C2%B7%C2%B7%C2%B7%EB%AA%B8%EC%A7%91%20%ED%82%A4%EC%9B%A0%EC%A7%80%EB%A7%8C%20%EB%B0%A9%EC%82%B0%EC%9D%80%20%EC%88%99%EC%A0%9C",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
@@ -1166,18 +1166,6 @@
    "date": "2026-11-27",
    "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000039",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-11-26",
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000148",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-11-26",
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000001",
    "impact": "중립"
   }
  ],

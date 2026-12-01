@@ -1074,6 +1074,28 @@
  "news": [
   {
    "date": "2026-12-01",
+   "time": "15:56",
+   "title": "코스피 5284.58 마감…4거래일 연속 상승",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%205284.58%20%EB%A7%88%EA%B0%90%E2%80%A64%EA%B1%B0%EB%9E%98%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%83%81%EC%8A%B9",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "15:52",
+   "title": "코스닥 외국인 순매수,도 상위20종목",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%8420%EC%A2%85%EB%AA%A9",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-01",
    "time": "14:20",
    "title": "1억원 이상 매도체결 상위 20 종목(코스닥)",
    "source": "인포스탁",
@@ -1113,28 +1135,6 @@
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%EC%A4%91%20%EC%83%81%EC%8A%B9%ED%8F%AD%20%ED%99%95%EB%8C%80%ED%95%B4%202%25%EB%8C%80%20%EA%B0%95%EC%84%B8%E2%80%A65%2C300%EB%8C%80%20%ED%9A%8C%EB%B3%B5",
    "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "10:10",
-   "title": "시장 역전의 기회, 이 정보 하나로 결정!!",
-   "source": "딜사이트",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%8B%9C%EC%9E%A5%20%EC%97%AD%EC%A0%84%EC%9D%98%20%EA%B8%B0%ED%9A%8C%2C%20%EC%9D%B4%20%EC%A0%95%EB%B3%B4%20%ED%95%98%EB%82%98%EB%A1%9C%20%EA%B2%B0%EC%A0%95%21%21",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "09:34",
-   "title": "코스피, 장초반 2% 가까이 오르다 탄력 둔화…보합권서 등락(종합)",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%EC%B4%88%EB%B0%98%202%25%20%EA%B0%80%EA%B9%8C%EC%9D%B4%20%EC%98%A4%EB%A5%B4%EB%8B%A4%20%ED%83%84%EB%A0%A5%20%EB%91%94%ED%99%94%E2%80%A6%EB%B3%B4%ED%95%A9%EA%B6%8C%EC%84%9C%20%EB%93%B1%EB%9D%BD%28%EC%A2%85%ED%95%A9%29",
-   "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   }

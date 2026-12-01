@@ -283,7 +283,7 @@
  "name": "안랩",
  "market": "KOSDAQ",
  "tracked": true,
- "as_of": "2026-12-01",
+ "as_of": "2026-12-02",
  "history": [
   [
    "2025-11-24",
@@ -1298,6 +1298,11 @@
  },
  "disclosures": [
   {
+   "date": "2026-12-01",
+   "title": "(주)안랩 투자경고종목지정",
+   "id": 209538723
+  },
+  {
    "date": "2026-11-27",
    "title": "(주)안랩 [투자주의]투자경고종목 지정예고",
    "id": 206709732
@@ -1321,11 +1326,6 @@
    "date": "2026-10-28",
    "title": "(주)안랩 영업(잠정)실적(공정공시)",
    "id": 169207472
-  },
-  {
-   "date": "2026-10-23",
-   "title": "(주)안랩 결산실적공시 예고",
-   "id": 165774948
   }
  ],
  "flows": [
@@ -1492,66 +1492,65 @@
  ],
  "news": [
   {
+   "date": "2026-12-02",
+   "time": "07:42",
+   "title": "안랩, 'AI 플러스' 제품 첫 출시...'섹옵스'와 '엔드포인트' 2종",
+   "source": "지디넷코리아",
+   "summary": "지난 9월 AI-네이티브 보안 플랫폼 기업을 선언한 안랩(대표 강석균)이 이에 걸맞는 제품을 처음으로 내놨다. 이름은 ‘안랩 AI 플러스(AhnLab AI PLUS)’ 제품군이다. AI 중심의 차세대 보안 사업을 본격화했다. 1일 안랩에 따르면, 이번에 선보인...",
+   "url": "https://n.news.naver.com/mnews/article/092/0002447780",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-01",
+   "time": "20:00",
+   "title": "(주)안랩 투자경고종목지정",
+   "source": "코스닥 공시",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EC%95%88%EB%9E%A9%20%ED%88%AC%EC%9E%90%EA%B2%BD%EA%B3%A0%EC%A2%85%EB%AA%A9%EC%A7%80%EC%A0%95",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "18:40",
+   "title": "AI 보안 키우는 안랩 \"2035년 매출 1兆 정조준\"",
+   "source": "파이낸셜뉴스",
+   "summary": "안랩이 인공지능(AI)을 활용해 사이버 위협 분석부터 대응까지 보안 업무를 자동화하는 플랫폼을 출시하며 AI 보안 시장 공략을 집중 강화한다. 향후 3년간 AI 분야에 1000억원을 투자해 보안 사업 전반의 AI 전환을 가속하고 오는 2035년 매출...",
+   "url": "https://n.news.naver.com/mnews/article/014/0005612648",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-01",
+   "time": "17:06",
+   "title": "52주 신고가 종목",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=52%EC%A3%BC%20%EC%8B%A0%EA%B3%A0%EA%B0%80%20%EC%A2%85%EB%AA%A9",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "15:52",
+   "title": "코스닥 외국인 순매수,도 상위20종목",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%8420%EC%A2%85%EB%AA%A9",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-01",
    "time": "15:41",
    "title": "오늘의 인기검색 20종목",
    "source": "인포스탁",
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EB%8A%98%EC%9D%98%20%EC%9D%B8%EA%B8%B0%EA%B2%80%EC%83%89%2020%EC%A2%85%EB%AA%A9",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "15:40",
-   "title": "[표]12월 1일 52주 신고가 종목 및 최근 동향",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%91%9C%5D12%EC%9B%94%201%EC%9D%BC%2052%EC%A3%BC%20%EC%8B%A0%EA%B3%A0%EA%B0%80%20%EC%A2%85%EB%AA%A9%20%EB%B0%8F%20%EC%B5%9C%EA%B7%BC%20%EB%8F%99%ED%96%A5",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "14:24",
-   "title": "'안랩' 52주 신고가 경신, 전일 기관 대량 순매수",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%27%EC%95%88%EB%9E%A9%27%2052%EC%A3%BC%20%EC%8B%A0%EA%B3%A0%EA%B0%80%20%EA%B2%BD%EC%8B%A0%2C%20%EC%A0%84%EC%9D%BC%20%EA%B8%B0%EA%B4%80%20%EB%8C%80%EB%9F%89%20%EC%88%9C%EB%A7%A4%EC%88%98",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "14:20",
-   "title": "1억원 이상 매수체결 상위 20 종목(코스닥)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EC%88%98%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "13:20",
-   "title": "안랩, AI 공격에 AI로 대응…‘섹옵스’ ‘엔드포인트’ 2종 출시",
-   "source": "조선일보",
-   "summary": "자체 시험서 보안 경보 1만 9412건 분석 이중 대응 필요한 공격 17건 추려 3줄 요약 ㆍ자체 시험서 보안 경보 1만9412건 17건으로 정리 ㆍ위협 분석부터 보고서 작성까지 160분에서 16분 단축 ㆍAI가 의심 활동 분석해 공격 영향 범위 파악 국내 사이버...",
-   "url": "https://n.news.naver.com/mnews/article/023/0004012753",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "time": "11:21",
-   "title": "안랩, 사이버위협 분석·대응 AI플랫폼 2종 출시",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%95%88%EB%9E%A9%2C%20%EC%82%AC%EC%9D%B4%EB%B2%84%EC%9C%84%ED%98%91%20%EB%B6%84%EC%84%9D%C2%B7%EB%8C%80%EC%9D%91%20AI%ED%94%8C%EB%9E%AB%ED%8F%BC%202%EC%A2%85%20%EC%B6%9C%EC%8B%9C",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"

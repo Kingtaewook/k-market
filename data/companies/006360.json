@@ -1075,68 +1075,67 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-01",
-   "time": "15:40",
-   "title": "GS건설, 동해 데이터센터 임차 협상 진전…공사 매출 확대 '탄력'",
-   "source": "블로터",
-   "summary": "GS건설이 강원도 동해 인공지능(AI) 데이터센터의 건축공사와 송변전공사에 참여한다. GS그룹은 1단계 개발계획인 1200MW(메가와트) 가운데 첫 100MW 규모의 데이터센터 건설에 착수했다. 나머지 시설은 고객과의 계약에 맞춰 단계적으로 구축할...",
-   "url": "https://n.news.naver.com/mnews/article/293/0000094091",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "time": "15:20",
-   "title": "GS건설·현대건설·현대엔지니어링, 건설로봇 현장 도입 확대 맞손",
-   "source": "아이뉴스24",
-   "summary": "GS건설과 현대건설, 현대엔지니어링이 건설로봇의 현장 도입을 확대하기 위해 손을 잡았다. 각 사가 보유한 기술과 현장 운영 경험을 공유하고 공동 실증부터 운영 모델 개발, 제도 개선까지 협력해 건설현장의 안전성과 생산성을 높인다는 방침이다....",
-   "url": "https://n.news.naver.com/mnews/article/031/0001080067",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "time": "15:03",
-   "title": "외국계 순매수,도 상위종목(코스피) 수량기준",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29%20%EC%88%98%EB%9F%89%EA%B8%B0%EC%A4%80",
+   "date": "2026-12-02",
+   "time": "08:19",
+   "title": "iM증권 \"GS건설, 본업 정상화·AIDC 건설로 실적 개선\"…목표가↑",
+   "source": "연합뉴스",
+   "summary": "iM증권은 GS건설에 대해 주택 분양 물량이 올해 크게 증가하고 인공지능(AI) 데이터센터(DC) 건설을 통한 중장기 실적 개선이 이뤄질 것으로 2일 전망했다. 이에 따라 목표주가는 기존 3만8천원에서 4만2천원으로 상향하고, 투자의견은 매수를...",
+   "url": "https://n.news.naver.com/mnews/article/001/0016475271",
    "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
+   "auto": true
   },
   {
-   "date": "2026-12-01",
-   "time": "14:08",
-   "title": "오후장 기술적 분석 특징주 A(코스피)",
-   "source": "인포스탁",
+   "date": "2026-12-02",
+   "time": "08:18",
+   "title": "[모닝 리포트] \"GS건설, 본업 정상화에 AI 데이터센터 성장 기대\"",
+   "source": "뉴스핌",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%ED%9B%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20A%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%AA%A8%EB%8B%9D%20%EB%A6%AC%ED%8F%AC%ED%8A%B8%5D%20%22GS%EA%B1%B4%EC%84%A4%2C%20%EB%B3%B8%EC%97%85%20%EC%A0%95%EC%83%81%ED%99%94%EC%97%90%20AI%20%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0%20%EC%84%B1%EC%9E%A5%20%EA%B8%B0%EB%8C%80%22",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-01",
-   "time": "13:07",
-   "title": "[TOP's Pick] [건설] IPARK현대산업개발, 강민석 대표 첫 행보 순천 방문 外",
-   "source": "인포스탁",
+   "date": "2026-12-02",
+   "time": "08:08",
+   "title": "\"GS건설, 동해 AI DC·GS이니마 매각 가시화…재무 개선 기대\"-iM",
+   "source": "이데일리",
+   "summary": "iM증권은 2일 GS건설(006360)에 대해 폐배터리 신사업 정리 부담에도 GS이니마 매각과 분양 물량 증가, 동해 인공지능(AI) 데이터센터(DC) 착공으로 중장기 재무 개선과 실적 성장 기대가 유효하다며 투자의견 ‘매수(Buy)’를 유지하고...",
+   "url": "https://n.news.naver.com/mnews/article/018/0006418640",
+   "impact": "긍정",
+   "auto": true
+  },
+  {
+   "date": "2026-12-02",
+   "time": "08:04",
+   "title": "iM \"GS건설, 주택사업 정상화에 AI 데이터센터 기대?목표가↑\"",
+   "source": "이투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5BTOP%27s%20Pick%5D%20%5B%EA%B1%B4%EC%84%A4%5D%20IPARK%ED%98%84%EB%8C%80%EC%82%B0%EC%97%85%EA%B0%9C%EB%B0%9C%2C%20%EA%B0%95%EB%AF%BC%EC%84%9D%20%EB%8C%80%ED%91%9C%20%EC%B2%AB%20%ED%96%89%EB%B3%B4%20%EC%88%9C%EC%B2%9C%20%EB%B0%A9%EB%AC%B8%20%E5%A4%96",
+   "url": "https://search.naver.com/search.naver?where=news&query=iM%20%22GS%EA%B1%B4%EC%84%A4%2C%20%EC%A3%BC%ED%83%9D%EC%82%AC%EC%97%85%20%EC%A0%95%EC%83%81%ED%99%94%EC%97%90%20AI%20%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0%20%EA%B8%B0%EB%8C%80%3F%EB%AA%A9%ED%91%9C%EA%B0%80%E2%86%91%22",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-01",
-   "time": "12:08",
-   "title": "오전장 기술적 분석 특징주 A(코스피)",
-   "source": "인포스탁",
+   "date": "2026-12-02",
+   "time": "07:45",
+   "title": "\"GS건설, 주택 회복에 AI 데이터센터까지…목표가↑\"-iM",
+   "source": "한국경제신문",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EC%A0%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20A%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "url": "https://search.naver.com/search.naver?where=news&query=%22GS%EA%B1%B4%EC%84%A4%2C%20%EC%A3%BC%ED%83%9D%20%ED%9A%8C%EB%B3%B5%EC%97%90%20AI%20%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0%EA%B9%8C%EC%A7%80%E2%80%A6%EB%AA%A9%ED%91%9C%EA%B0%80%E2%86%91%22-iM",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "06:36",
+   "title": "'디에이치반포124' 이달엔 청약 뜨나…전국 1.4만가구 예고",
+   "source": "비즈워치",
+   "summary": "건설사들이 이달 세밑까지 전국 청약 시장에 1만4000여가구를 분양한다. 서울에는 분양가상한제 지역을 포함해 정비사업을 통해 공급되는 단지가 곳곳에서 다수 나온다. 경기도에는 재건축 물량 외에도 지분적립형, 민간참여 공공분양 물량...",
+   "url": "https://n.news.naver.com/mnews/article/648/0000053175",
+   "impact": "중립",
+   "auto": true
   }
  ],
  "code": "006360",
@@ -1154,12 +1153,6 @@
    "date": "2026-11-30",
    "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000825",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-11-26",
-   "title": "[기재정정]타인에대한채무보증결정",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126800297",
    "impact": "중립"
   }
  ],

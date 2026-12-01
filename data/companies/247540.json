@@ -1076,11 +1076,55 @@
  "news": [
   {
    "date": "2026-12-01",
+   "time": "17:06",
+   "title": "증시요약(2) - 코스닥 마감시황",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%8B%9C%EC%9A%94%EC%95%BD%282%29%20-%20%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EB%A7%88%EA%B0%90%EC%8B%9C%ED%99%A9",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "17:01",
+   "title": "코스피 4거래일 연속 상승…외국인 ‘사자’에 5280선 회복 [투자360]",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%204%EA%B1%B0%EB%9E%98%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%83%81%EC%8A%B9%E2%80%A6%EC%99%B8%EA%B5%AD%EC%9D%B8%20%E2%80%98%EC%82%AC%EC%9E%90%E2%80%99%EC%97%90%205280%EC%84%A0%20%ED%9A%8C%EB%B3%B5%20%5B%ED%88%AC%EC%9E%90360%5D",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "15:56",
+   "title": "코스피 5284.58 마감…4거래일 연속 상승",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%205284.58%20%EB%A7%88%EA%B0%90%E2%80%A64%EA%B1%B0%EB%9E%98%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%83%81%EC%8A%B9",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "15:54",
+   "title": "코스피, 1%대 상승하며 5200선 마감…외인 1조 순매수",
+   "source": "아시아 경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%201%25%EB%8C%80%20%EC%83%81%EC%8A%B9%ED%95%98%EB%A9%B0%205200%EC%84%A0%20%EB%A7%88%EA%B0%90%E2%80%A6%EC%99%B8%EC%9D%B8%201%EC%A1%B0%20%EC%88%9C%EB%A7%A4%EC%88%98",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-01",
    "time": "15:43",
-   "title": "코스피, 美 훈풍·증안펀드 기대감에 4거래일째 상승",
+   "title": "코스피, 4거래일째 상승…외국인 9000억 넘게 쓸어 담았다",
    "source": "한국경제신문",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%E7%BE%8E%20%ED%9B%88%ED%92%8D%C2%B7%EC%A6%9D%EC%95%88%ED%8E%80%EB%93%9C%20%EA%B8%B0%EB%8C%80%EA%B0%90%EC%97%90%204%EA%B1%B0%EB%9E%98%EC%9D%BC%EC%A7%B8%20%EC%83%81%EC%8A%B9",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%204%EA%B1%B0%EB%9E%98%EC%9D%BC%EC%A7%B8%20%EC%83%81%EC%8A%B9%E2%80%A6%EC%99%B8%EA%B5%AD%EC%9D%B8%209000%EC%96%B5%20%EB%84%98%EA%B2%8C%20%EC%93%B8%EC%96%B4%20%EB%8B%B4%EC%95%98%EB%8B%A4",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
@@ -1095,49 +1139,6 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "14:37",
-   "title": "“10월 기업 주식 발행 1조6784억원”…전월 대비 335.6% 급증",
-   "source": "디지털데일리",
-   "summary": "지난 10월 기업들의 주식 발행 규모가 한 달 새 4배 넘게 늘었다. 에코프로비엠의 대규모 유상증자와 기업공개(IPO) 증가가 영향을 미쳤다. 회사채 발행도 전월보다 13% 늘었다. 1일 금융감독원이 발표한 ‘2026년 10월 기업의 직접금융...",
-   "url": "https://n.news.naver.com/mnews/article/138/0002250535",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "time": "13:47",
-   "title": "코스피, 2%대 강세에 5300선…외국인 매수세",
-   "source": "아시아 경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%202%25%EB%8C%80%20%EA%B0%95%EC%84%B8%EC%97%90%205300%EC%84%A0%E2%80%A6%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EB%A7%A4%EC%88%98%EC%84%B8",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "11:32",
-   "title": "\"버티면 구조대 올까요\" 코스피 추가 반등 vs 차익실현...애타는 개미",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%22%EB%B2%84%ED%8B%B0%EB%A9%B4%20%EA%B5%AC%EC%A1%B0%EB%8C%80%20%EC%98%AC%EA%B9%8C%EC%9A%94%22%20%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%B6%94%EA%B0%80%20%EB%B0%98%EB%93%B1%20vs%20%EC%B0%A8%EC%9D%B5%EC%8B%A4%ED%98%84...%EC%95%A0%ED%83%80%EB%8A%94%20%EA%B0%9C%EB%AF%B8",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "11:23",
-   "title": "코스피, 장중 상승폭 확대해 2%대 강세…5,300대 회복",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%EC%A4%91%20%EC%83%81%EC%8A%B9%ED%8F%AD%20%ED%99%95%EB%8C%80%ED%95%B4%202%25%EB%8C%80%20%EA%B0%95%EC%84%B8%E2%80%A65%2C300%EB%8C%80%20%ED%9A%8C%EB%B3%B5",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "247540",
@@ -1149,36 +1150,6 @@
    "date": "2026-11-27",
    "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001244",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-11-26",
-   "title": "주식등의대량보유상황보고서(일반)",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000837",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-11-26",
-   "title": "[기재정정]주식등의대량보유상황보고서(일반)",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000825",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-11-26",
-   "title": "[기재정정]주식등의대량보유상황보고서(일반)",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000793",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-11-26",
-   "title": "[기재정정]주식등의대량보유상황보고서(일반)",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000771",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-11-26",
-   "title": "[기재정정]주식등의대량보유상황보고서(일반)",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000704",
    "impact": "중립"
   }
  ],
