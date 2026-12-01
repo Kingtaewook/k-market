@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-21",
-   25350.0
-  ],
-  [
    "2025-11-24",
    25050.0
   ],
@@ -999,17 +995,21 @@
   [
    "2026-11-30",
    15070.0
+  ],
+  [
+   "2026-12-01",
+   16130.0
   ]
  ],
  "price": {
-  "close": 15070.0,
-  "r1m": -0.05398618957940993,
-  "r3m": -0.2789473684210526,
-  "pos52": 0.07057745187901009,
+  "close": 16130.0,
+  "r1m": 0.012554927809165006,
+  "r3m": -0.23190476190476195,
+  "pos52": 0.11915673693858846,
   "hi52": 35350.0,
   "lo52": 13530.0,
-  "vol20": 3708691.75,
-  "last_date": "2026-11-30"
+  "vol20": 3951137.1,
+  "last_date": "2026-12-01"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 132616.0,
-  "per": 14.83,
-  "pbr": 3.08,
+  "market_cap_eok": 141944.0,
+  "per": 15.88,
+  "pbr": 3.3,
   "roe": 0.2187,
   "debt_ratio": 2.8879,
   "op_margin": 0.1074,
-  "cns_per": 12.14,
-  "cns_eps": 1241.0,
+  "cns_per": 12.98,
+  "cns_eps": 1243.0,
   "target": 28333.0,
   "recomm": 4.0
  },
@@ -1075,74 +1075,81 @@
  "news": [
   {
    "date": "2026-12-01",
-   "time": "07:43",
-   "title": "[전일 주요공시] SK·카카오·롯데관광개발·태영건설·삼부토건 등",
-   "source": "이투데이",
+   "time": null,
+   "title": "단일판매ㆍ공급계약체결",
+   "source": "DART 공시",
+   "summary": "삼성중공업",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800196",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "15:47",
+   "title": "기업공시 [12월 1일]",
+   "source": "서울경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%A0%84%EC%9D%BC%20%EC%A3%BC%EC%9A%94%EA%B3%B5%EC%8B%9C%5D%20SK%C2%B7%EC%B9%B4%EC%B9%B4%EC%98%A4%C2%B7%EB%A1%AF%EB%8D%B0%EA%B4%80%EA%B4%91%EA%B0%9C%EB%B0%9C%C2%B7%ED%83%9C%EC%98%81%EA%B1%B4%EC%84%A4%C2%B7%EC%82%BC%EB%B6%80%ED%86%A0%EA%B1%B4%20%EB%93%B1",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B8%B0%EC%97%85%EA%B3%B5%EC%8B%9C%20%5B12%EC%9B%94%201%EC%9D%BC%5D",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-01",
-   "time": "06:35",
-   "title": "\"물 위 데이터센터 띄운다\"…오픈AI·앤스로픽 만난 삼성중공업",
-   "source": "이데일리",
-   "summary": "삼성중공업이 미국에서 세계 첫 대형 수상 데이터센터 수주를 노린다. 강물로 서버를 식히고 국내 조선소에서 만들어 띄우는 방식이다. 인공지능(AI) 붐으로 데이터센터 수요가 급증하는 가운데, 땅을 둘러싼 지역 반발과 전력·냉각 부담을 피할...",
-   "url": "https://n.news.naver.com/mnews/article/018/0006417892",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "time": "06:00",
-   "title": "물량 싹쓸이한 중국, K조선 텃밭 LNG선도 넘봐",
-   "source": "머니투데이",
+   "time": "15:46",
+   "title": "한화오션·삼성중공업, '신용등급 A' 안착…재무 전략은 '각각'",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%AC%BC%EB%9F%89%20%EC%8B%B9%EC%93%B8%EC%9D%B4%ED%95%9C%20%EC%A4%91%EA%B5%AD%2C%20K%EC%A1%B0%EC%84%A0%20%ED%85%83%EB%B0%AD%20LNG%EC%84%A0%EB%8F%84%20%EB%84%98%EB%B4%90",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98%C2%B7%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85%2C%20%27%EC%8B%A0%EC%9A%A9%EB%93%B1%EA%B8%89%20A%27%20%EC%95%88%EC%B0%A9%E2%80%A6%EC%9E%AC%EB%AC%B4%20%EC%A0%84%EB%9E%B5%EC%9D%80%20%27%EA%B0%81%EA%B0%81%27",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-11-30",
-   "time": null,
-   "title": "특수관계인과의보험거래",
-   "source": "DART 공시",
-   "summary": "삼성중공업",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001406",
-   "impact": "중립",
+   "date": "2026-12-01",
+   "time": "15:03",
+   "title": "외국계 순매수,도 상위종목(코스피) 수량기준",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29%20%EC%88%98%EB%9F%89%EA%B8%B0%EC%A4%80",
+   "impact": "긍정",
    "auto": true,
-   "kind": "공시"
+   "kind": "뉴스"
   },
   {
-   "date": "2026-11-30",
-   "time": null,
-   "title": "[기재정정]특수관계인과의보험거래",
-   "source": "DART 공시",
-   "summary": "삼성중공업",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001398",
-   "impact": "중립",
+   "date": "2026-12-01",
+   "time": "14:54",
+   "title": "삼성重, LNG운반선?셔틀탱커 1척씩 수주...5354억 규모",
+   "source": "서울경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%E9%87%8D%2C%20LNG%EC%9A%B4%EB%B0%98%EC%84%A0%3F%EC%85%94%ED%8B%80%ED%83%B1%EC%BB%A4%201%EC%B2%99%EC%94%A9%20%EC%88%98%EC%A3%BC...5354%EC%96%B5%20%EA%B7%9C%EB%AA%A8",
+   "impact": "긍정",
    "auto": true,
-   "kind": "공시"
+   "kind": "뉴스"
   },
   {
-   "date": "2026-11-30",
-   "time": "22:17",
-   "title": "삼성중공업 자사주 9,700억 원 소각…주식 총수 3%",
-   "source": "KBS",
-   "summary": "삼성중공업이 발행주식 총수의 약 3%인 9천7백억 원 규모 자사주를 소각하기로 결정했습니다. 삼성중공업은 최근 조선 업황 개선에 따라 재무 안정성이 높아지면서 주주가치 제고를 위해 이번 소각을 결정했다고 밝혔습니다.",
-   "url": "https://n.news.naver.com/mnews/article/056/0012304235",
-   "impact": "중립",
+   "date": "2026-12-01",
+   "time": "14:35",
+   "title": "삼성중공업, LNG선·셔틀탱커 2척 수주⋯누계 131억달러 달성",
+   "source": "아이뉴스24",
+   "summary": "삼성중공업은 오세아니아 지역 선주로부터 LNG운반선 1척, 유럽 지역 선주로부터 셔틀탱커 1척 등 2척을 5354억원에 수주했다고 1일 밝혔다. 삼성중공업은 오세아니아 지역 선주로부터 액화천연가스(LNG) 운반선 1척, 유럽 지역 선주로부터 셔틀탱커...",
+   "url": "https://n.news.naver.com/mnews/article/031/0001080032",
+   "impact": "긍정",
    "auto": true
   }
  ],
  "code": "010140",
  "name": "삼성중공업",
  "market": "KOSPI",
- "as_of": "2026-11-30",
+ "as_of": "2026-12-01",
  "disclosures": [
+  {
+   "date": "2026-12-01",
+   "title": "단일판매ㆍ공급계약체결",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800196",
+   "impact": "긍정"
+  },
   {
    "date": "2026-11-30",
    "title": "특수관계인과의보험거래",
@@ -1171,12 +1178,6 @@
    "date": "2026-11-30",
    "title": "특수관계인과의보험거래",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001387",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-11-30",
-   "title": "특수관계인과의보험거래",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001384",
    "impact": "중립"
   }
  ],
@@ -1339,7 +1340,7 @@
    -406058.0,
    630847.0,
    15070.0,
-   0.2884
+   0.28800000000000003
   ]
  ],
  "tracked": true

@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-21",
-   48600.0
-  ],
-  [
    "2025-11-24",
    47400.0
   ],
@@ -999,17 +995,21 @@
   [
    "2026-11-30",
    57900.0
+  ],
+  [
+   "2026-12-01",
+   62700.0
   ]
  ],
  "price": {
-  "close": 57900.0,
-  "r1m": -0.03338898163606008,
-  "r3m": -0.2090163934426229,
-  "pos52": 0.10121168923734854,
+  "close": 62700.0,
+  "r1m": 0.046744574290484175,
+  "r3m": -0.11189801699716717,
+  "pos52": 0.13542409123307197,
   "hi52": 184000.0,
   "lo52": 43700.0,
-  "vol20": 596758.0,
-  "last_date": "2026-11-30"
+  "vol20": 626090.6,
+  "last_date": "2026-12-01"
  },
  "quarters": [
   {
@@ -1059,16 +1059,16 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 109384.0,
-  "per": 148.46,
-  "pbr": 2.64,
-  "dividend_yield": 0.009000000000000001,
+  "market_cap_eok": 118452.0,
+  "per": 160.77,
+  "pbr": 2.86,
+  "dividend_yield": 0.0086,
   "roe": 0.0166,
   "debt_ratio": 1.4071,
   "op_margin": 0.1192,
-  "cns_per": 92.34,
-  "cns_eps": 627.0,
-  "target": 96563.0,
+  "cns_per": 105.73,
+  "cns_eps": 593.0,
+  "target": 95250.0,
   "recomm": 3.88
  },
  "source": "네이버 증권",
@@ -1076,66 +1076,64 @@
  "news": [
   {
    "date": "2026-12-01",
-   "time": "07:00",
-   "title": "타임월드 매각 불발…알짜 부동산은 팔고, 안방 '대전' 마저 내준 한화그룹",
-   "source": "인베스트조선",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%83%80%EC%9E%84%EC%9B%94%EB%93%9C%20%EB%A7%A4%EA%B0%81%20%EB%B6%88%EB%B0%9C%E2%80%A6%EC%95%8C%EC%A7%9C%20%EB%B6%80%EB%8F%99%EC%82%B0%EC%9D%80%20%ED%8C%94%EA%B3%A0%2C%20%EC%95%88%EB%B0%A9%20%27%EB%8C%80%EC%A0%84%27%20%EB%A7%88%EC%A0%80%20%EB%82%B4%EC%A4%80%20%ED%95%9C%ED%99%94%EA%B7%B8%EB%A3%B9",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-30",
-   "time": null,
-   "title": "[기재정정]단일판매ㆍ공급계약체결",
-   "source": "DART 공시",
-   "summary": "한화시스템",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800843",
+   "time": "15:45",
+   "title": "한화시스템, 국방 초거대 AI 사업 수주…軍 지휘통제체계 지능화 나선...",
+   "source": "동아일보",
+   "summary": "한화시스템이 2030년까지 군 지휘관의 작전 결정을 도와주는 ‘국방 전용 인공지능(AI) 두뇌’를 만든다. 한화시스템은 국방기술진흥연구소가 발주한 ‘초거대 AI 기반 지휘통제체계 기술 개발 사업’의 본 계약을 체결했다고 1일 밝혔다. 네이버...",
+   "url": "https://n.news.naver.com/mnews/article/020/0003766570",
    "impact": "긍정",
-   "auto": true,
-   "kind": "공시"
+   "auto": true
   },
   {
-   "date": "2026-11-30",
-   "time": null,
-   "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
-   "source": "DART 공시",
-   "summary": "한화시스템",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001338",
-   "impact": "중립",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-11-30",
-   "time": "17:30",
-   "title": "제주창경, 4년간 37개사 실증 77건…첫 오픈이노베이션 펀드도 결성",
-   "source": "머니투데이",
+   "date": "2026-12-01",
+   "time": "15:02",
+   "title": "'국방 AI 사업' 따낸 한화시스템, 차세대 지휘통제체계 지능화 '속도'",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A0%9C%EC%A3%BC%EC%B0%BD%EA%B2%BD%2C%204%EB%85%84%EA%B0%84%2037%EA%B0%9C%EC%82%AC%20%EC%8B%A4%EC%A6%9D%2077%EA%B1%B4%E2%80%A6%EC%B2%AB%20%EC%98%A4%ED%94%88%EC%9D%B4%EB%85%B8%EB%B2%A0%EC%9D%B4%EC%85%98%20%ED%8E%80%EB%93%9C%EB%8F%84%20%EA%B2%B0%EC%84%B1",
+   "url": "https://search.naver.com/search.naver?where=news&query=%27%EA%B5%AD%EB%B0%A9%20AI%20%EC%82%AC%EC%97%85%27%20%EB%94%B0%EB%82%B8%20%ED%95%9C%ED%99%94%EC%8B%9C%EC%8A%A4%ED%85%9C%2C%20%EC%B0%A8%EC%84%B8%EB%8C%80%20%EC%A7%80%ED%9C%98%ED%86%B5%EC%A0%9C%EC%B2%B4%EA%B3%84%20%EC%A7%80%EB%8A%A5%ED%99%94%20%27%EC%86%8D%EB%8F%84%27",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-11-30",
-   "time": "16:23",
-   "title": "한화시스템(주) (정정)단일판매ㆍ공급계약체결",
-   "source": "거래소 공시",
+   "date": "2026-12-01",
+   "time": "14:37",
+   "title": "한화시스템, 국방 초거대 AI 사업 수주… 2030년 전장 바꾼다",
+   "source": "매일경제",
+   "summary": "2030년까지 차세대 KCCS 탑재용 국방 특화 LLM 및 AI 플랫폼 구축 AI 기반 지휘통제체계 기술개발 지휘관의 신속·정확한 작전 결심 지원 한화시스템이 국방 초거대 인공지능(AI) 사업을 수주하며, 차세대 한국군 지휘통제체계(KCCS)의 지능화를 이끌 핵심...",
+   "url": "https://n.news.naver.com/mnews/article/009/0005771561",
+   "impact": "긍정",
+   "auto": true
+  },
+  {
+   "date": "2026-12-01",
+   "time": "14:30",
+   "title": "코스피 상승률 상위 50종목",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%8B%9C%EC%8A%A4%ED%85%9C%28%EC%A3%BC%29%20%28%EC%A0%95%EC%A0%95%29%EB%8B%A8%EC%9D%BC%ED%8C%90%EB%A7%A4%E3%86%8D%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD%EC%B2%B4%EA%B2%B0",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%83%81%EC%8A%B9%EB%A5%A0%20%EC%83%81%EC%9C%84%2050%EC%A2%85%EB%AA%A9",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-11-30",
-   "time": "10:20",
-   "title": "[장중수급포착] 한화시스템, 기관 5일 연속 순매수행진... 주가 +1.61%",
+   "date": "2026-12-01",
+   "time": "14:12",
+   "title": "한화시스템, 국방 초거대 AI 지휘통제체계 사업 수주에 10%대 급등 [이런국장 저런주식]",
+   "source": "서울경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%8B%9C%EC%8A%A4%ED%85%9C%2C%20%EA%B5%AD%EB%B0%A9%20%EC%B4%88%EA%B1%B0%EB%8C%80%20AI%20%EC%A7%80%ED%9C%98%ED%86%B5%EC%A0%9C%EC%B2%B4%EA%B3%84%20%EC%82%AC%EC%97%85%20%EC%88%98%EC%A3%BC%EC%97%90%2010%25%EB%8C%80%20%EA%B8%89%EB%93%B1%20%5B%EC%9D%B4%EB%9F%B0%EA%B5%AD%EC%9E%A5%20%EC%A0%80%EB%9F%B0%EC%A3%BC%EC%8B%9D%5D",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "13:30",
+   "title": "[장중수급포착] 한화시스템, 외국인/기관 동시 순매수… 주가 +10.34%",
    "source": "뉴스핌",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20%ED%95%9C%ED%99%94%EC%8B%9C%EC%8A%A4%ED%85%9C%2C%20%EA%B8%B0%EA%B4%80%205%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%88%9C%EB%A7%A4%EC%88%98%ED%96%89%EC%A7%84...%20%EC%A3%BC%EA%B0%80%20%2B1.61%25",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20%ED%95%9C%ED%99%94%EC%8B%9C%EC%8A%A4%ED%85%9C%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8/%EA%B8%B0%EA%B4%80%20%EB%8F%99%EC%8B%9C%20%EC%88%9C%EB%A7%A4%EC%88%98%E2%80%A6%20%EC%A3%BC%EA%B0%80%20%2B10.34%25",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
@@ -1144,7 +1142,7 @@
  "code": "272210",
  "name": "한화시스템",
  "market": "KOSPI",
- "as_of": "2026-11-30",
+ "as_of": "2026-12-01",
  "disclosures": [
   {
    "date": "2026-11-30",
@@ -1318,7 +1316,7 @@
    25091.0,
    -57561.0,
    57900.0,
-   0.0975
+   0.09789999999999999
   ]
  ],
  "tracked": true

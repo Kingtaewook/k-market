@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-21",
-   751000.0
-  ],
-  [
    "2025-11-24",
    750000.0
   ],
@@ -999,17 +995,21 @@
   [
    "2026-11-30",
    453000.0
+  ],
+  [
+   "2026-12-01",
+   480000.0
   ]
  ],
  "price": {
-  "close": 453000.0,
-  "r1m": 0.08243727598566308,
-  "r3m": -0.41997439180537777,
-  "pos52": 0.09870848708487084,
+  "close": 480000.0,
+  "r1m": 0.1469534050179211,
+  "r3m": -0.3758127438231469,
+  "pos52": 0.12361623616236163,
   "hi52": 1430000.0,
   "lo52": 346000.0,
-  "vol20": 170269.7,
-  "last_date": "2026-11-30"
+  "vol20": 174348.15,
+  "last_date": "2026-12-01"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 163294.0,
-  "per": 19.37,
-  "pbr": 7.07,
-  "dividend_yield": 0.0217,
+  "market_cap_eok": 173026.0,
+  "per": 20.53,
+  "pbr": 7.49,
+  "dividend_yield": 0.020099999999999996,
   "roe": 0.4128,
   "debt_ratio": 1.347,
   "op_margin": 0.24109999999999998,
-  "cns_per": 18.82,
+  "cns_per": 19.95,
   "cns_eps": 24065.0,
   "target": 837889.0,
   "recomm": 4.0
@@ -1074,6 +1074,39 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-01",
+   "time": "15:43",
+   "title": "코스피, 美 훈풍·증안펀드 기대감에 4거래일째 상승",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%E7%BE%8E%20%ED%9B%88%ED%92%8D%C2%B7%EC%A6%9D%EC%95%88%ED%8E%80%EB%93%9C%20%EA%B8%B0%EB%8C%80%EA%B0%90%EC%97%90%204%EA%B1%B0%EB%9E%98%EC%9D%BC%EC%A7%B8%20%EC%83%81%EC%8A%B9",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "12:36",
+   "title": "코스피 상승률 상위 20종목(직전 30분 기준)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%83%81%EC%8A%B9%EB%A5%A0%20%EC%83%81%EC%9C%84%2020%EC%A2%85%EB%AA%A9%28%EC%A7%81%EC%A0%84%2030%EB%B6%84%20%EA%B8%B0%EC%A4%80%29",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "12:35",
+   "title": "현대엔지니어링, 현대차 'E-pit' 인수… 그룹 전기차 충전사업 일원화",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%98%84%EB%8C%80%EC%97%94%EC%A7%80%EB%8B%88%EC%96%B4%EB%A7%81%2C%20%ED%98%84%EB%8C%80%EC%B0%A8%20%27E-pit%27%20%EC%9D%B8%EC%88%98%E2%80%A6%20%EA%B7%B8%EB%A3%B9%20%EC%A0%84%EA%B8%B0%EC%B0%A8%20%EC%B6%A9%EC%A0%84%EC%82%AC%EC%97%85%20%EC%9D%BC%EC%9B%90%ED%99%94",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-11-30",
    "time": null,
@@ -1106,45 +1139,12 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-30",
-   "time": "14:08",
-   "title": "오후장 기술적 분석 특징주 A(코스피)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%ED%9B%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20A%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-30",
-   "time": "12:08",
-   "title": "오전장 기술적 분석 특징주 A(코스피)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EC%A0%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20A%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-30",
-   "time": "12:04",
-   "title": "코스피, 외국인 매수세에 3%대 상승 유지…5080선 등락",
-   "source": "아시아 경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EB%A7%A4%EC%88%98%EC%84%B8%EC%97%90%203%25%EB%8C%80%20%EC%83%81%EC%8A%B9%20%EC%9C%A0%EC%A7%80%E2%80%A65080%EC%84%A0%20%EB%93%B1%EB%9D%BD",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "267260",
  "name": "HD현대일렉트릭",
  "market": "KOSPI",
- "as_of": "2026-11-30",
+ "as_of": "2026-12-01",
  "disclosures": [
   {
    "date": "2026-11-30",
@@ -1318,7 +1318,7 @@
    8237.0,
    -7438.0,
    453000.0,
-   0.3381
+   0.3382
   ]
  ],
  "tracked": true

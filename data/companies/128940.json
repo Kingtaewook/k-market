@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-21",
-   445500.0
-  ],
-  [
    "2025-11-24",
    446000.0
   ],
@@ -999,17 +995,21 @@
   [
    "2026-11-30",
    494500.0
+  ],
+  [
+   "2026-12-01",
+   491000.0
   ]
  ],
  "price": {
-  "close": 494500.0,
-  "r1m": 0.21498771498771507,
-  "r3m": 0.004060913705583813,
-  "pos52": 0.5579710144927537,
+  "close": 491000.0,
+  "r1m": 0.20638820638820632,
+  "r3m": -0.002032520325203291,
+  "pos52": 0.5478260869565217,
   "hi52": 647000.0,
   "lo52": 302000.0,
-  "vol20": 133708.4,
-  "last_date": "2026-11-30"
+  "vol20": 133814.55,
+  "last_date": "2026-12-01"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 62928.0,
-  "per": 33.49,
-  "pbr": 4.59,
+  "market_cap_eok": 62483.0,
+  "per": 33.25,
+  "pbr": 4.55,
   "dividend_yield": 0.0040999999999999995,
   "roe": 0.1482,
   "debt_ratio": 0.42729999999999996,
   "op_margin": 0.1002,
-  "cns_per": 18.45,
+  "cns_per": 18.32,
   "cns_eps": 26803.0,
   "target": 678750.0,
   "recomm": 4.0
@@ -1075,73 +1075,73 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-11-30",
-   "time": "22:22",
-   "title": "‘스시자로’ 열풍에도 출시 한달 맞은 첫 국산 비만약 ‘에페’ 초도...",
-   "source": "문화일보",
-   "summary": "출시 한달을 맞은 한미약품의 첫 국산 글루카곤 유사 펩타이드-1(GLP-1) 계열 비만치료제 ‘에페’가 이달 초순 첫 공급 물량이 소진되는 등 인기를 끌고 있다. 최근 일본에서 마운자로 최저 용량 4주분을 10만원 안팎에도 구매할 수 있어 이른바...",
-   "url": "https://n.news.naver.com/mnews/article/021/0002836594",
+   "date": "2026-12-01",
+   "time": "12:30",
+   "title": "식약처는 왜 대웅제약·한미약품을 찾았나…'디지털융합의약품' 민관...",
+   "source": "데일리안",
+   "summary": "산업혁신은 정부의 의지만으로는 이뤄지지 않는다. 현장에서 뛰는 민간 기업들의 실행력이 주축을 이뤄야 한다. 기업의 실행을 뒷받침하는 것은 제도와 규제혁신이다. 이 부분은 정부의 적극적 노력이 필요하다. 그래서 식품의약품안전처와 대웅제약...",
+   "url": "https://n.news.naver.com/mnews/article/119/0003161476",
    "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-11-30",
-   "time": "18:04",
-   "title": "임종윤의 DXVX, 한미약품 전·현직 경영진 배임 혐의 고소",
-   "source": "데일리안",
-   "summary": "디엑스앤브이엑스(DXVX)가 한미사이언스와 한미약품의 전·현직 경영진을 배임 등 혐의로 고소했다. 앞서 해외 각종 의혹에 대해 독립적인 특별감사를 요구했지만 구체적인 실시 계획을 받지 못했다는 이유에서다. 30일 업계에 따르면 DXVX는...",
-   "url": "https://n.news.naver.com/mnews/article/119/0003161140",
-   "impact": "주의",
-   "auto": true
-  },
-  {
-   "date": "2026-11-30",
-   "time": "14:59",
-   "title": "한미그룹-DXVX 갈등 격화…전,현직 경영진 무더기 고소",
+   "date": "2026-12-01",
+   "time": "12:04",
+   "title": "한미약품 신약 지도 5년의 변화…당뇨 줄고 비만 비중 두 배",
    "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EB%AF%B8%EA%B7%B8%EB%A3%B9-DXVX%20%EA%B0%88%EB%93%B1%20%EA%B2%A9%ED%99%94%E2%80%A6%EC%A0%84%2C%ED%98%84%EC%A7%81%20%EA%B2%BD%EC%98%81%EC%A7%84%20%EB%AC%B4%EB%8D%94%EA%B8%B0%20%EA%B3%A0%EC%86%8C",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EB%AF%B8%EC%95%BD%ED%92%88%20%EC%8B%A0%EC%95%BD%20%EC%A7%80%EB%8F%84%205%EB%85%84%EC%9D%98%20%EB%B3%80%ED%99%94%E2%80%A6%EB%8B%B9%EB%87%A8%20%EC%A4%84%EA%B3%A0%20%EB%B9%84%EB%A7%8C%20%EB%B9%84%EC%A4%91%20%EB%91%90%20%EB%B0%B0",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-11-30",
-   "time": "13:41",
-   "title": "AI 신약, 개발 속도 넘어 상용화 경쟁…한미·보로노이·이노보 성과 주목",
-   "source": "이데일리",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=AI%20%EC%8B%A0%EC%95%BD%2C%20%EA%B0%9C%EB%B0%9C%20%EC%86%8D%EB%8F%84%20%EB%84%98%EC%96%B4%20%EC%83%81%EC%9A%A9%ED%99%94%20%EA%B2%BD%EC%9F%81%E2%80%A6%ED%95%9C%EB%AF%B8%C2%B7%EB%B3%B4%EB%A1%9C%EB%85%B8%EC%9D%B4%C2%B7%EC%9D%B4%EB%85%B8%EB%B3%B4%20%EC%84%B1%EA%B3%BC%20%EC%A3%BC%EB%AA%A9",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-30",
-   "time": "13:00",
-   "title": "한미약품, 피도글·로수젯 임상 근거로 심혈관질환 관리 전략 조명",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EB%AF%B8%EC%95%BD%ED%92%88%2C%20%ED%94%BC%EB%8F%84%EA%B8%80%C2%B7%EB%A1%9C%EC%88%98%EC%A0%AF%20%EC%9E%84%EC%83%81%20%EA%B7%BC%EA%B1%B0%EB%A1%9C%20%EC%8B%AC%ED%98%88%EA%B4%80%EC%A7%88%ED%99%98%20%EA%B4%80%EB%A6%AC%20%EC%A0%84%EB%9E%B5%20%EC%A1%B0%EB%AA%85",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-30",
-   "time": "11:23",
-   "title": "한미약품 '에페' 초기 흥행몰이 성공⋯내년 초 '본게임' 돌입",
-   "source": "아이뉴스24",
-   "summary": "한미약품의 글루카곤 유사 펩타이드-1(GLP-1) 계열 비만치료제 '에페'가 출시 한 달도 되지 않아 초도 물량을 모두 소진하며 호평을 받고 있다. 가격 경쟁력 덕분에 환자들의 반응은 긍정적인 것으로 보인다. 다만 내년 초 전국 공급이 본격화하는...",
-   "url": "https://n.news.naver.com/mnews/article/031/0001079521",
+   "date": "2026-12-01",
+   "time": "11:42",
+   "title": "위고비·마운자로 아성에 도전장…비만약 2.0 선점 경쟁",
+   "source": "한경비즈니스",
+   "summary": "‘출시 2주 만에 초도 물량 소진’ 한미약품이 개발한 국산 비만 치료제 ‘에페’가 시장에 내놓은 첫 성적표다. 공급가 기준 100억원 규모의 물량이 빠르게 동이 나면서 국내 비만약 시장에도 변화가 나타나고 있다. 덴마크 노보노디스크의...",
+   "url": "https://n.news.naver.com/mnews/article/050/0000114018",
    "impact": "중립",
    "auto": true
+  },
+  {
+   "date": "2026-12-01",
+   "time": "11:23",
+   "title": "한미약품 비만약 ‘에페’ 출시 2주…100억원 초도물량 모두 팔렸다",
+   "source": "헤럴드경제",
+   "summary": "한미약품이 국내 최초로 개발한 글루카곤 유사 펩타이드(GLP-1) 계열 비만치료제 ‘에페(성분명 에페글레나타이드·사진)’가 첫 출하 2주 만에 100억원 규모의 초도물량을 모두 소진하며 시장 진입 초반부터 가파른 수요를 확보하고 있다. 지난...",
+   "url": "https://n.news.naver.com/mnews/article/016/0002730908",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-01",
+   "time": "10:10",
+   "title": "지오영, 온라인팜 'HMPmall' 입점...전국 직배송",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A7%80%EC%98%A4%EC%98%81%2C%20%EC%98%A8%EB%9D%BC%EC%9D%B8%ED%8C%9C%20%27HMPmall%27%20%EC%9E%85%EC%A0%90...%EC%A0%84%EA%B5%AD%20%EC%A7%81%EB%B0%B0%EC%86%A1",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "10:00",
+   "title": "온라인팜, 지오영과 의약품 유통 협력…HMPmall 전국 직배송 강화",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A8%EB%9D%BC%EC%9D%B8%ED%8C%9C%2C%20%EC%A7%80%EC%98%A4%EC%98%81%EA%B3%BC%20%EC%9D%98%EC%95%BD%ED%92%88%20%EC%9C%A0%ED%86%B5%20%ED%98%91%EB%A0%A5%E2%80%A6HMPmall%20%EC%A0%84%EA%B5%AD%20%EC%A7%81%EB%B0%B0%EC%86%A1%20%EA%B0%95%ED%99%94",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
   }
  ],
  "code": "128940",
  "name": "한미약품",
  "market": "KOSPI",
- "as_of": "2026-11-30",
+ "as_of": "2026-12-01",
  "disclosures": [
   {
    "date": "2026-11-25",
@@ -1333,7 +1333,7 @@
    14108.0,
    -1709.0,
    494500.0,
-   0.1007
+   0.1009
   ]
  ],
  "tracked": true

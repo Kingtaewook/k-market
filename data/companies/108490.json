@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-21",
-   191800.0
-  ],
-  [
    "2025-11-24",
    206500.0
   ],
@@ -999,17 +995,21 @@
   [
    "2026-11-30",
    304000.0
+  ],
+  [
+   "2026-12-01",
+   299500.0
   ]
  ],
  "price": {
-  "close": 304000.0,
-  "r1m": 0.20874751491053667,
-  "r3m": 0.18058252427184462,
-  "pos52": 0.48220064724919093,
+  "close": 299500.0,
+  "r1m": 0.1908548707753479,
+  "r3m": 0.17913385826771644,
+  "pos52": 0.46763754045307443,
   "hi52": 464000.0,
   "lo52": 155000.0,
-  "vol20": 320348.75,
-  "last_date": "2026-11-30"
+  "vol20": 329540.3,
+  "last_date": "2026-12-01"
  },
  "quarters": [
   {
@@ -1059,13 +1059,13 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 44600.0,
-  "pbr": 12.71,
+  "market_cap_eok": 43940.0,
+  "pbr": 12.52,
   "roe": -0.028999999999999998,
   "debt_ratio": 0.0547,
   "op_margin": -0.19390000000000002,
-  "cns_per": -1138.58,
-  "cns_eps": -267.0,
+  "cns_per": -850.85,
+  "cns_eps": -352.0,
   "target": 344400.0,
   "recomm": 4.0
  },
@@ -1073,51 +1073,7 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-11-30",
-   "time": "20:40",
-   "title": "‘1월까지 더 올라?’ 사흘 만에 30% 넘게 급등, 시총 2위까지…대장주부터 ‘훨훨’ 로봇주 주목 [투자360]",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%981%EC%9B%94%EA%B9%8C%EC%A7%80%20%EB%8D%94%20%EC%98%AC%EB%9D%BC%3F%E2%80%99%20%EC%82%AC%ED%9D%98%20%EB%A7%8C%EC%97%90%2030%25%20%EB%84%98%EA%B2%8C%20%EA%B8%89%EB%93%B1%2C%20%EC%8B%9C%EC%B4%9D%202%EC%9C%84%EA%B9%8C%EC%A7%80%E2%80%A6%EB%8C%80%EC%9E%A5%EC%A3%BC%EB%B6%80%ED%84%B0%20%E2%80%98%ED%9B%A8%ED%9B%A8%E2%80%99%20%EB%A1%9C%EB%B4%87%EC%A3%BC%20%EC%A3%BC%EB%AA%A9%20%5B%ED%88%AC%EC%9E%903",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-30",
-   "time": "17:30",
-   "title": "1주일 새 30% 급등…中 때린 초강수에 기대감 폭발한 종목",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%A3%BC%EC%9D%BC%20%EC%83%88%2030%25%20%EA%B8%89%EB%93%B1%E2%80%A6%E4%B8%AD%20%EB%95%8C%EB%A6%B0%20%EC%B4%88%EA%B0%95%EC%88%98%EC%97%90%20%EA%B8%B0%EB%8C%80%EA%B0%90%20%ED%8F%AD%EB%B0%9C%ED%95%9C%20%EC%A2%85%EB%AA%A9",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-30",
-   "time": "17:00",
-   "title": "외국인 2.9조 ‘폭풍 매수’에 코스피 6% 급등…SK하이닉스 11%↑ [투자360]",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EC%9D%B8%202.9%EC%A1%B0%20%E2%80%98%ED%8F%AD%ED%92%8D%20%EB%A7%A4%EC%88%98%E2%80%99%EC%97%90%20%EC%BD%94%EC%8A%A4%ED%94%BC%206%25%20%EA%B8%89%EB%93%B1%E2%80%A6SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%2011%25%E2%86%91%20%5B%ED%88%AC%EC%9E%90360%5D",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-30",
-   "time": "15:45",
-   "title": "로봇주 약진에 코스닥 시총 순위 변동…1\u001a2위 격차 약 2조원(종합)",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%A1%9C%EB%B4%87%EC%A3%BC%20%EC%95%BD%EC%A7%84%EC%97%90%20%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EC%8B%9C%EC%B4%9D%20%EC%88%9C%EC%9C%84%20%EB%B3%80%EB%8F%99%E2%80%A61%1A2%EC%9C%84%20%EA%B2%A9%EC%B0%A8%20%EC%95%BD%202%EC%A1%B0%EC%9B%90%28%EC%A2%85%ED%95%A9%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-30",
+   "date": "2026-12-01",
    "time": "14:20",
    "title": "1억원 이상 매도체결 상위 20 종목(코스닥)",
    "source": "인포스탁",
@@ -1128,13 +1084,57 @@
    "kind": "뉴스"
   },
   {
-   "date": "2026-11-30",
-   "time": "11:25",
-   "title": "삼성 휴머노이드 예고편에 코스닥 ‘들썩’",
-   "source": "헤럴드경제",
+   "date": "2026-12-01",
+   "time": "13:47",
+   "title": "코스피, 2%대 강세에 5300선…외국인 매수세",
+   "source": "아시아 경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%20%ED%9C%B4%EB%A8%B8%EB%85%B8%EC%9D%B4%EB%93%9C%20%EC%98%88%EA%B3%A0%ED%8E%B8%EC%97%90%20%EC%BD%94%EC%8A%A4%EB%8B%A5%20%E2%80%98%EB%93%A4%EC%8D%A9%E2%80%99",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%202%25%EB%8C%80%20%EA%B0%95%EC%84%B8%EC%97%90%205300%EC%84%A0%E2%80%A6%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EB%A7%A4%EC%88%98%EC%84%B8",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "11:32",
+   "title": "\"버티면 구조대 올까요\" 코스피 추가 반등 vs 차익실현...애타는 개미",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%22%EB%B2%84%ED%8B%B0%EB%A9%B4%20%EA%B5%AC%EC%A1%B0%EB%8C%80%20%EC%98%AC%EA%B9%8C%EC%9A%94%22%20%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%B6%94%EA%B0%80%20%EB%B0%98%EB%93%B1%20vs%20%EC%B0%A8%EC%9D%B5%EC%8B%A4%ED%98%84...%EC%95%A0%ED%83%80%EB%8A%94%20%EA%B0%9C%EB%AF%B8",
    "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "11:23",
+   "title": "코스피, 장중 상승폭 확대해 2%대 강세…5,300대 회복",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%EC%A4%91%20%EC%83%81%EC%8A%B9%ED%8F%AD%20%ED%99%95%EB%8C%80%ED%95%B4%202%25%EB%8C%80%20%EA%B0%95%EC%84%B8%E2%80%A65%2C300%EB%8C%80%20%ED%9A%8C%EB%B3%B5",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "10:10",
+   "title": "시장 역전의 기회, 이 정보 하나로 결정!!",
+   "source": "딜사이트",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%8B%9C%EC%9E%A5%20%EC%97%AD%EC%A0%84%EC%9D%98%20%EA%B8%B0%ED%9A%8C%2C%20%EC%9D%B4%20%EC%A0%95%EB%B3%B4%20%ED%95%98%EB%82%98%EB%A1%9C%20%EA%B2%B0%EC%A0%95%21%21",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "09:34",
+   "title": "코스피, 장초반 2% 가까이 오르다 탄력 둔화…보합권서 등락(종합)",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%EC%B4%88%EB%B0%98%202%25%20%EA%B0%80%EA%B9%8C%EC%9D%B4%20%EC%98%A4%EB%A5%B4%EB%8B%A4%20%ED%83%84%EB%A0%A5%20%EB%91%94%ED%99%94%E2%80%A6%EB%B3%B4%ED%95%A9%EA%B6%8C%EC%84%9C%20%EB%93%B1%EB%9D%BD%28%EC%A2%85%ED%95%A9%29",
+   "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1142,7 +1142,7 @@
  "code": "108490",
  "name": "로보티즈",
  "market": "KOSDAQ",
- "as_of": "2026-11-30",
+ "as_of": "2026-12-01",
  "disclosures": [
   {
    "date": "2026-11-24",
@@ -1334,7 +1334,7 @@
    -41791.0,
    54946.0,
    304000.0,
-   0.0676
+   0.0643
   ]
  ],
  "tracked": true

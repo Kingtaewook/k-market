@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-21",
-   25250.0
-  ],
-  [
    "2025-11-24",
    25350.0
   ],
@@ -999,17 +995,21 @@
   [
    "2026-11-30",
    61400.0
+  ],
+  [
+   "2026-12-01",
+   60800.0
   ]
  ],
  "price": {
-  "close": 61400.0,
-  "r1m": 0.013201320132013139,
-  "r3m": 0.30360934182590227,
-  "pos52": 0.8112407211028632,
+  "close": 60800.0,
+  "r1m": 0.0033003300330032292,
+  "r3m": 0.32751091703056767,
+  "pos52": 0.7985153764581124,
   "hi52": 70300.0,
   "lo52": 23150.0,
-  "vol20": 2495849.85,
-  "last_date": "2026-11-30"
+  "vol20": 2485760.95,
+  "last_date": "2026-12-01"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 120344.0,
-  "per": 16.28,
-  "pbr": 2.37,
-  "dividend_yield": 0.013500000000000002,
+  "market_cap_eok": 119168.0,
+  "per": 16.12,
+  "pbr": 2.35,
+  "dividend_yield": 0.0129,
   "roe": 0.1536,
   "debt_ratio": 1.2987,
   "op_margin": 0.172,
-  "cns_per": 13.8,
+  "cns_per": 13.67,
   "cns_eps": 4449.0,
   "target": 82455.0,
   "recomm": 4.0
@@ -1074,6 +1074,28 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-01",
+   "time": "10:55",
+   "title": "MSCI 리밸런싱에 외인 '뭉칫돈'…내년 한진칼·삼성E&A 편입 가시권",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=MSCI%20%EB%A6%AC%EB%B0%B8%EB%9F%B0%EC%8B%B1%EC%97%90%20%EC%99%B8%EC%9D%B8%20%27%EB%AD%89%EC%B9%AB%EB%8F%88%27%E2%80%A6%EB%82%B4%EB%85%84%20%ED%95%9C%EC%A7%84%EC%B9%BC%C2%B7%EC%82%BC%EC%84%B1E%26A%20%ED%8E%B8%EC%9E%85%20%EA%B0%80%EC%8B%9C%EA%B6%8C",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "08:49",
+   "title": "[모닝 리포트] \"건설업, AI 데이터센터·공공주택 수주 주목\"",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%AA%A8%EB%8B%9D%20%EB%A6%AC%ED%8F%AC%ED%8A%B8%5D%20%22%EA%B1%B4%EC%84%A4%EC%97%85%2C%20AI%20%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0%C2%B7%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%20%EC%88%98%EC%A3%BC%20%EC%A3%BC%EB%AA%A9%22",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-11-30",
    "time": null,
@@ -1117,34 +1139,12 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-27",
-   "time": null,
-   "title": "기타경영사항(자율공시)",
-   "source": "DART 공시",
-   "summary": "삼성E&A",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127800798",
-   "impact": "중립",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-11-27",
-   "time": "17:58",
-   "title": "하향 리포트 1000개 쏟아질 때 목표가 오른 '알짜 종목'은",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%98%ED%96%A5%20%EB%A6%AC%ED%8F%AC%ED%8A%B8%201000%EA%B0%9C%20%EC%8F%9F%EC%95%84%EC%A7%88%20%EB%95%8C%20%EB%AA%A9%ED%91%9C%EA%B0%80%20%EC%98%A4%EB%A5%B8%20%27%EC%95%8C%EC%A7%9C%20%EC%A2%85%EB%AA%A9%27%EC%9D%80",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "028050",
  "name": "삼성E&A",
  "market": "KOSPI",
- "as_of": "2026-11-30",
+ "as_of": "2026-12-01",
  "disclosures": [
   {
    "date": "2026-11-30",
@@ -1172,14 +1172,14 @@
   },
   {
    "date": "2026-11-27",
-   "title": "특수관계인과의보험거래",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001579",
+   "title": "기타경영사항(자율공시)",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127800798",
    "impact": "중립"
   },
   {
    "date": "2026-11-27",
    "title": "특수관계인과의보험거래",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001568",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001579",
    "impact": "중립"
   }
  ],

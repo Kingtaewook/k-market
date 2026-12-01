@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-21",
-   94800.0
-  ],
-  [
    "2025-11-24",
    96700.0
   ],
@@ -999,17 +995,21 @@
   [
    "2026-11-30",
    191100.0
+  ],
+  [
+   "2026-12-01",
+   193200.0
   ]
  ],
  "price": {
-  "close": 191100.0,
-  "r1m": -0.1333333333333333,
-  "r3m": -0.265,
-  "pos52": 0.33211944646758923,
+  "close": 193200.0,
+  "r1m": -0.12380952380952381,
+  "r3m": -0.2597701149425288,
+  "pos52": 0.33711151736745887,
   "hi52": 374500.0,
-  "lo52": 99900.0,
-  "vol20": 18550994.45,
-  "last_date": "2026-11-30"
+  "lo52": 101000.0,
+  "vol20": 18811306.6,
+  "last_date": "2026-12-01"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 11172238.0,
-  "per": 6.01,
-  "pbr": 2.06,
-  "dividend_yield": 0.033,
+  "market_cap_eok": 11295010.0,
+  "per": 6.07,
+  "pbr": 2.08,
+  "dividend_yield": 0.030899999999999997,
   "roe": 0.4226,
   "debt_ratio": 0.2894,
   "op_margin": 0.5503,
-  "cns_per": 4.2,
+  "cns_per": 4.24,
   "cns_eps": 45515.0,
   "target": 458182.0,
   "recomm": 4.0
@@ -1079,61 +1079,62 @@
    "time": null,
    "title": "임원ㆍ주요주주특정증권등소유상황보고서",
    "source": "DART 공시",
-   "summary": "박대우",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000015",
+   "summary": "송형철",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000261",
    "impact": "중립",
    "auto": true,
    "kind": "공시"
   },
   {
    "date": "2026-12-01",
-   "time": "08:19",
-   "title": "내년 메모리 52% 성장…美 데이터센터 규제·中 추격 '복합 변수'",
+   "time": "15:44",
+   "title": "호남반도체 하수재이용수 7200억 공급 본격 추진",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%98%B8%EB%82%A8%EB%B0%98%EB%8F%84%EC%B2%B4%20%ED%95%98%EC%88%98%EC%9E%AC%EC%9D%B4%EC%9A%A9%EC%88%98%207200%EC%96%B5%20%EA%B3%B5%EA%B8%89%20%EB%B3%B8%EA%B2%A9%20%EC%B6%94%EC%A7%84",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "15:43",
+   "title": "코스피, 美 훈풍·증안펀드 기대감에 4거래일째 상승",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%E7%BE%8E%20%ED%9B%88%ED%92%8D%C2%B7%EC%A6%9D%EC%95%88%ED%8E%80%EB%93%9C%20%EA%B8%B0%EB%8C%80%EA%B0%90%EC%97%90%204%EA%B1%B0%EB%9E%98%EC%9D%BC%EC%A7%B8%20%EC%83%81%EC%8A%B9",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "15:41",
+   "title": "오늘의 인기검색 20종목",
    "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%82%B4%EB%85%84%20%EB%A9%94%EB%AA%A8%EB%A6%AC%2052%25%20%EC%84%B1%EC%9E%A5%E2%80%A6%E7%BE%8E%20%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0%20%EA%B7%9C%EC%A0%9C%C2%B7%E4%B8%AD%20%EC%B6%94%EA%B2%A9%20%27%EB%B3%B5%ED%95%A9%20%EB%B3%80%EC%88%98%27",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EB%8A%98%EC%9D%98%20%EC%9D%B8%EA%B8%B0%EA%B2%80%EC%83%89%2020%EC%A2%85%EB%AA%A9",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-01",
-   "time": "08:17",
-   "title": "삼성전자 플랙트그룹, MS 공급업체 프레스티지 어워드서 첫 수상",
-   "source": "연합뉴스",
-   "summary": "삼성전자는 계열사인 독일 플랙트그룹이 '2026 마이크로소프트(MS) 공급업체 프레스티지 어워드'에서 '트레일블레이저(Trailblazer) 어워드'를 수상했다고 1일 밝혔다. 마이크로소프트 글로벌 공급망 조직이 주관·운영하는 해당 프로그램은 품질·혁신...",
-   "url": "https://n.news.naver.com/mnews/article/001/0016472735",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "time": "08:16",
-   "title": "美 훈풍에 삼전·SK하닉, 프리마켓서 강세…하이닉스 3%↑",
-   "source": "뉴시스",
-   "summary": "국내 반도체 '투톱' 삼성전자와 SK하이닉스가 1일 프리마켓에서 동반 강세를 보이고 있다. 간밤 미국 증시에서 인공지능(AI) 관련주가 반등을 주도한 데 힘입어 투자심리가 개선된 것으로 풀이된다. 이날 오전 8시8분 기준 넥스트레이드에서...",
-   "url": "https://n.news.naver.com/mnews/article/003/0014354779",
+   "time": "15:40",
+   "title": "[속보] 코스피 1.2% 상승 마감...외국인 사흘째 순매수",
+   "source": "YTN",
+   "summary": "코스피 1.21% 오른 5,284.58에 장 종료 코스닥 0.66% 내린 731.72에 장 종료 삼성전자 0.78% 오른 19만 3,200원에 거래 마감 SK하이닉스, 1.86% 오른 126만 원에 거래 마감 원·달러 환율 1.3원 오른 1,326.1원 (15:30 기준) ▷ 자세한 뉴",
+   "url": "https://n.news.naver.com/mnews/article/052/0002440691",
    "impact": "긍정",
    "auto": true
   },
   {
    "date": "2026-12-01",
-   "time": "08:12",
-   "title": "\"증시 상승 출발 예상…젠슨 황 청문회 앞둔 차익실현은 경계\"",
-   "source": "이데일리",
+   "time": "15:39",
+   "title": "삼성전자, 임원ㆍ주요주주 특정증권등 소유주식수 변동",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%22%EC%A6%9D%EC%8B%9C%20%EC%83%81%EC%8A%B9%20%EC%B6%9C%EB%B0%9C%20%EC%98%88%EC%83%81%E2%80%A6%EC%A0%A0%EC%8A%A8%20%ED%99%A9%20%EC%B2%AD%EB%AC%B8%ED%9A%8C%20%EC%95%9E%EB%91%94%20%EC%B0%A8%EC%9D%B5%EC%8B%A4%ED%98%84%EC%9D%80%20%EA%B2%BD%EA%B3%84%22",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "08:11",
-   "title": "삼성디스플레이, 日 에이조에 QD-OLED 공급",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EB%94%94%EC%8A%A4%ED%94%8C%EB%A0%88%EC%9D%B4%2C%20%E6%97%A5%20%EC%97%90%EC%9D%B4%EC%A1%B0%EC%97%90%20QD-OLED%20%EA%B3%B5%EA%B8%89",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%2C%20%EC%9E%84%EC%9B%90%E3%86%8D%EC%A3%BC%EC%9A%94%EC%A3%BC%EC%A3%BC%20%ED%8A%B9%EC%A0%95%EC%A6%9D%EA%B6%8C%EB%93%B1%20%EC%86%8C%EC%9C%A0%EC%A3%BC%EC%8B%9D%EC%88%98%20%EB%B3%80%EB%8F%99",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
@@ -1142,42 +1143,42 @@
  "code": "005930",
  "name": "삼성전자",
  "market": "KOSPI",
- "as_of": "2026-11-30",
+ "as_of": "2026-12-01",
  "disclosures": [
   {
    "date": "2026-12-01",
    "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000015",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000261",
    "impact": "중립"
   },
   {
    "date": "2026-12-01",
    "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000014",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000190",
    "impact": "중립"
   },
   {
    "date": "2026-12-01",
    "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000010",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000168",
    "impact": "중립"
   },
   {
    "date": "2026-12-01",
    "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000007",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000148",
    "impact": "중립"
   },
   {
    "date": "2026-12-01",
    "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000004",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000136",
    "impact": "중립"
   },
   {
    "date": "2026-12-01",
    "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000003",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000123",
    "impact": "중립"
   }
  ],

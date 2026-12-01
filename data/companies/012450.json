@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-21",
-   869000.0
-  ],
-  [
    "2025-11-24",
    855000.0
   ],
@@ -999,17 +995,21 @@
   [
    "2026-11-30",
    676000.0
+  ],
+  [
+   "2026-12-01",
+   689000.0
   ]
  ],
  "price": {
-  "close": 676000.0,
-  "r1m": -0.008797653958944274,
-  "r3m": -0.38656987295825773,
-  "pos52": 0.10018382352941177,
+  "close": 689000.0,
+  "r1m": 0.01026392961876832,
+  "r3m": -0.3487712665406427,
+  "pos52": 0.11213235294117647,
   "hi52": 1655000.0,
   "lo52": 567000.0,
-  "vol20": 159999.0,
-  "last_date": "2026-11-30"
+  "vol20": 158843.8,
+  "last_date": "2026-12-01"
  },
  "quarters": [
   {
@@ -1059,16 +1059,16 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 348569.0,
-  "per": 23.83,
-  "pbr": 3.12,
-  "dividend_yield": 0.0106,
+  "market_cap_eok": 355272.0,
+  "per": 24.29,
+  "pbr": 3.18,
+  "dividend_yield": 0.0103,
   "roe": 0.1452,
   "debt_ratio": 2.0522,
   "op_margin": 0.0747,
-  "cns_per": 20.7,
-  "cns_eps": 32651.0,
-  "target": 1219524.0,
+  "cns_per": 21.66,
+  "cns_eps": 31812.0,
+  "target": 1203810.0,
   "recomm": 4.0
  },
  "source": "네이버 증권",
@@ -1087,55 +1087,54 @@
   },
   {
    "date": "2026-12-01",
-   "time": "08:09",
-   "title": "한화에어로 대전사업장, 사고 6개월 만에 생산 재개",
-   "source": "이투데이",
+   "time": "15:20",
+   "title": "한화에어로, 내년 초 대전공장 재가동..CSO 권한 키워 안전 강화",
+   "source": "파이낸셜뉴스",
+   "summary": "한화에어로스페이스가 내년 초 대전사업장 생산을 재개한다. 폭발사고로 멈춘 지 6개월 만에 재가동 절차에 돌입한 것이다. 사고 재발 방지를 위해 최고안전관리자(CSO) 권한을 대폭 키우고, 자동화 설비를 도입할 계획이다. 한화에어로스페이스는...",
+   "url": "https://n.news.naver.com/mnews/article/014/0005612447",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-01",
+   "time": "10:23",
+   "title": "中 턱밑 추격에 반도체 비상…“주52시간 풀고 선제투자 나서야”",
+   "source": "서울경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%97%90%EC%96%B4%EB%A1%9C%20%EB%8C%80%EC%A0%84%EC%82%AC%EC%97%85%EC%9E%A5%2C%20%EC%82%AC%EA%B3%A0%206%EA%B0%9C%EC%9B%94%20%EB%A7%8C%EC%97%90%20%EC%83%9D%EC%82%B0%20%EC%9E%AC%EA%B0%9C",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E4%B8%AD%20%ED%84%B1%EB%B0%91%20%EC%B6%94%EA%B2%A9%EC%97%90%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EB%B9%84%EC%83%81%E2%80%A6%E2%80%9C%EC%A3%BC52%EC%8B%9C%EA%B0%84%20%ED%92%80%EA%B3%A0%20%EC%84%A0%EC%A0%9C%ED%88%AC%EC%9E%90%20%EB%82%98%EC%84%9C%EC%95%BC%E2%80%9D",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-01",
-   "time": "07:48",
-   "title": "한화에어로스페이스(주) (정정)생산중단",
-   "source": "거래소 공시",
+   "time": "10:23",
+   "title": "LG엔솔, 북미 넘어 세계 최대 中 ESS 공략…현지 공급망 본격화",
+   "source": "서울경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%97%90%EC%96%B4%EB%A1%9C%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4%28%EC%A3%BC%29%20%28%EC%A0%95%EC%A0%95%29%EC%83%9D%EC%82%B0%EC%A4%91%EB%8B%A8",
-   "impact": "주의",
+   "url": "https://search.naver.com/search.naver?where=news&query=LG%EC%97%94%EC%86%94%2C%20%EB%B6%81%EB%AF%B8%20%EB%84%98%EC%96%B4%20%EC%84%B8%EA%B3%84%20%EC%B5%9C%EB%8C%80%20%E4%B8%AD%20ESS%20%EA%B3%B5%EB%9E%B5%E2%80%A6%ED%98%84%EC%A7%80%20%EA%B3%B5%EA%B8%89%EB%A7%9D%20%EB%B3%B8%EA%B2%A9%ED%99%94",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-01",
-   "time": "07:00",
-   "title": "타임월드 매각 불발…알짜 부동산은 팔고, 안방 '대전' 마저 내준 한화그룹",
-   "source": "인베스트조선",
+   "time": "10:22",
+   "title": "“4.7조 라방 시장 잡아라”…유튜브?티빙 가세에 D2C 판로 활짝",
+   "source": "서울경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%83%80%EC%9E%84%EC%9B%94%EB%93%9C%20%EB%A7%A4%EA%B0%81%20%EB%B6%88%EB%B0%9C%E2%80%A6%EC%95%8C%EC%A7%9C%20%EB%B6%80%EB%8F%99%EC%82%B0%EC%9D%80%20%ED%8C%94%EA%B3%A0%2C%20%EC%95%88%EB%B0%A9%20%27%EB%8C%80%EC%A0%84%27%20%EB%A7%88%EC%A0%80%20%EB%82%B4%EC%A4%80%20%ED%95%9C%ED%99%94%EA%B7%B8%EB%A3%B9",
-   "impact": "주의",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%9C4.7%EC%A1%B0%20%EB%9D%BC%EB%B0%A9%20%EC%8B%9C%EC%9E%A5%20%EC%9E%A1%EC%95%84%EB%9D%BC%E2%80%9D%E2%80%A6%EC%9C%A0%ED%8A%9C%EB%B8%8C%3F%ED%8B%B0%EB%B9%99%20%EA%B0%80%EC%84%B8%EC%97%90%20D2C%20%ED%8C%90%EB%A1%9C%20%ED%99%9C%EC%A7%9D",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-11-30",
-   "time": null,
-   "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
-   "source": "DART 공시",
-   "summary": "한화에어로스페이스",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001232",
-   "impact": "중립",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-11-30",
-   "time": "18:16",
-   "title": "특수 세라믹이 장갑차 '갑옷'으로… 철갑탄 맞아도 거뜬 [르포]",
-   "source": "파이낸셜",
+   "date": "2026-12-01",
+   "time": "10:22",
+   "title": "증안펀드 효과로 반등한 韓 증시…“FOMC 행보 지켜봐야”",
+   "source": "서울경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%8A%B9%EC%88%98%20%EC%84%B8%EB%9D%BC%EB%AF%B9%EC%9D%B4%20%EC%9E%A5%EA%B0%91%EC%B0%A8%20%27%EA%B0%91%EC%98%B7%27%EC%9C%BC%EB%A1%9C%E2%80%A6%20%EC%B2%A0%EA%B0%91%ED%83%84%20%EB%A7%9E%EC%95%84%EB%8F%84%20%EA%B1%B0%EB%9C%AC%20%5B%EB%A5%B4%ED%8F%AC%5D",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%95%88%ED%8E%80%EB%93%9C%20%ED%9A%A8%EA%B3%BC%EB%A1%9C%20%EB%B0%98%EB%93%B1%ED%95%9C%20%E9%9F%93%20%EC%A6%9D%EC%8B%9C%E2%80%A6%E2%80%9CFOMC%20%ED%96%89%EB%B3%B4%20%EC%A7%80%EC%BC%9C%EB%B4%90%EC%95%BC%E2%80%9D",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
@@ -1144,7 +1143,7 @@
  "code": "012450",
  "name": "한화에어로스페이스",
  "market": "KOSPI",
- "as_of": "2026-11-30",
+ "as_of": "2026-12-01",
  "disclosures": [
   {
    "date": "2026-12-01",
@@ -1324,7 +1323,7 @@
    -2643.0,
    -2348.0,
    676000.0,
-   0.4484
+   0.4485
   ]
  ],
  "tracked": true

@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-21",
-   17900.0
-  ],
-  [
    "2025-11-24",
    18080.0
   ],
@@ -999,17 +995,21 @@
   [
    "2026-11-30",
    25700.0
+  ],
+  [
+   "2026-12-01",
+   26900.0
   ]
  ],
  "price": {
-  "close": 25700.0,
-  "r1m": 0.1681818181818182,
-  "r3m": 0.1925754060324827,
-  "pos52": 0.5529411764705883,
+  "close": 26900.0,
+  "r1m": 0.22272727272727266,
+  "r3m": 0.26291079812206575,
+  "pos52": 0.6235294117647059,
   "hi52": 33300.0,
   "lo52": 16300.0,
-  "vol20": 74782.9,
-  "last_date": "2026-11-30"
+  "vol20": 78733.3,
+  "last_date": "2026-12-01"
  },
  "quarters": [
   {
@@ -1059,10 +1059,10 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 2292.0,
-  "per": 2.16,
-  "pbr": 0.23,
-  "dividend_yield": 0.027000000000000003,
+  "market_cap_eok": 2399.0,
+  "per": 2.26,
+  "pbr": 0.24,
+  "dividend_yield": 0.0271,
   "roe": 0.111,
   "debt_ratio": 2.3416,
   "op_margin": 0.0632,
@@ -1072,6 +1072,28 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-01",
+   "time": "13:33",
+   "title": "계룡건설(013580) 소폭 상승세 +5.62%",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B3%84%EB%A3%A1%EA%B1%B4%EC%84%A4%28013580%29%20%EC%86%8C%ED%8F%AD%20%EC%83%81%EC%8A%B9%EC%84%B8%20%2B5.62%25",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "08:49",
+   "title": "[모닝 리포트] \"건설업, AI 데이터센터·공공주택 수주 주목\"",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%AA%A8%EB%8B%9D%20%EB%A6%AC%ED%8F%AC%ED%8A%B8%5D%20%22%EA%B1%B4%EC%84%A4%EC%97%85%2C%20AI%20%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0%C2%B7%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%20%EC%88%98%EC%A3%BC%20%EC%A3%BC%EB%AA%A9%22",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-11-27",
    "time": null,
@@ -1115,34 +1137,12 @@
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-26",
-   "time": "10:21",
-   "title": "[장중수급포착] 계룡건설, 기관 11일 연속 순매수행진... 주가 +6.91%",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20%EA%B3%84%EB%A3%A1%EA%B1%B4%EC%84%A4%2C%20%EA%B8%B0%EA%B4%80%2011%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%88%9C%EB%A7%A4%EC%88%98%ED%96%89%EC%A7%84...%20%EC%A3%BC%EA%B0%80%20%2B6.91%25",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-26",
-   "time": "09:31",
-   "title": "계룡건설(013580) 소폭 상승세 +5.28%",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B3%84%EB%A3%A1%EA%B1%B4%EC%84%A4%28013580%29%20%EC%86%8C%ED%8F%AD%20%EC%83%81%EC%8A%B9%EC%84%B8%20%2B5.28%25",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "013580",
  "name": "계룡건설",
  "market": "KOSPI",
- "as_of": "2026-11-30",
+ "as_of": "2026-12-01",
  "disclosures": [
   {
    "date": "2026-11-27",

@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-21",
-   78800.0
-  ],
-  [
    "2025-11-24",
    75300.0
   ],
@@ -999,19 +995,32 @@
   [
    "2026-11-30",
    75800.0
+  ],
+  [
+   "2026-12-01",
+   73900.0
   ]
  ],
  "price": {
-  "close": 75800.0,
-  "r1m": 0.07062146892655363,
-  "r3m": -0.1697699890470975,
-  "pos52": 0.1228878648233487,
+  "close": 73900.0,
+  "r1m": 0.043785310734463234,
+  "r3m": -0.15252293577981646,
+  "pos52": 0.10829493087557604,
   "hi52": 190000.0,
   "lo52": 59800.0,
-  "vol20": 874306.15,
-  "last_date": "2026-11-30"
+  "vol20": 872857.85,
+  "last_date": "2026-12-01"
  },
  "quarters": [
+  {
+   "period": "2026.09",
+   "revenue": 8107.0,
+   "op_income": 112.0,
+   "net_income": -1351.0,
+   "op_margin": 0.0138,
+   "roe": -0.0074,
+   "debt_ratio": 1.2105
+  },
   {
    "period": "2026.06",
    "revenue": 8215.0,
@@ -1047,38 +1056,74 @@
    "op_margin": 0.1557,
    "roe": -0.0129,
    "debt_ratio": 1.084
-  },
-  {
-   "period": "2025.06",
-   "revenue": 9317.0,
-   "op_income": 162.0,
-   "net_income": -380.0,
-   "op_margin": 0.0174,
-   "roe": -0.102,
-   "debt_ratio": 1.1771
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 102918.0,
+  "market_cap_eok": 100339.0,
   "per": 70.85,
-  "pbr": 4.61,
-  "dividend_yield": 0.0021,
-  "roe": 0.07519999999999999,
-  "debt_ratio": 1.2455,
-  "op_margin": 0.0409
+  "pbr": 4.57,
+  "dividend_yield": 0.002,
+  "roe": -0.0074,
+  "debt_ratio": 1.2105,
+  "op_margin": 0.0138
  },
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
   {
    "date": "2026-12-01",
-   "time": "07:01",
-   "title": "[투자노트] 반도체 다음 로봇?… 다시 꿈틀대는 피지컬 AI株",
-   "source": "조선비즈",
-   "summary": "레인보우로보틱스 등 로봇주 연일 급등 로봇주가 다시 꿈틀대고 있다. 레인보우로보틱스는 에코프로비엠·에코프로를 제치고 다시 코스닥 시가총액 2위에 올라 대장주 알테오젠도 추격하고 있다. 올해 1월 CES를 전후로 관련주가 급등했던 당시를...",
-   "url": "https://n.news.naver.com/mnews/article/366/0001208360",
+   "time": "11:32",
+   "title": "\"버티면 구조대 올까요\" 코스피 추가 반등 vs 차익실현...애타는 개미",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%22%EB%B2%84%ED%8B%B0%EB%A9%B4%20%EA%B5%AC%EC%A1%B0%EB%8C%80%20%EC%98%AC%EA%B9%8C%EC%9A%94%22%20%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%B6%94%EA%B0%80%20%EB%B0%98%EB%93%B1%20vs%20%EC%B0%A8%EC%9D%B5%EC%8B%A4%ED%98%84...%EC%95%A0%ED%83%80%EB%8A%94%20%EA%B0%9C%EB%AF%B8",
    "impact": "중립",
-   "auto": true
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "11:00",
+   "title": "하락장에 갇힌 내 주식… 시장 변동성에 흔들리지 않는 포트폴리오 관리법",
+   "source": "딜사이트",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%98%EB%9D%BD%EC%9E%A5%EC%97%90%20%EA%B0%87%ED%9E%8C%20%EB%82%B4%20%EC%A3%BC%EC%8B%9D%E2%80%A6%20%EC%8B%9C%EC%9E%A5%20%EB%B3%80%EB%8F%99%EC%84%B1%EC%97%90%20%ED%9D%94%EB%93%A4%EB%A6%AC%EC%A7%80%20%EC%95%8A%EB%8A%94%20%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4%20%EA%B4%80%EB%A6%AC%EB%B2%95",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "09:34",
+   "title": "코스피, 장초반 2% 가까이 오르다 탄력 둔화…보합권서 등락(종합)",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%EC%B4%88%EB%B0%98%202%25%20%EA%B0%80%EA%B9%8C%EC%9D%B4%20%EC%98%A4%EB%A5%B4%EB%8B%A4%20%ED%83%84%EB%A0%A5%20%EB%91%94%ED%99%94%E2%80%A6%EB%B3%B4%ED%95%A9%EA%B6%8C%EC%84%9C%20%EB%93%B1%EB%9D%BD%28%EC%A2%85%ED%95%A9%29",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "09:23",
+   "title": "코스피 5300 터치…4거래일 연속 상승 출발",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%205300%20%ED%84%B0%EC%B9%98%E2%80%A64%EA%B1%B0%EB%9E%98%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%83%81%EC%8A%B9%20%EC%B6%9C%EB%B0%9C",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "09:01",
+   "title": "[속보]코스피, 美 AI주 훈풍에 5300선 회복…SK하닉 3%대↑",
+   "source": "이데일리",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%86%8D%EB%B3%B4%5D%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%E7%BE%8E%20AI%EC%A3%BC%20%ED%9B%88%ED%92%8D%EC%97%90%205300%EC%84%A0%20%ED%9A%8C%EB%B3%B5%E2%80%A6SK%ED%95%98%EB%8B%89%203%25%EB%8C%80%E2%86%91",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
   },
   {
    "date": "2026-11-30",
@@ -1090,56 +1135,12 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-30",
-   "time": "17:00",
-   "title": "외국인 2.9조 ‘폭풍 매수’에 코스피 6% 급등…SK하이닉스 11%↑ [투자360]",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EC%9D%B8%202.9%EC%A1%B0%20%E2%80%98%ED%8F%AD%ED%92%8D%20%EB%A7%A4%EC%88%98%E2%80%99%EC%97%90%20%EC%BD%94%EC%8A%A4%ED%94%BC%206%25%20%EA%B8%89%EB%93%B1%E2%80%A6SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%2011%25%E2%86%91%20%5B%ED%88%AC%EC%9E%90360%5D",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-30",
-   "time": "16:55",
-   "title": "MSCI가 끌어올린 외인 매수…증안펀드가 바통 이어받을까",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=MSCI%EA%B0%80%20%EB%81%8C%EC%96%B4%EC%98%AC%EB%A6%B0%20%EC%99%B8%EC%9D%B8%20%EB%A7%A4%EC%88%98%E2%80%A6%EC%A6%9D%EC%95%88%ED%8E%80%EB%93%9C%EA%B0%80%20%EB%B0%94%ED%86%B5%20%EC%9D%B4%EC%96%B4%EB%B0%9B%EC%9D%84%EA%B9%8C",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-30",
-   "time": "16:18",
-   "title": "\"장 막판 무슨 일\" 외인 폭풍매수, 코스피 6% 급등...뭐 샀나 보니",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%22%EC%9E%A5%20%EB%A7%89%ED%8C%90%20%EB%AC%B4%EC%8A%A8%20%EC%9D%BC%22%20%EC%99%B8%EC%9D%B8%20%ED%8F%AD%ED%92%8D%EB%A7%A4%EC%88%98%2C%20%EC%BD%94%EC%8A%A4%ED%94%BC%206%25%20%EA%B8%89%EB%93%B1...%EB%AD%90%20%EC%83%80%EB%82%98%20%EB%B3%B4%EB%8B%88",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-30",
-   "time": "16:16",
-   "title": "코스피, 증안펀드 기대감에 6.2% 급등…'5천피' 탈환(종합)",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%A6%9D%EC%95%88%ED%8E%80%EB%93%9C%20%EA%B8%B0%EB%8C%80%EA%B0%90%EC%97%90%206.2%25%20%EA%B8%89%EB%93%B1%E2%80%A6%275%EC%B2%9C%ED%94%BC%27%20%ED%83%88%ED%99%98%28%EC%A2%85%ED%95%A9%29",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "086520",
  "name": "에코프로",
  "market": "KOSDAQ GLOBAL",
- "as_of": "2026-11-30",
+ "as_of": "2026-12-01",
  "disclosures": [
   {
    "date": "2026-11-26",
@@ -1307,7 +1308,7 @@
    82903.0,
    9253.0,
    75800.0,
-   0.1766
+   0.1752
   ]
  ],
  "tracked": true

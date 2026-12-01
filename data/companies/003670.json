@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-21",
-   192500.0
-  ],
-  [
    "2025-11-24",
    186800.0
   ],
@@ -999,17 +995,21 @@
   [
    "2026-11-30",
    182700.0
+  ],
+  [
+   "2026-12-01",
+   185700.0
   ]
  ],
  "price": {
-  "close": 182700.0,
-  "r1m": 0.1404494382022472,
-  "r3m": -0.08877805486284285,
-  "pos52": 0.36796536796536794,
+  "close": 185700.0,
+  "r1m": 0.15917602996254687,
+  "r3m": -0.02927339257710404,
+  "pos52": 0.3841991341991342,
   "hi52": 299500.0,
   "lo52": 114700.0,
-  "vol20": 316310.95,
-  "last_date": "2026-11-30"
+  "vol20": 310800.45,
+  "last_date": "2026-12-01"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 162505.0,
-  "per": 363.22,
-  "pbr": 4.08,
+  "market_cap_eok": 165173.0,
+  "per": 369.18,
+  "pbr": 4.15,
   "dividend_yield": 0.0014000000000000002,
   "roe": 0.0111,
   "debt_ratio": 1.0446,
   "op_margin": 0.0984,
-  "cns_per": 362.5,
+  "cns_per": 368.45,
   "cns_eps": 504.0,
   "target": 225150.0,
   "recomm": 3.8
@@ -1074,6 +1074,38 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-01",
+   "time": "11:41",
+   "title": "中 지분 25% 밑으로…포스코퓨처엠, 합작사 살릴까",
+   "source": "블로터",
+   "summary": "포스코퓨처엠과 양극재 합작사업을 추진 중인 피노가 미국 배터리 공급망 규제에 맞춰 중국 측 지분을 대폭 줄인다. 미국 시장을 공략하려면 중국 측 영향력을 낮춰야 하는 만큼 포스코퓨처엠은 피노에 연말까지 규제 문제를 해결하도록 조건을 내건...",
+   "url": "https://n.news.naver.com/mnews/article/293/0000094075",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-01",
+   "time": "10:16",
+   "title": "[장중수급포착] 포스코퓨처엠, 외국인 6일 연속 순매수행진... 주가 +2.90%",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20%ED%8F%AC%EC%8A%A4%EC%BD%94%ED%93%A8%EC%B2%98%EC%97%A0%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%206%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%88%9C%EB%A7%A4%EC%88%98%ED%96%89%EC%A7%84...%20%EC%A3%BC%EA%B0%80%20%2B2.90%25",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "09:03",
+   "title": "앱튼(270520) +15.22%, 강원에너지 +7.07%, 미래산업 +6.37%, 포스코퓨처엠 +2.24%, 대보마그네틱 +2.20%",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%95%B1%ED%8A%BC%28270520%29%20%2B15.22%25%2C%20%EA%B0%95%EC%9B%90%EC%97%90%EB%84%88%EC%A7%80%20%2B7.07%25%2C%20%EB%AF%B8%EB%9E%98%EC%82%B0%EC%97%85%20%2B6.37%25%2C%20%ED%8F%AC%EC%8A%A4%EC%BD%94%ED%93%A8%EC%B2%98%EC%97%A0%20%2B2.24%25",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-11-30",
    "time": "10:18",
@@ -1106,44 +1138,12 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-27",
-   "time": "12:08",
-   "title": "오전장 기술적 분석 특징주 A(코스피)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EC%A0%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20A%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-27",
-   "time": "09:45",
-   "title": "매출 36%가 미국향인데…트럼프 25% 품목관세 직격탄 우려",
-   "source": "블로터",
-   "summary": "포스코퓨처엠이 올해 1~3분기 영업이익 1265억원을 거두며 완연한 실적 개선세를 보이고 있다. 단, 수익 구조를 들여다보면 북미발 통상 리스크라는 암초가 여전하다. 전체 매출의 3분의 1 이상이 미국 시장에 집중된 탓에 도널드 트럼프 행정부의 25...",
-   "url": "https://n.news.naver.com/mnews/article/293/0000093916",
-   "impact": "주의",
-   "auto": true
-  },
-  {
-   "date": "2026-11-27",
-   "time": "08:31",
-   "title": "[리포트 브리핑]포스코퓨처엠, 'LFP 전환, 성장영역의 확장' 목표가 260,000원 - 상상인증권",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%A6%AC%ED%8F%AC%ED%8A%B8%20%EB%B8%8C%EB%A6%AC%ED%95%91%5D%ED%8F%AC%EC%8A%A4%EC%BD%94%ED%93%A8%EC%B2%98%EC%97%A0%2C%20%27LFP%20%EC%A0%84%ED%99%98%2C%20%EC%84%B1%EC%9E%A5%EC%98%81%EC%97%AD%EC%9D%98%20%ED%99%95%EC%9E%A5%27%20%EB%AA%A9%ED%91%9C%EA%B0%80%20260%2C000%EC%9B%90%20-%20%EC%83%81%EC%83%81%EC%9D%B8%EC%A6%9D%EA%B6%8C",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "003670",
  "name": "포스코퓨처엠",
  "market": "KOSPI",
- "as_of": "2026-11-30",
+ "as_of": "2026-12-01",
  "disclosures": [
   {
    "date": "2026-11-24",
@@ -1335,7 +1335,7 @@
    15759.0,
    -50889.0,
    182700.0,
-   0.0949
+   0.0951
   ]
  ],
  "tracked": true

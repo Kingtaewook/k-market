@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-21",
-   59300.0
-  ],
-  [
    "2025-11-24",
    59700.0
   ],
@@ -999,17 +995,21 @@
   [
    "2026-11-30",
    75800.0
+  ],
+  [
+   "2026-12-01",
+   76600.0
   ]
  ],
  "price": {
-  "close": 75800.0,
-  "r1m": -0.07560975609756093,
-  "r3m": -0.38523925385239255,
-  "pos52": 0.09185185185185185,
+  "close": 76600.0,
+  "r1m": -0.06585365853658531,
+  "r3m": -0.3653686826843413,
+  "pos52": 0.09777777777777778,
   "hi52": 198400.0,
   "lo52": 63400.0,
-  "vol20": 466781.65,
-  "last_date": "2026-11-30"
+  "vol20": 460594.25,
+  "last_date": "2026-12-01"
  },
  "quarters": [
   {
@@ -1059,16 +1059,16 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 84408.0,
-  "per": 19.24,
-  "pbr": 0.94,
-  "dividend_yield": 0.011200000000000002,
+  "market_cap_eok": 85299.0,
+  "per": 19.44,
+  "pbr": 0.95,
+  "dividend_yield": 0.0106,
   "roe": 0.0518,
   "debt_ratio": 1.4953,
   "op_margin": 0.0355,
-  "cns_per": 19.26,
+  "cns_per": 19.47,
   "cns_eps": 3935.0,
-  "target": 138174.0,
+  "target": 137522.0,
   "recomm": 3.96
  },
  "source": "네이버 증권",
@@ -1076,72 +1076,80 @@
  "news": [
   {
    "date": "2026-12-01",
-   "time": "07:00",
-   "title": "[단독]LH 민간참여 건설사 17%는 저가 수주…일감 없어 출혈경쟁",
-   "source": "아시아 경제",
+   "time": null,
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "source": "DART 공시",
+   "summary": "김우진",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000061",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "15:20",
+   "title": "GS건설·현대건설·현대엔지니어링, 건설로봇 현장 도입 확대 맞손",
+   "source": "아이뉴스24",
+   "summary": "GS건설과 현대건설, 현대엔지니어링이 건설로봇의 현장 도입을 확대하기 위해 손을 잡았다. 각 사가 보유한 기술과 현장 운영 경험을 공유하고 공동 실증부터 운영 모델 개발, 제도 개선까지 협력해 건설현장의 안전성과 생산성을 높인다는 방침이다....",
+   "url": "https://n.news.naver.com/mnews/article/031/0001080067",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-01",
+   "time": "13:07",
+   "title": "[TOP's Pick] [건설] IPARK현대산업개발, 강민석 대표 첫 행보 순천 방문 外",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%8B%A8%EB%8F%85%5DLH%20%EB%AF%BC%EA%B0%84%EC%B0%B8%EC%97%AC%20%EA%B1%B4%EC%84%A4%EC%82%AC%2017%25%EB%8A%94%20%EC%A0%80%EA%B0%80%20%EC%88%98%EC%A3%BC%E2%80%A6%EC%9D%BC%EA%B0%90%20%EC%97%86%EC%96%B4%20%EC%B6%9C%ED%98%88%EA%B2%BD%EC%9F%81",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5BTOP%27s%20Pick%5D%20%5B%EA%B1%B4%EC%84%A4%5D%20IPARK%ED%98%84%EB%8C%80%EC%82%B0%EC%97%85%EA%B0%9C%EB%B0%9C%2C%20%EA%B0%95%EB%AF%BC%EC%84%9D%20%EB%8C%80%ED%91%9C%20%EC%B2%AB%20%ED%96%89%EB%B3%B4%20%EC%88%9C%EC%B2%9C%20%EB%B0%A9%EB%AC%B8%20%E5%A4%96",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-01",
-   "time": "06:48",
-   "title": "현대건설, 힐스테이트 20주년 브랜드북 발간…주거 철학·입주민 일상...",
-   "source": "스포츠서울",
-   "summary": "#[스포츠서울 | 배우근 기자] 현대건설은 2006년 론칭한 힐스테이트의 디자인과 기술, 주거 서비스의 변화 과정을 기록하고 브랜드가 지향하는 미래 주거의 모습을 공유하기 위해 이번 브랜드북을 기획했다고 30일 밝혔다. 브랜드북은 힐스테이트의...",
-   "url": "https://n.news.naver.com/mnews/article/468/0001284481",
+   "time": "11:03",
+   "title": "GS건설, 현대건설·현대엔지니어링과 건설로봇 협력",
+   "source": "디지털타임스",
+   "summary": "GS건설은 현대건설, 현대엔지니어링과 건설 로봇 도입·확산을 위한 업무협약(MOU)을 맺었다고 1일 밝혔다. 세 회사는 각자 보유한 시설과 건설 현장을 연계해 기술검증과 현장 실증을 공동으로 진행하고 다양한 현장에 대응할 수 있도록 건설 로봇...",
+   "url": "https://n.news.naver.com/mnews/article/029/0003062085",
    "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-11-30",
-   "time": null,
-   "title": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
-   "source": "DART 공시",
-   "summary": "현대건설",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800330",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-11-30",
-   "time": "18:16",
-   "title": "여의도 재건축 지도 윤곽… 17곳중 10곳 시공사 선정 가시권",
-   "source": "파이낸셜뉴스",
-   "summary": "서울 영등포구 여의도 재건축 퍼즐이 하나둘 맞춰지고 있다. 삼성물산과 현대건설이 주요 사업장을 선점한 가운데 다른 대형 건설사들도 시공권 확보에 나서면서 전체 17개 사업장 중 절반 이상이 시공사를 확정했거나 선정 절차를 밟고 있다. 30일...",
-   "url": "https://n.news.naver.com/mnews/article/014/0005611906",
-   "impact": "긍정",
-   "auto": true
-  },
-  {
-   "date": "2026-11-30",
-   "time": "18:01",
-   "title": "[단독] 시흥 거북섬 힐스테이트 더웨이브시티 조기 준공 갈등…입주 ...",
-   "source": "경기일보",
-   "summary": "시흥시 거북섬에 조성 중인 ‘힐스테이트 더웨이브시티’의 조기 준공을 놓고 사업주체와 입주 예정자 간 갈등이 빚어지고 있다. 시공사인 현대건설과 시행사가 당초 내년 5월께로 예상했던 준공 시점을 같은 해 2월로 앞당기는 방안을 추진하자 입주...",
-   "url": "https://n.news.naver.com/mnews/article/666/0000134472",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-11-30",
-   "time": "16:55",
-   "title": "'힐스테이트 20년' 현대건설 브랜드북 발간…주거문화 변천사 담아",
+   "date": "2026-12-01",
+   "time": "10:32",
+   "title": "\"건설로봇 현장 도입 확산\"…GS건설·현대건설·현대ENG '맞손'",
    "source": "머니투데이",
-   "summary": "현대건설이 아파트 브랜드 '힐스테이트' 출시 20주년을 맞아 주거문화의 변화와 입주민의 삶, 미래 주거 기술을 담은 브랜드북을 선보인다. 현대건설은 힐스테이트 브랜드북 '힐스테이트: 라이프스타일 리더(HILLSTATE: LIFESTYLE LEADER)'를 발간했다고...",
-   "url": "https://n.news.naver.com/mnews/article/008/0005448482",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%22%EA%B1%B4%EC%84%A4%EB%A1%9C%EB%B4%87%20%ED%98%84%EC%9E%A5%20%EB%8F%84%EC%9E%85%20%ED%99%95%EC%82%B0%22%E2%80%A6GS%EA%B1%B4%EC%84%A4%C2%B7%ED%98%84%EB%8C%80%EA%B1%B4%EC%84%A4%C2%B7%ED%98%84%EB%8C%80ENG%20%27%EB%A7%9E%EC%86%90%27",
    "impact": "중립",
-   "auto": true
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "10:02",
+   "title": "현대건설, 임원ㆍ주요주주 특정증권등 소유주식수 변동",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%98%84%EB%8C%80%EA%B1%B4%EC%84%A4%2C%20%EC%9E%84%EC%9B%90%E3%86%8D%EC%A3%BC%EC%9A%94%EC%A3%BC%EC%A3%BC%20%ED%8A%B9%EC%A0%95%EC%A6%9D%EA%B6%8C%EB%93%B1%20%EC%86%8C%EC%9C%A0%EC%A3%BC%EC%8B%9D%EC%88%98%20%EB%B3%80%EB%8F%99",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
   }
  ],
  "code": "000720",
  "name": "현대건설",
  "market": "KOSPI",
- "as_of": "2026-11-30",
+ "as_of": "2026-12-01",
  "disclosures": [
+  {
+   "date": "2026-12-01",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000061",
+   "impact": "중립"
+  },
   {
    "date": "2026-11-30",
    "title": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
@@ -1326,7 +1334,7 @@
    7163.0,
    -8231.0,
    75800.0,
-   0.266
+   0.2661
   ]
  ],
  "tracked": true

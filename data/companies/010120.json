@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-21",
-   88200.0
-  ],
-  [
    "2025-11-24",
    87200.0
   ],
@@ -999,17 +995,21 @@
   [
    "2026-11-30",
    131800.0
+  ],
+  [
+   "2026-12-01",
+   141300.0
   ]
  ],
  "price": {
-  "close": 131800.0,
-  "r1m": -0.10279101429543902,
-  "r3m": -0.36481927710843376,
-  "pos52": 0.17898989898989898,
+  "close": 141300.0,
+  "r1m": -0.038121170864533704,
+  "r3m": -0.3090464547677262,
+  "pos52": 0.2132412672623883,
   "hi52": 335000.0,
-  "lo52": 87500.0,
-  "vol20": 704938.65,
-  "last_date": "2026-11-30"
+  "lo52": 88800.0,
+  "vol20": 735519.0,
+  "last_date": "2026-12-01"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 197700.0,
-  "per": 42.64,
-  "pbr": 7.81,
-  "dividend_yield": 0.0049,
+  "market_cap_eok": 211950.0,
+  "per": 45.71,
+  "pbr": 8.37,
+  "dividend_yield": 0.0046,
   "roe": 0.20670000000000002,
   "debt_ratio": 1.4561000000000002,
   "op_margin": 0.1244,
-  "cns_per": 35.32,
+  "cns_per": 37.86,
   "cns_eps": 3732.0,
   "target": 260500.0,
   "recomm": 4.0
@@ -1075,76 +1075,76 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-11-30",
-   "time": "10:24",
-   "title": "[장중수급포착] LS ELECTRIC, 외국인/기관 동시 순매수… 주가 +5.75%",
-   "source": "뉴스핌",
+   "date": "2026-12-01",
+   "time": "15:43",
+   "title": "코스피, 美 훈풍·증안펀드 기대감에 4거래일째 상승",
+   "source": "한국경제신문",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20LS%20ELECTRIC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8/%EA%B8%B0%EA%B4%80%20%EB%8F%99%EC%8B%9C%20%EC%88%9C%EB%A7%A4%EC%88%98%E2%80%A6%20%EC%A3%BC%EA%B0%80%20%2B5.75%25",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%E7%BE%8E%20%ED%9B%88%ED%92%8D%C2%B7%EC%A6%9D%EC%95%88%ED%8E%80%EB%93%9C%20%EA%B8%B0%EB%8C%80%EA%B0%90%EC%97%90%204%EA%B1%B0%EB%9E%98%EC%9D%BC%EC%A7%B8%20%EC%83%81%EC%8A%B9",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-11-30",
+   "date": "2026-12-01",
+   "time": "12:59",
+   "title": "변동성완화장치(VI) 발동 종목, 발동시간 기준",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B3%80%EB%8F%99%EC%84%B1%EC%99%84%ED%99%94%EC%9E%A5%EC%B9%98%28VI%29%20%EB%B0%9C%EB%8F%99%20%EC%A2%85%EB%AA%A9%2C%20%EB%B0%9C%EB%8F%99%EC%8B%9C%EA%B0%84%20%EA%B8%B0%EC%A4%80",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "12:58",
+   "title": "엘에스일렉트릭 주식회사 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(상승)",
+   "source": "공시",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%98%EC%97%90%EC%8A%A4%EC%9D%BC%EB%A0%89%ED%8A%B8%EB%A6%AD%20%EC%A3%BC%EC%8B%9D%ED%9A%8C%EC%82%AC%20%EC%A3%BC%EC%8B%9D%EC%84%A0%EB%AC%BC%E3%86%8D%EC%A3%BC%EC%8B%9D%EC%98%B5%EC%85%98%202%EB%8B%A8%EA%B3%84%20%EA%B0%80%EA%B2%A9%EC%A0%9C%ED%95%9C%ED%8F%AD%20%ED%99%95%EB%8C%80%EC%9A%94%EA%B1%B4%20%EB%8F%84%EB%8B%AC%28%EC%83%81%EC%8A%B9%29",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "12:36",
+   "title": "코스피 상승률 상위 20종목(직전 30분 기준)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%83%81%EC%8A%B9%EB%A5%A0%20%EC%83%81%EC%9C%84%2020%EC%A2%85%EB%AA%A9%28%EC%A7%81%EC%A0%84%2030%EB%B6%84%20%EA%B8%B0%EC%A4%80%29",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "09:09",
+   "title": "코스피, 5300선 회복…美 훈풍·증안펀드 기대감에 상승세",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%205300%EC%84%A0%20%ED%9A%8C%EB%B3%B5%E2%80%A6%E7%BE%8E%20%ED%9B%88%ED%92%8D%C2%B7%EC%A6%9D%EC%95%88%ED%8E%80%EB%93%9C%20%EA%B8%B0%EB%8C%80%EA%B0%90%EC%97%90%20%EC%83%81%EC%8A%B9%EC%84%B8",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-01",
    "time": "09:02",
-   "title": "서남(294630) +3.44%, 효성중공업 +4.18%, 두산에너빌리티 +3.76%, 보성파워텍 +3.60%, LS ELECTRIC +3.94%",
+   "title": "산일전기(062040) +6.98%, 지엔씨에너지 +5.20%, LS ELECTRIC +3.34%, 두산에너빌리티 +2.46%, 지투파워 +2.51%",
    "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%84%9C%EB%82%A8%28294630%29%20%2B3.44%25%2C%20%ED%9A%A8%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85%20%2B4.18%25%2C%20%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0%20%2B3.76%25%2C%20%EB%B3%B4%EC%84%B1%ED%8C%8C%EC%9B%8C%ED%85%8D%20%2B3.60",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%B0%EC%9D%BC%EC%A0%84%EA%B8%B0%28062040%29%20%2B6.98%25%2C%20%EC%A7%80%EC%97%94%EC%94%A8%EC%97%90%EB%84%88%EC%A7%80%20%2B5.20%25%2C%20LS%20ELECTRIC%20%2B3.34%25%2C%20%EB%91%90%EC%82%B0%EC%97%90%EB%84%88",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-29",
-   "time": "18:00",
-   "title": "AI 투자 정점론 확산…반도체·전력기기株 ‘2028년의 경고’",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=AI%20%ED%88%AC%EC%9E%90%20%EC%A0%95%EC%A0%90%EB%A1%A0%20%ED%99%95%EC%82%B0%E2%80%A6%EB%B0%98%EB%8F%84%EC%B2%B4%C2%B7%EC%A0%84%EB%A0%A5%EA%B8%B0%EA%B8%B0%E6%A0%AA%20%E2%80%982028%EB%85%84%EC%9D%98%20%EA%B2%BD%EA%B3%A0%E2%80%99",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-29",
-   "time": "08:41",
-   "title": "동해에 뜨는 AI 허브…GS 첫 삽 떴다",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%8F%99%ED%95%B4%EC%97%90%20%EB%9C%A8%EB%8A%94%20AI%20%ED%97%88%EB%B8%8C%E2%80%A6GS%20%EC%B2%AB%20%EC%82%BD%20%EB%96%B4%EB%8B%A4",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-27",
-   "time": "09:07",
-   "title": "HD현대일렉트릭(267260) +4.26%, 두산에너빌리티 +3.70%, LS ELECTRIC +2.91%, 선도전기 +2.88%, 서남 +2.85%",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=HD%ED%98%84%EB%8C%80%EC%9D%BC%EB%A0%89%ED%8A%B8%EB%A6%AD%28267260%29%20%2B4.26%25%2C%20%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0%20%2B3.70%25%2C%20LS%20ELECTRIC%20%2B2.91%25%2C",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-26",
-   "time": null,
-   "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
-   "source": "DART 공시",
-   "summary": "엘에스일렉트릭",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000816",
-   "impact": "중립",
-   "auto": true,
-   "kind": "공시"
   }
  ],
  "code": "010120",
  "name": "LS ELECTRIC",
  "market": "KOSPI",
- "as_of": "2026-11-30",
+ "as_of": "2026-12-01",
  "disclosures": [
   {
    "date": "2026-11-26",
@@ -1312,7 +1312,7 @@
    17433.0,
    -87503.0,
    131800.0,
-   0.188
+   0.1881
   ]
  ],
  "tracked": true

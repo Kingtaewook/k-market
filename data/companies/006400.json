@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-21",
-   288500.0
-  ],
-  [
    "2025-11-24",
    281000.0
   ],
@@ -999,17 +995,21 @@
   [
    "2026-11-30",
    471500.0
+  ],
+  [
+   "2026-12-01",
+   474500.0
   ]
  ],
  "price": {
-  "close": 471500.0,
-  "r1m": -0.11869158878504671,
-  "r3m": -0.18284228769497402,
-  "pos52": 0.4579741379310345,
+  "close": 474500.0,
+  "r1m": -0.11308411214953273,
+  "r3m": -0.16608084358523723,
+  "pos52": 0.4644396551724138,
   "hi52": 723000.0,
   "lo52": 259000.0,
-  "vol20": 705606.35,
-  "last_date": "2026-11-30"
+  "vol20": 693613.7,
+  "last_date": "2026-12-01"
  },
  "quarters": [
   {
@@ -1059,15 +1059,15 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 379961.0,
-  "per": 65.67,
-  "pbr": 1.62,
+  "market_cap_eok": 382378.0,
+  "per": 66.09,
+  "pbr": 1.63,
   "roe": 0.026600000000000002,
   "debt_ratio": 0.6653,
   "op_margin": 0.087,
-  "cns_per": 45.3,
-  "cns_eps": 10408.0,
-  "target": 767136.0,
+  "cns_per": 45.51,
+  "cns_eps": 10426.0,
+  "target": 768429.0,
   "recomm": 3.95
  },
  "source": "네이버 증권",
@@ -1086,64 +1086,62 @@
   },
   {
    "date": "2026-12-01",
-   "time": "08:20",
-   "title": "삼성SDI, ‘소금 배터리’ 수명 한계 넘을 해법 찾았다",
-   "source": "헤럴드경제",
+   "time": "15:12",
+   "title": "삼성SDI ‘소금 배터리’ 수명 늘렸다",
+   "source": "국제신문",
+   "summary": "글로벌 배터리 업체인 삼성SDI가 ‘소금 배터리’로 일컬어지는 차세대 소듐 배터리의 수명을 대폭 향상하는 기술을 개발했다. 삼성SDI는 독자 설계한 ‘초박막층 코팅 기술’로 ‘무음극 소듐 메탈 배터리’의 수명과 성능을 동시에 확보하는...",
+   "url": "https://n.news.naver.com/mnews/article/658/0000162763",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-01",
+   "time": "14:56",
+   "title": "[법조 인사이드] 수첩 필사·인재 포섭·협력사 우회… 007 작전 뺨치는 기술 유출",
+   "source": "조선경제i",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1SDI%2C%20%E2%80%98%EC%86%8C%EA%B8%88%20%EB%B0%B0%ED%84%B0%EB%A6%AC%E2%80%99%20%EC%88%98%EB%AA%85%20%ED%95%9C%EA%B3%84%20%EB%84%98%EC%9D%84%20%ED%95%B4%EB%B2%95%20%EC%B0%BE%EC%95%98%EB%8B%A4",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%B2%95%EC%A1%B0%20%EC%9D%B8%EC%82%AC%EC%9D%B4%EB%93%9C%5D%20%EC%88%98%EC%B2%A9%20%ED%95%84%EC%82%AC%C2%B7%EC%9D%B8%EC%9E%AC%20%ED%8F%AC%EC%84%AD%C2%B7%ED%98%91%EB%A0%A5%EC%82%AC%20%EC%9A%B0%ED%9A%8C%E2%80%A6%20007%20%EC%9E%91%EC%A0%84%20%EB%BA%A8%EC%B9%98%EB%8A%94%20%EA%B8%B0%EC%88%A0%20%EC%9C%A0%EC%B6%9C",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-01",
-   "time": "08:15",
-   "title": "[모닝 리포트] \"삼성SDI, 북미 ESS 고성장 수혜…배터리 최선호주\"",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%AA%A8%EB%8B%9D%20%EB%A6%AC%ED%8F%AC%ED%8A%B8%5D%20%22%EC%82%BC%EC%84%B1SDI%2C%20%EB%B6%81%EB%AF%B8%20ESS%20%EA%B3%A0%EC%84%B1%EC%9E%A5%20%EC%88%98%ED%98%9C%E2%80%A6%EB%B0%B0%ED%84%B0%EB%A6%AC%20%EC%B5%9C%EC%84%A0%ED%98%B8%EC%A3%BC%22",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "08:06",
-   "title": "[전날 애프터마켓] SK하이닉스 125만원 터치·원익홀딩스 16%대 질주…삼성전자 '숨 고르기'",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%A0%84%EB%82%A0%20%EC%95%A0%ED%94%84%ED%84%B0%EB%A7%88%EC%BC%93%5D%20SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%20125%EB%A7%8C%EC%9B%90%20%ED%84%B0%EC%B9%98%C2%B7%EC%9B%90%EC%9D%B5%ED%99%80%EB%94%A9%EC%8A%A4%2016%25%EB%8C%80%20%EC%A7%88%EC%A3%BC%E2%80%A6%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%27%EC%88%A8%20%EA%B3%A0%EB%A5%B4%EA%B8%B0%27",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "07:56",
-   "title": "iM증권 “이차전지·태양광, 지상 ESS부터 우주 데이터센터까지 성장 기회 확대”",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=iM%EC%A6%9D%EA%B6%8C%20%E2%80%9C%EC%9D%B4%EC%B0%A8%EC%A0%84%EC%A7%80%C2%B7%ED%83%9C%EC%96%91%EA%B4%91%2C%20%EC%A7%80%EC%83%81%20ESS%EB%B6%80%ED%84%B0%20%EC%9A%B0%EC%A3%BC%20%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0%EA%B9%8C%EC%A7%80%20%EC%84%B1%EC%9E%A5%20%EA%B8%B0%ED%9A%8C%20%ED%99%95%EB%8C%80%E2%80%9D",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "07:35",
-   "title": "삼성SDI, 임원ㆍ주요주주 특정증권등 소유주식수 변동",
+   "time": "14:44",
+   "title": "삼성, 이웃사랑성금 500억원 쾌척…28년째 연말 나눔",
    "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1SDI%2C%20%EC%9E%84%EC%9B%90%E3%86%8D%EC%A3%BC%EC%9A%94%EC%A3%BC%EC%A3%BC%20%ED%8A%B9%EC%A0%95%EC%A6%9D%EA%B6%8C%EB%93%B1%20%EC%86%8C%EC%9C%A0%EC%A3%BC%EC%8B%9D%EC%88%98%20%EB%B3%80%EB%8F%99",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%2C%20%EC%9D%B4%EC%9B%83%EC%82%AC%EB%9E%91%EC%84%B1%EA%B8%88%20500%EC%96%B5%EC%9B%90%20%EC%BE%8C%EC%B2%99%E2%80%A628%EB%85%84%EC%A7%B8%20%EC%97%B0%EB%A7%90%20%EB%82%98%EB%88%94",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "14:20",
+   "title": "1억원 이상 매도체결 상위 20 종목(코스피)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EB%8F%84%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "14:17",
+   "title": "삼성SDI, 소듐 배터리 수명 18배 늘렸다",
+   "source": "노컷뉴스",
+   "summary": "삼성SDI가 소듐 배터리의 수명을 최대 18배 늘릴 수 있는 독자 기술을 개발했다. 삼성SDI는 자체 개발한 초박막층 코팅 기술을 적용해 무음극 소듐 메탈 배터리의 수명과 성능을 동시에 개선하는 데 성공했다고 1일 밝혔다. 관련 연구 결과는 국제학술지...",
+   "url": "https://n.news.naver.com/mnews/article/079/0004215730",
+   "impact": "중립",
+   "auto": true
   }
  ],
  "code": "006400",
  "name": "삼성SDI",
  "market": "KOSPI",
- "as_of": "2026-11-30",
+ "as_of": "2026-12-01",
  "disclosures": [
   {
    "date": "2026-12-01",
@@ -1341,7 +1339,7 @@
    15630.0,
    -40945.0,
    471500.0,
-   0.245
+   0.24539999999999998
   ]
  ],
  "tracked": true

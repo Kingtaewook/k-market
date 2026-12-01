@@ -47,13 +47,13 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 20755.0,
-  "per": 24.09,
-  "cns_per": 19.83,
-  "cns_eps": 3238.0,
-  "pbr": 1.32,
-  "dividend_yield": 0.0083,
-  "target": 95833.0,
+  "market_cap_eok": 20885.0,
+  "per": 24.24,
+  "cns_per": 19.68,
+  "cns_eps": 3282.0,
+  "pbr": 1.33,
+  "dividend_yield": 0.0079,
+  "target": 95000.0,
   "recomm": 4.0,
   "roe": 0.0594,
   "debt_ratio": 0.9840000000000001,
@@ -289,10 +289,6 @@
  "tracked": true,
  "as_of": "2026-12-01",
  "history": [
-  [
-   "2025-11-21",
-   32750.0
-  ],
   [
    "2025-11-24",
    33050.0
@@ -1288,48 +1284,34 @@
   [
    "2026-11-30",
    64200.0
+  ],
+  [
+   "2026-12-01",
+   64600.0
   ]
  ],
  "price": {
-  "close": 64200.0,
-  "r1m": 0.39413680781758953,
-  "r3m": -0.1359353970390309,
-  "pos52": 0.5911330049261084,
+  "close": 64600.0,
+  "r1m": 0.40282301845819757,
+  "r3m": -0.08238636363636365,
+  "pos52": 0.5977011494252874,
   "hi52": 89100.0,
   "lo52": 28200.0,
-  "vol20": 469416.95,
-  "last_date": "2026-11-30"
+  "vol20": 473453.0,
+  "last_date": "2026-12-01"
  },
  "disclosures": [
   {
-   "date": "2026-11-25",
-   "title": "엔에이치엔(주) [투자주의]투자경고종목 지정해제 및 재지정 예고",
-   "id": 201928982
+   "date": "2026-12-01",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000089",
+   "impact": "중립"
   },
   {
-   "date": "2026-11-23",
-   "title": "엔에이치엔(주) (정정)타인에대한채무보증결정",
-   "id": 199160596
-  },
-  {
-   "date": "2026-11-16",
-   "title": "엔에이치엔(주) 기업설명회(IR) 개최(안내공시)",
-   "id": 192045390
-  },
-  {
-   "date": "2026-11-11",
-   "title": "엔에이치엔(주) 투자경고종목 지정",
-   "id": 186602736
-  },
-  {
-   "date": "2026-11-10",
-   "title": "엔에이치엔(주) [투자주의]투자경고종목 지정예고",
-   "id": 185245507
-  },
-  {
-   "date": "2026-11-10",
-   "title": "엔에이치엔(주) 연결재무제표기준영업(잠정)실적(공정공시)",
-   "id": 184800252
+   "date": "2026-12-01",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000087",
+   "impact": "중립"
   }
  ],
  "flows": [
@@ -1491,10 +1473,54 @@
    60571.0,
    -4881.0,
    64200.0,
-   0.1459
+   0.145
   ]
  ],
  "news": [
+  {
+   "date": "2026-12-01",
+   "time": null,
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "source": "DART 공시",
+   "summary": "국민연금공단",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000089",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "11:00",
+   "title": "한게임 로얄홀덤, 빗썸과 홀덤 새틀라이트 토너먼트 개최",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EA%B2%8C%EC%9E%84%20%EB%A1%9C%EC%96%84%ED%99%80%EB%8D%A4%2C%20%EB%B9%97%EC%8D%B8%EA%B3%BC%20%ED%99%80%EB%8D%A4%20%EC%83%88%ED%8B%80%EB%9D%BC%EC%9D%B4%ED%8A%B8%20%ED%86%A0%EB%84%88%EB%A8%BC%ED%8A%B8%20%EA%B0%9C%EC%B5%9C",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "10:42",
+   "title": "NHN, 임원ㆍ주요주주 특정증권등 소유주식수 변동",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=NHN%2C%20%EC%9E%84%EC%9B%90%E3%86%8D%EC%A3%BC%EC%9A%94%EC%A3%BC%EC%A3%BC%20%ED%8A%B9%EC%A0%95%EC%A6%9D%EA%B6%8C%EB%93%B1%20%EC%86%8C%EC%9C%A0%EC%A3%BC%EC%8B%9D%EC%88%98%20%EB%B3%80%EB%8F%99",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "09:37",
+   "title": "NHN, 총상금 18억원 규모 홀덤 대회 개최",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=NHN%2C%20%EC%B4%9D%EC%83%81%EA%B8%88%2018%EC%96%B5%EC%9B%90%20%EA%B7%9C%EB%AA%A8%20%ED%99%80%EB%8D%A4%20%EB%8C%80%ED%9A%8C%20%EA%B0%9C%EC%B5%9C",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-11-30",
    "time": "17:06",
@@ -1514,50 +1540,6 @@
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%ED%95%98%EB%9D%BD%EB%A5%A0%20%EC%83%81%EC%9C%84%2020%EC%A2%85%EB%AA%A9%28%EC%A7%81%EC%A0%84%2030%EB%B6%84%20%EA%B8%B0%EC%A4%80%29",
    "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-30",
-   "time": "11:22",
-   "title": "[1130시황레이더] NHN, 네오클라우드 기업으로 사업구조 개편 기대감 등",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B1130%EC%8B%9C%ED%99%A9%EB%A0%88%EC%9D%B4%EB%8D%94%5D%20NHN%2C%20%EB%84%A4%EC%98%A4%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C%20%EA%B8%B0%EC%97%85%EC%9C%BC%EB%A1%9C%20%EC%82%AC%EC%97%85%EA%B5%AC%EC%A1%B0%20%EA%B0%9C%ED%8E%B8%20%EA%B8%B0%EB%8C%80%EA%B0%90%20%EB%93%B1",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-30",
-   "time": "11:19",
-   "title": "오전장 특징주★(코스피)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EC%A0%84%EC%9E%A5%20%ED%8A%B9%EC%A7%95%EC%A3%BC%E2%98%85%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-30",
-   "time": "10:33",
-   "title": "NHN(181710) 소폭 상승세 +4.62%",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=NHN%28181710%29%20%EC%86%8C%ED%8F%AD%20%EC%83%81%EC%8A%B9%EC%84%B8%20%2B4.62%25",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-30",
-   "time": "09:10",
-   "title": "대신證, \"NHN, 클라우드 재투자 사업성 높아?내년 영업익 24.9%↑ 전망\"",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%8C%80%EC%8B%A0%E8%AD%89%2C%20%22NHN%2C%20%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C%20%EC%9E%AC%ED%88%AC%EC%9E%90%20%EC%82%AC%EC%97%85%EC%84%B1%20%EB%86%92%EC%95%84%3F%EB%82%B4%EB%85%84%20%EC%98%81%EC%97%85%EC%9D%B5%2024.9%25%E2%86%91%20%EC%A0%84%EB%A7%9D%22",
-   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   }

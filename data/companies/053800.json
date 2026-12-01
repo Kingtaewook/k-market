@@ -47,10 +47,10 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 19705.0,
-  "per": 44.02,
-  "pbr": 4.17,
-  "dividend_yield": 0.008,
+  "market_cap_eok": 20528.0,
+  "per": 45.86,
+  "pbr": 4.34,
+  "dividend_yield": 0.0079,
   "roe": 0.11689999999999999,
   "debt_ratio": 0.3397,
   "op_margin": 0.1376
@@ -285,10 +285,6 @@
  "tracked": true,
  "as_of": "2026-12-01",
  "history": [
-  [
-   "2025-11-21",
-   60200.0
-  ],
   [
    "2025-11-24",
    60400.0
@@ -1284,17 +1280,21 @@
   [
    "2026-11-30",
    177100.0
+  ],
+  [
+   "2026-12-01",
+   184500.0
   ]
  ],
  "price": {
-  "close": 177100.0,
-  "r1m": 0.4624277456647399,
-  "r3m": 1.996615905245347,
-  "pos52": 0.9205539358600583,
-  "hi52": 188000.0,
+  "close": 184500.0,
+  "r1m": 0.523534269199009,
+  "r3m": 2.1218274111675126,
+  "pos52": 0.9170096021947873,
+  "hi52": 196600.0,
   "lo52": 50800.0,
-  "vol20": 768949.25,
-  "last_date": "2026-11-30"
+  "vol20": 745023.1,
+  "last_date": "2026-12-01"
  },
  "disclosures": [
   {
@@ -1487,33 +1487,45 @@
    53756.0,
    -138382.0,
    177100.0,
-   0.2903
+   0.29359999999999997
   ]
  ],
  "news": [
   {
-   "date": "2026-11-30",
-   "time": "16:15",
-   "title": "금보원 이어 한국거래소도 해킹…국내 보안주 연이어 강세",
-   "source": "디지털데일리",
-   "summary": "국내 전담 기관을 노린 해킹 사고가 이어진 가운데 증권시장에서 보안주가 강세를 보였다. 30일 국내 대표 보안주로 꼽히는 안랩은 전거래일 대비 2.01% 오른 17만8000원에 장을 마감했다. 지니언스는 16.73% 오른 4만7800원, 엑스게이트는 29.99% 오른...",
-   "url": "https://n.news.naver.com/mnews/article/138/0002250379",
-   "impact": "긍정",
-   "auto": true
-  },
-  {
-   "date": "2026-11-30",
-   "time": "15:51",
-   "title": "코스닥 외국인 순매수,도 상위20종목",
+   "date": "2026-12-01",
+   "time": "15:41",
+   "title": "오늘의 인기검색 20종목",
    "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%8420%EC%A2%85%EB%AA%A9",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EB%8A%98%EC%9D%98%20%EC%9D%B8%EA%B8%B0%EA%B2%80%EC%83%89%2020%EC%A2%85%EB%AA%A9",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "15:40",
+   "title": "[표]12월 1일 52주 신고가 종목 및 최근 동향",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%91%9C%5D12%EC%9B%94%201%EC%9D%BC%2052%EC%A3%BC%20%EC%8B%A0%EA%B3%A0%EA%B0%80%20%EC%A2%85%EB%AA%A9%20%EB%B0%8F%20%EC%B5%9C%EA%B7%BC%20%EB%8F%99%ED%96%A5",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-11-30",
+   "date": "2026-12-01",
+   "time": "14:24",
+   "title": "'안랩' 52주 신고가 경신, 전일 기관 대량 순매수",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%27%EC%95%88%EB%9E%A9%27%2052%EC%A3%BC%20%EC%8B%A0%EA%B3%A0%EA%B0%80%20%EA%B2%BD%EC%8B%A0%2C%20%EC%A0%84%EC%9D%BC%20%EA%B8%B0%EA%B4%80%20%EB%8C%80%EB%9F%89%20%EC%88%9C%EB%A7%A4%EC%88%98",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-01",
    "time": "14:20",
    "title": "1억원 이상 매수체결 상위 20 종목(코스닥)",
    "source": "인포스탁",
@@ -1524,35 +1536,23 @@
    "kind": "뉴스"
   },
   {
-   "date": "2026-11-30",
-   "time": "12:04",
-   "title": "안랩(053800) 소폭 상승세 +5.73%, 6거래일 연속 상승",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%95%88%EB%9E%A9%28053800%29%20%EC%86%8C%ED%8F%AD%20%EC%83%81%EC%8A%B9%EC%84%B8%20%2B5.73%25%2C%206%EA%B1%B0%EB%9E%98%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%83%81%EC%8A%B9",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
+   "date": "2026-12-01",
+   "time": "13:20",
+   "title": "안랩, AI 공격에 AI로 대응…‘섹옵스’ ‘엔드포인트’ 2종 출시",
+   "source": "조선일보",
+   "summary": "자체 시험서 보안 경보 1만 9412건 분석 이중 대응 필요한 공격 17건 추려 3줄 요약 ㆍ자체 시험서 보안 경보 1만9412건 17건으로 정리 ㆍ위협 분석부터 보고서 작성까지 160분에서 16분 단축 ㆍAI가 의심 활동 분석해 공격 영향 범위 파악 국내 사이버...",
+   "url": "https://n.news.naver.com/mnews/article/023/0004012753",
+   "impact": "중립",
+   "auto": true
   },
   {
-   "date": "2026-11-30",
-   "time": "10:21",
-   "title": "[장중수급포착] 안랩, 기관 8일 연속 순매수행진... 주가 +4.93%",
-   "source": "뉴스핌",
+   "date": "2026-12-01",
+   "time": "11:21",
+   "title": "안랩, 사이버위협 분석·대응 AI플랫폼 2종 출시",
+   "source": "헤럴드경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20%EC%95%88%EB%9E%A9%2C%20%EA%B8%B0%EA%B4%80%208%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%88%9C%EB%A7%A4%EC%88%98%ED%96%89%EC%A7%84...%20%EC%A3%BC%EA%B0%80%20%2B4.93%25",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-30",
-   "time": "09:30",
-   "title": "딜사이트S, 10월 월간 베스트 전문가에 ‘황금맥·나영호’ 전문가 공동 선정… 시장 통찰력과 압도적 수익률 동시 입증",
-   "source": "딜사이트",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%94%9C%EC%82%AC%EC%9D%B4%ED%8A%B8S%2C%2010%EC%9B%94%20%EC%9B%94%EA%B0%84%20%EB%B2%A0%EC%8A%A4%ED%8A%B8%20%EC%A0%84%EB%AC%B8%EA%B0%80%EC%97%90%20%E2%80%98%ED%99%A9%EA%B8%88%EB%A7%A5%C2%B7%EB%82%98%EC%98%81%ED%98%B8%E2%80%99%20%EC%A0%84%EB%AC%B8%EA%B0%80%20%EA%B3%B5%EB%8F%99%20%EC%84%A0%EC%A0%95%E2%80%A6%20%EC%8B%9C%EC%9E%A5%20%ED%86%B5%EC%B0%B0%EB%A0%A5%EA%B3%BC%20%EC%95%95%EB%8F%84%EC%A0%81%20%EC%88%98%EC%9D%B5%EB%A5%A0%20",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%95%88%EB%9E%A9%2C%20%EC%82%AC%EC%9D%B4%EB%B2%84%EC%9C%84%ED%98%91%20%EB%B6%84%EC%84%9D%C2%B7%EB%8C%80%EC%9D%91%20AI%ED%94%8C%EB%9E%AB%ED%8F%BC%202%EC%A2%85%20%EC%B6%9C%EC%8B%9C",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   }
