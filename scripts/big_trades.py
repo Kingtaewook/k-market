@@ -125,6 +125,12 @@ def rest_token():
     global _TOKEN
     if _TOKEN:
         return _TOKEN
+    try:  # 서버 함수·다른 작업과 같은 토큰 (하루 1번 발급 원칙)
+        import sources
+        _TOKEN = sources.kis_token()
+        return _TOKEN
+    except Exception as e:  # noqa: BLE001
+        print(f"[토큰] 함께 쓰는 토큰 실패 → 직접 발급: {e}", flush=True)
     for _ in range(3):
         j = requests.post(f"{KIS}/oauth2/tokenP", json={"grant_type": "client_credentials", "appkey": os.environ["KIS_APP_KEY"],
                                                        "appsecret": os.environ["KIS_APP_SECRET"]}, timeout=20).json()

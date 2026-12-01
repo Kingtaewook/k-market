@@ -94,28 +94,50 @@ def kis_ready():
 
 
 def kis_token():
-    """한국투자증권 접근 토큰 (같은 실행 안에서는 파일로 공유 — 토큰 발급은 1분에 1번만 허용)"""
+    """한국투자증권 접근 토큰 — Supabase kis_token 표(서버 함수와 같은 토큰)를 함께 씀.
+    토큰은 하루 1번 발급이 원칙이라(잦으면 이용 제한 + 카톡 알림), 남은 시간이 10분 넘게 있으면 그대로 재사용.
+    없거나 곧 끝나면 새로 받아서 표에 저장 → 다른 작업도 이 토큰을 씀."""
     global _TOKEN
     if _TOKEN:
         return _TOKEN
+    import json
+    import datetime as _dt
     cache = "/tmp/kis_token.json"
     try:
-        import json
         c = json.load(open(cache))
         if c.get("exp", 0) > time.time() + 600:
             _TOKEN = c["token"]
             return _TOKEN
     except Exception:
         pass
+    sb = "https://unqahkpxfasufcvpbeai.supabase.co/rest/v1/kis_token"
+    key = os.environ.get("SUPABASE_SERVICE_KEY")
+    h = {"apikey": key, "Authorization": f"Bearer {key}", "Content-Type": "application/json"} if key else None
+    if h:
+        try:
+            rows = S.get(sb, params={"id": "eq.1", "select": "token,expires_at"}, headers=h, timeout=15).json()
+            if rows and rows[0].get("token"):
+                exp = _dt.datetime.fromisoformat(rows[0]["expires_at"].replace("Z", "+00:00")).timestamp()
+                if exp > time.time() + 600:
+                    _TOKEN = rows[0]["token"]
+                    json.dump({"token": _TOKEN, "exp": exp}, open(cache, "w"))
+                    print("[KIS] 함께 쓰는 토큰 재사용")
+                    return _TOKEN
+        except Exception as e:  # noqa: BLE001
+            print(f"[KIS] 함께 쓰는 토큰 읽기 실패: {e}")
     r = S.post(f"{KIS}/oauth2/tokenP", json={"grant_type": "client_credentials", "appkey": os.environ["KIS_APP_KEY"],
                                             "appsecret": os.environ["KIS_APP_SECRET"]}, timeout=20)
     j = r.json()
     if not j.get("access_token"):
         raise RuntimeError(f"KIS 토큰 실패: {str(j)[:200]}")
     _TOKEN = j["access_token"]
+    exp = time.time() + int(j.get("expires_in") or 86400)
+    print("[KIS] 새 토큰 발급")
     try:
-        import json
-        json.dump({"token": _TOKEN, "exp": time.time() + int(j.get("expires_in") or 86400)}, open(cache, "w"))
+        json.dump({"token": _TOKEN, "exp": exp}, open(cache, "w"))
+        if h:
+            S.post(sb, params={"on_conflict": "id"}, headers={**h, "Prefer": "resolution=merge-duplicates,return=minimal"},
+                   data=json.dumps({"id": 1, "token": _TOKEN, "expires_at": _dt.datetime.fromtimestamp(exp, _dt.timezone.utc).isoformat()}), timeout=15)
     except Exception:
         pass
     return _TOKEN
