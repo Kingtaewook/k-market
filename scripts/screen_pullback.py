@@ -101,7 +101,7 @@ def kis_daily_amount(code, start, end):
 
 def minutes_naver(code):
     """네이버 1분 종가 [(YYYYMMDDHHMM, 종가)] 최근 약 4일"""
-    t = get(f"https://fchart.stock.naver.com/sise.nhn?symbol={code}&timeframe=minute&count=1600&requestType=0").text
+    t = get(f"https://fchart.stock.naver.com/sise.nhn?symbol={code}&timeframe=minute&count=2400&requestType=0").text
     out = []
     for d in re.findall(r'data="([^"]+)"', t):
         f = d.split("|")
@@ -162,9 +162,11 @@ def check60(code, trade_days, day_close=None, day=None):
     m5, m10 = ma(cl, 5, i), ma(cl, 10, i)
     p5, p10 = ma(cl, 5, i - 1), ma(cl, 10, i - 1)
     lo, hi = min(m5, m10), max(m5, m10)
-    inside = lo <= cl[i] <= hi
+    # 태욱 기준(12/1): 5선 > 10선 + 최근 14봉 안 골든크로스 + 직전 봉은 5선 위 → 지금 5선~10선 사이로 눌림
+    gc = any(ma(cl, 5, j) > ma(cl, 10, j) and ma(cl, 5, j - 1) <= ma(cl, 10, j - 1) for j in range(max(10, i - 13), i + 1))
+    inside = m5 > m10 and gc and m10 <= cl[i] <= m5 and cl[i - 1] > p5
     prev_side = "위" if cl[i - 1] > max(p5, p10) else ("아래" if cl[i - 1] < min(p5, p10) else "안")
-    return {"src": src, "bar": b[-1][0], "close60": cl[i], "closes": cl[-12:], "ma5_60": round(m5), "ma10_60": round(m10),
+    return {"src": src, "bar": b[-1][0], "close60": cl[i], "closes": cl[-30:], "ma5_60": round(m5), "ma10_60": round(m10),
             "inside": inside, "gap_pct": round((cl[i] / hi - 1) * 100, 2) if cl[i] > hi else (round((cl[i] / lo - 1) * 100, 2) if cl[i] < lo else 0.0),
             "from": prev_side, "ma5_above_10": m5 > m10}
 
@@ -181,7 +183,7 @@ def save_signal(out):
     rows = []
     for r in out:
         h60 = r.get("h60")
-        if not h60 or len(h60.get("closes") or []) < 10:
+        if not h60 or len(h60.get("closes") or []) < 11:
             continue
         rows.append({"code": r["code"], "name": r["name"], "base": r["bases"][-1], "trend": r["trend"],
                      "closes60": h60["closes"], "slot": 6, "last_price": None, "inside": False, "alerted_date": None,
