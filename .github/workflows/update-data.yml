@@ -66,8 +66,3 @@ jobs:
             exit 1
           fi
         id: commit
-      - name: 사이트 다시 배포 (새 데이터 반영)
-        if: steps.commit.outputs.pushed == '1'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "Pages 재배포 요청 실패 (다음 배포 때 반영)"
