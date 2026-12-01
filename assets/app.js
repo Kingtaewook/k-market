@@ -1783,7 +1783,7 @@
     if (PUSH_STATE === "unknown") pushStatus().then(rerender);
     if (SIGNAL_CAND === null) { SIGNAL_CAND = []; SB.from("signal_cand").select("code,name,base,trend,inside,alerted_date").order("name").then((r) => { if (!r.error) { SIGNAL_CAND = r.data; rerender(); } }); }
     const st = { on: "이 기기에서 받는 중", off: "꺼져 있음", denied: "브라우저에서 알림이 막혀 있어요", unsupported: "이 브라우저는 지원 안 함", unknown: "확인 중…" }[PUSH_STATE];
-    return `<div class="card section signal-card"><div class="card-head"><div><h2>🎯 실시간 신호 알림</h2><div class="muted" style="font-size:12.5px">눌림목(60분봉 5·10선 진입) · 💎 5분봉 다이아몬드(봉 거래대금 90억↑ · +2%↑ · 거래량 2배↑) · 평일 09:00~15:30 · 참고용 정보</div></div>
+    return `<div class="card section signal-card"><div class="card-head"><div><h2>🎯 실시간 신호 알림</h2><div class="muted" style="font-size:12.5px">눌림목(60분봉 골든크로스 뒤 5선→10선 눌림) · 💎 5분봉 다이아몬드(봉 거래대금 90억↑ · +2%↑ · 거래량 2배↑) · 평일 09:00~15:30 · 참고용 정보</div></div>
         ${PUSH_STATE === "on" ? `<button class="btn sm" id="push-off">끄기</button>` : `<button class="btn primary sm" id="push-on">📲 휴대폰 알림 켜기</button>`}</div>
       <p class="muted" style="font-size:12.5px;margin:0 0 8px">상태: <b>${st}</b>${/iPhone|iPad/.test(navigator.userAgent) ? " · 아이폰은 '홈 화면에 추가'한 앱에서만 받을 수 있어요" : ""}</p>
       ${SIGNAL_CAND?.length ? `<div class="chips">${SIGNAL_CAND.map((c) => `<a class="chip ${c.alerted_date ? "on" : ""}" href="#/company/${c.code}" title="기준봉 ${esc(c.base?.date || "")} · ${esc(c.trend || "")}">${esc(c.name)}${c.inside ? " ●" : ""}</a>`).join("")}</div>

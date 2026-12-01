@@ -107,11 +107,18 @@ async function signalStep(admin: ReturnType<typeof createClient>, token: string,
     const px = price[c.code];
     if (!px) continue;
     let closes: number[] = Array.isArray(c.closes60) ? c.closes60.map(Number) : [];
-    if (c.slot !== null && c.slot !== slot && c.last_price && slot > c.slot) closes = [...closes, Number(c.last_price)].slice(-12); // 지난 봉 확정
-    if (closes.length < 9) continue;
-    const ma = (n: number) => (closes.slice(-(n - 1)).reduce((a, b) => a + b, 0) + px) / n;     // 지금 봉 = 현재가
-    const m5 = ma(5), m10 = ma(10), lo = Math.min(m5, m10), hi = Math.max(m5, m10);
-    const inside = px >= lo && px <= hi;
+    if (c.slot !== null && c.slot !== slot && c.last_price && slot > c.slot) closes = [...closes, Number(c.last_price)].slice(-30); // 지난 봉 확정
+    if (closes.length < 10) continue;
+    // 60분봉 이동평균 (마지막 = 지금 만들어지는 봉, 종가 = 현재가)
+    const arr = [...closes, px], n = arr.length;
+    const ma = (k: number, end: number) => (end - k + 1 < 0 ? NaN : arr.slice(end - k + 1, end + 1).reduce((a, b) => a + b, 0) / k);
+    const m5 = ma(5, n - 1), m10 = ma(10, n - 1), lo = m10, hi = m5;
+    // ① 5선 > 10선 이고, 최근 14봉 안에 골든크로스(5선이 10선을 아래→위로)
+    let gc = false;
+    for (let j = n - 1; j >= Math.max(10, n - 14); j--) if (ma(5, j) > ma(10, j) && ma(5, j - 1) <= ma(10, j - 1)) { gc = true; break; }
+    // ② 직전 60분봉 종가가 5선 위에 있다가, 지금 가격이 5선 아래 ~ 10선 위로 내려옴
+    const wasAbove = arr[n - 2] > ma(5, n - 2);
+    const inside = m5 > m10 && gc && px <= m5 && px >= m10 && (wasAbove || c.inside);
     if (inside && !c.inside && c.alerted_date !== date) hits.push({ c, px, lo, hi });
     await admin.from("signal_cand").update({
       closes60: closes, slot, last_price: px, inside,
@@ -122,7 +129,7 @@ async function signalStep(admin: ReturnType<typeof createClient>, token: string,
   const now = new Date().toISOString();
   await admin.from("signals").upsert(hits.map(({ c, px, lo, hi }) => ({
     date, at: now, kind: "pullback", code: c.code, name: c.name, price: px,
-    info: { lo: Math.round(lo), hi: Math.round(hi), base: c.base, trend: c.trend },
+    info: { lo: Math.round(lo), hi: Math.round(hi), base: c.base, trend: c.trend, rule: "60분봉 골든크로스(14봉 안) 뒤 5선→10선 눌림" },
   })), { onConflict: "date,kind,code", ignoreDuplicates: true });
   return { signal: hits.length };
 }
