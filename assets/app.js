@@ -2196,6 +2196,10 @@
     if (window.KM_CONFIG?.advisorNo) { const el = document.getElementById("advisor-no"); if (el) el.textContent = ` 유사투자자문업 신고 ${window.KM_CONFIG.advisorNo}.`; }
     renderStatus();
     const invited = /type=invite/.test(location.hash);
+    // 비밀번호 재설정 메일 링크로 들어온 경우: 로그인 정보가 주소에 담겨 오고, 라이브러리가 화면 준비 전에 처리해 버려서
+    // 'PASSWORD_RECOVERY' 신호를 놓침 → 주소를 먼저 보고 새 비밀번호 창을 직접 띄움
+    const recovery = /type=recovery/.test(location.hash) || /type=recovery/.test(location.search);
+    const linkErr = (location.hash.match(/error_description=([^&]+)/) || [])[1];
     if (sbReady()) {
       const c = window.KM_CONFIG.supabase;
       SB = window.supabase.createClient(c.url, c.anonKey);
@@ -2212,12 +2216,21 @@
           if (was !== USER?.id) { MYCACHE = null; await loadProfile(); if (USER) await checkDevice(); }
           renderAuthButton();
           if (USER && NEEDS_INFO() && was !== USER.id) openProfileInfo();
-          if (ev === "PASSWORD_RECOVERY") openNewPassword();
+          if (ev === "PASSWORD_RECOVERY" && !document.getElementById("pwform")) openNewPassword();
           if (was !== USER?.id) { if (USER) loadMine().catch(() => {}); rerender(); }
         }, 0);
       });
       if (USER) loadMine().catch(() => {});
       if (USER && invited) { history.replaceState(null, "", location.pathname + "#/"); openNewPassword(true); }
+      else if (recovery) {
+        history.replaceState(null, "", location.pathname + "#/");
+        if (USER) openNewPassword();
+        else alertBox("재설정 링크가 만료됐거나 이미 쓰였어요. 로그인 → '비밀번호 찾기'를 다시 눌러 새 메일을 받아 주세요.");
+      }
+      if (linkErr) {
+        history.replaceState(null, "", location.pathname + "#/");
+        alertBox(/expired|invalid/i.test(decodeURIComponent(linkErr)) ? "메일 링크가 만료됐어요. 다시 요청해 주세요. (링크는 한 번만, 1시간 안에 쓸 수 있어요)" : "링크 오류: " + decodeURIComponent(linkErr.replace(/\+/g, " ")));
+      }
       if (USER && NEEDS_INFO()) openProfileInfo();
       // 다른 기기 로그인 확인 + 새 알람: 화면에 돌아올 때와 3분마다
       const recheck = async () => { if (!USER) return; if (await checkDevice()) { await loadNotif(); renderAuthButton(); } };
