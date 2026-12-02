@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-24",
-   25050.0
-  ],
-  [
    "2025-11-25",
    24800.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-01",
-   16130.0
+   16370.0
+  ],
+  [
+   "2026-12-02",
+   16200.0
   ]
  ],
  "price": {
-  "close": 16130.0,
-  "r1m": 0.012554927809165006,
-  "r3m": -0.23190476190476195,
-  "pos52": 0.11915673693858846,
+  "close": 16200.0,
+  "r1m": -0.057043073341094264,
+  "r3m": -0.18756268806419263,
+  "pos52": 0.1223648029330889,
   "hi52": 35350.0,
   "lo52": 13530.0,
-  "vol20": 3951137.1,
-  "last_date": "2026-12-01"
+  "vol20": 3919852.6,
+  "last_date": "2026-12-02"
  },
  "quarters": [
   {
@@ -1059,13 +1059,13 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 141944.0,
-  "per": 15.88,
-  "pbr": 3.3,
+  "market_cap_eok": 142560.0,
+  "per": 15.94,
+  "pbr": 3.31,
   "roe": 0.2187,
   "debt_ratio": 2.8879,
   "op_margin": 0.1074,
-  "cns_per": 12.98,
+  "cns_per": 13.03,
   "cns_eps": 1243.0,
   "target": 28333.0,
   "recomm": 4.0
@@ -1075,64 +1075,65 @@
  "news": [
   {
    "date": "2026-12-02",
-   "time": "08:12",
-   "title": "[증시키워드] 스페이스X 호재에 24% 뛴 비나텍…SK하이닉스, 美 공장 연내 착공 부인",
-   "source": "이투데이",
+   "time": "15:03",
+   "title": "외국계 순매수,도 상위종목(코스피) 수량기준",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%A6%9D%EC%8B%9C%ED%82%A4%EC%9B%8C%EB%93%9C%5D%20%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4X%20%ED%98%B8%EC%9E%AC%EC%97%90%2024%25%20%EB%9B%B4%20%EB%B9%84%EB%82%98%ED%85%8D%E2%80%A6SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%2C%20%E7%BE%8E%20%EA%B3%B5%EC%9E%A5%20%EC%97%B0%EB%82%B4%20%EC%B0%A9%EA%B3%B5%20%EB%B6%80%EC%9D%B8",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "08:00",
-   "title": "[전일 주요공시] 유진투자증권ㆍ크래프톤ㆍ삼성중공업ㆍ포스코홀딩스 등",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%A0%84%EC%9D%BC%20%EC%A3%BC%EC%9A%94%EA%B3%B5%EC%8B%9C%5D%20%EC%9C%A0%EC%A7%84%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C%E3%86%8D%ED%81%AC%EB%9E%98%ED%94%84%ED%86%A4%E3%86%8D%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85%E3%86%8D%ED%8F%AC%EC%8A%A4%EC%BD%94%ED%99%80%EB%94%A9%EC%8A%A4%20%EB%93%B1",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "05:28",
-   "title": "커지는 FLNG 시장…'명가' 삼성중공업, 순풍 달까",
-   "source": "머니투데이",
-   "summary": "글로벌 부유식 액화천연가스 생산설비(FLNG) 시장이 남미로 영역을 넓히고 있다. 기존 다른 지역의 FLNG를 개조해 투입하는 프로젝트가 최종투자결정(FID)을 받은 데 이어 신규 FLNG 건조 프로젝트도 예고돼있다. 글로벌 FLNG 시장에서 독보적인...",
-   "url": "https://n.news.naver.com/mnews/article/008/0005449292",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "time": null,
-   "title": "단일판매ㆍ공급계약체결",
-   "source": "DART 공시",
-   "summary": "삼성중공업",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800196",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29%20%EC%88%98%EB%9F%89%EA%B8%B0%EC%A4%80",
    "impact": "긍정",
    "auto": true,
-   "kind": "공시"
+   "kind": "뉴스"
   },
   {
-   "date": "2026-12-01",
-   "time": "19:06",
-   "title": "한기평, 삼성중공업 신용등급 'A-'에서 'A'로 상향",
-   "source": "뉴시스",
-   "summary": "한국기업평가는 지난달 30일 삼성중공업 무보증사채 및 기업신용등급을 'A-(긍정적)'에서 'A(안정적)'으로 상향 조정했다고 1일 밝혔다. 기업어음과 전자단기사채 신용등급도 'A2-'에서 'A2'로 높였다. 수주잔고의 질적 개선과 해양 부문 실적 호조...",
-   "url": "https://n.news.naver.com/mnews/article/003/0014357188",
+   "date": "2026-12-02",
+   "time": "14:54",
+   "title": "배 만드는 삼성중공업, 삼성전자發 매출 1년 새 55배나 급증한 까닭은",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B0%B0%20%EB%A7%8C%EB%93%9C%EB%8A%94%20%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85%2C%20%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%E7%99%BC%20%EB%A7%A4%EC%B6%9C%201%EB%85%84%20%EC%83%88%2055%EB%B0%B0%EB%82%98%20%EA%B8%89%EC%A6%9D%ED%95%9C%20%EA%B9%8C%EB%8B%AD%EC%9D%80",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "14:53",
+   "title": "[현장클릭]중국 조선소 '인해전술' 위협, 초격차만이 살길",
+   "source": "파이낸셜",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%98%84%EC%9E%A5%ED%81%B4%EB%A6%AD%5D%EC%A4%91%EA%B5%AD%20%EC%A1%B0%EC%84%A0%EC%86%8C%20%27%EC%9D%B8%ED%95%B4%EC%A0%84%EC%88%A0%27%20%EC%9C%84%ED%98%91%2C%20%EC%B4%88%EA%B2%A9%EC%B0%A8%EB%A7%8C%EC%9D%B4%20%EC%82%B4%EA%B8%B8",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "14:46",
+   "title": "선박 넘어 AI 인프라로…K조선, ‘물 위 데이터센터’ 시장 선점 경쟁",
+   "source": "이데일리",
+   "summary": "삼성중공업이 개발하는 부유식데이터센터(FDC) 조감도 (사진=삼성중공업) 국내 조선업계가 부유식 데이터센터(FDC)를 새로운 먹거리로 낙점하고 시장 선점에 속도를 내고 있다. 글로벌 AI 투자 확대에도 부지 확보와 전력 공급 등의 문제로 육상...",
+   "url": "https://n.news.naver.com/mnews/article/018/0006418993",
    "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-12-01",
-   "time": "18:17",
-   "title": "삼성重, 선박 5354억 수주…올해 목표 100% 달성 고지",
-   "source": "파이낸셜뉴스",
-   "summary": "삼성중공업이 액화천연가스(LNG) 운반선과 셔틀탱커 등 고부가가치 선박 2척을 5354억원에 수주했다. 이번 계약으로 올해 누적 수주액은 131억달러로 늘어 연간 목표인 139억달러의 94%를 채웠다. 삼성중공업은 오세아니아 선주로부터 LNG운반선...",
-   "url": "https://n.news.naver.com/mnews/article/014/0005612607",
+   "date": "2026-12-02",
+   "time": "11:12",
+   "title": "“신기술 개발 때 다가올 위험 예견… 방지 조치 불이행 땐 책임 부담해야”",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%9C%EC%8B%A0%EA%B8%B0%EC%88%A0%20%EA%B0%9C%EB%B0%9C%20%EB%95%8C%20%EB%8B%A4%EA%B0%80%EC%98%AC%20%EC%9C%84%ED%97%98%20%EC%98%88%EA%B2%AC%E2%80%A6%20%EB%B0%A9%EC%A7%80%20%EC%A1%B0%EC%B9%98%20%EB%B6%88%EC%9D%B4%ED%96%89%20%EB%95%90%20%EC%B1%85%EC%9E%84%20%EB%B6%80%EB%8B%B4%ED%95%B4%EC%95%BC%E2%80%9D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "09:26",
+   "title": "삼성중공업, LNG 운반선·셔틀탱커 목표 94% 수주",
+   "source": "KBS",
+   "summary": "삼성중공업이 오세아니아 선주로부터 액화천연가스 운반선과 셔틀탱커 등 선박 2척을 5천 3백억 원 규모로 수주하며, 올해 누계 수주액 131억 달러, 목표치의 94%를 기록했습니다. 삼성중공업은 수익성 중심의 선별 수주 전략을 유지할 계획이라고...",
+   "url": "https://n.news.naver.com/mnews/article/056/0012305280",
    "impact": "긍정",
    "auto": true
   }
@@ -1140,7 +1141,7 @@
  "code": "010140",
  "name": "삼성중공업",
  "market": "KOSPI",
- "as_of": "2026-12-01",
+ "as_of": "2026-12-02",
  "disclosures": [
   {
    "date": "2026-12-01",
@@ -1180,14 +1181,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-03",
-   252089.0,
-   253282.0,
-   -507404.0,
-   17380.0,
-   0.2826
-  ],
   [
    "2026-11-04",
    158754.0,
@@ -1339,6 +1332,14 @@
    630847.0,
    15070.0,
    0.28800000000000003
+  ],
+  [
+   "2026-12-01",
+   -578891.0,
+   441832.0,
+   110343.0,
+   16370.0,
+   0.2864
   ]
  ],
  "tracked": true

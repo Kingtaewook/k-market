@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 20044.0,
+   "op_income": -22.0,
+   "net_income": -1338.0,
+   "op_margin": -0.0011,
+   "roe": 0.0665,
+   "debt_ratio": 8.8762
+  },
+  {
    "period": "2026.06",
    "revenue": 25504.0,
    "op_income": 3599.0,
@@ -35,37 +44,24 @@
    "op_margin": 0.0892,
    "roe": 0.0665,
    "debt_ratio": 8.301
-  },
-  {
-   "period": "2025.06",
-   "revenue": 13221.0,
-   "op_income": 1357.0,
-   "net_income": 752.0,
-   "op_margin": 0.1027,
-   "roe": 0.0554,
-   "debt_ratio": 7.595599999999999
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1579.0,
-  "per": 3.47,
-  "cns_per": 4.58,
+  "market_cap_eok": 1698.0,
+  "per": 6.22,
+  "cns_per": 4.92,
   "cns_eps": 3664.0,
-  "pbr": 0.26,
-  "dividend_yield": 0.07150000000000001,
+  "pbr": 0.3,
+  "dividend_yield": 0.0667,
   "target": 28333.0,
   "recomm": 4.0,
-  "roe": 0.1091,
-  "debt_ratio": 8.3468,
-  "op_margin": 0.1411
+  "roe": 0.0665,
+  "debt_ratio": 8.8762,
+  "op_margin": -0.0011
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-14",
-   20350.0
-  ],
   [
    "2025-11-21",
    19950.0
@@ -279,13 +275,17 @@
    16890.0
   ],
   [
-   "2026-11-25",
-   16780.0
+   "2026-11-27",
+   17410.0
+  ],
+  [
+   "2026-12-02",
+   18040.0
   ]
  ],
  "code": "003547",
  "name": "대신증권2우B",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-25"
+ "as_of": "2026-12-02"
 }

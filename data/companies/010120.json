@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-24",
-   87200.0
-  ],
-  [
    "2025-11-25",
    88000.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-01",
-   141300.0
+   143700.0
+  ],
+  [
+   "2026-12-02",
+   151700.0
   ]
  ],
  "price": {
-  "close": 141300.0,
-  "r1m": -0.038121170864533704,
-  "r3m": -0.3090464547677262,
-  "pos52": 0.2132412672623883,
+  "close": 151700.0,
+  "r1m": -0.055417185554171855,
+  "r3m": -0.2248339294839039,
+  "pos52": 0.2518367346938776,
   "hi52": 335000.0,
-  "lo52": 88800.0,
-  "vol20": 735519.0,
-  "last_date": "2026-12-01"
+  "lo52": 90000.0,
+  "vol20": 747523.5,
+  "last_date": "2026-12-02"
  },
  "quarters": [
   {
@@ -1059,16 +1059,16 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 211950.0,
-  "per": 45.71,
-  "pbr": 8.37,
-  "dividend_yield": 0.0046,
+  "market_cap_eok": 227550.0,
+  "per": 49.08,
+  "pbr": 8.99,
+  "dividend_yield": 0.0043,
   "roe": 0.20670000000000002,
   "debt_ratio": 1.4561000000000002,
   "op_margin": 0.1244,
-  "cns_per": 37.86,
+  "cns_per": 40.65,
   "cns_eps": 3732.0,
-  "target": 260500.0,
+  "target": 257444.0,
   "recomm": 4.0
  },
  "source": "네이버 증권",
@@ -1076,67 +1076,67 @@
  "news": [
   {
    "date": "2026-12-02",
-   "time": "08:15",
-   "title": "[분석] 5년 새 2배 뛴 K-전력기기…미·영 맹추격 속 사우디 시장 돌파 '과제'",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%B6%84%EC%84%9D%5D%205%EB%85%84%20%EC%83%88%202%EB%B0%B0%20%EB%9B%B4%20K-%EC%A0%84%EB%A0%A5%EA%B8%B0%EA%B8%B0%E2%80%A6%EB%AF%B8%C2%B7%EC%98%81%20%EB%A7%B9%EC%B6%94%EA%B2%A9%20%EC%86%8D%20%EC%82%AC%EC%9A%B0%EB%94%94%20%EC%8B%9C%EC%9E%A5%20%EB%8F%8C%ED%8C%8C%20%27%EA%B3%BC%EC%A0%9C%27",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "19:43",
-   "title": "[리포트 브리핑]LS ELECTRIC, 'AI 논쟁에 따른 조정, 부득이한 측면 있으나 과도' 목표가 215,000원 - LS증권",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%A6%AC%ED%8F%AC%ED%8A%B8%20%EB%B8%8C%EB%A6%AC%ED%95%91%5DLS%20ELECTRIC%2C%20%27AI%20%EB%85%BC%EC%9F%81%EC%97%90%20%EB%94%B0%EB%A5%B8%20%EC%A1%B0%EC%A0%95%2C%20%EB%B6%80%EB%93%9D%EC%9D%B4%ED%95%9C%20%EC%B8%A1%EB%A9%B4%20%EC%9E%88%EC%9C%BC%EB%82%98%20%EA%B3%BC%EB%8F%84%27%20%EB%AA%A9%ED%91%9C%EA%B0%80%20215",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "16:11",
-   "title": "[TOP's Pick] [중후장대] 포스코홀딩스, 자사주 2500억 매입·소각…3년간 주주환원 4조 外",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5BTOP%27s%20Pick%5D%20%5B%EC%A4%91%ED%9B%84%EC%9E%A5%EB%8C%80%5D%20%ED%8F%AC%EC%8A%A4%EC%BD%94%ED%99%80%EB%94%A9%EC%8A%A4%2C%20%EC%9E%90%EC%82%AC%EC%A3%BC%202500%EC%96%B5%20%EB%A7%A4%EC%9E%85%C2%B7%EC%86%8C%EA%B0%81%E2%80%A63%EB%85%84%EA%B0%84%20%EC%A3%BC%EC%A3%BC%ED%99%98%EC%9B%90%204%EC%A1%B0%20%E5%A4%96",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "16:02",
-   "title": "외국인 '사자' 지속…코스피, 1.2% 올라 4거래일째 상승(종합)",
+   "time": "15:42",
+   "title": "[특징주] 전력기기주, 美 BAAJA 법안 의회 통과에 강세(종합)",
    "source": "연합뉴스",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EC%9D%B8%20%27%EC%82%AC%EC%9E%90%27%20%EC%A7%80%EC%86%8D%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%2C%201.2%25%20%EC%98%AC%EB%9D%BC%204%EA%B1%B0%EB%9E%98%EC%9D%BC%EC%A7%B8%20%EC%83%81%EC%8A%B9%28%EC%A2%85%ED%95%A9%29",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%8A%B9%EC%A7%95%EC%A3%BC%5D%20%EC%A0%84%EB%A0%A5%EA%B8%B0%EA%B8%B0%EC%A3%BC%2C%20%E7%BE%8E%20BAAJA%20%EB%B2%95%EC%95%88%20%EC%9D%98%ED%9A%8C%20%ED%86%B5%EA%B3%BC%EC%97%90%20%EA%B0%95%EC%84%B8%28%EC%A2%85%ED%95%A9%29",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-01",
-   "time": "15:52",
-   "title": "코스피 기관 순매수,도 상위20종목",
+   "date": "2026-12-02",
+   "time": "15:03",
+   "title": "외국계 순매수,도 상위종목(코스피) 금액기준",
    "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EA%B8%B0%EA%B4%80%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%8420%EC%A2%85%EB%AA%A9",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29%20%EA%B8%88%EC%95%A1%EA%B8%B0%EC%A4%80",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-01",
-   "time": "15:43",
-   "title": "코스피, 4거래일째 상승…외국인 9000억 넘게 쓸어 담았다",
-   "source": "한국경제신문",
+   "date": "2026-12-02",
+   "time": "14:51",
+   "title": "전력기기:BAAJA 영향 분석: 다시 초고압 변압기 업체로",
+   "source": "한국투자증권",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%204%EA%B1%B0%EB%9E%98%EC%9D%BC%EC%A7%B8%20%EC%83%81%EC%8A%B9%E2%80%A6%EC%99%B8%EA%B5%AD%EC%9D%B8%209000%EC%96%B5%20%EB%84%98%EA%B2%8C%20%EC%93%B8%EC%96%B4%20%EB%8B%B4%EC%95%98%EB%8B%A4",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A0%84%EB%A0%A5%EA%B8%B0%EA%B8%B0%3ABAAJA%20%EC%98%81%ED%96%A5%20%EB%B6%84%EC%84%9D%3A%20%EB%8B%A4%EC%8B%9C%20%EC%B4%88%EA%B3%A0%EC%95%95%20%EB%B3%80%EC%95%95%EA%B8%B0%20%EC%97%85%EC%B2%B4%EB%A1%9C",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "10:59",
+   "title": "전력기기 슈퍼사이클…美서 뛰는 韓, 중동 잡은 中",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A0%84%EB%A0%A5%EA%B8%B0%EA%B8%B0%20%EC%8A%88%ED%8D%BC%EC%82%AC%EC%9D%B4%ED%81%B4%E2%80%A6%E7%BE%8E%EC%84%9C%20%EB%9B%B0%EB%8A%94%20%E9%9F%93%2C%20%EC%A4%91%EB%8F%99%20%EC%9E%A1%EC%9D%80%20%E4%B8%AD",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "10:55",
+   "title": "1억원 이상 매도체결 상위 20 종목(코스피)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EB%8F%84%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "10:28",
+   "title": "美 전력 인프라 개혁 기대감에…전력기기·전선주 '들썩'[종목NOW]",
+   "source": "파이낸셜",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E7%BE%8E%20%EC%A0%84%EB%A0%A5%20%EC%9D%B8%ED%94%84%EB%9D%BC%20%EA%B0%9C%ED%98%81%20%EA%B8%B0%EB%8C%80%EA%B0%90%EC%97%90%E2%80%A6%EC%A0%84%EB%A0%A5%EA%B8%B0%EA%B8%B0%C2%B7%EC%A0%84%EC%84%A0%EC%A3%BC%20%27%EB%93%A4%EC%8D%A9%27%5B%EC%A2%85%EB%AA%A9NOW%5D",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1144,8 +1144,13 @@
  "code": "010120",
  "name": "LS ELECTRIC",
  "market": "KOSPI",
- "as_of": "2026-12-01",
+ "as_of": "2026-12-02",
  "disclosures": [
+  {
+   "date": "2026-12-02",
+   "title": "엘에스일렉트릭 주식회사 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(상승)",
+   "id": 210552316
+  },
   {
    "date": "2026-12-01",
    "title": "엘에스일렉트릭 주식회사 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(상승)",
@@ -1170,22 +1175,9 @@
    "date": "2026-11-06",
    "title": "엘에스일렉트릭 주식회사 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(하락)",
    "id": 182032371
-  },
-  {
-   "date": "2026-11-05",
-   "title": "엘에스일렉트릭 주식회사 단기차입금증가결정",
-   "id": 180512322
   }
  ],
  "flows": [
-  [
-   "2026-11-03",
-   -25876.0,
-   -43640.0,
-   68741.0,
-   153300.0,
-   0.1864
-  ],
   [
    "2026-11-04",
    -191829.0,
@@ -1337,6 +1329,14 @@
    -87503.0,
    131800.0,
    0.1881
+  ],
+  [
+   "2026-12-01",
+   -43779.0,
+   189390.0,
+   -151690.0,
+   143700.0,
+   0.188
   ]
  ],
  "tracked": true

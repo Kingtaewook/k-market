@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-24",
-   394000.0
-  ],
-  [
    "2025-11-25",
    384500.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-01",
-   455000.0
+   457000.0
+  ],
+  [
+   "2026-12-02",
+   464500.0
   ]
  ],
  "price": {
-  "close": 455000.0,
-  "r1m": 0.1124694376528117,
-  "r3m": -0.33576642335766427,
-  "pos52": 0.20883054892601433,
+  "close": 464500.0,
+  "r1m": 0.10071090047393372,
+  "r3m": -0.2908396946564885,
+  "pos52": 0.2201670644391408,
   "hi52": 1118000.0,
   "lo52": 280000.0,
-  "vol20": 167526.95,
-  "last_date": "2026-12-01"
+  "vol20": 167057.75,
+  "last_date": "2026-12-02"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 100100.0,
-  "per": 44.99,
-  "pbr": 6.31,
-  "dividend_yield": 0.0067,
+  "market_cap_eok": 102190.0,
+  "per": 45.93,
+  "pbr": 6.44,
+  "dividend_yield": 0.006500000000000001,
   "roe": 0.1491,
   "debt_ratio": 4.5409,
   "op_margin": 0.06309999999999999,
-  "cns_per": 36.53,
+  "cns_per": 37.29,
   "cns_eps": 12456.0,
   "target": 665714.0,
   "recomm": 4.0
@@ -1074,6 +1074,50 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-02",
+   "time": "11:23",
+   "title": "LIG D&A, UAE와 100명 첨단 기술 인재 양성",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=LIG%20D%26A%2C%20UAE%EC%99%80%20100%EB%AA%85%20%EC%B2%A8%EB%8B%A8%20%EA%B8%B0%EC%88%A0%20%EC%9D%B8%EC%9E%AC%20%EC%96%91%EC%84%B1",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "10:17",
+   "title": "[장중수급포착] LIG디펜스앤에어로스페이스, 외국인 5일 연속 순매수행진... 주가 +2.31%",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20LIG%EB%94%94%ED%8E%9C%EC%8A%A4%EC%95%A4%EC%97%90%EC%96%B4%EB%A1%9C%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%205%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%88%9C%EB%A7%A4%EC%88%98%ED%96%89%EC%A7%84...%20%EC%A3%BC%EA%B0%80%20%2B2.31%25",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "09:17",
+   "title": "LIG D&A, UAE 연구기관과 방산 인재 100명 양성 맞손",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=LIG%20D%26A%2C%20UAE%20%EC%97%B0%EA%B5%AC%EA%B8%B0%EA%B4%80%EA%B3%BC%20%EB%B0%A9%EC%82%B0%20%EC%9D%B8%EC%9E%AC%20100%EB%AA%85%20%EC%96%91%EC%84%B1%20%EB%A7%9E%EC%86%90",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "08:31",
+   "title": "LIG D&A, UAE와 첨단 방산·항공우주 기술인재 100명 육성",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=LIG%20D%26A%2C%20UAE%EC%99%80%20%EC%B2%A8%EB%8B%A8%20%EB%B0%A9%EC%82%B0%C2%B7%ED%95%AD%EA%B3%B5%EC%9A%B0%EC%A3%BC%20%EA%B8%B0%EC%88%A0%EC%9D%B8%EC%9E%AC%20100%EB%AA%85%20%EC%9C%A1%EC%84%B1",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-02",
    "time": "08:00",
@@ -1095,56 +1139,12 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "14:49",
-   "title": "오후장 특징주★(코스피)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%ED%9B%84%EC%9E%A5%20%ED%8A%B9%EC%A7%95%EC%A3%BC%E2%98%85%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "11:30",
-   "title": "[장중수급포착] LIG디펜스앤에어로스페이스, 외국인/기관 동시 순매수… 주가 +5.94%",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20LIG%EB%94%94%ED%8E%9C%EC%8A%A4%EC%95%A4%EC%97%90%EC%96%B4%EB%A1%9C%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8/%EA%B8%B0%EA%B4%80%20%EB%8F%99%EC%8B%9C%20%EC%88%9C%EB%A7%A4%EC%88%98%E2%80%A6%20%EC%A3%BC%EA%B0%80%20%2B5.94%25",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "10:47",
-   "title": "LIG D&A, 나토 품질보증시스템 AQAP-2110 인증 획득",
-   "source": "매일경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=LIG%20D%26A%2C%20%EB%82%98%ED%86%A0%20%ED%92%88%EC%A7%88%EB%B3%B4%EC%A6%9D%EC%8B%9C%EC%8A%A4%ED%85%9C%20AQAP-2110%20%EC%9D%B8%EC%A6%9D%20%ED%9A%8D%EB%93%9D",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "10:05",
-   "title": "하나에어로 상한가, 보잉 차세대 여객기 관련 수주 성사",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%98%EB%82%98%EC%97%90%EC%96%B4%EB%A1%9C%20%EC%83%81%ED%95%9C%EA%B0%80%2C%20%EB%B3%B4%EC%9E%89%20%EC%B0%A8%EC%84%B8%EB%8C%80%20%EC%97%AC%EA%B0%9D%EA%B8%B0%20%EA%B4%80%EB%A0%A8%20%EC%88%98%EC%A3%BC%20%EC%84%B1%EC%82%AC",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "079550",
  "name": "LIG넥스원",
  "market": "KOSPI",
- "as_of": "2026-12-01",
+ "as_of": "2026-12-02",
  "disclosures": [
   {
    "date": "2026-11-30",
@@ -1160,14 +1160,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-03",
-   10388.0,
-   -9047.0,
-   -1087.0,
-   415500.0,
-   0.2737
-  ],
   [
    "2026-11-04",
    10700.0,
@@ -1319,6 +1311,14 @@
    -3571.0,
    435000.0,
    0.2801
+  ],
+  [
+   "2026-12-01",
+   6441.0,
+   3340.0,
+   -10128.0,
+   457000.0,
+   0.2804
   ]
  ],
  "tracked": true

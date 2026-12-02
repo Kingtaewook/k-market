@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-24",
-   281000.0
-  ],
-  [
    "2025-11-25",
    284500.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-01",
-   474500.0
+   480000.0
+  ],
+  [
+   "2026-12-02",
+   464500.0
   ]
  ],
  "price": {
-  "close": 474500.0,
-  "r1m": -0.11308411214953273,
-  "r3m": -0.16608084358523723,
-  "pos52": 0.4644396551724138,
+  "close": 464500.0,
+  "r1m": -0.1429889298892989,
+  "r3m": -0.13661710037174724,
+  "pos52": 0.44288793103448276,
   "hi52": 723000.0,
   "lo52": 259000.0,
-  "vol20": 693613.7,
-  "last_date": "2026-12-01"
+  "vol20": 646718.8,
+  "last_date": "2026-12-02"
  },
  "quarters": [
   {
@@ -1059,13 +1059,13 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 382378.0,
-  "per": 66.09,
-  "pbr": 1.63,
+  "market_cap_eok": 374320.0,
+  "per": 64.69,
+  "pbr": 1.6,
   "roe": 0.026600000000000002,
   "debt_ratio": 0.6653,
   "op_margin": 0.087,
-  "cns_per": 45.51,
+  "cns_per": 44.55,
   "cns_eps": 10426.0,
   "target": 768429.0,
   "recomm": 3.95
@@ -1075,65 +1075,66 @@
  "news": [
   {
    "date": "2026-12-02",
-   "time": "08:12",
-   "title": "[증시키워드] 스페이스X 호재에 24% 뛴 비나텍…SK하이닉스, 美 공장 연내 착공 부인",
-   "source": "이투데이",
+   "time": "14:20",
+   "title": "1억원 이상 매도체결 상위 20 종목(코스피)",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%A6%9D%EC%8B%9C%ED%82%A4%EC%9B%8C%EB%93%9C%5D%20%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4X%20%ED%98%B8%EC%9E%AC%EC%97%90%2024%25%20%EB%9B%B4%20%EB%B9%84%EB%82%98%ED%85%8D%E2%80%A6SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%2C%20%E7%BE%8E%20%EA%B3%B5%EC%9E%A5%20%EC%97%B0%EB%82%B4%20%EC%B0%A9%EA%B3%B5%20%EB%B6%80%EC%9D%B8",
+   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EB%8F%84%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-02",
-   "time": "06:01",
-   "title": "[테크다이브] 다가오는 전고체 시대, 아직 해결 못한 난제는 '가압'",
-   "source": "디지털데일리",
-   "summary": "오랜 기간 '꿈의 배터리'로 불려왔던 전고체 배터리의 상용화가 머지않았습니다. 삼성SDI는 내년 하반기 양산을 목표로 준비에 나서고 있고, LG에너지솔루션과 SK온 등 국내 배터리 업체들의 개발에도 속도가 붙고 있는 상황이죠. 전고체 배터리는 기존...",
-   "url": "https://n.news.naver.com/mnews/article/138/0002250596",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-02",
-   "time": "05:29",
-   "title": "\"삼성SDI, 전기차 배터리 넘어 ESS로…내년 영업익 1.7兆\" iM증권",
-   "source": "파이낸셜뉴스",
-   "summary": "삼성SDI의 에너지저장장치(ESS) 사업이 전기차용 배터리를 넘어 새로운 주력 사업으로 부상하고 있다. 올해 4·4분기 ESS 매출이 처음으로 자동차 전지 매출을 추월할 것으로 예상되는 가운데 연말 대규모 추가 수주도 기대된다. 인공지능(AI)...",
-   "url": "https://n.news.naver.com/mnews/article/014/0005612764",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "time": null,
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "source": "DART 공시",
-   "summary": "박찬갑",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000005",
-   "impact": "중립",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "19:43",
-   "title": "[리포트 브리핑]삼성SDI, '연말 연초 ESS 수주 모멘텀 이어질 전망' 목표가 800,000원 - iM증권",
-   "source": "뉴스핌",
+   "time": "13:31",
+   "title": "코스피, 외국인 7000억 ‘사자’에 5300선?삼전ㆍSK하닉 강세 지속",
+   "source": "이투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%A6%AC%ED%8F%AC%ED%8A%B8%20%EB%B8%8C%EB%A6%AC%ED%95%91%5D%EC%82%BC%EC%84%B1SDI%2C%20%27%EC%97%B0%EB%A7%90%20%EC%97%B0%EC%B4%88%20ESS%20%EC%88%98%EC%A3%BC%20%EB%AA%A8%EB%A9%98%ED%85%80%20%EC%9D%B4%EC%96%B4%EC%A7%88%20%EC%A0%84%EB%A7%9D%27%20%EB%AA%A9%ED%91%9C%EA%B0%80%20800%2C000%EC%9B%90%20-%20iM%EC%A6%9D",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%207000%EC%96%B5%20%E2%80%98%EC%82%AC%EC%9E%90%E2%80%99%EC%97%90%205300%EC%84%A0%3F%EC%82%BC%EC%A0%84%E3%86%8DSK%ED%95%98%EB%8B%89%20%EA%B0%95%EC%84%B8%20%EC%A7%80%EC%86%8D",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-01",
-   "time": "18:58",
-   "title": "86조 규모 ETF 종목 대이동…연말 증시수급 ‘변수’ 급부상",
-   "source": "파이낸셜",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=86%EC%A1%B0%20%EA%B7%9C%EB%AA%A8%20ETF%20%EC%A2%85%EB%AA%A9%20%EB%8C%80%EC%9D%B4%EB%8F%99%E2%80%A6%EC%97%B0%EB%A7%90%20%EC%A6%9D%EC%8B%9C%EC%88%98%EA%B8%89%20%E2%80%98%EB%B3%80%EC%88%98%E2%80%99%20%EA%B8%89%EB%B6%80%EC%83%81",
+   "date": "2026-12-02",
+   "time": "12:57",
+   "title": "삼성·LG 뚫었던 '배터리 장비社'…성원에너텍 매물로 [fn마켓워치]",
+   "source": "파이낸셜뉴스",
+   "summary": "삼성SDI와 LG에너지솔루션에 이차전지 제조장비를 공급해 온 성원에너텍(옛 유일에너테크)이 인수합병(M&A) 시장에 매물로 나왔다. 경쟁사와의 특허소송에서 패소하고 유동성 위기에 내몰리면서 기업회생절차에 돌입한 지 6개월여 만이다....",
+   "url": "https://n.news.naver.com/mnews/article/014/0005613048",
    "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-02",
+   "time": "11:03",
+   "title": "외국계 순매수,도 상위종목(코스피) 금액기준",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29%20%EA%B8%88%EC%95%A1%EA%B8%B0%EC%A4%80",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "09:18",
+   "title": "코스피, 13거래일 만에 장중 5400선 회복…130만 닉스 ‘복귀’ㆍ20만 전자 ‘눈앞’",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%2013%EA%B1%B0%EB%9E%98%EC%9D%BC%20%EB%A7%8C%EC%97%90%20%EC%9E%A5%EC%A4%91%205400%EC%84%A0%20%ED%9A%8C%EB%B3%B5%E2%80%A6130%EB%A7%8C%20%EB%8B%89%EC%8A%A4%20%E2%80%98%EB%B3%B5%EA%B7%80%E2%80%99%E3%86%8D20%EB%A7%8C%20%EC%A0%84%EC%9E%90%20%E2%80%98%EB%88%88%EC%95%9E%E2%80%99",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "08:30",
+   "title": "국산 전기차 점유율 급락에...정부, 핵심부품도 생산세액공제ㆍ보조금 개편 승부수",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B5%AD%EC%82%B0%20%EC%A0%84%EA%B8%B0%EC%B0%A8%20%EC%A0%90%EC%9C%A0%EC%9C%A8%20%EA%B8%89%EB%9D%BD%EC%97%90...%EC%A0%95%EB%B6%80%2C%20%ED%95%B5%EC%8B%AC%EB%B6%80%ED%92%88%EB%8F%84%20%EC%83%9D%EC%82%B0%EC%84%B8%EC%95%A1%EA%B3%B5%EC%A0%9C%E3%86%8D%EB%B3%B4%EC%A1%B0%EA%B8%88%20%EA%B0%9C%ED%8E%B8%20%EC%8A%B9%EB%B6%80%EC%88%98",
+   "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1141,7 +1142,7 @@
  "code": "006400",
  "name": "삼성SDI",
  "market": "KOSPI",
- "as_of": "2026-12-01",
+ "as_of": "2026-12-02",
  "disclosures": [
   {
    "date": "2026-12-01",
@@ -1169,14 +1170,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-03",
-   -155959.0,
-   -167868.0,
-   314371.0,
-   497500.0,
-   0.24170000000000003
-  ],
   [
    "2026-11-04",
    100586.0,
@@ -1328,6 +1321,14 @@
    -40945.0,
    471500.0,
    0.24539999999999998
+  ],
+  [
+   "2026-12-01",
+   -1466.0,
+   85743.0,
+   -81175.0,
+   480000.0,
+   0.2451
   ]
  ],
  "tracked": true

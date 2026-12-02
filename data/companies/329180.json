@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-24",
-   552000.0
-  ],
-  [
    "2025-11-25",
    548000.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-01",
-   259500.0
+   261000.0
+  ],
+  [
+   "2026-12-02",
+   261500.0
   ]
  ],
  "price": {
-  "close": 259500.0,
-  "r1m": -0.03531598513011147,
-  "r3m": -0.42715231788079466,
-  "pos52": 0.0453257790368272,
+  "close": 261500.0,
+  "r1m": -0.09043478260869564,
+  "r3m": -0.3803317535545023,
+  "pos52": 0.049102927289896126,
   "hi52": 765000.0,
   "lo52": 235500.0,
-  "vol20": 242003.95,
-  "last_date": "2026-12-01"
+  "vol20": 234686.5,
+  "last_date": "2026-12-02"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 272374.0,
-  "per": 10.88,
-  "pbr": 2.66,
-  "dividend_yield": 0.0393,
+  "market_cap_eok": 274474.0,
+  "per": 10.96,
+  "pbr": 2.69,
+  "dividend_yield": 0.0388,
   "roe": 0.2925,
   "debt_ratio": 1.7353999999999998,
   "op_margin": 0.1563,
-  "cns_per": 9.78,
+  "cns_per": 9.86,
   "cns_eps": 26531.0,
   "target": 562522.0,
   "recomm": 4.0
@@ -1074,6 +1074,59 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-02",
+   "time": "14:53",
+   "title": "[현장클릭]중국 조선소 '인해전술' 위협, 초격차만이 살길",
+   "source": "파이낸셜",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%98%84%EC%9E%A5%ED%81%B4%EB%A6%AD%5D%EC%A4%91%EA%B5%AD%20%EC%A1%B0%EC%84%A0%EC%86%8C%20%27%EC%9D%B8%ED%95%B4%EC%A0%84%EC%88%A0%27%20%EC%9C%84%ED%98%91%2C%20%EC%B4%88%EA%B2%A9%EC%B0%A8%EB%A7%8C%EC%9D%B4%20%EC%82%B4%EA%B8%B8",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "10:38",
+   "title": "재무체력은 역대급…조선업 ‘내리막’ 버틸까 [크레딧첵-10大그룹 ④ HD현대]",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9E%AC%EB%AC%B4%EC%B2%B4%EB%A0%A5%EC%9D%80%20%EC%97%AD%EB%8C%80%EA%B8%89%E2%80%A6%EC%A1%B0%EC%84%A0%EC%97%85%20%E2%80%98%EB%82%B4%EB%A6%AC%EB%A7%89%E2%80%99%20%EB%B2%84%ED%8B%B8%EA%B9%8C%20%5B%ED%81%AC%EB%A0%88%EB%94%A7%EC%B2%B5-10%E5%A4%A7%EA%B7%B8%EB%A3%B9%20%E2%91%A3%20HD%ED%98%84%EB%8C%80%5D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "10:21",
+   "title": "[장중수급포착] HD현대중공업, 외국인/기관 동시 순매수… 주가 +1.73%",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20HD%ED%98%84%EB%8C%80%EC%A4%91%EA%B3%B5%EC%97%85%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8/%EA%B8%B0%EA%B4%80%20%EB%8F%99%EC%8B%9C%20%EC%88%9C%EB%A7%A4%EC%88%98%E2%80%A6%20%EC%A3%BC%EA%B0%80%20%2B1.73%25",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "10:18",
+   "title": "[하우머니] 조선 빅4, 연초 대비 40~60%대 주가 하락",
+   "source": "SBS Biz",
+   "summary": "■ 머니쇼 '하우머니' - 엄경아 신영증권 리서치센터 연구위원 - 조선 빅4, 연초 대비 40~60%대 주가 하락 - 한화오션·HD현대중공업, 연초 대비 반토막 - 2007년 조선업 호황, 벌크선 운임 급등이 견인 - 당시 BDI 1만 포인트 돌파…선박 투자 열풍 - 2008년...",
+   "url": "https://n.news.naver.com/mnews/article/374/0000547135",
+   "impact": "주의",
+   "auto": true
+  },
+  {
+   "date": "2026-12-02",
+   "time": "09:31",
+   "title": "‘HD현대重 나만의 우표’ 전국 판매량 1위…전시회 열려",
+   "source": "KBS",
+   "summary": "HD현대중공업과 동울산우체국이 공동으로 제작한 'HD현대중공업 나만의 우표'가 올해 발행된 나만의 우표 가운데 최고 판매 실적을 기록했습니다. 이 우표는 HD현대중공업의 주요 역사와 성과, 대표 선박 등을 담은 것으로 우리나라 조선산업과...",
+   "url": "https://n.news.naver.com/mnews/article/056/0012305295",
+   "impact": "중립",
+   "auto": true
+  },
   {
    "date": "2026-12-02",
    "time": "08:08",
@@ -1084,65 +1137,12 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-01",
-   "time": null,
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "source": "DART 공시",
-   "summary": "전승호",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000041",
-   "impact": "중립",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "22:03",
-   "title": "‘HD현대重 나만의 우표’ 전국 판매량 1위…전시회 열려",
-   "source": "KBS",
-   "summary": "HD현대중공업과 동울산우체국이 공동으로 제작한 'HD현대중공업 나만의 우표'가 올해 발행된 나만의 우표 가운데 최고 판매 실적을 기록했습니다. 이 우표는 HD현대중공업의 주요 역사와 성과, 대표 선박 등을 담은 것으로 우리나라 조선산업과...",
-   "url": "https://n.news.naver.com/mnews/article/056/0012305039",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "time": "18:18",
-   "title": "\"집회 나가면 잘린다\"…HD현대중 이주노동자 계약 해지 논란 격화",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%22%EC%A7%91%ED%9A%8C%20%EB%82%98%EA%B0%80%EB%A9%B4%20%EC%9E%98%EB%A6%B0%EB%8B%A4%22%E2%80%A6HD%ED%98%84%EB%8C%80%EC%A4%91%20%EC%9D%B4%EC%A3%BC%EB%85%B8%EB%8F%99%EC%9E%90%20%EA%B3%84%EC%95%BD%20%ED%95%B4%EC%A7%80%20%EB%85%BC%EB%9E%80%20%EA%B2%A9%ED%99%94",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "17:27",
-   "title": "\"집회 나갔다고 재계약 거부\"… HD현대중, 이주노동자 노조 탄압 논란",
-   "source": "한국일보",
-   "summary": "HD현대중공업이 노동조합 활동을 이유로 직고용 이주노동자 재계약을 거부했다는 의혹이 제기돼 논란이 일고 있다. 전국금속노조 현대중공업지부 사내하청지회는 1일 울산시청에서 기자회견을 열고 “HD현대중공업이 노조 활동에 참여한...",
-   "url": "https://n.news.naver.com/mnews/article/469/0000968893",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "time": "16:22",
-   "title": "HD현대중공업 합병 1년···몸집 키웠지만 방산은 숙제",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=HD%ED%98%84%EB%8C%80%EC%A4%91%EA%B3%B5%EC%97%85%20%ED%95%A9%EB%B3%91%201%EB%85%84%C2%B7%C2%B7%C2%B7%EB%AA%B8%EC%A7%91%20%ED%82%A4%EC%9B%A0%EC%A7%80%EB%A7%8C%20%EB%B0%A9%EC%82%B0%EC%9D%80%20%EC%88%99%EC%A0%9C",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "329180",
  "name": "HD현대중공업",
  "market": "KOSPI",
- "as_of": "2026-12-01",
+ "as_of": "2026-12-02",
  "disclosures": [
   {
    "date": "2026-12-01",
@@ -1170,14 +1170,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-03",
-   -49050.0,
-   65542.0,
-   -16647.0,
-   289000.0,
-   0.1394
-  ],
   [
    "2026-11-04",
    -56989.0,
@@ -1329,6 +1321,14 @@
    8901.0,
    256500.0,
    0.1376
+  ],
+  [
+   "2026-12-01",
+   -37647.0,
+   12385.0,
+   25696.0,
+   261000.0,
+   0.1358
   ]
  ],
  "tracked": true

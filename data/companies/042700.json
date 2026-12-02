@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-24",
-   119600.0
-  ],
-  [
    "2025-11-25",
    120100.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-01",
-   173400.0
+   175800.0
+  ],
+  [
+   "2026-12-02",
+   176500.0
   ]
  ],
  "price": {
-  "close": 173400.0,
-  "r1m": -0.043574186431329265,
-  "r3m": -0.19348837209302328,
-  "pos52": 0.18856408609058786,
+  "close": 176500.0,
+  "r1m": -0.08120770432066637,
+  "r3m": -0.1733021077283372,
+  "pos52": 0.1985223257308063,
   "hi52": 426000.0,
   "lo52": 114700.0,
-  "vol20": 694788.65,
-  "last_date": "2026-12-01"
+  "vol20": 685953.25,
+  "last_date": "2026-12-02"
  },
  "quarters": [
   {
@@ -1059,10 +1059,10 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 165271.0,
-  "per": 86.4,
-  "pbr": 21.04,
-  "dividend_yield": 0.0048,
+  "market_cap_eok": 168226.0,
+  "per": 87.94,
+  "pbr": 21.42,
+  "dividend_yield": 0.0046,
   "roe": 0.266,
   "debt_ratio": 0.1591,
   "op_margin": 0.5015999999999999,
@@ -1073,67 +1073,66 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-01",
-   "time": "18:05",
-   "title": "주식대차거래 잔고감소 상위종목(코스피)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A3%BC%EC%8B%9D%EB%8C%80%EC%B0%A8%EA%B1%B0%EB%9E%98%20%EC%9E%94%EA%B3%A0%EA%B0%90%EC%86%8C%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "18:05",
-   "title": "주식대차거래 상환 상위종목(코스피)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A3%BC%EC%8B%9D%EB%8C%80%EC%B0%A8%EA%B1%B0%EB%9E%98%20%EC%83%81%ED%99%98%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "11:06",
-   "title": "코스피 상승률 상위 20종목(직전 30분 기준)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%83%81%EC%8A%B9%EB%A5%A0%20%EC%83%81%EC%9C%84%2020%EC%A2%85%EB%AA%A9%28%EC%A7%81%EC%A0%84%2030%EB%B6%84%20%EA%B8%B0%EC%A4%80%29",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-30",
+   "date": "2026-12-02",
    "time": null,
-   "title": "[기재정정]신규시설투자등(자율공시)",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
    "source": "DART 공시",
-   "summary": "한미반도체",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800418",
-   "impact": "긍정",
+   "summary": "곽동신",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000093",
+   "impact": "중립",
    "auto": true,
    "kind": "공시"
   },
   {
-   "date": "2026-11-30",
-   "time": "13:36",
-   "title": "한미반도체, HBM 하이브리드 본더 전용공장 투자 446억원으로 확대",
-   "source": "연합뉴스",
+   "date": "2026-12-02",
+   "time": "15:35",
+   "title": "곽동신 회장, 한미반도체 주식 100억원 추가 매수 완료",
+   "source": "지디넷코리아",
+   "summary": "한미반도체는 곽동신 회장이 사재로 100억원 규모의 한미반도체 주식을 추가 매수했다고 12월 2일 공시했다. 이는 지난 11월 4일 공시한 주식 매수 계획의 이행이다. 이번에 곽 회장이 취득한 주식은 100억원 규모(5만4829주)로 취득 단가는...",
+   "url": "https://n.news.naver.com/mnews/article/092/0002447907",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-02",
+   "time": "14:07",
+   "title": "\"기업가치 자신감\" 한미반도체 곽동신 회장 100억 주식 매입",
+   "source": "파이낸셜",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EB%AF%B8%EB%B0%98%EB%8F%84%EC%B2%B4%2C%20HBM%20%ED%95%98%EC%9D%B4%EB%B8%8C%EB%A6%AC%EB%93%9C%20%EB%B3%B8%EB%8D%94%20%EC%A0%84%EC%9A%A9%EA%B3%B5%EC%9E%A5%20%ED%88%AC%EC%9E%90%20446%EC%96%B5%EC%9B%90%EC%9C%BC%EB%A1%9C%20%ED%99%95%EB%8C%80",
+   "url": "https://search.naver.com/search.naver?where=news&query=%22%EA%B8%B0%EC%97%85%EA%B0%80%EC%B9%98%20%EC%9E%90%EC%8B%A0%EA%B0%90%22%20%ED%95%9C%EB%AF%B8%EB%B0%98%EB%8F%84%EC%B2%B4%20%EA%B3%BD%EB%8F%99%EC%8B%A0%20%ED%9A%8C%EC%9E%A5%20100%EC%96%B5%20%EC%A3%BC%EC%8B%9D%20%EB%A7%A4%EC%9E%85",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-11-30",
-   "time": "12:47",
-   "title": "한미반도체(주) (정정)신규시설투자등(자율공시)",
-   "source": "거래소 공시",
+   "date": "2026-12-02",
+   "time": "14:03",
+   "title": "한미반도체 곽동신 회장, 100억원치 주식 추가 매수…지분 33.68%",
+   "source": "컨슈머타임스",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EB%AF%B8%EB%B0%98%EB%8F%84%EC%B2%B4%28%EC%A3%BC%29%20%28%EC%A0%95%EC%A0%95%29%EC%8B%A0%EA%B7%9C%EC%8B%9C%EC%84%A4%ED%88%AC%EC%9E%90%EB%93%B1%28%EC%9E%90%EC%9C%A8%EA%B3%B5%EC%8B%9C%29",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EB%AF%B8%EB%B0%98%EB%8F%84%EC%B2%B4%20%EA%B3%BD%EB%8F%99%EC%8B%A0%20%ED%9A%8C%EC%9E%A5%2C%20100%EC%96%B5%EC%9B%90%EC%B9%98%20%EC%A3%BC%EC%8B%9D%20%EC%B6%94%EA%B0%80%20%EB%A7%A4%EC%88%98%E2%80%A6%EC%A7%80%EB%B6%84%2033.68%25",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "13:51",
+   "title": "곽동신 한미반도체 회장, 회사 주식 100억 매입 완료…올해만 267억 매수",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B3%BD%EB%8F%99%EC%8B%A0%20%ED%95%9C%EB%AF%B8%EB%B0%98%EB%8F%84%EC%B2%B4%20%ED%9A%8C%EC%9E%A5%2C%20%ED%9A%8C%EC%82%AC%20%EC%A3%BC%EC%8B%9D%20100%EC%96%B5%20%EB%A7%A4%EC%9E%85%20%EC%99%84%EB%A3%8C%E2%80%A6%EC%98%AC%ED%95%B4%EB%A7%8C%20267%EC%96%B5%20%EB%A7%A4%EC%88%98",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "12:59",
+   "title": "변동성완화장치(VI) 발동 종목, 발동횟수 기준",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B3%80%EB%8F%99%EC%84%B1%EC%99%84%ED%99%94%EC%9E%A5%EC%B9%98%28VI%29%20%EB%B0%9C%EB%8F%99%20%EC%A2%85%EB%AA%A9%2C%20%EB%B0%9C%EB%8F%99%ED%9A%9F%EC%88%98%20%EA%B8%B0%EC%A4%80",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
@@ -1142,8 +1141,14 @@
  "code": "042700",
  "name": "한미반도체",
  "market": "KOSPI",
- "as_of": "2026-12-01",
+ "as_of": "2026-12-02",
  "disclosures": [
+  {
+   "date": "2026-12-02",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000093",
+   "impact": "중립"
+  },
   {
    "date": "2026-11-30",
    "title": "[기재정정]신규시설투자등(자율공시)",
@@ -1152,14 +1157,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-03",
-   -84736.0,
-   -62108.0,
-   145859.0,
-   183300.0,
-   0.0724
-  ],
   [
    "2026-11-04",
    -64343.0,
@@ -1311,6 +1308,14 @@
    55798.0,
    168400.0,
    0.0761
+  ],
+  [
+   "2026-12-01",
+   66489.0,
+   79900.0,
+   -146622.0,
+   175800.0,
+   0.0775
   ]
  ],
  "tracked": true

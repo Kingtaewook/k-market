@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-24",
-   72500.0
-  ],
-  [
    "2025-11-25",
    73500.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-01",
-   48500.0
+   49200.0
+  ],
+  [
+   "2026-12-02",
+   48700.0
   ]
  ],
  "price": {
-  "close": 48500.0,
-  "r1m": -0.09514925373134331,
-  "r3m": -0.4041769041769042,
-  "pos52": 0.1001984126984127,
+  "close": 48700.0,
+  "r1m": -0.12724014336917566,
+  "r3m": -0.3642297650130548,
+  "pos52": 0.10218253968253968,
   "hi52": 139200.0,
   "lo52": 38400.0,
-  "vol20": 2632888.4,
-  "last_date": "2026-12-01"
+  "vol20": 2591906.65,
+  "last_date": "2026-12-02"
  },
  "quarters": [
   {
@@ -1059,13 +1059,13 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 310672.0,
-  "per": 143.07,
-  "pbr": 4.16,
+  "market_cap_eok": 311953.0,
+  "per": 143.66,
+  "pbr": 4.18,
   "roe": 0.0287,
   "debt_ratio": 1.456,
   "op_margin": 0.0587,
-  "cns_per": 113.05,
+  "cns_per": 113.52,
   "cns_eps": 429.0,
   "target": 100429.0,
   "recomm": 4.0
@@ -1073,6 +1073,48 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-02",
+   "time": "14:30",
+   "title": "SNT에너지, 두산에너빌과 ‘645억원 배열회수보일러’ 공급",
+   "source": "중앙일보",
+   "summary": "SNT에너지가 두산에너빌리티와 컨소시엄을 구성해 한국남부발전이 발주한 고양창릉복합발전소 건설사업의 645억원 규모 배열회수보일러(HRSG) 공급 계약을 체결했다. 이번 사업은 노후 석탄화력발전소인 하동화력 4호기를 대체하기 위해 경기도...",
+   "url": "https://n.news.naver.com/mnews/article/025/0003569549",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-02",
+   "time": "14:20",
+   "title": "1억원 이상 매도체결 상위 20 종목(코스피)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EB%8F%84%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "11:44",
+   "title": "상장 종목 84%, 코스피보다 덜 올랐다",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%83%81%EC%9E%A5%20%EC%A2%85%EB%AA%A9%2084%25%2C%20%EC%BD%94%EC%8A%A4%ED%94%BC%EB%B3%B4%EB%8B%A4%20%EB%8D%9C%20%EC%98%AC%EB%9E%90%EB%8B%A4",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "09:25",
+   "title": "두산에너빌, 고양 가스복합발전소 수주…5,400억 규모",
+   "source": "KBS",
+   "summary": "두산에너빌리티가 한국남부발전과 경기 고양시에 5천4백억 원 규모 가스복합발전소 건설 계약을 맺었습니다. 이번 사업은 설계와 조달, 시공을 일괄 수행하는 방식으로, 내년 1월 착공해 2029년 12월 준공 예정입니다.",
+   "url": "https://n.news.naver.com/mnews/article/056/0012305279",
+   "impact": "긍정",
+   "auto": true
+  },
   {
    "date": "2026-12-02",
    "time": "08:12",
@@ -1093,55 +1135,12 @@
    "url": "https://n.news.naver.com/mnews/article/014/0005612712",
    "impact": "중립",
    "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "time": "18:17",
-   "title": "SNT에너지, 고양창릉복합발전소에 654억 규모 HRSG 공급 계약 체결",
-   "source": "문화일보",
-   "summary": "SNT에너지는 두산에너빌리티와 컨소시엄을 꾸려 한국남부발전이 발주한 고양창릉복합발전소 건설사업의 645억 원 규모 배열회수보일러(HRSG) 공급계약을 맺었다고 1일 밝혔다. 이번 사업은 노후 석탄화력박전소인 하동화력 4호기를 대체하기 위해...",
-   "url": "https://n.news.naver.com/mnews/article/021/0002836883",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "time": "18:05",
-   "title": "주식대차거래 잔고감소 상위종목(코스피)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A3%BC%EC%8B%9D%EB%8C%80%EC%B0%A8%EA%B1%B0%EB%9E%98%20%EC%9E%94%EA%B3%A0%EA%B0%90%EC%86%8C%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "18:05",
-   "title": "주식대차거래 상환 상위종목(코스피)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A3%BC%EC%8B%9D%EB%8C%80%EC%B0%A8%EA%B1%B0%EB%9E%98%20%EC%83%81%ED%99%98%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "15:54",
-   "title": "코스피, 1%대 상승하며 5200선 마감…외인 1조 순매수",
-   "source": "아시아 경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%201%25%EB%8C%80%20%EC%83%81%EC%8A%B9%ED%95%98%EB%A9%B0%205200%EC%84%A0%20%EB%A7%88%EA%B0%90%E2%80%A6%EC%99%B8%EC%9D%B8%201%EC%A1%B0%20%EC%88%9C%EB%A7%A4%EC%88%98",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "034020",
  "name": "두산에너빌리티",
  "market": "KOSPI",
- "as_of": "2026-12-01",
+ "as_of": "2026-12-02",
  "disclosures": [
   {
    "date": "2026-11-30",
@@ -1157,14 +1156,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-03",
-   -565955.0,
-   -186741.0,
-   754576.0,
-   52700.0,
-   0.21969999999999998
-  ],
   [
    "2026-11-04",
    318331.0,
@@ -1316,6 +1307,14 @@
    118889.0,
    47200.0,
    0.22329999999999997
+  ],
+  [
+   "2026-12-01",
+   -223906.0,
+   113807.0,
+   113383.0,
+   49200.0,
+   0.22149999999999997
   ]
  ],
  "tracked": true

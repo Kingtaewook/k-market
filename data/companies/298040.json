@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-24",
-   1903000.0
-  ],
-  [
    "2025-11-25",
    1940000.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-01",
-   1985000.0
+   2007000.0
+  ],
+  [
+   "2026-12-02",
+   2116000.0
   ]
  ],
  "price": {
-  "close": 1985000.0,
-  "r1m": 0.10094287298946192,
-  "r3m": -0.3192729766803841,
-  "pos52": 0.1524746387949585,
+  "close": 2116000.0,
+  "r1m": 0.04339250493096647,
+  "r3m": -0.2347197106690777,
+  "pos52": 0.19274515831540118,
   "hi52": 4742000.0,
   "lo52": 1489000.0,
-  "vol20": 53175.8,
-  "last_date": "2026-12-01"
+  "vol20": 53290.95,
+  "last_date": "2026-12-02"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 185092.0,
-  "per": 28.28,
-  "pbr": 6.85,
-  "dividend_yield": 0.004,
+  "market_cap_eok": 197307.0,
+  "per": 30.15,
+  "pbr": 7.31,
+  "dividend_yield": 0.0038,
   "roe": 0.2683,
   "debt_ratio": 2.0894999999999997,
   "op_margin": 0.1399,
-  "cns_per": 24.18,
+  "cns_per": 25.78,
   "cns_eps": 82076.0,
   "target": 3441176.0,
   "recomm": 4.0
@@ -1076,67 +1076,67 @@
  "news": [
   {
    "date": "2026-12-02",
-   "time": "06:00",
-   "title": "4거래일 12.5% 반등한 코스피, 5300선 안착 조건은?",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=4%EA%B1%B0%EB%9E%98%EC%9D%BC%2012.5%25%20%EB%B0%98%EB%93%B1%ED%95%9C%20%EC%BD%94%EC%8A%A4%ED%94%BC%2C%205300%EC%84%A0%20%EC%95%88%EC%B0%A9%20%EC%A1%B0%EA%B1%B4%EC%9D%80%3F",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "19:43",
-   "title": "[리포트 브리핑]효성중공업, 'AI 논쟁 조정 과도. 4Q26 실적 집중, 상대적 밸류 매력' 목표가 3,050,000원 - LS증권",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%A6%AC%ED%8F%AC%ED%8A%B8%20%EB%B8%8C%EB%A6%AC%ED%95%91%5D%ED%9A%A8%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85%2C%20%27AI%20%EB%85%BC%EC%9F%81%20%EC%A1%B0%EC%A0%95%20%EA%B3%BC%EB%8F%84.%204Q26%20%EC%8B%A4%EC%A0%81%20%EC%A7%91%EC%A4%91%2C%20%EC%83%81%EB%8C%80%EC%A0%81%20%EB%B0%B8%EB%A5%98%20%EB%A7%A4%EB%A0%A5%27%20%EB%AA%A9%ED%91%9C%EA%B0%80%203%2C0",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "16:02",
-   "title": "외국인 '사자' 지속…코스피, 1.2% 올라 4거래일째 상승(종합)",
+   "time": "15:42",
+   "title": "[특징주] 전력기기주, 美 BAAJA 법안 의회 통과에 강세(종합)",
    "source": "연합뉴스",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EC%9D%B8%20%27%EC%82%AC%EC%9E%90%27%20%EC%A7%80%EC%86%8D%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%2C%201.2%25%20%EC%98%AC%EB%9D%BC%204%EA%B1%B0%EB%9E%98%EC%9D%BC%EC%A7%B8%20%EC%83%81%EC%8A%B9%28%EC%A2%85%ED%95%A9%29",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%8A%B9%EC%A7%95%EC%A3%BC%5D%20%EC%A0%84%EB%A0%A5%EA%B8%B0%EA%B8%B0%EC%A3%BC%2C%20%E7%BE%8E%20BAAJA%20%EB%B2%95%EC%95%88%20%EC%9D%98%ED%9A%8C%20%ED%86%B5%EA%B3%BC%EC%97%90%20%EA%B0%95%EC%84%B8%28%EC%A2%85%ED%95%A9%29",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-01",
-   "time": "15:52",
-   "title": "코스피 기관 순매수,도 상위20종목",
-   "source": "인포스탁",
+   "date": "2026-12-02",
+   "time": "14:51",
+   "title": "전력기기:BAAJA 영향 분석: 다시 초고압 변압기 업체로",
+   "source": "한국투자증권",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EA%B8%B0%EA%B4%80%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%8420%EC%A2%85%EB%AA%A9",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A0%84%EB%A0%A5%EA%B8%B0%EA%B8%B0%3ABAAJA%20%EC%98%81%ED%96%A5%20%EB%B6%84%EC%84%9D%3A%20%EB%8B%A4%EC%8B%9C%20%EC%B4%88%EA%B3%A0%EC%95%95%20%EB%B3%80%EC%95%95%EA%B8%B0%20%EC%97%85%EC%B2%B4%EB%A1%9C",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-01",
-   "time": "15:43",
-   "title": "코스피, 4거래일째 상승…외국인 9000억 넘게 쓸어 담았다",
-   "source": "한국경제신문",
+   "date": "2026-12-02",
+   "time": "11:22",
+   "title": "\"이번엔 진짜 반등?\"…외국인 6조원 넘게 쓸어 담자 삼전닉스 '들썩'",
+   "source": "머니투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%204%EA%B1%B0%EB%9E%98%EC%9D%BC%EC%A7%B8%20%EC%83%81%EC%8A%B9%E2%80%A6%EC%99%B8%EA%B5%AD%EC%9D%B8%209000%EC%96%B5%20%EB%84%98%EA%B2%8C%20%EC%93%B8%EC%96%B4%20%EB%8B%B4%EC%95%98%EB%8B%A4",
+   "url": "https://search.naver.com/search.naver?where=news&query=%22%EC%9D%B4%EB%B2%88%EC%97%94%20%EC%A7%84%EC%A7%9C%20%EB%B0%98%EB%93%B1%3F%22%E2%80%A6%EC%99%B8%EA%B5%AD%EC%9D%B8%206%EC%A1%B0%EC%9B%90%20%EB%84%98%EA%B2%8C%20%EC%93%B8%EC%96%B4%20%EB%8B%B4%EC%9E%90%20%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4%20%27%EB%93%A4%EC%8D%A9%27",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "10:38",
+   "title": "불확실성 여전하지만…AI 투심 개선에 코스피 닷새째 우상향 행진",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B6%88%ED%99%95%EC%8B%A4%EC%84%B1%20%EC%97%AC%EC%A0%84%ED%95%98%EC%A7%80%EB%A7%8C%E2%80%A6AI%20%ED%88%AC%EC%8B%AC%20%EA%B0%9C%EC%84%A0%EC%97%90%20%EC%BD%94%EC%8A%A4%ED%94%BC%20%EB%8B%B7%EC%83%88%EC%A7%B8%20%EC%9A%B0%EC%83%81%ED%96%A5%20%ED%96%89%EC%A7%84",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-01",
-   "time": "08:12",
-   "title": "효성그룹, 창립 60주년 맞아 최대 수준 승진 인사…37명 승진",
+   "date": "2026-12-02",
+   "time": "10:28",
+   "title": "美 전력 인프라 개혁 기대감에…전력기기·전선주 '들썩'[종목NOW]",
+   "source": "파이낸셜",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E7%BE%8E%20%EC%A0%84%EB%A0%A5%20%EC%9D%B8%ED%94%84%EB%9D%BC%20%EA%B0%9C%ED%98%81%20%EA%B8%B0%EB%8C%80%EA%B0%90%EC%97%90%E2%80%A6%EC%A0%84%EB%A0%A5%EA%B8%B0%EA%B8%B0%C2%B7%EC%A0%84%EC%84%A0%EC%A3%BC%20%27%EB%93%A4%EC%8D%A9%27%5B%EC%A2%85%EB%AA%A9NOW%5D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "10:18",
+   "title": "[장중수급포착] 효성중공업, 외국인 5일 연속 순매수행진... 주가 +9.57%",
    "source": "뉴스핌",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%9A%A8%EC%84%B1%EA%B7%B8%EB%A3%B9%2C%20%EC%B0%BD%EB%A6%BD%2060%EC%A3%BC%EB%85%84%20%EB%A7%9E%EC%95%84%20%EC%B5%9C%EB%8C%80%20%EC%88%98%EC%A4%80%20%EC%8A%B9%EC%A7%84%20%EC%9D%B8%EC%82%AC%E2%80%A637%EB%AA%85%20%EC%8A%B9%EC%A7%84",
-   "impact": "중립",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20%ED%9A%A8%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%205%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%88%9C%EB%A7%A4%EC%88%98%ED%96%89%EC%A7%84...%20%EC%A3%BC%EA%B0%80%20%2B9.57%25",
+   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1144,7 +1144,7 @@
  "code": "298040",
  "name": "효성중공업",
  "market": "KOSPI",
- "as_of": "2026-12-01",
+ "as_of": "2026-12-02",
  "disclosures": [
   {
    "date": "2026-11-27",
@@ -1154,14 +1154,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-03",
-   -1297.0,
-   -2228.0,
-   3165.0,
-   1999000.0,
-   0.2529
-  ],
   [
    "2026-11-04",
    -5685.0,
@@ -1313,6 +1305,14 @@
    -19892.0,
    1884000.0,
    0.255
+  ],
+  [
+   "2026-12-01",
+   4870.0,
+   12873.0,
+   -17727.0,
+   2007000.0,
+   0.2559
   ]
  ],
  "tracked": true

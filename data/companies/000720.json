@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-24",
-   59700.0
-  ],
-  [
    "2025-11-25",
    60800.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-01",
-   76600.0
+   77300.0
+  ],
+  [
+   "2026-12-02",
+   76900.0
   ]
  ],
  "price": {
-  "close": 76600.0,
-  "r1m": -0.06585365853658531,
-  "r3m": -0.3653686826843413,
-  "pos52": 0.09777777777777778,
+  "close": 76900.0,
+  "r1m": -0.1407821229050279,
+  "r3m": -0.31705150976909413,
+  "pos52": 0.09260642270351008,
   "hi52": 198400.0,
-  "lo52": 63400.0,
-  "vol20": 460594.25,
-  "last_date": "2026-12-01"
+  "lo52": 64500.0,
+  "vol20": 448303.75,
+  "last_date": "2026-12-02"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 85299.0,
-  "per": 19.44,
-  "pbr": 0.95,
-  "dividend_yield": 0.0106,
+  "market_cap_eok": 85633.0,
+  "per": 19.52,
+  "pbr": 0.96,
+  "dividend_yield": 0.0104,
   "roe": 0.0518,
   "debt_ratio": 1.4953,
   "op_margin": 0.0355,
-  "cns_per": 19.47,
+  "cns_per": 19.54,
   "cns_eps": 3935.0,
   "target": 137522.0,
   "recomm": 3.96
@@ -1074,6 +1074,50 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-02",
+   "time": "11:00",
+   "title": "국토부, 아세안 11개국과 교통협력 논의…필리핀과는 인프라 협력",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B5%AD%ED%86%A0%EB%B6%80%2C%20%EC%95%84%EC%84%B8%EC%95%88%2011%EA%B0%9C%EA%B5%AD%EA%B3%BC%20%EA%B5%90%ED%86%B5%ED%98%91%EB%A0%A5%20%EB%85%BC%EC%9D%98%E2%80%A6%ED%95%84%EB%A6%AC%ED%95%80%EA%B3%BC%EB%8A%94%20%EC%9D%B8%ED%94%84%EB%9D%BC%20%ED%98%91%EB%A0%A5",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "10:55",
+   "title": "[TOP's Pick] [건설] GS건설, 사업 단계별 11단계 하자예방 체계 운영 外",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5BTOP%27s%20Pick%5D%20%5B%EA%B1%B4%EC%84%A4%5D%20GS%EA%B1%B4%EC%84%A4%2C%20%EC%82%AC%EC%97%85%20%EB%8B%A8%EA%B3%84%EB%B3%84%2011%EB%8B%A8%EA%B3%84%20%ED%95%98%EC%9E%90%EC%98%88%EB%B0%A9%20%EC%B2%B4%EA%B3%84%20%EC%9A%B4%EC%98%81%20%E5%A4%96",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "09:11",
+   "title": "코스피, 美 반도체주 급등에 2% 상승 출발… 5400선 돌파",
+   "source": "조선경제i",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%E7%BE%8E%20%EB%B0%98%EB%8F%84%EC%B2%B4%EC%A3%BC%20%EA%B8%89%EB%93%B1%EC%97%90%202%25%20%EC%83%81%EC%8A%B9%20%EC%B6%9C%EB%B0%9C%E2%80%A6%205400%EC%84%A0%20%EB%8F%8C%ED%8C%8C",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "09:03",
+   "title": "대우건설(047040) +4.25%, 삼성물산 +3.70%, 현대건설 +3.13%, GS건설 +3.08%, DL이앤씨 +2.29%",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%8C%80%EC%9A%B0%EA%B1%B4%EC%84%A4%28047040%29%20%2B4.25%25%2C%20%EC%82%BC%EC%84%B1%EB%AC%BC%EC%82%B0%20%2B3.70%25%2C%20%ED%98%84%EB%8C%80%EA%B1%B4%EC%84%A4%20%2B3.13%25%2C%20GS%EA%B1%B4%EC%84%A4%20%2B3.08%25%2C%20",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-02",
    "time": "06:20",
@@ -1094,54 +1138,12 @@
    "url": "https://n.news.naver.com/mnews/article/020/0003766674",
    "impact": "중립",
    "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "time": null,
-   "title": "기타경영사항(자율공시)",
-   "source": "DART 공시",
-   "summary": "현대건설",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800508",
-   "impact": "중립",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-12-01",
-   "time": null,
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "source": "DART 공시",
-   "summary": "김우진",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000061",
-   "impact": "중립",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "18:10",
-   "title": "현대건설, 건설로봇 생태계 육성",
-   "source": "파이낸셜뉴스",
-   "summary": "원격 타워크레인과 무인 자재운반로봇을 현장에 투입해 온 현대건설이 건설로봇 확산을 위해 경쟁사와 손을 잡았다. 1일 건설업계에 따르면 현대건설은 현대엔지니어링과 함께 GS건설과 건설로봇 도입·확산 및 생태계 구축을 위한 업무협약(MOU)을...",
-   "url": "https://n.news.naver.com/mnews/article/014/0005612590",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "time": "17:54",
-   "title": "현대건설, 1조7167억 ‘철산주공13단지’ 우선협상대상자 선정",
-   "source": "조선비즈",
-   "summary": "현대건설이 경기 광명시 철산주공13단지 재건축정비사업 우선협상대상자로 선정됐다고 1일 공시했다. 공사 예정 금액은 약 1조7167억원으로 현대건설 지분은 100%다. 철산주공13단지 재건축은 경기 광명시 철산동 241번지 일대 16만4632㎡ 부지에...",
-   "url": "https://n.news.naver.com/mnews/article/366/0001208651",
-   "impact": "긍정",
-   "auto": true
   }
  ],
  "code": "000720",
  "name": "현대건설",
  "market": "KOSPI",
- "as_of": "2026-12-01",
+ "as_of": "2026-12-02",
  "disclosures": [
   {
    "date": "2026-12-01",
@@ -1175,14 +1177,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-03",
-   -25903.0,
-   21787.0,
-   3980.0,
-   88600.0,
-   0.2625
-  ],
   [
    "2026-11-04",
    -2419.0,
@@ -1334,6 +1328,14 @@
    -8231.0,
    75800.0,
    0.2661
+  ],
+  [
+   "2026-12-01",
+   16583.0,
+   -4227.0,
+   -14141.0,
+   77300.0,
+   0.266
   ]
  ],
  "tracked": true

@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-24",
-   96700.0
-  ],
-  [
    "2025-11-25",
    99300.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-01",
-   193200.0
+   194800.0
+  ],
+  [
+   "2026-12-02",
+   195500.0
   ]
  ],
  "price": {
-  "close": 193200.0,
-  "r1m": -0.12380952380952381,
-  "r3m": -0.2597701149425288,
-  "pos52": 0.33711151736745887,
+  "close": 195500.0,
+  "r1m": -0.15000000000000002,
+  "r3m": -0.219560878243513,
+  "pos52": 0.34142752023546724,
   "hi52": 374500.0,
-  "lo52": 101000.0,
-  "vol20": 18811306.6,
-  "last_date": "2026-12-01"
+  "lo52": 102700.0,
+  "vol20": 18528183.3,
+  "last_date": "2026-12-02"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 11295010.0,
-  "per": 6.07,
-  "pbr": 2.08,
-  "dividend_yield": 0.030899999999999997,
+  "market_cap_eok": 11429475.0,
+  "per": 6.15,
+  "pbr": 2.1,
+  "dividend_yield": 0.030600000000000002,
   "roe": 0.4226,
   "debt_ratio": 0.2894,
   "op_margin": 0.5503,
-  "cns_per": 4.24,
+  "cns_per": 4.3,
   "cns_eps": 45515.0,
   "target": 458182.0,
   "recomm": 4.0
@@ -1079,71 +1079,95 @@
    "time": null,
    "title": "임원ㆍ주요주주특정증권등소유상황보고서",
    "source": "DART 공시",
-   "summary": "부좌영",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000441",
+   "summary": "이병현",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000255",
    "impact": "중립",
    "auto": true,
    "kind": "공시"
   },
   {
    "date": "2026-12-02",
-   "time": "08:18",
-   "title": "삼전 2%·하닉 3%대 프리마켓 또 강세…덩치키우는 AI 랠리",
-   "source": "디지털타임스",
-   "summary": "간밤 뉴욕증시가 반도체주 강세에 힘입어 일제히 상승 마감하면서 국내 증시 프리마켓(개장 전 거래)도 삼성전자와 SK하이닉스를 중심으로 강세를 보이고 있다. 2일 대체거래소 넥스트레이드에 따르면 이날 오전 8시 7분 기준...",
-   "url": "https://n.news.naver.com/mnews/article/029/0003062294",
+   "time": "15:46",
+   "title": "삼성전자, 임원ㆍ주요주주 특정증권등 소유주식수 변동",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%2C%20%EC%9E%84%EC%9B%90%E3%86%8D%EC%A3%BC%EC%9A%94%EC%A3%BC%EC%A3%BC%20%ED%8A%B9%EC%A0%95%EC%A6%9D%EA%B6%8C%EB%93%B1%20%EC%86%8C%EC%9C%A0%EC%A3%BC%EC%8B%9D%EC%88%98%20%EB%B3%80%EB%8F%99",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "15:45",
+   "title": "코스피, 1%대 상승해 5300선 마감…외국인 5일째 사들였다",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%201%25%EB%8C%80%20%EC%83%81%EC%8A%B9%ED%95%B4%205300%EC%84%A0%20%EB%A7%88%EA%B0%90%E2%80%A6%EC%99%B8%EA%B5%AD%EC%9D%B8%205%EC%9D%BC%EC%A7%B8%20%EC%82%AC%EB%93%A4%EC%98%80%EB%8B%A4",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "15:41",
+   "title": "[속보] 코스피, 5300선 마감...5거래일 연속 상승세",
+   "source": "YTN",
+   "summary": "코스피, 1.22% 오른 5,348.86에 장 종료 코스닥, 0.07% 오른 732.20에 장 종료 삼성전자, 1.19% 오른 19만5천5백 원에 거래 마감 SK하이닉스, 2.46% 오른 129만천 원에 거래 마감 원·달러 환율. 0.1원 오른 1,326.2원(15:30 기준) ◇ 자세",
+   "url": "https://n.news.naver.com/mnews/article/052/0002441283",
    "impact": "긍정",
    "auto": true
   },
   {
    "date": "2026-12-02",
-   "time": "08:16",
-   "title": "삼성 TV 플러스, 숏폼 드라마·키즈 등 고객 맞춤 콘텐츠 확대",
-   "source": "뉴스핌",
+   "time": "15:41",
+   "title": "오늘의 인기검색 20종목",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%20TV%20%ED%94%8C%EB%9F%AC%EC%8A%A4%2C%20%EC%88%8F%ED%8F%BC%20%EB%93%9C%EB%9D%BC%EB%A7%88%C2%B7%ED%82%A4%EC%A6%88%20%EB%93%B1%20%EA%B3%A0%EA%B0%9D%20%EB%A7%9E%EC%B6%A4%20%EC%BD%98%ED%85%90%EC%B8%A0%20%ED%99%95%EB%8C%80",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EB%8A%98%EC%9D%98%20%EC%9D%B8%EA%B8%B0%EA%B2%80%EC%83%89%2020%EC%A2%85%EB%AA%A9",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-02",
-   "time": "08:15",
-   "title": "[AI MY 증시전망] 美 기술주 훈풍에 코스피 상승 기대",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5BAI%20MY%20%EC%A6%9D%EC%8B%9C%EC%A0%84%EB%A7%9D%5D%20%E7%BE%8E%20%EA%B8%B0%EC%88%A0%EC%A3%BC%20%ED%9B%88%ED%92%8D%EC%97%90%20%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%83%81%EC%8A%B9%20%EA%B8%B0%EB%8C%80",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "08:12",
-   "title": "[증시키워드] 스페이스X 호재에 24% 뛴 비나텍…SK하이닉스, 美 공장 연내 착공 부인",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%A6%9D%EC%8B%9C%ED%82%A4%EC%9B%8C%EB%93%9C%5D%20%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4X%20%ED%98%B8%EC%9E%AC%EC%97%90%2024%25%20%EB%9B%B4%20%EB%B9%84%EB%82%98%ED%85%8D%E2%80%A6SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%2C%20%E7%BE%8E%20%EA%B3%B5%EC%9E%A5%20%EC%97%B0%EB%82%B4%20%EC%B0%A9%EA%B3%B5%20%EB%B6%80%EC%9D%B8",
+   "time": "15:39",
+   "title": "갤럭시 Z폴드8 판매량 앞섰지만…아이폰 듀오 맹추격에 ‘접전’",
+   "source": "경기일보",
+   "summary": "삼성전자의 갤럭시 Z폴드8 시리즈가 출시 첫 3주간 누적 판매량에서 애플의 아이폰 듀오를 근소하게 앞선 것으로 나타났다. 다만 3주차 주간 판매량에서는 아이폰 듀오가 역전하면서 누적 판매량 순위도 뒤바뀔 가능성이 제기됐다. 2일 시장조사업체...",
+   "url": "https://n.news.naver.com/mnews/article/666/0000134788",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "08:07",
-   "title": "美 반도체주 강세에 프리마켓 삼전 2%↑·SK하이닉스 3%↑",
-   "source": "뉴시스",
-   "summary": "프리마켓에서 삼성전자와 SK하이닉스가 동반 강세를 나타내고 있다. 간밤 미국 뉴욕증시에서 인공지능(AI) 투자 둔화 우려가 완화되며 반도체주가 큰 폭으로 상승한 영향으로 풀이된다. 2일 오전 8시01분께 삼성전자는 전일 대비...",
-   "url": "https://n.news.naver.com/mnews/article/003/0014357556",
-   "impact": "긍정",
    "auto": true
   }
  ],
  "code": "005930",
  "name": "삼성전자",
  "market": "KOSPI",
- "as_of": "2026-12-01",
+ "as_of": "2026-12-02",
  "disclosures": [
+  {
+   "date": "2026-12-02",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000255",
+   "impact": "중립"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000059",
+   "impact": "중립"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000050",
+   "impact": "중립"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000003",
+   "impact": "중립"
+  },
   {
    "date": "2026-12-02",
    "title": "임원ㆍ주요주주특정증권등소유상황보고서",
@@ -1155,41 +1179,9 @@
    "title": "임원ㆍ주요주주특정증권등소유상황보고서",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000371",
    "impact": "중립"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000315",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000261",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000190",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000168",
-   "impact": "중립"
   }
  ],
  "flows": [
-  [
-   "2026-11-03",
-   -953731.0,
-   -157913.0,
-   1289652.0,
-   222000.0,
-   0.46140000000000003
-  ],
   [
    "2026-11-04",
    -3828533.0,
@@ -1341,6 +1333,14 @@
    -4001612.0,
    191100.0,
    0.46
+  ],
+  [
+   "2026-12-01",
+   3068233.0,
+   -206008.0,
+   -2697444.0,
+   194800.0,
+   0.4604
   ]
  ],
  "tracked": true

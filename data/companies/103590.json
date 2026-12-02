@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-24",
-   53500.0
-  ],
-  [
    "2025-11-25",
    53300.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-01",
-   59700.0
+   60900.0
+  ],
+  [
+   "2026-12-02",
+   63300.0
   ]
  ],
  "price": {
-  "close": 59700.0,
-  "r1m": 0.14587332053742808,
-  "r3m": -0.16033755274261607,
-  "pos52": 0.1729957805907173,
+  "close": 63300.0,
+  "r1m": 0.11052631578947358,
+  "r3m": -0.06222222222222218,
+  "pos52": 0.20675105485232068,
   "hi52": 147900.0,
   "lo52": 41250.0,
-  "vol20": 351686.45,
-  "last_date": "2026-12-01"
+  "vol20": 374152.4,
+  "last_date": "2026-12-02"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 28468.0,
-  "per": 17.31,
-  "pbr": 4.06,
-  "dividend_yield": 0.0086,
+  "market_cap_eok": 30185.0,
+  "per": 18.35,
+  "pbr": 4.31,
+  "dividend_yield": 0.0084,
   "roe": 0.2608,
   "debt_ratio": 1.4011000000000002,
   "op_margin": 0.10980000000000001,
-  "cns_per": 15.0,
+  "cns_per": 15.9,
   "cns_eps": 3980.0,
   "target": 113250.0,
   "recomm": 4.0
@@ -1075,67 +1075,67 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-01",
-   "time": "18:58",
-   "title": "86조 규모 ETF 종목 대이동…연말 증시수급 ‘변수’ 급부상",
+   "date": "2026-12-02",
+   "time": "11:30",
+   "title": "[장중수급포착] 일진전기, 외국인/기관 동시 순매수… 주가 +7.87%",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20%EC%9D%BC%EC%A7%84%EC%A0%84%EA%B8%B0%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8/%EA%B8%B0%EA%B4%80%20%EB%8F%99%EC%8B%9C%20%EC%88%9C%EB%A7%A4%EC%88%98%E2%80%A6%20%EC%A3%BC%EA%B0%80%20%2B7.87%25",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "10:28",
+   "title": "美 전력 인프라 개혁 기대감에…전력기기·전선주 '들썩'[종목NOW]",
    "source": "파이낸셜",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=86%EC%A1%B0%20%EA%B7%9C%EB%AA%A8%20ETF%20%EC%A2%85%EB%AA%A9%20%EB%8C%80%EC%9D%B4%EB%8F%99%E2%80%A6%EC%97%B0%EB%A7%90%20%EC%A6%9D%EC%8B%9C%EC%88%98%EA%B8%89%20%E2%80%98%EB%B3%80%EC%88%98%E2%80%99%20%EA%B8%89%EB%B6%80%EC%83%81",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E7%BE%8E%20%EC%A0%84%EB%A0%A5%20%EC%9D%B8%ED%94%84%EB%9D%BC%20%EA%B0%9C%ED%98%81%20%EA%B8%B0%EB%8C%80%EA%B0%90%EC%97%90%E2%80%A6%EC%A0%84%EB%A0%A5%EA%B8%B0%EA%B8%B0%C2%B7%EC%A0%84%EC%84%A0%EC%A3%BC%20%27%EB%93%A4%EC%8D%A9%27%5B%EC%A2%85%EB%AA%A9NOW%5D",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-01",
-   "time": "09:01",
-   "title": "LS에코에너지(229640) +9.22%, 가온전선 +3.48%, KBI메탈 +2.77%, LS +2.08%, 일진전기 +2.07%",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=LS%EC%97%90%EC%BD%94%EC%97%90%EB%84%88%EC%A7%80%28229640%29%20%2B9.22%25%2C%20%EA%B0%80%EC%98%A8%EC%A0%84%EC%84%A0%20%2B3.48%25%2C%20KBI%EB%A9%94%ED%83%88%20%2B2.77%25%2C%20LS%20%2B2.08%25",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-30",
-   "time": "11:30",
-   "title": "[장중수급포착] 일진전기, 외국인 7일 연속 순매수행진... 주가 +5.96%",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20%EC%9D%BC%EC%A7%84%EC%A0%84%EA%B8%B0%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%207%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%88%9C%EB%A7%A4%EC%88%98%ED%96%89%EC%A7%84...%20%EC%A3%BC%EA%B0%80%20%2B5.96%25",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-27",
+   "date": "2026-12-02",
    "time": "10:17",
-   "title": "[장중수급포착] 일진전기, 외국인 6일 연속 순매수행진... 주가 +4.76%",
+   "title": "[장중수급포착] 일진전기, 외국인 9일 연속 순매수행진... 주가 +8.88%",
    "source": "뉴스핌",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20%EC%9D%BC%EC%A7%84%EC%A0%84%EA%B8%B0%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%206%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%88%9C%EB%A7%A4%EC%88%98%ED%96%89%EC%A7%84...%20%EC%A3%BC%EA%B0%80%20%2B4.76%25",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20%EC%9D%BC%EC%A7%84%EC%A0%84%EA%B8%B0%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%209%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%88%9C%EB%A7%A4%EC%88%98%ED%96%89%EC%A7%84...%20%EC%A3%BC%EA%B0%80%20%2B8.88%25",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-11-27",
-   "time": "09:35",
-   "title": "일진전기(103590) 소폭 상승세 +3.17%",
-   "source": "인포스탁",
+   "date": "2026-12-02",
+   "time": "09:57",
+   "title": "전선주, BAAJA 법안 美 의회 통과 소식에 상승…KBI메탈 上",
+   "source": "머니투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%BC%EC%A7%84%EC%A0%84%EA%B8%B0%28103590%29%20%EC%86%8C%ED%8F%AD%20%EC%83%81%EC%8A%B9%EC%84%B8%20%2B3.17%25",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A0%84%EC%84%A0%EC%A3%BC%2C%20BAAJA%20%EB%B2%95%EC%95%88%20%E7%BE%8E%20%EC%9D%98%ED%9A%8C%20%ED%86%B5%EA%B3%BC%20%EC%86%8C%EC%8B%9D%EC%97%90%20%EC%83%81%EC%8A%B9%E2%80%A6KBI%EB%A9%94%ED%83%88%20%E4%B8%8A",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-11-26",
-   "time": "10:18",
-   "title": "[장중수급포착] 일진전기, 외국인 5일 연속 순매수행진... 주가 +1.97%",
+   "date": "2026-12-02",
+   "time": "09:50",
+   "title": "[특징주] 美 에너지 인프라 인허가 개혁법안 통과…전선·전력기기株 강세",
    "source": "뉴스핌",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20%EC%9D%BC%EC%A7%84%EC%A0%84%EA%B8%B0%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%205%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%88%9C%EB%A7%A4%EC%88%98%ED%96%89%EC%A7%84...%20%EC%A3%BC%EA%B0%80%20%2B1.97%25",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%8A%B9%EC%A7%95%EC%A3%BC%5D%20%E7%BE%8E%20%EC%97%90%EB%84%88%EC%A7%80%20%EC%9D%B8%ED%94%84%EB%9D%BC%20%EC%9D%B8%ED%97%88%EA%B0%80%20%EA%B0%9C%ED%98%81%EB%B2%95%EC%95%88%20%ED%86%B5%EA%B3%BC%E2%80%A6%EC%A0%84%EC%84%A0%C2%B7%EC%A0%84%EB%A0%A5%EA%B8%B0%EA%B8%B0%E6%A0%AA%20%EA%B0%95%EC%84%B8",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "09:41",
+   "title": "[특징주] 美 에너지 인프라 개혁법 의회 문턱 넘어…전선·전력주 일제히 급등",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%8A%B9%EC%A7%95%EC%A3%BC%5D%20%E7%BE%8E%20%EC%97%90%EB%84%88%EC%A7%80%20%EC%9D%B8%ED%94%84%EB%9D%BC%20%EA%B0%9C%ED%98%81%EB%B2%95%20%EC%9D%98%ED%9A%8C%20%EB%AC%B8%ED%84%B1%20%EB%84%98%EC%96%B4%E2%80%A6%EC%A0%84%EC%84%A0%C2%B7%EC%A0%84%EB%A0%A5%EC%A3%BC%20%EC%9D%BC%EC%A0%9C%ED%9E%88%20%EA%B8%89%EB%93%B1",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
@@ -1144,7 +1144,7 @@
  "code": "103590",
  "name": "일진전기",
  "market": "KOSPI",
- "as_of": "2026-12-01",
+ "as_of": "2026-12-02",
  "disclosures": [
   {
    "date": "2026-11-19",
@@ -1178,14 +1178,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-03",
-   -24423.0,
-   -4957.0,
-   29070.0,
-   54600.0,
-   0.0928
-  ],
   [
    "2026-11-04",
    -9879.0,
@@ -1337,6 +1329,14 @@
    -40042.0,
    58400.0,
    0.09539999999999998
+  ],
+  [
+   "2026-12-01",
+   45892.0,
+   48341.0,
+   -93946.0,
+   60900.0,
+   0.0965
   ]
  ],
  "tracked": true

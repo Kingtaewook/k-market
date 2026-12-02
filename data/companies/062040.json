@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-24",
-   134200.0
-  ],
-  [
    "2025-11-25",
    133900.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-01",
-   128700.0
+   132700.0
+  ],
+  [
+   "2026-12-02",
+   140900.0
   ]
  ],
  "price": {
-  "close": 128700.0,
-  "r1m": -0.09937018894331695,
-  "r3m": -0.34202453987730064,
-  "pos52": 0.14704700683005223,
+  "close": 140900.0,
+  "r1m": -0.10425937698664967,
+  "r3m": -0.23340587595212192,
+  "pos52": 0.19606267577340297,
   "hi52": 341000.0,
   "lo52": 92100.0,
-  "vol20": 296742.5,
-  "last_date": "2026-12-01"
+  "vol20": 323188.7,
+  "last_date": "2026-12-02"
  },
  "quarters": [
   {
@@ -1059,46 +1059,57 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 39437.0,
-  "per": 21.32,
-  "pbr": 5.62,
-  "dividend_yield": 0.0109,
+  "market_cap_eok": 43176.0,
+  "per": 23.34,
+  "pbr": 6.15,
+  "dividend_yield": 0.0097,
   "roe": 0.298,
   "debt_ratio": 0.1255,
   "op_margin": 0.3048,
-  "cns_per": 19.45,
+  "cns_per": 21.29,
   "cns_eps": 6617.0,
-  "target": 263556.0,
+  "target": 256333.0,
   "recomm": 4.0
  },
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-01",
-   "time": "19:43",
-   "title": "[리포트 브리핑]산일전기, 'AI 논쟁 조정 과도. 4Q26 실적 집중, 상대적 밸류 매력' 목표가 185,000원 - LS증권",
-   "source": "뉴스핌",
+   "date": "2026-12-02",
+   "time": "15:42",
+   "title": "[특징주] 전력기기주, 美 BAAJA 법안 의회 통과에 강세(종합)",
+   "source": "연합뉴스",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%A6%AC%ED%8F%AC%ED%8A%B8%20%EB%B8%8C%EB%A6%AC%ED%95%91%5D%EC%82%B0%EC%9D%BC%EC%A0%84%EA%B8%B0%2C%20%27AI%20%EB%85%BC%EC%9F%81%20%EC%A1%B0%EC%A0%95%20%EA%B3%BC%EB%8F%84.%204Q26%20%EC%8B%A4%EC%A0%81%20%EC%A7%91%EC%A4%91%2C%20%EC%83%81%EB%8C%80%EC%A0%81%20%EB%B0%B8%EB%A5%98%20%EB%A7%A4%EB%A0%A5%27%20%EB%AA%A9%ED%91%9C%EA%B0%80%20185%2C",
-   "impact": "중립",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%8A%B9%EC%A7%95%EC%A3%BC%5D%20%EC%A0%84%EB%A0%A5%EA%B8%B0%EA%B8%B0%EC%A3%BC%2C%20%E7%BE%8E%20BAAJA%20%EB%B2%95%EC%95%88%20%EC%9D%98%ED%9A%8C%20%ED%86%B5%EA%B3%BC%EC%97%90%20%EA%B0%95%EC%84%B8%28%EC%A2%85%ED%95%A9%29",
+   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-01",
-   "time": "17:06",
-   "title": "증시요약(3) - 특징 테마",
+   "date": "2026-12-02",
+   "time": "15:03",
+   "title": "외국계 순매수,도 상위종목(코스피) 금액기준",
    "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%8B%9C%EC%9A%94%EC%95%BD%283%29%20-%20%ED%8A%B9%EC%A7%95%20%ED%85%8C%EB%A7%88",
-   "impact": "중립",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29%20%EA%B8%88%EC%95%A1%EA%B8%B0%EC%A4%80",
+   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-01",
-   "time": "15:36",
+   "date": "2026-12-02",
+   "time": "14:06",
+   "title": "코스피 하락률 상위 20종목(직전 30분 기준)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%ED%95%98%EB%9D%BD%EB%A5%A0%20%EC%83%81%EC%9C%84%2020%EC%A2%85%EB%AA%A9%28%EC%A7%81%EC%A0%84%2030%EB%B6%84%20%EA%B8%B0%EC%A4%80%29",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "12:00",
    "title": "코스피 상승률 상위 50종목",
    "source": "인포스탁",
    "summary": "",
@@ -1108,33 +1119,23 @@
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-01",
-   "time": "14:49",
-   "title": "오후장★테마동향",
-   "source": "인포스탁",
+   "date": "2026-12-02",
+   "time": "10:28",
+   "title": "美 전력 인프라 개혁 기대감에…전력기기·전선주 '들썩'[종목NOW]",
+   "source": "파이낸셜",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%ED%9B%84%EC%9E%A5%E2%98%85%ED%85%8C%EB%A7%88%EB%8F%99%ED%96%A5",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E7%BE%8E%20%EC%A0%84%EB%A0%A5%20%EC%9D%B8%ED%94%84%EB%9D%BC%20%EA%B0%9C%ED%98%81%20%EA%B8%B0%EB%8C%80%EA%B0%90%EC%97%90%E2%80%A6%EC%A0%84%EB%A0%A5%EA%B8%B0%EA%B8%B0%C2%B7%EC%A0%84%EC%84%A0%EC%A3%BC%20%27%EB%93%A4%EC%8D%A9%27%5B%EC%A2%85%EB%AA%A9NOW%5D",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-01",
-   "time": "09:48",
-   "title": "'상한가 가나요' 종토방 난리 났다…20% 급등에 들썩 [종목+]",
-   "source": "한국경제",
-   "summary": "산일전기를 비롯한 연료전지 관련주가 장 초반 일제히 급등하고 있다. 미국 스페이스X가 텍사스주 인공지능(AI) 데이터센터에 블룸에너지 연료전지를 대규모로 들이려 한다는 소식에 블룸에너지 공급망 관련 종목으로 매수세가 몰린 결과다. 특히...",
-   "url": "https://n.news.naver.com/mnews/article/015/0005360307",
-   "impact": "긍정",
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "time": "09:03",
-   "title": "산일전기(주) 주식선물 2단계 가격제한폭 확대요건 도달(상승)",
-   "source": "공시",
+   "date": "2026-12-02",
+   "time": "09:41",
+   "title": "[특징주] 美 에너지 인프라 개혁법 의회 문턱 넘어…전선·전력주 일제히 급등",
+   "source": "이투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%B0%EC%9D%BC%EC%A0%84%EA%B8%B0%28%EC%A3%BC%29%20%EC%A3%BC%EC%8B%9D%EC%84%A0%EB%AC%BC%202%EB%8B%A8%EA%B3%84%20%EA%B0%80%EA%B2%A9%EC%A0%9C%ED%95%9C%ED%8F%AD%20%ED%99%95%EB%8C%80%EC%9A%94%EA%B1%B4%20%EB%8F%84%EB%8B%AC%28%EC%83%81%EC%8A%B9%29",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%8A%B9%EC%A7%95%EC%A3%BC%5D%20%E7%BE%8E%20%EC%97%90%EB%84%88%EC%A7%80%20%EC%9D%B8%ED%94%84%EB%9D%BC%20%EA%B0%9C%ED%98%81%EB%B2%95%20%EC%9D%98%ED%9A%8C%20%EB%AC%B8%ED%84%B1%20%EB%84%98%EC%96%B4%E2%80%A6%EC%A0%84%EC%84%A0%C2%B7%EC%A0%84%EB%A0%A5%EC%A3%BC%20%EC%9D%BC%EC%A0%9C%ED%9E%88%20%EA%B8%89%EB%93%B1",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
@@ -1143,8 +1144,13 @@
  "code": "062040",
  "name": "산일전기",
  "market": "KOSPI",
- "as_of": "2026-12-01",
+ "as_of": "2026-12-02",
  "disclosures": [
+  {
+   "date": "2026-12-02",
+   "title": "산일전기(주) 주식선물 2단계 가격제한폭 확대요건 도달(상승)",
+   "id": 210505473
+  },
   {
    "date": "2026-12-01",
    "title": "산일전기(주) 주식선물 2단계 가격제한폭 확대요건 도달(상승)",
@@ -1169,22 +1175,9 @@
    "date": "2026-11-10",
    "title": "산일전기(주) 주식선물 2단계 가격제한폭 확대요건 도달(상승)",
    "id": 184819166
-  },
-  {
-   "date": "2026-11-09",
-   "title": "산일전기(주) 기업설명회(IR) 개최(안내공시)",
-   "id": 184184991
   }
  ],
  "flows": [
-  [
-   "2026-11-03",
-   -16337.0,
-   -29013.0,
-   44349.0,
-   147500.0,
-   0.1753
-  ],
   [
    "2026-11-04",
    5778.0,
@@ -1336,6 +1329,14 @@
    -39227.0,
    115100.0,
    0.17489999999999997
+  ],
+  [
+   "2026-12-01",
+   -77449.0,
+   115925.0,
+   -39354.0,
+   132700.0,
+   0.1691
   ]
  ],
  "tracked": true

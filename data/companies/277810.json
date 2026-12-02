@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-24",
-   366000.0
-  ],
-  [
    "2025-11-25",
    361500.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-01",
-   584000.0
+   589000.0
+  ],
+  [
+   "2026-12-02",
+   567000.0
   ]
  ],
  "price": {
-  "close": 584000.0,
-  "r1m": 0.6312849162011174,
-  "r3m": 0.2992213570634037,
-  "pos52": 0.4199706314243759,
+  "close": 567000.0,
+  "r1m": 0.5555555555555556,
+  "r3m": 0.2989690721649485,
+  "pos52": 0.39500734214390604,
   "hi52": 979000.0,
   "lo52": 298000.0,
-  "vol20": 176490.4,
-  "last_date": "2026-12-01"
+  "vol20": 184242.3,
+  "last_date": "2026-12-02"
  },
  "quarters": [
   {
@@ -1059,9 +1059,9 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 113295.0,
+  "market_cap_eok": 109997.0,
   "per": 7904.11,
-  "pbr": 86.58,
+  "pbr": 84.06,
   "roe": -0.0012,
   "debt_ratio": 0.08689999999999999,
   "op_margin": -0.1275,
@@ -1073,6 +1073,61 @@
  "news": [
   {
    "date": "2026-12-02",
+   "time": "14:20",
+   "title": "1억원 이상 매도체결 상위 20 종목(코스닥)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EB%8F%84%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "11:30",
+   "title": "한국거래소 해킹에 로봇 납품까지 ? 보안과 로봇이 동시에 번진 장",
+   "source": "딜사이트",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EA%B5%AD%EA%B1%B0%EB%9E%98%EC%86%8C%20%ED%95%B4%ED%82%B9%EC%97%90%20%EB%A1%9C%EB%B4%87%20%EB%82%A9%ED%92%88%EA%B9%8C%EC%A7%80%20%3F%20%EB%B3%B4%EC%95%88%EA%B3%BC%20%EB%A1%9C%EB%B4%87%EC%9D%B4%20%EB%8F%99%EC%8B%9C%EC%97%90%20%EB%B2%88%EC%A7%84%20%EC%9E%A5",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "11:18",
+   "title": "코스피, 2%대 오르며 5,400선 등락…외인, 1조원 이상 순매수",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%202%25%EB%8C%80%20%EC%98%A4%EB%A5%B4%EB%A9%B0%205%2C400%EC%84%A0%20%EB%93%B1%EB%9D%BD%E2%80%A6%EC%99%B8%EC%9D%B8%2C%201%EC%A1%B0%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EC%88%9C%EB%A7%A4%EC%88%98",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "09:53",
+   "title": "“떠난 외국인 진짜 돌아왔나” 코스피, 13거래일 만에 5400선까지 회복 [투자360]",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%9C%EB%96%A0%EB%82%9C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%A7%84%EC%A7%9C%20%EB%8F%8C%EC%95%84%EC%99%94%EB%82%98%E2%80%9D%20%EC%BD%94%EC%8A%A4%ED%94%BC%2C%2013%EA%B1%B0%EB%9E%98%EC%9D%BC%20%EB%A7%8C%EC%97%90%205400%EC%84%A0%EA%B9%8C%EC%A7%80%20%ED%9A%8C%EB%B3%B5%20%5B%ED%88%AC%EC%9E%90360%5D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "09:28",
+   "title": "코스피, 5거래일 연속 상승…2%대 강세로 5,400선 회복(종합)",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%205%EA%B1%B0%EB%9E%98%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%83%81%EC%8A%B9%E2%80%A62%25%EB%8C%80%20%EA%B0%95%EC%84%B8%EB%A1%9C%205%2C400%EC%84%A0%20%ED%9A%8C%EB%B3%B5%28%EC%A2%85%ED%95%A9%29",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-02",
    "time": "07:50",
    "title": "[전날 애프터마켓] 삼성전자·SK하이닉스 상승폭 확대…주성엔지니어링 상승 전환",
    "source": "이투데이",
@@ -1081,67 +1136,12 @@
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "17:01",
-   "title": "코스피 4거래일 연속 상승…외국인 ‘사자’에 5280선 회복 [투자360]",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%204%EA%B1%B0%EB%9E%98%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%83%81%EC%8A%B9%E2%80%A6%EC%99%B8%EA%B5%AD%EC%9D%B8%20%E2%80%98%EC%82%AC%EC%9E%90%E2%80%99%EC%97%90%205280%EC%84%A0%20%ED%9A%8C%EB%B3%B5%20%5B%ED%88%AC%EC%9E%90360%5D",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "16:02",
-   "title": "외국인 '사자' 지속…코스피, 1.2% 올라 4거래일째 상승(종합)",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EC%9D%B8%20%27%EC%82%AC%EC%9E%90%27%20%EC%A7%80%EC%86%8D%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%2C%201.2%25%20%EC%98%AC%EB%9D%BC%204%EA%B1%B0%EB%9E%98%EC%9D%BC%EC%A7%B8%20%EC%83%81%EC%8A%B9%28%EC%A2%85%ED%95%A9%29",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "15:56",
-   "title": "코스피 5284.58 마감…4거래일 연속 상승",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%205284.58%20%EB%A7%88%EA%B0%90%E2%80%A64%EA%B1%B0%EB%9E%98%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%83%81%EC%8A%B9",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "15:54",
-   "title": "코스피, 1%대 상승하며 5200선 마감…외인 1조 순매수",
-   "source": "아시아 경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%201%25%EB%8C%80%20%EC%83%81%EC%8A%B9%ED%95%98%EB%A9%B0%205200%EC%84%A0%20%EB%A7%88%EA%B0%90%E2%80%A6%EC%99%B8%EC%9D%B8%201%EC%A1%B0%20%EC%88%9C%EB%A7%A4%EC%88%98",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "15:52",
-   "title": "코스닥 외국인 순매수,도 상위20종목",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%8420%EC%A2%85%EB%AA%A9",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "277810",
  "name": "레인보우로보틱스",
  "market": "KOSDAQ",
- "as_of": "2026-12-01",
+ "as_of": "2026-12-02",
  "disclosures": [
   {
    "date": "2026-11-30",
@@ -1175,14 +1175,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-03",
-   -3709.0,
-   -4230.0,
-   8177.0,
-   351500.0,
-   0.054400000000000004
-  ],
   [
    "2026-11-04",
    -222.0,
@@ -1334,6 +1326,14 @@
    -54423.0,
    577000.0,
    0.0519
+  ],
+  [
+   "2026-12-01",
+   39520.0,
+   -50.0,
+   -37957.0,
+   589000.0,
+   0.0542
   ]
  ],
  "tracked": true

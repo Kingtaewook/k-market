@@ -47,10 +47,10 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 20528.0,
-  "per": 45.86,
-  "pbr": 4.34,
-  "dividend_yield": 0.0079,
+  "market_cap_eok": 18937.0,
+  "per": 42.31,
+  "pbr": 4.01,
+  "dividend_yield": 0.0076,
   "roe": 0.11689999999999999,
   "debt_ratio": 0.3397,
   "op_margin": 0.1376
@@ -285,10 +285,6 @@
  "tracked": true,
  "as_of": "2026-12-02",
  "history": [
-  [
-   "2025-11-24",
-   60400.0
-  ],
   [
    "2025-11-25",
    60200.0
@@ -1283,18 +1279,22 @@
   ],
   [
    "2026-12-01",
-   184500.0
+   184800.0
+  ],
+  [
+   "2026-12-02",
+   170200.0
   ]
  ],
  "price": {
-  "close": 184500.0,
-  "r1m": 0.523534269199009,
-  "r3m": 2.1218274111675126,
-  "pos52": 0.9170096021947873,
+  "close": 170200.0,
+  "r1m": 0.46850733390854193,
+  "r3m": 1.9294320137693632,
+  "pos52": 0.8189300411522634,
   "hi52": 196600.0,
   "lo52": 50800.0,
-  "vol20": 745023.1,
-  "last_date": "2026-12-01"
+  "vol20": 765330.1,
+  "last_date": "2026-12-02"
  },
  "disclosures": [
   {
@@ -1329,14 +1329,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-03",
-   -51733.0,
-   -29050.0,
-   82188.0,
-   113900.0,
-   0.2868
-  ],
   [
    "2026-11-04",
    30443.0,
@@ -1488,69 +1480,78 @@
    -138382.0,
    177100.0,
    0.29359999999999997
+  ],
+  [
+   "2026-12-01",
+   79425.0,
+   -36644.0,
+   -41151.0,
+   184800.0,
+   0.3018
   ]
  ],
  "news": [
   {
    "date": "2026-12-02",
-   "time": "07:42",
-   "title": "안랩, 'AI 플러스' 제품 첫 출시...'섹옵스'와 '엔드포인트' 2종",
-   "source": "지디넷코리아",
-   "summary": "지난 9월 AI-네이티브 보안 플랫폼 기업을 선언한 안랩(대표 강석균)이 이에 걸맞는 제품을 처음으로 내놨다. 이름은 ‘안랩 AI 플러스(AhnLab AI PLUS)’ 제품군이다. AI 중심의 차세대 보안 사업을 본격화했다. 1일 안랩에 따르면, 이번에 선보인...",
-   "url": "https://n.news.naver.com/mnews/article/092/0002447780",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "time": "20:00",
-   "title": "(주)안랩 투자경고종목지정",
-   "source": "코스닥 공시",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EC%95%88%EB%9E%A9%20%ED%88%AC%EC%9E%90%EA%B2%BD%EA%B3%A0%EC%A2%85%EB%AA%A9%EC%A7%80%EC%A0%95",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "18:40",
-   "title": "AI 보안 키우는 안랩 \"2035년 매출 1兆 정조준\"",
-   "source": "파이낸셜뉴스",
-   "summary": "안랩이 인공지능(AI)을 활용해 사이버 위협 분석부터 대응까지 보안 업무를 자동화하는 플랫폼을 출시하며 AI 보안 시장 공략을 집중 강화한다. 향후 3년간 AI 분야에 1000억원을 투자해 보안 사업 전반의 AI 전환을 가속하고 오는 2035년 매출...",
-   "url": "https://n.news.naver.com/mnews/article/014/0005612648",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "time": "17:06",
-   "title": "52주 신고가 종목",
+   "time": "15:03",
+   "title": "외국계 순매수,도 상위종목(코스닥) 금액기준",
    "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=52%EC%A3%BC%20%EC%8B%A0%EA%B3%A0%EA%B0%80%20%EC%A2%85%EB%AA%A9",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29%20%EA%B8%88%EC%95%A1%EA%B8%B0%EC%A4%80",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-01",
-   "time": "15:52",
-   "title": "코스닥 외국인 순매수,도 상위20종목",
-   "source": "인포스탁",
+   "date": "2026-12-02",
+   "time": "14:39",
+   "title": "배경훈 \"모두의 AI, 전국민에 무료로…정부 사이버대책 곧 발표\"(종합)",
+   "source": "연합뉴스",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%8420%EC%A2%85%EB%AA%A9",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B0%B0%EA%B2%BD%ED%9B%88%20%22%EB%AA%A8%EB%91%90%EC%9D%98%20AI%2C%20%EC%A0%84%EA%B5%AD%EB%AF%BC%EC%97%90%20%EB%AC%B4%EB%A3%8C%EB%A1%9C%E2%80%A6%EC%A0%95%EB%B6%80%20%EC%82%AC%EC%9D%B4%EB%B2%84%EB%8C%80%EC%B1%85%20%EA%B3%A7%20%EB%B0%9C%ED%91%9C%22%28%EC%A2%85%ED%95%A9%29",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-01",
-   "time": "15:41",
-   "title": "오늘의 인기검색 20종목",
+   "date": "2026-12-02",
+   "time": "14:20",
+   "title": "1억원 이상 매도체결 상위 20 종목(코스닥)",
    "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EB%8A%98%EC%9D%98%20%EC%9D%B8%EA%B8%B0%EA%B2%80%EC%83%89%2020%EC%A2%85%EB%AA%A9",
+   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EB%8F%84%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "14:12",
+   "title": "‘증시 피난처’ 보안주 너무 달렸나… 안랩·라온시큐어 7~8% 내려 [줍...",
+   "source": "서울경제",
+   "summary": "국내외 잇단 해킹 사고를 재료로 최근 한 달간 가파르게 치솟았던 정보보안 관련주가 일제히 하락하며 상승 폭을 반납하고 있다. 반도체와 전력기기 등 대형 주도주로 시장 수급이 대거 이동한 데다 단기 급등에 따른 차익 실현 매물이...",
+   "url": "https://n.news.naver.com/mnews/article/011/0004688576",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-02",
+   "time": "14:09",
+   "title": "배경훈 \"일반인도 AI로 해킹하는 세상…보안기업, AI 적극 써야\"",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B0%B0%EA%B2%BD%ED%9B%88%20%22%EC%9D%BC%EB%B0%98%EC%9D%B8%EB%8F%84%20AI%EB%A1%9C%20%ED%95%B4%ED%82%B9%ED%95%98%EB%8A%94%20%EC%84%B8%EC%83%81%E2%80%A6%EB%B3%B4%EC%95%88%EA%B8%B0%EC%97%85%2C%20AI%20%EC%A0%81%EA%B7%B9%20%EC%8D%A8%EC%95%BC%22",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "14:08",
+   "title": "오후장 기술적 분석 특징주 B(코스닥)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%ED%9B%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"

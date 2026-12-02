@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-24",
-   1775228.0
-  ],
-  [
    "2025-11-25",
    1614475.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-01",
-   1300000.0
+   1307000.0
+  ],
+  [
+   "2026-12-02",
+   1305000.0
   ]
  ],
  "price": {
-  "close": 1300000.0,
-  "r1m": -0.09217877094972071,
-  "r3m": -0.13810192806598687,
-  "pos52": 0.1825474866862033,
+  "close": 1305000.0,
+  "r1m": -0.08932309839497554,
+  "r3m": -0.12383471695833015,
+  "pos52": 0.18863240290907674,
   "hi52": 1971704.0,
   "lo52": 1150000.0,
-  "vol20": 64913.25,
-  "last_date": "2026-12-01"
+  "vol20": 64248.9,
+  "last_date": "2026-12-02"
  },
  "quarters": [
   {
@@ -1059,13 +1059,13 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 631292.0,
-  "per": 35.33,
-  "pbr": 6.98,
+  "market_cap_eok": 633720.0,
+  "per": 35.47,
+  "pbr": 7.0,
   "roe": 0.1726,
   "debt_ratio": 0.4581,
   "op_margin": 0.42950000000000005,
-  "cns_per": 33.05,
+  "cns_per": 33.17,
   "cns_eps": 39337.0,
   "target": 1952941.0,
   "recomm": 4.0
@@ -1074,67 +1074,64 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-01",
-   "time": "18:00",
-   "title": "삼성바이오·셀트리온·SK바이오팜까지…대륙 향하는 국내 제약바이오...",
-   "source": "문화일보",
-   "summary": "중국 바이오산업이 글로벌 신약 개발 시장의 주요 공급자가 되면서 국내 기업의 중국 진출이 가속화하고 있다. 1일 제약·바이오 업계에 따르면 셀트리온은 지난달 27일 중국 장쑤(江蘇)성 쑤저우(蘇州)의 쑤저우공업원구(SIP) 소재 바이오...",
-   "url": "https://n.news.naver.com/mnews/article/021/0002836879",
+   "date": "2026-12-02",
+   "time": "15:06",
+   "title": "'파업하면 200만원 준다'는 삼성바이오 노조…재원 확보 난항 우려",
+   "source": "파이낸셜뉴스",
+   "summary": "2차 파업을 이어가고 있는 삼성바이오로직스 노동조합이 자금 부족에 시달리고 있다는 의혹이 제기됐다. 노조가 파업 참여 유도를 위해 내건 '1인당 200만원'의 임금 보전금이 노조가 현재 확보할 수 있는 재원을 넘어설 것으로 예상되기 때문이다....",
+   "url": "https://n.news.naver.com/mnews/article/014/0005613161",
+   "impact": "주의",
+   "auto": true
+  },
+  {
+   "date": "2026-12-02",
+   "time": "14:42",
+   "title": "[K-빅바이오 동행]① 에피스 분할 전부터…셀트리온 시험시설에 삼성",
+   "source": "블로터",
+   "summary": "삼성바이오로직스가 분할 전부터 셀트리온의 의약품 시험시설로 이름을 올렸다. 당시 미국 품목허가 자료에는 자회사 삼성바이오에피스의 안과질환 치료제 제조시설이자 셀트리온의 동일 성분 경쟁제품 시험시설로 기재다. 과거 고객사와...",
+   "url": "https://n.news.naver.com/mnews/article/293/0000094152",
    "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-12-01",
-   "time": "17:10",
-   "title": "증시요약(8) - 기술적 분석 특징주 B(코스피)",
-   "source": "인포스탁",
+   "date": "2026-12-02",
+   "time": "14:08",
+   "title": "삼성바이오로직스, CDP 수자원 관리 2년 연속 최고등급…용수 재이용...",
+   "source": "이데일리",
+   "summary": "삼성바이오로직스(207940)가 수자원 관리 역량을 강화하고 있다. 바이오의약품 생산 과정에서 대량의 용수가 필요한 만큼 효율적인 수자원 관리를 통해 환경 부담을 줄이고 글로벌 고객사의 환경·사회·지배구조(ESG) 요구에 대응한다는 전략이다....",
+   "url": "https://n.news.naver.com/mnews/article/018/0006418953",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-02",
+   "time": "13:50",
+   "title": "중국 우시바이오, 생산능력 60만리터로 확대…항저우 시설 인수",
+   "source": "조선경제i",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%8B%9C%EC%9A%94%EC%95%BD%288%29%20-%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A4%91%EA%B5%AD%20%EC%9A%B0%EC%8B%9C%EB%B0%94%EC%9D%B4%EC%98%A4%2C%20%EC%83%9D%EC%82%B0%EB%8A%A5%EB%A0%A5%2060%EB%A7%8C%EB%A6%AC%ED%84%B0%EB%A1%9C%20%ED%99%95%EB%8C%80%E2%80%A6%ED%95%AD%EC%A0%80%EC%9A%B0%20%EC%8B%9C%EC%84%A4%20%EC%9D%B8%EC%88%98",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-01",
-   "time": "17:01",
-   "title": "코스피 4거래일 연속 상승…외국인 ‘사자’에 5280선 회복 [투자360]",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%204%EA%B1%B0%EB%9E%98%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%83%81%EC%8A%B9%E2%80%A6%EC%99%B8%EA%B5%AD%EC%9D%B8%20%E2%80%98%EC%82%AC%EC%9E%90%E2%80%99%EC%97%90%205280%EC%84%A0%20%ED%9A%8C%EB%B3%B5%20%5B%ED%88%AC%EC%9E%90360%5D",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
+   "date": "2026-12-02",
+   "time": "13:05",
+   "title": "삼성바이오로직스, CDP 수자원관리 부문 2년 연속 최고등급",
+   "source": "아시아경제",
+   "summary": "삼성바이오로직스는 글로벌 지속가능경영 평가기관인 탄소정보공개프로젝트(CDP)의 수자원관리(Water Security) 부문에서 국내 제약·바이오 업계 최초로 2년 연속 A등급을 획득하고 'A리스트(A-List)'에 선정됐다고 2일 밝혔다. CDP는 2000년 영국에서...",
+   "url": "https://n.news.naver.com/mnews/article/277/0005850878",
+   "impact": "중립",
+   "auto": true
   },
   {
-   "date": "2026-12-01",
-   "time": "16:03",
-   "title": "\"막판 내리기\"…코스피 5300선 안착 실패, 코스닥은 하락 전환 [fn마감시황]",
-   "source": "파이낸셜",
+   "date": "2026-12-02",
+   "time": "11:51",
+   "title": "삼성바이오로직스, CDP 수자원관리 평가 2년 연속 최고등급",
+   "source": "매일경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%22%EB%A7%89%ED%8C%90%20%EB%82%B4%EB%A6%AC%EA%B8%B0%22%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%205300%EC%84%A0%20%EC%95%88%EC%B0%A9%20%EC%8B%A4%ED%8C%A8%2C%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%20%ED%95%98%EB%9D%BD%20%EC%A0%84%ED%99%98%20%5Bfn%EB%A7%88%EA%B0%90%EC%8B%9C%ED%99%A9%5D",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "16:02",
-   "title": "외국인 '사자' 지속…코스피, 1.2% 올라 4거래일째 상승(종합)",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EC%9D%B8%20%27%EC%82%AC%EC%9E%90%27%20%EC%A7%80%EC%86%8D%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%2C%201.2%25%20%EC%98%AC%EB%9D%BC%204%EA%B1%B0%EB%9E%98%EC%9D%BC%EC%A7%B8%20%EC%83%81%EC%8A%B9%28%EC%A2%85%ED%95%A9%29",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "15:56",
-   "title": "코스피 5284.58 마감…4거래일 연속 상승",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%205284.58%20%EB%A7%88%EA%B0%90%E2%80%A64%EA%B1%B0%EB%9E%98%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%83%81%EC%8A%B9",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EB%B0%94%EC%9D%B4%EC%98%A4%EB%A1%9C%EC%A7%81%EC%8A%A4%2C%20CDP%20%EC%88%98%EC%9E%90%EC%9B%90%EA%B4%80%EB%A6%AC%20%ED%8F%89%EA%B0%80%202%EB%85%84%20%EC%97%B0%EC%86%8D%20%EC%B5%9C%EA%B3%A0%EB%93%B1%EA%B8%89",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1142,7 +1139,7 @@
  "code": "207940",
  "name": "삼성바이오로직스",
  "market": "KOSPI",
- "as_of": "2026-12-01",
+ "as_of": "2026-12-02",
  "disclosures": [
   {
    "date": "2026-11-30",
@@ -1164,14 +1161,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-03",
-   -5946.0,
-   14819.0,
-   -8263.0,
-   1435000.0,
-   0.127
-  ],
   [
    "2026-11-04",
    -16142.0,
@@ -1323,6 +1312,14 @@
    8952.0,
    1347000.0,
    0.1232
+  ],
+  [
+   "2026-12-01",
+   8584.0,
+   -44577.0,
+   33777.0,
+   1307000.0,
+   0.1233
   ]
  ],
  "tracked": true

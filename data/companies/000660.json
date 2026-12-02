@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-24",
-   520000.0
-  ],
-  [
    "2025-11-25",
    519000.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-01",
-   1260000.0
+   1286000.0
+  ],
+  [
+   "2026-12-02",
+   1291000.0
   ]
  ],
  "price": {
-  "close": 1260000.0,
-  "r1m": -0.09417685118619701,
-  "r3m": -0.2557590076786769,
-  "pos52": 0.2985377741673436,
+  "close": 1291000.0,
+  "r1m": -0.12770270270270268,
+  "r3m": -0.19962802231866084,
+  "pos52": 0.31112916328188467,
   "hi52": 2987000.0,
   "lo52": 525000.0,
-  "vol20": 4148250.9,
-  "last_date": "2026-12-01"
+  "vol20": 4114554.3,
+  "last_date": "2026-12-02"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 8905669.0,
-  "per": 4.82,
-  "pbr": 2.9,
-  "dividend_yield": 0.0183,
+  "market_cap_eok": 9124776.0,
+  "per": 4.93,
+  "pbr": 2.98,
+  "dividend_yield": 0.018000000000000002,
   "roe": 0.9248999999999999,
   "debt_ratio": 0.2676,
   "op_margin": 0.7966,
-  "cns_per": 3.56,
+  "cns_per": 3.65,
   "cns_eps": 354118.0,
   "target": 2929091.0,
   "recomm": 4.0
@@ -1076,72 +1076,72 @@
  "news": [
   {
    "date": "2026-12-02",
-   "time": "08:18",
-   "title": "삼전 2%·하닉 3%대 프리마켓 또 강세…덩치키우는 AI 랠리",
-   "source": "디지털타임스",
-   "summary": "간밤 뉴욕증시가 반도체주 강세에 힘입어 일제히 상승 마감하면서 국내 증시 프리마켓(개장 전 거래)도 삼성전자와 SK하이닉스를 중심으로 강세를 보이고 있다. 2일 대체거래소 넥스트레이드에 따르면 이날 오전 8시 7분 기준...",
-   "url": "https://n.news.naver.com/mnews/article/029/0003062294",
+   "time": "15:45",
+   "title": "코스피, 1%대 상승해 5300선 마감…외국인 5일째 사들였다",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%201%25%EB%8C%80%20%EC%83%81%EC%8A%B9%ED%95%B4%205300%EC%84%A0%20%EB%A7%88%EA%B0%90%E2%80%A6%EC%99%B8%EA%B5%AD%EC%9D%B8%205%EC%9D%BC%EC%A7%B8%20%EC%82%AC%EB%93%A4%EC%98%80%EB%8B%A4",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "15:41",
+   "title": "오늘의 인기검색 20종목",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EB%8A%98%EC%9D%98%20%EC%9D%B8%EA%B8%B0%EA%B2%80%EC%83%89%2020%EC%A2%85%EB%AA%A9",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "15:25",
+   "title": "코스피 나흘째 상승 중인데…외국인, 장바구니에 뭘 담았나",
+   "source": "매일경제",
+   "summary": "나흘간 외인 5조 순매수…삼전닉스 85% 두 종목 빼도 7600억 순매수…삼성전기 3위 반도체주 저가 매수·수출 호조에 투심 개선 코스피가 나흘 연속 반등하는 동안 외국인이 유가증권시장에서 5조원 넘게 순매수했다. 이 기간 외국인 장바구니에...",
+   "url": "https://n.news.naver.com/mnews/article/009/0005772239",
    "impact": "긍정",
    "auto": true
   },
   {
    "date": "2026-12-02",
-   "time": "08:15",
-   "title": "[AI MY 증시전망] 美 기술주 훈풍에 코스피 상승 기대",
+   "time": "15:18",
+   "title": "SK하이닉스, '포스트 HBM' HBF 실증 시동…K-팹리스와 손잡았다",
+   "source": "지디넷코리아",
+   "summary": "SK하이닉스가 차세대 인공지능(AI) 메모리로 낙점한 고대역폭플래시(HBF) 상용화를 위해 국내 AI 가속기 기업과 기술 실증에 나섰다. 내달 최종 표준 제정을 앞두고 실제 AI 칩과 연동 사례를 확보해 '포스트 고대역폭메모리(HBM)' 시장 주도권을...",
+   "url": "https://n.news.naver.com/mnews/article/092/0002447904",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-02",
+   "time": "15:16",
+   "title": "2년 뒤 물량까지 팔렸다…낸드 장기계약 시대",
    "source": "뉴스핌",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5BAI%20MY%20%EC%A6%9D%EC%8B%9C%EC%A0%84%EB%A7%9D%5D%20%E7%BE%8E%20%EA%B8%B0%EC%88%A0%EC%A3%BC%20%ED%9B%88%ED%92%8D%EC%97%90%20%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%83%81%EC%8A%B9%20%EA%B8%B0%EB%8C%80",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "08:12",
-   "title": "[증시키워드] 스페이스X 호재에 24% 뛴 비나텍…SK하이닉스, 美 공장 연내 착공 부인",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%A6%9D%EC%8B%9C%ED%82%A4%EC%9B%8C%EB%93%9C%5D%20%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4X%20%ED%98%B8%EC%9E%AC%EC%97%90%2024%25%20%EB%9B%B4%20%EB%B9%84%EB%82%98%ED%85%8D%E2%80%A6SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%2C%20%E7%BE%8E%20%EA%B3%B5%EC%9E%A5%20%EC%97%B0%EB%82%B4%20%EC%B0%A9%EA%B3%B5%20%EB%B6%80%EC%9D%B8",
+   "url": "https://search.naver.com/search.naver?where=news&query=2%EB%85%84%20%EB%92%A4%20%EB%AC%BC%EB%9F%89%EA%B9%8C%EC%A7%80%20%ED%8C%94%EB%A0%B8%EB%8B%A4%E2%80%A6%EB%82%B8%EB%93%9C%20%EC%9E%A5%EA%B8%B0%EA%B3%84%EC%95%BD%20%EC%8B%9C%EB%8C%80",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-02",
-   "time": "08:07",
-   "title": "美 반도체주 강세에 프리마켓 삼전 2%↑·SK하이닉스 3%↑",
-   "source": "뉴시스",
-   "summary": "프리마켓에서 삼성전자와 SK하이닉스가 동반 강세를 나타내고 있다. 간밤 미국 뉴욕증시에서 인공지능(AI) 투자 둔화 우려가 완화되며 반도체주가 큰 폭으로 상승한 영향으로 풀이된다. 2일 오전 8시01분께 삼성전자는 전일 대비...",
-   "url": "https://n.news.naver.com/mnews/article/003/0014357556",
-   "impact": "긍정",
-   "auto": true
-  },
-  {
-   "date": "2026-12-02",
-   "time": "08:04",
-   "title": "“탈출 감사합니다” ‘삼전닉스’ 싹 팔았는데…“잘 한 건가요?” ...",
-   "source": "서울신문",
-   "summary": "‘바닥 없는’ 추락을 이어가던 코스피가 4거래일 연속 상승하는 반전을 맞은 가운데, 미 뉴욕증시에서의 반도체주 상승세가 언제까지 이어질지에 투자자들의 이목이 쏠리고 있다. 2일 증권가에 따르면 코스피는 지난 26일부터 전날까지...",
-   "url": "https://n.news.naver.com/mnews/article/081/0003705198",
+   "time": "15:07",
+   "title": "\"내 삼전닉스 언제 올라요?\" 묻는 고객들만…바글바글했던 PB창구 '썰...",
+   "source": "머니투데이",
+   "summary": "지난 1일 서울 성수동과 뚝섬 일대 은행 영업점을 방문한 은행계 증권사 자산관리(WM)센터 A부장은 상반기와 확연히 달라진 분위기를 체감했다. 성수동 영업점 내 WM 창구를 찾는 고객이 최근 하루 한 명 정도라는 전언을 들어서다. 인근 뚝섬 지역...",
+   "url": "https://n.news.naver.com/mnews/article/008/0005449658",
    "impact": "중립",
    "auto": true
-  },
-  {
-   "date": "2026-12-02",
-   "time": "08:04",
-   "title": "[마켓뷰] 5거래일 연속 상승? 숨고르기?…코스피 향해 주목",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%A7%88%EC%BC%93%EB%B7%B0%5D%205%EA%B1%B0%EB%9E%98%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%83%81%EC%8A%B9%3F%20%EC%88%A8%EA%B3%A0%EB%A5%B4%EA%B8%B0%3F%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%20%ED%96%A5%ED%95%B4%20%EC%A3%BC%EB%AA%A9",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "000660",
  "name": "SK하이닉스",
  "market": "KOSPI",
- "as_of": "2026-12-01",
+ "as_of": "2026-12-02",
  "disclosures": [
   {
    "date": "2026-12-01",
@@ -1175,14 +1175,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-03",
-   -454726.0,
-   -192661.0,
-   389306.0,
-   1414000.0,
-   0.4858
-  ],
   [
    "2026-11-04",
    -835459.0,
@@ -1334,6 +1326,14 @@
    -1134312.0,
    1249000.0,
    0.49479999999999996
+  ],
+  [
+   "2026-12-01",
+   115734.0,
+   -459637.0,
+   -329826.0,
+   1286000.0,
+   0.4955
   ]
  ],
  "tracked": true

@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-24",
-   88200.0
-  ],
-  [
    "2025-11-25",
    102600.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-01",
-   134300.0
+   136800.0
+  ],
+  [
+   "2026-12-02",
+   135100.0
   ]
  ],
  "price": {
-  "close": 134300.0,
-  "r1m": -0.12451108213820083,
-  "r3m": -0.14513049013367285,
-  "pos52": 0.19326874043855177,
+  "close": 135100.0,
+  "r1m": -0.1826981246218996,
+  "r3m": -0.20762463343108506,
+  "pos52": 0.19734829168791432,
   "hi52": 292500.0,
   "lo52": 96400.0,
-  "vol20": 173605.25,
-  "last_date": "2026-12-01"
+  "vol20": 170231.85,
+  "last_date": "2026-12-02"
  },
  "quarters": [
   {
@@ -1059,21 +1059,53 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 28468.0,
-  "per": 37.32,
-  "pbr": 4.81,
-  "dividend_yield": 0.0062,
+  "market_cap_eok": 28637.0,
+  "per": 37.54,
+  "pbr": 4.83,
+  "dividend_yield": 0.0063,
   "roe": 0.1381,
   "debt_ratio": 0.1207,
   "op_margin": 0.3043,
-  "cns_per": 33.67,
-  "cns_eps": 3989.0,
-  "target": 214286.0,
+  "cns_per": 34.18,
+  "cns_eps": 3953.0,
+  "target": 210000.0,
   "recomm": 4.0
  },
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-02",
+   "time": "14:03",
+   "title": "[단독] 이상락 SK하이닉스 부사장, SK 계열사 'ISC' 대표 맡는다",
+   "source": "지디넷코리아",
+   "summary": "이상락 SK하이닉스 글로벌세일즈마케팅(Global S&M) 담당 부사장이 SK그룹 내 반도체 후공정 계열사 아이에스시(ISC) 대표이사를 맡는다. 이상락 부사장은 30년 이상 글로벌 고객들과 호흡을 맞춘 베테랑으로, ISC 반도체 테스트 솔루션 사업 확장을...",
+   "url": "https://n.news.naver.com/mnews/article/092/0002447889",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-02",
+   "time": "11:25",
+   "title": "이노션, ‘대한민국광고대상’ 3개 부문 대상 수상",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EB%85%B8%EC%85%98%2C%20%E2%80%98%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EA%B4%91%EA%B3%A0%EB%8C%80%EC%83%81%E2%80%99%203%EA%B0%9C%20%EB%B6%80%EB%AC%B8%20%EB%8C%80%EC%83%81%20%EC%88%98%EC%83%81",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "09:16",
+   "title": "\"외인 매수 안 멈춘다\" 코스피 5400선 회복...개미도 다시 탑승",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%22%EC%99%B8%EC%9D%B8%20%EB%A7%A4%EC%88%98%20%EC%95%88%20%EB%A9%88%EC%B6%98%EB%8B%A4%22%20%EC%BD%94%EC%8A%A4%ED%94%BC%205400%EC%84%A0%20%ED%9A%8C%EB%B3%B5...%EA%B0%9C%EB%AF%B8%EB%8F%84%20%EB%8B%A4%EC%8B%9C%20%ED%83%91%EC%8A%B9",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-11-30",
    "time": "20:20",
@@ -1106,45 +1138,12 @@
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-30",
-   "time": "12:49",
-   "title": "(주)아이에스시 주식선물 2단계 가격제한폭 확대요건 도달(상승)",
-   "source": "공시",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EC%95%84%EC%9D%B4%EC%97%90%EC%8A%A4%EC%8B%9C%20%EC%A3%BC%EC%8B%9D%EC%84%A0%EB%AC%BC%202%EB%8B%A8%EA%B3%84%20%EA%B0%80%EA%B2%A9%EC%A0%9C%ED%95%9C%ED%8F%AD%20%ED%99%95%EB%8C%80%EC%9A%94%EA%B1%B4%20%EB%8F%84%EB%8B%AC%28%EC%83%81%EC%8A%B9%29",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-30",
-   "time": "12:04",
-   "title": "코스피, 외국인 매수세에 3%대 상승 유지…5080선 등락",
-   "source": "아시아 경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EB%A7%A4%EC%88%98%EC%84%B8%EC%97%90%203%25%EB%8C%80%20%EC%83%81%EC%8A%B9%20%EC%9C%A0%EC%A7%80%E2%80%A65080%EC%84%A0%20%EB%93%B1%EB%9D%BD",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-30",
-   "time": "10:15",
-   "title": "외인 7100억원대 순매수에 코스피 5100선 회복…하닉 7%대 강세 [fn오전시황]",
-   "source": "파이낸셜",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EC%9D%B8%207100%EC%96%B5%EC%9B%90%EB%8C%80%20%EC%88%9C%EB%A7%A4%EC%88%98%EC%97%90%20%EC%BD%94%EC%8A%A4%ED%94%BC%205100%EC%84%A0%20%ED%9A%8C%EB%B3%B5%E2%80%A6%ED%95%98%EB%8B%89%207%25%EB%8C%80%20%EA%B0%95%EC%84%B8%20%5Bfn%EC%98%A4%EC%A0%84%EC%8B%9C%ED%99%A9%5D",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "095340",
  "name": "ISC",
  "market": "KOSDAQ",
- "as_of": "2026-12-01",
+ "as_of": "2026-12-02",
  "disclosures": [
   {
    "date": "2026-11-30",
@@ -1178,14 +1177,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-03",
-   31703.0,
-   -35871.0,
-   4147.0,
-   158900.0,
-   0.2683
-  ],
   [
    "2026-11-04",
    -27518.0,
@@ -1337,6 +1328,14 @@
    -32250.0,
    138100.0,
    0.2609
+  ],
+  [
+   "2026-12-01",
+   10499.0,
+   -5802.0,
+   -3518.0,
+   136800.0,
+   0.2616
   ]
  ],
  "tracked": true

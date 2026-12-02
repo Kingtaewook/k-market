@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-24",
-   28200.0
-  ],
-  [
    "2025-11-25",
    28250.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-01",
-   41700.0
+   42300.0
+  ],
+  [
+   "2026-12-02",
+   43750.0
   ]
  ],
  "price": {
-  "close": 41700.0,
-  "r1m": -0.004773269689737458,
-  "r3m": -0.1823529411764706,
-  "pos52": 0.22075910147172734,
+  "close": 43750.0,
+  "r1m": 0.010392609699769073,
+  "r3m": -0.13194444444444442,
+  "pos52": 0.2525174283501162,
   "hi52": 92000.0,
   "lo52": 27450.0,
-  "vol20": 1789130.9,
-  "last_date": "2026-12-01"
+  "vol20": 1893454.6,
+  "last_date": "2026-12-02"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 34319.0,
-  "per": 38.97,
-  "pbr": 10.31,
-  "dividend_yield": 0.011699999999999999,
+  "market_cap_eok": 36006.0,
+  "per": 40.89,
+  "pbr": 10.82,
+  "dividend_yield": 0.012,
   "roe": 0.2893,
   "debt_ratio": 0.3925,
   "op_margin": 0.5396,
-  "cns_per": 29.49,
+  "cns_per": 30.94,
   "cns_eps": 1414.0,
   "target": 72800.0,
   "recomm": 4.0
@@ -1075,68 +1075,68 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-01",
-   "time": "18:18",
-   "title": "\"AI시대, 바꿔야 산다\"… 중견·중소기업 수장 줄교체",
-   "source": "파이낸셜",
+   "date": "2026-12-02",
+   "time": "14:20",
+   "title": "1억원 이상 매수체결 상위 20 종목(코스닥)",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%22AI%EC%8B%9C%EB%8C%80%2C%20%EB%B0%94%EA%BF%94%EC%95%BC%20%EC%82%B0%EB%8B%A4%22%E2%80%A6%20%EC%A4%91%EA%B2%AC%C2%B7%EC%A4%91%EC%86%8C%EA%B8%B0%EC%97%85%20%EC%88%98%EC%9E%A5%20%EC%A4%84%EA%B5%90%EC%B2%B4",
+   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EC%88%98%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-01",
-   "time": "15:54",
-   "title": "코스피, 1%대 상승하며 5200선 마감…외인 1조 순매수",
-   "source": "아시아 경제",
+   "date": "2026-12-02",
+   "time": "11:31",
+   "title": "[장중수급포착] HPSP, 외국인/기관 동시 순매수… 주가 +8.75%",
+   "source": "뉴스핌",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%201%25%EB%8C%80%20%EC%83%81%EC%8A%B9%ED%95%98%EB%A9%B0%205200%EC%84%A0%20%EB%A7%88%EA%B0%90%E2%80%A6%EC%99%B8%EC%9D%B8%201%EC%A1%B0%20%EC%88%9C%EB%A7%A4%EC%88%98",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20HPSP%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8/%EA%B8%B0%EA%B4%80%20%EB%8F%99%EC%8B%9C%20%EC%88%9C%EB%A7%A4%EC%88%98%E2%80%A6%20%EC%A3%BC%EA%B0%80%20%2B8.75%25",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-01",
-   "time": "10:00",
-   "title": "코스피, 장 중 5300선 넘었다가 강보합…외인·기관 순매도",
+   "date": "2026-12-02",
+   "time": "11:18",
+   "title": "코스피, 2%대 오르며 5,400선 등락…외인, 1조원 이상 순매수",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%202%25%EB%8C%80%20%EC%98%A4%EB%A5%B4%EB%A9%B0%205%2C400%EC%84%A0%20%EB%93%B1%EB%9D%BD%E2%80%A6%EC%99%B8%EC%9D%B8%2C%201%EC%A1%B0%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EC%88%9C%EB%A7%A4%EC%88%98",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "10:38",
+   "title": "[특징주] 엔비디아 \"AI 투자 정점 안 보여\"…반도체 소부장株 강세",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%8A%B9%EC%A7%95%EC%A3%BC%5D%20%EC%97%94%EB%B9%84%EB%94%94%EC%95%84%20%22AI%20%ED%88%AC%EC%9E%90%20%EC%A0%95%EC%A0%90%20%EC%95%88%20%EB%B3%B4%EC%97%AC%22%E2%80%A6%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%86%8C%EB%B6%80%EC%9E%A5%E6%A0%AA%20%EA%B0%95%EC%84%B8",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "10:27",
+   "title": "일주일 새 29%나 올랐는데…아직도 갈 길 멀다는 '이 종목' [종목+]",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%BC%EC%A3%BC%EC%9D%BC%20%EC%83%88%2029%25%EB%82%98%20%EC%98%AC%EB%9E%90%EB%8A%94%EB%8D%B0%E2%80%A6%EC%95%84%EC%A7%81%EB%8F%84%20%EA%B0%88%20%EA%B8%B8%20%EB%A9%80%EB%8B%A4%EB%8A%94%20%27%EC%9D%B4%20%EC%A2%85%EB%AA%A9%27%20%5B%EC%A2%85%EB%AA%A9%2B%5D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "09:35",
+   "title": "코스피 2%대 상승해 5400선 회복…코스닥도 강세",
    "source": "아시아 경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%20%EC%A4%91%205300%EC%84%A0%20%EB%84%98%EC%97%88%EB%8B%A4%EA%B0%80%20%EA%B0%95%EB%B3%B4%ED%95%A9%E2%80%A6%EC%99%B8%EC%9D%B8%C2%B7%EA%B8%B0%EA%B4%80%20%EC%88%9C%EB%A7%A4%EB%8F%84",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-30",
-   "time": null,
-   "title": "자기주식처분결과보고서",
-   "source": "DART 공시",
-   "summary": "HPSP",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001678",
-   "impact": "주의",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-11-30",
-   "time": "18:05",
-   "title": "주식대차거래 체결 상위종목(코스닥)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A3%BC%EC%8B%9D%EB%8C%80%EC%B0%A8%EA%B1%B0%EB%9E%98%20%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-30",
-   "time": "16:55",
-   "title": "MSCI가 끌어올린 외인 매수…증안펀드가 바통 이어받을까",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=MSCI%EA%B0%80%20%EB%81%8C%EC%96%B4%EC%98%AC%EB%A6%B0%20%EC%99%B8%EC%9D%B8%20%EB%A7%A4%EC%88%98%E2%80%A6%EC%A6%9D%EC%95%88%ED%8E%80%EB%93%9C%EA%B0%80%20%EB%B0%94%ED%86%B5%20%EC%9D%B4%EC%96%B4%EB%B0%9B%EC%9D%84%EA%B9%8C",
-   "impact": "중립",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%202%25%EB%8C%80%20%EC%83%81%EC%8A%B9%ED%95%B4%205400%EC%84%A0%20%ED%9A%8C%EB%B3%B5%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EB%8F%84%20%EA%B0%95%EC%84%B8",
+   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1144,7 +1144,7 @@
  "code": "403870",
  "name": "HPSP",
  "market": "KOSDAQ GLOBAL",
- "as_of": "2026-12-01",
+ "as_of": "2026-12-02",
  "disclosures": [
   {
    "date": "2026-11-30",
@@ -1160,14 +1160,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-03",
-   81323.0,
-   -121473.0,
-   30483.0,
-   40450.0,
-   0.33049999999999996
-  ],
   [
    "2026-11-04",
    23489.0,
@@ -1319,6 +1311,14 @@
    18467.0,
    42650.0,
    0.2981
+  ],
+  [
+   "2026-12-01",
+   74234.0,
+   -15294.0,
+   -49524.0,
+   42300.0,
+   0.299
   ]
  ],
  "tracked": true

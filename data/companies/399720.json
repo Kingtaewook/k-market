@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-24",
-   41350.0
-  ],
-  [
    "2025-11-25",
    43300.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-01",
-   33550.0
+   34800.0
+  ],
+  [
+   "2026-12-02",
+   37150.0
   ]
  ],
  "price": {
-  "close": 33550.0,
-  "r1m": 0.03230769230769237,
-  "r3m": -0.22962112514351318,
-  "pos52": 0.13577023498694518,
+  "close": 37150.0,
+  "r1m": 0.08944281524926678,
+  "r3m": -0.10265700483091789,
+  "pos52": 0.19843342036553524,
   "hi52": 83200.0,
   "lo52": 25750.0,
-  "vol20": 243160.25,
-  "last_date": "2026-12-01"
+  "vol20": 262205.1,
+  "last_date": "2026-12-02"
  },
  "quarters": [
   {
@@ -1059,8 +1059,8 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 3979.0,
-  "pbr": 5.69,
+  "market_cap_eok": 4406.0,
+  "pbr": 6.3,
   "roe": -0.0014000000000000002,
   "debt_ratio": 1.1486,
   "op_margin": 0.1121
@@ -1068,6 +1068,50 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-02",
+   "time": "10:38",
+   "title": "[특징주] 엔비디아 \"AI 투자 정점 안 보여\"…반도체 소부장株 강세",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%8A%B9%EC%A7%95%EC%A3%BC%5D%20%EC%97%94%EB%B9%84%EB%94%94%EC%95%84%20%22AI%20%ED%88%AC%EC%9E%90%20%EC%A0%95%EC%A0%90%20%EC%95%88%20%EB%B3%B4%EC%97%AC%22%E2%80%A6%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%86%8C%EB%B6%80%EC%9E%A5%E6%A0%AA%20%EA%B0%95%EC%84%B8",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "10:38",
+   "title": "오전장 기술적 분석 특징주 A(코스닥)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EC%A0%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20A%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "09:14",
+   "title": "<코>시지트로닉스, 상한가 진입.. +29.80% ↑",
+   "source": "서울경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%3C%EC%BD%94%3E%EC%8B%9C%EC%A7%80%ED%8A%B8%EB%A1%9C%EB%8B%89%EC%8A%A4%2C%20%EC%83%81%ED%95%9C%EA%B0%80%20%EC%A7%84%EC%9E%85..%20%2B29.80%25%20%E2%86%91",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "09:04",
+   "title": "칩스앤미디어(094360) +18.33%, 가온칩스 +15.35%, 대덕전자 +5.54%, 아이언디바이스 +4.45%, 네패스아크 +4.40%",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%B9%A9%EC%8A%A4%EC%95%A4%EB%AF%B8%EB%94%94%EC%96%B4%28094360%29%20%2B18.33%25%2C%20%EA%B0%80%EC%98%A8%EC%B9%A9%EC%8A%A4%20%2B15.35%25%2C%20%EB%8C%80%EB%8D%95%EC%A0%84%EC%9E%90%20%2B5.54%25%2C%20%EC%95%84%EC%9D%B4%EC%96%B8%EB%94%94%EB%B0%94%EC%9D%B4%EC%8A%A4%20%2B",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-01",
    "time": "08:31",
@@ -1088,56 +1132,12 @@
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-27",
-   "time": "11:41",
-   "title": "가온칩스(399720) 소폭 상승세 +4.25%",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B0%80%EC%98%A8%EC%B9%A9%EC%8A%A4%28399720%29%20%EC%86%8C%ED%8F%AD%20%EC%83%81%EC%8A%B9%EC%84%B8%20%2B4.25%25",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-26",
-   "time": "10:19",
-   "title": "[장중수급포착] 가온칩스, 외국인 8일 연속 순매수행진... 주가 +3.95%",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20%EA%B0%80%EC%98%A8%EC%B9%A9%EC%8A%A4%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%208%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%88%9C%EB%A7%A4%EC%88%98%ED%96%89%EC%A7%84...%20%EC%A3%BC%EA%B0%80%20%2B3.95%25",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-25",
-   "time": "08:00",
-   "title": "투자금 추가하여 수익율을 최대 4배 늘리는 전략, 연 5.2%부터?30억까지 가능한?-씽크풀스탁론-",
-   "source": "딜사이트",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%88%AC%EC%9E%90%EA%B8%88%20%EC%B6%94%EA%B0%80%ED%95%98%EC%97%AC%20%EC%88%98%EC%9D%B5%EC%9C%A8%EC%9D%84%20%EC%B5%9C%EB%8C%80%204%EB%B0%B0%20%EB%8A%98%EB%A6%AC%EB%8A%94%20%EC%A0%84%EB%9E%B5%2C%20%EC%97%B0%205.2%25%EB%B6%80%ED%84%B0%3F30%EC%96%B5%EA%B9%8C%EC%A7%80%20%EA%B0%80%EB%8A%A5%ED%95%9C%3F-%EC%94%BD%ED%81%AC%ED%92%80%EC%8A%A4%ED%83%81%EB%A1%A0-",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-20",
-   "time": "09:30",
-   "title": "딜사이트S, 10월 월간 베스트 전문가에 ‘황금맥·나영호’ 전문가 공동 선정… 시장 통찰력과 압도적 수익률 동시 입증",
-   "source": "딜사이트",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%94%9C%EC%82%AC%EC%9D%B4%ED%8A%B8S%2C%2010%EC%9B%94%20%EC%9B%94%EA%B0%84%20%EB%B2%A0%EC%8A%A4%ED%8A%B8%20%EC%A0%84%EB%AC%B8%EA%B0%80%EC%97%90%20%E2%80%98%ED%99%A9%EA%B8%88%EB%A7%A5%C2%B7%EB%82%98%EC%98%81%ED%98%B8%E2%80%99%20%EC%A0%84%EB%AC%B8%EA%B0%80%20%EA%B3%B5%EB%8F%99%20%EC%84%A0%EC%A0%95%E2%80%A6%20%EC%8B%9C%EC%9E%A5%20%ED%86%B5%EC%B0%B0%EB%A0%A5%EA%B3%BC%20%EC%95%95%EB%8F%84%EC%A0%81%20%EC%88%98%EC%9D%B5%EB%A5%A0%20",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "399720",
  "name": "가온칩스",
  "market": "KOSDAQ",
- "as_of": "2026-12-01",
+ "as_of": "2026-12-02",
  "disclosures": [
   {
    "date": "2026-10-08",
@@ -1171,14 +1171,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-03",
-   -4780.0,
-   -726.0,
-   5497.0,
-   31950.0,
-   0.017
-  ],
   [
    "2026-11-04",
    -1891.0,
@@ -1330,6 +1322,14 @@
    -31658.0,
    34850.0,
    0.023
+  ],
+  [
+   "2026-12-01",
+   14664.0,
+   -24010.0,
+   9296.0,
+   34800.0,
+   0.0204
   ]
  ],
  "tracked": true

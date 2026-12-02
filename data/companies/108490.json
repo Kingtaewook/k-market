@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-24",
-   206500.0
-  ],
-  [
    "2025-11-25",
    195000.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-01",
-   299500.0
+   304500.0
+  ],
+  [
+   "2026-12-02",
+   295500.0
   ]
  ],
  "price": {
-  "close": 299500.0,
-  "r1m": 0.1908548707753479,
-  "r3m": 0.17913385826771644,
-  "pos52": 0.46763754045307443,
+  "close": 295500.0,
+  "r1m": 0.1387283236994219,
+  "r3m": 0.19635627530364363,
+  "pos52": 0.4546925566343042,
   "hi52": 464000.0,
   "lo52": 155000.0,
-  "vol20": 329540.3,
-  "last_date": "2026-12-01"
+  "vol20": 334406.75,
+  "last_date": "2026-12-02"
  },
  "quarters": [
   {
@@ -1059,12 +1059,12 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 43940.0,
-  "pbr": 12.52,
+  "market_cap_eok": 43353.0,
+  "pbr": 12.35,
   "roe": -0.028999999999999998,
   "debt_ratio": 0.0547,
   "op_margin": -0.19390000000000002,
-  "cns_per": -850.85,
+  "cns_per": -839.49,
   "cns_eps": -352.0,
   "target": 344400.0,
   "recomm": 4.0
@@ -1072,6 +1072,50 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-02",
+   "time": "14:20",
+   "title": "1억원 이상 매수체결 상위 20 종목(코스닥)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EC%88%98%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "09:53",
+   "title": "“떠난 외국인 진짜 돌아왔나” 코스피, 13거래일 만에 5400선까지 회복 [투자360]",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%9C%EB%96%A0%EB%82%9C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%A7%84%EC%A7%9C%20%EB%8F%8C%EC%95%84%EC%99%94%EB%82%98%E2%80%9D%20%EC%BD%94%EC%8A%A4%ED%94%BC%2C%2013%EA%B1%B0%EB%9E%98%EC%9D%BC%20%EB%A7%8C%EC%97%90%205400%EC%84%A0%EA%B9%8C%EC%A7%80%20%ED%9A%8C%EB%B3%B5%20%5B%ED%88%AC%EC%9E%90360%5D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "09:28",
+   "title": "코스피, 5거래일 연속 상승…2%대 강세로 5,400선 회복(종합)",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%205%EA%B1%B0%EB%9E%98%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%83%81%EC%8A%B9%E2%80%A62%25%EB%8C%80%20%EA%B0%95%EC%84%B8%EB%A1%9C%205%2C400%EC%84%A0%20%ED%9A%8C%EB%B3%B5%28%EC%A2%85%ED%95%A9%29",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "08:31",
+   "title": "[리포트 브리핑]로보티즈, '액추에이터 초과수요 지속, 증설로 27년 흑자전환' 목표가 384,000원 - 미래에셋증권",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%A6%AC%ED%8F%AC%ED%8A%B8%20%EB%B8%8C%EB%A6%AC%ED%95%91%5D%EB%A1%9C%EB%B3%B4%ED%8B%B0%EC%A6%88%2C%20%27%EC%95%A1%EC%B6%94%EC%97%90%EC%9D%B4%ED%84%B0%20%EC%B4%88%EA%B3%BC%EC%88%98%EC%9A%94%20%EC%A7%80%EC%86%8D%2C%20%EC%A6%9D%EC%84%A4%EB%A1%9C%2027%EB%85%84%20%ED%9D%91%EC%9E%90%EC%A0%84%ED%99%98%27%20%EB%AA%A9%ED%91%9C%EA%B0%80%20384%2C000%EC%9B%90%20-%20",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-01",
    "time": "15:56",
@@ -1093,56 +1137,12 @@
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "14:20",
-   "title": "1억원 이상 매도체결 상위 20 종목(코스닥)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EB%8F%84%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "13:47",
-   "title": "코스피, 2%대 강세에 5300선…외국인 매수세",
-   "source": "아시아 경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%202%25%EB%8C%80%20%EA%B0%95%EC%84%B8%EC%97%90%205300%EC%84%A0%E2%80%A6%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EB%A7%A4%EC%88%98%EC%84%B8",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "11:32",
-   "title": "\"버티면 구조대 올까요\" 코스피 추가 반등 vs 차익실현...애타는 개미",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%22%EB%B2%84%ED%8B%B0%EB%A9%B4%20%EA%B5%AC%EC%A1%B0%EB%8C%80%20%EC%98%AC%EA%B9%8C%EC%9A%94%22%20%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%B6%94%EA%B0%80%20%EB%B0%98%EB%93%B1%20vs%20%EC%B0%A8%EC%9D%B5%EC%8B%A4%ED%98%84...%EC%95%A0%ED%83%80%EB%8A%94%20%EA%B0%9C%EB%AF%B8",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "11:23",
-   "title": "코스피, 장중 상승폭 확대해 2%대 강세…5,300대 회복",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%EC%A4%91%20%EC%83%81%EC%8A%B9%ED%8F%AD%20%ED%99%95%EB%8C%80%ED%95%B4%202%25%EB%8C%80%20%EA%B0%95%EC%84%B8%E2%80%A65%2C300%EB%8C%80%20%ED%9A%8C%EB%B3%B5",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "108490",
  "name": "로보티즈",
  "market": "KOSDAQ",
- "as_of": "2026-12-01",
+ "as_of": "2026-12-02",
  "disclosures": [
   {
    "date": "2026-11-24",
@@ -1176,14 +1176,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-03",
-   -32398.0,
-   -47820.0,
-   79720.0,
-   235500.0,
-   0.0692
-  ],
   [
    "2026-11-04",
    10206.0,
@@ -1335,6 +1327,14 @@
    54946.0,
    304000.0,
    0.0643
+  ],
+  [
+   "2026-12-01",
+   82768.0,
+   -69382.0,
+   -9176.0,
+   304500.0,
+   0.0701
   ]
  ],
  "tracked": true

@@ -47,12 +47,12 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 20885.0,
-  "per": 24.24,
-  "cns_per": 19.68,
+  "market_cap_eok": 20788.0,
+  "per": 24.13,
+  "cns_per": 19.59,
   "cns_eps": 3282.0,
-  "pbr": 1.33,
-  "dividend_yield": 0.0079,
+  "pbr": 1.32,
+  "dividend_yield": 0.0077,
   "target": 95000.0,
   "recomm": 4.0,
   "roe": 0.0594,
@@ -289,10 +289,6 @@
  "tracked": true,
  "as_of": "2026-12-02",
  "history": [
-  [
-   "2025-11-24",
-   33050.0
-  ],
   [
    "2025-11-25",
    32850.0
@@ -1287,18 +1283,22 @@
   ],
   [
    "2026-12-01",
-   64600.0
+   65600.0
+  ],
+  [
+   "2026-12-02",
+   64300.0
   ]
  ],
  "price": {
-  "close": 64600.0,
-  "r1m": 0.40282301845819757,
-  "r3m": -0.08238636363636365,
-  "pos52": 0.5977011494252874,
+  "close": 64300.0,
+  "r1m": 0.34942287513116477,
+  "r3m": -0.05441176470588238,
+  "pos52": 0.5927750410509032,
   "hi52": 89100.0,
   "lo52": 28200.0,
-  "vol20": 473453.0,
-  "last_date": "2026-12-01"
+  "vol20": 483614.15,
+  "last_date": "2026-12-02"
  },
  "disclosures": [
   {
@@ -1321,14 +1321,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-03",
-   -18670.0,
-   20354.0,
-   -3603.0,
-   48050.0,
-   0.147
-  ],
   [
    "2026-11-04",
    1798.0,
@@ -1480,9 +1472,50 @@
    -4881.0,
    64200.0,
    0.145
+  ],
+  [
+   "2026-12-01",
+   -45119.0,
+   77901.0,
+   -32540.0,
+   65600.0,
+   0.1433
   ]
  ],
  "news": [
+  {
+   "date": "2026-12-02",
+   "time": "10:06",
+   "title": "코스피 하락률 상위 20종목(직전 30분 기준)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%ED%95%98%EB%9D%BD%EB%A5%A0%20%EC%83%81%EC%9C%84%2020%EC%A2%85%EB%AA%A9%28%EC%A7%81%EC%A0%84%2030%EB%B6%84%20%EA%B8%B0%EC%A4%80%29",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "09:39",
+   "title": "[IR일정] NHN, 2026 삼성증권 AIDC Corporate Day",
+   "source": "IRGO",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5BIR%EC%9D%BC%EC%A0%95%5D%20NHN%2C%202026%20%EC%82%BC%EC%84%B1%EC%A6%9D%EA%B6%8C%20AIDC%20Corporate%20Day",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "08:31",
+   "title": "전일자 주요 지분 변동 공시",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A0%84%EC%9D%BC%EC%9E%90%20%EC%A3%BC%EC%9A%94%20%EC%A7%80%EB%B6%84%20%EB%B3%80%EB%8F%99%20%EA%B3%B5%EC%8B%9C",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-01",
    "time": null,
@@ -1512,39 +1545,6 @@
    "source": "뉴스핌",
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%A6%AC%ED%8F%AC%ED%8A%B8%20%EB%B8%8C%EB%A6%AC%ED%95%91%5DNHN%2C%20%27%EC%83%81%EB%B0%98%EA%B8%B0%EC%97%90%EB%8F%84%20%EA%B8%B0%EB%8C%80%EB%90%98%EB%8A%94%20AI%20DC%20%EB%AA%A8%EB%A9%98%ED%85%80%27%20%EB%AA%A9%ED%91%9C%EA%B0%80%2095%2C000%EC%9B%90%20-%20%EB%AF%B8%EB%9E%98%EC%97%90%EC%85%8B%EC%A6%9D%EA%B6%8C",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "16:27",
-   "title": "엔에이치엔(주) 기업설명회(IR) 개최(안내공시)",
-   "source": "거래소 공시",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%94%EC%97%90%EC%9D%B4%EC%B9%98%EC%97%94%28%EC%A3%BC%29%20%EA%B8%B0%EC%97%85%EC%84%A4%EB%AA%85%ED%9A%8C%28IR%29%20%EA%B0%9C%EC%B5%9C%28%EC%95%88%EB%82%B4%EA%B3%B5%EC%8B%9C%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "16:17",
-   "title": "크래프톤, AI에 5270억원 투자…자체 데이터센터 구축 나선다",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%81%AC%EB%9E%98%ED%94%84%ED%86%A4%2C%20AI%EC%97%90%205270%EC%96%B5%EC%9B%90%20%ED%88%AC%EC%9E%90%E2%80%A6%EC%9E%90%EC%B2%B4%20%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0%20%EA%B5%AC%EC%B6%95%20%EB%82%98%EC%84%A0%EB%8B%A4",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "11:00",
-   "title": "한게임 로얄홀덤, 빗썸과 홀덤 새틀라이트 토너먼트 개최",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EA%B2%8C%EC%9E%84%20%EB%A1%9C%EC%96%84%ED%99%80%EB%8D%A4%2C%20%EB%B9%97%EC%8D%B8%EA%B3%BC%20%ED%99%80%EB%8D%A4%20%EC%83%88%ED%8B%80%EB%9D%BC%EC%9D%B4%ED%8A%B8%20%ED%86%A0%EB%84%88%EB%A8%BC%ED%8A%B8%20%EA%B0%9C%EC%B5%9C",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
