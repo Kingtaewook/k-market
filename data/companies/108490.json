@@ -1073,6 +1073,27 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-03",
+   "time": "07:10",
+   "title": "[클릭 e종목]로보티즈, 액추에이터 초과수요…목표가↑",
+   "source": "아시아경제",
+   "summary": "미래에셋증권은 3일 로보티즈에 대해 액추에이터 초과수요가 지속되는 가운데 생산능력 확대와 제품 믹스 개선으로 내년 실적 턴어라운드가 기대된다며 목표주가를 기존 32만원에서 38만4000원으로 상향했다. 박선영 미래에셋증권 연구원은...",
+   "url": "https://n.news.naver.com/mnews/article/277/0005851153",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-02",
+   "time": "15:51",
+   "title": "코스닥 외국인 순매수,도 상위20종목",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%8420%EC%A2%85%EB%AA%A9",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-02",
    "time": "14:20",
    "title": "1억원 이상 매수체결 상위 20 종목(코스닥)",
@@ -1112,28 +1133,6 @@
    "source": "뉴스핌",
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%A6%AC%ED%8F%AC%ED%8A%B8%20%EB%B8%8C%EB%A6%AC%ED%95%91%5D%EB%A1%9C%EB%B3%B4%ED%8B%B0%EC%A6%88%2C%20%27%EC%95%A1%EC%B6%94%EC%97%90%EC%9D%B4%ED%84%B0%20%EC%B4%88%EA%B3%BC%EC%88%98%EC%9A%94%20%EC%A7%80%EC%86%8D%2C%20%EC%A6%9D%EC%84%A4%EB%A1%9C%2027%EB%85%84%20%ED%9D%91%EC%9E%90%EC%A0%84%ED%99%98%27%20%EB%AA%A9%ED%91%9C%EA%B0%80%20384%2C000%EC%9B%90%20-%20",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "15:56",
-   "title": "코스피 5284.58 마감…4거래일 연속 상승",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%205284.58%20%EB%A7%88%EA%B0%90%E2%80%A64%EA%B1%B0%EB%9E%98%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%83%81%EC%8A%B9",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "15:52",
-   "title": "코스닥 외국인 순매수,도 상위20종목",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%8420%EC%A2%85%EB%AA%A9",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"

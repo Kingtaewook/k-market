@@ -1073,6 +1073,28 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-03",
+   "time": null,
+   "title": "[기재정정]주요사항보고서(전환사채권발행결정)",
+   "source": "DART 공시",
+   "summary": "엘앤에프",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000450",
+   "impact": "주의",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-02",
+   "time": null,
+   "title": "[기재정정]자기교환사채만기전취득결정",
+   "source": "DART 공시",
+   "summary": "엘앤에프",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202800713",
+   "impact": "주의",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
    "date": "2026-12-02",
    "time": null,
    "title": "주요사항보고서(전환사채권발행결정)",
@@ -1085,56 +1107,33 @@
   },
   {
    "date": "2026-12-02",
-   "time": "15:36",
-   "title": "코스피 하락률 상위 50종목",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%ED%95%98%EB%9D%BD%EB%A5%A0%20%EC%83%81%EC%9C%84%2050%EC%A2%85%EB%AA%A9",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
+   "time": "19:58",
+   "title": "엘앤에프, 해외 CB 발행 추진…“중장기 재무안전성 강화”",
+   "source": "헤럴드경제",
+   "summary": "글로벌 이차전지 소재 전문기업 엘앤에프가 기존 해외 교환사채(EB)의 상환 부담에 대응하고 중장기 재무안정성을 강화하기 위해 해외 전환사채(CB) 발행을 추진한다고 2일 밝혔다. 엘앤에프는 지난 1일 이사회를 열고 이번 해외 CB 발행을 통해...",
+   "url": "https://n.news.naver.com/mnews/article/016/0002731758",
+   "impact": "중립",
+   "auto": true
   },
   {
    "date": "2026-12-02",
-   "time": "15:35",
-   "title": "[마감 시황] 외국인 매수 우위.. 코스피 5,348.86(▲64.28, +1.22%) 상승 마감",
-   "source": "서울경제",
+   "time": "19:20",
+   "title": "(주)엘앤에프 (정정)자기 교환사채 만기전 취득 결정",
+   "source": "거래소 공시",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%A7%88%EA%B0%90%20%EC%8B%9C%ED%99%A9%5D%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EB%A7%A4%EC%88%98%20%EC%9A%B0%EC%9C%84..%20%EC%BD%94%EC%8A%A4%ED%94%BC%205%2C348.86%28%E2%96%B264.28%2C%20%2B1.22%25%29%20%EC%83%81%EC%8A%B9%20%EB%A7%88%EA%B0%90",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "15:21",
-   "title": "오후 3:20 현재 코스피는 49:51으로 매수우위, 매도강세 업종은 운수장비업(0.58%↓)",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%ED%9B%84%203%3A20%20%ED%98%84%EC%9E%AC%20%EC%BD%94%EC%8A%A4%ED%94%BC%EB%8A%94%2049%3A51%EC%9C%BC%EB%A1%9C%20%EB%A7%A4%EC%88%98%EC%9A%B0%EC%9C%84%2C%20%EB%A7%A4%EB%8F%84%EA%B0%95%EC%84%B8%20%EC%97%85%EC%A2%85%EC%9D%80%20%EC%9A%B4%EC%88%98%EC%9E%A5%EB%B9%84%EC%97%85%280.58%25%E2%86%93%29",
+   "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EC%97%98%EC%95%A4%EC%97%90%ED%94%84%20%28%EC%A0%95%EC%A0%95%29%EC%9E%90%EA%B8%B0%20%EA%B5%90%ED%99%98%EC%82%AC%EC%B1%84%20%EB%A7%8C%EA%B8%B0%EC%A0%84%20%EC%B7%A8%EB%93%9D%20%EA%B2%B0%EC%A0%95",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-02",
-   "time": "15:03",
-   "title": "외국계 순매수,도 상위종목(코스피) 금액기준",
-   "source": "인포스탁",
+   "time": "19:04",
+   "title": "(주)엘앤에프 (정정)전환사채권발행결정",
+   "source": "거래소 공시",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29%20%EA%B8%88%EC%95%A1%EA%B8%B0%EC%A4%80",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "15:03",
-   "title": "외국계 순매수,도 상위종목(코스피) 수량기준",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29%20%EC%88%98%EB%9F%89%EA%B8%B0%EC%A4%80",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EC%97%98%EC%95%A4%EC%97%90%ED%94%84%20%28%EC%A0%95%EC%A0%95%29%EC%A0%84%ED%99%98%EC%82%AC%EC%B1%84%EA%B6%8C%EB%B0%9C%ED%96%89%EA%B2%B0%EC%A0%95",
+   "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1146,6 +1145,18 @@
  "disclosures": [
   {
    "date": "2026-12-02",
+   "title": "[기재정정]자기교환사채만기전취득결정",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202800713",
+   "impact": "주의"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "[기재정정]주요사항보고서(전환사채권발행결정)",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000450",
+   "impact": "주의"
+  },
+  {
+   "date": "2026-12-02",
    "title": "주요사항보고서(전환사채권발행결정)",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000440",
    "impact": "주의"
@@ -1154,18 +1165,6 @@
    "date": "2026-12-01",
    "title": "자기교환사채만기전취득결정",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800887",
-   "impact": "주의"
-  },
-  {
-   "date": "2026-11-27",
-   "title": "유상증자또는주식관련사채등의발행결과(자율공시)",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127800945",
-   "impact": "주의"
-  },
-  {
-   "date": "2026-11-27",
-   "title": "유상증자또는주식관련사채등의발행결과(자율공시)",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127800938",
    "impact": "주의"
   }
  ],

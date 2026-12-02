@@ -1075,66 +1075,65 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-02",
-   "time": "15:45",
-   "title": "코스피, 1%대 상승해 5300선 마감…외국인 5일째 사들였다",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%201%25%EB%8C%80%20%EC%83%81%EC%8A%B9%ED%95%B4%205300%EC%84%A0%20%EB%A7%88%EA%B0%90%E2%80%A6%EC%99%B8%EA%B5%AD%EC%9D%B8%205%EC%9D%BC%EC%A7%B8%20%EC%82%AC%EB%93%A4%EC%98%80%EB%8B%A4",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "15:41",
-   "title": "오늘의 인기검색 20종목",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EB%8A%98%EC%9D%98%20%EC%9D%B8%EA%B8%B0%EA%B2%80%EC%83%89%2020%EC%A2%85%EB%AA%A9",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "15:25",
-   "title": "코스피 나흘째 상승 중인데…외국인, 장바구니에 뭘 담았나",
-   "source": "매일경제",
-   "summary": "나흘간 외인 5조 순매수…삼전닉스 85% 두 종목 빼도 7600억 순매수…삼성전기 3위 반도체주 저가 매수·수출 호조에 투심 개선 코스피가 나흘 연속 반등하는 동안 외국인이 유가증권시장에서 5조원 넘게 순매수했다. 이 기간 외국인 장바구니에...",
-   "url": "https://n.news.naver.com/mnews/article/009/0005772239",
-   "impact": "긍정",
-   "auto": true
-  },
-  {
-   "date": "2026-12-02",
-   "time": "15:18",
-   "title": "SK하이닉스, '포스트 HBM' HBF 실증 시동…K-팹리스와 손잡았다",
-   "source": "지디넷코리아",
-   "summary": "SK하이닉스가 차세대 인공지능(AI) 메모리로 낙점한 고대역폭플래시(HBF) 상용화를 위해 국내 AI 가속기 기업과 기술 실증에 나섰다. 내달 최종 표준 제정을 앞두고 실제 AI 칩과 연동 사례를 확보해 '포스트 고대역폭메모리(HBM)' 시장 주도권을...",
-   "url": "https://n.news.naver.com/mnews/article/092/0002447904",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-02",
-   "time": "15:16",
-   "title": "2년 뒤 물량까지 팔렸다…낸드 장기계약 시대",
+   "date": "2026-12-03",
+   "time": "08:19",
+   "title": "[AI MY 증시전망] AI 반도체주 주춤한 뉴욕증시…국내 증시 상승 탄력 시험대",
    "source": "뉴스핌",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=2%EB%85%84%20%EB%92%A4%20%EB%AC%BC%EB%9F%89%EA%B9%8C%EC%A7%80%20%ED%8C%94%EB%A0%B8%EB%8B%A4%E2%80%A6%EB%82%B8%EB%93%9C%20%EC%9E%A5%EA%B8%B0%EA%B3%84%EC%95%BD%20%EC%8B%9C%EB%8C%80",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5BAI%20MY%20%EC%A6%9D%EC%8B%9C%EC%A0%84%EB%A7%9D%5D%20AI%20%EB%B0%98%EB%8F%84%EC%B2%B4%EC%A3%BC%20%EC%A3%BC%EC%B6%A4%ED%95%9C%20%EB%89%B4%EC%9A%95%EC%A6%9D%EC%8B%9C%E2%80%A6%EA%B5%AD%EB%82%B4%20%EC%A6%9D%EC%8B%9C%20%EC%83%81%EC%8A%B9%20%ED%83%84%EB%A0%A5%20%EC%8B%9C%ED%97%98%EB%8C%80",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "08:12",
+   "title": "‘삼전닉스’ 프리마켓 동반 약세…美 AI주 조정에 숨 고르기",
+   "source": "디지털타임스",
+   "summary": "간밤 뉴욕 증시에서 엔비디아를 비롯한 인공지능(AI) 및 반도체 관련주가 약세를 보이면서 국내 반도체 대형주도 장 초반 내림세로 출발했다. 최근 5거래일 연속 상승에 따른 피로감이 누적된 가운데 대외 악재가 겹치며 숨 고르기에 들어가는...",
+   "url": "https://n.news.naver.com/mnews/article/029/0003062529",
+   "impact": "주의",
+   "auto": true
+  },
+  {
+   "date": "2026-12-03",
+   "time": "08:11",
+   "title": "삼성전자 장애인 고용 2천명 돌파…50대 그룹 계열사 2년 연속 증가",
+   "source": "SBS Biz",
+   "summary": "국내 50대 그룹 주요 계열사의 장애인 고용 인원이 2년 연속 증가한 것으로 나타났습니다. 삼성전자와 현대자동차, SK하이닉스, 기아 등 4개 기업은 장애인 직원을 1천명 이상 고용했고, 삼성전자는 유일하게 2천명을 넘어섰습니다....",
+   "url": "https://n.news.naver.com/mnews/article/374/0000547368",
+   "impact": "긍정",
+   "auto": true
+  },
+  {
+   "date": "2026-12-03",
+   "time": "08:11",
+   "title": "\"태원이 형이 사준댔잖아\" 개미들 냅다 팔 때 외국인 '줍줍'",
+   "source": "이데일리",
+   "summary": "SK하이닉스가 적극적인 자사주 매입에 나선 가운데 주가가 5거래일 연속 상승하며 130만원선에 바짝 다가섰다. 하지만 개인 투자자들은 반등을 기다렸다는 듯 주식을 팔아치웠다. 개미들이 3조5000억원에 육박하는 주식을 순매도하는 동안...",
+   "url": "https://n.news.naver.com/mnews/article/018/0006419371",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-03",
+   "time": "08:06",
+   "title": "KB證, “BAAJA 법안 美 하원 통과로 ‘삼전·닉스’ 실적 기대↑”",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=KB%E8%AD%89%2C%20%E2%80%9CBAAJA%20%EB%B2%95%EC%95%88%20%E7%BE%8E%20%ED%95%98%EC%9B%90%20%ED%86%B5%EA%B3%BC%EB%A1%9C%20%E2%80%98%EC%82%BC%EC%A0%84%C2%B7%EB%8B%89%EC%8A%A4%E2%80%99%20%EC%8B%A4%EC%A0%81%20%EA%B8%B0%EB%8C%80%E2%86%91%E2%80%9D",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-02",
-   "time": "15:07",
-   "title": "\"내 삼전닉스 언제 올라요?\" 묻는 고객들만…바글바글했던 PB창구 '썰...",
-   "source": "머니투데이",
-   "summary": "지난 1일 서울 성수동과 뚝섬 일대 은행 영업점을 방문한 은행계 증권사 자산관리(WM)센터 A부장은 상반기와 확연히 달라진 분위기를 체감했다. 성수동 영업점 내 WM 창구를 찾는 고객이 최근 하루 한 명 정도라는 전언을 들어서다. 인근 뚝섬 지역...",
-   "url": "https://n.news.naver.com/mnews/article/008/0005449658",
-   "impact": "중립",
+   "date": "2026-12-03",
+   "time": "08:04",
+   "title": "삼전닉스, 美 기술주 부진에 프리마켓서 1% 안팎 약세",
+   "source": "뉴시스",
+   "summary": "삼성전자와 SK하이닉스가 프리마켓에서 1% 안팎 약세다. 간밤 미국 뉴욕증시에서 기술주가 부진한 흐름을 보인 데 따른 것으로 풀이된다. 3일 오전 8시1분 현재 삼성전자는 전일 대비 2500원(1.28%) 내린 19만3000원에 거래되고 있다....",
+   "url": "https://n.news.naver.com/mnews/article/003/0014360330",
+   "impact": "주의",
    "auto": true
   }
  ],
@@ -1153,24 +1152,6 @@
    "date": "2026-12-01",
    "title": "조회공시요구(풍문또는보도)",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800250",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-11-27",
-   "title": "풍문또는보도에대한해명(미확정)",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127801094",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-11-27",
-   "title": "특수관계인에대한증여",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000377",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-11-27",
-   "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000257",
    "impact": "중립"
   }
  ],

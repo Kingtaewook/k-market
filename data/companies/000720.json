@@ -1075,6 +1075,27 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-03",
+   "time": "07:01",
+   "title": "[단독] 현대건설, 정비·개발 조직 통합 추진…초대 수장에 신국현 유...",
+   "source": "더팩트",
+   "summary": "정비 3개 실·개발사업실 통합…주택사업 지휘체계 재편 주력 수익사업 총괄 핵심 보직…\"맡게 되면 사장 후보군\" 현대건설이 도시정비와 개발사업을 통합 관리하는 사업부 신설을 추진하고 있다. 회사의 주요 수익사업을 함께 총괄하는 자리로, 초대...",
+   "url": "https://n.news.naver.com/mnews/article/629/0000557850",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-03",
+   "time": "06:00",
+   "title": "도시정비 수주전 '막판 스퍼트'?10대 건설사 순위 경쟁 치열",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%8F%84%EC%8B%9C%EC%A0%95%EB%B9%84%20%EC%88%98%EC%A3%BC%EC%A0%84%20%27%EB%A7%89%ED%8C%90%20%EC%8A%A4%ED%8D%BC%ED%8A%B8%27%3F10%EB%8C%80%20%EA%B1%B4%EC%84%A4%EC%82%AC%20%EC%88%9C%EC%9C%84%20%EA%B2%BD%EC%9F%81%20%EC%B9%98%EC%97%B4",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-02",
    "time": "11:00",
    "title": "국토부, 아세안 11개국과 교통협력 논의…필리핀과는 인프라 협력",
@@ -1117,27 +1138,6 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "06:20",
-   "title": "20대 집주인 줄었지만…공시가 12억 넘는 ‘영리치’ 40% 급증",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=20%EB%8C%80%20%EC%A7%91%EC%A3%BC%EC%9D%B8%20%EC%A4%84%EC%97%88%EC%A7%80%EB%A7%8C%E2%80%A6%EA%B3%B5%EC%8B%9C%EA%B0%80%2012%EC%96%B5%20%EB%84%98%EB%8A%94%20%E2%80%98%EC%98%81%EB%A6%AC%EC%B9%98%E2%80%99%2040%25%20%EA%B8%89%EC%A6%9D",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "00:31",
-   "title": "공사장 위험구역 로봇이 점검… 500kg 자재 운반도",
-   "source": "동아일보",
-   "summary": "난달 12일 오후 경기 용인시 HMG건설기술연구원 마북연구단지. 현대건설과 현대엔지니어링의 연구개발(R&D) 조직인 이 연구원 내 기계실에서 사족(四足)보행 로봇 ‘스폿’이 정남철 책임연구원의 리모컨 조작에 따라 기계실 곳곳을 활보하기...",
-   "url": "https://n.news.naver.com/mnews/article/020/0003766674",
-   "impact": "중립",
-   "auto": true
   }
  ],
  "code": "000720",
@@ -1162,18 +1162,6 @@
    "title": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800330",
    "impact": "긍정"
-  },
-  {
-   "date": "2026-11-27",
-   "title": "기타경영사항(종속회사의주요경영사항)",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127800797",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-11-27",
-   "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000839",
-   "impact": "중립"
   }
  ],
  "flows": [

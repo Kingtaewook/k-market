@@ -1076,6 +1076,39 @@
  "news": [
   {
    "date": "2026-12-02",
+   "time": "16:18",
+   "title": "\"외인 6조 폭풍매수\" 코스피 올라탈 때?...젠슨 황·美 고용 '변수'",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%22%EC%99%B8%EC%9D%B8%206%EC%A1%B0%20%ED%8F%AD%ED%92%8D%EB%A7%A4%EC%88%98%22%20%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%98%AC%EB%9D%BC%ED%83%88%20%EB%95%8C%3F...%EC%A0%A0%EC%8A%A8%20%ED%99%A9%C2%B7%E7%BE%8E%20%EA%B3%A0%EC%9A%A9%20%27%EB%B3%80%EC%88%98%27",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "16:13",
+   "title": "코스피 1%대 올라 5300선 회복…코스닥은 강보합",
+   "source": "아시아 경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%201%25%EB%8C%80%20%EC%98%AC%EB%9D%BC%205300%EC%84%A0%20%ED%9A%8C%EB%B3%B5%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%20%EA%B0%95%EB%B3%B4%ED%95%A9",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "15:59",
+   "title": "\"외인 또 쓸어담는다\" 코스피 5일째 '빨간불'...삼전닉스도 쑥",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%22%EC%99%B8%EC%9D%B8%20%EB%98%90%20%EC%93%B8%EC%96%B4%EB%8B%B4%EB%8A%94%EB%8B%A4%22%20%EC%BD%94%EC%8A%A4%ED%94%BC%205%EC%9D%BC%EC%A7%B8%20%27%EB%B9%A8%EA%B0%84%EB%B6%88%27...%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4%EB%8F%84%20%EC%91%A5",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-02",
    "time": "14:20",
    "title": "1억원 이상 매수체결 상위 20 종목(코스닥)",
    "source": "인포스탁",
@@ -1106,39 +1139,6 @@
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "10:38",
-   "title": "[특징주] 엔비디아 \"AI 투자 정점 안 보여\"…반도체 소부장株 강세",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%8A%B9%EC%A7%95%EC%A3%BC%5D%20%EC%97%94%EB%B9%84%EB%94%94%EC%95%84%20%22AI%20%ED%88%AC%EC%9E%90%20%EC%A0%95%EC%A0%90%20%EC%95%88%20%EB%B3%B4%EC%97%AC%22%E2%80%A6%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%86%8C%EB%B6%80%EC%9E%A5%E6%A0%AA%20%EA%B0%95%EC%84%B8",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "10:27",
-   "title": "일주일 새 29%나 올랐는데…아직도 갈 길 멀다는 '이 종목' [종목+]",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%BC%EC%A3%BC%EC%9D%BC%20%EC%83%88%2029%25%EB%82%98%20%EC%98%AC%EB%9E%90%EB%8A%94%EB%8D%B0%E2%80%A6%EC%95%84%EC%A7%81%EB%8F%84%20%EA%B0%88%20%EA%B8%B8%20%EB%A9%80%EB%8B%A4%EB%8A%94%20%27%EC%9D%B4%20%EC%A2%85%EB%AA%A9%27%20%5B%EC%A2%85%EB%AA%A9%2B%5D",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "09:35",
-   "title": "코스피 2%대 상승해 5400선 회복…코스닥도 강세",
-   "source": "아시아 경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%202%25%EB%8C%80%20%EC%83%81%EC%8A%B9%ED%95%B4%205400%EC%84%A0%20%ED%9A%8C%EB%B3%B5%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EB%8F%84%20%EA%B0%95%EC%84%B8",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "403870",
@@ -1150,12 +1150,6 @@
    "date": "2026-11-30",
    "title": "자기주식처분결과보고서",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001678",
-   "impact": "주의"
-  },
-  {
-   "date": "2026-11-27",
-   "title": "최대주주변경을수반하는주식담보제공계약체결",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127901080",
    "impact": "주의"
   }
  ],

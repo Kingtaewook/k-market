@@ -1075,6 +1075,17 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-03",
+   "time": "06:00",
+   "title": "도시정비 수주전 '막판 스퍼트'?10대 건설사 순위 경쟁 치열",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%8F%84%EC%8B%9C%EC%A0%95%EB%B9%84%20%EC%88%98%EC%A3%BC%EC%A0%84%20%27%EB%A7%89%ED%8C%90%20%EC%8A%A4%ED%8D%BC%ED%8A%B8%27%3F10%EB%8C%80%20%EA%B1%B4%EC%84%A4%EC%82%AC%20%EC%88%9C%EC%9C%84%20%EA%B2%BD%EC%9F%81%20%EC%B9%98%EC%97%B4",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-02",
    "time": null,
    "title": "임원ㆍ주요주주특정증권등소유상황보고서",
@@ -1087,55 +1098,43 @@
   },
   {
    "date": "2026-12-02",
-   "time": "14:51",
-   "title": "삼성물산 단독 응찰… 반포미도1차, 6번째 래미안 될까",
-   "source": "조선비즈",
-   "summary": "최고 49층 1739세대 대단지로 삼성물산 단독 응찰에 첫 입찰 유찰 현재 84㎡ 37억, 신축되면 50억 넘을 듯 서울 서초구 반포미도1차아파트 재건축 사업이 시공사 재입찰 절차에 들어갔다. 지난달 입찰에서 삼성물산이 단독 응찰해 유찰되자, 조합이...",
-   "url": "https://n.news.naver.com/mnews/article/366/0001208881",
+   "time": "17:00",
+   "title": "에버랜드, 10m 트리서 소원 빌고 밤하늘엔 불꽃…마법 같은 축제 시작...",
+   "source": "한국경제",
+   "summary": "삼성물산 리조트부문 에버랜드는 크리스마스를 앞두고 대형 트리와 산타 퍼레이드, 불꽃쇼 등 겨울축제 콘텐츠를 선보였다. 눈썰매와 겨울 스파, 인기 캐릭터 ‘먼작귀(치이카와)’ 협업까지 더해 연말 나들이객 잡기에 나섰다. 에버랜드는 이달...",
+   "url": "https://n.news.naver.com/mnews/article/015/0005361074",
    "impact": "중립",
    "auto": true
   },
   {
    "date": "2026-12-02",
-   "time": "11:18",
-   "title": "코스피, 2%대 오르며 5,400선 등락…외인, 1조원 이상 순매수",
-   "source": "연합뉴스",
+   "time": "16:45",
+   "title": "[위기 속 기회 K건설]AI가 빌딩 관리까지…상업용 건물 운영 디지털 전...",
+   "source": "아시아경제",
+   "summary": "삼성물산이 생성형 인공지능(AI)과 사물인터넷(IoT), 클라우드 기술을 결합한 빌딩 플랫폼 '바인드(Bynd)'로 상업용 건물 운영의 디지털 전환에 나섰다. 출입·회의실 예약 등 편의서비스 100여개를 통합하고, 건물 설비와 운영 데이터를 연계해 에너지...",
+   "url": "https://n.news.naver.com/mnews/article/277/0005851037",
+   "impact": "주의",
+   "auto": true
+  },
+  {
+   "date": "2026-12-02",
+   "time": "16:23",
+   "title": "외국인 1조원 가까이 ‘사자’…코스피 5거래일째 상승, 5300선 회복 [투자360]",
+   "source": "헤럴드경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%202%25%EB%8C%80%20%EC%98%A4%EB%A5%B4%EB%A9%B0%205%2C400%EC%84%A0%20%EB%93%B1%EB%9D%BD%E2%80%A6%EC%99%B8%EC%9D%B8%2C%201%EC%A1%B0%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EC%88%9C%EB%A7%A4%EC%88%98",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EC%9D%B8%201%EC%A1%B0%EC%9B%90%20%EA%B0%80%EA%B9%8C%EC%9D%B4%20%E2%80%98%EC%82%AC%EC%9E%90%E2%80%99%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%205%EA%B1%B0%EB%9E%98%EC%9D%BC%EC%A7%B8%20%EC%83%81%EC%8A%B9%2C%205300%EC%84%A0%20%ED%9A%8C%EB%B3%B5%20%5B%ED%88%AC%EC%9E%90360%5D",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-02",
-   "time": "09:16",
-   "title": "\"외인 매수 안 멈춘다\" 코스피 5400선 회복...개미도 다시 탑승",
-   "source": "머니투데이",
+   "time": "16:06",
+   "title": "코스피, 1.22% 올라 5,300선 회복…5거래일 연속 상승(종합)",
+   "source": "연합뉴스",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%22%EC%99%B8%EC%9D%B8%20%EB%A7%A4%EC%88%98%20%EC%95%88%20%EB%A9%88%EC%B6%98%EB%8B%A4%22%20%EC%BD%94%EC%8A%A4%ED%94%BC%205400%EC%84%A0%20%ED%9A%8C%EB%B3%B5...%EA%B0%9C%EB%AF%B8%EB%8F%84%20%EB%8B%A4%EC%8B%9C%20%ED%83%91%EC%8A%B9",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "09:03",
-   "title": "대우건설(047040) +4.25%, 삼성물산 +3.70%, 현대건설 +3.13%, GS건설 +3.08%, DL이앤씨 +2.29%",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%8C%80%EC%9A%B0%EA%B1%B4%EC%84%A4%28047040%29%20%2B4.25%25%2C%20%EC%82%BC%EC%84%B1%EB%AC%BC%EC%82%B0%20%2B3.70%25%2C%20%ED%98%84%EB%8C%80%EA%B1%B4%EC%84%A4%20%2B3.13%25%2C%20GS%EA%B1%B4%EC%84%A4%20%2B3.08%25%2C%20",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "09:01",
-   "title": "SK스퀘어(402340) +5.84%, 삼성전기 +4.89%, SK하이닉스 +3.65%, 삼성물산 +2.82%, 삼성생명 +2.73%",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=SK%EC%8A%A4%ED%80%98%EC%96%B4%28402340%29%20%2B5.84%25%2C%20%EC%82%BC%EC%84%B1%EC%A0%84%EA%B8%B0%20%2B4.89%25%2C%20SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%20%2B3.65%25%2C%20%EC%82%BC%EC%84%B1%EB%AC%BC%EC%82%B0%20%2B2.82",
-   "impact": "중립",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%201.22%25%20%EC%98%AC%EB%9D%BC%205%2C300%EC%84%A0%20%ED%9A%8C%EB%B3%B5%E2%80%A65%EA%B1%B0%EB%9E%98%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%83%81%EC%8A%B9%28%EC%A2%85%ED%95%A9%29",
+   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1174,12 +1173,6 @@
    "title": "임원ㆍ주요주주특정증권등소유상황보고서",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000130",
    "impact": "중립"
-  },
-  {
-   "date": "2026-11-27",
-   "title": "[기재정정]단일판매ㆍ공급계약체결",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127801001",
-   "impact": "긍정"
   }
  ],
  "flows": [

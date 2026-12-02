@@ -1075,63 +1075,64 @@
  "news": [
   {
    "date": "2026-12-02",
-   "time": "15:06",
-   "title": "'파업하면 200만원 준다'는 삼성바이오 노조…재원 확보 난항 우려",
-   "source": "파이낸셜뉴스",
-   "summary": "2차 파업을 이어가고 있는 삼성바이오로직스 노동조합이 자금 부족에 시달리고 있다는 의혹이 제기됐다. 노조가 파업 참여 유도를 위해 내건 '1인당 200만원'의 임금 보전금이 노조가 현재 확보할 수 있는 재원을 넘어설 것으로 예상되기 때문이다....",
-   "url": "https://n.news.naver.com/mnews/article/014/0005613161",
-   "impact": "주의",
-   "auto": true
-  },
-  {
-   "date": "2026-12-02",
-   "time": "14:42",
-   "title": "[K-빅바이오 동행]① 에피스 분할 전부터…셀트리온 시험시설에 삼성",
-   "source": "블로터",
-   "summary": "삼성바이오로직스가 분할 전부터 셀트리온의 의약품 시험시설로 이름을 올렸다. 당시 미국 품목허가 자료에는 자회사 삼성바이오에피스의 안과질환 치료제 제조시설이자 셀트리온의 동일 성분 경쟁제품 시험시설로 기재다. 과거 고객사와...",
-   "url": "https://n.news.naver.com/mnews/article/293/0000094152",
+   "time": "22:17",
+   "title": "삼성바이오로직스, CDP 수자원관리 부문 업계 최초 2년 연속 최고등급...",
+   "source": "문화일보",
+   "summary": "삼성바이오로직스는 탄소정보공개프로젝트(CDP)의 수자원 관리 평가에서 국내 제약·바이오 업계 최초로 2년 연속 최고 등급인 A를 획득했다고 2일 밝혔다. 이번 성과로 삼성바이오로직스는 CDP가 선정하는 우수 기업 명단인 ‘A리스트’에도...",
+   "url": "https://n.news.naver.com/mnews/article/021/0002837212",
    "impact": "중립",
    "auto": true
   },
   {
    "date": "2026-12-02",
-   "time": "14:08",
-   "title": "삼성바이오로직스, CDP 수자원 관리 2년 연속 최고등급…용수 재이용...",
-   "source": "이데일리",
-   "summary": "삼성바이오로직스(207940)가 수자원 관리 역량을 강화하고 있다. 바이오의약품 생산 과정에서 대량의 용수가 필요한 만큼 효율적인 수자원 관리를 통해 환경 부담을 줄이고 글로벌 고객사의 환경·사회·지배구조(ESG) 요구에 대응한다는 전략이다....",
-   "url": "https://n.news.naver.com/mnews/article/018/0006418953",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-02",
-   "time": "13:50",
-   "title": "중국 우시바이오, 생산능력 60만리터로 확대…항저우 시설 인수",
-   "source": "조선경제i",
+   "time": "18:40",
+   "title": "“코스피 올랐다는데 내 주식 왜 이래?” 반도체주만 신났다…10개 중 8개는 지지부진 [투자360]",
+   "source": "헤럴드경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A4%91%EA%B5%AD%20%EC%9A%B0%EC%8B%9C%EB%B0%94%EC%9D%B4%EC%98%A4%2C%20%EC%83%9D%EC%82%B0%EB%8A%A5%EB%A0%A5%2060%EB%A7%8C%EB%A6%AC%ED%84%B0%EB%A1%9C%20%ED%99%95%EB%8C%80%E2%80%A6%ED%95%AD%EC%A0%80%EC%9A%B0%20%EC%8B%9C%EC%84%A4%20%EC%9D%B8%EC%88%98",
-   "impact": "중립",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%9C%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%98%AC%EB%9E%90%EB%8B%A4%EB%8A%94%EB%8D%B0%20%EB%82%B4%20%EC%A3%BC%EC%8B%9D%20%EC%99%9C%20%EC%9D%B4%EB%9E%98%3F%E2%80%9D%20%EB%B0%98%EB%8F%84%EC%B2%B4%EC%A3%BC%EB%A7%8C%20%EC%8B%A0%EB%82%AC%EB%8B%A4%E2%80%A610%EA%B0%9C%20%EC%A4%91%208%EA%B0%9C%EB%8A%94%20%EC%A7%80%EC%A7%80%EB%B6%80%EC%A7%84%20%5B%ED%88%AC%EC%9E%90360%5D",
+   "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-02",
-   "time": "13:05",
-   "title": "삼성바이오로직스, CDP 수자원관리 부문 2년 연속 최고등급",
-   "source": "아시아경제",
-   "summary": "삼성바이오로직스는 글로벌 지속가능경영 평가기관인 탄소정보공개프로젝트(CDP)의 수자원관리(Water Security) 부문에서 국내 제약·바이오 업계 최초로 2년 연속 A등급을 획득하고 'A리스트(A-List)'에 선정됐다고 2일 밝혔다. CDP는 2000년 영국에서...",
-   "url": "https://n.news.naver.com/mnews/article/277/0005850878",
+   "time": "18:20",
+   "title": "\"파업 참여땐 200만원\" 삼성바이오 노조, 공수표 우려",
+   "source": "파이낸셜뉴스",
+   "summary": "2차 파업을 이어가고 있는 삼성바이오로직스 노동조합이 자금 부족에 시달리고 있다는 의혹이 제기됐다. 노조가 파업 참여 유도를 위해 내건 '1인당 200만원'의 임금 보전금이 노조가 현재 확보할 수 있는 재원을 넘어설 것으로 예상되기 때문이다....",
+   "url": "https://n.news.naver.com/mnews/article/014/0005613348",
+   "impact": "주의",
+   "auto": true
+  },
+  {
+   "date": "2026-12-02",
+   "time": "17:52",
+   "title": "삼성바이오로직스, CDP 수자원 관리 2년 연속 A등급",
+   "source": "데일리안",
+   "summary": "삼성바이오로직스가 글로벌 수준의 ‘수자원 관리’ 성적을 인정 받았다. 2일 업계에 따르면 삼성바이오로직스는 글로벌 지속가능경영 평가기관인 탄소정보공개프로젝트(CDP)의 수자원 관리 부문에서 2년 연속 A등급을 획득했다. 국내 제약...",
+   "url": "https://n.news.naver.com/mnews/article/119/0003162163",
    "impact": "중립",
    "auto": true
   },
   {
    "date": "2026-12-02",
-   "time": "11:51",
-   "title": "삼성바이오로직스, CDP 수자원관리 평가 2년 연속 최고등급",
-   "source": "매일경제",
+   "time": "16:23",
+   "title": "외국인 1조원 가까이 ‘사자’…코스피 5거래일째 상승, 5300선 회복 [투자360]",
+   "source": "헤럴드경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EB%B0%94%EC%9D%B4%EC%98%A4%EB%A1%9C%EC%A7%81%EC%8A%A4%2C%20CDP%20%EC%88%98%EC%9E%90%EC%9B%90%EA%B4%80%EB%A6%AC%20%ED%8F%89%EA%B0%80%202%EB%85%84%20%EC%97%B0%EC%86%8D%20%EC%B5%9C%EA%B3%A0%EB%93%B1%EA%B8%89",
-   "impact": "중립",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EC%9D%B8%201%EC%A1%B0%EC%9B%90%20%EA%B0%80%EA%B9%8C%EC%9D%B4%20%E2%80%98%EC%82%AC%EC%9E%90%E2%80%99%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%205%EA%B1%B0%EB%9E%98%EC%9D%BC%EC%A7%B8%20%EC%83%81%EC%8A%B9%2C%205300%EC%84%A0%20%ED%9A%8C%EB%B3%B5%20%5B%ED%88%AC%EC%9E%90360%5D",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "16:06",
+   "title": "코스피, 1.22% 올라 5,300선 회복…5거래일 연속 상승(종합)",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%201.22%25%20%EC%98%AC%EB%9D%BC%205%2C300%EC%84%A0%20%ED%9A%8C%EB%B3%B5%E2%80%A65%EA%B1%B0%EB%9E%98%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%83%81%EC%8A%B9%28%EC%A2%85%ED%95%A9%29",
+   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1151,12 +1152,6 @@
    "date": "2026-11-30",
    "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000831",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-11-27",
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001561",
    "impact": "중립"
   }
  ],

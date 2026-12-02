@@ -1076,6 +1076,17 @@
  "news": [
   {
    "date": "2026-12-02",
+   "time": "16:18",
+   "title": "코스피, 5거래일 연속 상승에 5300선 회복?외국인 오늘도 8000억 ‘사자’",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%205%EA%B1%B0%EB%9E%98%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%83%81%EC%8A%B9%EC%97%90%205300%EC%84%A0%20%ED%9A%8C%EB%B3%B5%3F%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%98%A4%EB%8A%98%EB%8F%84%208000%EC%96%B5%20%E2%80%98%EC%82%AC%EC%9E%90%E2%80%99",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-02",
    "time": "15:14",
    "title": "한화에어로, 경남 취약계층에 김장김치 650상자 전달",
    "source": "연합뉴스",
@@ -1100,7 +1111,7 @@
    "title": "재외공관장-경제 6단체 오찬 간담회",
    "source": "연합뉴스",
    "summary": "2일 서울 중구 더그랜드롯데 서울에서 열린 '재외공관장-경제 6단체 오찬 간담회'에서 참석자들이 기념 촬영하고 있다. 왼쪽부터 이부환 한화에어로스페이스 대표이사, 김현철 한국중견기업연합회 상근부회장, 이혁 주일본대한민국 대사, 오기웅...",
-   "url": "https://n.news.naver.com/mnews/article/001/0016476619",
+   "url": "https://n.news.naver.com/mnews/article/001/0016476618",
    "impact": "중립",
    "auto": true
   },
@@ -1125,17 +1136,6 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "10:28",
-   "title": "‘오마하의 현인’ 워런 버핏, 향년 96세로 별세",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%98%EC%98%A4%EB%A7%88%ED%95%98%EC%9D%98%20%ED%98%84%EC%9D%B8%E2%80%99%20%EC%9B%8C%EB%9F%B0%20%EB%B2%84%ED%95%8F%2C%20%ED%96%A5%EB%85%84%2096%EC%84%B8%EB%A1%9C%20%EB%B3%84%EC%84%B8",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "012450",
@@ -1154,12 +1154,6 @@
    "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001232",
    "impact": "중립"
-  },
-  {
-   "date": "2026-11-27",
-   "title": "[기재정정]단일판매ㆍ공급계약체결",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127800994",
-   "impact": "긍정"
   }
  ],
  "flows": [

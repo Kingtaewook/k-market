@@ -1076,6 +1076,27 @@
  "news": [
   {
    "date": "2026-12-02",
+   "time": "18:05",
+   "title": "주식대차거래 잔고감소 상위종목(코스피)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A3%BC%EC%8B%9D%EB%8C%80%EC%B0%A8%EA%B1%B0%EB%9E%98%20%EC%9E%94%EA%B3%A0%EA%B0%90%EC%86%8C%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "16:03",
+   "title": "제약·바이오사 외부 신약 찾기 분주…연구개발 리스크 분산",
+   "source": "더팩트",
+   "summary": "셀트리온, 삼성바이오에피스, 유한양행 국내외 기술 도입 집중 자체 연구개발 성공률 낮고 비용 커 부담...중국 기업 협력 추진 제약바이오 기업들이 국내외 벤처 등이 개발중인 신약 후보물질을 찾아 함께 개발하는 개방형 혁신(오픈이노베이션)에...",
+   "url": "https://n.news.naver.com/mnews/article/629/0000557715",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-02",
    "time": "06:00",
    "title": "'렉라자'와 병용하는 '리브리반트SC', 伊서 全적응증 급여 확대",
    "source": "연합뉴스",
@@ -1114,27 +1135,6 @@
    "url": "https://n.news.naver.com/mnews/article/648/0000053142",
    "impact": "중립",
    "auto": true
-  },
-  {
-   "date": "2026-11-30",
-   "time": "18:47",
-   "title": "강대식 유한양행 총괄 공동부대표, 부사장 승진",
-   "source": "더팩트",
-   "summary": "전무서 승진 발령...김열홍 사장과 차기 공동대표 전망 유한양행이 강대식 총괄 공동부대표 겸 생산본부장을 전무에서 부사장으로 승진 발령했다고 30일 밝혔다. 이날 유한양행은 이 같은 내용의 2026년 임원 승진 인사를 발표했다. 인사 발령일은...",
-   "url": "https://n.news.naver.com/mnews/article/629/0000556994",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-11-30",
-   "time": "16:07",
-   "title": "유한양행, 임원 인사…강대식 총괄공동부대표 부사장 승진",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9C%A0%ED%95%9C%EC%96%91%ED%96%89%2C%20%EC%9E%84%EC%9B%90%20%EC%9D%B8%EC%82%AC%E2%80%A6%EA%B0%95%EB%8C%80%EC%8B%9D%20%EC%B4%9D%EA%B4%84%EA%B3%B5%EB%8F%99%EB%B6%80%EB%8C%80%ED%91%9C%20%EB%B6%80%EC%82%AC%EC%9E%A5%20%EC%8A%B9%EC%A7%84",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "000100",
