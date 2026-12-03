@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-25",
-   859000.0
-  ],
-  [
    "2025-11-26",
    871000.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-02",
-   695000.0
+   692000.0
+  ],
+  [
+   "2026-12-03",
+   751000.0
   ]
  ],
  "price": {
-  "close": 695000.0,
-  "r1m": -0.056987788331071876,
-  "r3m": -0.3219512195121951,
-  "pos52": 0.11764705882352941,
+  "close": 751000.0,
+  "r1m": 0.010767160161507361,
+  "r3m": -0.2827125119388729,
+  "pos52": 0.16911764705882354,
   "hi52": 1655000.0,
   "lo52": 567000.0,
-  "vol20": 156559.05,
-  "last_date": "2026-12-02"
+  "vol20": 153853.5,
+  "last_date": "2026-12-03"
  },
  "quarters": [
   {
@@ -1059,15 +1059,15 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 358366.0,
-  "per": 24.5,
-  "pbr": 3.21,
-  "dividend_yield": 0.0102,
+  "market_cap_eok": 387241.0,
+  "per": 26.48,
+  "pbr": 3.47,
+  "dividend_yield": 0.0101,
   "roe": 0.1452,
   "debt_ratio": 2.0522,
   "op_margin": 0.0747,
-  "cns_per": 21.85,
-  "cns_eps": 31812.0,
+  "cns_per": 23.78,
+  "cns_eps": 31579.0,
   "target": 1203810.0,
   "recomm": 4.0
  },
@@ -1075,64 +1075,67 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-02",
-   "time": "16:18",
-   "title": "코스피, 5거래일 연속 상승에 5300선 회복?외국인 오늘도 8000억 ‘사자’",
-   "source": "이투데이",
+   "date": "2026-12-03",
+   "time": "15:13",
+   "title": "드론, 현대전 ‘게임체인저’로 뜨는데...날개꺾인 KAI",
+   "source": "서울경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%205%EA%B1%B0%EB%9E%98%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%83%81%EC%8A%B9%EC%97%90%205300%EC%84%A0%20%ED%9A%8C%EB%B3%B5%3F%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%98%A4%EB%8A%98%EB%8F%84%208000%EC%96%B5%20%E2%80%98%EC%82%AC%EC%9E%90%E2%80%99",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%93%9C%EB%A1%A0%2C%20%ED%98%84%EB%8C%80%EC%A0%84%20%E2%80%98%EA%B2%8C%EC%9E%84%EC%B2%B4%EC%9D%B8%EC%A0%80%E2%80%99%EB%A1%9C%20%EB%9C%A8%EB%8A%94%EB%8D%B0...%EB%82%A0%EA%B0%9C%EA%BA%BE%EC%9D%B8%20KAI",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-02",
-   "time": "15:14",
-   "title": "한화에어로, 경남 취약계층에 김장김치 650상자 전달",
-   "source": "연합뉴스",
-   "summary": "한화에어로스페이스는 2일 경남 창원시 경상남도여성가족재단에서 사랑의 김장나눔 행사를 했다. 이날 행사로 마련한 김장김치 650상자(상자당 10㎏)는 경남지역 독거노인, 장애인 가정, 아동복지시설, 보훈 대상 노인 등 취약계층에 전달할 예정이다....",
-   "url": "https://n.news.naver.com/mnews/article/001/0016476729",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-02",
-   "time": "15:05",
-   "title": "이부환 한화에어로 대표 “獨에 1.4조원 투자할 것”…유럽 현지화 전...",
+   "date": "2026-12-03",
+   "time": "14:50",
+   "title": "경남도, ‘동남권 초광역특구 1호’ 지정 본격 추진",
    "source": "헤럴드경제",
-   "summary": "한화에어로스페이스가 독일에 1조원 이상 투자할 계획이다. 역내 조달을 우선시하는 유럽 시장 상황을 고려, 적극적인 현지화 전략을 통해 대규모 수주를 따내기 위한 전략으로 풀이된다. 2일 업계에 따르면 이부환 한화에어로스페이스 대표이사...",
-   "url": "https://n.news.naver.com/mnews/article/016/0002731647",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-02",
-   "time": "14:57",
-   "title": "재외공관장-경제 6단체 오찬 간담회",
-   "source": "연합뉴스",
-   "summary": "2일 서울 중구 더그랜드롯데 서울에서 열린 '재외공관장-경제 6단체 오찬 간담회'에서 참석자들이 기념 촬영하고 있다. 왼쪽부터 이부환 한화에어로스페이스 대표이사, 김현철 한국중견기업연합회 상근부회장, 이혁 주일본대한민국 대사, 오기웅...",
-   "url": "https://n.news.naver.com/mnews/article/001/0016476618",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-02",
-   "time": "10:30",
-   "title": "대형주 주도 자사주 ‘9.6조 매입’…규제 완화에 증시 반등 탄력",
-   "source": "서울경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%8C%80%ED%98%95%EC%A3%BC%20%EC%A3%BC%EB%8F%84%20%EC%9E%90%EC%82%AC%EC%A3%BC%20%E2%80%989.6%EC%A1%B0%20%EB%A7%A4%EC%9E%85%E2%80%99%E2%80%A6%EA%B7%9C%EC%A0%9C%20%EC%99%84%ED%99%94%EC%97%90%20%EC%A6%9D%EC%8B%9C%20%EB%B0%98%EB%93%B1%20%ED%83%84%EB%A0%A5",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B2%BD%EB%82%A8%EB%8F%84%2C%20%E2%80%98%EB%8F%99%EB%82%A8%EA%B6%8C%20%EC%B4%88%EA%B4%91%EC%97%AD%ED%8A%B9%EA%B5%AC%201%ED%98%B8%E2%80%99%20%EC%A7%80%EC%A0%95%20%EB%B3%B8%EA%B2%A9%20%EC%B6%94%EC%A7%84",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-02",
-   "time": "10:30",
-   "title": "크래프톤, 5270억 대규모 ‘AI 투자’…데이터센터 전담 자회사 설립",
+   "date": "2026-12-03",
+   "time": "14:08",
+   "title": "호르무즈 긴장 다시 고조…현대로템 11% 등 방산株 급등[이런국장 저런주식]",
    "source": "서울경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%81%AC%EB%9E%98%ED%94%84%ED%86%A4%2C%205270%EC%96%B5%20%EB%8C%80%EA%B7%9C%EB%AA%A8%20%E2%80%98AI%20%ED%88%AC%EC%9E%90%E2%80%99%E2%80%A6%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0%20%EC%A0%84%EB%8B%B4%20%EC%9E%90%ED%9A%8C%EC%82%AC%20%EC%84%A4%EB%A6%BD",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%98%B8%EB%A5%B4%EB%AC%B4%EC%A6%88%20%EA%B8%B4%EC%9E%A5%20%EB%8B%A4%EC%8B%9C%20%EA%B3%A0%EC%A1%B0%E2%80%A6%ED%98%84%EB%8C%80%EB%A1%9C%ED%85%9C%2011%25%20%EB%93%B1%20%EB%B0%A9%EC%82%B0%E6%A0%AA%20%EA%B8%89%EB%93%B1%5B%EC%9D%B4%EB%9F%B0%EA%B5%AD%EC%9E%A5%20%EC%A0%80%EB%9F%B0%EC%A3%BC%EC%8B%9D%5D",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "13:29",
+   "title": "한화에어로스페이스(주) 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(상승)",
+   "source": "공시",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%97%90%EC%96%B4%EB%A1%9C%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4%28%EC%A3%BC%29%20%EC%A3%BC%EC%8B%9D%EC%84%A0%EB%AC%BC%E3%86%8D%EC%A3%BC%EC%8B%9D%EC%98%B5%EC%85%98%202%EB%8B%A8%EA%B3%84%20%EA%B0%80%EA%B2%A9%EC%A0%9C%ED%95%9C%ED%8F%AD%20%ED%99%95%EB%8C%80%EC%9A%94%EA%B1%B4%20%EB%8F%84%EB%8B%AC%28%EC%83%81%EC%8A%B9%29",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "11:52",
+   "title": "[리더십] 김동관 수석부회장 체제 '4개월의 한화'…방산·에너지 정조준",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%A6%AC%EB%8D%94%EC%8B%AD%5D%20%EA%B9%80%EB%8F%99%EA%B4%80%20%EC%88%98%EC%84%9D%EB%B6%80%ED%9A%8C%EC%9E%A5%20%EC%B2%B4%EC%A0%9C%20%274%EA%B0%9C%EC%9B%94%EC%9D%98%20%ED%95%9C%ED%99%94%27%E2%80%A6%EB%B0%A9%EC%82%B0%C2%B7%EC%97%90%EB%84%88%EC%A7%80%20%EC%A0%95%EC%A1%B0%EC%A4%80",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "11:32",
+   "title": "전력주서 튄 '반등' 불꽃, 에너지까지 번졌다…코스피·코스닥 '쌍끌이 축포'",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A0%84%EB%A0%A5%EC%A3%BC%EC%84%9C%20%ED%8A%84%20%27%EB%B0%98%EB%93%B1%27%20%EB%B6%88%EA%BD%83%2C%20%EC%97%90%EB%84%88%EC%A7%80%EA%B9%8C%EC%A7%80%20%EB%B2%88%EC%A1%8C%EB%8B%A4%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%C2%B7%EC%BD%94%EC%8A%A4%EB%8B%A5%20%27%EC%8C%8D%EB%81%8C%EC%9D%B4%20%EC%B6%95%ED%8F%AC%27",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
@@ -1141,7 +1144,7 @@
  "code": "012450",
  "name": "한화에어로스페이스",
  "market": "KOSPI",
- "as_of": "2026-12-02",
+ "as_of": "2026-12-03",
  "disclosures": [
   {
    "date": "2026-12-01",
@@ -1157,14 +1160,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-04",
-   1679.0,
-   566.0,
-   -1669.0,
-   741000.0,
-   0.4515
-  ],
   [
    "2026-11-05",
    -996.0,
@@ -1316,6 +1311,14 @@
    -3734.0,
    692000.0,
    0.4485
+  ],
+  [
+   "2026-12-02",
+   -525.0,
+   4454.0,
+   -4133.0,
+   692000.0,
+   0.4484
   ]
  ],
  "tracked": true

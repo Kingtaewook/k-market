@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-25",
-   60800.0
-  ],
-  [
    "2025-11-26",
    65500.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-02",
-   76900.0
+   75500.0
+  ],
+  [
+   "2026-12-03",
+   83800.0
   ]
  ],
  "price": {
-  "close": 76900.0,
-  "r1m": -0.1407821229050279,
-  "r3m": -0.31705150976909413,
-  "pos52": 0.09260642270351008,
+  "close": 83800.0,
+  "r1m": -0.05417607223476295,
+  "r3m": -0.29874476987447696,
+  "pos52": 0.1441374159820762,
   "hi52": 198400.0,
   "lo52": 64500.0,
-  "vol20": 448303.75,
-  "last_date": "2026-12-02"
+  "vol20": 449987.75,
+  "last_date": "2026-12-03"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 85633.0,
-  "per": 19.52,
-  "pbr": 0.96,
+  "market_cap_eok": 93316.0,
+  "per": 21.27,
+  "pbr": 1.04,
   "dividend_yield": 0.0104,
   "roe": 0.0518,
   "debt_ratio": 1.4953,
   "op_margin": 0.0355,
-  "cns_per": 19.54,
+  "cns_per": 21.3,
   "cns_eps": 3935.0,
   "target": 137522.0,
   "recomm": 3.96
@@ -1076,66 +1076,66 @@
  "news": [
   {
    "date": "2026-12-03",
-   "time": "07:01",
-   "title": "[단독] 현대건설, 정비·개발 조직 통합 추진…초대 수장에 신국현 유...",
-   "source": "더팩트",
-   "summary": "정비 3개 실·개발사업실 통합…주택사업 지휘체계 재편 주력 수익사업 총괄 핵심 보직…\"맡게 되면 사장 후보군\" 현대건설이 도시정비와 개발사업을 통합 관리하는 사업부 신설을 추진하고 있다. 회사의 주요 수익사업을 함께 총괄하는 자리로, 초대...",
-   "url": "https://n.news.naver.com/mnews/article/629/0000557850",
+   "time": "14:59",
+   "title": "현대건설, 서울대와 공공미술 공모전…수상작 6점 시상",
+   "source": "서울경제",
+   "summary": "현대건설(000720)이 지난달 27일 서울대 오디토리움에서 ‘S.H.A.A.(SNU ICA Hyundai E&C Art Awards) 공공미술 공모전’ 시상식을 열었다고 3일 밝혔다. 올해로 3회째를 맞은 S.H.A.A. 공공미술 공모전은 현대건설과 서울대 문화예술원이 공동 주최하는.",
+   "url": "https://n.news.naver.com/mnews/article/011/0004689051",
    "impact": "중립",
    "auto": true
   },
   {
    "date": "2026-12-03",
-   "time": "06:00",
-   "title": "도시정비 수주전 '막판 스퍼트'?10대 건설사 순위 경쟁 치열",
-   "source": "이투데이",
+   "time": "14:07",
+   "title": "[TOP's Pick] [건설] SK에코플랜트, AI 인프라 성장 중심 조직개편 단행 外",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%8F%84%EC%8B%9C%EC%A0%95%EB%B9%84%20%EC%88%98%EC%A3%BC%EC%A0%84%20%27%EB%A7%89%ED%8C%90%20%EC%8A%A4%ED%8D%BC%ED%8A%B8%27%3F10%EB%8C%80%20%EA%B1%B4%EC%84%A4%EC%82%AC%20%EC%88%9C%EC%9C%84%20%EA%B2%BD%EC%9F%81%20%EC%B9%98%EC%97%B4",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5BTOP%27s%20Pick%5D%20%5B%EA%B1%B4%EC%84%A4%5D%20SK%EC%97%90%EC%BD%94%ED%94%8C%EB%9E%9C%ED%8A%B8%2C%20AI%20%EC%9D%B8%ED%94%84%EB%9D%BC%20%EC%84%B1%EC%9E%A5%20%EC%A4%91%EC%8B%AC%20%EC%A1%B0%EC%A7%81%EA%B0%9C%ED%8E%B8%20%EB%8B%A8%ED%96%89%20%E5%A4%96",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "12:22",
+   "title": "목동7단지 현설에 삼성·현대 등 5곳…빅매치 '주목'",
+   "source": "딜사이트",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%AA%A9%EB%8F%997%EB%8B%A8%EC%A7%80%20%ED%98%84%EC%84%A4%EC%97%90%20%EC%82%BC%EC%84%B1%C2%B7%ED%98%84%EB%8C%80%20%EB%93%B1%205%EA%B3%B3%E2%80%A6%EB%B9%85%EB%A7%A4%EC%B9%98%20%27%EC%A3%BC%EB%AA%A9%27",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "11:31",
+   "title": "[장중수급포착] 현대건설, 외국인/기관 동시 순매수… 주가 +8.71%",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20%ED%98%84%EB%8C%80%EA%B1%B4%EC%84%A4%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8/%EA%B8%B0%EA%B4%80%20%EB%8F%99%EC%8B%9C%20%EC%88%9C%EB%A7%A4%EC%88%98%E2%80%A6%20%EC%A3%BC%EA%B0%80%20%2B8.71%25",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-02",
-   "time": "11:00",
-   "title": "국토부, 아세안 11개국과 교통협력 논의…필리핀과는 인프라 협력",
-   "source": "헤럴드경제",
+   "date": "2026-12-03",
+   "time": "11:29",
+   "title": "현대건설(주) 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(상승)",
+   "source": "공시",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B5%AD%ED%86%A0%EB%B6%80%2C%20%EC%95%84%EC%84%B8%EC%95%88%2011%EA%B0%9C%EA%B5%AD%EA%B3%BC%20%EA%B5%90%ED%86%B5%ED%98%91%EB%A0%A5%20%EB%85%BC%EC%9D%98%E2%80%A6%ED%95%84%EB%A6%AC%ED%95%80%EA%B3%BC%EB%8A%94%20%EC%9D%B8%ED%94%84%EB%9D%BC%20%ED%98%91%EB%A0%A5",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "10:55",
-   "title": "[TOP's Pick] [건설] GS건설, 사업 단계별 11단계 하자예방 체계 운영 外",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5BTOP%27s%20Pick%5D%20%5B%EA%B1%B4%EC%84%A4%5D%20GS%EA%B1%B4%EC%84%A4%2C%20%EC%82%AC%EC%97%85%20%EB%8B%A8%EA%B3%84%EB%B3%84%2011%EB%8B%A8%EA%B3%84%20%ED%95%98%EC%9E%90%EC%98%88%EB%B0%A9%20%EC%B2%B4%EA%B3%84%20%EC%9A%B4%EC%98%81%20%E5%A4%96",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "09:11",
-   "title": "코스피, 美 반도체주 급등에 2% 상승 출발… 5400선 돌파",
-   "source": "조선경제i",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%E7%BE%8E%20%EB%B0%98%EB%8F%84%EC%B2%B4%EC%A3%BC%20%EA%B8%89%EB%93%B1%EC%97%90%202%25%20%EC%83%81%EC%8A%B9%20%EC%B6%9C%EB%B0%9C%E2%80%A6%205400%EC%84%A0%20%EB%8F%8C%ED%8C%8C",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%98%84%EB%8C%80%EA%B1%B4%EC%84%A4%28%EC%A3%BC%29%20%EC%A3%BC%EC%8B%9D%EC%84%A0%EB%AC%BC%E3%86%8D%EC%A3%BC%EC%8B%9D%EC%98%B5%EC%85%98%202%EB%8B%A8%EA%B3%84%20%EA%B0%80%EA%B2%A9%EC%A0%9C%ED%95%9C%ED%8F%AD%20%ED%99%95%EB%8C%80%EC%9A%94%EA%B1%B4%20%EB%8F%84%EB%8B%AC%28%EC%83%81%EC%8A%B9%29",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-02",
-   "time": "09:03",
-   "title": "대우건설(047040) +4.25%, 삼성물산 +3.70%, 현대건설 +3.13%, GS건설 +3.08%, DL이앤씨 +2.29%",
-   "source": "인포스탁",
+   "date": "2026-12-03",
+   "time": "10:20",
+   "title": "[장중수급포착] 현대건설, 외국인 9일 연속 순매수행진... 주가 +5.20%",
+   "source": "뉴스핌",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%8C%80%EC%9A%B0%EA%B1%B4%EC%84%A4%28047040%29%20%2B4.25%25%2C%20%EC%82%BC%EC%84%B1%EB%AC%BC%EC%82%B0%20%2B3.70%25%2C%20%ED%98%84%EB%8C%80%EA%B1%B4%EC%84%A4%20%2B3.13%25%2C%20GS%EA%B1%B4%EC%84%A4%20%2B3.08%25%2C%20",
-   "impact": "중립",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20%ED%98%84%EB%8C%80%EA%B1%B4%EC%84%A4%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%209%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%88%9C%EB%A7%A4%EC%88%98%ED%96%89%EC%A7%84...%20%EC%A3%BC%EA%B0%80%20%2B5.20%25",
+   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1143,7 +1143,7 @@
  "code": "000720",
  "name": "현대건설",
  "market": "KOSPI",
- "as_of": "2026-12-02",
+ "as_of": "2026-12-03",
  "disclosures": [
   {
    "date": "2026-12-01",
@@ -1165,14 +1165,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-04",
-   -2419.0,
-   -7300.0,
-   9361.0,
-   88900.0,
-   0.2625
-  ],
   [
    "2026-11-05",
    44302.0,
@@ -1324,6 +1316,14 @@
    -14141.0,
    77300.0,
    0.266
+  ],
+  [
+   "2026-12-02",
+   25107.0,
+   -11495.0,
+   -11779.0,
+   75500.0,
+   0.2663
   ]
  ],
  "tracked": true

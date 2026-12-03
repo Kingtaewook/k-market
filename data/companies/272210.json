@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-25",
-   46200.0
-  ],
-  [
    "2025-11-26",
    46650.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-02",
-   62200.0
+   61800.0
+  ],
+  [
+   "2026-12-03",
+   68400.0
   ]
  ],
  "price": {
-  "close": 62200.0,
-  "r1m": -0.04601226993865026,
-  "r3m": -0.07025411061285503,
-  "pos52": 0.13186029935851745,
+  "close": 68400.0,
+  "r1m": 0.07210031347962387,
+  "r3m": 0.00588235294117645,
+  "pos52": 0.17605131860299358,
   "hi52": 184000.0,
   "lo52": 43700.0,
-  "vol20": 616947.75,
-  "last_date": "2026-12-02"
+  "vol20": 603710.8,
+  "last_date": "2026-12-03"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 117508.0,
-  "per": 159.49,
-  "pbr": 2.84,
+  "market_cap_eok": 129221.0,
+  "per": 175.38,
+  "pbr": 3.12,
   "dividend_yield": 0.008,
   "roe": 0.0166,
   "debt_ratio": 1.4071,
   "op_margin": 0.1192,
-  "cns_per": 104.89,
+  "cns_per": 115.35,
   "cns_eps": 593.0,
   "target": 95250.0,
   "recomm": 3.88
@@ -1075,64 +1075,65 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-02",
-   "time": "09:00",
-   "title": "[한화 성장 재구성] [한화시스템] 드론 탐지 레이다, 중동 방공망 넘어 美 민간 시장 뚫어",
-   "source": "딜사이트",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%95%9C%ED%99%94%20%EC%84%B1%EC%9E%A5%20%EC%9E%AC%EA%B5%AC%EC%84%B1%5D%20%5B%ED%95%9C%ED%99%94%EC%8B%9C%EC%8A%A4%ED%85%9C%5D%20%EB%93%9C%EB%A1%A0%20%ED%83%90%EC%A7%80%20%EB%A0%88%EC%9D%B4%EB%8B%A4%2C%20%EC%A4%91%EB%8F%99%20%EB%B0%A9%EA%B3%B5%EB%A7%9D%20%EB%84%98%EC%96%B4%20%E7%BE%8E%20%EB%AF%BC%EA%B0%84%20%EC%8B%9C%EC%9E%A5%20%EB%9A%AB%EC%96%B4",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "07:00",
-   "title": "한화에어로 자금 소요에 커지는 경계감…투자 계획은 그대론데 수주는 차일피일",
-   "source": "인베스트조선",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%97%90%EC%96%B4%EB%A1%9C%20%EC%9E%90%EA%B8%88%20%EC%86%8C%EC%9A%94%EC%97%90%20%EC%BB%A4%EC%A7%80%EB%8A%94%20%EA%B2%BD%EA%B3%84%EA%B0%90%E2%80%A6%ED%88%AC%EC%9E%90%20%EA%B3%84%ED%9A%8D%EC%9D%80%20%EA%B7%B8%EB%8C%80%EB%A1%A0%EB%8D%B0%20%EC%88%98%EC%A3%BC%EB%8A%94%20%EC%B0%A8%EC%9D%BC%ED%94%BC%EC%9D%BC",
+   "date": "2026-12-03",
+   "time": null,
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "source": "DART 공시",
+   "summary": "한화시스템",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800147",
    "impact": "긍정",
    "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-03",
+   "time": null,
+   "title": "단일판매ㆍ공급계약체결",
+   "source": "DART 공시",
+   "summary": "한화시스템",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800125",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "15:43",
+   "title": "한화시스템, 전남 해남에 ‘AI 디지털트윈’ 태양광발전소 구축",
+   "source": "서울경제",
+   "summary": "한화시스템(272210)이 400메가와트(㎿) 규모의 전남 해남 태양광 발전소 구축 사업에 핵심 파트너로 참여한다. 인공지능(AI) 기반 디지털 트윈 기술로 설비 이상 징후를 사전 감지하고 발전량을 예측하는 등 대규모 발전단지의 운영 효율을 높이는...",
+   "url": "https://n.news.naver.com/mnews/article/011/0004689093",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-03",
+   "time": "15:33",
+   "title": "장중 주요 종목 공시",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9E%A5%EC%A4%91%20%EC%A3%BC%EC%9A%94%20%EC%A2%85%EB%AA%A9%20%EA%B3%B5%EC%8B%9C",
+   "impact": "중립",
+   "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-02",
-   "time": "00:32",
-   "title": "한화시스템, 軍 작전 결정 돕는 ‘AI 두뇌’ 만든다",
-   "source": "동아일보",
-   "summary": "한화시스템이 2030년까지 군 지휘관의 작전 결정을 도와주는 ‘국방 전용 인공지능(AI) 두뇌’를 만든다. 한화시스템은 국방기술진흥연구소가 발주한 ‘초거대 AI 기반 지휘통제체계 기술 개발 사업’의 본계약을 체결했다고 1일 밝혔다. 네이버...",
-   "url": "https://n.news.naver.com/mnews/article/020/0003766684",
-   "impact": "중립",
+   "date": "2026-12-03",
+   "time": "15:13",
+   "title": "한화시스템, ‘국내 최대’ 해남 태양광 사업 수주…AI 디지털 트윈 접...",
+   "source": "문화일보",
+   "summary": "한화시스템이 국내 최대 규모의 태양광 발전소 구축사업에 참여하며 인공지능(AI) 기술을 접목한 에너지 사업 확대에 나선다. 한화시스템의 역대 태양광 사업 수주 중 최대 규모이자, 태양광 발전시설에 AI 기반 디지털 트윈 기술을 처음 적용하는...",
+   "url": "https://n.news.naver.com/mnews/article/021/0002837453",
+   "impact": "긍정",
    "auto": true
   },
   {
-   "date": "2026-12-01",
-   "time": "18:08",
-   "title": "한화에어로, 천무·천검 생산 내년 초 정상화",
-   "source": "서울경제",
-   "summary": "한화에어로스페이스(012450)가 내년 초 한국산 유도무기 천무·천검 등에 추진체를 공급하는 거점인 대전 사업장을 정상화한다. 한화시스템(272210)은 네이버·NHN 등과 손잡고 국방 전용 인공지능(AI) 플랫폼 공동 개발에도 나선다....",
-   "url": "https://n.news.naver.com/mnews/article/011/0004688274",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "time": "17:53",
-   "title": "한화시스템 ‘차세대 국군 지휘통제체계’에 AI 입힌다",
-   "source": "부산일보",
-   "summary": "한화시스템이 차세대 한국군 지휘통제체계(KCCS)에 탑재할 국방 특화 거대언어모델(LLM)과 인공지능(AI) 플랫폼을 개발한다. 드론이 촬영한 영상부터 무전으로 들어오는 음성까지 다양한 전장 정보를 함께 분석해 지휘관이 상황을 파악하고 작전...",
-   "url": "https://n.news.naver.com/mnews/article/082/0001409918",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "time": "17:07",
-   "title": "증시요약(4) - 특징 종목(코스피)",
-   "source": "인포스탁",
+   "date": "2026-12-03",
+   "time": "14:40",
+   "title": "미리 계산기 두드려 보니 '돈방석'…하루 만에 18% 터졌다 [종목+]",
+   "source": "한국경제신문",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%8B%9C%EC%9A%94%EC%95%BD%284%29%20-%20%ED%8A%B9%EC%A7%95%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%AF%B8%EB%A6%AC%20%EA%B3%84%EC%82%B0%EA%B8%B0%20%EB%91%90%EB%93%9C%EB%A0%A4%20%EB%B3%B4%EB%8B%88%20%27%EB%8F%88%EB%B0%A9%EC%84%9D%27%E2%80%A6%ED%95%98%EB%A3%A8%20%EB%A7%8C%EC%97%90%2018%25%20%ED%84%B0%EC%A1%8C%EB%8B%A4%20%5B%EC%A2%85%EB%AA%A9%2B%5D",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
@@ -1141,8 +1142,20 @@
  "code": "272210",
  "name": "한화시스템",
  "market": "KOSPI",
- "as_of": "2026-12-02",
+ "as_of": "2026-12-03",
  "disclosures": [
+  {
+   "date": "2026-12-03",
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800147",
+   "impact": "긍정"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "단일판매ㆍ공급계약체결",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800125",
+   "impact": "긍정"
+  },
   {
    "date": "2026-11-30",
    "title": "[기재정정]단일판매ㆍ공급계약체결",
@@ -1157,14 +1170,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-04",
-   9181.0,
-   -49664.0,
-   40417.0,
-   63000.0,
-   0.0913
-  ],
   [
    "2026-11-05",
    124536.0,
@@ -1316,6 +1321,14 @@
    -177317.0,
    62800.0,
    0.09759999999999999
+  ],
+  [
+   "2026-12-02",
+   -19066.0,
+   56586.0,
+   -36336.0,
+   61800.0,
+   0.0974
   ]
  ],
  "tracked": true

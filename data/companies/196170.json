@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-25",
-   398576.0
-  ],
-  [
    "2025-11-26",
    398576.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-02",
-   189800.0
+   188300.0
+  ],
+  [
+   "2026-12-03",
+   193600.0
   ]
  ],
  "price": {
-  "close": 189800.0,
-  "r1m": -0.11100702576112409,
-  "r3m": -0.3641541038525963,
-  "pos52": 0.14653885440402295,
+  "close": 193600.0,
+  "r1m": -0.10162412993039438,
+  "r3m": -0.3159010600706714,
+  "pos52": 0.16146774573740866,
   "hi52": 407040.0,
   "lo52": 152500.0,
-  "vol20": 621084.9,
-  "last_date": "2026-12-02"
+  "vol20": 610426.3,
+  "last_date": "2026-12-03"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 132234.0,
-  "per": 62.7,
-  "pbr": 24.5,
+  "market_cap_eok": 134881.0,
+  "per": 63.96,
+  "pbr": 24.99,
   "dividend_yield": 0.0015,
   "roe": 0.46299999999999997,
   "debt_ratio": 0.35719999999999996,
   "op_margin": 0.6586,
-  "cns_per": 48.23,
+  "cns_per": 49.2,
   "cns_eps": 3935.0,
   "target": 391667.0,
   "recomm": 4.0
@@ -1076,66 +1076,66 @@
  "news": [
   {
    "date": "2026-12-03",
-   "time": "08:19",
-   "title": "[AI MY 증시전망] AI 반도체주 주춤한 뉴욕증시…국내 증시 상승 탄력 시험대",
-   "source": "뉴스핌",
+   "time": "15:40",
+   "title": "코스피, 3% 급등해 5500선 돌파…'20만 전자·130만 닉스'",
+   "source": "한국경제신문",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5BAI%20MY%20%EC%A6%9D%EC%8B%9C%EC%A0%84%EB%A7%9D%5D%20AI%20%EB%B0%98%EB%8F%84%EC%B2%B4%EC%A3%BC%20%EC%A3%BC%EC%B6%A4%ED%95%9C%20%EB%89%B4%EC%9A%95%EC%A6%9D%EC%8B%9C%E2%80%A6%EA%B5%AD%EB%82%B4%20%EC%A6%9D%EC%8B%9C%20%EC%83%81%EC%8A%B9%20%ED%83%84%EB%A0%A5%20%EC%8B%9C%ED%97%98%EB%8C%80",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%203%25%20%EA%B8%89%EB%93%B1%ED%95%B4%205500%EC%84%A0%20%EB%8F%8C%ED%8C%8C%E2%80%A6%2720%EB%A7%8C%20%EC%A0%84%EC%9E%90%C2%B7130%EB%A7%8C%20%EB%8B%89%EC%8A%A4%27",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-02",
-   "time": "17:06",
-   "title": "증시요약(2) - 코스닥 마감시황",
+   "date": "2026-12-03",
+   "time": "13:30",
+   "title": "외국계 순매수,도 상위종목(코스닥) 금액기준",
    "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%8B%9C%EC%9A%94%EC%95%BD%282%29%20-%20%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EB%A7%88%EA%B0%90%EC%8B%9C%ED%99%A9",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "16:23",
-   "title": "외국인 1조원 가까이 ‘사자’…코스피 5거래일째 상승, 5300선 회복 [투자360]",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EC%9D%B8%201%EC%A1%B0%EC%9B%90%20%EA%B0%80%EA%B9%8C%EC%9D%B4%20%E2%80%98%EC%82%AC%EC%9E%90%E2%80%99%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%205%EA%B1%B0%EB%9E%98%EC%9D%BC%EC%A7%B8%20%EC%83%81%EC%8A%B9%2C%205300%EC%84%A0%20%ED%9A%8C%EB%B3%B5%20%5B%ED%88%AC%EC%9E%90360%5D",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29%20%EA%B8%88%EC%95%A1%EA%B8%B0%EC%A4%80",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-02",
-   "time": "16:06",
-   "title": "코스피, 1.22% 올라 5,300선 회복…5거래일 연속 상승(종합)",
-   "source": "연합뉴스",
+   "date": "2026-12-03",
+   "time": "09:47",
+   "title": "외인·기관 유입에 코스피 5400 돌파, 양대시장 1%대 상승",
+   "source": "머니투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%201.22%25%20%EC%98%AC%EB%9D%BC%205%2C300%EC%84%A0%20%ED%9A%8C%EB%B3%B5%E2%80%A65%EA%B1%B0%EB%9E%98%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%83%81%EC%8A%B9%28%EC%A2%85%ED%95%A9%29",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EC%9D%B8%C2%B7%EA%B8%B0%EA%B4%80%20%EC%9C%A0%EC%9E%85%EC%97%90%20%EC%BD%94%EC%8A%A4%ED%94%BC%205400%20%EB%8F%8C%ED%8C%8C%2C%20%EC%96%91%EB%8C%80%EC%8B%9C%EC%9E%A5%201%25%EB%8C%80%20%EC%83%81%EC%8A%B9",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-02",
-   "time": "09:53",
-   "title": "“떠난 외국인 진짜 돌아왔나” 코스피, 13거래일 만에 5400선까지 회복 [투자360]",
-   "source": "헤럴드경제",
+   "date": "2026-12-03",
+   "time": "09:16",
+   "title": "코스피, 6거래일째 상승 시도…0.12% 상승 출발",
+   "source": "조선경제i",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%9C%EB%96%A0%EB%82%9C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%A7%84%EC%A7%9C%20%EB%8F%8C%EC%95%84%EC%99%94%EB%82%98%E2%80%9D%20%EC%BD%94%EC%8A%A4%ED%94%BC%2C%2013%EA%B1%B0%EB%9E%98%EC%9D%BC%20%EB%A7%8C%EC%97%90%205400%EC%84%A0%EA%B9%8C%EC%A7%80%20%ED%9A%8C%EB%B3%B5%20%5B%ED%88%AC%EC%9E%90360%5D",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%206%EA%B1%B0%EB%9E%98%EC%9D%BC%EC%A7%B8%20%EC%83%81%EC%8A%B9%20%EC%8B%9C%EB%8F%84%E2%80%A60.12%25%20%EC%83%81%EC%8A%B9%20%EC%B6%9C%EB%B0%9C",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "09:15",
+   "title": "美 반도체주 악세에도 코스피 5350선 출발…외인 5일째 ‘사자’[마켓시그널]",
+   "source": "서울경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E7%BE%8E%20%EB%B0%98%EB%8F%84%EC%B2%B4%EC%A3%BC%20%EC%95%85%EC%84%B8%EC%97%90%EB%8F%84%20%EC%BD%94%EC%8A%A4%ED%94%BC%205350%EC%84%A0%20%EC%B6%9C%EB%B0%9C%E2%80%A6%EC%99%B8%EC%9D%B8%205%EC%9D%BC%EC%A7%B8%20%E2%80%98%EC%82%AC%EC%9E%90%E2%80%99%5B%EB%A7%88%EC%BC%93%EC%8B%9C%EA%B7%B8%EB%84%90%5D",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-02",
-   "time": "08:15",
-   "title": "[AI MY 증시전망] 美 기술주 훈풍에 코스피 상승 기대",
-   "source": "뉴스핌",
+   "date": "2026-12-03",
+   "time": "09:14",
+   "title": "코스피, 장 초반 강보합…코스닥 1.5% 상승",
+   "source": "한국경제신문",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5BAI%20MY%20%EC%A6%9D%EC%8B%9C%EC%A0%84%EB%A7%9D%5D%20%E7%BE%8E%20%EA%B8%B0%EC%88%A0%EC%A3%BC%20%ED%9B%88%ED%92%8D%EC%97%90%20%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%83%81%EC%8A%B9%20%EA%B8%B0%EB%8C%80",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%20%EC%B4%88%EB%B0%98%20%EA%B0%95%EB%B3%B4%ED%95%A9%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%201.5%25%20%EC%83%81%EC%8A%B9",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
@@ -1144,7 +1144,7 @@
  "code": "196170",
  "name": "알테오젠",
  "market": "KOSDAQ GLOBAL",
- "as_of": "2026-12-02",
+ "as_of": "2026-12-03",
  "disclosures": [
   {
    "date": "2026-11-27",
@@ -1178,14 +1178,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-04",
-   -106503.0,
-   -54148.0,
-   161338.0,
-   205000.0,
-   0.1609
-  ],
   [
    "2026-11-05",
    77585.0,
@@ -1337,6 +1329,14 @@
    20544.0,
    192100.0,
    0.1681
+  ],
+  [
+   "2026-12-02",
+   49907.0,
+   -74464.0,
+   28997.0,
+   188300.0,
+   0.1689
   ]
  ],
  "tracked": true

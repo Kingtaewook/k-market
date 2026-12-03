@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-25",
-   113600.0
-  ],
-  [
    "2025-11-26",
    124100.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-02",
-   67100.0
+   66900.0
+  ],
+  [
+   "2026-12-03",
+   72200.0
   ]
  ],
  "price": {
-  "close": 67100.0,
-  "r1m": -0.21612149532710279,
-  "r3m": -0.4619085805934242,
-  "pos52": 0.025909932140653916,
+  "close": 72200.0,
+  "r1m": -0.12590799031476996,
+  "r3m": -0.40281224152191897,
+  "pos52": 0.05737199259716225,
   "hi52": 225000.0,
   "lo52": 62900.0,
-  "vol20": 412655.05,
-  "last_date": "2026-12-02"
+  "vol20": 414482.25,
+  "last_date": "2026-12-03"
  },
  "quarters": [
   {
@@ -1059,12 +1059,12 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 27302.0,
-  "pbr": 3.56,
+  "market_cap_eok": 29377.0,
+  "pbr": 3.83,
   "roe": -0.4279,
   "debt_ratio": 3.7232,
   "op_margin": -0.030299999999999997,
-  "cns_per": -30.0,
+  "cns_per": -32.28,
   "cns_eps": -2237.0,
   "target": 163000.0,
   "recomm": 3.94
@@ -1084,56 +1084,56 @@
    "kind": "공시"
   },
   {
-   "date": "2026-12-02",
-   "time": null,
-   "title": "[기재정정]자기교환사채만기전취득결정",
-   "source": "DART 공시",
-   "summary": "엘앤에프",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202800713",
-   "impact": "주의",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-12-02",
-   "time": null,
-   "title": "주요사항보고서(전환사채권발행결정)",
-   "source": "DART 공시",
-   "summary": "엘앤에프",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000440",
-   "impact": "주의",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "19:58",
-   "title": "엘앤에프, 해외 CB 발행 추진…“중장기 재무안전성 강화”",
-   "source": "헤럴드경제",
-   "summary": "글로벌 이차전지 소재 전문기업 엘앤에프가 기존 해외 교환사채(EB)의 상환 부담에 대응하고 중장기 재무안정성을 강화하기 위해 해외 전환사채(CB) 발행을 추진한다고 2일 밝혔다. 엘앤에프는 지난 1일 이사회를 열고 이번 해외 CB 발행을 통해...",
-   "url": "https://n.news.naver.com/mnews/article/016/0002731758",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-02",
-   "time": "19:20",
-   "title": "(주)엘앤에프 (정정)자기 교환사채 만기전 취득 결정",
-   "source": "거래소 공시",
+   "date": "2026-12-03",
+   "time": "14:08",
+   "title": "오후장 기술적 분석 특징주 A(코스피)",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EC%97%98%EC%95%A4%EC%97%90%ED%94%84%20%28%EC%A0%95%EC%A0%95%29%EC%9E%90%EA%B8%B0%20%EA%B5%90%ED%99%98%EC%82%AC%EC%B1%84%20%EB%A7%8C%EA%B8%B0%EC%A0%84%20%EC%B7%A8%EB%93%9D%20%EA%B2%B0%EC%A0%95",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%ED%9B%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20A%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-02",
-   "time": "19:04",
-   "title": "(주)엘앤에프 (정정)전환사채권발행결정",
-   "source": "거래소 공시",
+   "date": "2026-12-03",
+   "time": "13:39",
+   "title": "(주)엘앤에프 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(상승)",
+   "source": "공시",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EC%97%98%EC%95%A4%EC%97%90%ED%94%84%20%28%EC%A0%95%EC%A0%95%29%EC%A0%84%ED%99%98%EC%82%AC%EC%B1%84%EA%B6%8C%EB%B0%9C%ED%96%89%EA%B2%B0%EC%A0%95",
-   "impact": "주의",
+   "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EC%97%98%EC%95%A4%EC%97%90%ED%94%84%20%EC%A3%BC%EC%8B%9D%EC%84%A0%EB%AC%BC%E3%86%8D%EC%A3%BC%EC%8B%9D%EC%98%B5%EC%85%98%202%EB%8B%A8%EA%B3%84%20%EA%B0%80%EA%B2%A9%EC%A0%9C%ED%95%9C%ED%8F%AD%20%ED%99%95%EB%8C%80%EC%9A%94%EA%B1%B4%20%EB%8F%84%EB%8B%AC%28%EC%83%81%EC%8A%B9%29",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "12:08",
+   "title": "오전장 기술적 분석 특징주 A(코스피)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EC%A0%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20A%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "10:29",
+   "title": "변동성 장세 뚫은 엘앤에프, 2667억 해외 CB로 차환 돌파구",
+   "source": "한국경제",
+   "summary": "이 기사는 12월 03일 10:04 마켓인사이트에 게재된 기사입니다. 국내 3대 2차전지 양극재기업 엘앤에프가 2억달러(약 2667억원) 규모 해외 전환사채(CB)를 발행한다. 증시 변동성이 커진 구간에서 글로벌 투자은행(IB) 모건스탠리가 신규 CB 발행으로...",
+   "url": "https://n.news.naver.com/mnews/article/015/0005361437",
+   "impact": "긍정",
+   "auto": true
+  },
+  {
+   "date": "2026-12-03",
+   "time": "10:22",
+   "title": "[장중수급포착] 엘앤에프, 외국인/기관 동시 순매수… 주가 +5.96%",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20%EC%97%98%EC%95%A4%EC%97%90%ED%94%84%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8/%EA%B8%B0%EA%B4%80%20%EB%8F%99%EC%8B%9C%20%EC%88%9C%EB%A7%A4%EC%88%98%E2%80%A6%20%EC%A3%BC%EA%B0%80%20%2B5.96%25",
+   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1141,7 +1141,7 @@
  "code": "066970",
  "name": "엘앤에프",
  "market": "KOSPI",
- "as_of": "2026-12-02",
+ "as_of": "2026-12-03",
  "disclosures": [
   {
    "date": "2026-12-02",
@@ -1169,14 +1169,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-04",
-   -58255.0,
-   102864.0,
-   -42901.0,
-   92100.0,
-   0.1548
-  ],
   [
    "2026-11-05",
    -26324.0,
@@ -1328,6 +1320,14 @@
    -23744.0,
    76000.0,
    0.1522
+  ],
+  [
+   "2026-12-02",
+   -530151.0,
+   -320577.0,
+   839246.0,
+   66900.0,
+   0.1384
   ]
  ],
  "tracked": true

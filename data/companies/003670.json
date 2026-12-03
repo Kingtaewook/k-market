@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-25",
-   187100.0
-  ],
-  [
    "2025-11-26",
    205000.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-02",
-   184500.0
+   183000.0
+  ],
+  [
+   "2026-12-03",
+   190000.0
   ]
  ],
  "price": {
-  "close": 184500.0,
-  "r1m": 0.09300947867298581,
-  "r3m": 0.048295454545454586,
-  "pos52": 0.3777056277056277,
+  "close": 190000.0,
+  "r1m": 0.14595898673100116,
+  "r3m": 0.0337323177366704,
+  "pos52": 0.4074675324675325,
   "hi52": 299500.0,
   "lo52": 114700.0,
-  "vol20": 285997.35,
-  "last_date": "2026-12-02"
+  "vol20": 274808.55,
+  "last_date": "2026-12-03"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 164106.0,
-  "per": 366.8,
-  "pbr": 4.12,
+  "market_cap_eok": 168998.0,
+  "per": 377.73,
+  "pbr": 4.24,
   "dividend_yield": 0.0014000000000000002,
   "roe": 0.0111,
   "debt_ratio": 1.0446,
   "op_margin": 0.0984,
-  "cns_per": 366.07,
+  "cns_per": 376.98,
   "cns_eps": 504.0,
   "target": 225150.0,
   "recomm": 3.8
@@ -1074,6 +1074,39 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-03",
+   "time": "10:17",
+   "title": "[장중수급포착] 포스코퓨처엠, 외국인 8일 연속 순매수행진... 주가 +2.33%",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20%ED%8F%AC%EC%8A%A4%EC%BD%94%ED%93%A8%EC%B2%98%EC%97%A0%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%208%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%88%9C%EB%A7%A4%EC%88%98%ED%96%89%EC%A7%84...%20%EC%A3%BC%EA%B0%80%20%2B2.33%25",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "09:07",
+   "title": "후성(093370) +5.08%, 포스코퓨처엠 +3.47%, 천보 +2.66%, 코스모화학 +2.30%, 성일하이텍 +2.43%",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%9B%84%EC%84%B1%28093370%29%20%2B5.08%25%2C%20%ED%8F%AC%EC%8A%A4%EC%BD%94%ED%93%A8%EC%B2%98%EC%97%A0%20%2B3.47%25%2C%20%EC%B2%9C%EB%B3%B4%20%2B2.66%25%2C%20%EC%BD%94%EC%8A%A4%EB%AA%A8%ED%99%94%ED%95%99%20%2B2.30%25%2C%20%EC%84%B1",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "08:24",
+   "title": "돌아온 외국인 장바구니 봤더니…5일 내내 '이 종목' 담았다 [분석+]",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%8F%8C%EC%95%84%EC%98%A8%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%9E%A5%EB%B0%94%EA%B5%AC%EB%8B%88%20%EB%B4%A4%EB%8D%94%EB%8B%88%E2%80%A65%EC%9D%BC%20%EB%82%B4%EB%82%B4%20%27%EC%9D%B4%20%EC%A2%85%EB%AA%A9%27%20%EB%8B%B4%EC%95%98%EB%8B%A4%20%5B%EB%B6%84%EC%84%9D%2B%5D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-02",
    "time": "23:12",
@@ -1105,44 +1138,12 @@
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-01",
-   "time": null,
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "source": "DART 공시",
-   "summary": "엄기천",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000317",
-   "impact": "중립",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "16:22",
-   "title": "포스코퓨처엠, 임원ㆍ주요주주 특정증권등 소유주식수 변동",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%8F%AC%EC%8A%A4%EC%BD%94%ED%93%A8%EC%B2%98%EC%97%A0%2C%20%EC%9E%84%EC%9B%90%E3%86%8D%EC%A3%BC%EC%9A%94%EC%A3%BC%EC%A3%BC%20%ED%8A%B9%EC%A0%95%EC%A6%9D%EA%B6%8C%EB%93%B1%20%EC%86%8C%EC%9C%A0%EC%A3%BC%EC%8B%9D%EC%88%98%20%EB%B3%80%EB%8F%99",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "11:41",
-   "title": "中 지분 25% 밑으로…포스코퓨처엠, 합작사 살릴까",
-   "source": "블로터",
-   "summary": "포스코퓨처엠과 양극재 합작사업을 추진 중인 피노가 미국 배터리 공급망 규제에 맞춰 중국 측 지분을 대폭 줄인다. 미국 시장을 공략하려면 중국 측 영향력을 낮춰야 하는 만큼 포스코퓨처엠은 피노에 연말까지 규제 문제를 해결하도록 조건을 내건...",
-   "url": "https://n.news.naver.com/mnews/article/293/0000094075",
-   "impact": "중립",
-   "auto": true
   }
  ],
  "code": "003670",
  "name": "포스코퓨처엠",
  "market": "KOSPI",
- "as_of": "2026-12-02",
+ "as_of": "2026-12-03",
  "disclosures": [
   {
    "date": "2026-12-01",
@@ -1152,14 +1153,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-04",
-   26986.0,
-   119774.0,
-   -138246.0,
-   181300.0,
-   0.09
-  ],
   [
    "2026-11-05",
    -38111.0,
@@ -1311,6 +1304,14 @@
    -87992.0,
    186500.0,
    0.09519999999999999
+  ],
+  [
+   "2026-12-02",
+   18667.0,
+   25239.0,
+   -38777.0,
+   183000.0,
+   0.096
   ]
  ],
  "tracked": true

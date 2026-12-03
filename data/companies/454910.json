@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-25",
-   69300.0
-  ],
-  [
    "2025-11-26",
    72000.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-02",
-   58700.0
+   57300.0
+  ],
+  [
+   "2026-12-03",
+   61400.0
   ]
  ],
  "price": {
-  "close": 58700.0,
-  "r1m": 0.04634581105169344,
-  "r3m": -0.1106060606060606,
-  "pos52": 0.107457898957498,
+  "close": 61400.0,
+  "r1m": 0.15413533834586457,
+  "r3m": -0.07250755287009059,
+  "pos52": 0.12910986367281477,
   "hi52": 170000.0,
   "lo52": 45300.0,
-  "vol20": 371867.15,
-  "last_date": "2026-12-02"
+  "vol20": 384677.7,
+  "last_date": "2026-12-03"
  },
  "quarters": [
   {
@@ -1059,19 +1059,41 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 38049.0,
-  "pbr": 12.48,
+  "market_cap_eok": 39799.0,
+  "pbr": 13.06,
   "roe": -0.17010000000000003,
   "debt_ratio": 0.3385,
   "op_margin": -0.8287,
   "target": 65333.0,
   "recomm": 3.67,
-  "cns_per": -73.65,
+  "cns_per": -77.04,
   "cns_eps": -797.0
  },
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-03",
+   "time": "10:23",
+   "title": "[장중수급포착] 두산로보틱스, 외국인/기관 동시 순매수… 주가 +3.58%",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20%EB%91%90%EC%82%B0%EB%A1%9C%EB%B3%B4%ED%8B%B1%EC%8A%A4%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8/%EA%B8%B0%EA%B4%80%20%EB%8F%99%EC%8B%9C%20%EC%88%9C%EB%A7%A4%EC%88%98%E2%80%A6%20%EC%A3%BC%EA%B0%80%20%2B3.58%25",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "10:20",
+   "title": "“연말만 되면 ‘이 종목’들은 또 오른다?” 반도체주는 아니다…평균 46% 급등",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%9C%EC%97%B0%EB%A7%90%EB%A7%8C%20%EB%90%98%EB%A9%B4%20%E2%80%98%EC%9D%B4%20%EC%A2%85%EB%AA%A9%E2%80%99%EB%93%A4%EC%9D%80%20%EB%98%90%20%EC%98%A4%EB%A5%B8%EB%8B%A4%3F%E2%80%9D%20%EB%B0%98%EB%8F%84%EC%B2%B4%EC%A3%BC%EB%8A%94%20%EC%95%84%EB%8B%88%EB%8B%A4%E2%80%A6%ED%8F%89%EA%B7%A0%2046%25%20%EA%B8%89%EB%93%B1",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-02",
    "time": "15:06",
@@ -1081,17 +1103,6 @@
    "url": "https://n.news.naver.com/mnews/article/092/0002447903",
    "impact": "중립",
    "auto": true
-  },
-  {
-   "date": "2026-12-02",
-   "time": "10:21",
-   "title": "[장중수급포착] 두산로보틱스, 외국인/기관 동시 순매수… 주가 +2.39%",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20%EB%91%90%EC%82%B0%EB%A1%9C%EB%B3%B4%ED%8B%B1%EC%8A%A4%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8/%EA%B8%B0%EA%B4%80%20%EB%8F%99%EC%8B%9C%20%EC%88%9C%EB%A7%A4%EC%88%98%E2%80%A6%20%EC%A3%BC%EA%B0%80%20%2B2.39%25",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
   },
   {
    "date": "2026-12-01",
@@ -1124,23 +1135,12 @@
    "url": "https://n.news.naver.com/mnews/article/293/0000094041",
    "impact": "중립",
    "auto": true
-  },
-  {
-   "date": "2026-11-30",
-   "time": "15:54",
-   "title": "두산, 구조조정 설움 딛고 투자 큰손으로…그룹 위상 재건",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%91%90%EC%82%B0%2C%20%EA%B5%AC%EC%A1%B0%EC%A1%B0%EC%A0%95%20%EC%84%A4%EC%9B%80%20%EB%94%9B%EA%B3%A0%20%ED%88%AC%EC%9E%90%20%ED%81%B0%EC%86%90%EC%9C%BC%EB%A1%9C%E2%80%A6%EA%B7%B8%EB%A3%B9%20%EC%9C%84%EC%83%81%20%EC%9E%AC%EA%B1%B4",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "454910",
  "name": "두산로보틱스",
  "market": "KOSPI",
- "as_of": "2026-12-02",
+ "as_of": "2026-12-03",
  "disclosures": [
   {
    "date": "2026-11-30",
@@ -1150,14 +1150,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-04",
-   17989.0,
-   -23967.0,
-   4851.0,
-   54200.0,
-   0.0493
-  ],
   [
    "2026-11-05",
    -22799.0,
@@ -1309,6 +1301,14 @@
    -15220.0,
    58900.0,
    0.0443
+  ],
+  [
+   "2026-12-02",
+   2201.0,
+   40474.0,
+   -43295.0,
+   57300.0,
+   0.0434
   ]
  ],
  "tracked": true

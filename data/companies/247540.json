@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-25",
-   135237.0
-  ],
-  [
    "2025-11-26",
    147638.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-02",
-   91400.0
+   91000.0
+  ],
+  [
+   "2026-12-03",
+   95400.0
   ]
  ],
  "price": {
-  "close": 91400.0,
-  "r1m": -0.011891891891891881,
-  "r3m": -0.1401693320790216,
-  "pos52": 0.08964788303718174,
+  "close": 95400.0,
+  "r1m": 0.07674943566591419,
+  "r3m": -0.10422535211267603,
+  "pos52": 0.11178316279944883,
   "hi52": 255907.0,
   "lo52": 75200.0,
-  "vol20": 465978.6,
-  "last_date": "2026-12-02"
+  "vol20": 442546.15,
+  "last_date": "2026-12-03"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 98467.0,
-  "per": 823.42,
-  "pbr": 5.6,
+  "market_cap_eok": 102776.0,
+  "per": 859.46,
+  "pbr": 5.84,
   "dividend_yield": 0.0011,
   "roe": 0.0067,
   "debt_ratio": 1.5709,
   "op_margin": 0.0215,
-  "cns_per": -761.67,
+  "cns_per": -795.0,
   "cns_eps": -120.0,
   "target": 131231.0,
   "recomm": 3.92
@@ -1075,67 +1075,67 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-02",
-   "time": "17:45",
-   "title": "미소정보기술, 에코프로비엠과 자율제조 연구 성과 공개",
-   "source": "아이뉴스24",
-   "summary": "미소정보기술과 에코프로비엠이 배터리 양극소재 생산 과정의 설비·공정 데이터를 통합해 품질을 예측하고, 최적 운전 조건을 찾는 인공지능(AI) 자율제조 공동연구 성과를 공개한다고 2일 밝혔다. 미소정보기술은 오는 9일부터 11일까지 서울...",
-   "url": "https://n.news.naver.com/mnews/article/031/0001080602",
+   "date": "2026-12-03",
+   "time": "15:40",
+   "title": "코스피, 3% 급등해 5500선 돌파…'20만 전자·130만 닉스'",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%203%25%20%EA%B8%89%EB%93%B1%ED%95%B4%205500%EC%84%A0%20%EB%8F%8C%ED%8C%8C%E2%80%A6%2720%EB%A7%8C%20%EC%A0%84%EC%9E%90%C2%B7130%EB%A7%8C%20%EB%8B%89%EC%8A%A4%27",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "15:18",
+   "title": "에코프로, \"이익은 내고 성과는 증명\"…2027년 사업계획보고회에서 내...",
+   "source": "매일신문",
+   "summary": "에코프로 그룹은 '이익은 내고 성과는 증명하는 기업'을 내년 경영목표로 제시했다. 3일 에코프로에 따르면 이날 이동채 창업주는 2027년 사업계획 보고회를 가진 자리에서, 대외 환경이 변화하더라도 꾸준히 이익을 낼 수 있는 기업으로 체질을...",
+   "url": "https://n.news.naver.com/mnews/article/088/0001043853",
    "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-12-02",
-   "time": "16:23",
-   "title": "외국인 1조원 가까이 ‘사자’…코스피 5거래일째 상승, 5300선 회복 [투자360]",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EC%9D%B8%201%EC%A1%B0%EC%9B%90%20%EA%B0%80%EA%B9%8C%EC%9D%B4%20%E2%80%98%EC%82%AC%EC%9E%90%E2%80%99%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%205%EA%B1%B0%EB%9E%98%EC%9D%BC%EC%A7%B8%20%EC%83%81%EC%8A%B9%2C%205300%EC%84%A0%20%ED%9A%8C%EB%B3%B5%20%5B%ED%88%AC%EC%9E%90360%5D",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "16:18",
-   "title": "\"외인 6조 폭풍매수\" 코스피 올라탈 때?...젠슨 황·美 고용 '변수'",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%22%EC%99%B8%EC%9D%B8%206%EC%A1%B0%20%ED%8F%AD%ED%92%8D%EB%A7%A4%EC%88%98%22%20%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%98%AC%EB%9D%BC%ED%83%88%20%EB%95%8C%3F...%EC%A0%A0%EC%8A%A8%20%ED%99%A9%C2%B7%E7%BE%8E%20%EA%B3%A0%EC%9A%A9%20%27%EB%B3%80%EC%88%98%27",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "16:06",
-   "title": "코스피, 1.22% 올라 5,300선 회복…5거래일 연속 상승(종합)",
+   "date": "2026-12-03",
+   "time": "11:22",
+   "title": "코스피, 2%대로 상승폭 확대…5,500선 탈환 시도",
    "source": "연합뉴스",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%201.22%25%20%EC%98%AC%EB%9D%BC%205%2C300%EC%84%A0%20%ED%9A%8C%EB%B3%B5%E2%80%A65%EA%B1%B0%EB%9E%98%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%83%81%EC%8A%B9%28%EC%A2%85%ED%95%A9%29",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%202%25%EB%8C%80%EB%A1%9C%20%EC%83%81%EC%8A%B9%ED%8F%AD%20%ED%99%95%EB%8C%80%E2%80%A65%2C500%EC%84%A0%20%ED%83%88%ED%99%98%20%EC%8B%9C%EB%8F%84",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-02",
-   "time": "15:59",
-   "title": "\"외인 또 쓸어담는다\" 코스피 5일째 '빨간불'...삼전닉스도 쑥",
+   "date": "2026-12-03",
+   "time": "09:48",
+   "title": "‘엔비디아 악재도 털었나?’ 코스피는 오늘도 상승 중…5400선 회복 [투자360]",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%98%EC%97%94%EB%B9%84%EB%94%94%EC%95%84%20%EC%95%85%EC%9E%AC%EB%8F%84%20%ED%84%B8%EC%97%88%EB%82%98%3F%E2%80%99%20%EC%BD%94%EC%8A%A4%ED%94%BC%EB%8A%94%20%EC%98%A4%EB%8A%98%EB%8F%84%20%EC%83%81%EC%8A%B9%20%EC%A4%91%E2%80%A65400%EC%84%A0%20%ED%9A%8C%EB%B3%B5%20%5B%ED%88%AC%EC%9E%90360%5D",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "09:48",
+   "title": "에코프로, 내년 최우선 과제 '흑자 경영'…\"이익 내는 기업 될 것\"",
    "source": "머니투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%22%EC%99%B8%EC%9D%B8%20%EB%98%90%20%EC%93%B8%EC%96%B4%EB%8B%B4%EB%8A%94%EB%8B%A4%22%20%EC%BD%94%EC%8A%A4%ED%94%BC%205%EC%9D%BC%EC%A7%B8%20%27%EB%B9%A8%EA%B0%84%EB%B6%88%27...%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4%EB%8F%84%20%EC%91%A5",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%90%EC%BD%94%ED%94%84%EB%A1%9C%2C%20%EB%82%B4%EB%85%84%20%EC%B5%9C%EC%9A%B0%EC%84%A0%20%EA%B3%BC%EC%A0%9C%20%27%ED%9D%91%EC%9E%90%20%EA%B2%BD%EC%98%81%27%E2%80%A6%22%EC%9D%B4%EC%9D%B5%20%EB%82%B4%EB%8A%94%20%EA%B8%B0%EC%97%85%20%EB%90%A0%20%EA%B2%83%22",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-02",
-   "time": "09:53",
-   "title": "“떠난 외국인 진짜 돌아왔나” 코스피, 13거래일 만에 5400선까지 회복 [투자360]",
-   "source": "헤럴드경제",
+   "date": "2026-12-03",
+   "time": "09:47",
+   "title": "외인·기관 유입에 코스피 5400 돌파, 양대시장 1%대 상승",
+   "source": "머니투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%9C%EB%96%A0%EB%82%9C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%A7%84%EC%A7%9C%20%EB%8F%8C%EC%95%84%EC%99%94%EB%82%98%E2%80%9D%20%EC%BD%94%EC%8A%A4%ED%94%BC%2C%2013%EA%B1%B0%EB%9E%98%EC%9D%BC%20%EB%A7%8C%EC%97%90%205400%EC%84%A0%EA%B9%8C%EC%A7%80%20%ED%9A%8C%EB%B3%B5%20%5B%ED%88%AC%EC%9E%90360%5D",
-   "impact": "중립",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EC%9D%B8%C2%B7%EA%B8%B0%EA%B4%80%20%EC%9C%A0%EC%9E%85%EC%97%90%20%EC%BD%94%EC%8A%A4%ED%94%BC%205400%20%EB%8F%8C%ED%8C%8C%2C%20%EC%96%91%EB%8C%80%EC%8B%9C%EC%9E%A5%201%25%EB%8C%80%20%EC%83%81%EC%8A%B9",
+   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1143,7 +1143,7 @@
  "code": "247540",
  "name": "에코프로비엠",
  "market": "KOSDAQ GLOBAL",
- "as_of": "2026-12-02",
+ "as_of": "2026-12-03",
  "disclosures": [
   {
    "date": "2026-11-27",
@@ -1177,14 +1177,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-04",
-   -30827.0,
-   191900.0,
-   -161392.0,
-   97300.0,
-   0.15410000000000001
-  ],
   [
    "2026-11-05",
    -126888.0,
@@ -1335,6 +1327,14 @@
    -53907.0,
    15614.0,
    94500.0,
+   0.1425
+  ],
+  [
+   "2026-12-02",
+   29298.0,
+   -102532.0,
+   73154.0,
+   91000.0,
    0.1425
   ]
  ],

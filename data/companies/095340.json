@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-25",
-   102600.0
-  ],
-  [
    "2025-11-26",
    104300.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-02",
-   135100.0
+   132800.0
+  ],
+  [
+   "2026-12-03",
+   140200.0
   ]
  ],
  "price": {
-  "close": 135100.0,
-  "r1m": -0.1826981246218996,
-  "r3m": -0.20762463343108506,
-  "pos52": 0.19734829168791432,
+  "close": 140200.0,
+  "r1m": -0.11768407803650094,
+  "r3m": -0.18345952242283048,
+  "pos52": 0.2233554309026007,
   "hi52": 292500.0,
   "lo52": 96400.0,
-  "vol20": 170231.85,
-  "last_date": "2026-12-02"
+  "vol20": 165300.75,
+  "last_date": "2026-12-03"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 28637.0,
-  "per": 37.54,
-  "pbr": 4.83,
+  "market_cap_eok": 29718.0,
+  "per": 38.96,
+  "pbr": 5.02,
   "dividend_yield": 0.0063,
   "roe": 0.1381,
   "debt_ratio": 0.1207,
   "op_margin": 0.3043,
-  "cns_per": 34.18,
+  "cns_per": 35.47,
   "cns_eps": 3953.0,
   "target": 210000.0,
   "recomm": 4.0
@@ -1074,6 +1074,60 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-03",
+   "time": "15:03",
+   "title": "외국계 순매수,도 상위종목(코스닥) 금액기준",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29%20%EA%B8%88%EC%95%A1%EA%B8%B0%EC%A4%80",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "14:12",
+   "title": "SKC, 자회사 ISC 신임 대표에 이상락 SK하이닉스 부사장 선임",
+   "source": "지디넷코리아",
+   "summary": "SKC가 반도체 후공정 자회사 아이에스시(ISC) 신임 대표로 이상락 SK하이닉스 부사장을 선임했다. 본지는 지난 2일 '이상락 SK하이닉스 부사장, SK 계열사 'ISC' 대표 맡는다' 기사로 이미 보도한 바 있다. SKC는 핵심사업 경쟁력을 강화하고...",
+   "url": "https://n.news.naver.com/mnews/article/092/0002448107",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-03",
+   "time": "13:52",
+   "title": "SKC, ISC 신임 대표 이상락 영입 [SK그룹 임원 인사]",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=SKC%2C%20ISC%20%EC%8B%A0%EC%9E%84%20%EB%8C%80%ED%91%9C%20%EC%9D%B4%EC%83%81%EB%9D%BD%20%EC%98%81%EC%9E%85%20%5BSK%EA%B7%B8%EB%A3%B9%20%EC%9E%84%EC%9B%90%20%EC%9D%B8%EC%82%AC%5D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "10:53",
+   "title": "HS효성첨단소재, 2026 CDP 기후변화대응 평가 2개 부문 최고 등급",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=HS%ED%9A%A8%EC%84%B1%EC%B2%A8%EB%8B%A8%EC%86%8C%EC%9E%AC%2C%202026%20CDP%20%EA%B8%B0%ED%9B%84%EB%B3%80%ED%99%94%EB%8C%80%EC%9D%91%20%ED%8F%89%EA%B0%80%202%EA%B0%9C%20%EB%B6%80%EB%AC%B8%20%EC%B5%9C%EA%B3%A0%20%EB%93%B1%EA%B8%89",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "10:45",
+   "title": "ISC(095340) 소폭 상승세 +2.96%",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=ISC%28095340%29%20%EC%86%8C%ED%8F%AD%20%EC%83%81%EC%8A%B9%EC%84%B8%20%2B2.96%25",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-02",
    "time": "14:03",
@@ -1083,67 +1137,12 @@
    "url": "https://n.news.naver.com/mnews/article/092/0002447889",
    "impact": "중립",
    "auto": true
-  },
-  {
-   "date": "2026-12-02",
-   "time": "11:25",
-   "title": "이노션, ‘대한민국광고대상’ 3개 부문 대상 수상",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EB%85%B8%EC%85%98%2C%20%E2%80%98%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EA%B4%91%EA%B3%A0%EB%8C%80%EC%83%81%E2%80%99%203%EA%B0%9C%20%EB%B6%80%EB%AC%B8%20%EB%8C%80%EC%83%81%20%EC%88%98%EC%83%81",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "09:16",
-   "title": "\"외인 매수 안 멈춘다\" 코스피 5400선 회복...개미도 다시 탑승",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%22%EC%99%B8%EC%9D%B8%20%EB%A7%A4%EC%88%98%20%EC%95%88%20%EB%A9%88%EC%B6%98%EB%8B%A4%22%20%EC%BD%94%EC%8A%A4%ED%94%BC%205400%EC%84%A0%20%ED%9A%8C%EB%B3%B5...%EA%B0%9C%EB%AF%B8%EB%8F%84%20%EB%8B%A4%EC%8B%9C%20%ED%83%91%EC%8A%B9",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-30",
-   "time": "20:20",
-   "title": "‘아바타’ 속 동물이 현실에?…자외선 비추자 파랗게 빛난 고슴도치 닮은 호저 [후암동 논문 연구소]",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%98%EC%95%84%EB%B0%94%ED%83%80%E2%80%99%20%EC%86%8D%20%EB%8F%99%EB%AC%BC%EC%9D%B4%20%ED%98%84%EC%8B%A4%EC%97%90%3F%E2%80%A6%EC%9E%90%EC%99%B8%EC%84%A0%20%EB%B9%84%EC%B6%94%EC%9E%90%20%ED%8C%8C%EB%9E%97%EA%B2%8C%20%EB%B9%9B%EB%82%9C%20%EA%B3%A0%EC%8A%B4%EB%8F%84%EC%B9%98%20%EB%8B%AE%EC%9D%80%20%ED%98%B8%EC%A0%80%20%5B%ED%9B%84%EC%95%94%EB%8F%99%20%EB%85%BC%EB%AC%B8%20%EC%97%B0%EA%B5%AC%EC%86%8C%5D",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-30",
-   "time": "15:46",
-   "title": "코스피, 외인 매수세에 6%대 급등 마감…장중 매수 사이드카 발동",
-   "source": "아시아 경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%99%B8%EC%9D%B8%20%EB%A7%A4%EC%88%98%EC%84%B8%EC%97%90%206%25%EB%8C%80%20%EA%B8%89%EB%93%B1%20%EB%A7%88%EA%B0%90%E2%80%A6%EC%9E%A5%EC%A4%91%20%EB%A7%A4%EC%88%98%20%EC%82%AC%EC%9D%B4%EB%93%9C%EC%B9%B4%20%EB%B0%9C%EB%8F%99",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-30",
-   "time": "14:17",
-   "title": "증안펀드 기대·외국인 매수에 코스피 5%대 급등…매수 사이드카 발동 [fn오후시황]",
-   "source": "파이낸셜",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%95%88%ED%8E%80%EB%93%9C%20%EA%B8%B0%EB%8C%80%C2%B7%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EB%A7%A4%EC%88%98%EC%97%90%20%EC%BD%94%EC%8A%A4%ED%94%BC%205%25%EB%8C%80%20%EA%B8%89%EB%93%B1%E2%80%A6%EB%A7%A4%EC%88%98%20%EC%82%AC%EC%9D%B4%EB%93%9C%EC%B9%B4%20%EB%B0%9C%EB%8F%99%20%5Bfn%EC%98%A4%ED%9B%84%EC%8B%9C%ED%99%A9%5D",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "095340",
  "name": "ISC",
  "market": "KOSDAQ",
- "as_of": "2026-12-02",
+ "as_of": "2026-12-03",
  "disclosures": [
   {
    "date": "2026-11-30",
@@ -1177,14 +1176,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-04",
-   -27518.0,
-   37682.0,
-   -10490.0,
-   164100.0,
-   0.2671
-  ],
   [
    "2026-11-05",
    -11715.0,
@@ -1336,6 +1327,14 @@
    -3518.0,
    136800.0,
    0.2616
+  ],
+  [
+   "2026-12-02",
+   -10232.0,
+   1872.0,
+   6272.0,
+   132800.0,
+   0.2611
   ]
  ],
  "tracked": true

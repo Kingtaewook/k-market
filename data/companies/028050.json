@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-25",
-   25100.0
-  ],
-  [
    "2025-11-26",
    25600.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-02",
-   61700.0
+   61600.0
+  ],
+  [
+   "2026-12-03",
+   65700.0
   ]
  ],
  "price": {
-  "close": 61700.0,
-  "r1m": -0.02681388012618302,
-  "r3m": 0.41189931350114417,
-  "pos52": 0.8176033934252386,
+  "close": 65700.0,
+  "r1m": 0.05119999999999991,
+  "r3m": 0.42516268980477223,
+  "pos52": 0.9024390243902439,
   "hi52": 70300.0,
   "lo52": 23150.0,
-  "vol20": 2341668.3,
-  "last_date": "2026-12-02"
+  "vol20": 2355291.6,
+  "last_date": "2026-12-03"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 120932.0,
-  "per": 16.36,
-  "pbr": 2.38,
-  "dividend_yield": 0.013000000000000001,
+  "market_cap_eok": 128772.0,
+  "per": 17.42,
+  "pbr": 2.54,
+  "dividend_yield": 0.0128,
   "roe": 0.1536,
   "debt_ratio": 1.2987,
   "op_margin": 0.172,
-  "cns_per": 13.87,
+  "cns_per": 14.77,
   "cns_eps": 4449.0,
   "target": 82455.0,
   "recomm": 4.0
@@ -1075,68 +1075,66 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-01",
+   "date": "2026-12-03",
    "time": null,
-   "title": "최대주주등소유주식변동신고서",
+   "title": "단일판매ㆍ공급계약체결",
    "source": "DART 공시",
    "summary": "삼성E&A",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800633",
-   "impact": "중립",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800117",
+   "impact": "긍정",
    "auto": true,
    "kind": "공시"
   },
   {
-   "date": "2026-12-01",
-   "time": "17:47",
-   "title": "자사주로 코스피 매물 9.6조 소화…‘매입 한도 완화’에 반등 탄력받나",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9E%90%EC%82%AC%EC%A3%BC%EB%A1%9C%20%EC%BD%94%EC%8A%A4%ED%94%BC%20%EB%A7%A4%EB%AC%BC%209.6%EC%A1%B0%20%EC%86%8C%ED%99%94%E2%80%A6%E2%80%98%EB%A7%A4%EC%9E%85%20%ED%95%9C%EB%8F%84%20%EC%99%84%ED%99%94%E2%80%99%EC%97%90%20%EB%B0%98%EB%93%B1%20%ED%83%84%EB%A0%A5%EB%B0%9B%EB%82%98",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "16:13",
-   "title": "삼성E&A, 최대주주등 소유주식수 15,504주 감소",
+   "date": "2026-12-03",
+   "time": "15:33",
+   "title": "장중 주요 종목 공시",
    "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1E%26A%2C%20%EC%B5%9C%EB%8C%80%EC%A3%BC%EC%A3%BC%EB%93%B1%20%EC%86%8C%EC%9C%A0%EC%A3%BC%EC%8B%9D%EC%88%98%2015%2C504%EC%A3%BC%20%EA%B0%90%EC%86%8C",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9E%A5%EC%A4%91%20%EC%A3%BC%EC%9A%94%20%EC%A2%85%EB%AA%A9%20%EA%B3%B5%EC%8B%9C",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-01",
-   "time": "15:52",
-   "title": "코스피 외국인 순매수,도 상위20종목",
+   "date": "2026-12-03",
+   "time": "15:21",
+   "title": "삼성E&A, 신용등급 'AA-' 순현금 8980억 증가 효과",
+   "source": "블로터",
+   "summary": "삼성E&A가 기업신용등급 'AA-(안정적)'을 기록했다. 대형 화공 프로젝트의 수익성이 개선되고 공사대금이 유입되면서 9월 말 순현금은 3조7502억원으로 늘었다. 신용평가사들은 내년 1월까지 예정된 7800억원 규모의 자사주 취득을 감당할 여력이...",
+   "url": "https://n.news.naver.com/mnews/article/293/0000094234",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-03",
+   "time": "15:20",
+   "title": "삼성E&A, 국내 신용평가사 2곳서 'AA-' 등급 획득",
+   "source": "아이뉴스24",
+   "summary": "삼성E&A가 국내 주요 신용평가사 두 곳으로부터 건설업계 최고 수준의 신용등급을 획득했다. 해외 대형 프로젝트 수주를 통한 일감 확보와 안정적인 이익 창출 능력 등이 긍정적인 평가를 받았다. 삼성E&A는 지난 2일 한국신용평가와...",
+   "url": "https://n.news.naver.com/mnews/article/031/0001080893",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-03",
+   "time": "14:36",
+   "title": "코스피 하락률 상위 20종목(직전 30분 기준)",
    "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%8420%EC%A2%85%EB%AA%A9",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%ED%95%98%EB%9D%BD%EB%A5%A0%20%EC%83%81%EC%9C%84%2020%EC%A2%85%EB%AA%A9%28%EC%A7%81%EC%A0%84%2030%EB%B6%84%20%EA%B8%B0%EC%A4%80%29",
+   "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-01",
-   "time": "10:55",
-   "title": "MSCI 리밸런싱에 외인 '뭉칫돈'…내년 한진칼·삼성E&A 편입 가시권",
-   "source": "뉴스핌",
+   "date": "2026-12-03",
+   "time": "11:46",
+   "title": "[1203시황레이더] 랩지노믹스, 취약X증후군 진단키트 유럽 기술이전 소식 등",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=MSCI%20%EB%A6%AC%EB%B0%B8%EB%9F%B0%EC%8B%B1%EC%97%90%20%EC%99%B8%EC%9D%B8%20%27%EB%AD%89%EC%B9%AB%EB%8F%88%27%E2%80%A6%EB%82%B4%EB%85%84%20%ED%95%9C%EC%A7%84%EC%B9%BC%C2%B7%EC%82%BC%EC%84%B1E%26A%20%ED%8E%B8%EC%9E%85%20%EA%B0%80%EC%8B%9C%EA%B6%8C",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B1203%EC%8B%9C%ED%99%A9%EB%A0%88%EC%9D%B4%EB%8D%94%5D%20%EB%9E%A9%EC%A7%80%EB%85%B8%EB%AF%B9%EC%8A%A4%2C%20%EC%B7%A8%EC%95%BDX%EC%A6%9D%ED%9B%84%EA%B5%B0%20%EC%A7%84%EB%8B%A8%ED%82%A4%ED%8A%B8%20%EC%9C%A0%EB%9F%BD%20%EA%B8%B0%EC%88%A0%EC%9D%B4%EC%A0%84%20%EC%86%8C%EC%8B%9D%20%EB%93%B1",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "08:49",
-   "title": "[모닝 리포트] \"건설업, AI 데이터센터·공공주택 수주 주목\"",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%AA%A8%EB%8B%9D%20%EB%A6%AC%ED%8F%AC%ED%8A%B8%5D%20%22%EA%B1%B4%EC%84%A4%EC%97%85%2C%20AI%20%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0%C2%B7%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%20%EC%88%98%EC%A3%BC%20%EC%A3%BC%EB%AA%A9%22",
-   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1144,8 +1142,14 @@
  "code": "028050",
  "name": "삼성E&A",
  "market": "KOSPI",
- "as_of": "2026-12-02",
+ "as_of": "2026-12-03",
  "disclosures": [
+  {
+   "date": "2026-12-03",
+   "title": "단일판매ㆍ공급계약체결",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800117",
+   "impact": "긍정"
+  },
   {
    "date": "2026-12-01",
    "title": "최대주주등소유주식변동신고서",
@@ -1172,14 +1176,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-04",
-   -181411.0,
-   261986.0,
-   -340803.0,
-   66900.0,
-   0.41700000000000004
-  ],
   [
    "2026-11-05",
    -506198.0,
@@ -1331,6 +1327,14 @@
    -55797.0,
    60900.0,
    0.4044
+  ],
+  [
+   "2026-12-02",
+   159601.0,
+   -257982.0,
+   -151193.0,
+   61600.0,
+   0.4052
   ]
  ],
  "tracked": true

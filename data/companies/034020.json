@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-25",
-   73500.0
-  ],
-  [
    "2025-11-26",
    77700.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-02",
-   48700.0
+   47950.0
+  ],
+  [
+   "2026-12-03",
+   54700.0
   ]
  ],
  "price": {
-  "close": 48700.0,
-  "r1m": -0.12724014336917566,
-  "r3m": -0.3642297650130548,
-  "pos52": 0.10218253968253968,
+  "close": 54700.0,
+  "r1m": 0.03795066413662229,
+  "r3m": -0.30934343434343436,
+  "pos52": 0.16170634920634921,
   "hi52": 139200.0,
   "lo52": 38400.0,
-  "vol20": 2591906.65,
-  "last_date": "2026-12-02"
+  "vol20": 2677359.4,
+  "last_date": "2026-12-03"
  },
  "quarters": [
   {
@@ -1059,13 +1059,13 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 311953.0,
-  "per": 143.66,
-  "pbr": 4.18,
+  "market_cap_eok": 350387.0,
+  "per": 161.36,
+  "pbr": 4.7,
   "roe": 0.0287,
   "debt_ratio": 1.456,
   "op_margin": 0.0587,
-  "cns_per": 113.52,
+  "cns_per": 127.51,
   "cns_eps": 429.0,
   "target": 100429.0,
   "recomm": 4.0
@@ -1075,73 +1075,74 @@
  "news": [
   {
    "date": "2026-12-03",
-   "time": "07:59",
-   "title": "[증시키워드] '200억 부당이득' 성호전자 급락…현대차·대원전선 '美 모멘텀' 주목",
-   "source": "이투데이",
+   "time": "15:41",
+   "title": "오늘의 인기검색 20종목",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%A6%9D%EC%8B%9C%ED%82%A4%EC%9B%8C%EB%93%9C%5D%20%27200%EC%96%B5%20%EB%B6%80%EB%8B%B9%EC%9D%B4%EB%93%9D%27%20%EC%84%B1%ED%98%B8%EC%A0%84%EC%9E%90%20%EA%B8%89%EB%9D%BD%E2%80%A6%ED%98%84%EB%8C%80%EC%B0%A8%C2%B7%EB%8C%80%EC%9B%90%EC%A0%84%EC%84%A0%20%27%E7%BE%8E%20%EB%AA%A8%EB%A9%98%ED%85%80%27%20%EC%A3%BC%EB%AA%A9",
-   "impact": "주의",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EB%8A%98%EC%9D%98%20%EC%9D%B8%EA%B8%B0%EA%B2%80%EC%83%89%2020%EC%A2%85%EB%AA%A9",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-03",
-   "time": "06:00",
-   "title": "[노트북 너머] 체코 원전, 선수보다 규칙을 돌아볼 때",
-   "source": "이투데이",
+   "time": "14:20",
+   "title": "1억원 이상 매수체결 상위 20 종목(코스피)",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%85%B8%ED%8A%B8%EB%B6%81%20%EB%84%88%EB%A8%B8%5D%20%EC%B2%B4%EC%BD%94%20%EC%9B%90%EC%A0%84%2C%20%EC%84%A0%EC%88%98%EB%B3%B4%EB%8B%A4%20%EA%B7%9C%EC%B9%99%EC%9D%84%20%EB%8F%8C%EC%95%84%EB%B3%BC%20%EB%95%8C",
+   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EC%88%98%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-02",
-   "time": "22:08",
-   "title": "‘경남경영인의 날’ 대상 시상…성금 1억 천만 원 전달",
-   "source": "KBS",
-   "summary": "경남경영자총협회가 오늘(2일) 창원에서 '경남경영인의 날' 기념식을 열었습니다. 올해 경남경영인 대상에는 김동철 두산에너빌리티 부사장과 화인테크놀리지, 산업평화상과 노사협력대상은 오태림 LG전자 책임 등 4명, 현대로템 이용배 대표 등...",
-   "url": "https://n.news.naver.com/mnews/article/056/0012305875",
+   "date": "2026-12-03",
+   "time": "13:30",
+   "title": "[동정] 최원호 원안위원장, 신한울 3·4호기 주요기기 제작 현장 점검",
+   "source": "연합뉴스",
+   "summary": "▲ 최원호 원자력안전위원회 위원장은 3일 경남 창원시 두산에너빌리티를 방문해 현재 건설 중인 신한울 3·4호기에 공급될 주요 기기가 안전하게 제작되고 있는지 점검했다. 최 위원장은 제작 과정에서 기술기준·설계요건이 충족되고 있는지...",
+   "url": "https://n.news.naver.com/mnews/article/001/0016478736",
    "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-12-02",
-   "time": "18:40",
-   "title": "“코스피 올랐다는데 내 주식 왜 이래?” 반도체주만 신났다…10개 중 8개는 지지부진 [투자360]",
-   "source": "헤럴드경제",
+   "date": "2026-12-03",
+   "time": "12:14",
+   "title": "두산에너빌리티(주) 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(상승)",
+   "source": "공시",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%9C%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%98%AC%EB%9E%90%EB%8B%A4%EB%8A%94%EB%8D%B0%20%EB%82%B4%20%EC%A3%BC%EC%8B%9D%20%EC%99%9C%20%EC%9D%B4%EB%9E%98%3F%E2%80%9D%20%EB%B0%98%EB%8F%84%EC%B2%B4%EC%A3%BC%EB%A7%8C%20%EC%8B%A0%EB%82%AC%EB%8B%A4%E2%80%A610%EA%B0%9C%20%EC%A4%91%208%EA%B0%9C%EB%8A%94%20%EC%A7%80%EC%A7%80%EB%B6%80%EC%A7%84%20%5B%ED%88%AC%EC%9E%90360%5D",
-   "impact": "주의",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0%28%EC%A3%BC%29%20%EC%A3%BC%EC%8B%9D%EC%84%A0%EB%AC%BC%E3%86%8D%EC%A3%BC%EC%8B%9D%EC%98%B5%EC%85%98%202%EB%8B%A8%EA%B3%84%20%EA%B0%80%EA%B2%A9%EC%A0%9C%ED%95%9C%ED%8F%AD%20%ED%99%95%EB%8C%80%EC%9A%94%EA%B1%B4%20%EB%8F%84%EB%8B%AC%28%EC%83%81%EC%8A%B9%29",
+   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-02",
-   "time": "17:26",
-   "title": "경남경총, ‘제3회 경남경영인의 날’ 개최",
-   "source": "헤럴드경제",
+   "date": "2026-12-03",
+   "time": "10:22",
+   "title": "[장중수급포착] 두산에너빌리티, 외국인/기관 동시 순매수… 주가 +5.75%",
+   "source": "뉴스핌",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B2%BD%EB%82%A8%EA%B2%BD%EC%B4%9D%2C%20%E2%80%98%EC%A0%9C3%ED%9A%8C%20%EA%B2%BD%EB%82%A8%EA%B2%BD%EC%98%81%EC%9D%B8%EC%9D%98%20%EB%82%A0%E2%80%99%20%EA%B0%9C%EC%B5%9C",
-   "impact": "중립",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8/%EA%B8%B0%EA%B4%80%20%EB%8F%99%EC%8B%9C%20%EC%88%9C%EB%A7%A4%EC%88%98%E2%80%A6%20%EC%A3%BC%EA%B0%80%20%2B5.75%25",
+   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-02",
-   "time": "14:30",
-   "title": "SNT에너지, 두산에너빌과 ‘645억원 배열회수보일러’ 공급",
-   "source": "중앙일보",
-   "summary": "SNT에너지가 두산에너빌리티와 컨소시엄을 구성해 한국남부발전이 발주한 고양창릉복합발전소 건설사업의 645억원 규모 배열회수보일러(HRSG) 공급 계약을 체결했다. 이번 사업은 노후 석탄화력발전소인 하동화력 4호기를 대체하기 위해 경기도...",
-   "url": "https://n.news.naver.com/mnews/article/025/0003569549",
+   "date": "2026-12-03",
+   "time": "09:10",
+   "title": "자이에스앤디(317400) +4.76%, 지엔씨에너지 +3.13%, 한화엔진 +2.95%, 두산에너빌리티 +2.87%, SK이터닉스 +2.45%",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9E%90%EC%9D%B4%EC%97%90%EC%8A%A4%EC%95%A4%EB%94%94%28317400%29%20%2B4.76%25%2C%20%EC%A7%80%EC%97%94%EC%94%A8%EC%97%90%EB%84%88%EC%A7%80%20%2B3.13%25%2C%20%ED%95%9C%ED%99%94%EC%97%94%EC%A7%84%20%2B2.95%25%2C%20%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0%20%2B",
    "impact": "중립",
-   "auto": true
+   "auto": true,
+   "kind": "뉴스"
   }
  ],
  "code": "034020",
  "name": "두산에너빌리티",
  "market": "KOSPI",
- "as_of": "2026-12-02",
+ "as_of": "2026-12-03",
  "disclosures": [
   {
    "date": "2026-11-30",
@@ -1157,14 +1158,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-04",
-   318331.0,
-   -132621.0,
-   -186333.0,
-   53100.0,
-   0.2202
-  ],
   [
    "2026-11-05",
    -211691.0,
@@ -1316,6 +1309,14 @@
    113383.0,
    49200.0,
    0.22149999999999997
+  ],
+  [
+   "2026-12-02",
+   -39377.0,
+   -185069.0,
+   219542.0,
+   47950.0,
+   0.2216
   ]
  ],
  "tracked": true

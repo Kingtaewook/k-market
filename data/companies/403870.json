@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-25",
-   28250.0
-  ],
-  [
    "2025-11-26",
    28800.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-02",
-   43750.0
+   42950.0
+  ],
+  [
+   "2026-12-03",
+   45000.0
   ]
  ],
  "price": {
-  "close": 43750.0,
-  "r1m": 0.010392609699769073,
-  "r3m": -0.13194444444444442,
-  "pos52": 0.2525174283501162,
+  "close": 45000.0,
+  "r1m": 0.11248454882571068,
+  "r3m": -0.10358565737051795,
+  "pos52": 0.27188226181254843,
   "hi52": 92000.0,
   "lo52": 27450.0,
-  "vol20": 1893454.6,
-  "last_date": "2026-12-02"
+  "vol20": 1925279.85,
+  "last_date": "2026-12-03"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 36006.0,
-  "per": 40.89,
-  "pbr": 10.82,
-  "dividend_yield": 0.012,
+  "market_cap_eok": 37035.0,
+  "per": 42.06,
+  "pbr": 11.12,
+  "dividend_yield": 0.011399999999999999,
   "roe": 0.2893,
   "debt_ratio": 0.3925,
   "op_margin": 0.5396,
-  "cns_per": 30.94,
+  "cns_per": 31.82,
   "cns_eps": 1414.0,
   "target": 72800.0,
   "recomm": 4.0
@@ -1074,6 +1074,39 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-03",
+   "time": "12:12",
+   "title": "HPSP(403870) 소폭 상승세 +3.08%",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=HPSP%28403870%29%20%EC%86%8C%ED%8F%AD%20%EC%83%81%EC%8A%B9%EC%84%B8%20%2B3.08%25",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "11:03",
+   "title": "외국계 순매수,도 상위종목(코스닥) 금액기준",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29%20%EA%B8%88%EC%95%A1%EA%B8%B0%EC%A4%80",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "09:47",
+   "title": "외인·기관 유입에 코스피 5400 돌파, 양대시장 1%대 상승",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EC%9D%B8%C2%B7%EA%B8%B0%EA%B4%80%20%EC%9C%A0%EC%9E%85%EC%97%90%20%EC%BD%94%EC%8A%A4%ED%94%BC%205400%20%EB%8F%8C%ED%8C%8C%2C%20%EC%96%91%EB%8C%80%EC%8B%9C%EC%9E%A5%201%25%EB%8C%80%20%EC%83%81%EC%8A%B9",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-02",
    "time": "16:18",
@@ -1106,45 +1139,12 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "14:20",
-   "title": "1억원 이상 매수체결 상위 20 종목(코스닥)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EC%88%98%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "11:31",
-   "title": "[장중수급포착] HPSP, 외국인/기관 동시 순매수… 주가 +8.75%",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20HPSP%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8/%EA%B8%B0%EA%B4%80%20%EB%8F%99%EC%8B%9C%20%EC%88%9C%EB%A7%A4%EC%88%98%E2%80%A6%20%EC%A3%BC%EA%B0%80%20%2B8.75%25",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "11:18",
-   "title": "코스피, 2%대 오르며 5,400선 등락…외인, 1조원 이상 순매수",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%202%25%EB%8C%80%20%EC%98%A4%EB%A5%B4%EB%A9%B0%205%2C400%EC%84%A0%20%EB%93%B1%EB%9D%BD%E2%80%A6%EC%99%B8%EC%9D%B8%2C%201%EC%A1%B0%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EC%88%9C%EB%A7%A4%EC%88%98",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "403870",
  "name": "HPSP",
  "market": "KOSDAQ GLOBAL",
- "as_of": "2026-12-02",
+ "as_of": "2026-12-03",
  "disclosures": [
   {
    "date": "2026-11-30",
@@ -1154,14 +1154,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-04",
-   23489.0,
-   48867.0,
-   -55857.0,
-   41350.0,
-   0.3296
-  ],
   [
    "2026-11-05",
    42125.0,
@@ -1313,6 +1305,14 @@
    -49524.0,
    42300.0,
    0.299
+  ],
+  [
+   "2026-12-02",
+   101673.0,
+   70205.0,
+   -369763.0,
+   42950.0,
+   0.3003
   ]
  ],
  "tracked": true

@@ -47,12 +47,12 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 20788.0,
-  "per": 24.13,
-  "cns_per": 19.59,
+  "market_cap_eok": 21757.0,
+  "per": 25.25,
+  "cns_per": 20.51,
   "cns_eps": 3282.0,
-  "pbr": 1.32,
-  "dividend_yield": 0.0077,
+  "pbr": 1.38,
+  "dividend_yield": 0.0078000000000000005,
   "target": 95000.0,
   "recomm": 4.0,
   "roe": 0.0594,
@@ -289,10 +289,6 @@
  "tracked": true,
  "as_of": "2026-12-03",
  "history": [
-  [
-   "2025-11-25",
-   32850.0
-  ],
   [
    "2025-11-26",
    33600.0
@@ -1287,18 +1283,22 @@
   ],
   [
    "2026-12-02",
-   64300.0
+   62200.0
+  ],
+  [
+   "2026-12-03",
+   67300.0
   ]
  ],
  "price": {
-  "close": 64300.0,
-  "r1m": 0.34942287513116477,
-  "r3m": -0.05441176470588238,
-  "pos52": 0.5927750410509032,
+  "close": 67300.0,
+  "r1m": 0.40062434963579596,
+  "r3m": 0.02124430955993928,
+  "pos52": 0.6420361247947455,
   "hi52": 89100.0,
   "lo52": 28200.0,
-  "vol20": 483614.15,
-  "last_date": "2026-12-02"
+  "vol20": 482954.0,
+  "last_date": "2026-12-03"
  },
  "disclosures": [
   {
@@ -1321,14 +1321,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-04",
-   1798.0,
-   1654.0,
-   1493.0,
-   49000.0,
-   0.147
-  ],
   [
    "2026-11-05",
    -89104.0,
@@ -1480,9 +1472,50 @@
    -32540.0,
    65600.0,
    0.1433
+  ],
+  [
+   "2026-12-02",
+   67276.0,
+   -53952.0,
+   -12826.0,
+   62200.0,
+   0.1461
   ]
  ],
  "news": [
+  {
+   "date": "2026-12-03",
+   "time": "13:36",
+   "title": "코스피 상승률 상위 20종목(직전 30분 기준)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%83%81%EC%8A%B9%EB%A5%A0%20%EC%83%81%EC%9C%84%2020%EC%A2%85%EB%AA%A9%28%EC%A7%81%EC%A0%84%2030%EB%B6%84%20%EA%B8%B0%EC%A4%80%29",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "10:35",
+   "title": "NHN(181710) 소폭 상승세 +3.11%",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=NHN%28181710%29%20%EC%86%8C%ED%8F%AD%20%EC%83%81%EC%8A%B9%EC%84%B8%20%2B3.11%25",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "10:24",
+   "title": "엔씨 '리니지 클래식', 일본 시장 진출…5일 정식 출시",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%94%EC%94%A8%20%27%EB%A6%AC%EB%8B%88%EC%A7%80%20%ED%81%B4%EB%9E%98%EC%8B%9D%27%2C%20%EC%9D%BC%EB%B3%B8%20%EC%8B%9C%EC%9E%A5%20%EC%A7%84%EC%B6%9C%E2%80%A65%EC%9D%BC%20%EC%A0%95%EC%8B%9D%20%EC%B6%9C%EC%8B%9C",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-03",
    "time": "08:01",
@@ -1512,38 +1545,6 @@
    "source": "IRGO",
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=NHN%2C%202026%20%EC%82%BC%EC%84%B1%EC%A6%9D%EA%B6%8C%20AIDC%20Corporate%20Day",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "16:30",
-   "title": "[예매처의 진화]① 438억 수혈받은 NHN링크…공연 제작사까지 품었다",
-   "source": "블로터",
-   "summary": "티켓 판매를 넘어 새로운 수익원을 찾는 예매 플랫폼들의 사업 확장 전략과 공연 시장의 변화를 살펴봅니다. NHN이 계열사 출자 자금을 NHN링크에 집중하며 공연 콘텐츠 제작으로 사업 영역을 확대하고 있다. 기존 티켓 유통에 머물던 NHN링크가...",
-   "url": "https://n.news.naver.com/mnews/article/293/0000094171",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-02",
-   "time": "10:06",
-   "title": "코스피 하락률 상위 20종목(직전 30분 기준)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%ED%95%98%EB%9D%BD%EB%A5%A0%20%EC%83%81%EC%9C%84%2020%EC%A2%85%EB%AA%A9%28%EC%A7%81%EC%A0%84%2030%EB%B6%84%20%EA%B8%B0%EC%A4%80%29",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "09:39",
-   "title": "[IR일정] NHN, 2026 삼성증권 AIDC Corporate Day",
-   "source": "IRGO",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5BIR%EC%9D%BC%EC%A0%95%5D%20NHN%2C%202026%20%EC%82%BC%EC%84%B1%EC%A6%9D%EA%B6%8C%20AIDC%20Corporate%20Day",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"

@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-25",
-   99300.0
-  ],
-  [
    "2025-11-26",
    102800.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-02",
-   195500.0
+   192000.0
+  ],
+  [
+   "2026-12-03",
+   201000.0
   ]
  ],
  "price": {
-  "close": 195500.0,
-  "r1m": -0.15000000000000002,
-  "r3m": -0.219560878243513,
-  "pos52": 0.34142752023546724,
+  "close": 201000.0,
+  "r1m": -0.09459459459459463,
+  "r3m": -0.19599999999999995,
+  "pos52": 0.36166298749080206,
   "hi52": 374500.0,
   "lo52": 102700.0,
-  "vol20": 18528183.3,
-  "last_date": "2026-12-02"
+  "vol20": 18012720.85,
+  "last_date": "2026-12-03"
  },
  "quarters": [
   {
@@ -1059,15 +1059,15 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 11429475.0,
-  "per": 6.15,
-  "pbr": 2.1,
-  "dividend_yield": 0.030600000000000002,
+  "market_cap_eok": 11751020.0,
+  "per": 6.32,
+  "pbr": 2.16,
+  "dividend_yield": 0.030299999999999997,
   "roe": 0.4226,
   "debt_ratio": 0.2894,
   "op_margin": 0.5503,
-  "cns_per": 4.3,
-  "cns_eps": 45515.0,
+  "cns_per": 4.42,
+  "cns_eps": 45487.0,
   "target": 458182.0,
   "recomm": 4.0
  },
@@ -1079,70 +1079,76 @@
    "time": null,
    "title": "임원ㆍ주요주주특정증권등소유상황보고서",
    "source": "DART 공시",
-   "summary": "허련",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000449",
+   "summary": "박충신",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000080",
    "impact": "중립",
    "auto": true,
    "kind": "공시"
   },
   {
    "date": "2026-12-03",
-   "time": "08:19",
-   "title": "[AI MY 증시전망] AI 반도체주 주춤한 뉴욕증시…국내 증시 상승 탄력 시험대",
-   "source": "뉴스핌",
+   "time": "15:41",
+   "title": "넥슨, 삼성전자 新게임 생태계 첫 파트너로…'플레이커넥트' 공개",
+   "source": "데일리e스포츠",
+   "summary": "넥슨이 삼성전자가 갤럭시 기본 앱을 중심으로 선보이는 신규 게임 서비스의 첫 파트너로 참여해 게임과 일상을 연결하는 새로운 게임 서비스 생태계 구축에 나선다. 넥슨과 삼성전자는 3일 서울 서초구 삼성 강남에서 미디어 브리핑을 개최하고 신규...",
+   "url": "https://n.news.naver.com/mnews/article/347/0000196927",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-03",
+   "time": "15:41",
+   "title": "오늘의 인기검색 20종목",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5BAI%20MY%20%EC%A6%9D%EC%8B%9C%EC%A0%84%EB%A7%9D%5D%20AI%20%EB%B0%98%EB%8F%84%EC%B2%B4%EC%A3%BC%20%EC%A3%BC%EC%B6%A4%ED%95%9C%20%EB%89%B4%EC%9A%95%EC%A6%9D%EC%8B%9C%E2%80%A6%EA%B5%AD%EB%82%B4%20%EC%A6%9D%EC%8B%9C%20%EC%83%81%EC%8A%B9%20%ED%83%84%EB%A0%A5%20%EC%8B%9C%ED%97%98%EB%8C%80",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EB%8A%98%EC%9D%98%20%EC%9D%B8%EA%B8%B0%EA%B2%80%EC%83%89%2020%EC%A2%85%EB%AA%A9",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "15:40",
+   "title": "코스피, 3% 급등해 5500선 돌파…'20만 전자·130만 닉스'",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%203%25%20%EA%B8%89%EB%93%B1%ED%95%B4%205500%EC%84%A0%20%EB%8F%8C%ED%8C%8C%E2%80%A6%2720%EB%A7%8C%20%EC%A0%84%EC%9E%90%C2%B7130%EB%A7%8C%20%EB%8B%89%EC%8A%A4%27",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-03",
-   "time": "08:12",
-   "title": "‘삼전닉스’ 프리마켓 동반 약세…美 AI주 조정에 숨 고르기",
-   "source": "디지털타임스",
-   "summary": "간밤 뉴욕 증시에서 엔비디아를 비롯한 인공지능(AI) 및 반도체 관련주가 약세를 보이면서 국내 반도체 대형주도 장 초반 내림세로 출발했다. 최근 5거래일 연속 상승에 따른 피로감이 누적된 가운데 대외 악재가 겹치며 숨 고르기에 들어가는...",
-   "url": "https://n.news.naver.com/mnews/article/029/0003062529",
-   "impact": "주의",
-   "auto": true
-  },
-  {
-   "date": "2026-12-03",
-   "time": "08:11",
-   "title": "삼성전자 장애인 고용 2천명 돌파…50대 그룹 계열사 2년 연속 증가",
-   "source": "SBS Biz",
-   "summary": "국내 50대 그룹 주요 계열사의 장애인 고용 인원이 2년 연속 증가한 것으로 나타났습니다. 삼성전자와 현대자동차, SK하이닉스, 기아 등 4개 기업은 장애인 직원을 1천명 이상 고용했고, 삼성전자는 유일하게 2천명을 넘어섰습니다....",
-   "url": "https://n.news.naver.com/mnews/article/374/0000547368",
-   "impact": "긍정",
-   "auto": true
-  },
-  {
-   "date": "2026-12-03",
-   "time": "08:11",
-   "title": "'i'에 담은 AI 승부수…삼성, CES 2027서 DX 비전 띄운다",
-   "source": "전자신문",
-   "summary": "삼성전자가 세계 최대 IT·가전 전시회 'CES 2027' 개막에 앞서 '더 퍼스트 룩(The First Look)' 행사를 열고 DX부문의 새 비전과 신제품을 대거 공개한다. TV·가전·모바일을 하나로 연결한 맞춤형 라이프스타일 경험을 앞세워 새해 AI 가전 경쟁의 포문을...",
-   "url": "https://n.news.naver.com/mnews/article/030/0003492650",
+   "time": "15:39",
+   "title": "외국인 매수에 '20만전자' 회복…SK하이닉스 3%↑[핫스탁](종합)",
+   "source": "뉴시스",
+   "summary": "삼성전자와 SK하이닉스가 동반 상승했다. 특히 삼성전자의 경우 간밤 미국 뉴욕증시에서 기술주가 부진한 흐름을 보였음에도 외국인 매수세가 유입되며 주가 20만원선을 회복했다. 3일 한국거래소에 따르면 삼성전자는 전일 대비...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014362253",
    "impact": "중립",
    "auto": true
   },
   {
    "date": "2026-12-03",
-   "time": "08:06",
-   "title": "KB證, “BAAJA 법안 美 하원 통과로 ‘삼전·닉스’ 실적 기대↑”",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=KB%E8%AD%89%2C%20%E2%80%9CBAAJA%20%EB%B2%95%EC%95%88%20%E7%BE%8E%20%ED%95%98%EC%9B%90%20%ED%86%B5%EA%B3%BC%EB%A1%9C%20%E2%80%98%EC%82%BC%EC%A0%84%C2%B7%EB%8B%89%EC%8A%A4%E2%80%99%20%EC%8B%A4%EC%A0%81%20%EA%B8%B0%EB%8C%80%E2%86%91%E2%80%9D",
+   "time": "15:37",
+   "title": "\"이틀 먼저 오세요\" 삼성 신제품 쏟아진다…사장단도 출격",
+   "source": "한국경제",
+   "summary": "삼성전자가 내년 세계 최대 정보기술(IT)·가전 전시회 'CES 2027' 개막에 앞서 단독 행사를 열고 혁신 기술과 신제품을 대거 공개한다. 삼성전자는 이번 행사에서 디바이스경험(DX)부문의 새로운 비전도 제시한다. 노태문 삼성전자 대표이사 사장이...",
+   "url": "https://n.news.naver.com/mnews/article/015/0005361581",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
+   "auto": true
   }
  ],
  "code": "005930",
  "name": "삼성전자",
  "market": "KOSPI",
- "as_of": "2026-12-02",
+ "as_of": "2026-12-03",
  "disclosures": [
+  {
+   "date": "2026-12-03",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000080",
+   "impact": "중립"
+  },
   {
    "date": "2026-12-03",
    "title": "임원ㆍ주요주주특정증권등소유상황보고서",
@@ -1172,23 +1178,9 @@
    "title": "임원ㆍ주요주주특정증권등소유상황보고서",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000050",
    "impact": "중립"
-  },
-  {
-   "date": "2026-12-02",
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000003",
-   "impact": "중립"
   }
  ],
  "flows": [
-  [
-   "2026-11-04",
-   -3828533.0,
-   770856.0,
-   3260043.0,
-   221500.0,
-   0.4606
-  ],
   [
    "2026-11-05",
    -5772197.0,
@@ -1340,6 +1332,14 @@
    -2697444.0,
    194800.0,
    0.4604
+  ],
+  [
+   "2026-12-02",
+   1255230.0,
+   73179.0,
+   -1256141.0,
+   192000.0,
+   0.4606
   ]
  ],
  "tracked": true

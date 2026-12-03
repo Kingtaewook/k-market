@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-25",
-   413500.0
-  ],
-  [
    "2025-11-26",
    435500.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-02",
-   319500.0
+   318500.0
+  ],
+  [
+   "2026-12-03",
+   326500.0
   ]
  ],
  "price": {
-  "close": 319500.0,
-  "r1m": -0.10629370629370627,
-  "r3m": -0.08057553956834529,
-  "pos52": 0.15839243498817968,
+  "close": 326500.0,
+  "r1m": -0.04810495626822153,
+  "r3m": -0.10670314637482903,
+  "pos52": 0.19148936170212766,
   "hi52": 497500.0,
   "lo52": 286000.0,
-  "vol20": 693413.15,
-  "last_date": "2026-12-02"
+  "vol20": 680518.3,
+  "last_date": "2026-12-03"
  },
  "quarters": [
   {
@@ -1059,12 +1059,12 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 747630.0,
-  "pbr": 3.97,
+  "market_cap_eok": 764010.0,
+  "pbr": 4.05,
   "roe": -0.1225,
   "debt_ratio": 1.7077,
   "op_margin": 0.0784,
-  "cns_per": -67.73,
+  "cns_per": -69.22,
   "cns_eps": -4717.0,
   "target": 507571.0,
   "recomm": 3.95
@@ -1074,65 +1074,64 @@
  "news": [
   {
    "date": "2026-12-03",
-   "time": "08:00",
-   "title": "[LG 재무조직 변천사] CEO 유임 속 'CFO 세대교체'…재무 중심 경영 힘 싣기",
-   "source": "딜사이트",
+   "time": "15:40",
+   "title": "코스피, 3% 급등해 5500선 돌파…'20만 전자·130만 닉스'",
+   "source": "한국경제신문",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5BLG%20%EC%9E%AC%EB%AC%B4%EC%A1%B0%EC%A7%81%20%EB%B3%80%EC%B2%9C%EC%82%AC%5D%20CEO%20%EC%9C%A0%EC%9E%84%20%EC%86%8D%20%27CFO%20%EC%84%B8%EB%8C%80%EA%B5%90%EC%B2%B4%27%E2%80%A6%EC%9E%AC%EB%AC%B4%20%EC%A4%91%EC%8B%AC%20%EA%B2%BD%EC%98%81%20%ED%9E%98%20%EC%8B%A3%EA%B8%B0",
-   "impact": "중립",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%203%25%20%EA%B8%89%EB%93%B1%ED%95%B4%205500%EC%84%A0%20%EB%8F%8C%ED%8C%8C%E2%80%A6%2720%EB%A7%8C%20%EC%A0%84%EC%9E%90%C2%B7130%EB%A7%8C%20%EB%8B%89%EC%8A%A4%27",
+   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-02",
-   "time": "19:57",
-   "title": "엘앤에프, 해외 CB 발행 추진…“중장기 재무안전성 강화”",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%98%EC%95%A4%EC%97%90%ED%94%84%2C%20%ED%95%B4%EC%99%B8%20CB%20%EB%B0%9C%ED%96%89%20%EC%B6%94%EC%A7%84%E2%80%A6%E2%80%9C%EC%A4%91%EC%9E%A5%EA%B8%B0%20%EC%9E%AC%EB%AC%B4%EC%95%88%EC%A0%84%EC%84%B1%20%EA%B0%95%ED%99%94%E2%80%9D",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "18:40",
-   "title": "“코스피 올랐다는데 내 주식 왜 이래?” 반도체주만 신났다…10개 중 8개는 지지부진 [투자360]",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%9C%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%98%AC%EB%9E%90%EB%8B%A4%EB%8A%94%EB%8D%B0%20%EB%82%B4%20%EC%A3%BC%EC%8B%9D%20%EC%99%9C%20%EC%9D%B4%EB%9E%98%3F%E2%80%9D%20%EB%B0%98%EB%8F%84%EC%B2%B4%EC%A3%BC%EB%A7%8C%20%EC%8B%A0%EB%82%AC%EB%8B%A4%E2%80%A610%EA%B0%9C%20%EC%A4%91%208%EA%B0%9C%EB%8A%94%20%EC%A7%80%EC%A7%80%EB%B6%80%EC%A7%84%20%5B%ED%88%AC%EC%9E%90360%5D",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "18:28",
-   "title": "[단독]LG엔솔, 中 신저우방 투자금 회수…공급 관계는 유지",
+   "date": "2026-12-03",
+   "time": "14:07",
+   "title": "SK이노, 신규 임원 42%가 80년대생…에너지솔루션 조직 강화",
    "source": "이데일리",
-   "summary": "이 기사는 2026년12월02일 17시26분에 마켓인 프리미엄 콘텐츠로 선공개 되었습니다. LG에너지솔루션(373220)(LG엔솔)이 중국 전해액 제조사 신저우방(新宙邦)의 폴란드 법인에 넣은 지분 투자를 거둬들이는 절차에 들어갔다. 5년 매각제한이 풀리자...",
-   "url": "https://n.news.naver.com/mnews/article/018/0006419206",
+   "summary": "SK이노베이션이 최고경영진과 부문장급 리더십을 절반 가까이 교체하는 대대적인 인적 쇄신에 나섰다. 사업 포트폴리오 재편을 마무리한 SK이노베이션은 정유·석유화학 등 기존 사업의 경쟁력을 높이는 동시에 전기·액화천연가스(LNG)...",
+   "url": "https://n.news.naver.com/mnews/article/018/0006419695",
    "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-12-02",
-   "time": "18:13",
-   "title": "차세대 배터리 격전지 바다…中잰걸음, 韓 신중 모드",
-   "source": "이데일리",
+   "date": "2026-12-03",
+   "time": "14:03",
+   "title": "K배터리 美 ESS 생산 본격화…북미 시장 정조준",
+   "source": "머니투데이",
+   "summary": "삼성SDI가 LFP(리튬·인산·철) 배터리를 적용한 ESS(에너지저장장치) 제품을 출하했다. 이로써 국내 배터리 3사(LG에너지솔루션·삼성SDI·SK온)의 미국 ESS 시장 공략이 본격화되고 있다. 전기차 시장 성장세가 둔화하고 있는 가운데 ESS로 새로운...",
+   "url": "https://n.news.naver.com/mnews/article/008/0005450320",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-03",
+   "time": "11:40",
+   "title": "[리더십] 구광모 LG그룹 회장, 실리 택한 8년…이제는 AI 승부수",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%B0%A8%EC%84%B8%EB%8C%80%20%EB%B0%B0%ED%84%B0%EB%A6%AC%20%EA%B2%A9%EC%A0%84%EC%A7%80%20%EB%B0%94%EB%8B%A4%E2%80%A6%E4%B8%AD%EC%9E%B0%EA%B1%B8%EC%9D%8C%2C%20%E9%9F%93%20%EC%8B%A0%EC%A4%91%20%EB%AA%A8%EB%93%9C",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%A6%AC%EB%8D%94%EC%8B%AD%5D%20%EA%B5%AC%EA%B4%91%EB%AA%A8%20LG%EA%B7%B8%EB%A3%B9%20%ED%9A%8C%EC%9E%A5%2C%20%EC%8B%A4%EB%A6%AC%20%ED%83%9D%ED%95%9C%208%EB%85%84%E2%80%A6%EC%9D%B4%EC%A0%9C%EB%8A%94%20AI%20%EC%8A%B9%EB%B6%80%EC%88%98",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-02",
-   "time": "17:52",
-   "title": "[마감시황] 코스피, 외국인 매수에 5거래일 연속 상승…5340선 회복",
-   "source": "뉴스핌",
+   "date": "2026-12-03",
+   "time": "11:22",
+   "title": "코스피, 2%대로 상승폭 확대…5,500선 탈환 시도",
+   "source": "연합뉴스",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%A7%88%EA%B0%90%EC%8B%9C%ED%99%A9%5D%20%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EB%A7%A4%EC%88%98%EC%97%90%205%EA%B1%B0%EB%9E%98%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%83%81%EC%8A%B9%E2%80%A65340%EC%84%A0%20%ED%9A%8C%EB%B3%B5",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%202%25%EB%8C%80%EB%A1%9C%20%EC%83%81%EC%8A%B9%ED%8F%AD%20%ED%99%95%EB%8C%80%E2%80%A65%2C500%EC%84%A0%20%ED%83%88%ED%99%98%20%EC%8B%9C%EB%8F%84",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "10:33",
+   "title": "엔비디아 3% 내렸는데 ‘삼전닉스’ 동반 상승…코스닥 2%대 강세",
+   "source": "매일경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%94%EB%B9%84%EB%94%94%EC%95%84%203%25%20%EB%82%B4%EB%A0%B8%EB%8A%94%EB%8D%B0%20%E2%80%98%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4%E2%80%99%20%EB%8F%99%EB%B0%98%20%EC%83%81%EC%8A%B9%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%202%25%EB%8C%80%20%EA%B0%95%EC%84%B8",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
@@ -1141,7 +1140,7 @@
  "code": "373220",
  "name": "LG에너지솔루션",
  "market": "KOSPI",
- "as_of": "2026-12-02",
+ "as_of": "2026-12-03",
  "disclosures": [
   {
    "date": "2026-12-01",
@@ -1181,14 +1180,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-04",
-   -94941.0,
-   35682.0,
-   56797.0,
-   358000.0,
-   0.053899999999999997
-  ],
   [
    "2026-11-05",
    1342.0,
@@ -1340,6 +1331,14 @@
    -16466.0,
    324500.0,
    0.0547
+  ],
+  [
+   "2026-12-02",
+   9267.0,
+   -11745.0,
+   5578.0,
+   318500.0,
+   0.0548
   ]
  ],
  "tracked": true

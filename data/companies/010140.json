@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-25",
-   24800.0
-  ],
-  [
    "2025-11-26",
    25350.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-02",
-   16200.0
+   16040.0
+  ],
+  [
+   "2026-12-03",
+   16600.0
   ]
  ],
  "price": {
-  "close": 16200.0,
-  "r1m": -0.057043073341094264,
-  "r3m": -0.18756268806419263,
-  "pos52": 0.1223648029330889,
+  "close": 16600.0,
+  "r1m": -0.04487917146144993,
+  "r3m": -0.233256351039261,
+  "pos52": 0.14069660861594868,
   "hi52": 35350.0,
   "lo52": 13530.0,
-  "vol20": 3919852.6,
-  "last_date": "2026-12-02"
+  "vol20": 4008386.55,
+  "last_date": "2026-12-03"
  },
  "quarters": [
   {
@@ -1059,13 +1059,13 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 142560.0,
-  "per": 15.94,
-  "pbr": 3.31,
+  "market_cap_eok": 146080.0,
+  "per": 16.34,
+  "pbr": 3.39,
   "roe": 0.2187,
   "debt_ratio": 2.8879,
   "op_margin": 0.1074,
-  "cns_per": 13.03,
+  "cns_per": 13.35,
   "cns_eps": 1243.0,
   "target": 28333.0,
   "recomm": 4.0
@@ -1074,50 +1074,7 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-02",
-   "time": "20:19",
-   "title": "선박 한 척당 170억 떼줘…中추격 막으려면 ‘한국형 화물창’ 시급",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%84%A0%EB%B0%95%20%ED%95%9C%20%EC%B2%99%EB%8B%B9%20170%EC%96%B5%20%EB%96%BC%EC%A4%98%E2%80%A6%E4%B8%AD%EC%B6%94%EA%B2%A9%20%EB%A7%89%EC%9C%BC%EB%A0%A4%EB%A9%B4%20%E2%80%98%ED%95%9C%EA%B5%AD%ED%98%95%20%ED%99%94%EB%AC%BC%EC%B0%BD%E2%80%99%20%EC%8B%9C%EA%B8%89",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "18:50",
-   "title": "‘1년 무사고’ 삼성重 LNG 화물창…佛 독점 판 깬다",
-   "source": "서울경제",
-   "summary": "조선 업계가 프랑스 기업이 사실상 독점해온 액화천연가스(LNG) 화물창의 기술 자립에 도전하고 있다. 서울경제신문은 삼성중공업이 독자 개발한 한국형 화물창을 탑재한 LNG 운반선이 411일째 무사고 운항을 이어가는 현장을 국내 언론 최초로...",
-   "url": "https://n.news.naver.com/mnews/article/011/0004688753",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-02",
-   "time": "18:37",
-   "title": "영하 160도 견딘 ‘바다 위 보온병’…바닷길 38번 오가며 결빙 ‘0’",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%81%ED%95%98%20160%EB%8F%84%20%EA%B2%AC%EB%94%98%20%E2%80%98%EB%B0%94%EB%8B%A4%20%EC%9C%84%20%EB%B3%B4%EC%98%A8%EB%B3%91%E2%80%99%E2%80%A6%EB%B0%94%EB%8B%B7%EA%B8%B8%2038%EB%B2%88%20%EC%98%A4%EA%B0%80%EB%A9%B0%20%EA%B2%B0%EB%B9%99%20%E2%80%980%E2%80%99",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "18:31",
-   "title": "‘나비스호’로 본 中조선 인해전술… 韓, 초격차만이 살길",
-   "source": "파이낸셜",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%98%EB%82%98%EB%B9%84%EC%8A%A4%ED%98%B8%E2%80%99%EB%A1%9C%20%EB%B3%B8%20%E4%B8%AD%EC%A1%B0%EC%84%A0%20%EC%9D%B8%ED%95%B4%EC%A0%84%EC%88%A0%E2%80%A6%20%E9%9F%93%2C%20%EC%B4%88%EA%B2%A9%EC%B0%A8%EB%A7%8C%EC%9D%B4%20%EC%82%B4%EA%B8%B8",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "time": "15:03",
    "title": "외국계 순매수,도 상위종목(코스피) 수량기준",
    "source": "인포스탁",
@@ -1128,12 +1085,55 @@
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-02",
-   "time": "14:54",
-   "title": "배 만드는 삼성중공업, 삼성전자發 매출 1년 새 55배나 급증한 까닭은",
+   "date": "2026-12-03",
+   "time": "14:34",
+   "title": "삼성重, 조선업 불황 당시 임금 반납 퇴직자에 임금 재지급",
+   "source": "뉴스1",
+   "summary": "삼성중공업(010140)이 국내 조선업 불황 당시 임금을 자발적으로 반납했던 퇴직자들에게 반납분을 돌려주기로 결정했다. 3일 조선업계에 따르면 삼성중공업은 임금 반납 퇴직자들에게 내년 1분기 중으로 당시 반납 임금의 지급 절차를 진행한다는...",
+   "url": "https://n.news.naver.com/mnews/article/421/0009325304",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-03",
+   "time": "12:22",
+   "title": "은혜 갚는 삼성重..퇴직자들에게 반납임금 돌려준다",
+   "source": "파이낸셜",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%80%ED%98%9C%20%EA%B0%9A%EB%8A%94%20%EC%82%BC%EC%84%B1%E9%87%8D..%ED%87%B4%EC%A7%81%EC%9E%90%EB%93%A4%EC%97%90%EA%B2%8C%20%EB%B0%98%EB%82%A9%EC%9E%84%EA%B8%88%20%EB%8F%8C%EB%A0%A4%EC%A4%80%EB%8B%A4",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "11:37",
+   "title": "불황 때 함께 나눈 고통, 호황에 보답…삼성중공업, 퇴직자 반납 임금 돌려준다",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B6%88%ED%99%A9%20%EB%95%8C%20%ED%95%A8%EA%BB%98%20%EB%82%98%EB%88%88%20%EA%B3%A0%ED%86%B5%2C%20%ED%98%B8%ED%99%A9%EC%97%90%20%EB%B3%B4%EB%8B%B5%E2%80%A6%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85%2C%20%ED%87%B4%EC%A7%81%EC%9E%90%20%EB%B0%98%EB%82%A9%20%EC%9E%84%EA%B8%88%20%EB%8F%8C%EB%A0%A4%EC%A4%80%EB%8B%A4",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "11:27",
+   "title": "삼성重, 10년 전 조선업 불황 때 임금 반납한 퇴직자 잊지 않았다",
+   "source": "조선경제i",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%E9%87%8D%2C%2010%EB%85%84%20%EC%A0%84%20%EC%A1%B0%EC%84%A0%EC%97%85%20%EB%B6%88%ED%99%A9%20%EB%95%8C%20%EC%9E%84%EA%B8%88%20%EB%B0%98%EB%82%A9%ED%95%9C%20%ED%87%B4%EC%A7%81%EC%9E%90%20%EC%9E%8A%EC%A7%80%20%EC%95%8A%EC%95%98%EB%8B%A4",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "09:09",
+   "title": "HD한국조선해양(009540) +3.51%, 한화오션 +2.75%, HJ중공업 +2.41%, HD현대중공업 +1.91%, 삼성중공업 +1.91%",
    "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B0%B0%20%EB%A7%8C%EB%93%9C%EB%8A%94%20%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85%2C%20%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%E7%99%BC%20%EB%A7%A4%EC%B6%9C%201%EB%85%84%20%EC%83%88%2055%EB%B0%B0%EB%82%98%20%EA%B8%89%EC%A6%9D%ED%95%9C%20%EA%B9%8C%EB%8B%AD%EC%9D%80",
+   "url": "https://search.naver.com/search.naver?where=news&query=HD%ED%95%9C%EA%B5%AD%EC%A1%B0%EC%84%A0%ED%95%B4%EC%96%91%28009540%29%20%2B3.51%25%2C%20%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98%20%2B2.75%25%2C%20HJ%EC%A4%91%EA%B3%B5%EC%97%85%20%2B2.41%25%2C%20HD%ED%98%84%EB%8C%80%EC%A4%91%EA%B3%B5%EC%97%85%20",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
@@ -1142,7 +1142,7 @@
  "code": "010140",
  "name": "삼성중공업",
  "market": "KOSPI",
- "as_of": "2026-12-02",
+ "as_of": "2026-12-03",
  "disclosures": [
   {
    "date": "2026-12-01",
@@ -1182,14 +1182,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-04",
-   158754.0,
-   205884.0,
-   -332476.0,
-   17700.0,
-   0.28300000000000003
-  ],
   [
    "2026-11-05",
    -100475.0,
@@ -1341,6 +1333,14 @@
    110343.0,
    16370.0,
    0.2864
+  ],
+  [
+   "2026-12-02",
+   -150675.0,
+   292023.0,
+   -142284.0,
+   16040.0,
+   0.2861
   ]
  ],
  "tracked": true

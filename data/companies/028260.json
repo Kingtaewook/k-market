@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-25",
-   228500.0
-  ],
-  [
    "2025-11-26",
    236000.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-02",
-   289500.0
+   287000.0
+  ],
+  [
+   "2026-12-03",
+   303000.0
   ]
  ],
  "price": {
-  "close": 289500.0,
-  "r1m": -0.08818897637795275,
-  "r3m": -0.22386058981233248,
-  "pos52": 0.1837037037037037,
+  "close": 303000.0,
+  "r1m": -0.028846153846153855,
+  "r3m": -0.18548387096774188,
+  "pos52": 0.2084592145015106,
   "hi52": 565000.0,
-  "lo52": 227500.0,
-  "vol20": 307583.2,
-  "last_date": "2026-12-02"
+  "lo52": 234000.0,
+  "vol20": 304038.1,
+  "last_date": "2026-12-03"
  },
  "quarters": [
   {
@@ -1059,16 +1059,16 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 469475.0,
-  "per": 17.37,
-  "pbr": 0.54,
-  "dividend_yield": 0.009899999999999999,
+  "market_cap_eok": 491368.0,
+  "per": 18.18,
+  "pbr": 0.56,
+  "dividend_yield": 0.0097,
   "roe": 0.043,
   "debt_ratio": 0.45840000000000003,
   "op_margin": 0.09519999999999999,
-  "cns_per": 16.44,
-  "cns_eps": 17609.0,
-  "target": 488000.0,
+  "cns_per": 17.21,
+  "cns_eps": 17607.0,
+  "target": 484286.0,
   "recomm": 4.0
  },
  "source": "네이버 증권",
@@ -1076,65 +1076,66 @@
  "news": [
   {
    "date": "2026-12-03",
-   "time": "06:00",
-   "title": "도시정비 수주전 '막판 스퍼트'?10대 건설사 순위 경쟁 치열",
-   "source": "이투데이",
+   "time": "15:22",
+   "title": "놀이도감·주혜린과 비이커, 인디 생태계에 '따뜻한 곳'을 묻다",
+   "source": "뉴시스",
+   "summary": "거대 패션 플랫폼과 독립(Indie) 음악의 조우가 일회성 이벤트를 넘어 하나의 산업적 문법으로 자리 잡고 있다. 삼성물산 패션부문의 편집숍 플랫폼 '비이커(BEAKER)'가 밴드 '실리카겔' 김춘추의 솔로 프로젝트 '놀이도감', 그리고 한국대중음악상...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014362155",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-03",
+   "time": "12:22",
+   "title": "목동7단지 현설에 삼성·현대 등 5곳…빅매치 '주목'",
+   "source": "딜사이트",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%8F%84%EC%8B%9C%EC%A0%95%EB%B9%84%20%EC%88%98%EC%A3%BC%EC%A0%84%20%27%EB%A7%89%ED%8C%90%20%EC%8A%A4%ED%8D%BC%ED%8A%B8%27%3F10%EB%8C%80%20%EA%B1%B4%EC%84%A4%EC%82%AC%20%EC%88%9C%EC%9C%84%20%EA%B2%BD%EC%9F%81%20%EC%B9%98%EC%97%B4",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%AA%A9%EB%8F%997%EB%8B%A8%EC%A7%80%20%ED%98%84%EC%84%A4%EC%97%90%20%EC%82%BC%EC%84%B1%C2%B7%ED%98%84%EB%8C%80%20%EB%93%B1%205%EA%B3%B3%E2%80%A6%EB%B9%85%EB%A7%A4%EC%B9%98%20%27%EC%A3%BC%EB%AA%A9%27",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-02",
-   "time": null,
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "source": "DART 공시",
-   "summary": "김승현",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000001",
-   "impact": "중립",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "17:00",
-   "title": "에버랜드, 10m 트리서 소원 빌고 밤하늘엔 불꽃…마법 같은 축제 시작...",
-   "source": "한국경제",
-   "summary": "삼성물산 리조트부문 에버랜드는 크리스마스를 앞두고 대형 트리와 산타 퍼레이드, 불꽃쇼 등 겨울축제 콘텐츠를 선보였다. 눈썰매와 겨울 스파, 인기 캐릭터 ‘먼작귀(치이카와)’ 협업까지 더해 연말 나들이객 잡기에 나섰다. 에버랜드는 이달...",
-   "url": "https://n.news.naver.com/mnews/article/015/0005361074",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-02",
-   "time": "16:45",
-   "title": "[위기 속 기회 K건설]AI가 빌딩 관리까지…상업용 건물 운영 디지털 전...",
-   "source": "아시아경제",
-   "summary": "삼성물산이 생성형 인공지능(AI)과 사물인터넷(IoT), 클라우드 기술을 결합한 빌딩 플랫폼 '바인드(Bynd)'로 상업용 건물 운영의 디지털 전환에 나섰다. 출입·회의실 예약 등 편의서비스 100여개를 통합하고, 건물 설비와 운영 데이터를 연계해 에너지...",
-   "url": "https://n.news.naver.com/mnews/article/277/0005851037",
-   "impact": "주의",
-   "auto": true
-  },
-  {
-   "date": "2026-12-02",
-   "time": "16:23",
-   "title": "외국인 1조원 가까이 ‘사자’…코스피 5거래일째 상승, 5300선 회복 [투자360]",
+   "date": "2026-12-03",
+   "time": "11:37",
+   "title": "한화, ‘한화포레나 지제역’ 1098가구 공급",
    "source": "헤럴드경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EC%9D%B8%201%EC%A1%B0%EC%9B%90%20%EA%B0%80%EA%B9%8C%EC%9D%B4%20%E2%80%98%EC%82%AC%EC%9E%90%E2%80%99%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%205%EA%B1%B0%EB%9E%98%EC%9D%BC%EC%A7%B8%20%EC%83%81%EC%8A%B9%2C%205300%EC%84%A0%20%ED%9A%8C%EB%B3%B5%20%5B%ED%88%AC%EC%9E%90360%5D",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%2C%20%E2%80%98%ED%95%9C%ED%99%94%ED%8F%AC%EB%A0%88%EB%82%98%20%EC%A7%80%EC%A0%9C%EC%97%AD%E2%80%99%201098%EA%B0%80%EA%B5%AC%20%EA%B3%B5%EA%B8%89",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "09:47",
+   "title": "외인·기관 유입에 코스피 5400 돌파, 양대시장 1%대 상승",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EC%9D%B8%C2%B7%EA%B8%B0%EA%B4%80%20%EC%9C%A0%EC%9E%85%EC%97%90%20%EC%BD%94%EC%8A%A4%ED%94%BC%205400%20%EB%8F%8C%ED%8C%8C%2C%20%EC%96%91%EB%8C%80%EC%8B%9C%EC%9E%A5%201%25%EB%8C%80%20%EC%83%81%EC%8A%B9",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-02",
-   "time": "16:06",
-   "title": "코스피, 1.22% 올라 5,300선 회복…5거래일 연속 상승(종합)",
-   "source": "연합뉴스",
+   "date": "2026-12-03",
+   "time": "09:10",
+   "title": "삼성물산(028260) +2.94%, GS건설 +2.74%, 현대건설 +2.73%, 대우건설 +2.51%, DL이앤씨 +2.29%",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%201.22%25%20%EC%98%AC%EB%9D%BC%205%2C300%EC%84%A0%20%ED%9A%8C%EB%B3%B5%E2%80%A65%EA%B1%B0%EB%9E%98%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%83%81%EC%8A%B9%28%EC%A2%85%ED%95%A9%29",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EB%AC%BC%EC%82%B0%28028260%29%20%2B2.94%25%2C%20GS%EA%B1%B4%EC%84%A4%20%2B2.74%25%2C%20%ED%98%84%EB%8C%80%EA%B1%B4%EC%84%A4%20%2B2.73%25%2C%20%EB%8C%80%EC%9A%B0%EA%B1%B4%EC%84%A4%20%2B2.51%25%2C%20",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "09:03",
+   "title": "삼성전자 평택캠퍼스 직주근접…1098가구 ‘한화포레나 지제역’ 분양",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%ED%8F%89%ED%83%9D%EC%BA%A0%ED%8D%BC%EC%8A%A4%20%EC%A7%81%EC%A3%BC%EA%B7%BC%EC%A0%91%E2%80%A61098%EA%B0%80%EA%B5%AC%20%E2%80%98%ED%95%9C%ED%99%94%ED%8F%AC%EB%A0%88%EB%82%98%20%EC%A7%80%EC%A0%9C%EC%97%AD%E2%80%99%20%EB%B6%84%EC%96%91",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1142,7 +1143,7 @@
  "code": "028260",
  "name": "삼성물산",
  "market": "KOSPI",
- "as_of": "2026-12-02",
+ "as_of": "2026-12-03",
  "disclosures": [
   {
    "date": "2026-12-02",
@@ -1176,14 +1177,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-04",
-   39422.0,
-   84938.0,
-   -124392.0,
-   316000.0,
-   0.3043
-  ],
   [
    "2026-11-05",
    -18420.0,
@@ -1335,6 +1328,14 @@
    -22093.0,
    286500.0,
    0.3032
+  ],
+  [
+   "2026-12-02",
+   -20768.0,
+   46682.0,
+   -26076.0,
+   287000.0,
+   0.3024
   ]
  ],
  "tracked": true
