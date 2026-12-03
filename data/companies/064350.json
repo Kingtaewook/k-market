@@ -1075,6 +1075,38 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-04",
+   "time": "07:48",
+   "title": "내년 국방예산 70조원…대신證 “한화에어로·LIG D&A 등 방산주 수혜”",
+   "source": "조선경제i",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%82%B4%EB%85%84%20%EA%B5%AD%EB%B0%A9%EC%98%88%EC%82%B0%2070%EC%A1%B0%EC%9B%90%E2%80%A6%EB%8C%80%EC%8B%A0%E8%AD%89%20%E2%80%9C%ED%95%9C%ED%99%94%EC%97%90%EC%96%B4%EB%A1%9C%C2%B7LIG%20D%26A%20%EB%93%B1%20%EB%B0%A9%EC%82%B0%EC%A3%BC%20%EC%88%98%ED%98%9C%E2%80%9D",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "07:40",
+   "title": "방위산업:국방 예산에서 포착된 수출 경쟁력 강화 가능성",
+   "source": "한국투자증권",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B0%A9%EC%9C%84%EC%82%B0%EC%97%85%3A%EA%B5%AD%EB%B0%A9%20%EC%98%88%EC%82%B0%EC%97%90%EC%84%9C%20%ED%8F%AC%EC%B0%A9%EB%90%9C%20%EC%88%98%EC%B6%9C%20%EA%B2%BD%EC%9F%81%EB%A0%A5%20%EA%B0%95%ED%99%94%20%EA%B0%80%EB%8A%A5%EC%84%B1",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "16:09",
+   "title": "[특징주] 방산주, 연말 수주확대 기대감에 강세(종합)",
+   "source": "연합뉴스",
+   "summary": "현대로템·한화시스템 10% 급등…국방비 증액·방산전시회에 낙관론↑ 최근 몇 달간 낙폭이 컸던 방산 업종이 저가 매수세가 유입과 연말 수주 확대 기대에 힘입어 3일 강세를 보였다. 이날 유가증권시장에서 현대로템은 10.54% 오른 75,500원에...",
+   "url": "https://n.news.naver.com/mnews/article/001/0016479504",
+   "impact": "긍정",
+   "auto": true
+  },
+  {
    "date": "2026-12-03",
    "time": "14:27",
    "title": "호르무즈 교전 격화에 방산주 강세…현대로템 11%↑[핫종목]",
@@ -1101,39 +1133,6 @@
    "source": "뉴스핌",
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20%ED%98%84%EB%8C%80%EB%A1%9C%ED%85%9C%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8/%EA%B8%B0%EA%B4%80%20%EB%8F%99%EC%8B%9C%20%EC%88%9C%EB%A7%A4%EC%88%98%E2%80%A6%20%EC%A3%BC%EA%B0%80%20%2B10.54%25",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "13:27",
-   "title": "현대로템(주) 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(상승)",
-   "source": "공시",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%98%84%EB%8C%80%EB%A1%9C%ED%85%9C%28%EC%A3%BC%29%20%EC%A3%BC%EC%8B%9D%EC%84%A0%EB%AC%BC%E3%86%8D%EC%A3%BC%EC%8B%9D%EC%98%B5%EC%85%98%202%EB%8B%A8%EA%B3%84%20%EA%B0%80%EA%B2%A9%EC%A0%9C%ED%95%9C%ED%8F%AD%20%ED%99%95%EB%8C%80%EC%9A%94%EA%B1%B4%20%EB%8F%84%EB%8B%AC%28%EC%83%81%EC%8A%B9%29",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "11:32",
-   "title": "전력주서 튄 '반등' 불꽃, 에너지까지 번졌다…코스피·코스닥 '쌍끌이 축포'",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A0%84%EB%A0%A5%EC%A3%BC%EC%84%9C%20%ED%8A%84%20%27%EB%B0%98%EB%93%B1%27%20%EB%B6%88%EA%BD%83%2C%20%EC%97%90%EB%84%88%EC%A7%80%EA%B9%8C%EC%A7%80%20%EB%B2%88%EC%A1%8C%EB%8B%A4%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%C2%B7%EC%BD%94%EC%8A%A4%EB%8B%A5%20%27%EC%8C%8D%EB%81%8C%EC%9D%B4%20%EC%B6%95%ED%8F%AC%27",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "11:30",
-   "title": "[장중수급포착] 현대로템, 기관 7일 연속 순매수행진... 주가 +9.22%",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20%ED%98%84%EB%8C%80%EB%A1%9C%ED%85%9C%2C%20%EA%B8%B0%EA%B4%80%207%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%88%9C%EB%A7%A4%EC%88%98%ED%96%89%EC%A7%84...%20%EC%A3%BC%EA%B0%80%20%2B9.22%25",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"

@@ -1076,6 +1076,59 @@
  "news": [
   {
    "date": "2026-12-03",
+   "time": "18:20",
+   "title": "목동 7단지 경쟁입찰 가나… 건설사 5곳 눈독",
+   "source": "파이낸셜뉴스",
+   "summary": "공사비 '3조원' 대어급 정비 사업 단지인 서울 양천구 목동 7단지 현장설명회에 3일 삼성물산, 현대건설, 롯데건설, IPARK현대산업개발, 대방건설이 참석했다. 목동 신시가지 14개 단지 재건축 시공사 윤곽이 드러나는 상황에서 처음으로...",
+   "url": "https://n.news.naver.com/mnews/article/014/0005614116",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-03",
+   "time": "17:02",
+   "title": "\"이런 불기둥 얼마만\" 20% 껑충…전력주 날고 반도체 뛰자 5500피 탈환",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%22%EC%9D%B4%EB%9F%B0%20%EB%B6%88%EA%B8%B0%EB%91%A5%20%EC%96%BC%EB%A7%88%EB%A7%8C%22%2020%25%20%EA%BB%91%EC%B6%A9%E2%80%A6%EC%A0%84%EB%A0%A5%EC%A3%BC%20%EB%82%A0%EA%B3%A0%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EB%9B%B0%EC%9E%90%205500%ED%94%BC%20%ED%83%88%ED%99%98",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "16:33",
+   "title": "GS건설, 호주 철도 인프라 사업 확대…신규 복선철도 설계 계약",
+   "source": "아이뉴스24",
+   "summary": "GS건설은 호주 현지법인이 참여한 선링크(SunLinQ) 컨소시엄이 호주 퀸즐랜드주에서 추진하는 '더 웨이브(The Wave) 철도 2단계 그린필드 패키지' 사업의 설계·시공준비 계약을 체결했다고 3일 밝혔다. 이번 사업은 2032년 브리즈번 올림픽·패럴림픽...",
+   "url": "https://n.news.naver.com/mnews/article/031/0001080981",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-03",
+   "time": "16:18",
+   "title": "코스피 한 달 만에 5500선 회복, 양대시장 3%대 상승 마감",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%ED%95%9C%20%EB%8B%AC%20%EB%A7%8C%EC%97%90%205500%EC%84%A0%20%ED%9A%8C%EB%B3%B5%2C%20%EC%96%91%EB%8C%80%EC%8B%9C%EC%9E%A5%203%25%EB%8C%80%20%EC%83%81%EC%8A%B9%20%EB%A7%88%EA%B0%90",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "16:01",
+   "title": "코스피 6거래일 올라 ‘5500피’ 탈환…20만 전자?130만 닉스 회복[마켓시그널]",
+   "source": "서울경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%206%EA%B1%B0%EB%9E%98%EC%9D%BC%20%EC%98%AC%EB%9D%BC%20%E2%80%985500%ED%94%BC%E2%80%99%20%ED%83%88%ED%99%98%E2%80%A620%EB%A7%8C%20%EC%A0%84%EC%9E%90%3F130%EB%A7%8C%20%EB%8B%89%EC%8A%A4%20%ED%9A%8C%EB%B3%B5%5B%EB%A7%88%EC%BC%93%EC%8B%9C%EA%B7%B8%EB%84%90%5D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-03",
    "time": "15:01",
    "title": "건설사별 특화 브랜드 경쟁 본격화… 프리미엄 라인 ‘호반써밋 에디...",
    "source": "디지털타임스",
@@ -1083,58 +1136,6 @@
    "url": "https://n.news.naver.com/mnews/article/029/0003062661",
    "impact": "중립",
    "auto": true
-  },
-  {
-   "date": "2026-12-03",
-   "time": "14:59",
-   "title": "[정비사업 스케치] 목동7단지 시공사 선정 착수…건설사 5곳 입질",
-   "source": "블로터",
-   "summary": "서울 양천구 목동7단지 재건축 시공사 선정 현장설명회에 건설사 5곳이 참석했다. 앞서 시공사 선정 입찰을 진행한 목동신시가지 6개 단지에서 단독 응찰이 반복된 가운데 이미 목동 시공권을 확보한 건설사와 신규 진출을 추진하는 건설사들이...",
-   "url": "https://n.news.naver.com/mnews/article/293/0000094226",
-   "impact": "긍정",
-   "auto": true
-  },
-  {
-   "date": "2026-12-03",
-   "time": "13:42",
-   "title": "서울 오피스 거래 7兆 증발...도심 빅딜·사옥 수요가 버팀목",
-   "source": "파이낸셜",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%84%9C%EC%9A%B8%20%EC%98%A4%ED%94%BC%EC%8A%A4%20%EA%B1%B0%EB%9E%98%207%E5%85%86%20%EC%A6%9D%EB%B0%9C...%EB%8F%84%EC%8B%AC%20%EB%B9%85%EB%94%9C%C2%B7%EC%82%AC%EC%98%A5%20%EC%88%98%EC%9A%94%EA%B0%80%20%EB%B2%84%ED%8C%80%EB%AA%A9",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "13:38",
-   "title": "판 커진 재개발·재건축…‘5조 클럽’ 건설사 두 배로",
-   "source": "디지털타임스",
-   "summary": "올해 도시정비사업 수주액 5조원을 넘어서는 건설사가 최대 8곳에 달할 전망이다. 그간 연간 수주액 5조원은 시공능력평가 최상위권 건설사들만 달성할 수 있는 성과로 여겨졌으나, 정비 시장이 급팽창하면서 ‘5조 클럽’에 합류하는 건설사가...",
-   "url": "https://n.news.naver.com/mnews/article/029/0003062622",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-03",
-   "time": "11:38",
-   "title": "GS건설, ‘11단계 하자예방’으로 품질관리",
-   "source": "헤럴드경제",
-   "summary": "GS건설은 사업 진행 단계에 맞춘 ‘11단계 하자예방 체계’를 운영하며 시공 중 발생할 수 있는 품질 저해 요인을 사전에 찾아 개선하는 등 품질관리 활동을 꾸준히 강화하고 있다고 3일 밝혔다. 11단계 하자예방 체계는 착공 전 설계도서 검토에서...",
-   "url": "https://n.news.naver.com/mnews/article/016/0002732109",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-03",
-   "time": "10:22",
-   "title": "[장중수급포착] GS건설, 외국인/기관 동시 순매수… 주가 +6.35%",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20GS%EA%B1%B4%EC%84%A4%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8/%EA%B8%B0%EA%B4%80%20%EB%8F%99%EC%8B%9C%20%EC%88%9C%EB%A7%A4%EC%88%98%E2%80%A6%20%EC%A3%BC%EA%B0%80%20%2B6.35%25",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "006360",

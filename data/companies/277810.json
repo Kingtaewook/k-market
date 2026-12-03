@@ -1073,6 +1073,39 @@
  "news": [
   {
    "date": "2026-12-03",
+   "time": "16:32",
+   "title": "코스피, 한달 만에 5500선 회복…구원투수 된 기타법인 [투자360]",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%ED%95%9C%EB%8B%AC%20%EB%A7%8C%EC%97%90%205500%EC%84%A0%20%ED%9A%8C%EB%B3%B5%E2%80%A6%EA%B5%AC%EC%9B%90%ED%88%AC%EC%88%98%20%EB%90%9C%20%EA%B8%B0%ED%83%80%EB%B2%95%EC%9D%B8%20%5B%ED%88%AC%EC%9E%90360%5D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "16:18",
+   "title": "코스피 한 달 만에 5500선 회복, 양대시장 3%대 상승 마감",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%ED%95%9C%20%EB%8B%AC%20%EB%A7%8C%EC%97%90%205500%EC%84%A0%20%ED%9A%8C%EB%B3%B5%2C%20%EC%96%91%EB%8C%80%EC%8B%9C%EC%9E%A5%203%25%EB%8C%80%20%EC%83%81%EC%8A%B9%20%EB%A7%88%EA%B0%90",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "15:52",
+   "title": "코스닥 외국인 순매수,도 상위20종목",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%8420%EC%A2%85%EB%AA%A9",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-03",
    "time": "15:40",
    "title": "코스피, 3% 급등해 5500선 돌파…'20만 전자·130만 닉스'",
    "source": "한국경제신문",
@@ -1100,39 +1133,6 @@
    "source": "이데일리",
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%ED%94%BC%EC%A7%80%EC%BB%ACAI%EC%97%90%202500%EC%96%B5%20%EB%B2%A0%ED%8C%85%ED%95%9C%20%E6%97%A5%20KDDI%E2%80%A6%ED%95%9C%EA%B5%AD%20%EA%B8%B0%EC%88%A0%20%EB%82%99%EC%A0%90",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "14:39",
-   "title": "오후장★테마동향",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%ED%9B%84%EC%9E%A5%E2%98%85%ED%85%8C%EB%A7%88%EB%8F%99%ED%96%A5",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "14:20",
-   "title": "1억원 이상 매수체결 상위 20 종목(코스닥)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EC%88%98%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "11:30",
-   "title": "블룸에너지 발 전력 기기에서 전선까지 ? 데이터센터 전력이 풀어낸 갈래",
-   "source": "딜사이트",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B8%94%EB%A3%B8%EC%97%90%EB%84%88%EC%A7%80%20%EB%B0%9C%20%EC%A0%84%EB%A0%A5%20%EA%B8%B0%EA%B8%B0%EC%97%90%EC%84%9C%20%EC%A0%84%EC%84%A0%EA%B9%8C%EC%A7%80%20%3F%20%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0%20%EC%A0%84%EB%A0%A5%EC%9D%B4%20%ED%92%80%EC%96%B4%EB%82%B8%20%EA%B0%88%EB%9E%98",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"

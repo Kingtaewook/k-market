@@ -1075,67 +1075,65 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-03",
-   "time": "15:13",
-   "title": "드론, 현대전 ‘게임체인저’로 뜨는데...날개꺾인 KAI",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%93%9C%EB%A1%A0%2C%20%ED%98%84%EB%8C%80%EC%A0%84%20%E2%80%98%EA%B2%8C%EC%9E%84%EC%B2%B4%EC%9D%B8%EC%A0%80%E2%80%99%EB%A1%9C%20%EB%9C%A8%EB%8A%94%EB%8D%B0...%EB%82%A0%EA%B0%9C%EA%BA%BE%EC%9D%B8%20KAI",
+   "date": "2026-12-04",
+   "time": null,
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "source": "DART 공시",
+   "summary": "한화에어로스페이스",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800005",
    "impact": "긍정",
    "auto": true,
-   "kind": "뉴스"
+   "kind": "공시"
   },
   {
-   "date": "2026-12-03",
-   "time": "14:50",
-   "title": "경남도, ‘동남권 초광역특구 1호’ 지정 본격 추진",
-   "source": "헤럴드경제",
+   "date": "2026-12-04",
+   "time": "07:49",
+   "title": "내년 국방예산 70조원…대신證 “한화에어로·LIG D&A 등 방산주 수혜...",
+   "source": "조선비즈",
+   "summary": "대신증권이 4일 2027년도 국방예산이 70조원 규모로 확대되면서 방위산업의 수혜가 기대된다고 분석했다. 그러면서 한화에어로스페이스, LIG D&A, 한화시스템, 한국항공우주, 현대로템을 최우선주로 제시했다. 지난 2일 국회 본회의에서 825조원...",
+   "url": "https://n.news.naver.com/mnews/article/366/0001209336",
+   "impact": "긍정",
+   "auto": true
+  },
+  {
+   "date": "2026-12-04",
+   "time": "07:40",
+   "title": "방위산업:국방 예산에서 포착된 수출 경쟁력 강화 가능성",
+   "source": "한국투자증권",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B2%BD%EB%82%A8%EB%8F%84%2C%20%E2%80%98%EB%8F%99%EB%82%A8%EA%B6%8C%20%EC%B4%88%EA%B4%91%EC%97%AD%ED%8A%B9%EA%B5%AC%201%ED%98%B8%E2%80%99%20%EC%A7%80%EC%A0%95%20%EB%B3%B8%EA%B2%A9%20%EC%B6%94%EC%A7%84",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B0%A9%EC%9C%84%EC%82%B0%EC%97%85%3A%EA%B5%AD%EB%B0%A9%20%EC%98%88%EC%82%B0%EC%97%90%EC%84%9C%20%ED%8F%AC%EC%B0%A9%EB%90%9C%20%EC%88%98%EC%B6%9C%20%EA%B2%BD%EC%9F%81%EB%A0%A5%20%EA%B0%95%ED%99%94%20%EA%B0%80%EB%8A%A5%EC%84%B1",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
+   "date": "2026-12-04",
+   "time": "07:34",
+   "title": "한화에어로스페이스(주) (정정)단일판매ㆍ공급계약체결",
+   "source": "거래소 공시",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%97%90%EC%96%B4%EB%A1%9C%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4%28%EC%A3%BC%29%20%28%EC%A0%95%EC%A0%95%29%EB%8B%A8%EC%9D%BC%ED%8C%90%EB%A7%A4%E3%86%8D%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD%EC%B2%B4%EA%B2%B0",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-03",
-   "time": "14:08",
-   "title": "호르무즈 긴장 다시 고조…현대로템 11% 등 방산株 급등[이런국장 저런주식]",
+   "time": "22:16",
+   "title": "한화 방산 3사 ‘글로벌 전략대화’ 개최…재외공관장과 수출 확대 논...",
+   "source": "데일리안",
+   "summary": "한화 방산 3사가 재외공관장들과 만나 국가별 방산 수요를 공유하고 수출 확대를 위한 민·관 협력 방안을 논의했다. 한화에어로스페이스·한화시스템·한화오션은 3일 서울 장교동 한화빌딩에서 재외공관장 50여명을 대상으로 ‘글로벌 방산...",
+   "url": "https://n.news.naver.com/mnews/article/119/0003162723",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-03",
+   "time": "18:11",
+   "title": "드론, 현대전 핵심인데…KAI는 걸음마 수준",
    "source": "서울경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%98%B8%EB%A5%B4%EB%AC%B4%EC%A6%88%20%EA%B8%B4%EC%9E%A5%20%EB%8B%A4%EC%8B%9C%20%EA%B3%A0%EC%A1%B0%E2%80%A6%ED%98%84%EB%8C%80%EB%A1%9C%ED%85%9C%2011%25%20%EB%93%B1%20%EB%B0%A9%EC%82%B0%E6%A0%AA%20%EA%B8%89%EB%93%B1%5B%EC%9D%B4%EB%9F%B0%EA%B5%AD%EC%9E%A5%20%EC%A0%80%EB%9F%B0%EC%A3%BC%EC%8B%9D%5D",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "13:29",
-   "title": "한화에어로스페이스(주) 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(상승)",
-   "source": "공시",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%97%90%EC%96%B4%EB%A1%9C%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4%28%EC%A3%BC%29%20%EC%A3%BC%EC%8B%9D%EC%84%A0%EB%AC%BC%E3%86%8D%EC%A3%BC%EC%8B%9D%EC%98%B5%EC%85%98%202%EB%8B%A8%EA%B3%84%20%EA%B0%80%EA%B2%A9%EC%A0%9C%ED%95%9C%ED%8F%AD%20%ED%99%95%EB%8C%80%EC%9A%94%EA%B1%B4%20%EB%8F%84%EB%8B%AC%28%EC%83%81%EC%8A%B9%29",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "11:52",
-   "title": "[리더십] 김동관 수석부회장 체제 '4개월의 한화'…방산·에너지 정조준",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%A6%AC%EB%8D%94%EC%8B%AD%5D%20%EA%B9%80%EB%8F%99%EA%B4%80%20%EC%88%98%EC%84%9D%EB%B6%80%ED%9A%8C%EC%9E%A5%20%EC%B2%B4%EC%A0%9C%20%274%EA%B0%9C%EC%9B%94%EC%9D%98%20%ED%95%9C%ED%99%94%27%E2%80%A6%EB%B0%A9%EC%82%B0%C2%B7%EC%97%90%EB%84%88%EC%A7%80%20%EC%A0%95%EC%A1%B0%EC%A4%80",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "11:32",
-   "title": "전력주서 튄 '반등' 불꽃, 에너지까지 번졌다…코스피·코스닥 '쌍끌이 축포'",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A0%84%EB%A0%A5%EC%A3%BC%EC%84%9C%20%ED%8A%84%20%27%EB%B0%98%EB%93%B1%27%20%EB%B6%88%EA%BD%83%2C%20%EC%97%90%EB%84%88%EC%A7%80%EA%B9%8C%EC%A7%80%20%EB%B2%88%EC%A1%8C%EB%8B%A4%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%C2%B7%EC%BD%94%EC%8A%A4%EB%8B%A5%20%27%EC%8C%8D%EB%81%8C%EC%9D%B4%20%EC%B6%95%ED%8F%AC%27",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%93%9C%EB%A1%A0%2C%20%ED%98%84%EB%8C%80%EC%A0%84%20%ED%95%B5%EC%8B%AC%EC%9D%B8%EB%8D%B0%E2%80%A6KAI%EB%8A%94%20%EA%B1%B8%EC%9D%8C%EB%A7%88%20%EC%88%98%EC%A4%80",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
@@ -1146,6 +1144,12 @@
  "market": "KOSPI",
  "as_of": "2026-12-03",
  "disclosures": [
+  {
+   "date": "2026-12-04",
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800005",
+   "impact": "긍정"
+  },
   {
    "date": "2026-12-01",
    "title": "[기재정정]생산중단",

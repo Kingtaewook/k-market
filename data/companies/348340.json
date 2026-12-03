@@ -1069,6 +1069,17 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-04",
+   "time": "07:57",
+   "title": "[1204개장체크] 美 증시, 메모리 반도체 훈풍에 필라델피아 반도체지수 급등",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B1204%EA%B0%9C%EC%9E%A5%EC%B2%B4%ED%81%AC%5D%20%E7%BE%8E%20%EC%A6%9D%EC%8B%9C%2C%20%EB%A9%94%EB%AA%A8%EB%A6%AC%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%ED%9B%88%ED%92%8D%EC%97%90%20%ED%95%84%EB%9D%BC%EB%8D%B8%ED%94%BC%EC%95%84%20%EB%B0%98%EB%8F%84%EC%B2%B4%EC%A7%80%EC%88%98%20%EA%B8%89%EB%93%B1",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-03",
    "time": null,
    "title": "전환사채(해외전환사채포함)발행후만기전사채취득",
@@ -1120,17 +1131,6 @@
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%EB%89%B4%EB%A1%9C%EB%A9%94%EC%B9%B4%2C%20%EC%A3%BC%EC%8B%9D%EB%93%B1%EC%9D%98%20%EB%8C%80%EB%9F%89%EB%B3%B4%EC%9C%A0%EC%9E%90%20%EC%86%8C%EC%9C%A0%EC%A3%BC%EC%8B%9D%EC%88%98%20%EB%B3%80%EB%8F%99",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-30",
-   "time": "13:43",
-   "title": "뉴로메카(348340) 상승폭 확대 +8.40%, 3거래일 연속 상승",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%89%B4%EB%A1%9C%EB%A9%94%EC%B9%B4%28348340%29%20%EC%83%81%EC%8A%B9%ED%8F%AD%20%ED%99%95%EB%8C%80%20%2B8.40%25%2C%203%EA%B1%B0%EB%9E%98%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%83%81%EC%8A%B9",
-   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   }

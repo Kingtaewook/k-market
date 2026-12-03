@@ -1075,65 +1075,68 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-03",
-   "time": "15:41",
-   "title": "코스피, 3% 급등해 5500선 돌파…'20만 전자·130만 닉스'",
-   "source": "한국경제",
-   "summary": "코스피와 코스닥이 3일 나란히 3% 넘게 급등했다. 간밤 미국 증시에서 인공지능(AI)·반도체주가 약세를 보였지만 국내 증시에서는 외국인과 기관이 동반 순매수에 나서면서 지수를 끌어올렸다. 삼성전자는 20만원선을 회복했고...",
-   "url": "https://n.news.naver.com/mnews/article/015/0005361584",
-   "impact": "긍정",
+   "date": "2026-12-04",
+   "time": "08:09",
+   "title": "美반도체 훈풍…프리마켓서 삼성전자 3%↑ SK하닉 5%↑",
+   "source": "뉴시스",
+   "summary": "삼성전자와 SK하이닉스가 4일 프리마켓에서 동반 상승하고 있다. 대체거래소 넥스트레이드에 따르면 삼성전자는 이날 오전 8시4분 현재 전 거래일보다 3.23% 상승한 20만7500원에 거래되고 있다. SK하이닉스는 4.71% 오른 140만원을 나타내고 있다....",
+   "url": "https://n.news.naver.com/mnews/article/003/0014363069",
+   "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-12-03",
-   "time": "15:41",
-   "title": "오늘의 인기검색 20종목",
-   "source": "인포스탁",
+   "date": "2026-12-04",
+   "time": "08:08",
+   "title": "[증시키워드] 빅테크 전담팀 꾸린 SK하이닉스…2.6조 EV공장 연 현대차·AI 선 그은 네이버",
+   "source": "이투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EB%8A%98%EC%9D%98%20%EC%9D%B8%EA%B8%B0%EA%B2%80%EC%83%89%2020%EC%A2%85%EB%AA%A9",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%A6%9D%EC%8B%9C%ED%82%A4%EC%9B%8C%EB%93%9C%5D%20%EB%B9%85%ED%85%8C%ED%81%AC%20%EC%A0%84%EB%8B%B4%ED%8C%80%20%EA%BE%B8%EB%A6%B0%20SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%E2%80%A62.6%EC%A1%B0%20EV%EA%B3%B5%EC%9E%A5%20%EC%97%B0%20%ED%98%84%EB%8C%80%EC%B0%A8%C2%B7AI%20%EC%84%A0%20%EA%B7%B8%EC%9D%80%20%EB%84%A4%EC%9D%B4%EB%B2%84",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-03",
-   "time": "15:39",
-   "title": "외국인 매수에 '20만전자' 회복…SK하이닉스 3%↑[핫스탁](종합)",
-   "source": "뉴시스",
-   "summary": "삼성전자와 SK하이닉스가 동반 상승했다. 특히 삼성전자의 경우 간밤 미국 뉴욕증시에서 기술주가 부진한 흐름을 보였음에도 외국인 매수세가 유입되며 주가 20만원선을 회복했다. 3일 한국거래소에 따르면 삼성전자는 전일 대비...",
-   "url": "https://n.news.naver.com/mnews/article/003/0014362253",
+   "date": "2026-12-04",
+   "time": "07:59",
+   "title": "메모리 호황 지속되나…월가, 마이크론 투자의견 상향",
+   "source": "이데일리",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%A9%94%EB%AA%A8%EB%A6%AC%20%ED%98%B8%ED%99%A9%20%EC%A7%80%EC%86%8D%EB%90%98%EB%82%98%E2%80%A6%EC%9B%94%EA%B0%80%2C%20%EB%A7%88%EC%9D%B4%ED%81%AC%EB%A1%A0%20%ED%88%AC%EC%9E%90%EC%9D%98%EA%B2%AC%20%EC%83%81%ED%96%A5",
    "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "07:58",
+   "title": "\"하이닉스는 14억 손실\"...폭락장에도 '63억 번' 주식 고수 비결",
+   "source": "머니투데이",
+   "summary": "올해 주식 투자로 63억원을 벌었다는 투자 전문가가 단기 매매에서는 거래대금이 가장 많이 몰리는 대장주에 집중해야 한다고 조언했다. 또 장 초반 급등 종목을 추격 매수하기보다 기관과 프로그램 매매 수급을 확인한 후 진입을 결정하는 게...",
+   "url": "https://n.news.naver.com/mnews/article/008/0005450679",
+   "impact": "주의",
    "auto": true
   },
   {
-   "date": "2026-12-03",
-   "time": "15:38",
-   "title": "SK스퀘어, AI·반도체 투자 역량 강화…SK하이닉스와 인력 교류",
-   "source": "파이낸셜뉴스",
-   "summary": "SK스퀘어가 글로벌 인공지능(AI)·반도체 분야 투자 경쟁력을 강화하기 위해 조직과 리더십을 재편했다. SK하이닉스와 핵심 인력을 교류하고 미국 투자 거점을 실리콘밸리 인근으로 옮겨 글로벌 투자 기회 발굴에 속도를 낸다는 구상이다. 미국...",
-   "url": "https://n.news.naver.com/mnews/article/014/0005613961",
+   "date": "2026-12-04",
+   "time": "07:56",
+   "title": "KB證 “삼전·SK하닉, 2028년 AI 투자 수확기 수혜?공급과잉 우려 과도”",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=KB%E8%AD%89%20%E2%80%9C%EC%82%BC%EC%A0%84%C2%B7SK%ED%95%98%EB%8B%89%2C%202028%EB%85%84%20AI%20%ED%88%AC%EC%9E%90%20%EC%88%98%ED%99%95%EA%B8%B0%20%EC%88%98%ED%98%9C%3F%EA%B3%B5%EA%B8%89%EA%B3%BC%EC%9E%89%20%EC%9A%B0%EB%A0%A4%20%EA%B3%BC%EB%8F%84%E2%80%9D",
    "impact": "중립",
-   "auto": true
+   "auto": true,
+   "kind": "뉴스"
   },
   {
-   "date": "2026-12-03",
-   "time": "15:35",
-   "title": "HBM 강자 SK하이닉스, '맞춤형 메모리'에 힘 싣는다",
-   "source": "데일리안",
-   "summary": "고대역폭메모리(HBM)로 인공지능(AI) 메모리 시장의 주도권을 쥔 SK하이닉스가 고객 맞춤형 메모리 사업에 한층 힘을 싣는다. 글로벌 빅테크들이 자체 AI 반도체 개발에 속도를 내면서 고객마다 필요로 하는 메모리의 성능과 구조가 달라지고...",
-   "url": "https://n.news.naver.com/mnews/article/119/0003162625",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-03",
-   "time": "15:24",
-   "title": "SKC, 2027년 임원인사…ISC 신임 대표에 이상락 영입",
-   "source": "파이낸셜뉴스",
-   "summary": "SKC가 반도체 테스트 소켓 사업을 담당하는 ISC의 신임 대표로 이상락 대표를 영입했다. 이 신임 대표는 SK하이닉스에서 글로벌 세일즈·마케팅을 담당했던 인물이다. SK리비오 대표에는 최달병 대표를 보임했다. SKC는 사업 경쟁력 강화와...",
-   "url": "https://n.news.naver.com/mnews/article/014/0005613943",
-   "impact": "중립",
-   "auto": true
+   "date": "2026-12-04",
+   "time": "07:52",
+   "title": "[전날 애프터마켓] 20만 전자ㆍ130만 닉스 지켜…삼성전기 강세 확대",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%A0%84%EB%82%A0%20%EC%95%A0%ED%94%84%ED%84%B0%EB%A7%88%EC%BC%93%5D%2020%EB%A7%8C%20%EC%A0%84%EC%9E%90%E3%86%8D130%EB%A7%8C%20%EB%8B%89%EC%8A%A4%20%EC%A7%80%EC%BC%9C%E2%80%A6%EC%82%BC%EC%84%B1%EC%A0%84%EA%B8%B0%20%EA%B0%95%EC%84%B8%20%ED%99%95%EB%8C%80",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
   }
  ],
  "code": "000660",
@@ -1141,6 +1144,18 @@
  "market": "KOSPI",
  "as_of": "2026-12-03",
  "disclosures": [
+  {
+   "date": "2026-12-03",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000407",
+   "impact": "중립"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000402",
+   "impact": "중립"
+  },
   {
    "date": "2026-12-01",
    "title": "조회공시요구(풍문또는보도)에대한답변(부인)",

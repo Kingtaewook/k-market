@@ -1076,6 +1076,38 @@
  "news": [
   {
    "date": "2026-12-03",
+   "time": "17:09",
+   "title": "증시요약(8) - 기술적 분석 특징주 B(코스피)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%8B%9C%EC%9A%94%EC%95%BD%288%29%20-%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "16:49",
+   "title": "제이인츠바이오, 올해 280억 투자 유치…유한양행 누적 지분투자 100억",
+   "source": "머니투데이",
+   "summary": "항암 신약 개발기업 제이인츠바이오(대표 조안나·김춘옥)가 올해 상반기 180억원, 하반기 100억원 등 총 280억원 규모의 투자를 유치했다고 3일 밝혔다. 회사 측에 따르면 하반기 기업가치는 2000억원에 근접한 수준으로, 상반기 평가액의 두...",
+   "url": "https://n.news.naver.com/mnews/article/008/0005450503",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-03",
+   "time": "16:09",
+   "title": "유한양행, '2026 지역사회공헌 인정제' 보건복지부 장관 표창 수상",
+   "source": "컨슈머타임스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9C%A0%ED%95%9C%EC%96%91%ED%96%89%2C%20%272026%20%EC%A7%80%EC%97%AD%EC%82%AC%ED%9A%8C%EA%B3%B5%ED%97%8C%20%EC%9D%B8%EC%A0%95%EC%A0%9C%27%20%EB%B3%B4%EA%B1%B4%EB%B3%B5%EC%A7%80%EB%B6%80%20%EC%9E%A5%EA%B4%80%20%ED%91%9C%EC%B0%BD%20%EC%88%98%EC%83%81",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-03",
    "time": "15:25",
    "title": "유한양행, 2026 지역사회공헌인정제 복지부장관 표창 수상",
    "source": "부산일보",
@@ -1102,38 +1134,6 @@
    "source": "인포스탁",
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EC%A0%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "10:03",
-   "title": "유한양행, 전 사업장 사회공헌 최고 등급…보건복지부 장관 표창",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9C%A0%ED%95%9C%EC%96%91%ED%96%89%2C%20%EC%A0%84%20%EC%82%AC%EC%97%85%EC%9E%A5%20%EC%82%AC%ED%9A%8C%EA%B3%B5%ED%97%8C%20%EC%B5%9C%EA%B3%A0%20%EB%93%B1%EA%B8%89%E2%80%A6%EB%B3%B4%EA%B1%B4%EB%B3%B5%EC%A7%80%EB%B6%80%20%EC%9E%A5%EA%B4%80%20%ED%91%9C%EC%B0%BD",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "10:00",
-   "title": "유한양행, 지역사회공헌 4년 연속 인정…복지부 장관 표창",
-   "source": "뉴스1",
-   "summary": "유한양행(000100)은 '2026 지역사회공헌 인정제'에서 4년 연속 인정기업으로 선정되고 보건복지부 장관 표창을 수상했다고 3일 밝혔다. 지난 1일 서울 양재 엘타워에서 열린 인정패 수여식에서 유한양행은 지역사회와 협력해 지속적인 사회공헌 활동을...",
-   "url": "https://n.news.naver.com/mnews/article/421/0009324312",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-03",
-   "time": "09:21",
-   "title": "유한양행, 4년 연속 지역사회공헌 인정…복지부 장관 표창 수상",
-   "source": "조선경제i",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9C%A0%ED%95%9C%EC%96%91%ED%96%89%2C%204%EB%85%84%20%EC%97%B0%EC%86%8D%20%EC%A7%80%EC%97%AD%EC%82%AC%ED%9A%8C%EA%B3%B5%ED%97%8C%20%EC%9D%B8%EC%A0%95%E2%80%A6%EB%B3%B5%EC%A7%80%EB%B6%80%20%EC%9E%A5%EA%B4%80%20%ED%91%9C%EC%B0%BD%20%EC%88%98%EC%83%81",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"

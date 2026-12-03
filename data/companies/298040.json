@@ -1075,6 +1075,39 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-04",
+   "time": "07:41",
+   "title": "美 반도체주 주춤한 날 코스피 5500 회복…증권가 \"낙폭과대 매력 유효\"",
+   "source": "파이낸셜",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E7%BE%8E%20%EB%B0%98%EB%8F%84%EC%B2%B4%EC%A3%BC%20%EC%A3%BC%EC%B6%A4%ED%95%9C%20%EB%82%A0%20%EC%BD%94%EC%8A%A4%ED%94%BC%205500%20%ED%9A%8C%EB%B3%B5%E2%80%A6%EC%A6%9D%EA%B6%8C%EA%B0%80%20%22%EB%82%99%ED%8F%AD%EA%B3%BC%EB%8C%80%20%EB%A7%A4%EB%A0%A5%20%EC%9C%A0%ED%9A%A8%22",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "16:01",
+   "title": "코스피 6거래일 올라 ‘5500피’ 탈환…20만 전자?130만 닉스 회복[마켓시그널]",
+   "source": "서울경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%206%EA%B1%B0%EB%9E%98%EC%9D%BC%20%EC%98%AC%EB%9D%BC%20%E2%80%985500%ED%94%BC%E2%80%99%20%ED%83%88%ED%99%98%E2%80%A620%EB%A7%8C%20%EC%A0%84%EC%9E%90%3F130%EB%A7%8C%20%EB%8B%89%EC%8A%A4%20%ED%9A%8C%EB%B3%B5%5B%EB%A7%88%EC%BC%93%EC%8B%9C%EA%B7%B8%EB%84%90%5D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "15:51",
+   "title": "코스피 기관 순매수,도 상위20종목",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EA%B8%B0%EA%B4%80%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%8420%EC%A2%85%EB%AA%A9",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-03",
    "time": "14:36",
    "title": "코스피 하락률 상위 20종목(직전 30분 기준)",
@@ -1103,39 +1136,6 @@
    "source": "인포스탁",
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%83%81%EC%8A%B9%EB%A5%A0%20%EC%83%81%EC%9C%84%2020%EC%A2%85%EB%AA%A9%28%EC%A7%81%EC%A0%84%2030%EB%B6%84%20%EA%B8%B0%EC%A4%80%29",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "13:48",
-   "title": "美 송전망 투자 기대에 전력기기株 급등…대한전선 20%↑[종목NOW]",
-   "source": "파이낸셜",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E7%BE%8E%20%EC%86%A1%EC%A0%84%EB%A7%9D%20%ED%88%AC%EC%9E%90%20%EA%B8%B0%EB%8C%80%EC%97%90%20%EC%A0%84%EB%A0%A5%EA%B8%B0%EA%B8%B0%E6%A0%AA%20%EA%B8%89%EB%93%B1%E2%80%A6%EB%8C%80%ED%95%9C%EC%A0%84%EC%84%A0%2020%25%E2%86%91%5B%EC%A2%85%EB%AA%A9NOW%5D",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "13:30",
-   "title": "[장중수급포착] 효성중공업, 외국인 6일 연속 순매수행진... 주가 +12.62%",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20%ED%9A%A8%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%206%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%88%9C%EB%A7%A4%EC%88%98%ED%96%89%EC%A7%84...%20%EC%A3%BC%EA%B0%80%20%2B12.62%25",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "12:24",
-   "title": "효성중공업(주) 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(상승)",
-   "source": "공시",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%9A%A8%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85%28%EC%A3%BC%29%20%EC%A3%BC%EC%8B%9D%EC%84%A0%EB%AC%BC%E3%86%8D%EC%A3%BC%EC%8B%9D%EC%98%B5%EC%85%98%202%EB%8B%A8%EA%B3%84%20%EA%B0%80%EA%B2%A9%EC%A0%9C%ED%95%9C%ED%8F%AD%20%ED%99%95%EB%8C%80%EC%9A%94%EA%B1%B4%20%EB%8F%84%EB%8B%AC%28%EC%83%81%EC%8A%B9%29",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"

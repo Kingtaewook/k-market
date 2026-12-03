@@ -1074,6 +1074,17 @@
  "news": [
   {
    "date": "2026-12-03",
+   "time": "16:20",
+   "title": "본격 상승?…코스피, 6거래일 연속 올라 5,500선 탈환(종합)",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B3%B8%EA%B2%A9%20%EC%83%81%EC%8A%B9%3F%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%2C%206%EA%B1%B0%EB%9E%98%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%98%AC%EB%9D%BC%205%2C500%EC%84%A0%20%ED%83%88%ED%99%98%28%EC%A2%85%ED%95%A9%29",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-03",
    "time": "14:57",
    "title": "기관이 끌고 외국인이 민다…코스피 한 달 만에 5500선 돌파",
    "source": "머니투데이",
@@ -1121,18 +1132,8 @@
    "time": "09:00",
    "title": "\"로보티즈, 증설·고부가 제품 확대로 흑자 전환…목표가↑\"",
    "source": "머니투데이",
-   "summary": "미래에셋증권이 로보티즈의 내년 증설과 고부가 제품 확대에 따른 흑자 전환을 전망하며 목표주가를 상향 조정했다. 박선영 미래에셋증권 연구원은 3일 리포트에서 \"로보티즈의 내년 매출액 1108억원, 영업이익 160억원을 전망한다. 폴렌로보틱스...",
-   "url": "https://n.news.naver.com/mnews/article/008/0005450010",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-03",
-   "time": "07:10",
-   "title": "[클릭 e종목]로보티즈, 액추에이터 초과수요…목표가↑",
-   "source": "아시아 경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%81%B4%EB%A6%AD%20e%EC%A2%85%EB%AA%A9%5D%EB%A1%9C%EB%B3%B4%ED%8B%B0%EC%A6%88%2C%20%EC%95%A1%EC%B6%94%EC%97%90%EC%9D%B4%ED%84%B0%20%EC%B4%88%EA%B3%BC%EC%88%98%EC%9A%94%E2%80%A6%EB%AA%A9%ED%91%9C%EA%B0%80%E2%86%91",
+   "url": "https://search.naver.com/search.naver?where=news&query=%22%EB%A1%9C%EB%B3%B4%ED%8B%B0%EC%A6%88%2C%20%EC%A6%9D%EC%84%A4%C2%B7%EA%B3%A0%EB%B6%80%EA%B0%80%20%EC%A0%9C%ED%92%88%20%ED%99%95%EB%8C%80%EB%A1%9C%20%ED%9D%91%EC%9E%90%20%EC%A0%84%ED%99%98%E2%80%A6%EB%AA%A9%ED%91%9C%EA%B0%80%E2%86%91%22",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
