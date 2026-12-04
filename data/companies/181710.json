@@ -47,12 +47,12 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 21757.0,
-  "per": 25.25,
-  "cns_per": 20.51,
+  "market_cap_eok": 20561.0,
+  "per": 23.86,
+  "cns_per": 19.38,
   "cns_eps": 3282.0,
-  "pbr": 1.38,
-  "dividend_yield": 0.0078000000000000005,
+  "pbr": 1.31,
+  "dividend_yield": 0.0074,
   "target": 95000.0,
   "recomm": 4.0,
   "roe": 0.0594,
@@ -289,10 +289,6 @@
  "tracked": true,
  "as_of": "2026-12-04",
  "history": [
-  [
-   "2025-11-26",
-   33600.0
-  ],
   [
    "2025-11-27",
    33100.0
@@ -1287,18 +1283,22 @@
   ],
   [
    "2026-12-03",
-   67300.0
+   67400.0
+  ],
+  [
+   "2026-12-04",
+   63600.0
   ]
  ],
  "price": {
-  "close": 67300.0,
-  "r1m": 0.40062434963579596,
-  "r3m": 0.02124430955993928,
-  "pos52": 0.6420361247947455,
+  "close": 63600.0,
+  "r1m": 0.2979591836734694,
+  "r3m": -0.1104895104895105,
+  "pos52": 0.5812807881773399,
   "hi52": 89100.0,
   "lo52": 28200.0,
-  "vol20": 482954.0,
-  "last_date": "2026-12-03"
+  "vol20": 451602.0,
+  "last_date": "2026-12-04"
  },
  "disclosures": [
   {
@@ -1321,14 +1321,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-05",
-   -89104.0,
-   75516.0,
-   11042.0,
-   51100.0,
-   0.1437
-  ],
   [
    "2026-11-06",
    -234135.0,
@@ -1480,9 +1472,49 @@
    -12826.0,
    62200.0,
    0.1461
+  ],
+  [
+   "2026-12-03",
+   9746.0,
+   17421.0,
+   -26957.0,
+   67400.0,
+   0.1464
   ]
  ],
  "news": [
+  {
+   "date": "2026-12-04",
+   "time": "10:52",
+   "title": "카카오게임즈, 청각장애인 문화 접근성 지원…3400만원 기부",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%B9%B4%EC%B9%B4%EC%98%A4%EA%B2%8C%EC%9E%84%EC%A6%88%2C%20%EC%B2%AD%EA%B0%81%EC%9E%A5%EC%95%A0%EC%9D%B8%20%EB%AC%B8%ED%99%94%20%EC%A0%91%EA%B7%BC%EC%84%B1%20%EC%A7%80%EC%9B%90%E2%80%A63400%EB%A7%8C%EC%9B%90%20%EA%B8%B0%EB%B6%80",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "09:35",
+   "title": "NHN, 토스서 '한게임 신맞고' 출시…이용자 접점 확대",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=NHN%2C%20%ED%86%A0%EC%8A%A4%EC%84%9C%20%27%ED%95%9C%EA%B2%8C%EC%9E%84%20%EC%8B%A0%EB%A7%9E%EA%B3%A0%27%20%EC%B6%9C%EC%8B%9C%E2%80%A6%EC%9D%B4%EC%9A%A9%EC%9E%90%20%EC%A0%91%EC%A0%90%20%ED%99%95%EB%8C%80",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "09:31",
+   "title": "엔에이치엔, 토스에 '한게임 신맞고' 출시",
+   "source": "포모스",
+   "summary": "엔에이치엔은 토스의 앱인토스에 '한게임 신맞고'를 출시했다. 앱인토스 한게임 신맞고는 NHN이 오랜 기간 모바일 한게임 신맞고를 서비스하며 쌓아 온 운영 경험과 노하우를 바탕으로, 토스 이용 환경에 맞춰 새롭게 선보인 게임이다. 토스 이용자라면...",
+   "url": "https://n.news.naver.com/mnews/article/236/0000258410",
+   "impact": "중립",
+   "auto": true
+  },
   {
    "date": "2026-12-03",
    "time": "13:36",
@@ -1512,39 +1544,6 @@
    "source": "뉴스핌",
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%94%EC%94%A8%20%27%EB%A6%AC%EB%8B%88%EC%A7%80%20%ED%81%B4%EB%9E%98%EC%8B%9D%27%2C%20%EC%9D%BC%EB%B3%B8%20%EC%8B%9C%EC%9E%A5%20%EC%A7%84%EC%B6%9C%E2%80%A65%EC%9D%BC%20%EC%A0%95%EC%8B%9D%20%EC%B6%9C%EC%8B%9C",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "08:01",
-   "title": "엔비디아, 해외 GPU 위치 추적 의무화…네이버·삼성SDS도 영향권?",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%94%EB%B9%84%EB%94%94%EC%95%84%2C%20%ED%95%B4%EC%99%B8%20GPU%20%EC%9C%84%EC%B9%98%20%EC%B6%94%EC%A0%81%20%EC%9D%98%EB%AC%B4%ED%99%94%E2%80%A6%EB%84%A4%EC%9D%B4%EB%B2%84%C2%B7%EC%82%BC%EC%84%B1SDS%EB%8F%84%20%EC%98%81%ED%96%A5%EA%B6%8C%3F",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "17:40",
-   "title": "“한국 메모리?설계와 대만 패키징 시너지”",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%9C%ED%95%9C%EA%B5%AD%20%EB%A9%94%EB%AA%A8%EB%A6%AC%3F%EC%84%A4%EA%B3%84%EC%99%80%20%EB%8C%80%EB%A7%8C%20%ED%8C%A8%ED%82%A4%EC%A7%95%20%EC%8B%9C%EB%84%88%EC%A7%80%E2%80%9D",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "17:24",
-   "title": "NHN, 2026 삼성증권 AIDC Corporate Day",
-   "source": "IRGO",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=NHN%2C%202026%20%EC%82%BC%EC%84%B1%EC%A6%9D%EA%B6%8C%20AIDC%20Corporate%20Day",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"

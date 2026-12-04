@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-26",
-   40500.0
-  ],
-  [
    "2025-11-27",
    40000.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-03",
-   48200.0
+   48150.0
+  ],
+  [
+   "2026-12-04",
+   46350.0
   ]
  ],
  "price": {
-  "close": 48200.0,
-  "r1m": -0.09906542056074763,
-  "r3m": -0.3351724137931035,
-  "pos52": 0.1315985130111524,
+  "close": 46350.0,
+  "r1m": -0.13847583643122674,
+  "r3m": -0.36852861035422346,
+  "pos52": 0.10408921933085502,
   "hi52": 106600.0,
   "lo52": 39350.0,
-  "vol20": 246339.75,
-  "last_date": "2026-12-03"
+  "vol20": 252365.25,
+  "last_date": "2026-12-04"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 18650.0,
-  "per": 4.42,
-  "pbr": 0.37,
-  "dividend_yield": 0.0194,
+  "market_cap_eok": 17934.0,
+  "per": 4.25,
+  "pbr": 0.35,
+  "dividend_yield": 0.018500000000000003,
   "roe": 0.0892,
   "debt_ratio": 0.7901,
   "op_margin": 0.0712,
-  "cns_per": 5.64,
+  "cns_per": 5.43,
   "cns_eps": 8540.0,
   "target": 82522.0,
   "recomm": 4.04
@@ -1076,73 +1076,82 @@
  "news": [
   {
    "date": "2026-12-04",
-   "time": "07:05",
-   "title": "샤힌 '보전' 기대했는데…이해욱 회장 심야 질책에 '물음표'",
-   "source": "딜사이트",
+   "time": null,
+   "title": "단일판매ㆍ공급계약체결",
+   "source": "DART 공시",
+   "summary": "DL이앤씨",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800323",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "15:37",
+   "title": "기업 공시 [12월 4일]",
+   "source": "서울경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%83%A4%ED%9E%8C%20%27%EB%B3%B4%EC%A0%84%27%20%EA%B8%B0%EB%8C%80%ED%96%88%EB%8A%94%EB%8D%B0%E2%80%A6%EC%9D%B4%ED%95%B4%EC%9A%B1%20%ED%9A%8C%EC%9E%A5%20%EC%8B%AC%EC%95%BC%20%EC%A7%88%EC%B1%85%EC%97%90%20%27%EB%AC%BC%EC%9D%8C%ED%91%9C%27",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B8%B0%EC%97%85%20%EA%B3%B5%EC%8B%9C%20%5B12%EC%9B%94%204%EC%9D%BC%5D",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-04",
-   "time": "07:00",
-   "title": "'남의 지분' 받아 든 샤힌…DL이앤씨, 서둘렀다가 물렸다",
-   "source": "딜사이트",
+   "time": "14:56",
+   "title": "경찰, ‘심야 소집 갑질’ 논란 이해욱 DL그룹 회장 고발인 조사",
+   "source": "조선경제i",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%27%EB%82%A8%EC%9D%98%20%EC%A7%80%EB%B6%84%27%20%EB%B0%9B%EC%95%84%20%EB%93%A0%20%EC%83%A4%ED%9E%8C%E2%80%A6DL%EC%9D%B4%EC%95%A4%EC%94%A8%2C%20%EC%84%9C%EB%91%98%EB%A0%80%EB%8B%A4%EA%B0%80%20%EB%AC%BC%EB%A0%B8%EB%8B%A4",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B2%BD%EC%B0%B0%2C%20%E2%80%98%EC%8B%AC%EC%95%BC%20%EC%86%8C%EC%A7%91%20%EA%B0%91%EC%A7%88%E2%80%99%20%EB%85%BC%EB%9E%80%20%EC%9D%B4%ED%95%B4%EC%9A%B1%20DL%EA%B7%B8%EB%A3%B9%20%ED%9A%8C%EC%9E%A5%20%EA%B3%A0%EB%B0%9C%EC%9D%B8%20%EC%A1%B0%EC%82%AC",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-04",
-   "time": "07:00",
-   "title": "한밤 400명 소집의 청구서 '행동주의에 던져질 DL이앤씨'",
-   "source": "인베스트조선",
+   "time": "14:15",
+   "title": "DL이앤씨 수주공시 - 광안A구역 재개발사업 9,883.5억원 (매출액대비 13.35 %)",
+   "source": "한국경제신문",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EB%B0%A4%20400%EB%AA%85%20%EC%86%8C%EC%A7%91%EC%9D%98%20%EC%B2%AD%EA%B5%AC%EC%84%9C%20%27%ED%96%89%EB%8F%99%EC%A3%BC%EC%9D%98%EC%97%90%20%EB%8D%98%EC%A0%B8%EC%A7%88%20DL%EC%9D%B4%EC%95%A4%EC%94%A8%27",
-   "impact": "중립",
+   "url": "https://search.naver.com/search.naver?where=news&query=DL%EC%9D%B4%EC%95%A4%EC%94%A8%20%EC%88%98%EC%A3%BC%EA%B3%B5%EC%8B%9C%20-%20%EA%B4%91%EC%95%88A%EA%B5%AC%EC%97%AD%20%EC%9E%AC%EA%B0%9C%EB%B0%9C%EC%82%AC%EC%97%85%209%2C883.5%EC%96%B5%EC%9B%90%20%28%EB%A7%A4%EC%B6%9C%EC%95%A1%EB%8C%80%EB%B9%84%2013.35%20%25%29",
+   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-04",
-   "time": "06:02",
-   "title": "DL이앤씨, 이해욱 회장 직접 업무지시 제한",
-   "source": "세계일보",
-   "summary": "‘심야 소집’ 논란에 쇄신책 내놔 李 회장 사과·입장표명은 없어 이해욱(사진) DL그룹 회장의 직원 심야 호출로 ‘갑질’ 논란에 휩싸인 DL이앤씨가 회장의 직접적인 업무지시 권한을 제한하는 등의 쇄신책을 내놨다. 다만 논란을 촉발한 이 회장의...",
-   "url": "https://n.news.naver.com/mnews/article/022/0004180398",
-   "impact": "중립",
-   "auto": true
+   "time": "14:10",
+   "title": "DL이앤씨, 9,883.52억원 규모 공급계약(광안A구역 재개발사업) 체결",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=DL%EC%9D%B4%EC%95%A4%EC%94%A8%2C%209%2C883.52%EC%96%B5%EC%9B%90%20%EA%B7%9C%EB%AA%A8%20%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD%28%EA%B4%91%EC%95%88A%EA%B5%AC%EC%97%AD%20%EC%9E%AC%EA%B0%9C%EB%B0%9C%EC%82%AC%EC%97%85%29%20%EC%B2%B4%EA%B2%B0",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
   },
   {
    "date": "2026-12-04",
-   "time": "00:40",
-   "title": "DL이앤씨 노조 \"이사회 발표, 형식적 조치\"",
-   "source": "연합뉴스TV",
-   "summary": "심야 호출 논란이 불거진 이해욱 DL그룹 회장의 지시 권한을 제한한 DL이앤씨의 조치에 대해, DL이앤씨 노조가 \"형식적 조치로서 불필요한 내부 프로세스만 추가될 수 있다\"고 밝혔습니다. 노조는 성명을 통해 \"피해자인 직원들에 대한 어떤 보상이...",
-   "url": "https://n.news.naver.com/mnews/article/422/0000932792",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "time": "00:27",
-   "title": "사과도 조사도 없는 '맹탕 이사회'…규탄 집회",
-   "source": "SBS",
-   "summary": "DL그룹 이해욱 회장의 '갑질 논란'이 커지자 DL이앤씨 이사회가 급히 모였습니다. 그런데 정작 이 회장의 사과도, 책임을 묻는 조치도 없이 한계만 그대로 드러냈다는 평가가 나옵니다. 정윤식 기자가 보도합니다. <기자> DL그룹 이해욱 회장의 '한밤중...",
-   "url": "https://n.news.naver.com/mnews/article/055/0001407955",
-   "impact": "중립",
-   "auto": true
+   "time": "14:09",
+   "title": "디엘이앤씨 주식회사 단일판매ㆍ공급계약체결",
+   "source": "거래소 공시",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%94%94%EC%97%98%EC%9D%B4%EC%95%A4%EC%94%A8%20%EC%A3%BC%EC%8B%9D%ED%9A%8C%EC%82%AC%20%EB%8B%A8%EC%9D%BC%ED%8C%90%EB%A7%A4%E3%86%8D%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD%EC%B2%B4%EA%B2%B0",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
   }
  ],
  "code": "375500",
  "name": "DL이앤씨",
  "market": "KOSPI",
- "as_of": "2026-12-03",
+ "as_of": "2026-12-04",
  "disclosures": [
+  {
+   "date": "2026-12-04",
+   "title": "단일판매ㆍ공급계약체결",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800323",
+   "impact": "긍정"
+  },
   {
    "date": "2026-12-01",
    "title": "[기재정정]중대재해발생(종속회사의주요경영사항)",
@@ -1163,14 +1172,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-05",
-   -1770.0,
-   -10956.0,
-   11723.0,
-   53200.0,
-   0.2397
-  ],
   [
    "2026-11-06",
    -10410.0,
@@ -1322,6 +1323,14 @@
    5976.0,
    45550.0,
    0.24480000000000002
+  ],
+  [
+   "2026-12-03",
+   52665.0,
+   3756.0,
+   -53436.0,
+   48150.0,
+   0.2462
   ]
  ],
  "tracked": true

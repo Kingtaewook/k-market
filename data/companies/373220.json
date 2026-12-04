@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-26",
-   435500.0
-  ],
-  [
    "2025-11-27",
    438000.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-03",
-   326500.0
+   325500.0
+  ],
+  [
+   "2026-12-04",
+   310500.0
   ]
  ],
  "price": {
-  "close": 326500.0,
-  "r1m": -0.04810495626822153,
-  "r3m": -0.10670314637482903,
-  "pos52": 0.19148936170212766,
+  "close": 310500.0,
+  "r1m": -0.13268156424581,
+  "r3m": -0.13389121338912136,
+  "pos52": 0.11583924349881797,
   "hi52": 497500.0,
   "lo52": 286000.0,
-  "vol20": 680518.3,
-  "last_date": "2026-12-03"
+  "vol20": 672288.35,
+  "last_date": "2026-12-04"
  },
  "quarters": [
   {
@@ -1059,12 +1059,12 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 764010.0,
-  "pbr": 4.05,
+  "market_cap_eok": 726570.0,
+  "pbr": 3.86,
   "roe": -0.1225,
   "debt_ratio": 1.7077,
   "op_margin": 0.0784,
-  "cns_per": -69.22,
+  "cns_per": -65.83,
   "cns_eps": -4717.0,
   "target": 507571.0,
   "recomm": 3.95
@@ -1074,66 +1074,67 @@
  "news": [
   {
    "date": "2026-12-04",
-   "time": "06:00",
-   "title": "반등 발판 다진 K배터리, 내년 실적 개선 청신호",
-   "source": "시대신문",
-   "summary": "전기차 수요 둔화로 고전하던 국내 배터리 3사(LG에너지솔루션·삼성SDI·SK온)가 올해 반등의 발판을 마련했다. 북미 에너지저장장치(ESS)를 중심으로 사업을 다각화하고 유럽 완성차 고객사를 늘리는 한편 중국 의존도를 낮춘 소재 공급망도...",
-   "url": "https://n.news.naver.com/mnews/article/417/0001166703",
-   "impact": "긍정",
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "time": "05:30",
-   "title": "AI 데이터센터 띄운 배터리 신시장..BBU 선점 경쟁",
-   "source": "머니투데이",
+   "time": "14:55",
+   "title": "코스피도 매도 사이드카 발동…장중 고점 대비 7.61% 급락",
+   "source": "한국경제신문",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=AI%20%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0%20%EB%9D%84%EC%9A%B4%20%EB%B0%B0%ED%84%B0%EB%A6%AC%20%EC%8B%A0%EC%8B%9C%EC%9E%A5..BBU%20%EC%84%A0%EC%A0%90%20%EA%B2%BD%EC%9F%81",
-   "impact": "중립",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%EB%8F%84%20%EB%A7%A4%EB%8F%84%20%EC%82%AC%EC%9D%B4%EB%93%9C%EC%B9%B4%20%EB%B0%9C%EB%8F%99%E2%80%A6%EC%9E%A5%EC%A4%91%20%EA%B3%A0%EC%A0%90%20%EB%8C%80%EB%B9%84%207.61%25%20%EA%B8%89%EB%9D%BD",
+   "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-04",
-   "time": "05:00",
-   "title": "LG화학, 엔솔 지분 70%까지 팔아도 빚 부담…본업 회복이 관건",
+   "time": "14:46",
+   "title": "코스피 5000선 회복에도 \"아직은 반등\"?연말 랠리, 미 FOMC에 달렸다 [찐코노미]",
    "source": "이투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=LG%ED%99%94%ED%95%99%2C%20%EC%97%94%EC%86%94%20%EC%A7%80%EB%B6%84%2070%25%EA%B9%8C%EC%A7%80%20%ED%8C%94%EC%95%84%EB%8F%84%20%EB%B9%9A%20%EB%B6%80%EB%8B%B4%E2%80%A6%EB%B3%B8%EC%97%85%20%ED%9A%8C%EB%B3%B5%EC%9D%B4%20%EA%B4%80%EA%B1%B4",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%205000%EC%84%A0%20%ED%9A%8C%EB%B3%B5%EC%97%90%EB%8F%84%20%22%EC%95%84%EC%A7%81%EC%9D%80%20%EB%B0%98%EB%93%B1%22%3F%EC%97%B0%EB%A7%90%20%EB%9E%A0%EB%A6%AC%2C%20%EB%AF%B8%20FOMC%EC%97%90%20%EB%8B%AC%EB%A0%B8%EB%8B%A4%20%5B%EC%B0%90%EC%BD%94%EB%85%B8%EB%AF%B8%5D",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-03",
-   "time": "17:02",
-   "title": "\"이런 불기둥 얼마만\" 20% 껑충…전력주 날고 반도체 뛰자 5500피 탈환",
-   "source": "머니투데이",
+   "date": "2026-12-04",
+   "time": "14:39",
+   "title": "中 배터리 증설 물량 87%가 ESS 생산 가능…긴장하는 K배터리",
+   "source": "이데일리",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%22%EC%9D%B4%EB%9F%B0%20%EB%B6%88%EA%B8%B0%EB%91%A5%20%EC%96%BC%EB%A7%88%EB%A7%8C%22%2020%25%20%EA%BB%91%EC%B6%A9%E2%80%A6%EC%A0%84%EB%A0%A5%EC%A3%BC%20%EB%82%A0%EA%B3%A0%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EB%9B%B0%EC%9E%90%205500%ED%94%BC%20%ED%83%88%ED%99%98",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "16:21",
-   "title": "2차전지:SNE Research Analyst day 후기: LFP, 소듐/전고체 개발까지 갈 길이 멀다",
-   "source": "한국투자증권",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=2%EC%B0%A8%EC%A0%84%EC%A7%80%3ASNE%20Research%20Analyst%20day%20%ED%9B%84%EA%B8%B0%3A%20LFP%2C%20%EC%86%8C%EB%93%90/%EC%A0%84%EA%B3%A0%EC%B2%B4%20%EA%B0%9C%EB%B0%9C%EA%B9%8C%EC%A7%80%20%EA%B0%88%20%EA%B8%B8%EC%9D%B4%20%EB%A9%80%EB%8B%A4",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E4%B8%AD%20%EB%B0%B0%ED%84%B0%EB%A6%AC%20%EC%A6%9D%EC%84%A4%20%EB%AC%BC%EB%9F%89%2087%25%EA%B0%80%20ESS%20%EC%83%9D%EC%82%B0%20%EA%B0%80%EB%8A%A5%E2%80%A6%EA%B8%B4%EC%9E%A5%ED%95%98%EB%8A%94%20K%EB%B0%B0%ED%84%B0%EB%A6%AC",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-03",
-   "time": "16:20",
-   "title": "본격 상승?…코스피, 6거래일 연속 올라 5,500선 탈환(종합)",
+   "date": "2026-12-04",
+   "time": "13:40",
+   "title": "\"오픈AI 성장 둔화\" 보도에…코스피, 장중 고점 대비 5% 하락",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%22%EC%98%A4%ED%94%88AI%20%EC%84%B1%EC%9E%A5%20%EB%91%94%ED%99%94%22%20%EB%B3%B4%EB%8F%84%EC%97%90%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%EC%A4%91%20%EA%B3%A0%EC%A0%90%20%EB%8C%80%EB%B9%84%205%25%20%ED%95%98%EB%9D%BD",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "11:28",
+   "title": "코스피, 7거래일째 오르며 5,600선 안착 시도…상승탄력 다소 둔화",
    "source": "연합뉴스",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B3%B8%EA%B2%A9%20%EC%83%81%EC%8A%B9%3F%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%2C%206%EA%B1%B0%EB%9E%98%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%98%AC%EB%9D%BC%205%2C500%EC%84%A0%20%ED%83%88%ED%99%98%28%EC%A2%85%ED%95%A9%29",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%207%EA%B1%B0%EB%9E%98%EC%9D%BC%EC%A7%B8%20%EC%98%A4%EB%A5%B4%EB%A9%B0%205%2C600%EC%84%A0%20%EC%95%88%EC%B0%A9%20%EC%8B%9C%EB%8F%84%E2%80%A6%EC%83%81%EC%8A%B9%ED%83%84%EB%A0%A5%20%EB%8B%A4%EC%86%8C%20%EB%91%94%ED%99%94",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "10:15",
+   "title": "무려 7일째 달리는 코스피, 장중 5600선 회복…‘140만닉스’도 돌아왔다 [투자360]",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%AC%B4%EB%A0%A4%207%EC%9D%BC%EC%A7%B8%20%EB%8B%AC%EB%A6%AC%EB%8A%94%20%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%EC%A4%91%205600%EC%84%A0%20%ED%9A%8C%EB%B3%B5%E2%80%A6%E2%80%98140%EB%A7%8C%EB%8B%89%EC%8A%A4%E2%80%99%EB%8F%84%20%EB%8F%8C%EC%95%84%EC%99%94%EB%8B%A4%20%5B%ED%88%AC%EC%9E%90360%5D",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1141,7 +1142,7 @@
  "code": "373220",
  "name": "LG에너지솔루션",
  "market": "KOSPI",
- "as_of": "2026-12-03",
+ "as_of": "2026-12-04",
  "disclosures": [
   {
    "date": "2026-12-01",
@@ -1181,14 +1182,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-05",
-   1342.0,
-   39870.0,
-   -40952.0,
-   347500.0,
-   0.0541
-  ],
   [
    "2026-11-06",
    4637.0,
@@ -1340,6 +1333,14 @@
    5578.0,
    318500.0,
    0.0548
+  ],
+  [
+   "2026-12-03",
+   -7317.0,
+   7057.0,
+   -289.0,
+   325500.0,
+   0.054900000000000004
   ]
  ],
  "tracked": true

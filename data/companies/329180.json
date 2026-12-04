@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-26",
-   554000.0
-  ],
-  [
    "2025-11-27",
    554000.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-03",
-   272500.0
+   273000.0
+  ],
+  [
+   "2026-12-04",
+   253500.0
   ]
  ],
  "price": {
-  "close": 272500.0,
-  "r1m": -0.05709342560553632,
-  "r3m": -0.37356321839080464,
-  "pos52": 0.06987724268177525,
+  "close": 253500.0,
+  "r1m": -0.11826086956521742,
+  "r3m": -0.4192439862542955,
+  "pos52": 0.0339943342776204,
   "hi52": 765000.0,
   "lo52": 235500.0,
-  "vol20": 234296.85,
-  "last_date": "2026-12-03"
+  "vol20": 231447.75,
+  "last_date": "2026-12-04"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 286019.0,
-  "per": 11.42,
-  "pbr": 2.8,
-  "dividend_yield": 0.038599999999999995,
+  "market_cap_eok": 266077.0,
+  "per": 10.62,
+  "pbr": 2.6,
+  "dividend_yield": 0.037000000000000005,
   "roe": 0.2925,
   "debt_ratio": 1.7353999999999998,
   "op_margin": 0.1563,
-  "cns_per": 10.27,
+  "cns_per": 9.55,
   "cns_eps": 26531.0,
   "target": 562522.0,
   "recomm": 4.0
@@ -1076,65 +1076,66 @@
  "news": [
   {
    "date": "2026-12-04",
-   "time": "07:58",
-   "title": "HD현대중공업, 신규수주 목표 달성률 97.4%…목표가 54만원 유지-대신",
-   "source": "이데일리",
-   "summary": "대신증권이 HD현대중공업(329180)에 대해 상선과 엔진기계 부문이 연간 신규수주 목표를 초과 달성하며 전체 수주 실적을 견인하고 있다고 평가했다. 또 투자의견 매수와 목표주가 54만원을 유지했다. 4일 이지니 대신증권 연구원은 올해 10월...",
-   "url": "https://n.news.naver.com/mnews/article/018/0006420048",
-   "impact": "긍정",
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "time": "07:48",
-   "title": "대신證, “HD현대중공업, 수주 목표 초과 달성?美 함정 사업 성장↑”",
-   "source": "이투데이",
+   "time": "12:03",
+   "title": "산업장관, 수출 1조달러 이후 비전 \"잘파는 것 넘어 함께 성장하는 나라\"",
+   "source": "연합뉴스",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%8C%80%EC%8B%A0%E8%AD%89%2C%20%E2%80%9CHD%ED%98%84%EB%8C%80%EC%A4%91%EA%B3%B5%EC%97%85%2C%20%EC%88%98%EC%A3%BC%20%EB%AA%A9%ED%91%9C%20%EC%B4%88%EA%B3%BC%20%EB%8B%AC%EC%84%B1%3F%E7%BE%8E%20%ED%95%A8%EC%A0%95%20%EC%82%AC%EC%97%85%20%EC%84%B1%EC%9E%A5%E2%86%91%E2%80%9D",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%B0%EC%97%85%EC%9E%A5%EA%B4%80%2C%20%EC%88%98%EC%B6%9C%201%EC%A1%B0%EB%8B%AC%EB%9F%AC%20%EC%9D%B4%ED%9B%84%20%EB%B9%84%EC%A0%84%20%22%EC%9E%98%ED%8C%8C%EB%8A%94%20%EA%B2%83%20%EB%84%98%EC%96%B4%20%ED%95%A8%EA%BB%98%20%EC%84%B1%EC%9E%A5%ED%95%98%EB%8A%94%20%EB%82%98%EB%9D%BC%22",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-04",
-   "time": "07:22",
-   "title": "\"HD현대중공업, 상선 부문 수주목표 초과 달성…본업 순항 중\"-대신",
-   "source": "한국경제신문",
+   "time": "11:15",
+   "title": "삼성전자, 첫 ‘2000억弗 수출의 탑’…수출주역 1847개사 영예",
+   "source": "헤럴드경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%22HD%ED%98%84%EB%8C%80%EC%A4%91%EA%B3%B5%EC%97%85%2C%20%EC%83%81%EC%84%A0%20%EB%B6%80%EB%AC%B8%20%EC%88%98%EC%A3%BC%EB%AA%A9%ED%91%9C%20%EC%B4%88%EA%B3%BC%20%EB%8B%AC%EC%84%B1%E2%80%A6%EB%B3%B8%EC%97%85%20%EC%88%9C%ED%95%AD%20%EC%A4%91%22-%EB%8C%80%EC%8B%A0",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%2C%20%EC%B2%AB%20%E2%80%982000%EC%96%B5%E5%BC%97%20%EC%88%98%EC%B6%9C%EC%9D%98%20%ED%83%91%E2%80%99%E2%80%A6%EC%88%98%EC%B6%9C%EC%A3%BC%EC%97%AD%201847%EA%B0%9C%EC%82%AC%20%EC%98%81%EC%98%88",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-03",
-   "time": "17:08",
-   "title": "HD현대, 한 달 새 가스운반선 2.2조원 수주",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=HD%ED%98%84%EB%8C%80%2C%20%ED%95%9C%20%EB%8B%AC%20%EC%83%88%20%EA%B0%80%EC%8A%A4%EC%9A%B4%EB%B0%98%EC%84%A0%202.2%EC%A1%B0%EC%9B%90%20%EC%88%98%EC%A3%BC",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "16:40",
-   "title": "HD한국조선해양, 1조원 규모 LNG운반선 3척 수주…가스운반선 시장 '독주'",
+   "date": "2026-12-04",
+   "time": "10:49",
+   "title": "삼성전자, 사상 첫 2000억 달러 수출의 탑…SK하이닉스 700억 달러",
    "source": "뉴스핌",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=HD%ED%95%9C%EA%B5%AD%EC%A1%B0%EC%84%A0%ED%95%B4%EC%96%91%2C%201%EC%A1%B0%EC%9B%90%20%EA%B7%9C%EB%AA%A8%20LNG%EC%9A%B4%EB%B0%98%EC%84%A0%203%EC%B2%99%20%EC%88%98%EC%A3%BC%E2%80%A6%EA%B0%80%EC%8A%A4%EC%9A%B4%EB%B0%98%EC%84%A0%20%EC%8B%9C%EC%9E%A5%20%27%EB%8F%85%EC%A3%BC%27",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%2C%20%EC%82%AC%EC%83%81%20%EC%B2%AB%202000%EC%96%B5%20%EB%8B%AC%EB%9F%AC%20%EC%88%98%EC%B6%9C%EC%9D%98%20%ED%83%91%E2%80%A6SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%20700%EC%96%B5%20%EB%8B%AC%EB%9F%AC",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "10:16",
+   "title": "무협, 수출의 탑 1847곳 선정…삼성전자 첫 ‘2000억불’ 달성",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%AC%B4%ED%98%91%2C%20%EC%88%98%EC%B6%9C%EC%9D%98%20%ED%83%91%201847%EA%B3%B3%20%EC%84%A0%EC%A0%95%E2%80%A6%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EC%B2%AB%20%E2%80%982000%EC%96%B5%EB%B6%88%E2%80%99%20%EB%8B%AC%EC%84%B1",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-03",
-   "time": "16:31",
-   "title": "HD한국조선해양, LNG운반선 3척 수주…9892억원 규모",
-   "source": "이데일리",
-   "summary": "HD현대중공업이 건조해 인도한 LNG운반선. (사진=HD현대) HD현대가 액화천연가스(LNG)운반선과 액화석유가스(LPG)운반선을 잇따라 수주하며 고부가가치 선박 시장에서 입지를 강화하고 있다. HD현대의 조선 부문 중간지주사인 HD한국조선해양은...",
-   "url": "https://n.news.naver.com/mnews/article/018/0006419827",
+   "date": "2026-12-04",
+   "time": "10:12",
+   "title": "HD현대중공업, 신규 수주 목표 97.4% 달성…상선 수주 확대-대신",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=HD%ED%98%84%EB%8C%80%EC%A4%91%EA%B3%B5%EC%97%85%2C%20%EC%8B%A0%EA%B7%9C%20%EC%88%98%EC%A3%BC%20%EB%AA%A9%ED%91%9C%2097.4%25%20%EB%8B%AC%EC%84%B1%E2%80%A6%EC%83%81%EC%84%A0%20%EC%88%98%EC%A3%BC%20%ED%99%95%EB%8C%80-%EB%8C%80%EC%8B%A0",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "09:14",
+   "title": "HD현대중공업, 상선 수주 목표 초과…목표가 54만원",
+   "source": "파이낸셜뉴스",
+   "summary": "대신증권은 4일 HD현대중공업이 상선과 엔진기계 부문의 신규 수주 목표를 이미 넘어선 가운데 액화석유가스(LPG) 운반선과 함정 사업을 중심으로 성장세를 이어갈 것으로 전망했다. 투자의견 '매수'와 목표주가 54만원을 유지했다. 이지니...",
+   "url": "https://n.news.naver.com/mnews/article/014/0005614264",
    "impact": "긍정",
    "auto": true
   }
@@ -1142,7 +1143,7 @@
  "code": "329180",
  "name": "HD현대중공업",
  "market": "KOSPI",
- "as_of": "2026-12-03",
+ "as_of": "2026-12-04",
  "disclosures": [
   {
    "date": "2026-12-01",
@@ -1158,14 +1159,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-05",
-   5939.0,
-   -12644.0,
-   5032.0,
-   269500.0,
-   0.1396
-  ],
   [
    "2026-11-06",
    30038.0,
@@ -1317,6 +1310,14 @@
    -15321.0,
    258500.0,
    0.13470000000000001
+  ],
+  [
+   "2026-12-03",
+   -53656.0,
+   43812.0,
+   2946.0,
+   273000.0,
+   0.13390000000000002
   ]
  ],
  "tracked": true

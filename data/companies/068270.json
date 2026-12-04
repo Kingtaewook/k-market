@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-26",
-   178623.0
-  ],
-  [
    "2025-11-27",
    176526.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-03",
-   219000.0
+   218000.0
+  ],
+  [
+   "2026-12-04",
+   218000.0
   ]
  ],
  "price": {
-  "close": 219000.0,
-  "r1m": 0.14960629921259838,
-  "r3m": 0.1704970603955105,
-  "pos52": 0.7492816803725354,
+  "close": 218000.0,
+  "r1m": 0.07920792079207928,
+  "r3m": 0.1589580010632643,
+  "pos52": 0.736896859209353,
   "hi52": 239244.0,
   "lo52": 158500.0,
-  "vol20": 569754.1,
-  "last_date": "2026-12-03"
+  "vol20": 549370.85,
+  "last_date": "2026-12-04"
  },
  "quarters": [
   {
@@ -1059,15 +1059,15 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 508363.0,
-  "per": 39.41,
-  "pbr": 2.88,
-  "dividend_yield": 0.0032,
+  "market_cap_eok": 506042.0,
+  "per": 39.23,
+  "pbr": 2.86,
+  "dividend_yield": 0.0033,
   "roe": 0.0776,
   "debt_ratio": 0.3118,
   "op_margin": 0.33340000000000003,
-  "cns_per": 36.54,
-  "cns_eps": 5994.0,
+  "cns_per": 36.48,
+  "cns_eps": 5976.0,
   "target": 297500.0,
   "recomm": 4.0
  },
@@ -1076,64 +1076,66 @@
  "news": [
   {
    "date": "2026-12-04",
-   "time": "08:17",
-   "title": "셀트리온, 바이오의약품 매출 신규 54→66%",
-   "source": "파이낸셜뉴스",
-   "summary": "IBK투자증권은 4일 셀트리온에 대해 바이오의약품 매출 내 신규 제품군의 비중은 2025년 54%에서 2026년 66%로 확대될 것으로 전망했다. 연결기준 올해 매출액은 5조8750억원, 영업이익 1조9240억원으로 추정된다. 투자의견은 '매수', 목표주가는...",
-   "url": "https://n.news.naver.com/mnews/article/014/0005614229",
+   "time": "14:20",
+   "title": "1억원 이상 매수체결 상위 20 종목(코스피)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EC%88%98%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
    "impact": "중립",
-   "auto": true
+   "auto": true,
+   "kind": "뉴스"
   },
   {
    "date": "2026-12-04",
-   "time": "08:15",
-   "title": "셀트리온, 美 알레르기 시장도 뚫었다…4분기 역대 최대 실적 기대-IBK",
-   "source": "이데일리",
+   "time": "12:08",
+   "title": "오전장 기술적 분석 특징주 B(코스피)",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%85%80%ED%8A%B8%EB%A6%AC%EC%98%A8%2C%20%E7%BE%8E%20%EC%95%8C%EB%A0%88%EB%A5%B4%EA%B8%B0%20%EC%8B%9C%EC%9E%A5%EB%8F%84%20%EB%9A%AB%EC%97%88%EB%8B%A4%E2%80%A64%EB%B6%84%EA%B8%B0%20%EC%97%AD%EB%8C%80%20%EC%B5%9C%EB%8C%80%20%EC%8B%A4%EC%A0%81%20%EA%B8%B0%EB%8C%80-IBK",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EC%A0%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "12:00",
+   "title": "일본서 흔들리는 아일리아…후발 삼천당·셀트리온 시험대",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%BC%EB%B3%B8%EC%84%9C%20%ED%9D%94%EB%93%A4%EB%A6%AC%EB%8A%94%20%EC%95%84%EC%9D%BC%EB%A6%AC%EC%95%84%E2%80%A6%ED%9B%84%EB%B0%9C%20%EC%82%BC%EC%B2%9C%EB%8B%B9%C2%B7%EC%85%80%ED%8A%B8%EB%A6%AC%EC%98%A8%20%EC%8B%9C%ED%97%98%EB%8C%80",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "11:27",
+   "title": "급등한 삼전닉스, 상위 1%는 추가 베팅…우선주까지 ‘폭풍 매수’ [주식 초고수는 지금]",
+   "source": "서울경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B8%89%EB%93%B1%ED%95%9C%20%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4%2C%20%EC%83%81%EC%9C%84%201%25%EB%8A%94%20%EC%B6%94%EA%B0%80%20%EB%B2%A0%ED%8C%85%E2%80%A6%EC%9A%B0%EC%84%A0%EC%A3%BC%EA%B9%8C%EC%A7%80%20%E2%80%98%ED%8F%AD%ED%92%8D%20%EB%A7%A4%EC%88%98%E2%80%99%20%5B%EC%A3%BC%EC%8B%9D%20%EC%B4%88%EA%B3%A0%EC%88%98%EB%8A%94%20%EC%A7%80%EA%B8%88%5D",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-04",
-   "time": "08:12",
-   "title": "[모닝 리포트] \"셀트리온, 美 알레르기 치료제 시장 공략\"",
-   "source": "뉴스핌",
+   "time": "09:54",
+   "title": "셀트리온, 알레르기 치료제 시장 선점…'옴리클로' 성장 기대-IBK",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%AA%A8%EB%8B%9D%20%EB%A6%AC%ED%8F%AC%ED%8A%B8%5D%20%22%EC%85%80%ED%8A%B8%EB%A6%AC%EC%98%A8%2C%20%E7%BE%8E%20%EC%95%8C%EB%A0%88%EB%A5%B4%EA%B8%B0%20%EC%B9%98%EB%A3%8C%EC%A0%9C%20%EC%8B%9C%EC%9E%A5%20%EA%B3%B5%EB%9E%B5%22",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%85%80%ED%8A%B8%EB%A6%AC%EC%98%A8%2C%20%EC%95%8C%EB%A0%88%EB%A5%B4%EA%B8%B0%20%EC%B9%98%EB%A3%8C%EC%A0%9C%20%EC%8B%9C%EC%9E%A5%20%EC%84%A0%EC%A0%90%E2%80%A6%27%EC%98%B4%EB%A6%AC%ED%81%B4%EB%A1%9C%27%20%EC%84%B1%EC%9E%A5%20%EA%B8%B0%EB%8C%80-IBK",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-04",
-   "time": "08:01",
-   "title": "셀트리온, 韓·日·中 이어 美·英까지…글로벌 오픈 이노베이션 영토...",
-   "source": "헤럴드경제",
-   "summary": "셀트리온이 한국·일본·중국을 잇는 아시아 신약 발굴 네트워크를 구축한 데 이어 미국과 영국 등 영미권 주요 바이오 클러스터까지 ‘오픈 이노베이션(개방형 혁신)’ 영토를 확장하고 있다. 자체 보유한 연구개발(R&D)·임상·허가·생산·상업화 등...",
-   "url": "https://n.news.naver.com/mnews/article/016/0002732408",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-03",
-   "time": "18:00",
-   "title": "엿새간 17.5% 오른 코스피…지수는 ‘급반등’ 종목은 ‘온도 차’",
-   "source": "이투데이",
+   "time": "09:39",
+   "title": "코스피, 7거래일째 오르며 장중 5,600선 탈환…코스닥 보합(종합)",
+   "source": "연합뉴스",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%BF%EC%83%88%EA%B0%84%2017.5%25%20%EC%98%A4%EB%A5%B8%20%EC%BD%94%EC%8A%A4%ED%94%BC%E2%80%A6%EC%A7%80%EC%88%98%EB%8A%94%20%E2%80%98%EA%B8%89%EB%B0%98%EB%93%B1%E2%80%99%20%EC%A2%85%EB%AA%A9%EC%9D%80%20%E2%80%98%EC%98%A8%EB%8F%84%20%EC%B0%A8%E2%80%99",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "17:09",
-   "title": "증시요약(8) - 기술적 분석 특징주 B(코스피)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%8B%9C%EC%9A%94%EC%95%BD%288%29%20-%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%207%EA%B1%B0%EB%9E%98%EC%9D%BC%EC%A7%B8%20%EC%98%A4%EB%A5%B4%EB%A9%B0%20%EC%9E%A5%EC%A4%91%205%2C600%EC%84%A0%20%ED%83%88%ED%99%98%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EB%B3%B4%ED%95%A9%28%EC%A2%85%ED%95%A9%29",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
@@ -1142,7 +1144,7 @@
  "code": "068270",
  "name": "셀트리온",
  "market": "KOSPI",
- "as_of": "2026-12-03",
+ "as_of": "2026-12-04",
  "disclosures": [
   {
    "date": "2026-11-12",
@@ -1176,14 +1178,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-05",
-   26488.0,
-   1042520.0,
-   -1097360.0,
-   215000.0,
-   0.25670000000000004
-  ],
   [
    "2026-11-06",
    -233806.0,
@@ -1335,6 +1329,14 @@
    7877.0,
    222000.0,
    0.26039999999999996
+  ],
+  [
+   "2026-12-03",
+   58652.0,
+   -166723.0,
+   112464.0,
+   218000.0,
+   0.2608
   ]
  ],
  "tracked": true

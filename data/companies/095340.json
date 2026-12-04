@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-26",
-   104300.0
-  ],
-  [
    "2025-11-27",
    103000.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-03",
-   140200.0
+   138600.0
+  ],
+  [
+   "2026-12-04",
+   121900.0
   ]
  ],
  "price": {
-  "close": 140200.0,
-  "r1m": -0.11768407803650094,
-  "r3m": -0.18345952242283048,
-  "pos52": 0.2233554309026007,
+  "close": 121900.0,
+  "r1m": -0.2571602681291896,
+  "r3m": -0.33021978021978027,
+  "pos52": 0.13003569607343193,
   "hi52": 292500.0,
   "lo52": 96400.0,
-  "vol20": 165300.75,
-  "last_date": "2026-12-03"
+  "vol20": 164114.9,
+  "last_date": "2026-12-04"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 29718.0,
-  "per": 38.96,
-  "pbr": 5.02,
-  "dividend_yield": 0.0063,
+  "market_cap_eok": 25839.0,
+  "per": 33.87,
+  "pbr": 4.36,
+  "dividend_yield": 0.0060999999999999995,
   "roe": 0.1381,
   "debt_ratio": 0.1207,
   "op_margin": 0.3043,
-  "cns_per": 35.47,
+  "cns_per": 30.84,
   "cns_eps": 3953.0,
   "target": 210000.0,
   "recomm": 4.0
@@ -1074,6 +1074,61 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-04",
+   "time": "15:48",
+   "title": "코스피·코스닥 5% 넘게 급락…양 시장서 매도 사이드카도",
+   "source": "아시아 경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%C2%B7%EC%BD%94%EC%8A%A4%EB%8B%A5%205%25%20%EB%84%98%EA%B2%8C%20%EA%B8%89%EB%9D%BD%E2%80%A6%EC%96%91%20%EC%8B%9C%EC%9E%A5%EC%84%9C%20%EB%A7%A4%EB%8F%84%20%EC%82%AC%EC%9D%B4%EB%93%9C%EC%B9%B4%EB%8F%84",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "15:14",
+   "title": "외국계 순매수,도 상위종목(코스닥) 금액기준",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29%20%EA%B8%88%EC%95%A1%EA%B8%B0%EC%A4%80",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "13:14",
+   "title": "(주)아이에스시 주식선물 2단계 가격제한폭 확대요건 도달(하락)",
+   "source": "공시",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EC%95%84%EC%9D%B4%EC%97%90%EC%8A%A4%EC%8B%9C%20%EC%A3%BC%EC%8B%9D%EC%84%A0%EB%AC%BC%202%EB%8B%A8%EA%B3%84%20%EA%B0%80%EA%B2%A9%EC%A0%9C%ED%95%9C%ED%8F%AD%20%ED%99%95%EB%8C%80%EC%9A%94%EA%B1%B4%20%EB%8F%84%EB%8B%AC%28%ED%95%98%EB%9D%BD%29",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "12:19",
+   "title": "코스피 장중 하락 전환…코스닥은 낙폭 키워",
+   "source": "아시아 경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%9E%A5%EC%A4%91%20%ED%95%98%EB%9D%BD%20%EC%A0%84%ED%99%98%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%20%EB%82%99%ED%8F%AD%20%ED%82%A4%EC%9B%8C",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "11:22",
+   "title": "[더벨]아이에스시, 'SEMICON JAPAN 2026' 참가",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%8D%94%EB%B2%A8%5D%EC%95%84%EC%9D%B4%EC%97%90%EC%8A%A4%EC%8B%9C%2C%20%27SEMICON%20JAPAN%202026%27%20%EC%B0%B8%EA%B0%80",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-03",
    "time": "18:05",
@@ -1084,67 +1139,18 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "15:03",
-   "title": "외국계 순매수,도 상위종목(코스닥) 금액기준",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29%20%EA%B8%88%EC%95%A1%EA%B8%B0%EC%A4%80",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "14:12",
-   "title": "SKC, 자회사 ISC 신임 대표에 이상락 SK하이닉스 부사장 선임",
-   "source": "지디넷코리아",
-   "summary": "SKC가 반도체 후공정 자회사 아이에스시(ISC) 신임 대표로 이상락 SK하이닉스 부사장을 선임했다. 본지는 지난 2일 '이상락 SK하이닉스 부사장, SK 계열사 'ISC' 대표 맡는다' 기사로 이미 보도한 바 있다. SKC는 핵심사업 경쟁력을 강화하고...",
-   "url": "https://n.news.naver.com/mnews/article/092/0002448107",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-03",
-   "time": "13:52",
-   "title": "SKC, ISC 신임 대표 이상락 영입 [SK그룹 임원 인사]",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=SKC%2C%20ISC%20%EC%8B%A0%EC%9E%84%20%EB%8C%80%ED%91%9C%20%EC%9D%B4%EC%83%81%EB%9D%BD%20%EC%98%81%EC%9E%85%20%5BSK%EA%B7%B8%EB%A3%B9%20%EC%9E%84%EC%9B%90%20%EC%9D%B8%EC%82%AC%5D",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "10:53",
-   "title": "HS효성첨단소재, 2026 CDP 기후변화대응 평가 2개 부문 최고 등급",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=HS%ED%9A%A8%EC%84%B1%EC%B2%A8%EB%8B%A8%EC%86%8C%EC%9E%AC%2C%202026%20CDP%20%EA%B8%B0%ED%9B%84%EB%B3%80%ED%99%94%EB%8C%80%EC%9D%91%20%ED%8F%89%EA%B0%80%202%EA%B0%9C%20%EB%B6%80%EB%AC%B8%20%EC%B5%9C%EA%B3%A0%20%EB%93%B1%EA%B8%89",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "10:45",
-   "title": "ISC(095340) 소폭 상승세 +2.96%",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=ISC%28095340%29%20%EC%86%8C%ED%8F%AD%20%EC%83%81%EC%8A%B9%EC%84%B8%20%2B2.96%25",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "095340",
  "name": "ISC",
  "market": "KOSDAQ",
- "as_of": "2026-12-03",
+ "as_of": "2026-12-04",
  "disclosures": [
+  {
+   "date": "2026-12-04",
+   "title": "(주)아이에스시 주식선물 2단계 가격제한폭 확대요건 도달(하락)",
+   "id": 215254564
+  },
   {
    "date": "2026-11-30",
    "title": "(주)아이에스시 주식선물 2단계 가격제한폭 확대요건 도달(상승)",
@@ -1169,22 +1175,9 @@
    "date": "2026-11-13",
    "title": "(주)아이에스시 주식선물 2단계 가격제한폭 확대요건 도달(상승)",
    "id": 189918857
-  },
-  {
-   "date": "2026-11-11",
-   "title": "(주)아이에스시 주식선물 2단계 가격제한폭 확대요건 도달(상승)",
-   "id": 185930172
   }
  ],
  "flows": [
-  [
-   "2026-11-05",
-   -11715.0,
-   11665.0,
-   3218.0,
-   139700.0,
-   0.2661
-  ],
   [
    "2026-11-06",
    -4324.0,
@@ -1336,6 +1329,14 @@
    6272.0,
    132800.0,
    0.2611
+  ],
+  [
+   "2026-12-03",
+   -21595.0,
+   25023.0,
+   -3395.0,
+   138600.0,
+   0.26039999999999996
   ]
  ],
  "tracked": true

@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-26",
-   46650.0
-  ],
-  [
    "2025-11-27",
    46350.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-03",
-   68400.0
+   68200.0
+  ],
+  [
+   "2026-12-04",
+   62500.0
   ]
  ],
  "price": {
-  "close": 68400.0,
-  "r1m": 0.07210031347962387,
-  "r3m": 0.00588235294117645,
-  "pos52": 0.17605131860299358,
+  "close": 62500.0,
+  "r1m": -0.007936507936507908,
+  "r3m": -0.09156976744186052,
+  "pos52": 0.13399857448325017,
   "hi52": 184000.0,
   "lo52": 43700.0,
-  "vol20": 603710.8,
-  "last_date": "2026-12-03"
+  "vol20": 599122.4,
+  "last_date": "2026-12-04"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 129221.0,
-  "per": 175.38,
-  "pbr": 3.12,
-  "dividend_yield": 0.008,
+  "market_cap_eok": 118075.0,
+  "per": 160.26,
+  "pbr": 2.85,
+  "dividend_yield": 0.0073,
   "roe": 0.0166,
   "debt_ratio": 1.4071,
   "op_margin": 0.1192,
-  "cns_per": 115.35,
+  "cns_per": 105.4,
   "cns_eps": 593.0,
   "target": 95250.0,
   "recomm": 3.88
@@ -1076,64 +1076,64 @@
  "news": [
   {
    "date": "2026-12-04",
-   "time": "08:00",
-   "title": "\"연 5.2%부터\"?DSR무관하게 대출가능한?『씽크풀스탁론』",
-   "source": "딜사이트",
+   "time": null,
+   "title": "단일판매ㆍ공급계약체결",
+   "source": "DART 공시",
+   "summary": "한화시스템",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800096",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "15:39",
+   "title": "장중 주요 종목 공시",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%22%EC%97%B0%205.2%25%EB%B6%80%ED%84%B0%22%3FDSR%EB%AC%B4%EA%B4%80%ED%95%98%EA%B2%8C%20%EB%8C%80%EC%B6%9C%EA%B0%80%EB%8A%A5%ED%95%9C%3F%E3%80%8E%EC%94%BD%ED%81%AC%ED%92%80%EC%8A%A4%ED%83%81%EB%A1%A0%E3%80%8F",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9E%A5%EC%A4%91%20%EC%A3%BC%EC%9A%94%20%EC%A2%85%EB%AA%A9%20%EA%B3%B5%EC%8B%9C",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-03",
-   "time": null,
-   "title": "[기재정정]단일판매ㆍ공급계약체결",
-   "source": "DART 공시",
-   "summary": "한화시스템",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800147",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-12-03",
-   "time": null,
-   "title": "단일판매ㆍ공급계약체결",
-   "source": "DART 공시",
-   "summary": "한화시스템",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800125",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "22:16",
-   "title": "한화 방산 3사 ‘글로벌 전략대화’ 개최…재외공관장과 수출 확대 논...",
-   "source": "데일리안",
-   "summary": "한화 방산 3사가 재외공관장들과 만나 국가별 방산 수요를 공유하고 수출 확대를 위한 민·관 협력 방안을 논의했다. 한화에어로스페이스·한화시스템·한화오션은 3일 서울 장교동 한화빌딩에서 재외공관장 50여명을 대상으로 ‘글로벌 방산...",
-   "url": "https://n.news.naver.com/mnews/article/119/0003162723",
+   "date": "2026-12-04",
+   "time": "15:38",
+   "title": "기업 공시 [12월 4일]",
+   "source": "서울경제",
+   "summary": "▲두산퓨얼셀(336260)=안산그린솔루션과 293억 원 규모 연료전지 시스템 장기 유지보수 계약 체결 ▲한화시스템(272210)=국방과학연구소와 3350억 원 규모 초소형 SAR 군집위성 개발계약 체결 ▲한전기술(052690)=미국 자산운용사 반에크의...",
+   "url": "https://n.news.naver.com/mnews/article/011/0004689516",
    "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-12-03",
-   "time": "20:13",
-   "title": "한화시스템, 국내 최대 ‘해남 태양광발전소’ 구축 사업 수주",
-   "source": "경향신문",
-   "summary": "한화시스템이 국내 최대 규모 태양광발전소 구축 사업을 수주했다. 특히 인공지능(AI) ‘디지털 트윈’ 기술을 적용해 스마트 발전소를 구축한다는 계획이다. 한화시스템 정보통신기술(ICT) 부문은 3일 전남광주 해남군 태양광 발전사업 시행사인...",
-   "url": "https://n.news.naver.com/mnews/article/032/0003486908",
+   "date": "2026-12-04",
+   "time": "14:57",
+   "title": "한화시스템, 3350억원 규모 초소형 SAR 군집위성 개발 사업 수주",
+   "source": "디지털데일리",
+   "summary": "한화시스템이 3350억원 규모 초소형 합성개구레이다(SAR) 군집위성 개발 사업을 수주했다. 한화시스템은 국방과학연구소와 ‘초소형위성체계 SAR 군집위성 개발’ 계약을 체결했다고 4일 공시했다. 계약금액은 3349억7273만원(부가가치세 제외)...",
+   "url": "https://n.news.naver.com/mnews/article/138/0002251045",
    "impact": "긍정",
    "auto": true
   },
   {
-   "date": "2026-12-03",
-   "time": "18:07",
-   "title": "한화시스템, 전남 해남에 AI 기반 태양광발전소 구축",
-   "source": "서울경제",
+   "date": "2026-12-04",
+   "time": "14:43",
+   "title": "[분석] '연매출 9.14%' 3350억원 수주…한화시스템, SAR군집위성 5년 개발",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%8B%9C%EC%8A%A4%ED%85%9C%2C%20%EC%A0%84%EB%82%A8%20%ED%95%B4%EB%82%A8%EC%97%90%20AI%20%EA%B8%B0%EB%B0%98%20%ED%83%9C%EC%96%91%EA%B4%91%EB%B0%9C%EC%A0%84%EC%86%8C%20%EA%B5%AC%EC%B6%95",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%B6%84%EC%84%9D%5D%20%27%EC%97%B0%EB%A7%A4%EC%B6%9C%209.14%25%27%203350%EC%96%B5%EC%9B%90%20%EC%88%98%EC%A3%BC%E2%80%A6%ED%95%9C%ED%99%94%EC%8B%9C%EC%8A%A4%ED%85%9C%2C%20SAR%EA%B5%B0%EC%A7%91%EC%9C%84%EC%84%B1%205%EB%85%84%20%EA%B0%9C%EB%B0%9C",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "14:28",
+   "title": "무기체계 속 반도체 국산화…법제처방사청, 제도 정비 나서",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%AC%B4%EA%B8%B0%EC%B2%B4%EA%B3%84%20%EC%86%8D%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EA%B5%AD%EC%82%B0%ED%99%94%E2%80%A6%EB%B2%95%EC%A0%9C%EC%B2%98%EB%B0%A9%EC%82%AC%EC%B2%AD%2C%20%EC%A0%9C%EB%8F%84%20%EC%A0%95%EB%B9%84%20%EB%82%98%EC%84%9C",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
@@ -1142,8 +1142,14 @@
  "code": "272210",
  "name": "한화시스템",
  "market": "KOSPI",
- "as_of": "2026-12-03",
+ "as_of": "2026-12-04",
  "disclosures": [
+  {
+   "date": "2026-12-04",
+   "title": "단일판매ㆍ공급계약체결",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800096",
+   "impact": "긍정"
+  },
   {
    "date": "2026-12-03",
    "title": "[기재정정]단일판매ㆍ공급계약체결",
@@ -1170,14 +1176,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-05",
-   124536.0,
-   -307786.0,
-   188242.0,
-   53900.0,
-   0.0917
-  ],
   [
    "2026-11-06",
    125745.0,
@@ -1329,6 +1327,14 @@
    -36336.0,
    61800.0,
    0.0974
+  ],
+  [
+   "2026-12-03",
+   15917.0,
+   183998.0,
+   -199602.0,
+   68200.0,
+   0.09759999999999999
   ]
  ],
  "tracked": true

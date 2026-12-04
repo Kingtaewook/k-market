@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-26",
-   28800.0
-  ],
-  [
    "2025-11-27",
    28800.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-03",
-   45000.0
+   44750.0
+  ],
+  [
+   "2026-12-04",
+   41450.0
   ]
  ],
  "price": {
-  "close": 45000.0,
-  "r1m": 0.11248454882571068,
-  "r3m": -0.10358565737051795,
-  "pos52": 0.27188226181254843,
+  "close": 41450.0,
+  "r1m": 0.002418379685610539,
+  "r3m": -0.18405511811023623,
+  "pos52": 0.2168861347792409,
   "hi52": 92000.0,
   "lo52": 27450.0,
-  "vol20": 1925279.85,
-  "last_date": "2026-12-03"
+  "vol20": 1961195.0,
+  "last_date": "2026-12-04"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 37035.0,
-  "per": 42.06,
-  "pbr": 11.12,
-  "dividend_yield": 0.011399999999999999,
+  "market_cap_eok": 34113.0,
+  "per": 38.74,
+  "pbr": 10.25,
+  "dividend_yield": 0.0111,
   "roe": 0.2893,
   "debt_ratio": 0.3925,
   "op_margin": 0.5396,
-  "cns_per": 31.82,
+  "cns_per": 29.31,
   "cns_eps": 1414.0,
   "target": 72800.0,
   "recomm": 4.0
@@ -1075,23 +1075,34 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-03",
-   "time": "12:12",
-   "title": "HPSP(403870) 소폭 상승세 +3.08%",
+   "date": "2026-12-04",
+   "time": "11:30",
+   "title": "로봇에서 전선으로 옮겨붙은 수급 ? 이제는 전력 설비의 차례",
+   "source": "딜사이트",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%A1%9C%EB%B4%87%EC%97%90%EC%84%9C%20%EC%A0%84%EC%84%A0%EC%9C%BC%EB%A1%9C%20%EC%98%AE%EA%B2%A8%EB%B6%99%EC%9D%80%20%EC%88%98%EA%B8%89%20%3F%20%EC%9D%B4%EC%A0%9C%EB%8A%94%20%EC%A0%84%EB%A0%A5%20%EC%84%A4%EB%B9%84%EC%9D%98%20%EC%B0%A8%EB%A1%80",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "11:03",
+   "title": "외국계 순매수,도 상위종목(코스닥) 금액기준",
    "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=HPSP%28403870%29%20%EC%86%8C%ED%8F%AD%20%EC%83%81%EC%8A%B9%EC%84%B8%20%2B3.08%25",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29%20%EA%B8%88%EC%95%A1%EA%B8%B0%EC%A4%80",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-03",
-   "time": "11:03",
-   "title": "외국계 순매수,도 상위종목(코스닥) 금액기준",
+   "time": "12:12",
+   "title": "HPSP(403870) 소폭 상승세 +3.08%",
    "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29%20%EA%B8%88%EC%95%A1%EA%B8%B0%EC%A4%80",
+   "url": "https://search.naver.com/search.naver?where=news&query=HPSP%28403870%29%20%EC%86%8C%ED%8F%AD%20%EC%83%81%EC%8A%B9%EC%84%B8%20%2B3.08%25",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
@@ -1128,23 +1139,12 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "15:59",
-   "title": "\"외인 또 쓸어담는다\" 코스피 5일째 '빨간불'...삼전닉스도 쑥",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%22%EC%99%B8%EC%9D%B8%20%EB%98%90%20%EC%93%B8%EC%96%B4%EB%8B%B4%EB%8A%94%EB%8B%A4%22%20%EC%BD%94%EC%8A%A4%ED%94%BC%205%EC%9D%BC%EC%A7%B8%20%27%EB%B9%A8%EA%B0%84%EB%B6%88%27...%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4%EB%8F%84%20%EC%91%A5",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "403870",
  "name": "HPSP",
  "market": "KOSDAQ GLOBAL",
- "as_of": "2026-12-03",
+ "as_of": "2026-12-04",
  "disclosures": [
   {
    "date": "2026-11-30",
@@ -1154,14 +1154,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-05",
-   42125.0,
-   -104678.0,
-   41880.0,
-   36550.0,
-   0.3322
-  ],
   [
    "2026-11-06",
    -19769.0,
@@ -1313,6 +1305,14 @@
    -369763.0,
    42950.0,
    0.3003
+  ],
+  [
+   "2026-12-03",
+   -67407.0,
+   82752.0,
+   -60405.0,
+   44750.0,
+   0.2993
   ]
  ],
  "tracked": true

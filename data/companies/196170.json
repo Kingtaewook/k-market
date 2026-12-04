@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-26",
-   398576.0
-  ],
-  [
    "2025-11-27",
    400884.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-03",
-   193600.0
+   192600.0
+  ],
+  [
+   "2026-12-04",
+   183000.0
   ]
  ],
  "price": {
-  "close": 193600.0,
-  "r1m": -0.10162412993039438,
-  "r3m": -0.3159010600706714,
-  "pos52": 0.16146774573740866,
+  "close": 183000.0,
+  "r1m": -0.10731707317073169,
+  "r3m": -0.36568457538994803,
+  "pos52": 0.11982399622849062,
   "hi52": 407040.0,
   "lo52": 152500.0,
-  "vol20": 610426.3,
-  "last_date": "2026-12-03"
+  "vol20": 611632.6,
+  "last_date": "2026-12-04"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 134881.0,
-  "per": 63.96,
-  "pbr": 24.99,
+  "market_cap_eok": 127496.0,
+  "per": 60.46,
+  "pbr": 23.63,
   "dividend_yield": 0.0015,
   "roe": 0.46299999999999997,
   "debt_ratio": 0.35719999999999996,
   "op_margin": 0.6586,
-  "cns_per": 49.2,
+  "cns_per": 46.51,
   "cns_eps": 3935.0,
   "target": 391667.0,
   "recomm": 4.0
@@ -1075,62 +1075,8 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-03",
-   "time": "18:05",
-   "title": "주식대차거래 잔고감소 상위종목(코스닥)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A3%BC%EC%8B%9D%EB%8C%80%EC%B0%A8%EA%B1%B0%EB%9E%98%20%EC%9E%94%EA%B3%A0%EA%B0%90%EC%86%8C%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "16:58",
-   "title": "알테오젠, CDP 기후변화 대응 평가서 최고등급 'SME A' 획득",
-   "source": "뉴스1",
-   "summary": "알테오젠(196170)은 글로벌 환경정보 공개 평가기관 CDP의 '2026년 기후변화 대응 평가'에서 최고 등급인 'SME A(Leadership)'를 획득했다고 3일 밝혔다. CDP는 2000년 설립된 글로벌 환경정보 공개 평가 이니셔티브로, 전 세계 2만개 이상의 기업이...",
-   "url": "https://n.news.naver.com/mnews/article/421/0009325852",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-03",
-   "time": "16:32",
-   "title": "코스피, 한달 만에 5500선 회복…구원투수 된 기타법인 [투자360]",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%ED%95%9C%EB%8B%AC%20%EB%A7%8C%EC%97%90%205500%EC%84%A0%20%ED%9A%8C%EB%B3%B5%E2%80%A6%EA%B5%AC%EC%9B%90%ED%88%AC%EC%88%98%20%EB%90%9C%20%EA%B8%B0%ED%83%80%EB%B2%95%EC%9D%B8%20%5B%ED%88%AC%EC%9E%90360%5D",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "15:40",
-   "title": "코스피, 3% 급등해 5500선 돌파…'20만 전자·130만 닉스'",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%203%25%20%EA%B8%89%EB%93%B1%ED%95%B4%205500%EC%84%A0%20%EB%8F%8C%ED%8C%8C%E2%80%A6%2720%EB%A7%8C%20%EC%A0%84%EC%9E%90%C2%B7130%EB%A7%8C%20%EB%8B%89%EC%8A%A4%27",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "15:33",
-   "title": "[마켓뷰] 외국인 6거래일 연속 순매수…코스피, 한 달 만에 5500선 탈환",
-   "source": "조선경제i",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%A7%88%EC%BC%93%EB%B7%B0%5D%20%EC%99%B8%EA%B5%AD%EC%9D%B8%206%EA%B1%B0%EB%9E%98%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%88%9C%EB%A7%A4%EC%88%98%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%ED%95%9C%20%EB%8B%AC%20%EB%A7%8C%EC%97%90%205500%EC%84%A0%20%ED%83%88%ED%99%98",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "13:30",
+   "date": "2026-12-04",
+   "time": "15:14",
    "title": "외국계 순매수,도 상위종목(코스닥) 금액기준",
    "source": "인포스탁",
    "summary": "",
@@ -1138,12 +1084,66 @@
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "14:44",
+   "title": "알테오젠, '1억불 수출의 탑' 수상…SC 플랫폼 상업화 성과",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%95%8C%ED%85%8C%EC%98%A4%EC%A0%A0%2C%20%271%EC%96%B5%EB%B6%88%20%EC%88%98%EC%B6%9C%EC%9D%98%20%ED%83%91%27%20%EC%88%98%EC%83%81%E2%80%A6SC%20%ED%94%8C%EB%9E%AB%ED%8F%BC%20%EC%83%81%EC%97%85%ED%99%94%20%EC%84%B1%EA%B3%BC",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "14:29",
+   "title": "알테오젠, 1억불 수출의 탑 수상…\"파트너십 성과\"",
+   "source": "뉴시스",
+   "summary": "알테오젠이 피하주사(SC) 제형 전환 플랫폼 기술 ALT-B4의 글로벌 사업성과에 힘입어 1억 달러(한화 약 1318억원) 수출 실적을 달성했다. 알테오젠은 제63회 무역의 날을 맞아 '1억불 수출의 탑'을 수상했다고 4일 밝혔다. 산업통상부와...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014364235",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-04",
+   "time": "12:10",
+   "title": "[BioS]알테오젠, 무역의 날 ‘1억弗 수출의 탑’ 수상",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5BBioS%5D%EC%95%8C%ED%85%8C%EC%98%A4%EC%A0%A0%2C%20%EB%AC%B4%EC%97%AD%EC%9D%98%20%EB%82%A0%20%E2%80%981%EC%96%B5%E5%BC%97%20%EC%88%98%EC%B6%9C%EC%9D%98%20%ED%83%91%E2%80%99%20%EC%88%98%EC%83%81",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "11:52",
+   "title": "[바이오스냅] 식약처, 中시장총국과 식품사기 대응 협력 강화",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%B0%94%EC%9D%B4%EC%98%A4%EC%8A%A4%EB%83%85%5D%20%EC%8B%9D%EC%95%BD%EC%B2%98%2C%20%E4%B8%AD%EC%8B%9C%EC%9E%A5%EC%B4%9D%EA%B5%AD%EA%B3%BC%20%EC%8B%9D%ED%92%88%EC%82%AC%EA%B8%B0%20%EB%8C%80%EC%9D%91%20%ED%98%91%EB%A0%A5%20%EA%B0%95%ED%99%94",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "11:28",
+   "title": "코스피, 7거래일째 오르며 5,600선 안착 시도…상승탄력 다소 둔화",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%207%EA%B1%B0%EB%9E%98%EC%9D%BC%EC%A7%B8%20%EC%98%A4%EB%A5%B4%EB%A9%B0%205%2C600%EC%84%A0%20%EC%95%88%EC%B0%A9%20%EC%8B%9C%EB%8F%84%E2%80%A6%EC%83%81%EC%8A%B9%ED%83%84%EB%A0%A5%20%EB%8B%A4%EC%86%8C%20%EB%91%94%ED%99%94",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
   }
  ],
  "code": "196170",
  "name": "알테오젠",
  "market": "KOSDAQ GLOBAL",
- "as_of": "2026-12-03",
+ "as_of": "2026-12-04",
  "disclosures": [
   {
    "date": "2026-11-27",
@@ -1177,14 +1177,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-05",
-   77585.0,
-   69617.0,
-   -142366.0,
-   211500.0,
-   0.1631
-  ],
   [
    "2026-11-06",
    -45644.0,
@@ -1336,6 +1328,14 @@
    28997.0,
    188300.0,
    0.1689
+  ],
+  [
+   "2026-12-03",
+   7861.0,
+   18896.0,
+   -26007.0,
+   192600.0,
+   0.16820000000000002
   ]
  ],
  "tracked": true

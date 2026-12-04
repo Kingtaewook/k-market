@@ -47,12 +47,12 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1323110.0,
-  "per": 5.18,
-  "cns_per": 3.63,
+  "market_cap_eok": 1251699.0,
+  "per": 4.9,
+  "cns_per": 3.43,
   "cns_eps": 45487.0,
-  "pbr": 1.77,
-  "dividend_yield": 0.037200000000000004,
+  "pbr": 1.68,
+  "dividend_yield": 0.0359,
   "target": 458182.0,
   "recomm": 4.0,
   "roe": 0.4226,
@@ -289,10 +289,6 @@
  "tracked": true,
  "as_of": "2026-12-04",
  "history": [
-  [
-   "2025-11-26",
-   77300.0
-  ],
   [
    "2025-11-27",
    77000.0
@@ -1287,29 +1283,25 @@
   ],
   [
    "2026-12-03",
-   164900.0
+   165000.0
+  ],
+  [
+   "2026-12-04",
+   156000.0
   ]
  ],
  "price": {
-  "close": 164900.0,
-  "r1m": -0.04847085978072707,
-  "r3m": -0.10429114611624113,
-  "pos52": 0.5276442307692307,
+  "close": 156000.0,
+  "r1m": -0.10034602076124566,
+  "r3m": -0.18580375782880998,
+  "pos52": 0.4703389830508475,
   "hi52": 243500.0,
-  "lo52": 77100.0,
-  "vol20": 4228848.05,
-  "last_date": "2026-12-03"
+  "lo52": 78300.0,
+  "vol20": 4258906.1,
+  "last_date": "2026-12-04"
  },
  "disclosures": [],
  "flows": [
-  [
-   "2026-11-05",
-   -9582.0,
-   -265065.0,
-   253651.0,
-   160400.0,
-   0.7465999999999999
-  ],
   [
    "2026-11-06",
    -93611.0,
@@ -1461,72 +1453,80 @@
    -46533.0,
    156100.0,
    0.7468
+  ],
+  [
+   "2026-12-03",
+   550870.0,
+   -205742.0,
+   -384385.0,
+   165000.0,
+   0.7475
   ]
  ],
  "news": [
   {
    "date": "2026-12-04",
-   "time": "07:59",
-   "title": "메모리 호황 지속되나…월가, 마이크론 투자의견 상향",
-   "source": "이데일리",
+   "time": "15:50",
+   "title": "오픈AI 악재에…3% 올랐다가 5% 빠졌다가 '롤러코스피'",
+   "source": "한국경제신문",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%A9%94%EB%AA%A8%EB%A6%AC%20%ED%98%B8%ED%99%A9%20%EC%A7%80%EC%86%8D%EB%90%98%EB%82%98%E2%80%A6%EC%9B%94%EA%B0%80%2C%20%EB%A7%88%EC%9D%B4%ED%81%AC%EB%A1%A0%20%ED%88%AC%EC%9E%90%EC%9D%98%EA%B2%AC%20%EC%83%81%ED%96%A5",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%ED%94%88AI%20%EC%95%85%EC%9E%AC%EC%97%90%E2%80%A63%25%20%EC%98%AC%EB%9E%90%EB%8B%A4%EA%B0%80%205%25%20%EB%B9%A0%EC%A1%8C%EB%8B%A4%EA%B0%80%20%27%EB%A1%A4%EB%9F%AC%EC%BD%94%EC%8A%A4%ED%94%BC%27",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-04",
-   "time": "07:56",
-   "title": "KB證 “삼전·SK하닉, 2028년 AI 투자 수확기 수혜?공급과잉 우려 과도”",
-   "source": "이투데이",
+   "time": "15:41",
+   "title": "오늘의 인기검색 20종목",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=KB%E8%AD%89%20%E2%80%9C%EC%82%BC%EC%A0%84%C2%B7SK%ED%95%98%EB%8B%89%2C%202028%EB%85%84%20AI%20%ED%88%AC%EC%9E%90%20%EC%88%98%ED%99%95%EA%B8%B0%20%EC%88%98%ED%98%9C%3F%EA%B3%B5%EA%B8%89%EA%B3%BC%EC%9E%89%20%EC%9A%B0%EB%A0%A4%20%EA%B3%BC%EB%8F%84%E2%80%9D",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EB%8A%98%EC%9D%98%20%EC%9D%B8%EA%B8%B0%EA%B2%80%EC%83%89%2020%EC%A2%85%EB%AA%A9",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-04",
-   "time": "07:52",
-   "title": "[전날 애프터마켓] 20만 전자ㆍ130만 닉스 지켜…삼성전기 강세 확대",
-   "source": "이투데이",
+   "time": "15:17",
+   "title": "이재준 수원시장,경기남부광역철도 통과시켰다",
+   "source": "헤럴드경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%A0%84%EB%82%A0%20%EC%95%A0%ED%94%84%ED%84%B0%EB%A7%88%EC%BC%93%5D%2020%EB%A7%8C%20%EC%A0%84%EC%9E%90%E3%86%8D130%EB%A7%8C%20%EB%8B%89%EC%8A%A4%20%EC%A7%80%EC%BC%9C%E2%80%A6%EC%82%BC%EC%84%B1%EC%A0%84%EA%B8%B0%20%EA%B0%95%EC%84%B8%20%ED%99%95%EB%8C%80",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EC%9E%AC%EC%A4%80%20%EC%88%98%EC%9B%90%EC%8B%9C%EC%9E%A5%2C%EA%B2%BD%EA%B8%B0%EB%82%A8%EB%B6%80%EA%B4%91%EC%97%AD%EC%B2%A0%EB%8F%84%20%ED%86%B5%EA%B3%BC%EC%8B%9C%EC%BC%B0%EB%8B%A4",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "15:06",
+   "title": "코스피·코스닥 동반 급락…양대 시장 매도 사이드카 발동",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%C2%B7%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EB%8F%99%EB%B0%98%20%EA%B8%89%EB%9D%BD%E2%80%A6%EC%96%91%EB%8C%80%20%EC%8B%9C%EC%9E%A5%20%EB%A7%A4%EB%8F%84%20%EC%82%AC%EC%9D%B4%EB%93%9C%EC%B9%B4%20%EB%B0%9C%EB%8F%99",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "15:04",
+   "title": "삼전닉스 뒤쫓더니 어느새…中 반도체의 '무서운 질주' [테크로그]",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4%20%EB%92%A4%EC%AB%93%EB%8D%94%EB%8B%88%20%EC%96%B4%EB%8A%90%EC%83%88%E2%80%A6%E4%B8%AD%20%EB%B0%98%EB%8F%84%EC%B2%B4%EC%9D%98%20%27%EB%AC%B4%EC%84%9C%EC%9A%B4%20%EC%A7%88%EC%A3%BC%27%20%5B%ED%85%8C%ED%81%AC%EB%A1%9C%EA%B7%B8%5D",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-04",
-   "time": "07:49",
-   "title": "\"AI 투자 2028년부터 수확기…메모리 수요 증가세 지속\"",
-   "source": "한국경제신문",
+   "time": "14:56",
+   "title": "코스닥 이어 코스피도 급락장에 매도 사이드카 발동(종합)",
+   "source": "연합뉴스",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%22AI%20%ED%88%AC%EC%9E%90%202028%EB%85%84%EB%B6%80%ED%84%B0%20%EC%88%98%ED%99%95%EA%B8%B0%E2%80%A6%EB%A9%94%EB%AA%A8%EB%A6%AC%20%EC%88%98%EC%9A%94%20%EC%A6%9D%EA%B0%80%EC%84%B8%20%EC%A7%80%EC%86%8D%22",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-04",
-   "time": "07:46",
-   "title": "\"8년 만의 무선 호황 온다…통신장비주 집중 매수\"",
-   "source": "이데일리",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%228%EB%85%84%20%EB%A7%8C%EC%9D%98%20%EB%AC%B4%EC%84%A0%20%ED%98%B8%ED%99%A9%20%EC%98%A8%EB%8B%A4%E2%80%A6%ED%86%B5%EC%8B%A0%EC%9E%A5%EB%B9%84%EC%A3%BC%20%EC%A7%91%EC%A4%91%20%EB%A7%A4%EC%88%98%22",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-04",
-   "time": "07:41",
-   "title": "美 반도체주 주춤한 날 코스피 5500 회복…증권가 \"낙폭과대 매력 유효\"",
-   "source": "파이낸셜",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E7%BE%8E%20%EB%B0%98%EB%8F%84%EC%B2%B4%EC%A3%BC%20%EC%A3%BC%EC%B6%A4%ED%95%9C%20%EB%82%A0%20%EC%BD%94%EC%8A%A4%ED%94%BC%205500%20%ED%9A%8C%EB%B3%B5%E2%80%A6%EC%A6%9D%EA%B6%8C%EA%B0%80%20%22%EB%82%99%ED%8F%AD%EA%B3%BC%EB%8C%80%20%EB%A7%A4%EB%A0%A5%20%EC%9C%A0%ED%9A%A8%22",
-   "impact": "중립",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EC%9D%B4%EC%96%B4%20%EC%BD%94%EC%8A%A4%ED%94%BC%EB%8F%84%20%EA%B8%89%EB%9D%BD%EC%9E%A5%EC%97%90%20%EB%A7%A4%EB%8F%84%20%EC%82%AC%EC%9D%B4%EB%93%9C%EC%B9%B4%20%EB%B0%9C%EB%8F%99%28%EC%A2%85%ED%95%A9%29",
+   "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   }

@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-26",
-   1638291.0
-  ],
-  [
    "2025-11-27",
    1633329.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-03",
-   1308000.0
+   1306000.0
+  ],
+  [
+   "2026-12-04",
+   1314000.0
   ]
  ],
  "price": {
-  "close": 1308000.0,
-  "r1m": -0.08850174216027873,
-  "r3m": -0.1075510190157134,
-  "pos52": 0.1922833526428008,
+  "close": 1314000.0,
+  "r1m": -0.12224448897795592,
+  "r3m": -0.08486963570986328,
+  "pos52": 0.19958525211024894,
   "hi52": 1971704.0,
   "lo52": 1150000.0,
-  "vol20": 62526.95,
-  "last_date": "2026-12-03"
+  "vol20": 60551.4,
+  "last_date": "2026-12-04"
  },
  "quarters": [
   {
@@ -1018,7 +1018,7 @@
    "op_income": 6401.0,
    "net_income": 3911.0,
    "op_margin": 0.42950000000000005,
-   "roe": 0.1726,
+   "roe": null,
    "debt_ratio": 0.4581
   },
   {
@@ -1054,18 +1054,18 @@
    "op_income": 6335.0,
    "net_income": 5745.0,
    "op_margin": 0.5038,
-   "roe": 0.1402,
+   "roe": null,
    "debt_ratio": 0.5056
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 635177.0,
-  "per": 46.72,
-  "pbr": 7.02,
-  "roe": 0.1726,
+  "market_cap_eok": 638091.0,
+  "per": 46.94,
+  "pbr": 7.05,
+  "roe": 0.19879999999999998,
   "debt_ratio": 0.4581,
   "op_margin": 0.42950000000000005,
-  "cns_per": 33.25,
+  "cns_per": 33.4,
   "cns_eps": 39337.0,
   "target": 1952941.0,
   "recomm": 4.0
@@ -1075,66 +1075,66 @@
  "news": [
   {
    "date": "2026-12-04",
-   "time": "08:00",
-   "title": "\"연 5.2%부터\"?DSR무관하게 대출가능한?『씽크풀스탁론』",
-   "source": "딜사이트",
+   "time": "15:48",
+   "title": "코스피·코스닥 5% 넘게 급락…양 시장서 매도 사이드카도",
+   "source": "아시아 경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%22%EC%97%B0%205.2%25%EB%B6%80%ED%84%B0%22%3FDSR%EB%AC%B4%EA%B4%80%ED%95%98%EA%B2%8C%20%EB%8C%80%EC%B6%9C%EA%B0%80%EB%8A%A5%ED%95%9C%3F%E3%80%8E%EC%94%BD%ED%81%AC%ED%92%80%EC%8A%A4%ED%83%81%EB%A1%A0%E3%80%8F",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%C2%B7%EC%BD%94%EC%8A%A4%EB%8B%A5%205%25%20%EB%84%98%EA%B2%8C%20%EA%B8%89%EB%9D%BD%E2%80%A6%EC%96%91%20%EC%8B%9C%EC%9E%A5%EC%84%9C%20%EB%A7%A4%EB%8F%84%20%EC%82%AC%EC%9D%B4%EB%93%9C%EC%B9%B4%EB%8F%84",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "14:55",
+   "title": "코스피도 매도 사이드카 발동…장중 고점 대비 7.61% 급락",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%EB%8F%84%20%EB%A7%A4%EB%8F%84%20%EC%82%AC%EC%9D%B4%EB%93%9C%EC%B9%B4%20%EB%B0%9C%EB%8F%99%E2%80%A6%EC%9E%A5%EC%A4%91%20%EA%B3%A0%EC%A0%90%20%EB%8C%80%EB%B9%84%207.61%25%20%EA%B8%89%EB%9D%BD",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "11:28",
+   "title": "코스피, 7거래일째 오르며 5,600선 안착 시도…상승탄력 다소 둔화",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%207%EA%B1%B0%EB%9E%98%EC%9D%BC%EC%A7%B8%20%EC%98%A4%EB%A5%B4%EB%A9%B0%205%2C600%EC%84%A0%20%EC%95%88%EC%B0%A9%20%EC%8B%9C%EB%8F%84%E2%80%A6%EC%83%81%EC%8A%B9%ED%83%84%EB%A0%A5%20%EB%8B%A4%EC%86%8C%20%EB%91%94%ED%99%94",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-03",
-   "time": "15:40",
-   "title": "코스피, 3% 급등해 5500선 돌파…'20만 전자·130만 닉스'",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%203%25%20%EA%B8%89%EB%93%B1%ED%95%B4%205500%EC%84%A0%20%EB%8F%8C%ED%8C%8C%E2%80%A6%2720%EB%A7%8C%20%EC%A0%84%EC%9E%90%C2%B7130%EB%A7%8C%20%EB%8B%89%EC%8A%A4%27",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "11:25",
-   "title": "CDP 수자원관리 2연속 최고등급 삼성바이오, 환경경영 역량 입증",
+   "date": "2026-12-04",
+   "time": "11:20",
+   "title": "삼성바이오 파업 발목잡힌 사이…우시·론자, 턱밑까지 쫓아왔다",
    "source": "헤럴드경제",
-   "summary": "삼성바이오로직스가 글로벌 지속가능경영 평가기관인 탄소정보공개프로젝트(CDP)의 수자원관리 부문에서 국내 제약·바이오 업계 최초로 2년 연속 최고 등급을 획득하며 글로벌 수준의 환경경영 역량을 입증했다. 삼성바이오로직스는 CDP의...",
-   "url": "https://n.news.naver.com/mnews/article/016/0002732057",
+   "summary": "글로벌 바이오의약품 위탁개발생산(CDMO) 시장의 주도권 경쟁이 한층 치열해지는 가운데, 생산능력 기준 세계 1위인 삼성바이오로직스가 장기화하는 노조 리스크에 발목이 잡히면서 대내외 우려가 커지고 있다. 중국 우시바이오로직스가 대규모...",
+   "url": "https://n.news.naver.com/mnews/article/016/0002732610",
    "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-12-03",
-   "time": "09:44",
-   "title": "우시·론자 ‘글로벌 진격’ 치열한데…삼성바이오 초격차 흔드는 ‘안방 파업’",
+   "date": "2026-12-04",
+   "time": "10:15",
+   "title": "무려 7일째 달리는 코스피, 장중 5600선 회복…‘140만닉스’도 돌아왔다 [투자360]",
    "source": "헤럴드경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9A%B0%EC%8B%9C%C2%B7%EB%A1%A0%EC%9E%90%20%E2%80%98%EA%B8%80%EB%A1%9C%EB%B2%8C%20%EC%A7%84%EA%B2%A9%E2%80%99%20%EC%B9%98%EC%97%B4%ED%95%9C%EB%8D%B0%E2%80%A6%EC%82%BC%EC%84%B1%EB%B0%94%EC%9D%B4%EC%98%A4%20%EC%B4%88%EA%B2%A9%EC%B0%A8%20%ED%9D%94%EB%93%9C%EB%8A%94%20%E2%80%98%EC%95%88%EB%B0%A9%20%ED%8C%8C%EC%97%85%E2%80%99",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%AC%B4%EB%A0%A4%207%EC%9D%BC%EC%A7%B8%20%EB%8B%AC%EB%A6%AC%EB%8A%94%20%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%EC%A4%91%205600%EC%84%A0%20%ED%9A%8C%EB%B3%B5%E2%80%A6%E2%80%98140%EB%A7%8C%EB%8B%89%EC%8A%A4%E2%80%99%EB%8F%84%20%EB%8F%8C%EC%95%84%EC%99%94%EB%8B%A4%20%5B%ED%88%AC%EC%9E%90360%5D",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-03",
-   "time": "09:35",
-   "title": "코스피, 6거래일째 오르며 5,400선 등락…코스닥도 1%대↑(종합)",
+   "date": "2026-12-04",
+   "time": "09:39",
+   "title": "코스피, 7거래일째 오르며 장중 5,600선 탈환…코스닥 보합(종합)",
    "source": "연합뉴스",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%206%EA%B1%B0%EB%9E%98%EC%9D%BC%EC%A7%B8%20%EC%98%A4%EB%A5%B4%EB%A9%B0%205%2C400%EC%84%A0%20%EB%93%B1%EB%9D%BD%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EB%8F%84%201%25%EB%8C%80%E2%86%91%28%EC%A2%85%ED%95%A9%29",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%207%EA%B1%B0%EB%9E%98%EC%9D%BC%EC%A7%B8%20%EC%98%A4%EB%A5%B4%EB%A9%B0%20%EC%9E%A5%EC%A4%91%205%2C600%EC%84%A0%20%ED%83%88%ED%99%98%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EB%B3%B4%ED%95%A9%28%EC%A2%85%ED%95%A9%29",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "09:14",
-   "title": "코스피, 장 초반 강보합…코스닥 1.5% 상승",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%20%EC%B4%88%EB%B0%98%20%EA%B0%95%EB%B3%B4%ED%95%A9%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%201.5%25%20%EC%83%81%EC%8A%B9",
-   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1142,7 +1142,7 @@
  "code": "207940",
  "name": "삼성바이오로직스",
  "market": "KOSPI",
- "as_of": "2026-12-03",
+ "as_of": "2026-12-04",
  "disclosures": [
   {
    "date": "2026-11-30",
@@ -1158,14 +1158,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-05",
-   -28547.0,
-   37910.0,
-   -9121.0,
-   1519000.0,
-   0.12619999999999998
-  ],
   [
    "2026-11-06",
    -4125.0,
@@ -1316,6 +1308,14 @@
    -15923.0,
    4859.0,
    1311000.0,
+   0.12380000000000001
+  ],
+  [
+   "2026-12-03",
+   2781.0,
+   -13965.0,
+   11136.0,
+   1306000.0,
    0.12380000000000001
   ]
  ],

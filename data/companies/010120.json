@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-26",
-   89700.0
-  ],
-  [
    "2025-11-27",
    93400.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-03",
-   172000.0
+   173200.0
+  ],
+  [
+   "2026-12-04",
+   155700.0
   ]
  ],
  "price": {
-  "close": 172000.0,
-  "r1m": 0.12198303979125891,
-  "r3m": -0.10463300364393546,
-  "pos52": 0.3346938775510204,
+  "close": 155700.0,
+  "r1m": 0.013671875,
+  "r3m": -0.20276497695852536,
+  "pos52": 0.26816326530612244,
   "hi52": 335000.0,
   "lo52": 90000.0,
-  "vol20": 764973.75,
-  "last_date": "2026-12-03"
+  "vol20": 773570.6,
+  "last_date": "2026-12-04"
  },
  "quarters": [
   {
@@ -1059,16 +1059,16 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 258000.0,
-  "per": 55.65,
-  "pbr": 10.19,
-  "dividend_yield": 0.004,
+  "market_cap_eok": 233550.0,
+  "per": 50.37,
+  "pbr": 9.23,
+  "dividend_yield": 0.0034999999999999996,
   "roe": 0.20670000000000002,
   "debt_ratio": 1.4561000000000002,
   "op_margin": 0.1244,
-  "cns_per": 46.09,
-  "cns_eps": 3732.0,
-  "target": 257444.0,
+  "cns_per": 41.7,
+  "cns_eps": 3734.0,
+  "target": 253895.0,
   "recomm": 4.0
  },
  "source": "네이버 증권",
@@ -1076,67 +1076,67 @@
  "news": [
   {
    "date": "2026-12-04",
-   "time": "08:00",
-   "title": "구자균 뚝심에 수주잔고 7조원…LS일렉, 블룸에너지로 성장 탄력",
+   "time": "14:57",
+   "title": "엘에스일렉트릭 주식회사 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(하락)",
+   "source": "공시",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%98%EC%97%90%EC%8A%A4%EC%9D%BC%EB%A0%89%ED%8A%B8%EB%A6%AD%20%EC%A3%BC%EC%8B%9D%ED%9A%8C%EC%82%AC%20%EC%A3%BC%EC%8B%9D%EC%84%A0%EB%AC%BC%E3%86%8D%EC%A3%BC%EC%8B%9D%EC%98%B5%EC%85%98%202%EB%8B%A8%EA%B3%84%20%EA%B0%80%EA%B2%A9%EC%A0%9C%ED%95%9C%ED%8F%AD%20%ED%99%95%EB%8C%80%EC%9A%94%EA%B1%B4%20%EB%8F%84%EB%8B%AC%28%ED%95%98%EB%9D%BD%29",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "14:28",
+   "title": "LS일렉트릭, 북미 수출 48% 늘어…'10억불 수출탑' 수상",
+   "source": "파이낸셜",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=LS%EC%9D%BC%EB%A0%89%ED%8A%B8%EB%A6%AD%2C%20%EB%B6%81%EB%AF%B8%20%EC%88%98%EC%B6%9C%2048%25%20%EB%8A%98%EC%96%B4%E2%80%A6%2710%EC%96%B5%EB%B6%88%20%EC%88%98%EC%B6%9C%ED%83%91%27%20%EC%88%98%EC%83%81",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "13:22",
+   "title": "해외 매출이 국내 넘어섰다…LS일렉트릭, '10억불 수출탑'",
    "source": "머니투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B5%AC%EC%9E%90%EA%B7%A0%20%EB%9A%9D%EC%8B%AC%EC%97%90%20%EC%88%98%EC%A3%BC%EC%9E%94%EA%B3%A0%207%EC%A1%B0%EC%9B%90%E2%80%A6LS%EC%9D%BC%EB%A0%89%2C%20%EB%B8%94%EB%A3%B8%EC%97%90%EB%84%88%EC%A7%80%EB%A1%9C%20%EC%84%B1%EC%9E%A5%20%ED%83%84%EB%A0%A5",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%B4%EC%99%B8%20%EB%A7%A4%EC%B6%9C%EC%9D%B4%20%EA%B5%AD%EB%82%B4%20%EB%84%98%EC%96%B4%EC%84%B0%EB%8B%A4%E2%80%A6LS%EC%9D%BC%EB%A0%89%ED%8A%B8%EB%A6%AD%2C%20%2710%EC%96%B5%EB%B6%88%20%EC%88%98%EC%B6%9C%ED%83%91%27",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "11:46",
+   "title": "트럼프, 전력 인프라 규제 완화…韓 전선·전력기기 수혜",
+   "source": "딜사이트",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%8A%B8%EB%9F%BC%ED%94%84%2C%20%EC%A0%84%EB%A0%A5%20%EC%9D%B8%ED%94%84%EB%9D%BC%20%EA%B7%9C%EC%A0%9C%20%EC%99%84%ED%99%94%E2%80%A6%E9%9F%93%20%EC%A0%84%EC%84%A0%C2%B7%EC%A0%84%EB%A0%A5%EA%B8%B0%EA%B8%B0%20%EC%88%98%ED%98%9C",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-03",
-   "time": "20:40",
-   "title": "일주일만에 30% 급등…요즘 가장 뜨는 ‘찌릿찌릿’ ETF[투자360]",
+   "date": "2026-12-04",
+   "time": "11:40",
+   "title": "LS일렉트릭, 제63회 무역의 날 ‘10억불 수출탑’ 수상",
    "source": "헤럴드경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%BC%EC%A3%BC%EC%9D%BC%EB%A7%8C%EC%97%90%2030%25%20%EA%B8%89%EB%93%B1%E2%80%A6%EC%9A%94%EC%A6%98%20%EA%B0%80%EC%9E%A5%20%EB%9C%A8%EB%8A%94%20%E2%80%98%EC%B0%8C%EB%A6%BF%EC%B0%8C%EB%A6%BF%E2%80%99%20ETF%5B%ED%88%AC%EC%9E%90360%5D",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "18:00",
-   "title": "엿새간 17.5% 오른 코스피…지수는 ‘급반등’ 종목은 ‘온도 차’",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%BF%EC%83%88%EA%B0%84%2017.5%25%20%EC%98%A4%EB%A5%B8%20%EC%BD%94%EC%8A%A4%ED%94%BC%E2%80%A6%EC%A7%80%EC%88%98%EB%8A%94%20%E2%80%98%EA%B8%89%EB%B0%98%EB%93%B1%E2%80%99%20%EC%A2%85%EB%AA%A9%EC%9D%80%20%E2%80%98%EC%98%A8%EB%8F%84%20%EC%B0%A8%E2%80%99",
+   "url": "https://search.naver.com/search.naver?where=news&query=LS%EC%9D%BC%EB%A0%89%ED%8A%B8%EB%A6%AD%2C%20%EC%A0%9C63%ED%9A%8C%20%EB%AC%B4%EC%97%AD%EC%9D%98%20%EB%82%A0%20%E2%80%9810%EC%96%B5%EB%B6%88%20%EC%88%98%EC%B6%9C%ED%83%91%E2%80%99%20%EC%88%98%EC%83%81",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-03",
-   "time": "17:25",
-   "title": "美 전력망 투자 빗장 풀린다…LS일렉트릭, 구자균 북미 전략 결실 기대",
-   "source": "머니투데이",
+   "date": "2026-12-04",
+   "time": "11:30",
+   "title": "로봇에서 전선으로 옮겨붙은 수급 ? 이제는 전력 설비의 차례",
+   "source": "딜사이트",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E7%BE%8E%20%EC%A0%84%EB%A0%A5%EB%A7%9D%20%ED%88%AC%EC%9E%90%20%EB%B9%97%EC%9E%A5%20%ED%92%80%EB%A6%B0%EB%8B%A4%E2%80%A6LS%EC%9D%BC%EB%A0%89%ED%8A%B8%EB%A6%AD%2C%20%EA%B5%AC%EC%9E%90%EA%B7%A0%20%EB%B6%81%EB%AF%B8%20%EC%A0%84%EB%9E%B5%20%EA%B2%B0%EC%8B%A4%20%EA%B8%B0%EB%8C%80",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%A1%9C%EB%B4%87%EC%97%90%EC%84%9C%20%EC%A0%84%EC%84%A0%EC%9C%BC%EB%A1%9C%20%EC%98%AE%EA%B2%A8%EB%B6%99%EC%9D%80%20%EC%88%98%EA%B8%89%20%3F%20%EC%9D%B4%EC%A0%9C%EB%8A%94%20%EC%A0%84%EB%A0%A5%20%EC%84%A4%EB%B9%84%EC%9D%98%20%EC%B0%A8%EB%A1%80",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "17:02",
-   "title": "\"이런 불기둥 얼마만\" 20% 껑충…전력주 날고 반도체 뛰자 5500피 탈환",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%22%EC%9D%B4%EB%9F%B0%20%EB%B6%88%EA%B8%B0%EB%91%A5%20%EC%96%BC%EB%A7%88%EB%A7%8C%22%2020%25%20%EA%BB%91%EC%B6%A9%E2%80%A6%EC%A0%84%EB%A0%A5%EC%A3%BC%20%EB%82%A0%EA%B3%A0%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EB%9B%B0%EC%9E%90%205500%ED%94%BC%20%ED%83%88%ED%99%98",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "16:18",
-   "title": "코스피 한 달 만에 5500선 회복, 양대시장 3%대 상승 마감",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%ED%95%9C%20%EB%8B%AC%20%EB%A7%8C%EC%97%90%205500%EC%84%A0%20%ED%9A%8C%EB%B3%B5%2C%20%EC%96%91%EB%8C%80%EC%8B%9C%EC%9E%A5%203%25%EB%8C%80%20%EC%83%81%EC%8A%B9%20%EB%A7%88%EA%B0%90",
-   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1144,8 +1144,13 @@
  "code": "010120",
  "name": "LS ELECTRIC",
  "market": "KOSPI",
- "as_of": "2026-12-03",
+ "as_of": "2026-12-04",
  "disclosures": [
+  {
+   "date": "2026-12-04",
+   "title": "엘에스일렉트릭 주식회사 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(하락)",
+   "id": 215399538
+  },
   {
    "date": "2026-12-03",
    "title": "엘에스일렉트릭 주식회사 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(상승)",
@@ -1170,22 +1175,9 @@
    "date": "2026-11-10",
    "title": "엘에스일렉트릭 주식회사 주식선물ㆍ주식옵션 3단계 가격제한폭 확대요건 도달(상승)",
    "id": 184823234
-  },
-  {
-   "date": "2026-11-10",
-   "title": "엘에스일렉트릭 주식회사 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(상승)",
-   "id": 184819165
   }
  ],
  "flows": [
-  [
-   "2026-11-05",
-   -65868.0,
-   -195401.0,
-   264895.0,
-   130000.0,
-   0.1841
-  ],
   [
    "2026-11-06",
    207649.0,
@@ -1337,6 +1329,14 @@
    -71502.0,
    149900.0,
    0.187
+  ],
+  [
+   "2026-12-03",
+   -48508.0,
+   270909.0,
+   -210090.0,
+   173200.0,
+   0.1863
   ]
  ],
  "tracked": true

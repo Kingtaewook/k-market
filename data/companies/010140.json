@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-26",
-   25350.0
-  ],
-  [
    "2025-11-27",
    25300.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-03",
-   16600.0
+   16570.0
+  ],
+  [
+   "2026-12-04",
+   15380.0
   ]
  ],
  "price": {
-  "close": 16600.0,
-  "r1m": -0.04487917146144993,
-  "r3m": -0.233256351039261,
-  "pos52": 0.14069660861594868,
+  "close": 15380.0,
+  "r1m": -0.13107344632768358,
+  "r3m": -0.2813084112149533,
+  "pos52": 0.0847846012832264,
   "hi52": 35350.0,
   "lo52": 13530.0,
-  "vol20": 4008386.55,
-  "last_date": "2026-12-03"
+  "vol20": 4023119.5,
+  "last_date": "2026-12-04"
  },
  "quarters": [
   {
@@ -1059,13 +1059,13 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 146080.0,
-  "per": 16.34,
-  "pbr": 3.39,
+  "market_cap_eok": 135344.0,
+  "per": 15.14,
+  "pbr": 3.14,
   "roe": 0.2187,
   "debt_ratio": 2.8879,
   "op_margin": 0.1074,
-  "cns_per": 13.35,
+  "cns_per": 12.37,
   "cns_eps": 1243.0,
   "target": 28333.0,
   "recomm": 4.0
@@ -1074,66 +1074,65 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-03",
-   "time": "18:46",
-   "title": "함께한 희생 잊지 않았다… 삼성重 이왕근 사장의 결단",
-   "source": "파이낸셜",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%A8%EA%BB%98%ED%95%9C%20%ED%9D%AC%EC%83%9D%20%EC%9E%8A%EC%A7%80%20%EC%95%8A%EC%95%98%EB%8B%A4%E2%80%A6%20%EC%82%BC%EC%84%B1%E9%87%8D%20%EC%9D%B4%EC%99%95%EA%B7%BC%20%EC%82%AC%EC%9E%A5%EC%9D%98%20%EA%B2%B0%EB%8B%A8",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "18:05",
-   "title": "주식대차거래 잔고감소 상위종목(코스피)",
+   "date": "2026-12-04",
+   "time": "15:14",
+   "title": "외국계 순매수,도 상위종목(코스피) 수량기준",
    "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A3%BC%EC%8B%9D%EB%8C%80%EC%B0%A8%EA%B1%B0%EB%9E%98%20%EC%9E%94%EA%B3%A0%EA%B0%90%EC%86%8C%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
-   "impact": "중립",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29%20%EC%88%98%EB%9F%89%EA%B8%B0%EC%A4%80",
+   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-03",
-   "time": "18:05",
-   "title": "주식대차거래 상환 상위종목(코스피)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A3%BC%EC%8B%9D%EB%8C%80%EC%B0%A8%EA%B1%B0%EB%9E%98%20%EC%83%81%ED%99%98%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "16:26",
-   "title": "삼성重, 10년전 불황기때 임금 반납한 퇴직자 몫 돌려준다",
-   "source": "동아일보",
-   "summary": "삼성중공업이 10년 전 불황기에 임금을 반납했던 직원들의 반납 임금을 돌려주면서 퇴직자들에게도 환급에 나선다. 3일 조선업계에 따르면 삼성중공업은 2016~2018년 임금 일부를 회사에 반납했던 퇴직자들에게 2일 문자를 보내 “내년 1분기(1...",
-   "url": "https://n.news.naver.com/mnews/article/020/0003767236",
+   "date": "2026-12-04",
+   "time": "14:38",
+   "title": "삼성重, 임직원 보은 이어 협력사 상생도",
+   "source": "파이낸셜뉴스",
+   "summary": "삼성중공업이 사업을 영위하는 데 기여한 이들에 대한 보은을 이어가고 있다. 퇴직 임직원들까지 불황기 반납 받은 임금을 돌려주기로 한 데 이어, 협력사들과 상생협약을 맺었다. 삼성중공업은 4일 거제조선소에서 사내협력사협의회장인 윤진석...",
+   "url": "https://n.news.naver.com/mnews/article/014/0005614479",
    "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-12-03",
-   "time": "16:13",
-   "title": "[어바웃 삼성重] 자사주 전량 소각…배당 재개 열쇠는 '이익 체력'",
-   "source": "블로터",
-   "summary": "삼성중공업이 배당 대신 자사주 소각을 택하며 주주환원에 나섰다. 배당가능이익이 부족한 상황에서 추가 현금 유출 없이 주주가치를 높일 수 있는 선택이었다. 다만 자사주 소각에 따른 이익잉여금 감소가 누적 결손금 해소에 부담을 더하면서...",
-   "url": "https://n.news.naver.com/mnews/article/293/0000094241",
+   "date": "2026-12-04",
+   "time": "14:37",
+   "title": "동반성장 상생협약 체결하는 삼성중공업과 협력사",
+   "source": "연합뉴스",
+   "summary": "남궁금성 삼성중공업 조선소장(오른쪽)과 윤진석 사내협력사 협의회장(왼쪽)이 4일 경남 거제시 삼성중공업 거제조선소에서 '동반성장 상생협약'을 체결하고 있다. 2026.12.4 [삼성중공업 제공. 재판매 및 DB 금지]",
+   "url": "https://n.news.naver.com/mnews/article/001/0016481140",
    "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-12-03",
-   "time": "15:58",
-   "title": "저PBR 기업도 자사주 소각·취득 나섰다…밸류업 지수, 작년 말 대비 40%↑",
+   "date": "2026-12-04",
+   "time": "14:07",
+   "title": "[포토] 삼성중공업, 협력사와 동반성장 상생협약 체결",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%8F%AC%ED%86%A0%5D%20%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85%2C%20%ED%98%91%EB%A0%A5%EC%82%AC%EC%99%80%20%EB%8F%99%EB%B0%98%EC%84%B1%EC%9E%A5%20%EC%83%81%EC%83%9D%ED%98%91%EC%95%BD%20%EC%B2%B4%EA%B2%B0",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "10:41",
+   "title": "'3천억원 영업익' 퇴직자에도 '은혜 갚는 삼성重'…반납 임금 환급, 왜...",
+   "source": "이코노미스트",
+   "summary": "삼성중공업이 10년 전 조선업 불황기에 경영 정상화를 위해 자발적으로 임금을 반납했던 퇴직자들에게도 당시 반납한 몫을 돌려주기로 했다. 실적 회복 이후 재직자에게 공로금을 지급한 데 이어 회사를 떠난 직원들까지 챙기며 경영 정상화의...",
+   "url": "https://n.news.naver.com/mnews/article/243/0000106703",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-04",
+   "time": "09:43",
+   "title": "“10년 전 월급 돌려드립니다”…퇴직했는데 뜻밖의 문자 날아왔다",
    "source": "헤럴드경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A0%80PBR%20%EA%B8%B0%EC%97%85%EB%8F%84%20%EC%9E%90%EC%82%AC%EC%A3%BC%20%EC%86%8C%EA%B0%81%C2%B7%EC%B7%A8%EB%93%9D%20%EB%82%98%EC%84%B0%EB%8B%A4%E2%80%A6%EB%B0%B8%EB%A5%98%EC%97%85%20%EC%A7%80%EC%88%98%2C%20%EC%9E%91%EB%85%84%20%EB%A7%90%20%EB%8C%80%EB%B9%84%2040%25%E2%86%91",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%9C10%EB%85%84%20%EC%A0%84%20%EC%9B%94%EA%B8%89%20%EB%8F%8C%EB%A0%A4%EB%93%9C%EB%A6%BD%EB%8B%88%EB%8B%A4%E2%80%9D%E2%80%A6%ED%87%B4%EC%A7%81%ED%96%88%EB%8A%94%EB%8D%B0%20%EB%9C%BB%EB%B0%96%EC%9D%98%20%EB%AC%B8%EC%9E%90%20%EB%82%A0%EC%95%84%EC%99%94%EB%8B%A4",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1141,7 +1140,7 @@
  "code": "010140",
  "name": "삼성중공업",
  "market": "KOSPI",
- "as_of": "2026-12-03",
+ "as_of": "2026-12-04",
  "disclosures": [
   {
    "date": "2026-12-01",
@@ -1181,14 +1180,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-05",
-   -100475.0,
-   299285.0,
-   -194771.0,
-   17010.0,
-   0.2825
-  ],
   [
    "2026-11-06",
    -413621.0,
@@ -1340,6 +1331,14 @@
    -142284.0,
    16040.0,
    0.2861
+  ],
+  [
+   "2026-12-03",
+   -8545.0,
+   268391.0,
+   -175394.0,
+   16570.0,
+   0.28559999999999997
   ]
  ],
  "tracked": true

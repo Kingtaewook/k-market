@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-26",
-   124100.0
-  ],
-  [
    "2025-11-27",
    126500.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-03",
-   72200.0
+   71600.0
+  ],
+  [
+   "2026-12-04",
+   69400.0
   ]
  ],
  "price": {
-  "close": 72200.0,
-  "r1m": -0.12590799031476996,
-  "r3m": -0.40281224152191897,
-  "pos52": 0.05737199259716225,
+  "close": 69400.0,
+  "r1m": -0.24647122692725298,
+  "r3m": -0.4278647980214345,
+  "pos52": 0.040098704503392965,
   "hi52": 225000.0,
   "lo52": 62900.0,
-  "vol20": 414482.25,
-  "last_date": "2026-12-03"
+  "vol20": 402137.7,
+  "last_date": "2026-12-04"
  },
  "quarters": [
   {
@@ -1059,12 +1059,12 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 29377.0,
-  "pbr": 3.83,
+  "market_cap_eok": 28237.0,
+  "pbr": 3.68,
   "roe": -0.4279,
   "debt_ratio": 3.7232,
   "op_margin": -0.030299999999999997,
-  "cns_per": -32.28,
+  "cns_per": -31.02,
   "cns_eps": -2237.0,
   "target": 163000.0,
   "recomm": 3.94
@@ -1072,6 +1072,28 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-04",
+   "time": "11:06",
+   "title": "코스피 상승률 상위 20종목(직전 30분 기준)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%83%81%EC%8A%B9%EB%A5%A0%20%EC%83%81%EC%9C%84%2020%EC%A2%85%EB%AA%A9%28%EC%A7%81%EC%A0%84%2030%EB%B6%84%20%EA%B8%B0%EC%A4%80%29",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "10:18",
+   "title": "[장중수급포착] 엘앤에프, 외국인/기관 동시 순매수… 주가 +3.05%",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20%EC%97%98%EC%95%A4%EC%97%90%ED%94%84%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8/%EA%B8%B0%EA%B4%80%20%EB%8F%99%EC%8B%9C%20%EC%88%9C%EB%A7%A4%EC%88%98%E2%80%A6%20%EC%A3%BC%EA%B0%80%20%2B3.05%25",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-03",
    "time": null,
@@ -1115,34 +1137,12 @@
    "impact": "주의",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "17:38",
-   "title": "(주)엘앤에프 불성실공시법인지정예고",
-   "source": "거래소 공시",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EC%97%98%EC%95%A4%EC%97%90%ED%94%84%20%EB%B6%88%EC%84%B1%EC%8B%A4%EA%B3%B5%EC%8B%9C%EB%B2%95%EC%9D%B8%EC%A7%80%EC%A0%95%EC%98%88%EA%B3%A0",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "17:08",
-   "title": "증시요약(7) - 기술적 분석 특징주 A(코스피)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%8B%9C%EC%9A%94%EC%95%BD%287%29%20-%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20A%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "066970",
  "name": "엘앤에프",
  "market": "KOSPI",
- "as_of": "2026-12-03",
+ "as_of": "2026-12-04",
  "disclosures": [
   {
    "date": "2026-12-03",
@@ -1176,14 +1176,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-05",
-   -26324.0,
-   -44173.0,
-   69182.0,
-   84300.0,
-   0.1527
-  ],
   [
    "2026-11-06",
    -99017.0,
@@ -1335,6 +1327,14 @@
    839246.0,
    66900.0,
    0.1384
+  ],
+  [
+   "2026-12-03",
+   194403.0,
+   -26030.0,
+   -164804.0,
+   71600.0,
+   0.1502
   ]
  ],
  "tracked": true

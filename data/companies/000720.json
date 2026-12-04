@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-26",
-   65500.0
-  ],
-  [
    "2025-11-27",
    65200.0
   ],
@@ -999,17 +995,21 @@
   [
    "2026-12-03",
    83800.0
+  ],
+  [
+   "2026-12-04",
+   79500.0
   ]
  ],
  "price": {
-  "close": 83800.0,
-  "r1m": -0.05417607223476295,
-  "r3m": -0.29874476987447696,
-  "pos52": 0.1441374159820762,
+  "close": 79500.0,
+  "r1m": -0.10573678290213728,
+  "r3m": -0.3358395989974937,
+  "pos52": 0.11202389843166542,
   "hi52": 198400.0,
   "lo52": 64500.0,
-  "vol20": 449987.75,
-  "last_date": "2026-12-03"
+  "vol20": 431031.1,
+  "last_date": "2026-12-04"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 93316.0,
-  "per": 21.27,
-  "pbr": 1.04,
-  "dividend_yield": 0.0104,
+  "market_cap_eok": 88528.0,
+  "per": 20.18,
+  "pbr": 0.99,
+  "dividend_yield": 0.0096,
   "roe": 0.0518,
   "debt_ratio": 1.4953,
   "op_margin": 0.0355,
-  "cns_per": 21.3,
+  "cns_per": 20.2,
   "cns_eps": 3935.0,
   "target": 137522.0,
   "recomm": 3.96
@@ -1075,65 +1075,64 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-03",
-   "time": "18:20",
-   "title": "목동 7단지 경쟁입찰 가나… 건설사 5곳 눈독",
-   "source": "파이낸셜뉴스",
-   "summary": "공사비 '3조원' 대어급 정비 사업 단지인 서울 양천구 목동 7단지 현장설명회에 3일 삼성물산, 현대건설, 롯데건설, IPARK현대산업개발, 대방건설이 참석했다. 목동 신시가지 14개 단지 재건축 시공사 윤곽이 드러나는 상황에서 처음으로...",
-   "url": "https://n.news.naver.com/mnews/article/014/0005614116",
-   "impact": "중립",
-   "auto": true
+   "date": "2026-12-04",
+   "time": null,
+   "title": "단일판매ㆍ공급계약체결",
+   "source": "DART 공시",
+   "summary": "현대건설",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800252",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "공시"
   },
   {
-   "date": "2026-12-03",
-   "time": "17:50",
-   "title": "“두자녀 이상 있는 가족이라면 GS칼텍스 여자배구 보러 오세요”",
+   "date": "2026-12-04",
+   "time": null,
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "source": "DART 공시",
+   "summary": "김재영",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000115",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "15:46",
+   "title": "“100년 대표 랜드마크 완성”…현대건설, ‘5.5조원’ 압구정3구역 재...",
    "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%9C%EB%91%90%EC%9E%90%EB%85%80%20%EC%9D%B4%EC%83%81%20%EC%9E%88%EB%8A%94%20%EA%B0%80%EC%A1%B1%EC%9D%B4%EB%9D%BC%EB%A9%B4%20GS%EC%B9%BC%ED%85%8D%EC%8A%A4%20%EC%97%AC%EC%9E%90%EB%B0%B0%EA%B5%AC%20%EB%B3%B4%EB%9F%AC%20%EC%98%A4%EC%84%B8%EC%9A%94%E2%80%9D",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "17:02",
-   "title": "\"이런 불기둥 얼마만\" 20% 껑충…전력주 날고 반도체 뛰자 5500피 탈환",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%22%EC%9D%B4%EB%9F%B0%20%EB%B6%88%EA%B8%B0%EB%91%A5%20%EC%96%BC%EB%A7%88%EB%A7%8C%22%2020%25%20%EA%BB%91%EC%B6%A9%E2%80%A6%EC%A0%84%EB%A0%A5%EC%A3%BC%20%EB%82%A0%EA%B3%A0%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EB%9B%B0%EC%9E%90%205500%ED%94%BC%20%ED%83%88%ED%99%98",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "16:18",
-   "title": "코스피 한 달 만에 5500선 회복, 양대시장 3%대 상승 마감",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%ED%95%9C%20%EB%8B%AC%20%EB%A7%8C%EC%97%90%205500%EC%84%A0%20%ED%9A%8C%EB%B3%B5%2C%20%EC%96%91%EB%8C%80%EC%8B%9C%EC%9E%A5%203%25%EB%8C%80%20%EC%83%81%EC%8A%B9%20%EB%A7%88%EA%B0%90",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "16:16",
-   "title": "신한은행, 밀레니엄 힐튼호텔 부지 개발사업 3조7000억원 금융주선 완...",
-   "source": "더팩트",
-   "summary": "총사업비 5조원대 복합개발…현대건설과 전략적 협업 신한은행이 서울 중구 옛 밀레니엄 힐튼호텔 부지 복합개발사업에 대한 3조7000억원 규모의 프로젝트파이낸싱(PF) 금융주선을 완료했다. 국내 대형 상업용 부동산 개발사업 중 역대 최대 규모의...",
-   "url": "https://n.news.naver.com/mnews/article/629/0000558218",
+   "summary": "현대건설이 국내 도시정비사업 사상 최대 규모인 압구정3구역 재건축사업의 공사도급계약을 체결했다. 현대건설은 압구정 일대에 회사의 기술력과 주거 노하우를 집약한 브랜드타운 ‘압구정 현대’를 완성시킨다는 계획이다. 현대건설은...",
+   "url": "https://n.news.naver.com/mnews/article/016/0002732760",
    "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-12-03",
-   "time": "16:01",
-   "title": "코스피 6거래일 올라 ‘5500피’ 탈환…20만 전자?130만 닉스 회복[마켓시그널]",
-   "source": "서울경제",
+   "date": "2026-12-04",
+   "time": "15:45",
+   "title": "4조 파나마 쾌거 현대·포스코…개통 전 돈 다툼",
+   "source": "SBS Biz",
+   "summary": "4조 원대 파나마 철도 사업을 함께 따냈던 현대건설과 포스코이앤씨가 이번엔 공사 비용을 놓고 다투고 있습니다. 포스코 측이 현대건설에 185억 원을 돌려달라며 중재를 신청한 건데 수주 당시 한 팀이었던 두 회사가 비용 분담에선 접점을 찾지...",
+   "url": "https://n.news.naver.com/mnews/article/374/0000547705",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-04",
+   "time": "15:14",
+   "title": "현대건설, 5.5조 압구정3구역 재건축 계약…단일 정비사업 역대 최대",
+   "source": "머니투데이",
+   "summary": "현대건설이 서울 강남구 압구정3구역 재건축 공사도급계약을 체결했다. 공사비 기준 국내 단일 도시정비사업 가운데 역대 최대 규모다. 앞서 압구정2·5구역과도 계약을 맺으면서 현대건설이 맡은 압구정 재건축 공사비는 약 10조원에 이른다....",
+   "url": "https://n.news.naver.com/mnews/article/008/0005450918",
+   "impact": "긍정",
+   "auto": true
+  },
+  {
+   "date": "2026-12-04",
+   "time": "15:09",
+   "title": "현대건설, 압구정3구역 도급계약…65층 5175세대 랜드마크 조성",
+   "source": "컨슈머타임스",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%206%EA%B1%B0%EB%9E%98%EC%9D%BC%20%EC%98%AC%EB%9D%BC%20%E2%80%985500%ED%94%BC%E2%80%99%20%ED%83%88%ED%99%98%E2%80%A620%EB%A7%8C%20%EC%A0%84%EC%9E%90%3F130%EB%A7%8C%20%EB%8B%89%EC%8A%A4%20%ED%9A%8C%EB%B3%B5%5B%EB%A7%88%EC%BC%93%EC%8B%9C%EA%B7%B8%EB%84%90%5D",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%98%84%EB%8C%80%EA%B1%B4%EC%84%A4%2C%20%EC%95%95%EA%B5%AC%EC%A0%953%EA%B5%AC%EC%97%AD%20%EB%8F%84%EA%B8%89%EA%B3%84%EC%95%BD%E2%80%A665%EC%B8%B5%205175%EC%84%B8%EB%8C%80%20%EB%9E%9C%EB%93%9C%EB%A7%88%ED%81%AC%20%EC%A1%B0%EC%84%B1",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
@@ -1142,8 +1141,20 @@
  "code": "000720",
  "name": "현대건설",
  "market": "KOSPI",
- "as_of": "2026-12-03",
+ "as_of": "2026-12-04",
  "disclosures": [
+  {
+   "date": "2026-12-04",
+   "title": "단일판매ㆍ공급계약체결",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800252",
+   "impact": "긍정"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000115",
+   "impact": "중립"
+  },
   {
    "date": "2026-12-01",
    "title": "기타경영사항(자율공시)",
@@ -1164,14 +1175,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-05",
-   44302.0,
-   -64896.0,
-   18577.0,
-   83800.0,
-   0.2621
-  ],
   [
    "2026-11-06",
    79543.0,
@@ -1323,6 +1326,14 @@
    -11779.0,
    75500.0,
    0.2663
+  ],
+  [
+   "2026-12-03",
+   44521.0,
+   120725.0,
+   -168994.0,
+   83800.0,
+   0.2652
   ]
  ],
  "tracked": true
