@@ -1075,6 +1075,16 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-05",
+   "time": "16:37",
+   "title": "현대건설, 압구정3구역 재건축 도급계약…역대 최대 5.5조원 규모",
+   "source": "TV조선",
+   "summary": "현대건설이 서울 강남구 압구정3구역 재건축사업의 공사도급계약을 체결했다. 총 공사비는 5조 5462억 원으로 국내 단일 도시정비사업 기준 역대 최대 규모다. 지난 4일 있었던 계약 체결식에는 현대건설 이한우 대표이사와 압구정3구역 안중근...",
+   "url": "https://n.news.naver.com/mnews/article/448/0000655504",
+   "impact": "긍정",
+   "auto": true
+  },
+  {
    "date": "2026-12-04",
    "time": null,
    "title": "단일판매ㆍ공급계약체결",
@@ -1098,42 +1108,34 @@
   },
   {
    "date": "2026-12-04",
-   "time": "15:46",
-   "title": "“100년 대표 랜드마크 완성”…현대건설, ‘5.5조원’ 압구정3구역 재...",
-   "source": "헤럴드경제",
-   "summary": "현대건설이 국내 도시정비사업 사상 최대 규모인 압구정3구역 재건축사업의 공사도급계약을 체결했다. 현대건설은 압구정 일대에 회사의 기술력과 주거 노하우를 집약한 브랜드타운 ‘압구정 현대’를 완성시킨다는 계획이다. 현대건설은...",
-   "url": "https://n.news.naver.com/mnews/article/016/0002732760",
-   "impact": "중립",
-   "auto": true
+   "time": "15:50",
+   "title": "현대건설, 압구정3구역 재건축 5.5조 도급계약 '역대 최대'",
+   "source": "아시아 경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%98%84%EB%8C%80%EA%B1%B4%EC%84%A4%2C%20%EC%95%95%EA%B5%AC%EC%A0%953%EA%B5%AC%EC%97%AD%20%EC%9E%AC%EA%B1%B4%EC%B6%95%205.5%EC%A1%B0%20%EB%8F%84%EA%B8%89%EA%B3%84%EC%95%BD%20%27%EC%97%AD%EB%8C%80%20%EC%B5%9C%EB%8C%80%27",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
   },
   {
    "date": "2026-12-04",
-   "time": "15:45",
-   "title": "4조 파나마 쾌거 현대·포스코…개통 전 돈 다툼",
-   "source": "SBS Biz",
-   "summary": "4조 원대 파나마 철도 사업을 함께 따냈던 현대건설과 포스코이앤씨가 이번엔 공사 비용을 놓고 다투고 있습니다. 포스코 측이 현대건설에 185억 원을 돌려달라며 중재를 신청한 건데 수주 당시 한 팀이었던 두 회사가 비용 분담에선 접점을 찾지...",
-   "url": "https://n.news.naver.com/mnews/article/374/0000547705",
+   "time": "15:50",
+   "title": "오픈AI 악재에…3% 올랐다가 5% 빠졌다가 '롤러코스피'",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%ED%94%88AI%20%EC%95%85%EC%9E%AC%EC%97%90%E2%80%A63%25%20%EC%98%AC%EB%9E%90%EB%8B%A4%EA%B0%80%205%25%20%EB%B9%A0%EC%A1%8C%EB%8B%A4%EA%B0%80%20%27%EB%A1%A4%EB%9F%AC%EC%BD%94%EC%8A%A4%ED%94%BC%27",
    "impact": "중립",
-   "auto": true
+   "auto": true,
+   "kind": "뉴스"
   },
   {
    "date": "2026-12-04",
    "time": "15:14",
    "title": "현대건설, 5.5조 압구정3구역 재건축 계약…단일 정비사업 역대 최대",
    "source": "머니투데이",
-   "summary": "현대건설이 서울 강남구 압구정3구역 재건축 공사도급계약을 체결했다. 공사비 기준 국내 단일 도시정비사업 가운데 역대 최대 규모다. 앞서 압구정2·5구역과도 계약을 맺으면서 현대건설이 맡은 압구정 재건축 공사비는 약 10조원에 이른다....",
-   "url": "https://n.news.naver.com/mnews/article/008/0005450918",
-   "impact": "긍정",
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "time": "15:09",
-   "title": "현대건설, 압구정3구역 도급계약…65층 5175세대 랜드마크 조성",
-   "source": "컨슈머타임스",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%98%84%EB%8C%80%EA%B1%B4%EC%84%A4%2C%20%EC%95%95%EA%B5%AC%EC%A0%953%EA%B5%AC%EC%97%AD%20%EB%8F%84%EA%B8%89%EA%B3%84%EC%95%BD%E2%80%A665%EC%B8%B5%205175%EC%84%B8%EB%8C%80%20%EB%9E%9C%EB%93%9C%EB%A7%88%ED%81%AC%20%EC%A1%B0%EC%84%B1",
-   "impact": "중립",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%98%84%EB%8C%80%EA%B1%B4%EC%84%A4%2C%205.5%EC%A1%B0%20%EC%95%95%EA%B5%AC%EC%A0%953%EA%B5%AC%EC%97%AD%20%EC%9E%AC%EA%B1%B4%EC%B6%95%20%EA%B3%84%EC%95%BD%E2%80%A6%EB%8B%A8%EC%9D%BC%20%EC%A0%95%EB%B9%84%EC%82%AC%EC%97%85%20%EC%97%AD%EB%8C%80%20%EC%B5%9C%EB%8C%80",
+   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1154,24 +1156,6 @@
    "title": "임원ㆍ주요주주특정증권등소유상황보고서",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000115",
    "impact": "중립"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "기타경영사항(자율공시)",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800508",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000061",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-11-30",
-   "title": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800330",
-   "impact": "긍정"
   }
  ],
  "flows": [

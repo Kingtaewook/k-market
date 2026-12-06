@@ -287,7 +287,7 @@
  "name": "NHN",
  "market": "KOSPI",
  "tracked": true,
- "as_of": "2026-12-04",
+ "as_of": "2026-12-07",
  "history": [
   [
    "2025-11-27",
@@ -1303,21 +1303,33 @@
  "disclosures": [
   {
    "date": "2026-12-01",
-   "title": "기업설명회(IR)개최(안내공시)",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800671",
-   "impact": "중립"
+   "title": "엔에이치엔(주) 기업설명회(IR) 개최(안내공시)",
+   "id": 209299704
   },
   {
-   "date": "2026-12-01",
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000089",
-   "impact": "중립"
+   "date": "2026-11-25",
+   "title": "엔에이치엔(주) [투자주의]투자경고종목 지정해제 및 재지정 예고",
+   "id": 201928982
   },
   {
-   "date": "2026-12-01",
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000087",
-   "impact": "중립"
+   "date": "2026-11-23",
+   "title": "엔에이치엔(주) (정정)타인에대한채무보증결정",
+   "id": 199160596
+  },
+  {
+   "date": "2026-11-16",
+   "title": "엔에이치엔(주) 기업설명회(IR) 개최(안내공시)",
+   "id": 192045390
+  },
+  {
+   "date": "2026-11-11",
+   "title": "엔에이치엔(주) 투자경고종목 지정",
+   "id": 186602736
+  },
+  {
+   "date": "2026-11-10",
+   "title": "엔에이치엔(주) [투자주의]투자경고종목 지정예고",
+   "id": 185245507
   }
  ],
  "flows": [
@@ -1484,6 +1496,38 @@
  ],
  "news": [
   {
+   "date": "2026-12-07",
+   "time": "08:05",
+   "title": "NHN클라우드 광주 데이터센터 해킹…\"개인정보 유출은 미확인\"",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=NHN%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C%20%EA%B4%91%EC%A3%BC%20%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0%20%ED%95%B4%ED%82%B9%E2%80%A6%22%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%EC%9D%80%20%EB%AF%B8%ED%99%95%EC%9D%B8%22",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-07",
+   "time": "07:40",
+   "title": "데이터센터 짓는 크래프톤, NHN과 '동맹'일까 '경쟁'일까",
+   "source": "비즈워치",
+   "summary": "'인공지능(AI) 퍼스트'를 선언한 크래프톤이 자체 AI 데이터센터(이하 AIDC)를 짓는다. 그동안 크래프톤의 AI 인프라 운영을 맡아온 NHN과 관계 변화에도 이목이 쏠린다. 크래프톤은 AIDC를 전담할 자회사 '크래프톤 그리드'에 2500억원을 출자하고...",
+   "url": "https://n.news.naver.com/mnews/article/648/0000053313",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-04",
+   "time": "17:39",
+   "title": "원, 원체인 밸리데이터에 마브렉스 합류…블록체인 생태계 확대",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9B%90%2C%20%EC%9B%90%EC%B2%B4%EC%9D%B8%20%EB%B0%B8%EB%A6%AC%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%97%90%20%EB%A7%88%EB%B8%8C%EB%A0%89%EC%8A%A4%20%ED%95%A9%EB%A5%98%E2%80%A6%EB%B8%94%EB%A1%9D%EC%B2%B4%EC%9D%B8%20%EC%83%9D%ED%83%9C%EA%B3%84%20%ED%99%95%EB%8C%80",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-04",
    "time": "10:52",
    "title": "카카오게임즈, 청각장애인 문화 접근성 지원…3400만원 기부",
@@ -1514,39 +1558,6 @@
    "url": "https://n.news.naver.com/mnews/article/236/0000258410",
    "impact": "중립",
    "auto": true
-  },
-  {
-   "date": "2026-12-03",
-   "time": "13:36",
-   "title": "코스피 상승률 상위 20종목(직전 30분 기준)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%83%81%EC%8A%B9%EB%A5%A0%20%EC%83%81%EC%9C%84%2020%EC%A2%85%EB%AA%A9%28%EC%A7%81%EC%A0%84%2030%EB%B6%84%20%EA%B8%B0%EC%A4%80%29",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "10:35",
-   "title": "NHN(181710) 소폭 상승세 +3.11%",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=NHN%28181710%29%20%EC%86%8C%ED%8F%AD%20%EC%83%81%EC%8A%B9%EC%84%B8%20%2B3.11%25",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "10:24",
-   "title": "엔씨 '리니지 클래식', 일본 시장 진출…5일 정식 출시",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%94%EC%94%A8%20%27%EB%A6%AC%EB%8B%88%EC%A7%80%20%ED%81%B4%EB%9E%98%EC%8B%9D%27%2C%20%EC%9D%BC%EB%B3%B8%20%EC%8B%9C%EC%9E%A5%20%EC%A7%84%EC%B6%9C%E2%80%A65%EC%9D%BC%20%EC%A0%95%EC%8B%9D%20%EC%B6%9C%EC%8B%9C",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ]
 }

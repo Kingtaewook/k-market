@@ -1075,6 +1075,37 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-06",
+   "time": "09:00",
+   "title": "한화시스템·LIG D&A, 나토 인증 확보…유럽 공급망 공략 시동",
+   "source": "블로터",
+   "summary": "한화시스템과 LIG디펜스앤에어로스페이스(LIG D&A)가 북대서양조약기구(나토) 품질보증 인증을 연달아 확보했다. 당장 수주로 이어지는 성과라기보다 유럽 방산 공급망에 들어가기 위한 자격 요건을 갖춘 것으로 풀이된다. 가격과 성능을 겨루기...",
+   "url": "https://n.news.naver.com/mnews/article/293/0000094333",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-06",
+   "time": "06:35",
+   "title": "잘나가던 K방산 '고비'…수주 급감\u001a시총 약 100조원 감소",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9E%98%EB%82%98%EA%B0%80%EB%8D%98%20K%EB%B0%A9%EC%82%B0%20%27%EA%B3%A0%EB%B9%84%27%E2%80%A6%EC%88%98%EC%A3%BC%20%EA%B8%89%EA%B0%90%1A%EC%8B%9C%EC%B4%9D%20%EC%95%BD%20100%EC%A1%B0%EC%9B%90%20%EA%B0%90%EC%86%8C",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-05",
+   "time": "23:02",
+   "title": "한화시스템, 국방과학硏과 'SAR 군집위성' 개발 계약",
+   "source": "세계일보",
+   "summary": "한화시스템이 국방과학연구소와 초소형 위성체계 합성개구레이다(SAR) 군집위성 개발 계약을 맺었다고 4일 공시했다. 계약 금액은 3350억원으로, 최근 매출액 대비 9.14% 수준이다. 계약 기간은 2031년 11월까지다. 한화시스템 제주우주센터 로비에...",
+   "url": "https://n.news.naver.com/mnews/article/022/0004180724",
+   "impact": "중립",
+   "auto": true
+  },
+  {
    "date": "2026-12-04",
    "time": null,
    "title": "단일판매ㆍ공급계약체결",
@@ -1087,56 +1118,23 @@
   },
   {
    "date": "2026-12-04",
-   "time": "15:39",
-   "title": "장중 주요 종목 공시",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9E%A5%EC%A4%91%20%EC%A3%BC%EC%9A%94%20%EC%A2%85%EB%AA%A9%20%EA%B3%B5%EC%8B%9C",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-04",
-   "time": "15:38",
-   "title": "기업 공시 [12월 4일]",
-   "source": "서울경제",
-   "summary": "▲두산퓨얼셀(336260)=안산그린솔루션과 293억 원 규모 연료전지 시스템 장기 유지보수 계약 체결 ▲한화시스템(272210)=국방과학연구소와 3350억 원 규모 초소형 SAR 군집위성 개발계약 체결 ▲한전기술(052690)=미국 자산운용사 반에크의...",
-   "url": "https://n.news.naver.com/mnews/article/011/0004689516",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "time": "14:57",
-   "title": "한화시스템, 3350억원 규모 초소형 SAR 군집위성 개발 사업 수주",
-   "source": "디지털데일리",
-   "summary": "한화시스템이 3350억원 규모 초소형 합성개구레이다(SAR) 군집위성 개발 사업을 수주했다. 한화시스템은 국방과학연구소와 ‘초소형위성체계 SAR 군집위성 개발’ 계약을 체결했다고 4일 공시했다. 계약금액은 3349억7273만원(부가가치세 제외)...",
-   "url": "https://n.news.naver.com/mnews/article/138/0002251045",
-   "impact": "긍정",
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "time": "14:43",
-   "title": "[분석] '연매출 9.14%' 3350억원 수주…한화시스템, SAR군집위성 5년 개발",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%B6%84%EC%84%9D%5D%20%27%EC%97%B0%EB%A7%A4%EC%B6%9C%209.14%25%27%203350%EC%96%B5%EC%9B%90%20%EC%88%98%EC%A3%BC%E2%80%A6%ED%95%9C%ED%99%94%EC%8B%9C%EC%8A%A4%ED%85%9C%2C%20SAR%EA%B5%B0%EC%A7%91%EC%9C%84%EC%84%B1%205%EB%85%84%20%EA%B0%9C%EB%B0%9C",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-04",
-   "time": "14:28",
-   "title": "무기체계 속 반도체 국산화…법제처방사청, 제도 정비 나서",
+   "time": "18:20",
+   "title": "한화시스템, '하늘의 눈' SAR 군집위성 개발 본계약 체결",
    "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%AC%B4%EA%B8%B0%EC%B2%B4%EA%B3%84%20%EC%86%8D%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EA%B5%AD%EC%82%B0%ED%99%94%E2%80%A6%EB%B2%95%EC%A0%9C%EC%B2%98%EB%B0%A9%EC%82%AC%EC%B2%AD%2C%20%EC%A0%9C%EB%8F%84%20%EC%A0%95%EB%B9%84%20%EB%82%98%EC%84%9C",
+   "summary": "한화시스템이 국방연구소와 초소형 합성개구레이더(SAR) 군집위성 개발 사업의 본계약을 체결했다고 4일 공시했다. 앞서 한화시스템은 지난 10월 말 해당 사업의 우선협상대상자로 선정된 바 있다. 계약 규모는 3349억원으로 지난해 연결 기준...",
+   "url": "https://n.news.naver.com/mnews/article/008/0005451024",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
+   "auto": true
+  },
+  {
+   "date": "2026-12-04",
+   "time": "16:26",
+   "title": "국방반도체산업 생태계 조성을 위한 법 제도 개선 현장 간담회",
+   "source": "연합뉴스",
+   "summary": "조원철 법제처장이 4일 경기 성남시 한화시스템 R&D센터에서 국방반도체산업 생태계 조성을 위한 법 제도 개선 현장 간담회를 마친 뒤 참석자들과 기념 촬영하고 있다. 2026.12.4 [법제처 제공. 재판매 및 DB 금지]",
+   "url": "https://n.news.naver.com/mnews/article/001/0016481520",
+   "impact": "긍정",
+   "auto": true
   }
  ],
  "code": "272210",
@@ -1161,18 +1159,6 @@
    "title": "단일판매ㆍ공급계약체결",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800125",
    "impact": "긍정"
-  },
-  {
-   "date": "2026-11-30",
-   "title": "[기재정정]단일판매ㆍ공급계약체결",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800843",
-   "impact": "긍정"
-  },
-  {
-   "date": "2026-11-30",
-   "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001338",
-   "impact": "중립"
   }
  ],
  "flows": [

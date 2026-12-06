@@ -1073,6 +1073,17 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-05",
+   "time": "06:41",
+   "title": "\"간만에 달린다\" 주가 30% 뛰었는데...급제동? 다음주 변수는[김근희의 증시랩업]",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%22%EA%B0%84%EB%A7%8C%EC%97%90%20%EB%8B%AC%EB%A6%B0%EB%8B%A4%22%20%EC%A3%BC%EA%B0%80%2030%25%20%EB%9B%B0%EC%97%88%EB%8A%94%EB%8D%B0...%EA%B8%89%EC%A0%9C%EB%8F%99%3F%20%EB%8B%A4%EC%9D%8C%EC%A3%BC%20%EB%B3%80%EC%88%98%EB%8A%94%5B%EA%B9%80%EA%B7%BC%ED%9D%AC%EC%9D%98%20%EC%A6%9D%EC%8B%9C%EB%9E%A9%EC%97%85%5D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-04",
    "time": "11:06",
    "title": "코스피 상승률 상위 20종목(직전 30분 기준)",
@@ -1126,17 +1137,6 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "17:38",
-   "title": "엘앤에프, 공시불이행으로 불성실공시법인 지정예고",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%98%EC%95%A4%EC%97%90%ED%94%84%2C%20%EA%B3%B5%EC%8B%9C%EB%B6%88%EC%9D%B4%ED%96%89%EC%9C%BC%EB%A1%9C%20%EB%B6%88%EC%84%B1%EC%8B%A4%EA%B3%B5%EC%8B%9C%EB%B2%95%EC%9D%B8%20%EC%A7%80%EC%A0%95%EC%98%88%EA%B3%A0",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "066970",
@@ -1166,12 +1166,6 @@
    "date": "2026-12-02",
    "title": "주요사항보고서(전환사채권발행결정)",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000440",
-   "impact": "주의"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "자기교환사채만기전취득결정",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800887",
    "impact": "주의"
   }
  ],

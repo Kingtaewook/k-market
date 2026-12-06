@@ -1075,6 +1075,38 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-06",
+   "time": "16:05",
+   "title": "AI 칩 검사 부품 수요 이끌어…수출액 역대 최대",
+   "source": "한국경제",
+   "summary": "반도체 테스트 솔루션 기업 아이에스시(ISC·대표 김정렬·사진)가 ‘1억불 수출의 탑’을 수상했다. 인공지능(AI) 인프라 투자 열풍에 맞춰 사업구조를 재편하고 연구개발(R&D)에 주력한 결과다. 아이에스시는 2001년 설립된 이후 전자 및 자동차...",
+   "url": "https://n.news.naver.com/mnews/article/015/0005362444",
+   "impact": "긍정",
+   "auto": true
+  },
+  {
+   "date": "2026-12-04",
+   "time": "18:45",
+   "title": "[더벨]ISC, 무역의 날 '1억불 수출의 탑' 수상",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%8D%94%EB%B2%A8%5DISC%2C%20%EB%AC%B4%EC%97%AD%EC%9D%98%20%EB%82%A0%20%271%EC%96%B5%EB%B6%88%20%EC%88%98%EC%B6%9C%EC%9D%98%20%ED%83%91%27%20%EC%88%98%EC%83%81",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "17:06",
+   "title": "증시요약(2) - 코스닥 마감시황",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%8B%9C%EC%9A%94%EC%95%BD%282%29%20-%20%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EB%A7%88%EA%B0%90%EC%8B%9C%ED%99%A9",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-04",
    "time": "15:48",
    "title": "코스피·코스닥 5% 넘게 급락…양 시장서 매도 사이드카도",
@@ -1104,39 +1136,6 @@
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EC%95%84%EC%9D%B4%EC%97%90%EC%8A%A4%EC%8B%9C%20%EC%A3%BC%EC%8B%9D%EC%84%A0%EB%AC%BC%202%EB%8B%A8%EA%B3%84%20%EA%B0%80%EA%B2%A9%EC%A0%9C%ED%95%9C%ED%8F%AD%20%ED%99%95%EB%8C%80%EC%9A%94%EA%B1%B4%20%EB%8F%84%EB%8B%AC%28%ED%95%98%EB%9D%BD%29",
    "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-04",
-   "time": "12:19",
-   "title": "코스피 장중 하락 전환…코스닥은 낙폭 키워",
-   "source": "아시아 경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%9E%A5%EC%A4%91%20%ED%95%98%EB%9D%BD%20%EC%A0%84%ED%99%98%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%20%EB%82%99%ED%8F%AD%20%ED%82%A4%EC%9B%8C",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-04",
-   "time": "11:22",
-   "title": "[더벨]아이에스시, 'SEMICON JAPAN 2026' 참가",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%8D%94%EB%B2%A8%5D%EC%95%84%EC%9D%B4%EC%97%90%EC%8A%A4%EC%8B%9C%2C%20%27SEMICON%20JAPAN%202026%27%20%EC%B0%B8%EA%B0%80",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "18:05",
-   "title": "주식대차거래 잔고증가 상위종목(코스닥)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A3%BC%EC%8B%9D%EB%8C%80%EC%B0%A8%EA%B1%B0%EB%9E%98%20%EC%9E%94%EA%B3%A0%EC%A6%9D%EA%B0%80%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
-   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   }

@@ -1075,6 +1075,50 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-06",
+   "time": "11:20",
+   "title": "거래소, IR 의무화 공청회 추진…미이행시 관리종목 검토 [마켓시그널]",
+   "source": "서울경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B1%B0%EB%9E%98%EC%86%8C%2C%20IR%20%EC%9D%98%EB%AC%B4%ED%99%94%20%EA%B3%B5%EC%B2%AD%ED%9A%8C%20%EC%B6%94%EC%A7%84%E2%80%A6%EB%AF%B8%EC%9D%B4%ED%96%89%EC%8B%9C%20%EA%B4%80%EB%A6%AC%EC%A2%85%EB%AA%A9%20%EA%B2%80%ED%86%A0%20%5B%EB%A7%88%EC%BC%93%EC%8B%9C%EA%B7%B8%EB%84%90%5D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-06",
+   "time": "06:20",
+   "title": "코스닥 70% IR 미실시…거래소, 내달 공청회\u001a의무화 추진",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%EB%8B%A5%2070%25%20IR%20%EB%AF%B8%EC%8B%A4%EC%8B%9C%E2%80%A6%EA%B1%B0%EB%9E%98%EC%86%8C%2C%20%EB%82%B4%EB%8B%AC%20%EA%B3%B5%EC%B2%AD%ED%9A%8C%1A%EC%9D%98%EB%AC%B4%ED%99%94%20%EC%B6%94%EC%A7%84",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-04",
+   "time": null,
+   "title": "주식등의대량보유상황보고서(일반)",
+   "source": "DART 공시",
+   "summary": "히트2025홀딩스",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000579",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "16:59",
+   "title": "HPSP, 주식등의 대량보유자 소유주식수 변동",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=HPSP%2C%20%EC%A3%BC%EC%8B%9D%EB%93%B1%EC%9D%98%20%EB%8C%80%EB%9F%89%EB%B3%B4%EC%9C%A0%EC%9E%90%20%EC%86%8C%EC%9C%A0%EC%A3%BC%EC%8B%9D%EC%88%98%20%EB%B3%80%EB%8F%99",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-04",
    "time": "11:30",
    "title": "로봇에서 전선으로 옮겨붙은 수급 ? 이제는 전력 설비의 차례",
@@ -1095,50 +1139,6 @@
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "12:12",
-   "title": "HPSP(403870) 소폭 상승세 +3.08%",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=HPSP%28403870%29%20%EC%86%8C%ED%8F%AD%20%EC%83%81%EC%8A%B9%EC%84%B8%20%2B3.08%25",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "09:47",
-   "title": "외인·기관 유입에 코스피 5400 돌파, 양대시장 1%대 상승",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EC%9D%B8%C2%B7%EA%B8%B0%EA%B4%80%20%EC%9C%A0%EC%9E%85%EC%97%90%20%EC%BD%94%EC%8A%A4%ED%94%BC%205400%20%EB%8F%8C%ED%8C%8C%2C%20%EC%96%91%EB%8C%80%EC%8B%9C%EC%9E%A5%201%25%EB%8C%80%20%EC%83%81%EC%8A%B9",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "16:18",
-   "title": "\"외인 6조 폭풍매수\" 코스피 올라탈 때?...젠슨 황·美 고용 '변수'",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%22%EC%99%B8%EC%9D%B8%206%EC%A1%B0%20%ED%8F%AD%ED%92%8D%EB%A7%A4%EC%88%98%22%20%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%98%AC%EB%9D%BC%ED%83%88%20%EB%95%8C%3F...%EC%A0%A0%EC%8A%A8%20%ED%99%A9%C2%B7%E7%BE%8E%20%EA%B3%A0%EC%9A%A9%20%27%EB%B3%80%EC%88%98%27",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "16:13",
-   "title": "코스피 1%대 올라 5300선 회복…코스닥은 강보합",
-   "source": "아시아 경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%201%25%EB%8C%80%20%EC%98%AC%EB%9D%BC%205300%EC%84%A0%20%ED%9A%8C%EB%B3%B5%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%20%EA%B0%95%EB%B3%B4%ED%95%A9",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "403870",
@@ -1147,10 +1147,10 @@
  "as_of": "2026-12-04",
  "disclosures": [
   {
-   "date": "2026-11-30",
-   "title": "자기주식처분결과보고서",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001678",
-   "impact": "주의"
+   "date": "2026-12-04",
+   "title": "주식등의대량보유상황보고서(일반)",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000579",
+   "impact": "중립"
   }
  ],
  "flows": [

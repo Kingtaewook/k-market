@@ -1072,67 +1072,67 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-04",
-   "time": "15:48",
-   "title": "코스피·코스닥 5% 넘게 급락…양 시장서 매도 사이드카도",
-   "source": "아시아 경제",
+   "date": "2026-12-06",
+   "time": "11:20",
+   "title": "거래소, IR 의무화 공청회 추진…미이행시 관리종목 검토 [마켓시그널]",
+   "source": "서울경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%C2%B7%EC%BD%94%EC%8A%A4%EB%8B%A5%205%25%20%EB%84%98%EA%B2%8C%20%EA%B8%89%EB%9D%BD%E2%80%A6%EC%96%91%20%EC%8B%9C%EC%9E%A5%EC%84%9C%20%EB%A7%A4%EB%8F%84%20%EC%82%AC%EC%9D%B4%EB%93%9C%EC%B9%B4%EB%8F%84",
-   "impact": "주의",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B1%B0%EB%9E%98%EC%86%8C%2C%20IR%20%EC%9D%98%EB%AC%B4%ED%99%94%20%EA%B3%B5%EC%B2%AD%ED%9A%8C%20%EC%B6%94%EC%A7%84%E2%80%A6%EB%AF%B8%EC%9D%B4%ED%96%89%EC%8B%9C%20%EA%B4%80%EB%A6%AC%EC%A2%85%EB%AA%A9%20%EA%B2%80%ED%86%A0%20%5B%EB%A7%88%EC%BC%93%EC%8B%9C%EA%B7%B8%EB%84%90%5D",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-04",
-   "time": "15:14",
-   "title": "외국계 순매수,도 상위종목(코스닥) 금액기준",
-   "source": "인포스탁",
+   "date": "2026-12-06",
+   "time": "06:20",
+   "title": "코스닥 70% IR 미실시…거래소, 내달 공청회\u001a의무화 추진",
+   "source": "연합뉴스",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29%20%EA%B8%88%EC%95%A1%EA%B8%B0%EC%A4%80",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-04",
-   "time": "14:55",
-   "title": "코스피도 매도 사이드카 발동…장중 고점 대비 7.61% 급락",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%EB%8F%84%20%EB%A7%A4%EB%8F%84%20%EC%82%AC%EC%9D%B4%EB%93%9C%EC%B9%B4%20%EB%B0%9C%EB%8F%99%E2%80%A6%EC%9E%A5%EC%A4%91%20%EA%B3%A0%EC%A0%90%20%EB%8C%80%EB%B9%84%207.61%25%20%EA%B8%89%EB%9D%BD",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-04",
-   "time": "14:20",
-   "title": "1억원 이상 매도체결 상위 20 종목(코스닥)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EB%8F%84%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%EB%8B%A5%2070%25%20IR%20%EB%AF%B8%EC%8B%A4%EC%8B%9C%E2%80%A6%EA%B1%B0%EB%9E%98%EC%86%8C%2C%20%EB%82%B4%EB%8B%AC%20%EA%B3%B5%EC%B2%AD%ED%9A%8C%1A%EC%9D%98%EB%AC%B4%ED%99%94%20%EC%B6%94%EC%A7%84",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-04",
-   "time": "13:40",
-   "title": "\"오픈AI 성장 둔화\" 보도에…코스피, 장중 고점 대비 5% 하락",
-   "source": "한국경제신문",
+   "time": "20:12",
+   "title": "(주)레인보우로보틱스 공매도 과열종목 지정(공매도 거래 금지 적용)",
+   "source": "코스닥 공시",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%22%EC%98%A4%ED%94%88AI%20%EC%84%B1%EC%9E%A5%20%EB%91%94%ED%99%94%22%20%EB%B3%B4%EB%8F%84%EC%97%90%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%EC%A4%91%20%EA%B3%A0%EC%A0%90%20%EB%8C%80%EB%B9%84%205%25%20%ED%95%98%EB%9D%BD",
+   "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EB%A0%88%EC%9D%B8%EB%B3%B4%EC%9A%B0%EB%A1%9C%EB%B3%B4%ED%8B%B1%EC%8A%A4%20%EA%B3%B5%EB%A7%A4%EB%8F%84%20%EA%B3%BC%EC%97%B4%EC%A2%85%EB%AA%A9%20%EC%A7%80%EC%A0%95%28%EA%B3%B5%EB%A7%A4%EB%8F%84%20%EA%B1%B0%EB%9E%98%20%EA%B8%88%EC%A7%80%20%EC%A0%81%EC%9A%A9%29",
    "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-04",
-   "time": "12:19",
-   "title": "코스피 장중 하락 전환…코스닥은 낙폭 키워",
-   "source": "아시아 경제",
+   "time": "17:43",
+   "title": "오픈AI 성장정체 우려에 휘청…코스피·코스닥 매도 사이드카",
+   "source": "한국경제신문",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%9E%A5%EC%A4%91%20%ED%95%98%EB%9D%BD%20%EC%A0%84%ED%99%98%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%20%EB%82%99%ED%8F%AD%20%ED%82%A4%EC%9B%8C",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%ED%94%88AI%20%EC%84%B1%EC%9E%A5%EC%A0%95%EC%B2%B4%20%EC%9A%B0%EB%A0%A4%EC%97%90%20%ED%9C%98%EC%B2%AD%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%C2%B7%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EB%A7%A4%EB%8F%84%20%EC%82%AC%EC%9D%B4%EB%93%9C%EC%B9%B4",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "17:06",
+   "title": "증시요약(2) - 코스닥 마감시황",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%8B%9C%EC%9A%94%EC%95%BD%282%29%20-%20%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EB%A7%88%EA%B0%90%EC%8B%9C%ED%99%A9",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "16:55",
+   "title": "21만전자·140만닉스 환호도 '잠깐'…5% 급락 코스피, 또 내리막 타나",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=21%EB%A7%8C%EC%A0%84%EC%9E%90%C2%B7140%EB%A7%8C%EB%8B%89%EC%8A%A4%20%ED%99%98%ED%98%B8%EB%8F%84%20%27%EC%9E%A0%EA%B9%90%27%E2%80%A65%25%20%EA%B8%89%EB%9D%BD%20%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EB%98%90%20%EB%82%B4%EB%A6%AC%EB%A7%89%20%ED%83%80%EB%82%98",
    "impact": "주의",
    "auto": true,
    "kind": "뉴스"
@@ -1143,6 +1143,11 @@
  "market": "KOSDAQ",
  "as_of": "2026-12-04",
  "disclosures": [
+  {
+   "date": "2026-12-04",
+   "title": "(주)레인보우로보틱스 공매도 과열종목 지정(공매도 거래 금지 적용)",
+   "id": 215890175
+  },
   {
    "date": "2026-12-04",
    "title": "(주)레인보우로보틱스 주식선물 2단계 가격제한폭 확대요건 도달(하락)",
@@ -1167,11 +1172,6 @@
    "date": "2026-11-23",
    "title": "(주)레인보우로보틱스 공매도 과열종목 지정(공매도 거래 금지 적용)",
    "id": 199300089
-  },
-  {
-   "date": "2026-11-18",
-   "title": "(주)레인보우로보틱스 주식선물 3단계 가격제한폭 확대요건 도달(상승)",
-   "id": 193956774
   }
  ],
  "flows": [

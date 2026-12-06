@@ -1075,69 +1075,69 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-04",
-   "time": "15:02",
-   "title": "HD한국조선해양, LNG선 3척 9892억 수주…한 달 가스선 2.2조",
-   "source": "컨슈머타임스",
+   "date": "2026-12-06",
+   "time": "14:49",
+   "title": "선박 발주량 줄고, 中 경쟁 심화… 내년 조선 수주 17% 감소 전망",
+   "source": "서울경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=HD%ED%95%9C%EA%B5%AD%EC%A1%B0%EC%84%A0%ED%95%B4%EC%96%91%2C%20LNG%EC%84%A0%203%EC%B2%99%209892%EC%96%B5%20%EC%88%98%EC%A3%BC%E2%80%A6%ED%95%9C%20%EB%8B%AC%20%EA%B0%80%EC%8A%A4%EC%84%A0%202.2%EC%A1%B0",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%84%A0%EB%B0%95%20%EB%B0%9C%EC%A3%BC%EB%9F%89%20%EC%A4%84%EA%B3%A0%2C%20%E4%B8%AD%20%EA%B2%BD%EC%9F%81%20%EC%8B%AC%ED%99%94%E2%80%A6%20%EB%82%B4%EB%85%84%20%EC%A1%B0%EC%84%A0%20%EC%88%98%EC%A3%BC%2017%25%20%EA%B0%90%EC%86%8C%20%EC%A0%84%EB%A7%9D",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-04",
-   "time": "09:53",
-   "title": "가스선 쓸어 담은 HD현대, 한 달 수주 실적 '2조2326억원'",
-   "source": "인포스탁",
+   "date": "2026-12-06",
+   "time": "14:44",
+   "title": "내년 조선업 수주 줄지만..가스선·플랜트 파죽지세에 호황은 지속",
+   "source": "파이낸셜",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B0%80%EC%8A%A4%EC%84%A0%20%EC%93%B8%EC%96%B4%20%EB%8B%B4%EC%9D%80%20HD%ED%98%84%EB%8C%80%2C%20%ED%95%9C%20%EB%8B%AC%20%EC%88%98%EC%A3%BC%20%EC%8B%A4%EC%A0%81%20%272%EC%A1%B02326%EC%96%B5%EC%9B%90%27",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%82%B4%EB%85%84%20%EC%A1%B0%EC%84%A0%EC%97%85%20%EC%88%98%EC%A3%BC%20%EC%A4%84%EC%A7%80%EB%A7%8C..%EA%B0%80%EC%8A%A4%EC%84%A0%C2%B7%ED%94%8C%EB%9E%9C%ED%8A%B8%20%ED%8C%8C%EC%A3%BD%EC%A7%80%EC%84%B8%EC%97%90%20%ED%98%B8%ED%99%A9%EC%9D%80%20%EC%A7%80%EC%86%8D",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-04",
-   "time": "08:34",
-   "title": "전일 장마감 후 주요 종목 공시",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A0%84%EC%9D%BC%20%EC%9E%A5%EB%A7%88%EA%B0%90%20%ED%9B%84%20%EC%A3%BC%EC%9A%94%20%EC%A2%85%EB%AA%A9%20%EA%B3%B5%EC%8B%9C",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-04",
-   "time": "08:06",
-   "title": "[전일 주요공시] 삼성E&AㆍHD한국조선해양ㆍ파라다이스 등",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%A0%84%EC%9D%BC%20%EC%A3%BC%EC%9A%94%EA%B3%B5%EC%8B%9C%5D%20%EC%82%BC%EC%84%B1E%26A%E3%86%8DHD%ED%95%9C%EA%B5%AD%EC%A1%B0%EC%84%A0%ED%95%B4%EC%96%91%E3%86%8D%ED%8C%8C%EB%9D%BC%EB%8B%A4%EC%9D%B4%EC%8A%A4%20%EB%93%B1",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-04",
-   "time": "07:57",
-   "title": "[1204개장체크] 美 증시, 메모리 반도체 훈풍에 필라델피아 반도체지수 급등",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B1204%EA%B0%9C%EC%9E%A5%EC%B2%B4%ED%81%AC%5D%20%E7%BE%8E%20%EC%A6%9D%EC%8B%9C%2C%20%EB%A9%94%EB%AA%A8%EB%A6%AC%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%ED%9B%88%ED%92%8D%EC%97%90%20%ED%95%84%EB%9D%BC%EB%8D%B8%ED%94%BC%EC%95%84%20%EB%B0%98%EB%8F%84%EC%B2%B4%EC%A7%80%EC%88%98%20%EA%B8%89%EB%93%B1",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-04",
-   "time": "00:01",
-   "title": "[Biz & Now] HD한국조선해양, LNG운반선 3척 수주",
-   "source": "중앙일보",
-   "summary": "HD한국조선해양은 최근 아시아 소재 선사와 9892억원 규모의 17만4000㎥급 액화천연가스(LNG)운반선 3척 건조 계약을 체결했다고 3일 밝혔다. 선박은 전남 영암 HD현대삼호에서 건조해 2030년 초까지 인도할 예정이다. HD한국조선해양은...",
-   "url": "https://n.news.naver.com/mnews/article/025/0003570028",
+   "date": "2026-12-05",
+   "time": "15:00",
+   "title": "HD현대, 릴레이 가스운반선 수주",
+   "source": "비즈워치",
+   "summary": "HD현대, 연말에도 수주 낭보 HD현대가 LNG운반선과 LPG운반선을 잇따라 수주하며 친환경 선박 시장에서 경쟁력을 입증. HD한국조선해양은 최근 아시아 소재 선사와 9892억원규모 17만4000㎥급 LNG운반선 3척 건조 계약 체결을 공시. 이 선박들은...",
+   "url": "https://n.news.naver.com/mnews/article/648/0000053296",
    "impact": "긍정",
    "auto": true
+  },
+  {
+   "date": "2026-12-05",
+   "time": "09:00",
+   "title": "내년 K-조선 수주 17% 줄어도…고가 선박 인도에 호황 지속",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%82%B4%EB%85%84%20K-%EC%A1%B0%EC%84%A0%20%EC%88%98%EC%A3%BC%2017%25%20%EC%A4%84%EC%96%B4%EB%8F%84%E2%80%A6%EA%B3%A0%EA%B0%80%20%EC%84%A0%EB%B0%95%20%EC%9D%B8%EB%8F%84%EC%97%90%20%ED%98%B8%ED%99%A9%20%EC%A7%80%EC%86%8D",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "22:00",
+   "title": "한국 회사 '돈잔치' 벌이던 곳이…주가 폭락에 '공포' 덮쳤다 [종목+]",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EA%B5%AD%20%ED%9A%8C%EC%82%AC%20%27%EB%8F%88%EC%9E%94%EC%B9%98%27%20%EB%B2%8C%EC%9D%B4%EB%8D%98%20%EA%B3%B3%EC%9D%B4%E2%80%A6%EC%A3%BC%EA%B0%80%20%ED%8F%AD%EB%9D%BD%EC%97%90%20%27%EA%B3%B5%ED%8F%AC%27%20%EB%8D%AE%EC%B3%A4%EB%8B%A4%20%5B%EC%A2%85%EB%AA%A9%2B%5D",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "16:20",
+   "title": "韓 선박 수주량 26% 증가했지만…中 점유율 80% 육박",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E9%9F%93%20%EC%84%A0%EB%B0%95%20%EC%88%98%EC%A3%BC%EB%9F%89%2026%25%20%EC%A6%9D%EA%B0%80%ED%96%88%EC%A7%80%EB%A7%8C%E2%80%A6%E4%B8%AD%20%EC%A0%90%EC%9C%A0%EC%9C%A8%2080%25%20%EC%9C%A1%EB%B0%95",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
   }
  ],
  "code": "009540",
@@ -1150,12 +1150,6 @@
    "title": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800468",
    "impact": "긍정"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "최대주주등소유주식변동신고서",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800605",
-   "impact": "중립"
   }
  ],
  "flows": [

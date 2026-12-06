@@ -1075,6 +1075,61 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-07",
+   "time": "06:00",
+   "title": "브라질 공급망 문 두드린 K우주항공…코트라, 7개사가 29건 상담 주관",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B8%8C%EB%9D%BC%EC%A7%88%20%EA%B3%B5%EA%B8%89%EB%A7%9D%20%EB%AC%B8%20%EB%91%90%EB%93%9C%EB%A6%B0%20K%EC%9A%B0%EC%A3%BC%ED%95%AD%EA%B3%B5%E2%80%A6%EC%BD%94%ED%8A%B8%EB%9D%BC%2C%207%EA%B0%9C%EC%82%AC%EA%B0%80%2029%EA%B1%B4%20%EC%83%81%EB%8B%B4%20%EC%A3%BC%EA%B4%80",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-06",
+   "time": "17:00",
+   "title": "'상장 기대주'에 뭉칫돈…AI·반도체·로보틱스 열기도 지속",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%27%EC%83%81%EC%9E%A5%20%EA%B8%B0%EB%8C%80%EC%A3%BC%27%EC%97%90%20%EB%AD%89%EC%B9%AB%EB%8F%88%E2%80%A6AI%C2%B7%EB%B0%98%EB%8F%84%EC%B2%B4%C2%B7%EB%A1%9C%EB%B3%B4%ED%8B%B1%EC%8A%A4%20%EC%97%B4%EA%B8%B0%EB%8F%84%20%EC%A7%80%EC%86%8D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-06",
+   "time": "06:35",
+   "title": "잘나가던 K방산 '고비'…수주 급감\u001a시총 약 100조원 감소",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9E%98%EB%82%98%EA%B0%80%EB%8D%98%20K%EB%B0%A9%EC%82%B0%20%27%EA%B3%A0%EB%B9%84%27%E2%80%A6%EC%88%98%EC%A3%BC%20%EA%B8%89%EA%B0%90%1A%EC%8B%9C%EC%B4%9D%20%EC%95%BD%20100%EC%A1%B0%EC%9B%90%20%EA%B0%90%EC%86%8C",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "18:05",
+   "title": "주식대차거래 잔고증가 상위종목(코스피)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A3%BC%EC%8B%9D%EB%8C%80%EC%B0%A8%EA%B1%B0%EB%9E%98%20%EC%9E%94%EA%B3%A0%EC%A6%9D%EA%B0%80%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "18:05",
+   "title": "주식대차거래 체결 상위종목(코스피)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A3%BC%EC%8B%9D%EB%8C%80%EC%B0%A8%EA%B1%B0%EB%9E%98%20%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-04",
    "time": "09:36",
    "title": "치열해지는 6세대 전투기 개발 경쟁…한국은 어디까지 왔나",
@@ -1082,58 +1137,6 @@
    "summary": "한국항공우주(KAI)가 지난 9월 한국형 4.5세대 전투기 KF-21 양산 1호기를 공군에 인도하며 독자 전투기 개발의 새로운 이정표를 세웠다. 하지만 한국이 4.5세대 전투기를 이제서야 실전 전력으로 배치한 것과 대비해 미국, 중국 등 주요 강대국들은...",
    "url": "https://n.news.naver.com/mnews/article/015/0005361901",
    "impact": "주의",
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "time": "08:23",
-   "title": "국방예산 72조 쏟아붓는다…한화에어로·LIG·KAI 수혜 사업은",
-   "source": "한국경제",
-   "summary": "대신증권은 4일 인공지능(AI)과 무인화 중심의 국방예산 확대가 국내 방위산업의 기술 경쟁력과 수출 기반을 강화할 것으로 전망했다. 국방 AI와 유무인 복합체계, 드론 투자가 늘면서 한화에어로스페이스와 LIG D&A, 한화시스템 등 주요...",
-   "url": "https://n.news.naver.com/mnews/article/015/0005361841",
-   "impact": "긍정",
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "time": "07:48",
-   "title": "내년 국방예산 70조원…대신證 “한화에어로·LIG D&A 등 방산주 수혜”",
-   "source": "조선경제i",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%82%B4%EB%85%84%20%EA%B5%AD%EB%B0%A9%EC%98%88%EC%82%B0%2070%EC%A1%B0%EC%9B%90%E2%80%A6%EB%8C%80%EC%8B%A0%E8%AD%89%20%E2%80%9C%ED%95%9C%ED%99%94%EC%97%90%EC%96%B4%EB%A1%9C%C2%B7LIG%20D%26A%20%EB%93%B1%20%EB%B0%A9%EC%82%B0%EC%A3%BC%20%EC%88%98%ED%98%9C%E2%80%9D",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-04",
-   "time": "07:40",
-   "title": "방위산업:국방 예산에서 포착된 수출 경쟁력 강화 가능성",
-   "source": "한국투자증권",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B0%A9%EC%9C%84%EC%82%B0%EC%97%85%3A%EA%B5%AD%EB%B0%A9%20%EC%98%88%EC%82%B0%EC%97%90%EC%84%9C%20%ED%8F%AC%EC%B0%A9%EB%90%9C%20%EC%88%98%EC%B6%9C%20%EA%B2%BD%EC%9F%81%EB%A0%A5%20%EA%B0%95%ED%99%94%20%EA%B0%80%EB%8A%A5%EC%84%B1",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "18:05",
-   "title": "해외 시장 넓히는 KAI 수리온…반복된 부품 문제에 안전성 시험대",
-   "source": "뉴시스",
-   "summary": "한국항공우주산업(KAI)이 국산 기동헬기(KUH-1) 수리온의 해외 판로 확대에 나선 가운데, 잇단 사고로 기체 안전성에 대한 우려가 커지고 있다. 3일 업계에 따르면 전날 오전 경기 성남시 수정구 경부고속도로 금토분기점 인근 상공을 비행하던 육군...",
-   "url": "https://n.news.naver.com/mnews/article/003/0014362662",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-03",
-   "time": "15:14",
-   "title": "드론, 현대전 핵심인데…KAI는 걸음마 수준",
-   "source": "서울경제",
-   "summary": "지난 9월 경기도 포천 승진훈련장에서 열린 ‘국방 드론기술전’. 국내외 방산 관계자들이 지켜보는 가운데 한국항공우주(047810)산업(KAI)이 개발 중인 인공지능(AI) 고속제트 무인기가 이륙 직후 지상으로 곤두박질쳤다. 예비 기체까지...",
-   "url": "https://n.news.naver.com/mnews/article/011/0004689069",
-   "impact": "중립",
    "auto": true
   }
  ],
@@ -1143,22 +1146,34 @@
  "as_of": "2026-12-04",
  "disclosures": [
   {
-   "date": "2026-12-01",
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000192",
-   "impact": "중립"
+   "date": "2026-11-23",
+   "title": "한국항공우주산업(주) (정정)단일판매ㆍ공급계약체결",
+   "id": 198879689
   },
   {
-   "date": "2026-11-30",
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001471",
-   "impact": "중립"
+   "date": "2026-11-11",
+   "title": "한국항공우주산업(주) 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(상승)",
+   "id": 186286445
   },
   {
-   "date": "2026-11-30",
-   "title": "대규모기업집단현황공시[분기별공시(대표회사용)]",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001442",
-   "impact": "중립"
+   "date": "2026-11-06",
+   "title": "한국항공우주산업(주) 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(하락)",
+   "id": 182075857
+  },
+  {
+   "date": "2026-11-04",
+   "title": "한국항공우주산업(주) 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(상승)",
+   "id": 178279013
+  },
+  {
+   "date": "2026-11-03",
+   "title": "한국항공우주산업(주) (정정)연결재무제표기준영업(잠정)실적(공정공시)",
+   "id": 177450310
+  },
+  {
+   "date": "2026-11-03",
+   "title": "한국항공우주산업(주) 연결재무제표기준영업(잠정)실적(공정공시)",
+   "id": 177387289
   }
  ],
  "flows": [

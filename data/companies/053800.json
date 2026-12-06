@@ -283,7 +283,7 @@
  "name": "안랩",
  "market": "KOSDAQ",
  "tracked": true,
- "as_of": "2026-12-04",
+ "as_of": "2026-12-07",
  "history": [
   [
    "2025-11-27",
@@ -1492,6 +1492,28 @@
  ],
  "news": [
   {
+   "date": "2026-12-07",
+   "time": "05:00",
+   "title": "AI發 암호체계 위협·해킹 부각…한달새 보안주 '급등'",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=AI%E7%99%BC%20%EC%95%94%ED%98%B8%EC%B2%B4%EA%B3%84%20%EC%9C%84%ED%98%91%C2%B7%ED%95%B4%ED%82%B9%20%EB%B6%80%EA%B0%81%E2%80%A6%ED%95%9C%EB%8B%AC%EC%83%88%20%EB%B3%B4%EC%95%88%EC%A3%BC%20%27%EA%B8%89%EB%93%B1%27",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "16:08",
+   "title": "[특징주] 양자컴\u001a보안주, 암호체계 우려에 상승했다 하락장에 혼조(종합2보)",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%8A%B9%EC%A7%95%EC%A3%BC%5D%20%EC%96%91%EC%9E%90%EC%BB%B4%1A%EB%B3%B4%EC%95%88%EC%A3%BC%2C%20%EC%95%94%ED%98%B8%EC%B2%B4%EA%B3%84%20%EC%9A%B0%EB%A0%A4%EC%97%90%20%EC%83%81%EC%8A%B9%ED%96%88%EB%8B%A4%20%ED%95%98%EB%9D%BD%EC%9E%A5%EC%97%90%20%ED%98%BC%EC%A1%B0%28%EC%A2%85%ED%95%A92%EB%B3%B4%29",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-04",
    "time": "12:06",
    "title": "코스닥 하락률 상위 20종목(직전 30분 기준)",
@@ -1531,28 +1553,6 @@
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%B4%ED%82%B9%20%EC%9D%B4%EC%96%B4%20%EC%95%94%ED%98%B8%EC%B2%B4%EA%B3%84%20%ED%8C%8C%ED%9B%BC%20%EC%9A%B0%EB%A0%A4%EA%B9%8C%EC%A7%80%E2%80%A6%EB%B3%B4%EC%95%88%EC%A3%BC%20%EB%98%90%20%EA%B8%89%EB%93%B1%EC%84%B8",
    "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-04",
-   "time": "09:18",
-   "title": "엑스게이트·라닉스 줄줄이 상한가…양자보안주 '들썩'",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%91%EC%8A%A4%EA%B2%8C%EC%9D%B4%ED%8A%B8%C2%B7%EB%9D%BC%EB%8B%89%EC%8A%A4%20%EC%A4%84%EC%A4%84%EC%9D%B4%20%EC%83%81%ED%95%9C%EA%B0%80%E2%80%A6%EC%96%91%EC%9E%90%EB%B3%B4%EC%95%88%EC%A3%BC%20%27%EB%93%A4%EC%8D%A9%27",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-04",
-   "time": "09:07",
-   "title": "한컴위드(054920) +19.75%, 지란지교시큐리티 +14.81%, 안랩 +12.66%, 싸이버원 +11.11%, 모니터랩 +10.62%",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EC%BB%B4%EC%9C%84%EB%93%9C%28054920%29%20%2B19.75%25%2C%20%EC%A7%80%EB%9E%80%EC%A7%80%EA%B5%90%EC%8B%9C%ED%81%90%EB%A6%AC%ED%8B%B0%20%2B14.81%25%2C%20%EC%95%88%EB%9E%A9%20%2B12.66%25%2C%20%EC%8B%B8%EC%9D%B4%EB%B2%84%EC%9B%90%20%2B11",
-   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   }

@@ -1069,6 +1069,17 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-06",
+   "time": "14:00",
+   "title": "글로벌 스타트업 축제 개막…컴업 2026, 55개국 463개사 참여",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B8%80%EB%A1%9C%EB%B2%8C%20%EC%8A%A4%ED%83%80%ED%8A%B8%EC%97%85%20%EC%B6%95%EC%A0%9C%20%EA%B0%9C%EB%A7%89%E2%80%A6%EC%BB%B4%EC%97%85%202026%2C%2055%EA%B0%9C%EA%B5%AD%20463%EA%B0%9C%EC%82%AC%20%EC%B0%B8%EC%97%AC",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-04",
    "time": "08:34",
    "title": "전일 장마감 후 주요 종목 공시",
@@ -1122,17 +1133,6 @@
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-01",
-   "time": null,
-   "title": "주식등의대량보유상황보고서(약식)",
-   "source": "DART 공시",
-   "summary": "미래에셋자산운용",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000366",
-   "impact": "중립",
-   "auto": true,
-   "kind": "공시"
   }
  ],
  "code": "348340",
@@ -1145,12 +1145,6 @@
    "title": "전환사채(해외전환사채포함)발행후만기전사채취득",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203900446",
    "impact": "주의"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "주식등의대량보유상황보고서(약식)",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000366",
-   "impact": "중립"
   }
  ],
  "flows": [

@@ -1070,6 +1070,28 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-04",
+   "time": "18:05",
+   "title": "주식대차거래 잔고증가 상위종목(코스피)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A3%BC%EC%8B%9D%EB%8C%80%EC%B0%A8%EA%B1%B0%EB%9E%98%20%EC%9E%94%EA%B3%A0%EC%A6%9D%EA%B0%80%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "18:05",
+   "title": "주식대차거래 체결 상위종목(코스피)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A3%BC%EC%8B%9D%EB%8C%80%EC%B0%A8%EA%B1%B0%EB%9E%98%20%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-03",
    "time": "10:17",
    "title": "[장중수급포착] HJ중공업, 외국인 9일 연속 순매수행진... 주가 +2.16%",
@@ -1111,27 +1133,6 @@
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "10:38",
-   "title": "HJ중공업, 부산 재개발 2곳 수주…6431억 원 규모",
-   "source": "동아일보",
-   "summary": "HJ중공업은 부산 동래구 안락1구역과 명장5구역 재개발정비사업의 시공사로 선정됐다고 지난달 30일 공시했다. HJ중공업은 두산건설과 컨소시엄을 구성해 두 사업에 각각 참여했다. 전체 공사금액은 약 1조6077억 원으로 HJ중공업은 각...",
-   "url": "https://n.news.naver.com/mnews/article/020/0003766489",
-   "impact": "긍정",
-   "auto": true
-  },
-  {
-   "date": "2026-12-01",
-   "time": "10:16",
-   "title": "[장중수급포착] HJ중공업, 외국인 7일 연속 순매수행진... 주가 +4.65%",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20HJ%EC%A4%91%EA%B3%B5%EC%97%85%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%207%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%88%9C%EB%A7%A4%EC%88%98%ED%96%89%EC%A7%84...%20%EC%A3%BC%EA%B0%80%20%2B4.65%25",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "097230",
@@ -1141,27 +1142,33 @@
  "disclosures": [
   {
    "date": "2026-11-30",
-   "title": "[기재정정]단일판매ㆍ공급계약체결",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130801117",
-   "impact": "긍정"
+   "title": "(주)에이치제이중공업 (정정)단일판매ㆍ공급계약체결",
+   "id": 207982354
   },
   {
    "date": "2026-11-30",
-   "title": "투자판단관련주요경영사항",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800674",
-   "impact": "중립"
+   "title": "(주)에이치제이중공업 투자판단 관련 주요경영사항",
+   "id": 207880771
   },
   {
    "date": "2026-11-30",
-   "title": "투자판단관련주요경영사항",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800672",
-   "impact": "중립"
+   "title": "(주)에이치제이중공업 투자판단 관련 주요경영사항",
+   "id": 207875969
   },
   {
    "date": "2026-11-30",
-   "title": "[기재정정]단일판매ㆍ공급계약체결",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800566",
-   "impact": "긍정"
+   "title": "(주)에이치제이중공업 (정정)단일판매ㆍ공급계약체결",
+   "id": 207819820
+  },
+  {
+   "date": "2026-11-26",
+   "title": "(주)에이치제이중공업 단일판매ㆍ공급계약체결",
+   "id": 203247058
+  },
+  {
+   "date": "2026-11-24",
+   "title": "(주)에이치제이중공업 투자판단 관련 주요경영사항",
+   "id": 200171039
   }
  ],
  "flows": [

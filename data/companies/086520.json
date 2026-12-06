@@ -1071,68 +1071,66 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-07",
+   "time": "01:02",
+   "title": "에코프로, 지역사회 나눔 실천으로 사회공헌 분야 잇단 수상",
+   "source": "세계일보",
+   "summary": "보건복지부 장관상·경북도지사 표창 수상 이차전지 소재기업 에코프로가 지역사회와 함께하는 지속적인 사회공헌 활동의 성과를 인정받으며 올해 사회공헌 및 자원봉사 분야에서 의미 있는 결실을 맺었다. 에코프로는 지난 8월 초록우산이...",
+   "url": "https://n.news.naver.com/mnews/article/022/0004180927",
+   "impact": "중립",
+   "auto": true
+  },
+  {
    "date": "2026-12-04",
-   "time": "15:14",
-   "title": "외국계 순매수,도 상위종목(코스닥) 금액기준",
-   "source": "인포스탁",
+   "time": "16:55",
+   "title": "21만전자·140만닉스 환호도 '잠깐'…5% 급락 코스피, 또 내리막 타나",
+   "source": "머니투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29%20%EA%B8%88%EC%95%A1%EA%B8%B0%EC%A4%80",
+   "url": "https://search.naver.com/search.naver?where=news&query=21%EB%A7%8C%EC%A0%84%EC%9E%90%C2%B7140%EB%A7%8C%EB%8B%89%EC%8A%A4%20%ED%99%98%ED%98%B8%EB%8F%84%20%27%EC%9E%A0%EA%B9%90%27%E2%80%A65%25%20%EA%B8%89%EB%9D%BD%20%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EB%98%90%20%EB%82%B4%EB%A6%AC%EB%A7%89%20%ED%83%80%EB%82%98",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "16:19",
+   "title": "\"아침에 팔 걸\"…5600 뚫었던 코스피, 오픈AI·젠슨황 쇼크에 5% 급락",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%22%EC%95%84%EC%B9%A8%EC%97%90%20%ED%8C%94%20%EA%B1%B8%22%E2%80%A65600%20%EB%9A%AB%EC%97%88%EB%8D%98%20%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%98%A4%ED%94%88AI%C2%B7%EC%A0%A0%EC%8A%A8%ED%99%A9%20%EC%87%BC%ED%81%AC%EC%97%90%205%25%20%EA%B8%89%EB%9D%BD",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "16:10",
+   "title": "오전엔 5600, 오후엔 5200…외국인 ‘팔자’에 코스피 5% 급락 마감[투자360]",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EC%A0%84%EC%97%94%205600%2C%20%EC%98%A4%ED%9B%84%EC%97%94%205200%E2%80%A6%EC%99%B8%EA%B5%AD%EC%9D%B8%20%E2%80%98%ED%8C%94%EC%9E%90%E2%80%99%EC%97%90%20%EC%BD%94%EC%8A%A4%ED%94%BC%205%25%20%EA%B8%89%EB%9D%BD%20%EB%A7%88%EA%B0%90%5B%ED%88%AC%EC%9E%90360%5D",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "16:02",
+   "title": "포스코퓨처엠·에코프로비엠 임원들 잇단 자사주 매입…'1일 1주' 사 모...",
+   "source": "뉴시스",
+   "summary": "업황 부진과 대외 불확실성 속에서도 포스코퓨처엠과 에코프로비엠 등 국내 주요 배터리 소재 기업 임원들이 잇따라 자사주 매입에 나서고 있다. 주가 저평가 인식을 시장에 전달하는 동시에 책임경영 의지를 드러내려는 행보로 풀이된다. 4일...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014364538",
    "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
+   "auto": true
   },
   {
    "date": "2026-12-04",
-   "time": "15:11",
-   "title": "코스닥 이어 코스피도 매도 사이드카…오픈AI발 AI 투자 우려 확산",
-   "source": "뉴스핌",
+   "time": "15:54",
+   "title": "코스피, 5700선 바라보다 5200선 추락…‘오픈AI 쇼크’에 검은 금요일",
+   "source": "이투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EC%9D%B4%EC%96%B4%20%EC%BD%94%EC%8A%A4%ED%94%BC%EB%8F%84%20%EB%A7%A4%EB%8F%84%20%EC%82%AC%EC%9D%B4%EB%93%9C%EC%B9%B4%E2%80%A6%EC%98%A4%ED%94%88AI%EB%B0%9C%20AI%20%ED%88%AC%EC%9E%90%20%EC%9A%B0%EB%A0%A4%20%ED%99%95%EC%82%B0",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%205700%EC%84%A0%20%EB%B0%94%EB%9D%BC%EB%B3%B4%EB%8B%A4%205200%EC%84%A0%20%EC%B6%94%EB%9D%BD%E2%80%A6%E2%80%98%EC%98%A4%ED%94%88AI%20%EC%87%BC%ED%81%AC%E2%80%99%EC%97%90%20%EA%B2%80%EC%9D%80%20%EA%B8%88%EC%9A%94%EC%9D%BC",
    "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-04",
-   "time": "14:38",
-   "title": "에코프로, 사회공헌·자원봉사 분야 잇따라 수상",
-   "source": "NSP통신",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%90%EC%BD%94%ED%94%84%EB%A1%9C%2C%20%EC%82%AC%ED%9A%8C%EA%B3%B5%ED%97%8C%C2%B7%EC%9E%90%EC%9B%90%EB%B4%89%EC%82%AC%20%EB%B6%84%EC%95%BC%20%EC%9E%87%EB%94%B0%EB%9D%BC%20%EC%88%98%EC%83%81",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-04",
-   "time": "14:36",
-   "title": "코스닥 급락에 매도 사이드카 발동…코스피도 5300선 붕괴",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EA%B8%89%EB%9D%BD%EC%97%90%20%EB%A7%A4%EB%8F%84%20%EC%82%AC%EC%9D%B4%EB%93%9C%EC%B9%B4%20%EB%B0%9C%EB%8F%99%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%EB%8F%84%205300%EC%84%A0%20%EB%B6%95%EA%B4%B4",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-04",
-   "time": "13:02",
-   "title": "1억원 이상 매수체결 상위 20 종목(코스닥)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EC%88%98%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-04",
-   "time": "10:10",
-   "title": "딜사이트S, ETF로 준비하는 ‘평생 연금 포트폴리오’… 박재호 전문가 전략 눈길",
-   "source": "딜사이트",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%94%9C%EC%82%AC%EC%9D%B4%ED%8A%B8S%2C%20ETF%EB%A1%9C%20%EC%A4%80%EB%B9%84%ED%95%98%EB%8A%94%20%E2%80%98%ED%8F%89%EC%83%9D%20%EC%97%B0%EA%B8%88%20%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4%E2%80%99%E2%80%A6%20%EB%B0%95%EC%9E%AC%ED%98%B8%20%EC%A0%84%EB%AC%B8%EA%B0%80%20%EC%A0%84%EB%9E%B5%20%EB%88%88%EA%B8%B8",
-   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   }

@@ -1075,66 +1075,66 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-04",
-   "time": "15:41",
-   "title": "오늘의 인기검색 20종목",
-   "source": "인포스탁",
+   "date": "2026-12-07",
+   "time": "08:17",
+   "title": "삼전닉스 프리마켓 1~2%대 상승…오픈AI·엔비디아 악재 이겨낼까",
+   "source": "디지털타임스",
+   "summary": "지난 주말 뉴욕증시에서 인공지능(AI) 관련주가 일제히 급락했음에도 7일 프리마켓에서 삼성전자와 SK하이닉스가 동반 강세를 나타내고 있다. 단기 급락에 따른 반발매수세와 함께 미국 11월 고용지표 부진으로 연방준비제도(Fed·연준)의 추가...",
+   "url": "https://n.news.naver.com/mnews/article/029/0003063072",
+   "impact": "긍정",
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "time": "08:13",
+   "title": "[특징주] 美 반도체 급락에도 'S7' 강세…삼성전기 2.59%↑",
+   "source": "뉴스핌",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EB%8A%98%EC%9D%98%20%EC%9D%B8%EA%B8%B0%EA%B2%80%EC%83%89%2020%EC%A2%85%EB%AA%A9",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%8A%B9%EC%A7%95%EC%A3%BC%5D%20%E7%BE%8E%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EA%B8%89%EB%9D%BD%EC%97%90%EB%8F%84%20%27S7%27%20%EA%B0%95%EC%84%B8%E2%80%A6%EC%82%BC%EC%84%B1%EC%A0%84%EA%B8%B0%202.59%25%E2%86%91",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-07",
+   "time": "08:12",
+   "title": "[AI MY 증시전망] AI 수익성 불안…\"코스피, 상승 출발 후 변동성 확대\"",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5BAI%20MY%20%EC%A6%9D%EC%8B%9C%EC%A0%84%EB%A7%9D%5D%20AI%20%EC%88%98%EC%9D%B5%EC%84%B1%20%EB%B6%88%EC%95%88%E2%80%A6%22%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%83%81%EC%8A%B9%20%EC%B6%9C%EB%B0%9C%20%ED%9B%84%20%EB%B3%80%EB%8F%99%EC%84%B1%20%ED%99%95%EB%8C%80%22",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-07",
+   "time": "08:09",
+   "title": "하나證 “코스피, 급반등 후 숨고르기 반복?과거 회복기와 닮았다”",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%98%EB%82%98%E8%AD%89%20%E2%80%9C%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EA%B8%89%EB%B0%98%EB%93%B1%20%ED%9B%84%20%EC%88%A8%EA%B3%A0%EB%A5%B4%EA%B8%B0%20%EB%B0%98%EB%B3%B5%3F%EA%B3%BC%EA%B1%B0%20%ED%9A%8C%EB%B3%B5%EA%B8%B0%EC%99%80%20%EB%8B%AE%EC%95%98%EB%8B%A4%E2%80%9D",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-04",
-   "time": "15:31",
-   "title": "[속보]삼성전자·SK하이닉스 6%대 동반 급락 마감",
+   "date": "2026-12-07",
+   "time": "08:08",
+   "title": "美 AI 약세에도 프리마켓서 삼전닉스 1%대 강세",
    "source": "뉴시스",
-   "summary": "후속 기사가 이어집니다.",
-   "url": "https://n.news.naver.com/mnews/article/003/0014364462",
-   "impact": "주의",
+   "summary": "삼성전자와 SK하이닉스가 프리마켓에서 1%대 강세를 나타내고 있다. 지난 주말 뉴욕증시에서 인공지능(AI) 관련주가 하락했지만 반발매수세가 유입되고 있는 것으로 풀이된다. 7일 오전 8시1분 현재 삼성전자는 전 거래일 대비 2700원(1.43%) 오른...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014366538",
+   "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-12-04",
-   "time": "15:14",
-   "title": "외국계 순매수,도 상위종목(코스피) 금액기준",
-   "source": "인포스탁",
+   "date": "2026-12-07",
+   "time": "08:00",
+   "title": "\"연 5.2%부터\"?DSR무관하게 대출가능한?『씽크풀스탁론』",
+   "source": "딜사이트",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29%20%EA%B8%88%EC%95%A1%EA%B8%B0%EC%A4%80",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-04",
-   "time": "15:06",
-   "title": "코스피·코스닥 동반 급락…양대 시장 매도 사이드카 발동",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%C2%B7%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EB%8F%99%EB%B0%98%20%EA%B8%89%EB%9D%BD%E2%80%A6%EC%96%91%EB%8C%80%20%EC%8B%9C%EC%9E%A5%20%EB%A7%A4%EB%8F%84%20%EC%82%AC%EC%9D%B4%EB%93%9C%EC%B9%B4%20%EB%B0%9C%EB%8F%99",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-04",
-   "time": "15:05",
-   "title": "삼전닉스 뒤쫓더니 어느새…中 반도체의 '무서운 질주' [테크로그]",
-   "source": "한국경제",
-   "summary": "인공지능(AI) 열풍으로 낸드플래시 시장이 출렁이고 있다. 삼성전자·SK하이닉스가 낸드 비트 출하량 기준으로 선두권을 달리는 가운데 중국 양쯔메모리테크놀로지(YMTC)가 빠르게 따라붙는 중이다. 일부 주요 제조사는 2027~2028년 생산 물량 중...",
-   "url": "https://n.news.naver.com/mnews/article/015/0005362035",
-   "impact": "긍정",
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "time": "14:56",
-   "title": "코스닥 이어 코스피도 급락장에 매도 사이드카 발동(종합)",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EC%9D%B4%EC%96%B4%20%EC%BD%94%EC%8A%A4%ED%94%BC%EB%8F%84%20%EA%B8%89%EB%9D%BD%EC%9E%A5%EC%97%90%20%EB%A7%A4%EB%8F%84%20%EC%82%AC%EC%9D%B4%EB%93%9C%EC%B9%B4%20%EB%B0%9C%EB%8F%99%28%EC%A2%85%ED%95%A9%29",
-   "impact": "주의",
+   "url": "https://search.naver.com/search.naver?where=news&query=%22%EC%97%B0%205.2%25%EB%B6%80%ED%84%B0%22%3FDSR%EB%AC%B4%EA%B4%80%ED%95%98%EA%B2%8C%20%EB%8C%80%EC%B6%9C%EA%B0%80%EB%8A%A5%ED%95%9C%3F%E3%80%8E%EC%94%BD%ED%81%AC%ED%92%80%EC%8A%A4%ED%83%81%EB%A1%A0%E3%80%8F",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1154,18 +1154,6 @@
    "date": "2026-12-03",
    "title": "임원ㆍ주요주주특정증권등소유상황보고서",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000402",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "조회공시요구(풍문또는보도)에대한답변(부인)",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800674",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "조회공시요구(풍문또는보도)",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800250",
    "impact": "중립"
   }
  ],

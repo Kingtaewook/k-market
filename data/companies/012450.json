@@ -1075,67 +1075,65 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-04",
-   "time": null,
-   "title": "[기재정정]단일판매ㆍ공급계약체결",
-   "source": "DART 공시",
-   "summary": "한화에어로스페이스",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800005",
+   "date": "2026-12-07",
+   "time": "06:02",
+   "title": "[단독] 제2우주센터 고흥 낙점...선정위원 ‘이해충돌’ 논란",
+   "source": "조선일보",
+   "summary": "3줄 요약 ㆍ고흥군 제2우주센터 건립지 사실상 낙점 ㆍ재사용 로켓 발사·착륙 시설 2034년 준공 목표 ㆍ한화에어로·이노스페이스 임원 선정위 참여 이해충돌 논란 한국의 두 번째 국가 우주 발사 거점인 ‘제2우주센터’ 건립지가 전남광주통합특별시...",
+   "url": "https://n.news.naver.com/mnews/article/023/0004013825",
    "impact": "긍정",
-   "auto": true,
-   "kind": "공시"
+   "auto": true
   },
   {
-   "date": "2026-12-04",
-   "time": "15:00",
-   "title": "방산 업계 ‘유럽 우선주의’ 균열 조짐…獨 공들인 K-방산 기회 열리나 [비즈360]",
-   "source": "헤럴드경제",
+   "date": "2026-12-06",
+   "time": "15:12",
+   "title": "한화에어로 ‘레드백’ 장갑차 호주서 연내 양산",
+   "source": "서울경제",
+   "summary": "한화에어로스페이스(012450)가 보병전투장갑차(IFV) ‘레드백’을 연내 호주에서 양산한다. 6일 한화에어로스페이스에 따르면 회사는 호주 법인에 최근 4억 호주달러(약 3600억 원) 규모의 자금을 빌려줬다. 자금 대여기간은 내년 9월 30일까지다....",
+   "url": "https://n.news.naver.com/mnews/article/011/0004689852",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-06",
+   "time": "14:54",
+   "title": "美, 문턱 낮추겠다지만…정작 韓 숙원 RDPA는 '멈춤'",
+   "source": "이데일리",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B0%A9%EC%82%B0%20%EC%97%85%EA%B3%84%20%E2%80%98%EC%9C%A0%EB%9F%BD%20%EC%9A%B0%EC%84%A0%EC%A3%BC%EC%9D%98%E2%80%99%20%EA%B7%A0%EC%97%B4%20%EC%A1%B0%EC%A7%90%E2%80%A6%E7%8D%A8%20%EA%B3%B5%EB%93%A4%EC%9D%B8%20K-%EB%B0%A9%EC%82%B0%20%EA%B8%B0%ED%9A%8C%20%EC%97%B4%EB%A6%AC%EB%82%98%20%5B%EB%B9%84%EC%A6%88360%5D",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E7%BE%8E%2C%20%EB%AC%B8%ED%84%B1%20%EB%82%AE%EC%B6%94%EA%B2%A0%EB%8B%A4%EC%A7%80%EB%A7%8C%E2%80%A6%EC%A0%95%EC%9E%91%20%E9%9F%93%20%EC%88%99%EC%9B%90%20RDPA%EB%8A%94%20%27%EB%A9%88%EC%B6%A4%27",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-04",
-   "time": "12:19",
-   "title": "코스피 장중 하락 전환…코스닥은 낙폭 키워",
-   "source": "아시아 경제",
+   "date": "2026-12-06",
+   "time": "14:53",
+   "title": "햄리, 美엔 우려 韓엔 조언…\"킬스위치 의심 커져, 우크라 배워야\"",
+   "source": "이데일리",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%9E%A5%EC%A4%91%20%ED%95%98%EB%9D%BD%20%EC%A0%84%ED%99%98%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%20%EB%82%99%ED%8F%AD%20%ED%82%A4%EC%9B%8C",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%96%84%EB%A6%AC%2C%20%E7%BE%8E%EC%97%94%20%EC%9A%B0%EB%A0%A4%20%E9%9F%93%EC%97%94%20%EC%A1%B0%EC%96%B8%E2%80%A6%22%ED%82%AC%EC%8A%A4%EC%9C%84%EC%B9%98%20%EC%9D%98%EC%8B%AC%20%EC%BB%A4%EC%A0%B8%2C%20%EC%9A%B0%ED%81%AC%EB%9D%BC%20%EB%B0%B0%EC%9B%8C%EC%95%BC%22",
    "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-04",
-   "time": "12:00",
-   "title": "차세대발사체 심장 '80t급 재사용 메탄엔진' 설계 점검",
+   "date": "2026-12-06",
+   "time": "06:35",
+   "title": "잘나가던 K방산 '고비'…수주 급감\u001a시총 약 100조원 감소",
    "source": "연합뉴스",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%B0%A8%EC%84%B8%EB%8C%80%EB%B0%9C%EC%82%AC%EC%B2%B4%20%EC%8B%AC%EC%9E%A5%20%2780t%EA%B8%89%20%EC%9E%AC%EC%82%AC%EC%9A%A9%20%EB%A9%94%ED%83%84%EC%97%94%EC%A7%84%27%20%EC%84%A4%EA%B3%84%20%EC%A0%90%EA%B2%80",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9E%98%EB%82%98%EA%B0%80%EB%8D%98%20K%EB%B0%A9%EC%82%B0%20%27%EA%B3%A0%EB%B9%84%27%E2%80%A6%EC%88%98%EC%A3%BC%20%EA%B8%89%EA%B0%90%1A%EC%8B%9C%EC%B4%9D%20%EC%95%BD%20100%EC%A1%B0%EC%9B%90%20%EA%B0%90%EC%86%8C",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-04",
-   "time": "11:03",
-   "title": "한화시스템, 2명이 대형 전투함 조종하는 통합함교체계 개발",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%8B%9C%EC%8A%A4%ED%85%9C%2C%202%EB%AA%85%EC%9D%B4%20%EB%8C%80%ED%98%95%20%EC%A0%84%ED%88%AC%ED%95%A8%20%EC%A1%B0%EC%A2%85%ED%95%98%EB%8A%94%20%ED%86%B5%ED%95%A9%ED%95%A8%EA%B5%90%EC%B2%B4%EA%B3%84%20%EA%B0%9C%EB%B0%9C",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-04",
-   "time": "10:27",
-   "title": "“아틀라스 투입 아직 미정”…현대차, 연 20만대 마더 팩토리 가동",
+   "date": "2026-12-05",
+   "time": "16:10",
+   "title": "‘中 밀약?스파이 불륜’ 추궁에 진땀 뺀 젠슨 황…공화당도 “못 믿겠다”",
    "source": "서울경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%9C%EC%95%84%ED%8B%80%EB%9D%BC%EC%8A%A4%20%ED%88%AC%EC%9E%85%20%EC%95%84%EC%A7%81%20%EB%AF%B8%EC%A0%95%E2%80%9D%E2%80%A6%ED%98%84%EB%8C%80%EC%B0%A8%2C%20%EC%97%B0%2020%EB%A7%8C%EB%8C%80%20%EB%A7%88%EB%8D%94%20%ED%8C%A9%ED%86%A0%EB%A6%AC%20%EA%B0%80%EB%8F%99",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%98%E4%B8%AD%20%EB%B0%80%EC%95%BD%3F%EC%8A%A4%ED%8C%8C%EC%9D%B4%20%EB%B6%88%EB%A5%9C%E2%80%99%20%EC%B6%94%EA%B6%81%EC%97%90%20%EC%A7%84%EB%95%80%20%EB%BA%80%20%EC%A0%A0%EC%8A%A8%20%ED%99%A9%E2%80%A6%EA%B3%B5%ED%99%94%EB%8B%B9%EB%8F%84%20%E2%80%9C%EB%AA%BB%20%EB%AF%BF%EA%B2%A0%EB%8B%A4%E2%80%9D",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
@@ -1151,18 +1149,6 @@
    "title": "[기재정정]단일판매ㆍ공급계약체결",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800005",
    "impact": "긍정"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "[기재정정]생산중단",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800011",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-11-30",
-   "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001232",
-   "impact": "중립"
   }
  ],
  "flows": [

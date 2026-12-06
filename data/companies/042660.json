@@ -1074,67 +1074,68 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-04",
-   "time": "00:02",
-   "title": "대기업이 찾는 ‘희한한 전당포’…韓에만 있는 ‘시한폭탄 PRS’ 정체",
-   "source": "중앙일보",
-   "summary": "한화시스템은 지난 4월 방산 투자 자금이 필요해지자 특수목적회사(SPC)에 이 회사가 보유한 한화오션 지분(1328만 주)을 넘기고 현금 1조7000억원을 확보했다. 주식은 SPC에 넘기지만, 앞으로 주가 변동에 따른 손익은 한화시스템이 가져가는...",
-   "url": "https://n.news.naver.com/mnews/article/025/0003570039",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-03",
-   "time": null,
-   "title": "특수관계인과의내부거래",
-   "source": "DART 공시",
-   "summary": "한화오션",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000127",
-   "impact": "중립",
+   "date": "2026-12-06",
+   "time": "14:49",
+   "title": "선박 발주량 줄고, 中 경쟁 심화… 내년 조선 수주 17% 감소 전망",
+   "source": "서울경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%84%A0%EB%B0%95%20%EB%B0%9C%EC%A3%BC%EB%9F%89%20%EC%A4%84%EA%B3%A0%2C%20%E4%B8%AD%20%EA%B2%BD%EC%9F%81%20%EC%8B%AC%ED%99%94%E2%80%A6%20%EB%82%B4%EB%85%84%20%EC%A1%B0%EC%84%A0%20%EC%88%98%EC%A3%BC%2017%25%20%EA%B0%90%EC%86%8C%20%EC%A0%84%EB%A7%9D",
+   "impact": "긍정",
    "auto": true,
-   "kind": "공시"
+   "kind": "뉴스"
   },
   {
-   "date": "2026-12-03",
-   "time": "17:53",
-   "title": "부채인가 자본인가 ‘정체불명’ PRS…20조 시한폭탄 됐다",
-   "source": "중앙일보",
-   "summary": "한화시스템은 지난 4월 방산 투자 자금이 필요해지자 특수목적회사(SPC)에 이 회사가 보유한 한화오션 지분(1328만 주)을 넘기고 현금 1조7000억원을 확보했다. 주식은 SPC에 넘기지만, 앞으로 주가 변동에 따른 손익은 한화시스템이 가져가는...",
-   "url": "https://n.news.naver.com/mnews/article/025/0003569982",
+   "date": "2026-12-06",
+   "time": "14:44",
+   "title": "내년 조선업 수주 줄지만..가스선·플랜트 파죽지세에 호황은 지속",
+   "source": "파이낸셜",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%82%B4%EB%85%84%20%EC%A1%B0%EC%84%A0%EC%97%85%20%EC%88%98%EC%A3%BC%20%EC%A4%84%EC%A7%80%EB%A7%8C..%EA%B0%80%EC%8A%A4%EC%84%A0%C2%B7%ED%94%8C%EB%9E%9C%ED%8A%B8%20%ED%8C%8C%EC%A3%BD%EC%A7%80%EC%84%B8%EC%97%90%20%ED%98%B8%ED%99%A9%EC%9D%80%20%EC%A7%80%EC%86%8D",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-06",
+   "time": "06:01",
+   "title": "삼성重은 자사주 소각, 현대重은 배당… 조선 3사 주주 환원 방식 다른...",
+   "source": "조선비즈",
+   "summary": "삼성重, 결손금 남아… 배당가능이익 확보 못 해 현대重은 결손금 해소하고 배당 재개 한화오션도 결손금 해소… 주주 환원은 검토 중 국내 조선 3사의 주주 환원이 제각각인 흐름을 보이고 있다. 삼성중공업은 과거 조선업 불황기에 쌓은...",
+   "url": "https://n.news.naver.com/mnews/article/366/0001209635",
+   "impact": "긍정",
+   "auto": true
+  },
+  {
+   "date": "2026-12-05",
+   "time": "13:00",
+   "title": "한화오션, 칠레 해군총장 만나 호위함·잠수함 세일즈…중남미 특수선...",
+   "source": "뉴시스",
+   "summary": "한화오션이 칠레 해군에 현지 건조와 기술 이전을 포함한 맞춤형 함정 협력 방안을 제시하며 중남미 특수선 영토 확장에 나섰다. 5일 업계에 따르면 한화오션은 지난 1~3일(현지시간) 칠레에서 열린 국제 해양 기술·방산 전시회 '엑스포나발 2026...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014365267",
    "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-12-03",
-   "time": "17:17",
-   "title": "한화 방산 3사, 재외공관장 50여명 초청…K방산 수출 확대 모색",
+   "date": "2026-12-05",
+   "time": "11:04",
+   "title": "K-조선, 수주는 늘었는데 점유율은 하락…중국과 격차 확대",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=K-%EC%A1%B0%EC%84%A0%2C%20%EC%88%98%EC%A3%BC%EB%8A%94%20%EB%8A%98%EC%97%88%EB%8A%94%EB%8D%B0%20%EC%A0%90%EC%9C%A0%EC%9C%A8%EC%9D%80%20%ED%95%98%EB%9D%BD%E2%80%A6%EC%A4%91%EA%B5%AD%EA%B3%BC%20%EA%B2%A9%EC%B0%A8%20%ED%99%95%EB%8C%80",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-05",
+   "time": "09:00",
+   "title": "내년 K-조선 수주 17% 줄어도…고가 선박 인도에 호황 지속",
    "source": "이투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%20%EB%B0%A9%EC%82%B0%203%EC%82%AC%2C%20%EC%9E%AC%EC%99%B8%EA%B3%B5%EA%B4%80%EC%9E%A5%2050%EC%97%AC%EB%AA%85%20%EC%B4%88%EC%B2%AD%E2%80%A6K%EB%B0%A9%EC%82%B0%20%EC%88%98%EC%B6%9C%20%ED%99%95%EB%8C%80%20%EB%AA%A8%EC%83%89",
-   "impact": "중립",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%82%B4%EB%85%84%20K-%EC%A1%B0%EC%84%A0%20%EC%88%98%EC%A3%BC%2017%25%20%EC%A4%84%EC%96%B4%EB%8F%84%E2%80%A6%EA%B3%A0%EA%B0%80%20%EC%84%A0%EB%B0%95%20%EC%9D%B8%EB%8F%84%EC%97%90%20%ED%98%B8%ED%99%A9%20%EC%A7%80%EC%86%8D",
+   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "16:52",
-   "title": "한화오션 RSU 미지급 소송 3758명으로 확대…청구액 300억 육박",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98%20RSU%20%EB%AF%B8%EC%A7%80%EA%B8%89%20%EC%86%8C%EC%86%A1%203758%EB%AA%85%EC%9C%BC%EB%A1%9C%20%ED%99%95%EB%8C%80%E2%80%A6%EC%B2%AD%EA%B5%AC%EC%95%A1%20300%EC%96%B5%20%EC%9C%A1%EB%B0%95",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "16:25",
-   "title": "원점 돌아간 태국 호위함 사업…'건조 실적 vs 현지 생산' 승부 가르나",
-   "source": "이데일리",
-   "summary": "한화오션을 우선협상대상자로 선정하며 연내 정식 계약을 체결할 것으로 전망됐던 태국 호위함 사업이 입찰 절차상의 문제로 전면 재입찰에 들어간다. 업계는 한화오션과 HD현대중공업이 다시 수주 경쟁을 펼칠지 주목하고 있다. 재입찰 과정에서...",
-   "url": "https://n.news.naver.com/mnews/article/018/0006419821",
-   "impact": "중립",
-   "auto": true
   }
  ],
  "code": "042660",
@@ -1146,18 +1147,6 @@
    "date": "2026-12-03",
    "title": "특수관계인과의내부거래",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000127",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "자기주식취득결과보고서",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000247",
-   "impact": "긍정"
-  },
-  {
-   "date": "2026-11-30",
-   "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000956",
    "impact": "중립"
   }
  ],

@@ -287,7 +287,7 @@
  "name": "현대차",
  "market": "KOSPI",
  "tracked": true,
- "as_of": "2026-12-04",
+ "as_of": "2026-12-07",
  "history": [
   [
    "2025-11-27",
@@ -1303,27 +1303,33 @@
  "disclosures": [
   {
    "date": "2026-12-01",
-   "title": "영업(잠정)실적(공정공시)",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800598",
-   "impact": "중립"
+   "title": "현대자동차(주) 영업(잠정)실적(공정공시)",
+   "id": 209279342
   },
   {
    "date": "2026-11-30",
-   "title": "주식등의대량보유상황보고서(일반)",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001504",
-   "impact": "중립"
+   "title": "현대자동차(주) 대표이사(대표집행임원) 변경(안내공시)",
+   "id": 207630551
   },
   {
-   "date": "2026-11-30",
-   "title": "최대주주등소유주식변동신고서",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800810",
-   "impact": "중립"
+   "date": "2026-11-26",
+   "title": "현대자동차(주) 중간(분기)배당락 기준가격 안내(현대차3우B)",
+   "id": 203665789
   },
   {
-   "date": "2026-11-30",
-   "title": "대표이사(대표집행임원)변경(안내공시)",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800361",
-   "impact": "중립"
+   "date": "2026-11-26",
+   "title": "현대자동차(주) 중간(분기)배당락 기준가격 안내(현대차2우B)",
+   "id": 203665788
+  },
+  {
+   "date": "2026-11-26",
+   "title": "현대자동차(주) 중간(분기)배당락 기준가격 안내(현대차우)",
+   "id": 203665786
+  },
+  {
+   "date": "2026-11-26",
+   "title": "현대자동차(주) 중간(분기)배당락 기준가격 안내",
+   "id": 203665785
   }
  ],
  "flows": [
@@ -1490,68 +1496,69 @@
  ],
  "news": [
   {
-   "date": "2026-12-04",
-   "time": "15:50",
-   "title": "오픈AI 악재에…3% 올랐다가 5% 빠졌다가 '롤러코스피'",
-   "source": "한국경제신문",
+   "date": "2026-12-07",
+   "time": "08:00",
+   "title": "\"로보택시 경쟁, 기술에서 운영으로\"…KAMA, 국내 산업 생태계 구축 제언",
+   "source": "뉴스핌",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%ED%94%88AI%20%EC%95%85%EC%9E%AC%EC%97%90%E2%80%A63%25%20%EC%98%AC%EB%9E%90%EB%8B%A4%EA%B0%80%205%25%20%EB%B9%A0%EC%A1%8C%EB%8B%A4%EA%B0%80%20%27%EB%A1%A4%EB%9F%AC%EC%BD%94%EC%8A%A4%ED%94%BC%27",
+   "url": "https://search.naver.com/search.naver?where=news&query=%22%EB%A1%9C%EB%B3%B4%ED%83%9D%EC%8B%9C%20%EA%B2%BD%EC%9F%81%2C%20%EA%B8%B0%EC%88%A0%EC%97%90%EC%84%9C%20%EC%9A%B4%EC%98%81%EC%9C%BC%EB%A1%9C%22%E2%80%A6KAMA%2C%20%EA%B5%AD%EB%82%B4%20%EC%82%B0%EC%97%85%20%EC%83%9D%ED%83%9C%EA%B3%84%20%EA%B5%AC%EC%B6%95%20%EC%A0%9C%EC%96%B8",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-04",
-   "time": "15:14",
-   "title": "외국계 순매수,도 상위종목(코스피) 금액기준",
-   "source": "인포스탁",
+   "date": "2026-12-07",
+   "time": "07:59",
+   "title": "현대차그룹, PV5 기술 스토리 영상 국내 광고상 2관왕",
+   "source": "뉴스핌",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29%20%EA%B8%88%EC%95%A1%EA%B8%B0%EC%A4%80",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%98%84%EB%8C%80%EC%B0%A8%EA%B7%B8%EB%A3%B9%2C%20PV5%20%EA%B8%B0%EC%88%A0%20%EC%8A%A4%ED%86%A0%EB%A6%AC%20%EC%98%81%EC%83%81%20%EA%B5%AD%EB%82%B4%20%EA%B4%91%EA%B3%A0%EC%83%81%202%EA%B4%80%EC%99%95",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-04",
-   "time": "14:55",
-   "title": "코스피도 매도 사이드카 발동…장중 고점 대비 7.61% 급락",
-   "source": "한국경제신문",
+   "date": "2026-12-07",
+   "time": "07:58",
+   "title": "무협 \"내년 수출 1조4000억달러 전망\"…반도체가 절반 견인",
+   "source": "뉴스핌",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%EB%8F%84%20%EB%A7%A4%EB%8F%84%20%EC%82%AC%EC%9D%B4%EB%93%9C%EC%B9%B4%20%EB%B0%9C%EB%8F%99%E2%80%A6%EC%9E%A5%EC%A4%91%20%EA%B3%A0%EC%A0%90%20%EB%8C%80%EB%B9%84%207.61%25%20%EA%B8%89%EB%9D%BD",
-   "impact": "주의",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%AC%B4%ED%98%91%20%22%EB%82%B4%EB%85%84%20%EC%88%98%EC%B6%9C%201%EC%A1%B04000%EC%96%B5%EB%8B%AC%EB%9F%AC%20%EC%A0%84%EB%A7%9D%22%E2%80%A6%EB%B0%98%EB%8F%84%EC%B2%B4%EA%B0%80%20%EC%A0%88%EB%B0%98%20%EA%B2%AC%EC%9D%B8",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-04",
-   "time": "14:51",
-   "title": "美 의회, '중국차 시장 진입 차단' 추진…현대차·기아 경쟁 부담 덜까",
-   "source": "조세일보",
-   "summary": "미국 의회가 중국 자동차 업체의 미국 내 생산까지 금지하는 초당적 법안을 추진한다. 중국차 수입과 판매를 최소 2042년까지 막고, 중국 업체가 미국에 공장을 지어 시장에 진출하는 경로도 차단하는 내용이다. 3일(현지시간) 월스트리트저널(WSJ)에...",
-   "url": "https://n.news.naver.com/mnews/article/123/0002395493",
+   "date": "2026-12-07",
+   "time": "07:00",
+   "title": "그룹 부회장 오르고, 회사 대표 되고…올해 대기업 인사서 힘받은 CFO들",
+   "source": "인베스트조선",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B7%B8%EB%A3%B9%20%EB%B6%80%ED%9A%8C%EC%9E%A5%20%EC%98%A4%EB%A5%B4%EA%B3%A0%2C%20%ED%9A%8C%EC%82%AC%20%EB%8C%80%ED%91%9C%20%EB%90%98%EA%B3%A0%E2%80%A6%EC%98%AC%ED%95%B4%20%EB%8C%80%EA%B8%B0%EC%97%85%20%EC%9D%B8%EC%82%AC%EC%84%9C%20%ED%9E%98%EB%B0%9B%EC%9D%80%20CFO%EB%93%A4",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-07",
+   "time": "04:24",
+   "title": "\"로봇산업, 3~5년 뒤 지금의 AI만큼 커진다\"",
+   "source": "이데일리",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%22%EB%A1%9C%EB%B4%87%EC%82%B0%EC%97%85%2C%203~5%EB%85%84%20%EB%92%A4%20%EC%A7%80%EA%B8%88%EC%9D%98%20AI%EB%A7%8C%ED%81%BC%20%EC%BB%A4%EC%A7%84%EB%8B%A4%22",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-07",
+   "time": "02:17",
+   "title": "테슬라 추격 나선 현대차그룹… 자율주행 ‘투트랙 전략’",
+   "source": "국민일보",
+   "summary": "2년 뒤 테슬라를 따라잡겠다고 공언한 현대자동차그룹이 자율주행 기술 진화를 위해 ‘협업’이란 전략을 택했다. 현대자동차는 쏘카와의 협업을, 기아는 카카오모빌리티와의 협업을 각각 추진하는 중이다. 각 전략은 정부의 전기차 산업 경쟁력...",
+   "url": "https://n.news.naver.com/mnews/article/005/0001889578",
    "impact": "중립",
    "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "time": "14:35",
-   "title": "27년 재계 인사 보니…재무통·7080·미래기술 전진 배치",
-   "source": "아시아경제",
-   "summary": "불확실한 경영 환경에 대비하면서도 미래 사업의 주도권은 놓치지 않겠다는 구상이 올해 재계 인사에 반영됐다. 삼성·SK·LG·현대차 등 주요 그룹은 재무 전문가를 경영 전면에 배치하고, 인공지능(AI)·로봇 분야의 핵심 인재를 중용했다. 기존...",
-   "url": "https://n.news.naver.com/mnews/article/277/0005852174",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "time": "14:28",
-   "title": "오픈AI·젠슨황 쇼크, 코스피 5600→5200↓… 코스닥은 매도 사이드카",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%ED%94%88AI%C2%B7%EC%A0%A0%EC%8A%A8%ED%99%A9%20%EC%87%BC%ED%81%AC%2C%20%EC%BD%94%EC%8A%A4%ED%94%BC%205600%E2%86%925200%E2%86%93%E2%80%A6%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%20%EB%A7%A4%EB%8F%84%20%EC%82%AC%EC%9D%B4%EB%93%9C%EC%B9%B4",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
   }
  ]
 }
