@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-27",
-   65200.0
-  ],
-  [
    "2025-11-28",
    67000.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-04",
-   79500.0
+   81200.0
+  ],
+  [
+   "2026-12-07",
+   80800.0
   ]
  ],
  "price": {
-  "close": 79500.0,
-  "r1m": -0.10573678290213728,
-  "r3m": -0.3358395989974937,
-  "pos52": 0.11202389843166542,
+  "close": 80800.0,
+  "r1m": 0.03192848020434225,
+  "r3m": -0.36327817178881006,
+  "pos52": 0.12173263629574309,
   "hi52": 198400.0,
   "lo52": 64500.0,
-  "vol20": 431031.1,
-  "last_date": "2026-12-04"
+  "vol20": 414229.2,
+  "last_date": "2026-12-07"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 88528.0,
-  "per": 20.18,
-  "pbr": 0.99,
-  "dividend_yield": 0.0096,
+  "market_cap_eok": 89975.0,
+  "per": 20.51,
+  "pbr": 1.01,
+  "dividend_yield": 0.0101,
   "roe": 0.0518,
   "debt_ratio": 1.4953,
   "op_margin": 0.0355,
-  "cns_per": 20.2,
+  "cns_per": 20.53,
   "cns_eps": 3935.0,
   "target": 137522.0,
   "recomm": 3.96
@@ -1075,76 +1075,80 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-05",
-   "time": "16:37",
-   "title": "현대건설, 압구정3구역 재건축 도급계약…역대 최대 5.5조원 규모",
-   "source": "TV조선",
-   "summary": "현대건설이 서울 강남구 압구정3구역 재건축사업의 공사도급계약을 체결했다. 총 공사비는 5조 5462억 원으로 국내 단일 도시정비사업 기준 역대 최대 규모다. 지난 4일 있었던 계약 체결식에는 현대건설 이한우 대표이사와 압구정3구역 안중근...",
-   "url": "https://n.news.naver.com/mnews/article/448/0000655504",
+   "date": "2026-12-07",
+   "time": null,
+   "title": "투자판단관련주요경영사항",
+   "source": "DART 공시",
+   "summary": "현대건설",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800245",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-07",
+   "time": "15:44",
+   "title": "현대건설, '1.1조' 마천5구역 재개발 수주",
+   "source": "머니투데이",
+   "summary": "현대건설이 서울 송파구 마천5구역 재개발사업 수주에 성공했다. 현대건설은 지난 5일 열린 마천5재정비촉진구역 재개발정비사업 총회에서 시공사로 최종 선정됐다고 7일 밝혔다. 마천5구역 재개발은 송파구 마천동 45번지 일대에 최고 39층...",
+   "url": "https://n.news.naver.com/mnews/article/008/0005451766",
    "impact": "긍정",
    "auto": true
   },
   {
-   "date": "2026-12-04",
-   "time": null,
-   "title": "단일판매ㆍ공급계약체결",
-   "source": "DART 공시",
-   "summary": "현대건설",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800252",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-12-04",
-   "time": null,
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "source": "DART 공시",
-   "summary": "김재영",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000115",
-   "impact": "중립",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-12-04",
-   "time": "15:50",
-   "title": "현대건설, 압구정3구역 재건축 5.5조 도급계약 '역대 최대'",
-   "source": "아시아 경제",
+   "date": "2026-12-07",
+   "time": "15:30",
+   "title": "‘30억 로또’ 온다…분양 최대어 ‘디에이치 반포124’ 이달 출격 [부동산360]",
+   "source": "헤럴드경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%98%84%EB%8C%80%EA%B1%B4%EC%84%A4%2C%20%EC%95%95%EA%B5%AC%EC%A0%953%EA%B5%AC%EC%97%AD%20%EC%9E%AC%EA%B1%B4%EC%B6%95%205.5%EC%A1%B0%20%EB%8F%84%EA%B8%89%EA%B3%84%EC%95%BD%20%27%EC%97%AD%EB%8C%80%20%EC%B5%9C%EB%8C%80%27",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-04",
-   "time": "15:50",
-   "title": "오픈AI 악재에…3% 올랐다가 5% 빠졌다가 '롤러코스피'",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%ED%94%88AI%20%EC%95%85%EC%9E%AC%EC%97%90%E2%80%A63%25%20%EC%98%AC%EB%9E%90%EB%8B%A4%EA%B0%80%205%25%20%EB%B9%A0%EC%A1%8C%EB%8B%A4%EA%B0%80%20%27%EB%A1%A4%EB%9F%AC%EC%BD%94%EC%8A%A4%ED%94%BC%27",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%9830%EC%96%B5%20%EB%A1%9C%EB%98%90%E2%80%99%20%EC%98%A8%EB%8B%A4%E2%80%A6%EB%B6%84%EC%96%91%20%EC%B5%9C%EB%8C%80%EC%96%B4%20%E2%80%98%EB%94%94%EC%97%90%EC%9D%B4%EC%B9%98%20%EB%B0%98%ED%8F%AC124%E2%80%99%20%EC%9D%B4%EB%8B%AC%20%EC%B6%9C%EA%B2%A9%20%5B%EB%B6%80%EB%8F%99%EC%82%B0360%5D",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-04",
-   "time": "15:14",
-   "title": "현대건설, 5.5조 압구정3구역 재건축 계약…단일 정비사업 역대 최대",
-   "source": "머니투데이",
+   "date": "2026-12-07",
+   "time": "15:28",
+   "title": "기업공시 [12월 7일]",
+   "source": "서울경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%98%84%EB%8C%80%EA%B1%B4%EC%84%A4%2C%205.5%EC%A1%B0%20%EC%95%95%EA%B5%AC%EC%A0%953%EA%B5%AC%EC%97%AD%20%EC%9E%AC%EA%B1%B4%EC%B6%95%20%EA%B3%84%EC%95%BD%E2%80%A6%EB%8B%A8%EC%9D%BC%20%EC%A0%95%EB%B9%84%EC%82%AC%EC%97%85%20%EC%97%AD%EB%8C%80%20%EC%B5%9C%EB%8C%80",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B8%B0%EC%97%85%EA%B3%B5%EC%8B%9C%20%5B12%EC%9B%94%207%EC%9D%BC%5D",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-07",
+   "time": "15:07",
+   "title": "광주 첫 래미안 연내 불투명…현대건설, 8년 연속 수주 1위",
+   "source": "디지털타임스",
+   "summary": "삼성물산이 올해 마지막 정비사업 수주 대상으로 삼았던 광주 신가동 재개발 사업의 연내 시공사 선정이 불투명해졌다. 조합이 기존 시공사인 DL이앤씨 등과 계약 해지 관련 분쟁을 해결하지 못하면서 당초 예정됐던 시공사 선정 일정이 연기됐기...",
+   "url": "https://n.news.naver.com/mnews/article/029/0003063182",
+   "impact": "긍정",
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "time": "15:02",
+   "title": "현대건설, 1조1148억 마천5구역 재개발 시공자 선정 [공시pick]",
+   "source": "조세일보",
+   "summary": "현대건설이 1조1148억원 규모의 서울 송파구 마천5재정비촉진구역 재개발정비사업 시공자로 선정됐다고 7일 공시했다. 공사예정금액은 지난해 연결 매출액 31조629억원의 3.6%에 해당한다. 이번 사업은 서울 송파구 마천동 45번지 일대에 최고 39층, 총...",
+   "url": "https://n.news.naver.com/mnews/article/123/0002395617",
+   "impact": "긍정",
+   "auto": true
   }
  ],
  "code": "000720",
  "name": "현대건설",
  "market": "KOSPI",
- "as_of": "2026-12-04",
+ "as_of": "2026-12-07",
  "disclosures": [
+  {
+   "date": "2026-12-07",
+   "title": "투자판단관련주요경영사항",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800245",
+   "impact": "중립"
+  },
   {
    "date": "2026-12-04",
    "title": "단일판매ㆍ공급계약체결",
@@ -1159,14 +1163,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-06",
-   79543.0,
-   -83071.0,
-   12145.0,
-   78300.0,
-   0.26289999999999997
-  ],
   [
    "2026-11-09",
    41147.0,
@@ -1318,6 +1314,14 @@
    -168994.0,
    83800.0,
    0.2652
+  ],
+  [
+   "2026-12-04",
+   68898.0,
+   -33589.0,
+   -34822.0,
+   81200.0,
+   0.2659
   ]
  ],
  "tracked": true

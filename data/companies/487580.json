@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 232.0,
+   "op_income": 6.0,
+   "net_income": 4.0,
+   "op_margin": 0.0254,
+   "roe": 0.2094,
+   "debt_ratio": 0.2851
+  },
+  {
    "period": "2026.06",
    "revenue": 253.0,
    "op_income": 21.0,
@@ -35,24 +44,15 @@
    "op_margin": 0.0966,
    "roe": null,
    "debt_ratio": 0.58
-  },
-  {
-   "period": "2025.06",
-   "revenue": 221.0,
-   "op_income": 28.0,
-   "net_income": 13.0,
-   "op_margin": 0.12710000000000002,
-   "roe": null,
-   "debt_ratio": 0.6704000000000001
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 642.0,
-  "per": 6.69,
-  "pbr": 1.23,
-  "roe": 0.23829999999999998,
-  "debt_ratio": 0.41859999999999997,
-  "op_margin": 0.0817
+  "market_cap_eok": 619.0,
+  "per": 6.31,
+  "pbr": 1.17,
+  "roe": 0.2094,
+  "debt_ratio": 0.2851,
+  "op_margin": 0.0254
  },
  "source": "네이버 증권",
  "unit": "억원",
@@ -174,13 +174,17 @@
    2525.0
   ],
   [
-   "2026-11-30",
-   2550.0
+   "2026-12-04",
+   2445.0
+  ],
+  [
+   "2026-12-07",
+   2460.0
   ]
  ],
  "code": "487580",
  "name": "폴레드",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-30"
+ "as_of": "2026-12-07"
 }

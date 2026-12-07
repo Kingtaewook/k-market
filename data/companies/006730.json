@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 788.0,
+   "op_income": 142.0,
+   "net_income": 86.0,
+   "op_margin": 0.17989999999999998,
+   "roe": 0.0665,
+   "debt_ratio": 1.3162
+  },
+  {
    "period": "2026.06",
    "revenue": 877.0,
    "op_income": 183.0,
@@ -15,57 +24,44 @@
    "op_income": 178.0,
    "net_income": 60.0,
    "op_margin": 0.2691,
-   "roe": 0.08449999999999999,
+   "roe": 0.08470000000000001,
    "debt_ratio": 1.35
   },
   {
    "period": "2025.12",
    "revenue": 807.0,
-   "op_income": 249.0,
-   "net_income": 865.0,
-   "op_margin": 0.3084,
-   "roe": 0.0768,
+   "op_income": 251.0,
+   "net_income": 866.0,
+   "op_margin": 0.3106,
+   "roe": 0.077,
    "debt_ratio": 1.347
   },
   {
    "period": "2025.09",
    "revenue": 701.0,
-   "op_income": 212.0,
-   "net_income": 340.0,
-   "op_margin": 0.30329999999999996,
-   "roe": 0.0736,
+   "op_income": 211.0,
+   "net_income": 339.0,
+   "op_margin": 0.30079999999999996,
+   "roe": 0.07339999999999999,
    "debt_ratio": 1.3903
-  },
-  {
-   "period": "2025.06",
-   "revenue": 530.0,
-   "op_income": 113.0,
-   "net_income": -38.0,
-   "op_margin": 0.2122,
-   "roe": 0.0363,
-   "debt_ratio": 1.4233000000000002
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 6293.0,
-  "per": 9.2,
-  "cns_per": 14.29,
+  "market_cap_eok": 6074.0,
+  "per": 8.88,
+  "cns_per": 13.8,
   "cns_eps": 685.0,
-  "pbr": 0.59,
-  "dividend_yield": 0.0103,
+  "pbr": 0.57,
+  "dividend_yield": 0.0111,
   "target": 16917.0,
   "recomm": 4.0,
-  "roe": 0.0962,
-  "debt_ratio": 1.3097999999999999,
-  "op_margin": 0.2084
+  "roe": 0.0665,
+  "debt_ratio": 1.3162,
+  "op_margin": 0.17989999999999998
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-21",
-   12570.0
-  ],
   [
    "2025-11-28",
    11040.0
@@ -279,13 +275,17 @@
    9700.0
   ],
   [
-   "2026-11-30",
-   9790.0
+   "2026-12-04",
+   9000.0
+  ],
+  [
+   "2026-12-07",
+   9450.0
   ]
  ],
  "code": "006730",
  "name": "서부T&D",
  "market": "KOSDAQ GLOBAL",
  "tracked": false,
- "as_of": "2026-11-30"
+ "as_of": "2026-12-07"
 }

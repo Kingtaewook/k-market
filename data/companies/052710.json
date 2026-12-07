@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 712.0,
+   "op_income": 18.0,
+   "net_income": -23.0,
+   "op_margin": 0.0258,
+   "roe": -0.0349,
+   "debt_ratio": 1.3211000000000002
+  },
+  {
    "period": "2026.06",
    "revenue": 623.0,
    "op_income": -6.0,
@@ -35,34 +44,21 @@
    "op_margin": 0.0138,
    "roe": 0.0054,
    "debt_ratio": 1.1316
-  },
-  {
-   "period": "2025.06",
-   "revenue": 594.0,
-   "op_income": 13.0,
-   "net_income": 70.0,
-   "op_margin": 0.0213,
-   "roe": -0.0361,
-   "debt_ratio": 1.1709
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 2591.0,
-  "pbr": 1.53,
-  "target": 25000.0,
+  "market_cap_eok": 2292.0,
+  "pbr": 1.35,
+  "target": 22500.0,
   "recomm": 4.0,
-  "roe": -0.022099999999999998,
-  "debt_ratio": 1.2897,
-  "op_margin": -0.0092,
+  "roe": -0.0349,
+  "debt_ratio": 1.3211000000000002,
+  "op_margin": 0.0258,
   "per": 30.89
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-21",
-   8028.0
-  ],
   [
    "2025-11-28",
    8563.0
@@ -276,13 +272,17 @@
    13090.0
   ],
   [
-   "2026-11-30",
-   13870.0
+   "2026-12-04",
+   12950.0
+  ],
+  [
+   "2026-12-07",
+   12270.0
   ]
  ],
  "code": "052710",
  "name": "아모텍",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-30"
+ "as_of": "2026-12-07"
 }

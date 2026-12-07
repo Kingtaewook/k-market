@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 5.0,
+   "op_income": -52.0,
+   "net_income": -68.0,
+   "op_margin": -11.198900000000002,
+   "roe": -0.275,
+   "debt_ratio": 0.2905
+  },
+  {
    "period": "2026.06",
    "revenue": 5.0,
    "op_income": -55.0,
@@ -21,9 +30,9 @@
   {
    "period": "2025.12",
    "revenue": 19.0,
-   "op_income": -44.0,
+   "op_income": -45.0,
    "net_income": -47.0,
-   "op_margin": -2.3091999999999997,
+   "op_margin": -2.3225,
    "roe": -0.29469999999999996,
    "debt_ratio": 0.1807
   },
@@ -32,34 +41,21 @@
    "revenue": 6.0,
    "op_income": -46.0,
    "net_income": -70.0,
-   "op_margin": -8.353200000000001,
+   "op_margin": -8.350900000000001,
    "roe": -0.2852,
    "debt_ratio": 0.0575
-  },
-  {
-   "period": "2025.06",
-   "revenue": 3.0,
-   "op_income": -48.0,
-   "net_income": -43.0,
-   "op_margin": -14.4305,
-   "roe": -0.2462,
-   "debt_ratio": 0.046799999999999994
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 6842.0,
-  "pbr": 6.63,
-  "roe": -0.2627,
-  "debt_ratio": 0.271,
-  "op_margin": -10.6426
+  "market_cap_eok": 6476.0,
+  "pbr": 6.7,
+  "roe": -0.275,
+  "debt_ratio": 0.2905,
+  "op_margin": -11.198900000000002
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-21",
-   4655.0
-  ],
   [
    "2025-11-28",
    5030.0
@@ -273,13 +269,17 @@
    7100.0
   ],
   [
-   "2026-11-30",
-   7090.0
+   "2026-12-04",
+   6790.0
+  ],
+  [
+   "2026-12-07",
+   6710.0
   ]
  ],
  "code": "048410",
  "name": "현대바이오",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-30"
+ "as_of": "2026-12-07"
 }

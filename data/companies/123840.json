@@ -1,12 +1,21 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 137.0,
+   "op_income": -10.0,
+   "net_income": -15.0,
+   "op_margin": -0.0701,
+   "roe": -0.38630000000000003,
+   "debt_ratio": 0.1054
+  },
+  {
    "period": "2026.06",
    "revenue": 138.0,
    "op_income": 2.0,
    "net_income": -131.0,
    "op_margin": 0.0132,
-   "roe": -0.6069,
+   "roe": -0.557,
    "debt_ratio": 0.12990000000000002
   },
   {
@@ -15,51 +24,38 @@
    "op_income": -21.0,
    "net_income": -72.0,
    "op_margin": -0.1521,
-   "roe": -0.4092,
+   "roe": -0.3566,
    "debt_ratio": 0.1329
   },
   {
    "period": "2025.12",
-   "revenue": 80.0,
-   "op_income": -3.0,
-   "net_income": -149.0,
-   "op_margin": -0.039900000000000005,
-   "roe": -0.43450000000000005,
+   "revenue": 132.0,
+   "op_income": -27.0,
+   "net_income": -103.0,
+   "op_margin": -0.2027,
+   "roe": -0.3876,
    "debt_ratio": 0.262
   },
   {
    "period": "2025.09",
-   "revenue": 169.0,
-   "op_income": -38.0,
-   "net_income": -137.0,
-   "op_margin": -0.22690000000000002,
-   "roe": -0.5291,
+   "revenue": 143.0,
+   "op_income": -33.0,
+   "net_income": -143.0,
+   "op_margin": -0.2309,
+   "roe": -0.5359,
    "debt_ratio": 0.7001000000000001
-  },
-  {
-   "period": "2025.06",
-   "revenue": 141.0,
-   "op_income": -29.0,
-   "net_income": -1.0,
-   "op_margin": -0.2095,
-   "roe": -0.36119999999999997,
-   "debt_ratio": 0.5667
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 168.0,
-  "pbr": 0.09,
-  "roe": -0.6069,
-  "debt_ratio": 0.12990000000000002,
-  "op_margin": 0.0132
+  "market_cap_eok": 182.0,
+  "pbr": 0.19,
+  "roe": -0.38630000000000003,
+  "debt_ratio": 0.1054,
+  "op_margin": -0.0701
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-21",
-   10097.0
-  ],
   [
    "2025-11-28",
    9762.0
@@ -273,13 +269,17 @@
    1024.0
   ],
   [
-   "2026-11-30",
-   1083.0
+   "2026-12-04",
+   1146.0
+  ],
+  [
+   "2026-12-07",
+   1170.0
   ]
  ],
  "code": "123840",
  "name": "뉴온",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-30"
+ "as_of": "2026-12-07"
 }

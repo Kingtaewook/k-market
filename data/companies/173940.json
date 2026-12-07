@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 290.0,
+   "op_income": -6.0,
+   "net_income": -37.0,
+   "op_margin": -0.0212,
+   "roe": -0.7349,
+   "debt_ratio": 9.375399999999999
+  },
+  {
    "period": "2026.06",
    "revenue": 221.0,
    "op_income": -34.0,
@@ -35,31 +44,18 @@
    "op_margin": 0.0601,
    "roe": -0.2486,
    "debt_ratio": 3.1255
-  },
-  {
-   "period": "2025.06",
-   "revenue": 265.0,
-   "op_income": 9.0,
-   "net_income": -3.0,
-   "op_margin": 0.035,
-   "roe": -0.3064,
-   "debt_ratio": 3.3933999999999997
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 345.0,
-  "pbr": 1.82,
-  "roe": -0.4595,
-  "debt_ratio": 6.53,
-  "op_margin": -0.1535
+  "market_cap_eok": 335.0,
+  "pbr": 2.58,
+  "roe": -0.7349,
+  "debt_ratio": 9.375399999999999,
+  "op_margin": -0.0212
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-21",
-   3295.0
-  ],
   [
    "2025-11-28",
    3720.0
@@ -273,13 +269,17 @@
    2175.0
   ],
   [
-   "2026-11-30",
-   2240.0
+   "2026-12-04",
+   2220.0
+  ],
+  [
+   "2026-12-07",
+   2175.0
   ]
  ],
  "code": "173940",
  "name": "에프엔씨엔터",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-30"
+ "as_of": "2026-12-07"
 }

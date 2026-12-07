@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-27",
-   93400.0
-  ],
-  [
    "2025-11-28",
    92000.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-04",
-   155700.0
+   160600.0
+  ],
+  [
+   "2026-12-07",
+   153000.0
   ]
  ],
  "price": {
-  "close": 155700.0,
-  "r1m": 0.013671875,
-  "r3m": -0.20276497695852536,
-  "pos52": 0.26816326530612244,
+  "close": 153000.0,
+  "r1m": 0.2857142857142858,
+  "r3m": -0.26086956521739135,
+  "pos52": 0.2571428571428571,
   "hi52": 335000.0,
   "lo52": 90000.0,
-  "vol20": 773570.6,
-  "last_date": "2026-12-04"
+  "vol20": 784404.25,
+  "last_date": "2026-12-07"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 233550.0,
-  "per": 50.37,
-  "pbr": 9.23,
-  "dividend_yield": 0.0034999999999999996,
+  "market_cap_eok": 229500.0,
+  "per": 49.5,
+  "pbr": 9.07,
+  "dividend_yield": 0.0039000000000000003,
   "roe": 0.20670000000000002,
   "debt_ratio": 1.4561000000000002,
   "op_margin": 0.1244,
-  "cns_per": 41.7,
+  "cns_per": 40.97,
   "cns_eps": 3734.0,
   "target": 253895.0,
   "recomm": 4.0
@@ -1074,6 +1074,50 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-07",
+   "time": "15:03",
+   "title": "외국계 순매수,도 상위종목(코스피) 수량기준",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29%20%EC%88%98%EB%9F%89%EA%B8%B0%EC%A4%80",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-07",
+   "time": "10:00",
+   "title": "코스피 상승전환, 투자금이 중요한 시점 \"연 5.2%부터\"?DSR무관,?신규.대환 즉시입금 서비스 운영중!!『씽크풀스탁론』",
+   "source": "딜사이트",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%83%81%EC%8A%B9%EC%A0%84%ED%99%98%2C%20%ED%88%AC%EC%9E%90%EA%B8%88%EC%9D%B4%20%EC%A4%91%EC%9A%94%ED%95%9C%20%EC%8B%9C%EC%A0%90%20%22%EC%97%B0%205.2%25%EB%B6%80%ED%84%B0%22%3FDSR%EB%AC%B4%EA%B4%80%2C%3F%EC%8B%A0%EA%B7%9C.%EB%8C%80%ED%99%98%20%EC%A6%89%EC%8B%9C%EC%9E%85%EA%B8%88%20%EC%84%9C%EB%B9%84%EC%8A%A4%20%EC%9A%B4%EC%98%81%EC%A4%91%21%21",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-07",
+   "time": "09:59",
+   "title": "美 변압기 15% 공급 부족 속 中 장비 배제 본격화… 효성·HD현대·LS, 북미 수주",
+   "source": "이데일리",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E7%BE%8E%20%EB%B3%80%EC%95%95%EA%B8%B0%2015%25%20%EA%B3%B5%EA%B8%89%20%EB%B6%80%EC%A1%B1%20%EC%86%8D%20%E4%B8%AD%20%EC%9E%A5%EB%B9%84%20%EB%B0%B0%EC%A0%9C%20%EB%B3%B8%EA%B2%A9%ED%99%94%E2%80%A6%20%ED%9A%A8%EC%84%B1%C2%B7HD%ED%98%84%EB%8C%80%C2%B7LS%2C%20%EB%B6%81%EB%AF%B8%20%EC%88%98%EC%A3%BC",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-07",
+   "time": "08:43",
+   "title": "iM證 “LS, 美 BAAJA 법의 최대 수혜자…목표가는 30만원으로 하향\"",
+   "source": "조선경제i",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=iM%E8%AD%89%20%E2%80%9CLS%2C%20%E7%BE%8E%20BAAJA%20%EB%B2%95%EC%9D%98%20%EC%B5%9C%EB%8C%80%20%EC%88%98%ED%98%9C%EC%9E%90%E2%80%A6%EB%AA%A9%ED%91%9C%EA%B0%80%EB%8A%94%2030%EB%A7%8C%EC%9B%90%EC%9C%BC%EB%A1%9C%20%ED%95%98%ED%96%A5%22",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-07",
    "time": "06:05",
@@ -1095,56 +1139,12 @@
    "impact": "주의",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-05",
-   "time": "06:41",
-   "title": "\"간만에 달린다\" 주가 30% 뛰었는데...급제동? 다음주 변수는[김근희의 증시랩업]",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%22%EA%B0%84%EB%A7%8C%EC%97%90%20%EB%8B%AC%EB%A6%B0%EB%8B%A4%22%20%EC%A3%BC%EA%B0%80%2030%25%20%EB%9B%B0%EC%97%88%EB%8A%94%EB%8D%B0...%EA%B8%89%EC%A0%9C%EB%8F%99%3F%20%EB%8B%A4%EC%9D%8C%EC%A3%BC%20%EB%B3%80%EC%88%98%EB%8A%94%5B%EA%B9%80%EA%B7%BC%ED%9D%AC%EC%9D%98%20%EC%A6%9D%EC%8B%9C%EB%9E%A9%EC%97%85%5D",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-04",
-   "time": null,
-   "title": "타법인주식및출자증권취득결정",
-   "source": "DART 공시",
-   "summary": "엘에스일렉트릭",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800711",
-   "impact": "중립",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-12-04",
-   "time": null,
-   "title": "[기재정정]단일판매ㆍ공급계약체결",
-   "source": "DART 공시",
-   "summary": "엘에스일렉트릭",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800643",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-12-04",
-   "time": "18:40",
-   "title": "美 전력망 투자 기대에 폭등한 전력기기주…다음 주 ETF 수급 희비 갈린다 [투자360]",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E7%BE%8E%20%EC%A0%84%EB%A0%A5%EB%A7%9D%20%ED%88%AC%EC%9E%90%20%EA%B8%B0%EB%8C%80%EC%97%90%20%ED%8F%AD%EB%93%B1%ED%95%9C%20%EC%A0%84%EB%A0%A5%EA%B8%B0%EA%B8%B0%EC%A3%BC%E2%80%A6%EB%8B%A4%EC%9D%8C%20%EC%A3%BC%20ETF%20%EC%88%98%EA%B8%89%20%ED%9D%AC%EB%B9%84%20%EA%B0%88%EB%A6%B0%EB%8B%A4%20%5B%ED%88%AC%EC%9E%90360%5D",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "010120",
  "name": "LS ELECTRIC",
  "market": "KOSPI",
- "as_of": "2026-12-04",
+ "as_of": "2026-12-07",
  "disclosures": [
   {
    "date": "2026-12-04",
@@ -1160,14 +1160,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-06",
-   207649.0,
-   -281665.0,
-   70756.0,
-   119000.0,
-   0.18710000000000002
-  ],
   [
    "2026-11-09",
    -14671.0,
@@ -1319,6 +1311,14 @@
    -210090.0,
    173200.0,
    0.1863
+  ],
+  [
+   "2026-12-04",
+   -6280.0,
+   28473.0,
+   -21493.0,
+   160600.0,
+   0.18530000000000002
   ]
  ],
  "tracked": true

@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 1260.0,
+   "op_income": 100.0,
+   "net_income": -27.0,
+   "op_margin": 0.0797,
+   "roe": 0.0059,
+   "debt_ratio": 0.3642
+  },
+  {
    "period": "2026.06",
    "revenue": 1012.0,
    "op_income": 66.0,
@@ -35,35 +44,22 @@
    "op_margin": 0.1265,
    "roe": 0.0843,
    "debt_ratio": 0.37770000000000004
-  },
-  {
-   "period": "2025.06",
-   "revenue": 1211.0,
-   "op_income": 198.0,
-   "net_income": 93.0,
-   "op_margin": 0.1634,
-   "roe": 0.0971,
-   "debt_ratio": 0.3969
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 2096.0,
-  "per": 8.18,
-  "pbr": 0.45,
-  "dividend_yield": 0.12029999999999999,
+  "market_cap_eok": 2162.0,
+  "per": 81.06,
+  "pbr": 0.47,
+  "dividend_yield": 0.1175,
   "target": 52750.0,
   "recomm": 4.0,
-  "roe": 0.0446,
-  "debt_ratio": 0.41119999999999995,
-  "op_margin": 0.0654
+  "roe": 0.0059,
+  "debt_ratio": 0.3642,
+  "op_margin": 0.0797
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-21",
-   59000.0
-  ],
   [
    "2025-11-28",
    60400.0
@@ -277,13 +273,17 @@
    33300.0
   ],
   [
-   "2026-11-30",
-   33400.0
+   "2026-12-04",
+   34050.0
+  ],
+  [
+   "2026-12-07",
+   34450.0
   ]
  ],
  "code": "215000",
  "name": "골프존",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-30"
+ "as_of": "2026-12-07"
 }

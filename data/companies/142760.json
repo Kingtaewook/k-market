@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 11.0,
+   "op_income": -13.0,
+   "net_income": 5.0,
+   "op_margin": -1.1203,
+   "roe": -0.474,
+   "debt_ratio": 0.278
+  },
+  {
    "period": "2026.06",
    "revenue": 23.0,
    "op_income": -12.0,
@@ -35,31 +44,18 @@
    "op_margin": -1.2442,
    "roe": -0.3439,
    "debt_ratio": 0.5844
-  },
-  {
-   "period": "2025.06",
-   "revenue": 23.0,
-   "op_income": -12.0,
-   "net_income": -70.0,
-   "op_margin": -0.5088,
-   "roe": -0.3664,
-   "debt_ratio": 0.6724
   }
  ],
  "fundamentals": {
   "market_cap_eok": 25.5,
-  "pbr": 0.1,
-  "roe": -0.5151,
-  "debt_ratio": 0.34259999999999996,
-  "op_margin": -0.5281
+  "pbr": 0.11,
+  "roe": -0.474,
+  "debt_ratio": 0.278,
+  "op_margin": -1.1203
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-21",
-   3414.0
-  ],
   [
    "2025-11-28",
    3386.0
@@ -273,7 +269,11 @@
    117.0
   ],
   [
-   "2026-11-30",
+   "2026-12-04",
+   117.0
+  ],
+  [
+   "2026-12-07",
    117.0
   ]
  ],
@@ -281,5 +281,5 @@
  "name": "모아라이프플러스",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-30"
+ "as_of": "2026-12-07"
 }

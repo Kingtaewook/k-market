@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 9766.0,
+   "op_income": 116.0,
+   "net_income": 69.0,
+   "op_margin": 0.011899999999999999,
+   "roe": 0.0687,
+   "debt_ratio": 9.1615
+  },
+  {
    "period": "2026.06",
    "revenue": 12661.0,
    "op_income": 475.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.1127,
    "roe": 0.0745,
    "debt_ratio": 9.1855
-  },
-  {
-   "period": "2025.06",
-   "revenue": 5093.0,
-   "op_income": 326.0,
-   "net_income": 268.0,
-   "op_margin": 0.0639,
-   "roe": 0.0513,
-   "debt_ratio": 8.9343
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 3795.0,
-  "per": 3.54,
+  "market_cap_eok": 3718.0,
+  "per": 4.56,
   "pbr": 0.28,
-  "dividend_yield": 0.0652,
-  "roe": 0.0916,
-  "debt_ratio": 10.0608,
-  "op_margin": 0.0375
+  "dividend_yield": 0.0632,
+  "roe": 0.0687,
+  "debt_ratio": 9.1615,
+  "op_margin": 0.011899999999999999
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-21",
-   10130.0
-  ],
   [
    "2025-11-28",
    10500.0
@@ -275,13 +271,17 @@
    8480.0
   ],
   [
-   "2026-11-30",
-   8940.0
+   "2026-12-04",
+   8790.0
+  ],
+  [
+   "2026-12-07",
+   8760.0
   ]
  ],
  "code": "016610",
  "name": "DB증권",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-30"
+ "as_of": "2026-12-07"
 }

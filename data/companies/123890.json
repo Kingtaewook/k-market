@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 414.0,
+   "op_income": 24.0,
+   "net_income": 42.0,
+   "op_margin": 0.0574,
+   "roe": null,
+   "debt_ratio": 0.5057
+  },
+  {
    "period": "2026.06",
    "revenue": 788.0,
    "op_income": 310.0,
@@ -33,37 +42,24 @@
    "op_income": 138.0,
    "net_income": 308.0,
    "op_margin": 0.29460000000000003,
-   "roe": 0.0556,
-   "debt_ratio": 0.6057
-  },
-  {
-   "period": "2025.06",
-   "revenue": 523.0,
-   "op_income": 83.0,
-   "net_income": 96.0,
-   "op_margin": 0.159,
-   "roe": 0.028300000000000002,
-   "debt_ratio": 0.7481
+   "roe": null,
+   "debt_ratio": null
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 2613.0,
-  "per": 4.27,
-  "pbr": 0.24,
-  "dividend_yield": 0.0704,
+  "market_cap_eok": 2582.0,
+  "per": 7.48,
+  "pbr": 0.23,
+  "dividend_yield": 0.0716,
   "target": 3700.0,
   "recomm": 4.0,
   "roe": 0.0567,
-  "debt_ratio": 0.5561,
-  "op_margin": 0.39390000000000003
+  "debt_ratio": 0.5057,
+  "op_margin": 0.0574
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-21",
-   2415.0
-  ],
   [
    "2025-11-28",
    2470.0
@@ -277,13 +273,17 @@
    2150.0
   ],
   [
-   "2026-11-30",
-   2135.0
+   "2026-12-04",
+   2090.0
+  ],
+  [
+   "2026-12-07",
+   2110.0
   ]
  ],
  "code": "123890",
  "name": "한국자산신탁",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-30"
+ "as_of": "2026-12-07"
 }

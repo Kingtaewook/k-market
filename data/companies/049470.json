@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 41.0,
+   "op_income": -20.0,
+   "net_income": 29.0,
+   "op_margin": -0.4771,
+   "roe": -0.3114,
+   "debt_ratio": 0.3666
+  },
+  {
    "period": "2026.06",
    "revenue": 79.0,
    "op_income": -8.0,
@@ -35,31 +44,18 @@
    "op_margin": -0.3175,
    "roe": 0.0329,
    "debt_ratio": 0.057800000000000004
-  },
-  {
-   "period": "2025.06",
-   "revenue": 71.0,
-   "op_income": -3.0,
-   "net_income": -15.0,
-   "op_margin": -0.042699999999999995,
-   "roe": -0.0252,
-   "debt_ratio": 0.2652
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 466.0,
-  "pbr": 0.92,
-  "roe": -0.43270000000000003,
-  "debt_ratio": 0.2642,
-  "op_margin": -0.0965
+  "market_cap_eok": 422.0,
+  "pbr": 0.79,
+  "roe": -0.3114,
+  "debt_ratio": 0.3666,
+  "op_margin": -0.4771
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-21",
-   6815.0
-  ],
   [
    "2025-11-28",
    6520.0
@@ -273,13 +269,17 @@
    1948.0
   ],
   [
-   "2026-11-30",
-   1978.0
+   "2026-12-04",
+   1661.0
+  ],
+  [
+   "2026-12-07",
+   1791.0
   ]
  ],
  "code": "049470",
  "name": "비트플래닛",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-30"
+ "as_of": "2026-12-07"
 }

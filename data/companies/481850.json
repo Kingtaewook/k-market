@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.08",
+   "revenue": 13.0,
+   "op_income": 11.0,
+   "net_income": 9.0,
+   "op_margin": 0.8911,
+   "roe": 0.0064,
+   "debt_ratio": 0.1753
+  },
+  {
    "period": "2026.05",
    "revenue": 13.0,
    "op_income": 12.0,
@@ -35,32 +44,20 @@
    "op_margin": 0.7559,
    "roe": -0.11,
    "debt_ratio": 0.1167
-  },
-  {
-   "period": "2025.05",
-   "revenue": 17.0,
-   "op_income": 10.0,
-   "net_income": -68.0,
-   "op_margin": 0.5609000000000001,
-   "roe": -0.21289999999999998,
-   "debt_ratio": 0.1234
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 333.0,
-  "pbr": 0.39,
-  "dividend_yield": 0.2155,
-  "roe": -0.0079,
-  "debt_ratio": 0.34009999999999996,
-  "op_margin": 0.8870999999999999
+  "market_cap_eok": 335.0,
+  "pbr": 0.35,
+  "dividend_yield": 0.2152,
+  "roe": 0.0064,
+  "debt_ratio": 0.1753,
+  "op_margin": 0.8911,
+  "per": 16.04
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-21",
-   1307.0
-  ],
   [
    "2025-11-28",
    1298.0
@@ -274,13 +271,17 @@
    769.0
   ],
   [
-   "2026-11-30",
-   767.0
+   "2026-12-04",
+   768.0
+  ],
+  [
+   "2026-12-07",
+   770.0
   ]
  ],
  "code": "481850",
  "name": "신한글로벌액티브리츠",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-30"
+ "as_of": "2026-12-07"
 }

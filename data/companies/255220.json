@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 244.0,
+   "op_income": 14.0,
+   "net_income": -3.0,
+   "op_margin": 0.056100000000000004,
+   "roe": -0.1217,
+   "debt_ratio": 0.643
+  },
+  {
    "period": "2026.06",
    "revenue": 230.0,
    "op_income": 7.0,
@@ -35,31 +44,18 @@
    "op_margin": -0.1061,
    "roe": -0.1063,
    "debt_ratio": 1.2963999999999998
-  },
-  {
-   "period": "2025.06",
-   "revenue": 351.0,
-   "op_income": 22.0,
-   "net_income": 35.0,
-   "op_margin": 0.0613,
-   "roe": -0.1535,
-   "debt_ratio": 1.3762999999999999
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1466.0,
-  "pbr": 0.96,
-  "roe": -0.15109999999999998,
-  "debt_ratio": 0.91,
-  "op_margin": 0.0298
+  "market_cap_eok": 1367.0,
+  "pbr": 0.86,
+  "roe": -0.1217,
+  "debt_ratio": 0.643,
+  "op_margin": 0.056100000000000004
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-21",
-   2246.0
-  ],
   [
    "2025-11-28",
    2409.0
@@ -273,13 +269,17 @@
    956.0
   ],
   [
-   "2026-11-30",
-   974.0
+   "2026-12-04",
+   923.0
+  ],
+  [
+   "2026-12-07",
+   908.0
   ]
  ],
  "code": "255220",
  "name": "SG",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-30"
+ "as_of": "2026-12-07"
 }

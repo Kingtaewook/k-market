@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 417.0,
+   "op_income": -38.0,
+   "net_income": -181.0,
+   "op_margin": -0.0909,
+   "roe": -0.3442,
+   "debt_ratio": 2.7366
+  },
+  {
    "period": "2026.06",
    "revenue": 478.0,
    "op_income": 16.0,
@@ -35,31 +44,18 @@
    "op_margin": -0.0097,
    "roe": 0.028999999999999998,
    "debt_ratio": 1.2255
-  },
-  {
-   "period": "2025.06",
-   "revenue": 348.0,
-   "op_income": -10.0,
-   "net_income": -38.0,
-   "op_margin": -0.03,
-   "roe": 0.0537,
-   "debt_ratio": 0.988
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 2242.0,
-  "pbr": 2.27,
-  "roe": -0.1764,
-  "debt_ratio": 2.2152000000000003,
-  "op_margin": 0.0337
+  "market_cap_eok": 2126.0,
+  "pbr": 2.78,
+  "roe": -0.3442,
+  "debt_ratio": 2.7366,
+  "op_margin": -0.0909
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-21",
-   3520.0
-  ],
   [
    "2025-11-28",
    5280.0
@@ -273,13 +269,17 @@
    3180.0
   ],
   [
-   "2026-11-30",
-   3285.0
+   "2026-12-04",
+   3130.0
+  ],
+  [
+   "2026-12-07",
+   3115.0
   ]
  ],
  "code": "099440",
  "name": "스맥",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-30"
+ "as_of": "2026-12-07"
 }

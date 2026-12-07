@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-27",
-   863000.0
-  ],
-  [
    "2025-11-28",
    852000.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-04",
-   721000.0
+   728000.0
+  ],
+  [
+   "2026-12-07",
+   709000.0
   ]
  ],
  "price": {
-  "close": 721000.0,
-  "r1m": -0.026990553306342813,
-  "r3m": -0.31658767772511853,
-  "pos52": 0.14154411764705882,
+  "close": 709000.0,
+  "r1m": 0.07587253414264028,
+  "r3m": -0.31761308950914335,
+  "pos52": 0.13051470588235295,
   "hi52": 1655000.0,
   "lo52": 567000.0,
-  "vol20": 155671.7,
-  "last_date": "2026-12-04"
+  "vol20": 154086.65,
+  "last_date": "2026-12-07"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 371772.0,
-  "per": 25.42,
-  "pbr": 3.33,
-  "dividend_yield": 0.009300000000000001,
+  "market_cap_eok": 365585.0,
+  "per": 25.0,
+  "pbr": 3.28,
+  "dividend_yield": 0.0097,
   "roe": 0.1452,
   "debt_ratio": 2.0522,
   "op_margin": 0.0747,
-  "cns_per": 22.83,
+  "cns_per": 22.45,
   "cns_eps": 31579.0,
   "target": 1203810.0,
   "recomm": 4.0
@@ -1076,73 +1076,74 @@
  "news": [
   {
    "date": "2026-12-07",
-   "time": "06:02",
-   "title": "[단독] 제2우주센터 고흥 낙점...선정위원 ‘이해충돌’ 논란",
-   "source": "조선일보",
-   "summary": "3줄 요약 ㆍ고흥군 제2우주센터 건립지 사실상 낙점 ㆍ재사용 로켓 발사·착륙 시설 2034년 준공 목표 ㆍ한화에어로·이노스페이스 임원 선정위 참여 이해충돌 논란 한국의 두 번째 국가 우주 발사 거점인 ‘제2우주센터’ 건립지가 전남광주통합특별시...",
-   "url": "https://n.news.naver.com/mnews/article/023/0004013825",
-   "impact": "긍정",
-   "auto": true
+   "time": "15:31",
+   "title": "한화시스템, 정찰위성 '납품' 넘어 '운영'해 데이터 판매키로",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%8B%9C%EC%8A%A4%ED%85%9C%2C%20%EC%A0%95%EC%B0%B0%EC%9C%84%EC%84%B1%20%27%EB%82%A9%ED%92%88%27%20%EB%84%98%EC%96%B4%20%27%EC%9A%B4%EC%98%81%27%ED%95%B4%20%EB%8D%B0%EC%9D%B4%ED%84%B0%20%ED%8C%90%EB%A7%A4%ED%82%A4%EB%A1%9C",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
   },
   {
-   "date": "2026-12-06",
-   "time": "15:12",
-   "title": "한화에어로 ‘레드백’ 장갑차 호주서 연내 양산",
-   "source": "서울경제",
-   "summary": "한화에어로스페이스(012450)가 보병전투장갑차(IFV) ‘레드백’을 연내 호주에서 양산한다. 6일 한화에어로스페이스에 따르면 회사는 호주 법인에 최근 4억 호주달러(약 3600억 원) 규모의 자금을 빌려줬다. 자금 대여기간은 내년 9월 30일까지다....",
-   "url": "https://n.news.naver.com/mnews/article/011/0004689852",
+   "date": "2026-12-07",
+   "time": "14:57",
+   "title": "한화오션 '칠레 맞춤' 잠수함 공개..정부, 금융지원 거들어",
+   "source": "파이낸셜",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98%20%27%EC%B9%A0%EB%A0%88%20%EB%A7%9E%EC%B6%A4%27%20%EC%9E%A0%EC%88%98%ED%95%A8%20%EA%B3%B5%EA%B0%9C..%EC%A0%95%EB%B6%80%2C%20%EA%B8%88%EC%9C%B5%EC%A7%80%EC%9B%90%20%EA%B1%B0%EB%93%A4%EC%96%B4",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-07",
+   "time": "14:11",
+   "title": "KAI, 국제지상군방위산업전 참가…유무인복합체계 기술 공개",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=KAI%2C%20%EA%B5%AD%EC%A0%9C%EC%A7%80%EC%83%81%EA%B5%B0%EB%B0%A9%EC%9C%84%EC%82%B0%EC%97%85%EC%A0%84%20%EC%B0%B8%EA%B0%80%E2%80%A6%EC%9C%A0%EB%AC%B4%EC%9D%B8%EB%B3%B5%ED%95%A9%EC%B2%B4%EA%B3%84%20%EA%B8%B0%EC%88%A0%20%EA%B3%B5%EA%B0%9C",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-07",
+   "time": "14:09",
+   "title": "AI 입은 K9·K2…K-방산, ‘K-DEX 2026’서 유무인 복합 미래 전장 펼친다",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=AI%20%EC%9E%85%EC%9D%80%20K9%C2%B7K2%E2%80%A6K-%EB%B0%A9%EC%82%B0%2C%20%E2%80%98K-DEX%202026%E2%80%99%EC%84%9C%20%EC%9C%A0%EB%AC%B4%EC%9D%B8%20%EB%B3%B5%ED%95%A9%20%EB%AF%B8%EB%9E%98%20%EC%A0%84%EC%9E%A5%20%ED%8E%BC%EC%B9%9C%EB%8B%A4",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-07",
+   "time": "13:19",
+   "title": "금호타이어, 한화에어로스페이스 무인차량에 에어리스 타이어 공급",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B8%88%ED%98%B8%ED%83%80%EC%9D%B4%EC%96%B4%2C%20%ED%95%9C%ED%99%94%EC%97%90%EC%96%B4%EB%A1%9C%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4%20%EB%AC%B4%EC%9D%B8%EC%B0%A8%EB%9F%89%EC%97%90%20%EC%97%90%EC%96%B4%EB%A6%AC%EC%8A%A4%20%ED%83%80%EC%9D%B4%EC%96%B4%20%EA%B3%B5%EA%B8%89",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-07",
+   "time": "13:01",
+   "title": "금호타이어, 한화에어로 다목적 무인차량에 '에어리스 타이어' 공급",
+   "source": "아이뉴스24",
+   "summary": "금호타이어는 한화에어로스페이스의 다목적 무인차량 '아리온스멧'에 에어리스 타이어를 공급한다고 7일 밝혔다. 공급은 아리온스멧 양산 일정에 맞춰 2028년 6월까지 이뤄질 예정이다. 금호타이어는 이를 계기로 방산 등 특수 모빌리티 시장으로 사업...",
+   "url": "https://n.news.naver.com/mnews/article/031/0001081718",
    "impact": "중립",
    "auto": true
-  },
-  {
-   "date": "2026-12-06",
-   "time": "14:54",
-   "title": "美, 문턱 낮추겠다지만…정작 韓 숙원 RDPA는 '멈춤'",
-   "source": "이데일리",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E7%BE%8E%2C%20%EB%AC%B8%ED%84%B1%20%EB%82%AE%EC%B6%94%EA%B2%A0%EB%8B%A4%EC%A7%80%EB%A7%8C%E2%80%A6%EC%A0%95%EC%9E%91%20%E9%9F%93%20%EC%88%99%EC%9B%90%20RDPA%EB%8A%94%20%27%EB%A9%88%EC%B6%A4%27",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-06",
-   "time": "14:53",
-   "title": "햄리, 美엔 우려 韓엔 조언…\"킬스위치 의심 커져, 우크라 배워야\"",
-   "source": "이데일리",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%96%84%EB%A6%AC%2C%20%E7%BE%8E%EC%97%94%20%EC%9A%B0%EB%A0%A4%20%E9%9F%93%EC%97%94%20%EC%A1%B0%EC%96%B8%E2%80%A6%22%ED%82%AC%EC%8A%A4%EC%9C%84%EC%B9%98%20%EC%9D%98%EC%8B%AC%20%EC%BB%A4%EC%A0%B8%2C%20%EC%9A%B0%ED%81%AC%EB%9D%BC%20%EB%B0%B0%EC%9B%8C%EC%95%BC%22",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-06",
-   "time": "06:35",
-   "title": "잘나가던 K방산 '고비'…수주 급감\u001a시총 약 100조원 감소",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9E%98%EB%82%98%EA%B0%80%EB%8D%98%20K%EB%B0%A9%EC%82%B0%20%27%EA%B3%A0%EB%B9%84%27%E2%80%A6%EC%88%98%EC%A3%BC%20%EA%B8%89%EA%B0%90%1A%EC%8B%9C%EC%B4%9D%20%EC%95%BD%20100%EC%A1%B0%EC%9B%90%20%EA%B0%90%EC%86%8C",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-05",
-   "time": "16:10",
-   "title": "‘中 밀약?스파이 불륜’ 추궁에 진땀 뺀 젠슨 황…공화당도 “못 믿겠다”",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%98%E4%B8%AD%20%EB%B0%80%EC%95%BD%3F%EC%8A%A4%ED%8C%8C%EC%9D%B4%20%EB%B6%88%EB%A5%9C%E2%80%99%20%EC%B6%94%EA%B6%81%EC%97%90%20%EC%A7%84%EB%95%80%20%EB%BA%80%20%EC%A0%A0%EC%8A%A8%20%ED%99%A9%E2%80%A6%EA%B3%B5%ED%99%94%EB%8B%B9%EB%8F%84%20%E2%80%9C%EB%AA%BB%20%EB%AF%BF%EA%B2%A0%EB%8B%A4%E2%80%9D",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "012450",
  "name": "한화에어로스페이스",
  "market": "KOSPI",
- "as_of": "2026-12-04",
+ "as_of": "2026-12-07",
  "disclosures": [
   {
    "date": "2026-12-04",
@@ -1152,14 +1153,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-06",
-   3505.0,
-   6129.0,
-   -9083.0,
-   659000.0,
-   0.4514
-  ],
   [
    "2026-11-09",
    -2144.0,
@@ -1311,6 +1304,14 @@
    -11276.0,
    750000.0,
    0.4485
+  ],
+  [
+   "2026-12-04",
+   20990.0,
+   -8481.0,
+   -11862.0,
+   728000.0,
+   0.4489
   ]
  ],
  "tracked": true

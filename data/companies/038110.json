@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 6067.0,
+   "op_income": -77.0,
+   "net_income": -442.0,
+   "op_margin": -0.0126,
+   "roe": -0.0795,
+   "debt_ratio": 4.4167000000000005
+  },
+  {
    "period": "2026.06",
    "revenue": 6335.0,
    "op_income": 259.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.0037,
    "roe": 0.0304,
    "debt_ratio": 3.3838
-  },
-  {
-   "period": "2025.06",
-   "revenue": 6977.0,
-   "op_income": 171.0,
-   "net_income": -54.0,
-   "op_margin": 0.024399999999999998,
-   "roe": 0.005600000000000001,
-   "debt_ratio": 3.4331
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 674.0,
+  "market_cap_eok": 670.0,
   "per": 3.6,
-  "pbr": 0.18,
-  "dividend_yield": 0.0318,
-  "roe": 0.0466,
-  "debt_ratio": 3.815,
-  "op_margin": 0.0408
+  "pbr": 0.2,
+  "dividend_yield": 0.030699999999999998,
+  "roe": -0.0795,
+  "debt_ratio": 4.4167000000000005,
+  "op_margin": -0.0126
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-21",
-   2985.0
-  ],
   [
    "2025-11-28",
    3070.0
@@ -275,13 +271,17 @@
    1583.0
   ],
   [
-   "2026-11-30",
-   1637.0
+   "2026-12-04",
+   1631.0
+  ],
+  [
+   "2026-12-07",
+   1627.0
   ]
  ],
  "code": "038110",
  "name": "에코플라스틱",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-30"
+ "as_of": "2026-12-07"
 }

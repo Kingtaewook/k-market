@@ -47,10 +47,10 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 18515.0,
-  "per": 41.36,
-  "pbr": 3.92,
-  "dividend_yield": 0.008100000000000001,
+  "market_cap_eok": 21441.0,
+  "per": 47.9,
+  "pbr": 4.53,
+  "dividend_yield": 0.0084,
   "roe": 0.11689999999999999,
   "debt_ratio": 0.3397,
   "op_margin": 0.1376
@@ -285,10 +285,6 @@
  "tracked": true,
  "as_of": "2026-12-07",
  "history": [
-  [
-   "2025-11-27",
-   59500.0
-  ],
   [
    "2025-11-28",
    60200.0
@@ -1284,17 +1280,21 @@
   [
    "2026-12-04",
    166400.0
+  ],
+  [
+   "2026-12-07",
+   192700.0
   ]
  ],
  "price": {
-  "close": 166400.0,
-  "r1m": 0.6540755467196819,
-  "r3m": 1.8838821490467939,
-  "pos52": 0.759526938239159,
+  "close": 192700.0,
+  "r1m": 0.8985221674876847,
+  "r3m": 2.374781085814361,
+  "pos52": 0.9323258869908015,
   "hi52": 203000.0,
   "lo52": 50800.0,
-  "vol20": 810563.45,
-  "last_date": "2026-12-04"
+  "vol20": 855163.0,
+  "last_date": "2026-12-07"
  },
  "disclosures": [
   {
@@ -1329,14 +1329,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-06",
-   45789.0,
-   73549.0,
-   -119796.0,
-   101500.0,
-   0.2956
-  ],
   [
    "2026-11-09",
    -1188.0,
@@ -1488,34 +1480,52 @@
    -1509.0,
    173000.0,
    0.2965
+  ],
+  [
+   "2026-12-04",
+   -44847.0,
+   -43533.0,
+   88183.0,
+   166400.0,
+   0.2919
   ]
  ],
  "news": [
   {
    "date": "2026-12-07",
-   "time": "05:00",
-   "title": "AI發 암호체계 위협·해킹 부각…한달새 보안주 '급등'",
-   "source": "이투데이",
+   "time": "14:20",
+   "title": "1억원 이상 매수체결 상위 20 종목(코스닥)",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=AI%E7%99%BC%20%EC%95%94%ED%98%B8%EC%B2%B4%EA%B3%84%20%EC%9C%84%ED%98%91%C2%B7%ED%95%B4%ED%82%B9%20%EB%B6%80%EA%B0%81%E2%80%A6%ED%95%9C%EB%8B%AC%EC%83%88%20%EB%B3%B4%EC%95%88%EC%A3%BC%20%27%EA%B8%89%EB%93%B1%27",
+   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EC%88%98%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-07",
+   "time": "14:03",
+   "title": "안랩, '2000만불 수출의 탑'·'특별탑' 2관왕",
+   "source": "전자신문",
+   "summary": "안랩은 지난 4일 서울 삼성동 코엑스에서 열린 제63회 무역의 날 기념식에서 '2000만불 수출의 탑'과 정보통신기술(ICT) 부문 특별탑인 '서비스 탑'을 동시 수상했다고 7일 밝혔다. 안랩은 지난해 1000만불 수출의 탑을 수상한 데 이어 1년 만에 수출액...",
+   "url": "https://n.news.naver.com/mnews/article/030/0003494047",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "time": "11:11",
+   "title": "은행 뚫리고 공장까지 멈췄다…해킹 공포에 보안주 '줄상한가'",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%80%ED%96%89%20%EB%9A%AB%EB%A6%AC%EA%B3%A0%20%EA%B3%B5%EC%9E%A5%EA%B9%8C%EC%A7%80%20%EB%A9%88%EC%B7%84%EB%8B%A4%E2%80%A6%ED%95%B4%ED%82%B9%20%EA%B3%B5%ED%8F%AC%EC%97%90%20%EB%B3%B4%EC%95%88%EC%A3%BC%20%27%EC%A4%84%EC%83%81%ED%95%9C%EA%B0%80%27",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-04",
-   "time": "16:08",
-   "title": "[특징주] 양자컴\u001a보안주, 암호체계 우려에 상승했다 하락장에 혼조(종합2보)",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%8A%B9%EC%A7%95%EC%A3%BC%5D%20%EC%96%91%EC%9E%90%EC%BB%B4%1A%EB%B3%B4%EC%95%88%EC%A3%BC%2C%20%EC%95%94%ED%98%B8%EC%B2%B4%EA%B3%84%20%EC%9A%B0%EB%A0%A4%EC%97%90%20%EC%83%81%EC%8A%B9%ED%96%88%EB%8B%A4%20%ED%95%98%EB%9D%BD%EC%9E%A5%EC%97%90%20%ED%98%BC%EC%A1%B0%28%EC%A2%85%ED%95%A92%EB%B3%B4%29",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-04",
-   "time": "12:06",
+   "date": "2026-12-07",
+   "time": "11:07",
    "title": "코스닥 하락률 상위 20종목(직전 30분 기준)",
    "source": "인포스탁",
    "summary": "",
@@ -1525,34 +1535,24 @@
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-04",
-   "time": "09:47",
-   "title": "[특징주] 양자컴\u001a보안주, 'AI發 암호체계 위협' 우려에 강세(종합)",
-   "source": "연합뉴스",
+   "date": "2026-12-07",
+   "time": "10:42",
+   "title": "코스닥 상승률 상위 20종목(직전 30분 기준)",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%8A%B9%EC%A7%95%EC%A3%BC%5D%20%EC%96%91%EC%9E%90%EC%BB%B4%1A%EB%B3%B4%EC%95%88%EC%A3%BC%2C%20%27AI%E7%99%BC%20%EC%95%94%ED%98%B8%EC%B2%B4%EA%B3%84%20%EC%9C%84%ED%98%91%27%20%EC%9A%B0%EB%A0%A4%EC%97%90%20%EA%B0%95%EC%84%B8%28%EC%A2%85%ED%95%A9%29",
-   "impact": "중립",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EC%83%81%EC%8A%B9%EB%A5%A0%20%EC%83%81%EC%9C%84%2020%EC%A2%85%EB%AA%A9%28%EC%A7%81%EC%A0%84%2030%EB%B6%84%20%EA%B8%B0%EC%A4%80%29",
+   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-04",
-   "time": "09:35",
-   "title": "안랩, 양자보안 우려에 장 초반 급등세[종목NOW]",
-   "source": "파이낸셜뉴스",
-   "summary": "안랩 등 보안주가 양자컴퓨팅과 인공지능(AI) 발전에 따른 암호체계 위협 우려 속에 강세를 보이고 있다. 보안체계 고도화 수요가 확대될 것이라는 기대가 매수세로 이어지는 모습이다. 4일 코스닥 시장에서 안랩은 전 거래일보다 1만700원(6.18...",
-   "url": "https://n.news.naver.com/mnews/article/014/0005614287",
-   "impact": "긍정",
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "time": "09:33",
-   "title": "해킹 이어 암호체계 파훼 우려까지…보안주 또 급등세",
-   "source": "머니투데이",
+   "date": "2026-12-07",
+   "time": "09:50",
+   "title": "안랩, '2000만불 수출의 탑' 수상…AI 앞세워 해외 영토 확장",
+   "source": "파이낸셜",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%B4%ED%82%B9%20%EC%9D%B4%EC%96%B4%20%EC%95%94%ED%98%B8%EC%B2%B4%EA%B3%84%20%ED%8C%8C%ED%9B%BC%20%EC%9A%B0%EB%A0%A4%EA%B9%8C%EC%A7%80%E2%80%A6%EB%B3%B4%EC%95%88%EC%A3%BC%20%EB%98%90%20%EA%B8%89%EB%93%B1%EC%84%B8",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%95%88%EB%9E%A9%2C%20%272000%EB%A7%8C%EB%B6%88%20%EC%88%98%EC%B6%9C%EC%9D%98%20%ED%83%91%27%20%EC%88%98%EC%83%81%E2%80%A6AI%20%EC%95%9E%EC%84%B8%EC%9B%8C%20%ED%95%B4%EC%99%B8%20%EC%98%81%ED%86%A0%20%ED%99%95%EC%9E%A5",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   }

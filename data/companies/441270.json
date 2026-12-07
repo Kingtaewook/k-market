@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 1446.0,
+   "op_income": 215.0,
+   "net_income": 81.0,
+   "op_margin": 0.1489,
+   "roe": -0.0552,
+   "debt_ratio": 1.1639
+  },
+  {
    "period": "2026.06",
    "revenue": 952.0,
    "op_income": 73.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.0268,
    "roe": -0.09630000000000001,
    "debt_ratio": 1.111
-  },
-  {
-   "period": "2025.06",
-   "revenue": 765.0,
-   "op_income": 53.0,
-   "net_income": -35.0,
-   "op_margin": 0.0691,
-   "roe": -0.20129999999999998,
-   "debt_ratio": 1.2827000000000002
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 2869.0,
-  "pbr": 1.39,
+  "market_cap_eok": 2488.0,
+  "pbr": 1.24,
   "target": 13750.0,
   "recomm": 4.0,
-  "roe": -0.0646,
-  "debt_ratio": 1.1396,
-  "op_margin": 0.077
+  "roe": -0.0552,
+  "debt_ratio": 1.1639,
+  "op_margin": 0.1489
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-21",
-   8200.0
-  ],
   [
    "2025-11-28",
    9580.0
@@ -275,13 +271,17 @@
    6050.0
   ],
   [
-   "2026-11-30",
-   6710.0
+   "2026-12-04",
+   6040.0
+  ],
+  [
+   "2026-12-07",
+   5820.0
   ]
  ],
  "code": "441270",
  "name": "파인엠텍",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-30"
+ "as_of": "2026-12-07"
 }

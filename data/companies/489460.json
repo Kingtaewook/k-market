@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 134.0,
+   "op_income": 25.0,
+   "net_income": -1.0,
+   "op_margin": 0.1858,
+   "roe": 0.0529,
+   "debt_ratio": 0.5501
+  },
+  {
    "period": "2026.06",
    "revenue": 99.0,
    "op_income": 27.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.3688,
    "roe": null,
    "debt_ratio": 0.0472
-  },
-  {
-   "period": "2025.06",
-   "revenue": 62.0,
-   "op_income": 16.0,
-   "net_income": 6.0,
-   "op_margin": 0.261,
-   "roe": null,
-   "debt_ratio": 0.063
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 2566.0,
-  "per": 58.36,
-  "pbr": 4.01,
-  "dividend_yield": 0.006,
-  "roe": 0.1042,
-  "debt_ratio": 0.054900000000000004,
-  "op_margin": 0.2735
+  "market_cap_eok": 2757.0,
+  "per": 69.48,
+  "pbr": 3.11,
+  "dividend_yield": 0.005600000000000001,
+  "roe": 0.0529,
+  "debt_ratio": 0.5501,
+  "op_margin": 0.1858
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-21",
-   11820.0
-  ],
   [
    "2025-11-28",
    13700.0
@@ -275,13 +271,17 @@
    16560.0
   ],
   [
-   "2026-11-30",
-   17390.0
+   "2026-12-04",
+   18000.0
+  ],
+  [
+   "2026-12-07",
+   18690.0
   ]
  ],
  "code": "489460",
  "name": "바이오비쥬",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-30"
+ "as_of": "2026-12-07"
 }

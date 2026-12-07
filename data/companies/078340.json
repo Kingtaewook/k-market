@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 1780.0,
+   "op_income": 139.0,
+   "net_income": -237.0,
+   "op_margin": 0.078,
+   "roe": 0.0509,
+   "debt_ratio": 0.48869999999999997
+  },
+  {
    "period": "2026.06",
    "revenue": 1570.0,
    "op_income": 72.0,
@@ -20,52 +29,39 @@
   },
   {
    "period": "2025.12",
-   "revenue": 1824.0,
-   "op_income": 192.0,
+   "revenue": 2573.0,
+   "op_income": 108.0,
    "net_income": 191.0,
-   "op_margin": 0.1052,
+   "op_margin": 0.0418,
    "roe": 0.037200000000000004,
    "debt_ratio": 0.5112
   },
   {
    "period": "2025.09",
-   "revenue": 1612.0,
-   "op_income": -196.0,
+   "revenue": 1316.0,
+   "op_income": -179.0,
    "net_income": -141.0,
-   "op_margin": -0.1216,
+   "op_margin": -0.1363,
    "roe": -0.1166,
    "debt_ratio": 0.5359
-  },
-  {
-   "period": "2025.06",
-   "revenue": 1848.0,
-   "op_income": 14.0,
-   "net_income": 24.0,
-   "op_margin": 0.0074,
-   "roe": -0.1014,
-   "debt_ratio": 0.5488000000000001
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 3404.0,
-  "per": 6.95,
-  "cns_per": 25.25,
-  "cns_eps": 1115.0,
+  "market_cap_eok": 3380.0,
+  "per": 6.9,
+  "cns_per": 32.16,
+  "cns_eps": 869.0,
   "pbr": 0.33,
-  "dividend_yield": 0.0467,
-  "target": 45750.0,
-  "recomm": 3.89,
-  "roe": 0.0127,
-  "debt_ratio": 0.486,
-  "op_margin": 0.045599999999999995
+  "dividend_yield": 0.046900000000000004,
+  "target": 44333.0,
+  "recomm": 3.86,
+  "roe": 0.0509,
+  "debt_ratio": 0.48869999999999997,
+  "op_margin": 0.078
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-21",
-   30650.0
-  ],
   [
    "2025-11-28",
    31150.0
@@ -279,13 +275,17 @@
    27900.0
   ],
   [
-   "2026-11-30",
-   28150.0
+   "2026-12-04",
+   27850.0
+  ],
+  [
+   "2026-12-07",
+   27950.0
   ]
  ],
  "code": "078340",
  "name": "컴투스",
  "market": "KOSDAQ GLOBAL",
  "tracked": false,
- "as_of": "2026-11-30"
+ "as_of": "2026-12-07"
 }

@@ -47,12 +47,12 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 20561.0,
-  "per": 23.86,
-  "cns_per": 19.38,
+  "market_cap_eok": 20173.0,
+  "per": 23.41,
+  "cns_per": 19.01,
   "cns_eps": 3282.0,
-  "pbr": 1.31,
-  "dividend_yield": 0.0074,
+  "pbr": 1.28,
+  "dividend_yield": 0.0079,
   "target": 95000.0,
   "recomm": 4.0,
   "roe": 0.0594,
@@ -289,10 +289,6 @@
  "tracked": true,
  "as_of": "2026-12-07",
  "history": [
-  [
-   "2025-11-27",
-   33100.0
-  ],
   [
    "2025-11-28",
    32950.0
@@ -1287,18 +1283,22 @@
   ],
   [
    "2026-12-04",
-   63600.0
+   64200.0
+  ],
+  [
+   "2026-12-07",
+   62400.0
   ]
  ],
  "price": {
-  "close": 63600.0,
-  "r1m": 0.2979591836734694,
-  "r3m": -0.1104895104895105,
-  "pos52": 0.5812807881773399,
+  "close": 62400.0,
+  "r1m": 0.0795847750865053,
+  "r3m": -0.11864406779661019,
+  "pos52": 0.5615763546798029,
   "hi52": 89100.0,
   "lo52": 28200.0,
-  "vol20": 451602.0,
-  "last_date": "2026-12-04"
+  "vol20": 432221.6,
+  "last_date": "2026-12-07"
  },
  "disclosures": [
   {
@@ -1333,14 +1333,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-06",
-   -234135.0,
-   246285.0,
-   -10950.0,
-   57800.0,
-   0.1361
-  ],
   [
    "2026-11-09",
    -102871.0,
@@ -1492,70 +1484,78 @@
    -26957.0,
    67400.0,
    0.1464
+  ],
+  [
+   "2026-12-04",
+   17955.0,
+   9294.0,
+   -26822.0,
+   64200.0,
+   0.14730000000000001
   ]
  ],
  "news": [
   {
    "date": "2026-12-07",
-   "time": "08:05",
-   "title": "NHN클라우드 광주 데이터센터 해킹…\"개인정보 유출은 미확인\"",
-   "source": "연합뉴스",
+   "time": "15:32",
+   "title": "광주 국가 AI 데이터센터 해킹…GPU 드라이버 취약점 뚫렸다",
+   "source": "한겨레",
+   "summary": "엔에이치엔(NHN)클라우드가 운영하는 광주 국가 인공지능(AI) 데이터센터가 해킹 공격을 받은 것으로 확인됐다. 이 데이터센터는 국내 주요 공공기관과 금융사 등에 클라우드 서비스를 제공하는 시설이다. 엔에이치엔클라우드는 지난달 29일부터...",
+   "url": "https://n.news.naver.com/mnews/article/028/0002835719",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "time": "15:05",
+   "title": "코스피 하락률 상위 20종목(직전 30분 기준)",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=NHN%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C%20%EA%B4%91%EC%A3%BC%20%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0%20%ED%95%B4%ED%82%B9%E2%80%A6%22%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%EC%9D%80%20%EB%AF%B8%ED%99%95%EC%9D%B8%22",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%ED%95%98%EB%9D%BD%EB%A5%A0%20%EC%83%81%EC%9C%84%2020%EC%A2%85%EB%AA%A9%28%EC%A7%81%EC%A0%84%2030%EB%B6%84%20%EA%B8%B0%EC%A4%80%29",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-07",
+   "time": "11:56",
+   "title": "NHN클라우드, 외부 해킹으로 광주 데이터센터 뚫려",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=NHN%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C%2C%20%EC%99%B8%EB%B6%80%20%ED%95%B4%ED%82%B9%EC%9C%BC%EB%A1%9C%20%EA%B4%91%EC%A3%BC%20%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0%20%EB%9A%AB%EB%A0%A4",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-07",
-   "time": "07:40",
-   "title": "데이터센터 짓는 크래프톤, NHN과 '동맹'일까 '경쟁'일까",
-   "source": "비즈워치",
-   "summary": "'인공지능(AI) 퍼스트'를 선언한 크래프톤이 자체 AI 데이터센터(이하 AIDC)를 짓는다. 그동안 크래프톤의 AI 인프라 운영을 맡아온 NHN과 관계 변화에도 이목이 쏠린다. 크래프톤은 AIDC를 전담할 자회사 '크래프톤 그리드'에 2500억원을 출자하고...",
-   "url": "https://n.news.naver.com/mnews/article/648/0000053313",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "time": "17:39",
-   "title": "원, 원체인 밸리데이터에 마브렉스 합류…블록체인 생태계 확대",
-   "source": "뉴스핌",
+   "time": "11:07",
+   "title": "NHN클라우드 광주 데이터센터 해킹…“피해 규모 조사 중”",
+   "source": "헤럴드경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9B%90%2C%20%EC%9B%90%EC%B2%B4%EC%9D%B8%20%EB%B0%B8%EB%A6%AC%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%97%90%20%EB%A7%88%EB%B8%8C%EB%A0%89%EC%8A%A4%20%ED%95%A9%EB%A5%98%E2%80%A6%EB%B8%94%EB%A1%9D%EC%B2%B4%EC%9D%B8%20%EC%83%9D%ED%83%9C%EA%B3%84%20%ED%99%95%EB%8C%80",
+   "url": "https://search.naver.com/search.naver?where=news&query=NHN%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C%20%EA%B4%91%EC%A3%BC%20%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0%20%ED%95%B4%ED%82%B9%E2%80%A6%E2%80%9C%ED%94%BC%ED%95%B4%20%EA%B7%9C%EB%AA%A8%20%EC%A1%B0%EC%82%AC%20%EC%A4%91%E2%80%9D",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-04",
-   "time": "10:52",
-   "title": "카카오게임즈, 청각장애인 문화 접근성 지원…3400만원 기부",
+   "date": "2026-12-07",
+   "time": "09:08",
+   "title": "NHN클라우드, 광주 클라우드 인프라 해킹당해…엔비디아 GPU 취약점 뚫려",
    "source": "뉴스핌",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%B9%B4%EC%B9%B4%EC%98%A4%EA%B2%8C%EC%9E%84%EC%A6%88%2C%20%EC%B2%AD%EA%B0%81%EC%9E%A5%EC%95%A0%EC%9D%B8%20%EB%AC%B8%ED%99%94%20%EC%A0%91%EA%B7%BC%EC%84%B1%20%EC%A7%80%EC%9B%90%E2%80%A63400%EB%A7%8C%EC%9B%90%20%EA%B8%B0%EB%B6%80",
+   "url": "https://search.naver.com/search.naver?where=news&query=NHN%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C%2C%20%EA%B4%91%EC%A3%BC%20%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C%20%EC%9D%B8%ED%94%84%EB%9D%BC%20%ED%95%B4%ED%82%B9%EB%8B%B9%ED%95%B4%E2%80%A6%EC%97%94%EB%B9%84%EB%94%94%EC%95%84%20GPU%20%EC%B7%A8%EC%95%BD%EC%A0%90%20%EB%9A%AB%EB%A0%A4",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-04",
-   "time": "09:35",
-   "title": "NHN, 토스서 '한게임 신맞고' 출시…이용자 접점 확대",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=NHN%2C%20%ED%86%A0%EC%8A%A4%EC%84%9C%20%27%ED%95%9C%EA%B2%8C%EC%9E%84%20%EC%8B%A0%EB%A7%9E%EA%B3%A0%27%20%EC%B6%9C%EC%8B%9C%E2%80%A6%EC%9D%B4%EC%9A%A9%EC%9E%90%20%EC%A0%91%EC%A0%90%20%ED%99%95%EB%8C%80",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-04",
-   "time": "09:31",
-   "title": "엔에이치엔, 토스에 '한게임 신맞고' 출시",
-   "source": "포모스",
-   "summary": "엔에이치엔은 토스의 앱인토스에 '한게임 신맞고'를 출시했다. 앱인토스 한게임 신맞고는 NHN이 오랜 기간 모바일 한게임 신맞고를 서비스하며 쌓아 온 운영 경험과 노하우를 바탕으로, 토스 이용 환경에 맞춰 새롭게 선보인 게임이다. 토스 이용자라면...",
-   "url": "https://n.news.naver.com/mnews/article/236/0000258410",
+   "date": "2026-12-07",
+   "time": "09:00",
+   "title": "NHN클라우드 광주 데이터센터 해킹…현재까지 개인정보 유출 미확인",
+   "source": "뉴스1",
+   "summary": "엔에이치엔(NHN)(181710)의 클라우드 자회사 NHN클라우드 데이터센터에서 해킹 사고가 발생했다. NHN클라우드는 지난 6일 공지를 통해 \"운영 중인 클라우드 서비스에서 외부인의 비인가 접근 및 악성코드 설치에 따른 보안 침해사고가 발생한 사실이...",
+   "url": "https://n.news.naver.com/mnews/article/421/0009329726",
    "impact": "중립",
    "auto": true
   }

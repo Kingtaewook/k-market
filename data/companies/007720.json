@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 450.0,
+   "op_income": 5.0,
+   "net_income": 5.0,
+   "op_margin": 0.0109,
+   "roe": -0.0652,
+   "debt_ratio": 0.5742
+  },
+  {
    "period": "2026.06",
    "revenue": 391.0,
    "op_income": -21.0,
@@ -35,31 +44,18 @@
    "op_margin": 0.035699999999999996,
    "roe": -0.125,
    "debt_ratio": 0.5963
-  },
-  {
-   "period": "2025.06",
-   "revenue": 458.0,
-   "op_income": 13.0,
-   "net_income": 9.0,
-   "op_margin": 0.0281,
-   "roe": -0.1219,
-   "debt_ratio": 0.6296
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 206.0,
-  "pbr": 0.41,
-  "roe": -0.061500000000000006,
-  "debt_ratio": 0.418,
-  "op_margin": -0.0525
+  "market_cap_eok": 235.0,
+  "pbr": 0.55,
+  "roe": -0.0652,
+  "debt_ratio": 0.5742,
+  "op_margin": 0.0109
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-21",
-   3518.0
-  ],
   [
    "2025-11-28",
    3454.0
@@ -273,13 +269,17 @@
    1005.0
   ],
   [
-   "2026-11-30",
-   1021.0
+   "2026-12-04",
+   1173.0
+  ],
+  [
+   "2026-12-07",
+   1168.0
   ]
  ],
  "code": "007720",
  "name": "소노스퀘어",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-30"
+ "as_of": "2026-12-07"
 }

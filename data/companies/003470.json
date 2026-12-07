@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 16308.0,
+   "op_income": 537.0,
+   "net_income": 436.0,
+   "op_margin": 0.0329,
+   "roe": 0.11199999999999999,
+   "debt_ratio": 10.0569
+  },
+  {
    "period": "2026.06",
    "revenue": 18072.0,
    "op_income": 865.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.0547,
    "roe": 0.045,
    "debt_ratio": 10.1912
-  },
-  {
-   "period": "2025.06",
-   "revenue": 8027.0,
-   "op_income": 268.0,
-   "net_income": 235.0,
-   "op_margin": 0.0334,
-   "roe": 0.0401,
-   "debt_ratio": 9.5777
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 7765.0,
-  "per": 4.42,
+  "market_cap_eok": 7890.0,
+  "per": 4.16,
   "pbr": 0.42,
-  "dividend_yield": 0.056600000000000004,
-  "roe": 0.1067,
-  "debt_ratio": 11.8974,
-  "op_margin": 0.0478
+  "dividend_yield": 0.0552,
+  "roe": 0.11199999999999999,
+  "debt_ratio": 10.0569,
+  "op_margin": 0.0329
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-21",
-   3700.0
-  ],
   [
    "2025-11-28",
    3730.0
@@ -275,13 +271,17 @@
    3880.0
   ],
   [
-   "2026-11-30",
-   4030.0
+   "2026-12-04",
+   4010.0
+  ],
+  [
+   "2026-12-07",
+   4095.0
   ]
  ],
  "code": "003470",
  "name": "유안타증권",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-30"
+ "as_of": "2026-12-07"
 }

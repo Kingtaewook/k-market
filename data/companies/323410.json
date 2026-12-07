@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 8809.0,
+   "op_income": 1918.0,
+   "net_income": 1417.0,
+   "op_margin": 0.2177,
+   "roe": 0.08539999999999999,
+   "debt_ratio": 10.892100000000001
+  },
+  {
    "period": "2026.06",
    "revenue": 8290.0,
    "op_income": 1940.0,
@@ -35,37 +44,24 @@
    "op_margin": 0.19760000000000003,
    "roe": 0.0698,
    "debt_ratio": 10.0183
-  },
-  {
-   "period": "2025.06",
-   "revenue": 7780.0,
-   "op_income": 1701.0,
-   "net_income": 1263.0,
-   "op_margin": 0.2187,
-   "roe": 0.0731,
-   "debt_ratio": 9.8375
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 108545.0,
-  "per": 19.92,
-  "cns_per": 17.98,
+  "market_cap_eok": 108783.0,
+  "per": 18.92,
+  "cns_per": 18.02,
   "cns_eps": 1265.0,
-  "pbr": 1.62,
-  "dividend_yield": 0.0204,
-  "target": 27800.0,
-  "recomm": 3.8,
-  "roe": 0.0818,
-  "debt_ratio": 10.3705,
-  "op_margin": 0.23399999999999999
+  "pbr": 1.61,
+  "dividend_yield": 0.0203,
+  "target": 27636.0,
+  "recomm": 3.73,
+  "roe": 0.08539999999999999,
+  "debt_ratio": 10.892100000000001,
+  "op_margin": 0.2177
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-21",
-   21250.0
-  ],
   [
    "2025-11-28",
    21650.0
@@ -279,13 +275,17 @@
    22400.0
   ],
   [
-   "2026-11-30",
-   22750.0
+   "2026-12-04",
+   22700.0
+  ],
+  [
+   "2026-12-07",
+   22800.0
   ]
  ],
  "code": "323410",
  "name": "카카오뱅크",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-30"
+ "as_of": "2026-12-07"
 }

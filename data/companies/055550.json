@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 116832.0,
+   "op_income": 19099.0,
+   "net_income": 16098.0,
+   "op_margin": 0.1635,
+   "roe": 0.0942,
+   "debt_ratio": 12.3428
+  },
+  {
    "period": "2026.06",
    "revenue": 150287.0,
    "op_income": 24763.0,
@@ -20,52 +29,39 @@
   },
   {
    "period": "2025.12",
-   "revenue": 158271.0,
+   "revenue": 313172.0,
    "op_income": 11103.0,
    "net_income": 5380.0,
-   "op_margin": 0.0702,
+   "op_margin": 0.0355,
    "roe": 0.0872,
    "debt_ratio": 12.019400000000001
   },
   {
    "period": "2025.09",
-   "revenue": 95148.0,
+   "revenue": 85526.0,
    "op_income": 19546.0,
    "net_income": 14522.0,
-   "op_margin": 0.2054,
+   "op_margin": 0.2285,
    "roe": 0.0855,
    "debt_ratio": 11.9246
-  },
-  {
-   "period": "2025.06",
-   "revenue": 144731.0,
-   "op_income": 20143.0,
-   "net_income": 15772.0,
-   "op_margin": 0.1392,
-   "roe": 0.08460000000000001,
-   "debt_ratio": 11.504000000000001
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 395790.0,
+  "market_cap_eok": 411066.0,
   "per": 7.65,
-  "cns_per": 6.95,
+  "cns_per": 7.22,
   "cns_eps": 12301.0,
-  "pbr": 0.67,
-  "dividend_yield": 0.037000000000000005,
+  "pbr": 0.69,
+  "dividend_yield": 0.0356,
   "target": 133550.0,
   "recomm": 4.0,
-  "roe": 0.0917,
-  "debt_ratio": 12.45,
-  "op_margin": 0.1648
+  "roe": 0.0942,
+  "debt_ratio": 12.3428,
+  "op_margin": 0.1635
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-21",
-   77000.0
-  ],
   [
    "2025-11-28",
    78000.0
@@ -279,13 +275,17 @@
    84000.0
   ],
   [
-   "2026-11-30",
-   85500.0
+   "2026-12-04",
+   87700.0
+  ],
+  [
+   "2026-12-07",
+   88800.0
   ]
  ],
  "code": "055550",
  "name": "신한지주",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-30"
+ "as_of": "2026-12-07"
 }

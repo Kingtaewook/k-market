@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 2.0,
+   "op_income": -54.0,
+   "net_income": -56.0,
+   "op_margin": -27.3261,
+   "roe": null,
+   "debt_ratio": 0.1183
+  },
+  {
    "period": "2026.06",
    "revenue": 28.0,
    "op_income": -48.0,
@@ -19,29 +28,29 @@
    "debt_ratio": 0.1978
   },
   {
-   "period": "2025.06",
-   "revenue": 35.0,
-   "op_income": -25.0,
-   "net_income": -8.0,
-   "op_margin": -0.7252,
+   "period": "2025.12",
+   "revenue": 36.0,
+   "op_income": -46.0,
+   "net_income": -531.0,
+   "op_margin": -1.2648000000000001,
    "roe": null,
-   "debt_ratio": null
+   "debt_ratio": 0.1858
   },
   {
-   "period": "2025.03",
-   "revenue": 5.0,
-   "op_income": -36.0,
-   "net_income": -35.0,
-   "op_margin": -7.7775,
+   "period": "2025.09",
+   "revenue": 3.0,
+   "op_income": -40.0,
+   "net_income": -55.0,
+   "op_margin": -11.4628,
    "roe": null,
    "debt_ratio": null
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1415.0,
-  "pbr": 7.53,
-  "debt_ratio": 0.2544,
-  "op_margin": -1.6888999999999998
+  "market_cap_eok": 1165.0,
+  "pbr": 3.73,
+  "debt_ratio": 0.1183,
+  "op_margin": -27.3261
  },
  "source": "네이버 증권",
  "unit": "억원",
@@ -99,13 +108,17 @@
    7450.0
   ],
   [
-   "2026-11-30",
-   7540.0
+   "2026-12-04",
+   6610.0
+  ],
+  [
+   "2026-12-07",
+   6210.0
   ]
  ],
  "code": "386380",
  "name": "스카이랩스",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-30"
+ "as_of": "2026-12-07"
 }

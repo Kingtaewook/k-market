@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 22.0,
+   "op_income": -43.0,
+   "net_income": -47.0,
+   "op_margin": -1.9347,
+   "roe": null,
+   "debt_ratio": 0.33630000000000004
+  },
+  {
    "period": "2026.06",
    "revenue": 169.0,
    "op_income": 7.0,
@@ -19,29 +28,29 @@
    "debt_ratio": 4.232200000000001
   },
   {
-   "period": "2025.06",
-   "revenue": 16.0,
-   "op_income": -53.0,
-   "net_income": -57.0,
-   "op_margin": -3.3538,
+   "period": "2025.12",
+   "revenue": 28.0,
+   "op_income": -11.0,
+   "net_income": 106.0,
+   "op_margin": -0.4106,
    "roe": null,
-   "debt_ratio": null
+   "debt_ratio": -1.2647
   },
   {
-   "period": "2025.03",
-   "revenue": 5.0,
-   "op_income": -63.0,
-   "net_income": -74.0,
-   "op_margin": -12.1,
+   "period": "2025.09",
+   "revenue": 18.0,
+   "op_income": -38.0,
+   "net_income": -50.0,
+   "op_margin": -2.1378,
    "roe": null,
    "debt_ratio": null
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 594.0,
-  "pbr": 7.37,
-  "debt_ratio": 1.8995,
-  "op_margin": 0.04019999999999999
+  "market_cap_eok": 500.0,
+  "pbr": 1.22,
+  "debt_ratio": 0.33630000000000004,
+  "op_margin": -1.9347
  },
  "source": "네이버 증권",
  "unit": "억원",
@@ -103,13 +112,17 @@
    10320.0
   ],
   [
-   "2026-11-30",
-   10250.0
+   "2026-12-04",
+   9530.0
+  ],
+  [
+   "2026-12-07",
+   8630.0
   ]
  ],
  "code": "417030",
  "name": "니어스랩",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-30"
+ "as_of": "2026-12-07"
 }

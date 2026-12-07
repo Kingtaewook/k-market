@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 64.0,
+   "op_income": 7.0,
+   "net_income": 2.0,
+   "op_margin": 0.11599999999999999,
+   "roe": null,
+   "debt_ratio": 0.4483
+  },
+  {
    "period": "2026.06",
    "revenue": 111.0,
    "op_income": 14.0,
@@ -19,30 +28,30 @@
    "debt_ratio": 0.669
   },
   {
-   "period": "2025.06",
-   "revenue": 84.0,
-   "op_income": 10.0,
-   "net_income": 8.0,
-   "op_margin": 0.1243,
+   "period": "2025.12",
+   "revenue": 70.0,
+   "op_income": 12.0,
+   "net_income": 11.0,
+   "op_margin": 0.1745,
    "roe": null,
-   "debt_ratio": null
+   "debt_ratio": 0.8422
   },
   {
-   "period": "2025.03",
-   "revenue": 28.0,
-   "op_income": -3.0,
-   "net_income": -6.0,
-   "op_margin": -0.1158,
+   "period": "2025.09",
+   "revenue": 55.0,
+   "op_income": 5.0,
+   "net_income": 3.0,
+   "op_margin": 0.0894,
    "roe": null,
    "debt_ratio": null
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1297.0,
-  "per": 57.34,
-  "pbr": 2.53,
-  "debt_ratio": 0.6920000000000001,
-  "op_margin": 0.128
+  "market_cap_eok": 1267.0,
+  "per": 56.03,
+  "pbr": 1.84,
+  "debt_ratio": 0.4483,
+  "op_margin": 0.11599999999999999
  },
  "source": "네이버 증권",
  "unit": "억원",
@@ -84,13 +93,17 @@
    10930.0
   ],
   [
-   "2026-11-30",
-   11410.0
+   "2026-12-04",
+   11740.0
+  ],
+  [
+   "2026-12-07",
+   11150.0
   ]
  ],
  "code": "468670",
  "name": "브릴스",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-30"
+ "as_of": "2026-12-07"
 }

@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 225.0,
+   "op_income": -14.0,
+   "net_income": 12.0,
+   "op_margin": -0.062,
+   "roe": -0.08130000000000001,
+   "debt_ratio": 0.718
+  },
+  {
    "period": "2026.06",
    "revenue": 317.0,
    "op_income": 43.0,
@@ -35,31 +44,18 @@
    "op_margin": 0.0104,
    "roe": -0.3357,
    "debt_ratio": 0.951
-  },
-  {
-   "period": "2025.06",
-   "revenue": 311.0,
-   "op_income": -5.0,
-   "net_income": -28.0,
-   "op_margin": -0.015600000000000001,
-   "roe": -0.3932,
-   "debt_ratio": 0.9044
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 183.0,
-  "pbr": 0.36,
-  "roe": -0.1416,
-  "debt_ratio": 0.7658,
-  "op_margin": 0.136
+  "market_cap_eok": 190.0,
+  "pbr": 0.37,
+  "roe": -0.08130000000000001,
+  "debt_ratio": 0.718,
+  "op_margin": -0.062
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-21",
-   3710.0
-  ],
   [
    "2025-11-28",
    3820.0
@@ -273,13 +269,17 @@
    2630.0
   ],
   [
-   "2026-11-30",
-   2575.0
+   "2026-12-04",
+   2670.0
+  ],
+  [
+   "2026-12-07",
+   2665.0
   ]
  ],
  "code": "065060",
  "name": "지엔코",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-30"
+ "as_of": "2026-12-07"
 }

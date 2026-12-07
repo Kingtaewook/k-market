@@ -1,12 +1,21 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 1090.0,
+   "op_income": -147.0,
+   "net_income": -599.0,
+   "op_margin": -0.1353,
+   "roe": -0.37439999999999996,
+   "debt_ratio": 1.5600999999999998
+  },
+  {
    "period": "2026.06",
    "revenue": 1023.0,
    "op_income": -116.0,
    "net_income": -278.0,
    "op_margin": -0.1131,
-   "roe": -0.3081,
+   "roe": -0.2816,
    "debt_ratio": 1.3756
   },
   {
@@ -15,51 +24,38 @@
    "op_income": -242.0,
    "net_income": -114.0,
    "op_margin": -0.2879,
-   "roe": -0.2638,
+   "roe": -0.2463,
    "debt_ratio": 1.2795
   },
   {
    "period": "2025.12",
    "revenue": 902.0,
-   "op_income": -293.0,
-   "net_income": -710.0,
-   "op_margin": -0.32439999999999997,
-   "roe": -0.1353,
+   "op_income": -195.0,
+   "net_income": -622.0,
+   "op_margin": -0.21660000000000001,
+   "roe": -0.1167,
    "debt_ratio": 1.3025
   },
   {
    "period": "2025.09",
    "revenue": 903.0,
-   "op_income": -272.0,
-   "net_income": -365.0,
-   "op_margin": -0.3015,
-   "roe": -0.3369,
+   "op_income": -243.0,
+   "net_income": -329.0,
+   "op_margin": -0.2687,
+   "roe": -0.33020000000000005,
    "debt_ratio": 1.0352
-  },
-  {
-   "period": "2025.06",
-   "revenue": 641.0,
-   "op_income": 9.0,
-   "net_income": -167.0,
-   "op_margin": 0.0148,
-   "roe": -0.433,
-   "debt_ratio": 0.9834
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 2235.0,
-  "pbr": 0.51,
-  "roe": -0.3081,
-  "debt_ratio": 1.3756,
-  "op_margin": -0.1131
+  "market_cap_eok": 1784.0,
+  "pbr": 0.52,
+  "roe": -0.37439999999999996,
+  "debt_ratio": 1.5600999999999998,
+  "op_margin": -0.1353
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-21",
-   61900.0
-  ],
   [
    "2025-11-28",
    76000.0
@@ -273,13 +269,17 @@
    10610.0
   ],
   [
-   "2026-11-30",
-   10200.0
+   "2026-12-04",
+   8290.0
+  ],
+  [
+   "2026-12-07",
+   8140.0
   ]
  ],
  "code": "348370",
  "name": "엔켐",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-30"
+ "as_of": "2026-12-07"
 }

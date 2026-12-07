@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 152.0,
+   "op_income": -8.0,
+   "net_income": -23.0,
+   "op_margin": -0.0535,
+   "roe": -0.6213000000000001,
+   "debt_ratio": 1.9997999999999998
+  },
+  {
    "period": "2026.06",
    "revenue": 143.0,
    "op_income": -6.0,
@@ -35,23 +44,14 @@
    "op_margin": -0.0104,
    "roe": 0.2027,
    "debt_ratio": 3.8756
-  },
-  {
-   "period": "2025.06",
-   "revenue": 150.0,
-   "op_income": 21.0,
-   "net_income": 14.0,
-   "op_margin": 0.139,
-   "roe": 0.2048,
-   "debt_ratio": 3.7481
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 392.0,
-  "pbr": 1.09,
-  "roe": -0.5042,
-  "debt_ratio": 1.8984,
-  "op_margin": -0.0408,
+  "market_cap_eok": 415.0,
+  "pbr": 1.24,
+  "roe": -0.6213000000000001,
+  "debt_ratio": 1.9997999999999998,
+  "op_margin": -0.0535,
   "per": 25.24
  },
  "source": "네이버 증권",
@@ -170,13 +170,17 @@
    5080.0
   ],
   [
-   "2026-11-30",
-   5300.0
+   "2026-12-04",
+   5660.0
+  ],
+  [
+   "2026-12-07",
+   5610.0
   ]
  ],
  "code": "288180",
  "name": "케이피항공산업",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-30"
+ "as_of": "2026-12-07"
 }

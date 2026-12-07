@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 28968.0,
+   "op_income": 1636.0,
+   "net_income": 1268.0,
+   "op_margin": 0.0565,
+   "roe": 0.0681,
+   "debt_ratio": 15.0025
+  },
+  {
    "period": "2026.06",
    "revenue": 41720.0,
    "op_income": 1827.0,
@@ -20,7 +29,7 @@
   },
   {
    "period": "2025.12",
-   "revenue": 22552.0,
+   "revenue": 22553.0,
    "op_income": 199.0,
    "net_income": 144.0,
    "op_margin": 0.0088,
@@ -35,37 +44,24 @@
    "op_margin": 0.0928,
    "roe": 0.0645,
    "debt_ratio": 14.9168
-  },
-  {
-   "period": "2025.06",
-   "revenue": 22718.0,
-   "op_income": 1986.0,
-   "net_income": 1593.0,
-   "op_margin": 0.0874,
-   "roe": 0.0625,
-   "debt_ratio": 14.8975
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 24895.0,
-  "per": 5.9,
-  "cns_per": 5.48,
+  "market_cap_eok": 25671.0,
+  "per": 6.07,
+  "cns_per": 5.65,
   "cns_eps": 2867.0,
-  "pbr": 0.39,
-  "dividend_yield": 0.0455,
+  "pbr": 0.4,
+  "dividend_yield": 0.0433,
   "target": 23067.0,
   "recomm": 4.0,
-  "roe": 0.0691,
-  "debt_ratio": 15.363499999999998,
-  "op_margin": 0.0438
+  "roe": 0.0681,
+  "debt_ratio": 15.0025,
+  "op_margin": 0.0565
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-21",
-   14120.0
-  ],
   [
    "2025-11-28",
    14300.0
@@ -279,13 +275,17 @@
    15320.0
   ],
   [
-   "2026-11-30",
-   15720.0
+   "2026-12-04",
+   16350.0
+  ],
+  [
+   "2026-12-07",
+   16210.0
   ]
  ],
  "code": "139130",
  "name": "iM금융지주",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-30"
+ "as_of": "2026-12-07"
 }

@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 323.0,
+   "op_income": 16.0,
+   "net_income": 16.0,
+   "op_margin": 0.0481,
+   "roe": -0.0003,
+   "debt_ratio": 0.1441
+  },
+  {
    "period": "2026.06",
    "revenue": 289.0,
    "op_income": 0.0,
@@ -35,31 +44,18 @@
    "op_margin": 0.0462,
    "roe": -0.0062,
    "debt_ratio": 0.1445
-  },
-  {
-   "period": "2025.06",
-   "revenue": 275.0,
-   "op_income": -1.0,
-   "net_income": 8.0,
-   "op_margin": -0.0043,
-   "roe": 0.0023,
-   "debt_ratio": 0.1367
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 368.0,
-  "pbr": 0.01,
-  "roe": -0.0024,
-  "debt_ratio": 0.1323,
-  "op_margin": 0.0004
+  "market_cap_eok": 540.0,
+  "pbr": 0.05,
+  "roe": -0.0003,
+  "debt_ratio": 0.1441,
+  "op_margin": 0.0481
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-21",
-   10305.0
-  ],
   [
    "2025-11-28",
    10205.0
@@ -273,13 +269,17 @@
    1045.0
   ],
   [
-   "2026-11-30",
-   1124.0
+   "2026-12-04",
+   1610.0
+  ],
+  [
+   "2026-12-07",
+   1652.0
   ]
  ],
  "code": "900270",
  "name": "헝셩그룹",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-30"
+ "as_of": "2026-12-07"
 }

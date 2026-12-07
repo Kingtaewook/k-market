@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 214.0,
+   "op_income": -11.0,
+   "net_income": -12.0,
+   "op_margin": -0.049699999999999994,
+   "roe": -0.2248,
+   "debt_ratio": 0.8371
+  },
+  {
    "period": "2026.06",
    "revenue": 205.0,
    "op_income": -20.0,
@@ -20,46 +29,33 @@
   },
   {
    "period": "2025.12",
-   "revenue": 12.0,
-   "op_income": -21.0,
+   "revenue": 21.0,
+   "op_income": -25.0,
    "net_income": -21.0,
-   "op_margin": -1.7119,
+   "op_margin": -1.2173,
    "roe": -0.21789999999999998,
    "debt_ratio": 0.3164
   },
   {
    "period": "2025.09",
-   "revenue": 100.0,
-   "op_income": -21.0,
+   "revenue": 97.0,
+   "op_income": -20.0,
    "net_income": -21.0,
-   "op_margin": -0.2126,
+   "op_margin": -0.2101,
    "roe": -0.2336,
    "debt_ratio": 0.38439999999999996
-  },
-  {
-   "period": "2025.06",
-   "revenue": 113.0,
-   "op_income": -19.0,
-   "net_income": -20.0,
-   "op_margin": -0.1672,
-   "roe": -0.2369,
-   "debt_ratio": 0.35969999999999996
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 246.0,
-  "pbr": 1.03,
-  "roe": -0.25730000000000003,
-  "debt_ratio": 0.9477,
-  "op_margin": -0.0967
+  "market_cap_eok": 242.0,
+  "pbr": 1.04,
+  "roe": -0.2248,
+  "debt_ratio": 0.8371,
+  "op_margin": -0.049699999999999994
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-21",
-   4190.0
-  ],
   [
    "2025-11-28",
    4385.0
@@ -273,13 +269,17 @@
    1460.0
   ],
   [
-   "2026-11-30",
-   1492.0
+   "2026-12-04",
+   1490.0
+  ],
+  [
+   "2026-12-07",
+   1465.0
   ]
  ],
  "code": "432430",
  "name": "와이랩",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-30"
+ "as_of": "2026-12-07"
 }

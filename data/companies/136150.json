@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 86.0,
+   "op_income": 4.0,
+   "net_income": -14.0,
+   "op_margin": 0.0438,
+   "roe": -0.0007000000000000001,
+   "debt_ratio": 0.6201
+  },
+  {
    "period": "2026.06",
    "revenue": 100.0,
    "op_income": 5.0,
@@ -35,32 +44,19 @@
    "op_margin": -0.2377,
    "roe": null,
    "debt_ratio": 0.43450000000000005
-  },
-  {
-   "period": "2025.06",
-   "revenue": 69.0,
-   "op_income": -21.0,
-   "net_income": -31.0,
-   "op_margin": -0.3024,
-   "roe": null,
-   "debt_ratio": 0.4476
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 550.0,
+  "market_cap_eok": 544.0,
   "per": 69.4,
-  "pbr": 1.13,
-  "roe": 0.0147,
-  "debt_ratio": 0.5357,
-  "op_margin": 0.0545
+  "pbr": 1.15,
+  "roe": -0.0007000000000000001,
+  "debt_ratio": 0.6201,
+  "op_margin": 0.0438
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-21",
-   18830.0
-  ],
   [
    "2025-11-28",
    19050.0
@@ -274,13 +270,17 @@
    6060.0
   ],
   [
-   "2026-11-30",
-   6560.0
+   "2026-12-04",
+   6730.0
+  ],
+  [
+   "2026-12-07",
+   6490.0
   ]
  ],
  "code": "136150",
  "name": "원일티엔아이",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-30"
+ "as_of": "2026-12-07"
 }

@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 213.0,
+   "op_income": 14.0,
+   "net_income": -2.0,
+   "op_margin": 0.0655,
+   "roe": 0.0712,
+   "debt_ratio": 1.7793
+  },
+  {
    "period": "2026.06",
    "revenue": 147.0,
    "op_income": 24.0,
@@ -35,32 +44,19 @@
    "op_margin": -0.0361,
    "roe": -0.1356,
    "debt_ratio": 1.5026
-  },
-  {
-   "period": "2025.06",
-   "revenue": 121.0,
-   "op_income": -18.0,
-   "net_income": -36.0,
-   "op_margin": -0.15,
-   "roe": -0.09359999999999999,
-   "debt_ratio": 1.4969999999999999
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 394.0,
+  "market_cap_eok": 395.0,
   "per": 9.09,
   "pbr": 0.62,
-  "roe": 0.0665,
-  "debt_ratio": 1.8352000000000002,
-  "op_margin": 0.1632
+  "roe": 0.0712,
+  "debt_ratio": 1.7793,
+  "op_margin": 0.0655
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-21",
-   2280.0
-  ],
   [
    "2025-11-28",
    2370.0
@@ -274,13 +270,17 @@
    1365.0
   ],
   [
-   "2026-11-30",
-   1372.0
+   "2026-12-04",
+   1376.0
+  ],
+  [
+   "2026-12-07",
+   1373.0
   ]
  ],
  "code": "361570",
  "name": "알비더블유",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-30"
+ "as_of": "2026-12-07"
 }

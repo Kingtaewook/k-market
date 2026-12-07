@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 108.0,
+   "op_income": -39.0,
+   "net_income": -49.0,
+   "op_margin": -0.3652,
+   "roe": -0.1746,
+   "debt_ratio": 1.1464
+  },
+  {
    "period": "2026.06",
    "revenue": 95.0,
    "op_income": -27.0,
@@ -35,31 +44,18 @@
    "op_margin": -0.0825,
    "roe": -0.0623,
    "debt_ratio": 0.6143
-  },
-  {
-   "period": "2025.06",
-   "revenue": 53.0,
-   "op_income": -20.0,
-   "net_income": -22.0,
-   "op_margin": -0.386,
-   "roe": -0.0775,
-   "debt_ratio": 0.4829
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 276.0,
+  "market_cap_eok": 272.0,
   "pbr": 0.48,
-  "roe": -0.1016,
-  "debt_ratio": 0.9568000000000001,
-  "op_margin": -0.2832
+  "roe": -0.1746,
+  "debt_ratio": 1.1464,
+  "op_margin": -0.3652
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-21",
-   1690.0
-  ],
   [
    "2025-11-28",
    1673.0
@@ -273,13 +269,17 @@
    882.0
   ],
   [
-   "2026-11-30",
-   937.0
+   "2026-12-04",
+   926.0
+  ],
+  [
+   "2026-12-07",
+   923.0
   ]
  ],
  "code": "271830",
  "name": "팸텍",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-30"
+ "as_of": "2026-12-07"
 }

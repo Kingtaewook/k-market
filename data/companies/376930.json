@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 5.0,
+   "op_income": -45.0,
+   "net_income": -51.0,
+   "op_margin": -8.826,
+   "roe": -2.3009,
+   "debt_ratio": 0.6507999999999999
+  },
+  {
    "period": "2026.06",
    "revenue": 10.0,
    "op_income": -48.0,
@@ -35,31 +44,18 @@
    "op_margin": -3.6393,
    "roe": -1.1869,
    "debt_ratio": 2.7854
-  },
-  {
-   "period": "2025.06",
-   "revenue": 14.0,
-   "op_income": -50.0,
-   "net_income": -53.0,
-   "op_margin": -3.5721,
-   "roe": -0.9714,
-   "debt_ratio": 1.7456
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 212.0,
-  "pbr": 1.17,
-  "roe": -1.454,
-  "debt_ratio": 0.5784,
-  "op_margin": -4.7616000000000005
+  "market_cap_eok": 200.0,
+  "pbr": 1.6,
+  "roe": -2.3009,
+  "debt_ratio": 0.6507999999999999,
+  "op_margin": -8.826
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-21",
-   12000.0
-  ],
   [
    "2025-11-28",
    12500.0
@@ -273,13 +269,17 @@
    1868.0
   ],
   [
-   "2026-11-30",
-   1868.0
+   "2026-12-04",
+   1770.0
+  ],
+  [
+   "2026-12-07",
+   1764.0
   ]
  ],
  "code": "376930",
  "name": "노을",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-30"
+ "as_of": "2026-12-07"
 }

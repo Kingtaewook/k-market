@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 8850.0,
+   "op_income": 348.0,
+   "net_income": 546.0,
+   "op_margin": 0.0393,
+   "roe": 0.0204,
+   "debt_ratio": 1.4606999999999999
+  },
+  {
    "period": "2026.06",
    "revenue": 9139.0,
    "op_income": 567.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.0766,
    "roe": 0.0479,
    "debt_ratio": 1.2451
-  },
-  {
-   "period": "2025.06",
-   "revenue": 8282.0,
-   "op_income": 547.0,
-   "net_income": 458.0,
-   "op_margin": 0.066,
-   "roe": 0.0319,
-   "debt_ratio": 1.2604
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 2948.0,
-  "per": 20.96,
+  "market_cap_eok": 2994.0,
+  "per": 21.28,
   "pbr": 0.46,
-  "dividend_yield": 0.3045,
-  "roe": 0.0333,
-  "debt_ratio": 1.4678,
-  "op_margin": 0.062
+  "dividend_yield": 0.2956,
+  "roe": 0.0204,
+  "debt_ratio": 1.4606999999999999,
+  "op_margin": 0.0393
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-21",
-   4660.0
-  ],
   [
    "2025-11-28",
    4520.0
@@ -275,13 +271,17 @@
    4445.0
   ],
   [
-   "2026-11-30",
-   4570.0
+   "2026-12-04",
+   4645.0
+  ],
+  [
+   "2026-12-07",
+   4640.0
   ]
  ],
  "code": "035810",
  "name": "이지홀딩스",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-30"
+ "as_of": "2026-12-07"
 }

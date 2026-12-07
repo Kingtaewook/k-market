@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 520.0,
+   "op_income": -44.0,
+   "net_income": -211.0,
+   "op_margin": -0.0852,
+   "roe": -0.07,
+   "debt_ratio": 1.4406
+  },
+  {
    "period": "2026.06",
    "revenue": 165.0,
    "op_income": -110.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.1369,
    "roe": 0.1471,
    "debt_ratio": 0.6374
-  },
-  {
-   "period": "2025.06",
-   "revenue": 1590.0,
-   "op_income": 194.0,
-   "net_income": 67.0,
-   "op_margin": 0.122,
-   "roe": 0.1137,
-   "debt_ratio": 0.7337
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1488.0,
+  "market_cap_eok": 1491.0,
   "per": 8.34,
-  "pbr": 0.69,
-  "dividend_yield": 0.051,
-  "roe": 0.0834,
-  "debt_ratio": 1.0308,
-  "op_margin": -0.6689
+  "pbr": 0.78,
+  "dividend_yield": 0.0496,
+  "roe": -0.07,
+  "debt_ratio": 1.4406,
+  "op_margin": -0.0852
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-21",
-   13500.0
-  ],
   [
    "2025-11-28",
    14410.0
@@ -275,13 +271,17 @@
    9900.0
   ],
   [
-   "2026-11-30",
-   10140.0
+   "2026-12-04",
+   10200.0
+  ],
+  [
+   "2026-12-07",
+   10160.0
   ]
  ],
  "code": "083930",
  "name": "아바코",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-30"
+ "as_of": "2026-12-07"
 }

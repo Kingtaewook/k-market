@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 231.0,
+   "op_income": 40.0,
+   "net_income": 28.0,
+   "op_margin": 0.1745,
+   "roe": null,
+   "debt_ratio": 1.3483
+  },
+  {
    "period": "2026.06",
    "revenue": 220.0,
    "op_income": 54.0,
@@ -8,6 +17,24 @@
    "op_margin": 0.2469,
    "roe": null,
    "debt_ratio": 1.3880000000000001
+  },
+  {
+   "period": "2025.12",
+   "revenue": 159.0,
+   "op_income": 19.0,
+   "net_income": 17.0,
+   "op_margin": 0.1201,
+   "roe": null,
+   "debt_ratio": 1.4703
+  },
+  {
+   "period": "2025.09",
+   "revenue": 132.0,
+   "op_income": 10.0,
+   "net_income": 7.0,
+   "op_margin": 0.0723,
+   "roe": null,
+   "debt_ratio": null
   },
   {
    "period": "2025.06",
@@ -20,11 +47,11 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1015.0,
-  "per": 32.16,
-  "pbr": 2.36,
-  "debt_ratio": 1.3880000000000001,
-  "op_margin": 0.2469
+  "market_cap_eok": 957.0,
+  "per": 30.32,
+  "pbr": 2.07,
+  "debt_ratio": 1.3483,
+  "op_margin": 0.1745
  },
  "source": "네이버 증권",
  "unit": "억원",
@@ -38,13 +65,17 @@
    6180.0
   ],
   [
-   "2026-11-30",
-   7010.0
+   "2026-12-04",
+   7000.0
+  ],
+  [
+   "2026-12-07",
+   6610.0
   ]
  ],
  "code": "345290",
  "name": "영광와이케이엠씨",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-30"
+ "as_of": "2026-12-07"
 }

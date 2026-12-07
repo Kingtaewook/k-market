@@ -1,12 +1,21 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 342.0,
+   "op_income": 7.0,
+   "net_income": 7.0,
+   "op_margin": 0.0217,
+   "roe": 0.2918,
+   "debt_ratio": 0.36479999999999996
+  },
+  {
    "period": "2026.06",
    "revenue": 308.0,
    "op_income": 10.0,
    "net_income": 19.0,
    "op_margin": 0.0317,
-   "roe": 0.45380000000000004,
+   "roe": 0.4531,
    "debt_ratio": 0.3635
   },
   {
@@ -15,7 +24,7 @@
    "op_income": 14.0,
    "net_income": 14.0,
    "op_margin": 0.053399999999999996,
-   "roe": 0.49689999999999995,
+   "roe": 0.49560000000000004,
    "debt_ratio": 0.5077
   },
   {
@@ -23,44 +32,31 @@
    "revenue": 273.0,
    "op_income": 12.0,
    "net_income": 30.0,
-   "op_margin": 0.0449,
-   "roe": 0.4509,
+   "op_margin": 0.043899999999999995,
+   "roe": 0.4496,
    "debt_ratio": 0.539
   },
   {
    "period": "2025.09",
    "revenue": 305.0,
-   "op_income": 11.0,
-   "net_income": 35.0,
-   "op_margin": 0.037599999999999995,
-   "roe": -0.1313,
+   "op_income": 12.0,
+   "net_income": 36.0,
+   "op_margin": 0.0379,
+   "roe": -0.1308,
    "debt_ratio": 0.9051
-  },
-  {
-   "period": "2025.06",
-   "revenue": 290.0,
-   "op_income": 17.0,
-   "net_income": 19.0,
-   "op_margin": 0.0593,
-   "roe": -0.375,
-   "debt_ratio": 1.475
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 185.0,
-  "per": 2.2,
-  "pbr": 0.67,
-  "roe": 0.45380000000000004,
-  "debt_ratio": 0.3635,
-  "op_margin": 0.0317
+  "market_cap_eok": 175.0,
+  "per": 2.52,
+  "pbr": 0.62,
+  "roe": 0.2918,
+  "debt_ratio": 0.36479999999999996,
+  "op_margin": 0.0217
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-21",
-   2895.0
-  ],
   [
    "2025-11-28",
    2895.0
@@ -274,13 +270,17 @@
    1170.0
   ],
   [
-   "2026-11-30",
-   1162.0
+   "2026-12-04",
+   1198.0
+  ],
+  [
+   "2026-12-07",
+   1101.0
   ]
  ],
  "code": "065150",
  "name": "대산F&B",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-30"
+ "as_of": "2026-12-07"
 }

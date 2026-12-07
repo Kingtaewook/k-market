@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 13.0,
+   "op_income": -28.0,
+   "net_income": -26.0,
+   "op_margin": -2.0772,
+   "roe": -0.6282,
+   "debt_ratio": 0.3143
+  },
+  {
    "period": "2026.06",
    "revenue": 35.0,
    "op_income": -19.0,
@@ -35,31 +44,18 @@
    "op_margin": -1.8071000000000002,
    "roe": null,
    "debt_ratio": 1.4286
-  },
-  {
-   "period": "2025.06",
-   "revenue": 20.0,
-   "op_income": -13.0,
-   "net_income": -13.0,
-   "op_margin": -0.6581,
-   "roe": null,
-   "debt_ratio": 1.1006
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 2037.0,
-  "pbr": 8.24,
-  "roe": -0.5035000000000001,
-  "debt_ratio": 0.2921,
-  "op_margin": -0.5382
+  "market_cap_eok": 1941.0,
+  "pbr": 8.77,
+  "roe": -0.6282,
+  "debt_ratio": 0.3143,
+  "op_margin": -2.0772
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-21",
-   30311.0
-  ],
   [
    "2025-11-28",
    33613.0
@@ -273,13 +269,17 @@
    12720.0
   ],
   [
-   "2026-11-30",
-   13350.0
+   "2026-12-04",
+   13010.0
+  ],
+  [
+   "2026-12-07",
+   12720.0
   ]
  ],
  "code": "494120",
  "name": "큐리오시스",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-30"
+ "as_of": "2026-12-07"
 }

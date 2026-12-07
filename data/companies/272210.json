@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-27",
-   46350.0
-  ],
-  [
    "2025-11-28",
    46200.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-04",
-   62500.0
+   63800.0
+  ],
+  [
+   "2026-12-07",
+   63100.0
   ]
  ],
  "price": {
-  "close": 62500.0,
-  "r1m": -0.007936507936507908,
-  "r3m": -0.09156976744186052,
-  "pos52": 0.13399857448325017,
+  "close": 63100.0,
+  "r1m": 0.251984126984127,
+  "r3m": -0.10623229461756378,
+  "pos52": 0.1382751247327156,
   "hi52": 184000.0,
   "lo52": 43700.0,
-  "vol20": 599122.4,
-  "last_date": "2026-12-04"
+  "vol20": 591690.8,
+  "last_date": "2026-12-07"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 118075.0,
-  "per": 160.26,
-  "pbr": 2.85,
-  "dividend_yield": 0.0073,
+  "market_cap_eok": 119208.0,
+  "per": 161.79,
+  "pbr": 2.88,
+  "dividend_yield": 0.008,
   "roe": 0.0166,
   "debt_ratio": 1.4071,
   "op_margin": 0.1192,
-  "cns_per": 105.4,
+  "cns_per": 106.41,
   "cns_eps": 593.0,
   "target": 95250.0,
   "recomm": 3.88
@@ -1075,72 +1075,76 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-06",
-   "time": "09:00",
-   "title": "한화시스템·LIG D&A, 나토 인증 확보…유럽 공급망 공략 시동",
-   "source": "블로터",
-   "summary": "한화시스템과 LIG디펜스앤에어로스페이스(LIG D&A)가 북대서양조약기구(나토) 품질보증 인증을 연달아 확보했다. 당장 수주로 이어지는 성과라기보다 유럽 방산 공급망에 들어가기 위한 자격 요건을 갖춘 것으로 풀이된다. 가격과 성능을 겨루기...",
-   "url": "https://n.news.naver.com/mnews/article/293/0000094333",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-06",
-   "time": "06:35",
-   "title": "잘나가던 K방산 '고비'…수주 급감\u001a시총 약 100조원 감소",
-   "source": "연합뉴스",
+   "date": "2026-12-07",
+   "time": "15:31",
+   "title": "한화시스템, 정찰위성 '납품' 넘어 '운영'해 데이터 판매키로",
+   "source": "뉴스핌",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9E%98%EB%82%98%EA%B0%80%EB%8D%98%20K%EB%B0%A9%EC%82%B0%20%27%EA%B3%A0%EB%B9%84%27%E2%80%A6%EC%88%98%EC%A3%BC%20%EA%B8%89%EA%B0%90%1A%EC%8B%9C%EC%B4%9D%20%EC%95%BD%20100%EC%A1%B0%EC%9B%90%20%EA%B0%90%EC%86%8C",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%8B%9C%EC%8A%A4%ED%85%9C%2C%20%EC%A0%95%EC%B0%B0%EC%9C%84%EC%84%B1%20%27%EB%82%A9%ED%92%88%27%20%EB%84%98%EC%96%B4%20%27%EC%9A%B4%EC%98%81%27%ED%95%B4%20%EB%8D%B0%EC%9D%B4%ED%84%B0%20%ED%8C%90%EB%A7%A4%ED%82%A4%EB%A1%9C",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-05",
-   "time": "23:02",
-   "title": "한화시스템, 국방과학硏과 'SAR 군집위성' 개발 계약",
-   "source": "세계일보",
-   "summary": "한화시스템이 국방과학연구소와 초소형 위성체계 합성개구레이다(SAR) 군집위성 개발 계약을 맺었다고 4일 공시했다. 계약 금액은 3350억원으로, 최근 매출액 대비 9.14% 수준이다. 계약 기간은 2031년 11월까지다. 한화시스템 제주우주센터 로비에...",
-   "url": "https://n.news.naver.com/mnews/article/022/0004180724",
+   "date": "2026-12-07",
+   "time": "14:57",
+   "title": "한화오션 '칠레 맞춤' 잠수함 공개..정부, 금융지원 거들어",
+   "source": "파이낸셜",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98%20%27%EC%B9%A0%EB%A0%88%20%EB%A7%9E%EC%B6%A4%27%20%EC%9E%A0%EC%88%98%ED%95%A8%20%EA%B3%B5%EA%B0%9C..%EC%A0%95%EB%B6%80%2C%20%EA%B8%88%EC%9C%B5%EC%A7%80%EC%9B%90%20%EA%B1%B0%EB%93%A4%EC%96%B4",
    "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "time": null,
-   "title": "단일판매ㆍ공급계약체결",
-   "source": "DART 공시",
-   "summary": "한화시스템",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800096",
-   "impact": "긍정",
    "auto": true,
-   "kind": "공시"
+   "kind": "뉴스"
   },
   {
-   "date": "2026-12-04",
-   "time": "18:20",
-   "title": "한화시스템, '하늘의 눈' SAR 군집위성 개발 본계약 체결",
-   "source": "머니투데이",
-   "summary": "한화시스템이 국방연구소와 초소형 합성개구레이더(SAR) 군집위성 개발 사업의 본계약을 체결했다고 4일 공시했다. 앞서 한화시스템은 지난 10월 말 해당 사업의 우선협상대상자로 선정된 바 있다. 계약 규모는 3349억원으로 지난해 연결 기준...",
-   "url": "https://n.news.naver.com/mnews/article/008/0005451024",
+   "date": "2026-12-07",
+   "time": "14:11",
+   "title": "KAI, 국제지상군방위산업전 참가…유무인복합체계 기술 공개",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=KAI%2C%20%EA%B5%AD%EC%A0%9C%EC%A7%80%EC%83%81%EA%B5%B0%EB%B0%A9%EC%9C%84%EC%82%B0%EC%97%85%EC%A0%84%20%EC%B0%B8%EA%B0%80%E2%80%A6%EC%9C%A0%EB%AC%B4%EC%9D%B8%EB%B3%B5%ED%95%A9%EC%B2%B4%EA%B3%84%20%EA%B8%B0%EC%88%A0%20%EA%B3%B5%EA%B0%9C",
    "impact": "중립",
-   "auto": true
+   "auto": true,
+   "kind": "뉴스"
   },
   {
-   "date": "2026-12-04",
-   "time": "16:26",
-   "title": "국방반도체산업 생태계 조성을 위한 법 제도 개선 현장 간담회",
-   "source": "연합뉴스",
-   "summary": "조원철 법제처장이 4일 경기 성남시 한화시스템 R&D센터에서 국방반도체산업 생태계 조성을 위한 법 제도 개선 현장 간담회를 마친 뒤 참석자들과 기념 촬영하고 있다. 2026.12.4 [법제처 제공. 재판매 및 DB 금지]",
-   "url": "https://n.news.naver.com/mnews/article/001/0016481520",
-   "impact": "긍정",
-   "auto": true
+   "date": "2026-12-07",
+   "time": "12:30",
+   "title": "한화오션, 칠레 해군에 맞춤형 호위함·잠수함 제안…교두보 마련",
+   "source": "매일경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98%2C%20%EC%B9%A0%EB%A0%88%20%ED%95%B4%EA%B5%B0%EC%97%90%20%EB%A7%9E%EC%B6%A4%ED%98%95%20%ED%98%B8%EC%9C%84%ED%95%A8%C2%B7%EC%9E%A0%EC%88%98%ED%95%A8%20%EC%A0%9C%EC%95%88%E2%80%A6%EA%B5%90%EB%91%90%EB%B3%B4%20%EB%A7%88%EB%A0%A8",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-07",
+   "time": "11:32",
+   "title": "한화·LIG, K-DEX서 핵심 방산 설루션 공개",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%C2%B7LIG%2C%20K-DEX%EC%84%9C%20%ED%95%B5%EC%8B%AC%20%EB%B0%A9%EC%82%B0%20%EC%84%A4%EB%A3%A8%EC%85%98%20%EA%B3%B5%EA%B0%9C",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-07",
+   "time": "11:00",
+   "title": "국토부 “2028년 UAM 초기 서비스 시작”",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B5%AD%ED%86%A0%EB%B6%80%20%E2%80%9C2028%EB%85%84%20UAM%20%EC%B4%88%EA%B8%B0%20%EC%84%9C%EB%B9%84%EC%8A%A4%20%EC%8B%9C%EC%9E%91%E2%80%9D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
   }
  ],
  "code": "272210",
  "name": "한화시스템",
  "market": "KOSPI",
- "as_of": "2026-12-04",
+ "as_of": "2026-12-07",
  "disclosures": [
   {
    "date": "2026-12-04",
@@ -1162,14 +1166,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-06",
-   125745.0,
-   -56863.0,
-   -67186.0,
-   50400.0,
-   0.09230000000000001
-  ],
   [
    "2026-11-09",
    32418.0,
@@ -1321,6 +1317,14 @@
    -199602.0,
    68200.0,
    0.09759999999999999
+  ],
+  [
+   "2026-12-04",
+   -16019.0,
+   16347.0,
+   -498.0,
+   63800.0,
+   0.09720000000000001
   ]
  ],
  "tracked": true

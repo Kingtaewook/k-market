@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 34.0,
+   "op_income": -3.0,
+   "net_income": -3.0,
+   "op_margin": -0.0958,
+   "roe": -0.0564,
+   "debt_ratio": 0.0727
+  },
+  {
    "period": "2026.06",
    "revenue": 29.0,
    "op_income": -3.0,
@@ -35,31 +44,18 @@
    "op_margin": 0.0731,
    "roe": 0.0415,
    "debt_ratio": 0.0718
-  },
-  {
-   "period": "2025.06",
-   "revenue": 36.0,
-   "op_income": 1.0,
-   "net_income": 1.0,
-   "op_margin": 0.023700000000000002,
-   "roe": 0.0559,
-   "debt_ratio": 0.0601
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 170.0,
+  "market_cap_eok": 167.0,
   "pbr": 1.0,
-  "roe": -0.0179,
-  "debt_ratio": 0.0874,
-  "op_margin": -0.08900000000000001
+  "roe": -0.0564,
+  "debt_ratio": 0.0727,
+  "op_margin": -0.0958
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-21",
-   2550.0
-  ],
   [
    "2025-11-28",
    2770.0
@@ -273,13 +269,17 @@
    1910.0
   ],
   [
-   "2026-11-30",
-   1881.0
+   "2026-12-04",
+   1844.0
+  ],
+  [
+   "2026-12-07",
+   1846.0
   ]
  ],
  "code": "110020",
  "name": "전진바이오팜",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-30"
+ "as_of": "2026-12-07"
 }

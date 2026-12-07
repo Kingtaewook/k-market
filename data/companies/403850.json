@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 218.0,
+   "op_income": 19.0,
+   "net_income": -87.0,
+   "op_margin": 0.0889,
+   "roe": 0.1753,
+   "debt_ratio": 0.1082
+  },
+  {
    "period": "2026.06",
    "revenue": 217.0,
    "op_income": 27.0,
@@ -35,32 +44,19 @@
    "op_margin": 0.1605,
    "roe": 0.0604,
    "debt_ratio": 0.18350000000000002
-  },
-  {
-   "period": "2025.06",
-   "revenue": 210.0,
-   "op_income": 29.0,
-   "net_income": -15.0,
-   "op_margin": 0.1356,
-   "roe": -0.0063,
-   "debt_ratio": 0.3258
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1527.0,
-  "per": 5.85,
+  "market_cap_eok": 1472.0,
+  "per": 5.65,
   "pbr": 0.74,
-  "roe": 0.2703,
-  "debt_ratio": 0.10460000000000001,
-  "op_margin": 0.12240000000000001
+  "roe": 0.1753,
+  "debt_ratio": 0.1082,
+  "op_margin": 0.0889
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-21",
-   32200.0
-  ],
   [
    "2025-11-28",
    35900.0
@@ -274,13 +270,17 @@
    10710.0
   ],
   [
-   "2026-11-30",
-   10970.0
+   "2026-12-04",
+   10520.0
+  ],
+  [
+   "2026-12-07",
+   10580.0
   ]
  ],
  "code": "403850",
  "name": "더핑크퐁컴퍼니",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-30"
+ "as_of": "2026-12-07"
 }

@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 60.0,
+   "op_income": 5.0,
+   "net_income": 12.0,
+   "op_margin": 0.0885,
+   "roe": 0.0575,
+   "debt_ratio": 0.3016
+  },
+  {
    "period": "2026.06",
    "revenue": 70.0,
    "op_income": 2.0,
@@ -35,35 +44,22 @@
    "op_margin": 0.14150000000000001,
    "roe": 0.049800000000000004,
    "debt_ratio": 0.2268
-  },
-  {
-   "period": "2025.06",
-   "revenue": 89.0,
-   "op_income": 4.0,
-   "net_income": 8.0,
-   "op_margin": 0.0472,
-   "roe": 0.047400000000000005,
-   "debt_ratio": 0.24780000000000002
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 301.0,
-  "per": 10.47,
-  "pbr": 0.54,
-  "dividend_yield": 0.0666,
+  "market_cap_eok": 296.0,
+  "per": 9.21,
+  "pbr": 0.52,
+  "dividend_yield": 0.0683,
   "target": 3800.0,
   "recomm": 3.0,
-  "roe": 0.0533,
-  "debt_ratio": 0.18789999999999998,
-  "op_margin": 0.0225
+  "roe": 0.0575,
+  "debt_ratio": 0.3016,
+  "op_margin": 0.0885
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-21",
-   4790.0
-  ],
   [
    "2025-11-28",
    5160.0
@@ -277,13 +273,17 @@
    3010.0
   ],
   [
-   "2026-11-30",
-   3025.0
+   "2026-12-04",
+   2975.0
+  ],
+  [
+   "2026-12-07",
+   2975.0
   ]
  ],
  "code": "239890",
  "name": "피엔에이치테크",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-30"
+ "as_of": "2026-12-07"
 }

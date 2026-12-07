@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 51.0,
+   "op_income": -8.0,
+   "net_income": -30.0,
+   "op_margin": -0.1648,
+   "roe": -0.0256,
+   "debt_ratio": 0.6893
+  },
+  {
    "period": "2026.06",
    "revenue": 53.0,
    "op_income": -8.0,
@@ -35,32 +44,19 @@
    "op_margin": -0.12789999999999999,
    "roe": -0.2134,
    "debt_ratio": 0.1978
-  },
-  {
-   "period": "2025.06",
-   "revenue": 35.0,
-   "op_income": -12.0,
-   "net_income": -136.0,
-   "op_margin": -0.34990000000000004,
-   "roe": -0.2327,
-   "debt_ratio": 0.1892
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 714.0,
+  "market_cap_eok": 699.0,
   "per": 194.8,
-  "pbr": 0.75,
-  "roe": 0.0074,
-  "debt_ratio": 0.49829999999999997,
-  "op_margin": -0.1536
+  "pbr": 0.78,
+  "roe": -0.0256,
+  "debt_ratio": 0.6893,
+  "op_margin": -0.1648
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-21",
-   2900.0
-  ],
   [
    "2025-11-28",
    2845.0
@@ -274,13 +270,17 @@
    1939.0
   ],
   [
-   "2026-11-30",
-   1929.0
+   "2026-12-04",
+   1868.0
+  ],
+  [
+   "2026-12-07",
+   1890.0
   ]
  ],
  "code": "317770",
  "name": "엑스페릭스",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-30"
+ "as_of": "2026-12-07"
 }

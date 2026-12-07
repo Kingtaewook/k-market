@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 45203.0,
+   "op_income": 2758.0,
+   "net_income": 2103.0,
+   "op_margin": 0.061,
+   "roe": 0.1313,
+   "debt_ratio": 6.6336
+  },
+  {
    "period": "2026.06",
    "revenue": 46903.0,
    "op_income": 5287.0,
@@ -35,36 +44,23 @@
    "op_margin": 0.1565,
    "roe": 0.20190000000000002,
    "debt_ratio": 8.9268
-  },
-  {
-   "period": "2025.06",
-   "revenue": 50016.0,
-   "op_income": 3975.0,
-   "net_income": 3006.0,
-   "op_margin": 0.0795,
-   "roe": 0.128,
-   "debt_ratio": 9.9451
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 30135.0,
-  "per": 2.67,
-  "cns_per": 2.98,
+  "market_cap_eok": 32778.0,
+  "per": 4.47,
+  "cns_per": 3.24,
   "cns_eps": 11855.0,
-  "pbr": 0.43,
+  "pbr": 0.48,
   "target": 55000.0,
   "recomm": 4.0,
-  "roe": 0.21030000000000001,
-  "debt_ratio": 6.5120000000000005,
-  "op_margin": 0.1127
+  "roe": 0.1313,
+  "debt_ratio": 6.6336,
+  "op_margin": 0.061
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-21",
-   27700.0
-  ],
   [
    "2025-11-28",
    30050.0
@@ -278,13 +274,17 @@
    34200.0
   ],
   [
-   "2026-11-30",
-   35350.0
+   "2026-12-04",
+   35650.0
+  ],
+  [
+   "2026-12-07",
+   38450.0
   ]
  ],
  "code": "001450",
  "name": "현대해상",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-11-30"
+ "as_of": "2026-12-07"
 }

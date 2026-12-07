@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 3141.0,
+   "op_income": 85.0,
+   "net_income": -51.0,
+   "op_margin": 0.0269,
+   "roe": 0.052300000000000006,
+   "debt_ratio": 0.349
+  },
+  {
    "period": "2026.06",
    "revenue": 3168.0,
    "op_income": 114.0,
@@ -20,50 +29,37 @@
   },
   {
    "period": "2025.12",
-   "revenue": 2945.0,
-   "op_income": 91.0,
+   "revenue": 2924.0,
+   "op_income": 69.0,
    "net_income": 160.0,
-   "op_margin": 0.030699999999999998,
+   "op_margin": 0.023799999999999998,
    "roe": 0.056299999999999996,
    "debt_ratio": 0.3472
   },
   {
    "period": "2025.09",
-   "revenue": 2906.0,
-   "op_income": 95.0,
+   "revenue": 2913.0,
+   "op_income": 102.0,
    "net_income": 88.0,
-   "op_margin": 0.032799999999999996,
+   "op_margin": 0.0351,
    "roe": 0.061900000000000004,
    "debt_ratio": 0.3394
-  },
-  {
-   "period": "2025.06",
-   "revenue": 3165.0,
-   "op_income": 135.0,
-   "net_income": 64.0,
-   "op_margin": 0.042699999999999995,
-   "roe": 0.0605,
-   "debt_ratio": 0.3243
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 2434.0,
-  "per": 5.59,
+  "market_cap_eok": 2369.0,
+  "per": 5.44,
   "pbr": 0.26,
-  "dividend_yield": 0.0358,
+  "dividend_yield": 0.0365,
   "target": 16000.0,
   "recomm": 4.0,
-  "roe": 0.0681,
-  "debt_ratio": 0.37439999999999996,
-  "op_margin": 0.0359
+  "roe": 0.052300000000000006,
+  "debt_ratio": 0.349,
+  "op_margin": 0.0269
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-21",
-   10780.0
-  ],
   [
    "2025-11-28",
    11220.0
@@ -277,13 +273,17 @@
    11300.0
   ],
   [
-   "2026-11-30",
-   11590.0
+   "2026-12-04",
+   11040.0
+  ],
+  [
+   "2026-12-07",
+   11280.0
   ]
  ],
  "code": "043370",
  "name": "피에이치에이",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-30"
+ "as_of": "2026-12-07"
 }

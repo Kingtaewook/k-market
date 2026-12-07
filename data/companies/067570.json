@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 4090.0,
+   "op_income": 100.0,
+   "net_income": -260.0,
+   "op_margin": 0.0245,
+   "roe": -0.3201,
+   "debt_ratio": 4.474
+  },
+  {
    "period": "2026.06",
    "revenue": 4089.0,
    "op_income": 49.0,
@@ -35,32 +44,19 @@
    "op_margin": 0.028399999999999998,
    "roe": 0.09939999999999999,
    "debt_ratio": 2.9123
-  },
-  {
-   "period": "2025.06",
-   "revenue": 4148.0,
-   "op_income": 241.0,
-   "net_income": 50.0,
-   "op_margin": 0.0581,
-   "roe": 0.0691,
-   "debt_ratio": 2.9153
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 652.0,
-  "pbr": 0.31,
-  "dividend_yield": 0.0973,
-  "roe": -0.1616,
-  "debt_ratio": 3.8464,
-  "op_margin": 0.012
+  "market_cap_eok": 642.0,
+  "pbr": 0.38,
+  "dividend_yield": 0.0998,
+  "roe": -0.3201,
+  "debt_ratio": 4.474,
+  "op_margin": 0.0245
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-21",
-   2235.0
-  ],
   [
    "2025-11-28",
    2330.0
@@ -274,13 +270,17 @@
    1531.0
   ],
   [
-   "2026-11-30",
-   1547.0
+   "2026-12-04",
+   1500.0
+  ],
+  [
+   "2026-12-07",
+   1522.0
   ]
  ],
  "code": "067570",
  "name": "엔브이에이치코리아",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-30"
+ "as_of": "2026-12-07"
 }

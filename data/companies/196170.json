@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-27",
-   400884.0
-  ],
-  [
    "2025-11-28",
    410118.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-04",
-   183000.0
+   183100.0
+  ],
+  [
+   "2026-12-07",
+   180600.0
   ]
  ],
  "price": {
-  "close": 183000.0,
-  "r1m": -0.10731707317073169,
-  "r3m": -0.36568457538994803,
-  "pos52": 0.11982399622849062,
+  "close": 180600.0,
+  "r1m": -0.10149253731343288,
+  "r3m": -0.36853146853146856,
+  "pos52": 0.11039522275477331,
   "hi52": 407040.0,
   "lo52": 152500.0,
-  "vol20": 611632.6,
-  "last_date": "2026-12-04"
+  "vol20": 483909.1,
+  "last_date": "2026-12-07"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 127496.0,
-  "per": 60.46,
-  "pbr": 23.63,
-  "dividend_yield": 0.0015,
+  "market_cap_eok": 125824.0,
+  "per": 59.66,
+  "pbr": 23.32,
+  "dividend_yield": 0.0016,
   "roe": 0.46299999999999997,
   "debt_ratio": 0.35719999999999996,
   "op_margin": 0.6586,
-  "cns_per": 46.51,
+  "cns_per": 45.9,
   "cns_eps": 3935.0,
   "target": 391667.0,
   "recomm": 4.0
@@ -1075,66 +1075,67 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-06",
-   "time": "16:26",
-   "title": "삼성바이오로직스, 알테오젠 ‘아이럭스비’ 완제의약품 수수",
-   "source": "디지털타임스",
-   "summary": "삼성바이오로직스가 알테오젠의 아일리아 바이오시밀러 완제의약품을 위탁생산한다. 삼성바이오가 이미 알테오젠의 피하주사(SC) 전환기술이 적용된 원료의약품을 만들고 있는 가운데 완제의약품까지 수주하면서 관련 제품 추가 수주...",
-   "url": "https://n.news.naver.com/mnews/article/029/0003063015",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-06",
-   "time": "13:20",
-   "title": "[고침] 경제(삼성바이오로직스, 알테오젠 '아이럭스비' 원…)",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EA%B3%A0%EC%B9%A8%5D%20%EA%B2%BD%EC%A0%9C%28%EC%82%BC%EC%84%B1%EB%B0%94%EC%9D%B4%EC%98%A4%EB%A1%9C%EC%A7%81%EC%8A%A4%2C%20%EC%95%8C%ED%85%8C%EC%98%A4%EC%A0%A0%20%27%EC%95%84%EC%9D%B4%EB%9F%AD%EC%8A%A4%EB%B9%84%27%20%EC%9B%90%E2%80%A6%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-05",
-   "time": "10:41",
-   "title": "삼성바이오로직스, 알테오젠 '아이럭스비' 원료 위탁생산…추가 물량...",
-   "source": "SBS Biz",
-   "summary": "삼성바이오로직스가 알테오젠의 아일리아 바이오시밀러인 '아이럭스비'의 원료를 위탁생산합니다. 오늘(5일) 바이오업계에 따르면 위탁개발생산(CDMO) 기업 삼성바이오로직스는 알테오젠으로부터 아이럭스비(개발명 ALT-L9)의 원료의약품 생산을...",
-   "url": "https://n.news.naver.com/mnews/article/374/0000547780",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "time": "17:06",
-   "title": "증시요약(2) - 코스닥 마감시황",
+   "date": "2026-12-07",
+   "time": "14:08",
+   "title": "오후장 기술적 분석 특징주 B(코스닥)",
    "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%8B%9C%EC%9A%94%EC%95%BD%282%29%20-%20%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EB%A7%88%EA%B0%90%EC%8B%9C%ED%99%A9",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%ED%9B%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-04",
-   "time": "17:02",
-   "title": "알테오젠, ‘1억불 수출의 탑’ 수상…글로벌 기술수출 성과",
-   "source": "이투데이",
+   "date": "2026-12-07",
+   "time": "11:21",
+   "title": "코스피, 장중 반등해 5,300선 탈환 시도…코스닥도 상승 전환(종합)",
+   "source": "연합뉴스",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%95%8C%ED%85%8C%EC%98%A4%EC%A0%A0%2C%20%E2%80%981%EC%96%B5%EB%B6%88%20%EC%88%98%EC%B6%9C%EC%9D%98%20%ED%83%91%E2%80%99%20%EC%88%98%EC%83%81%E2%80%A6%EA%B8%80%EB%A1%9C%EB%B2%8C%20%EA%B8%B0%EC%88%A0%EC%88%98%EC%B6%9C%20%EC%84%B1%EA%B3%BC",
-   "impact": "중립",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%EC%A4%91%20%EB%B0%98%EB%93%B1%ED%95%B4%205%2C300%EC%84%A0%20%ED%83%88%ED%99%98%20%EC%8B%9C%EB%8F%84%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EB%8F%84%20%EC%83%81%EC%8A%B9%20%EC%A0%84%ED%99%98%28%EC%A2%85%ED%95%A9%29",
+   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-04",
-   "time": "16:55",
-   "title": "21만전자·140만닉스 환호도 '잠깐'…5% 급락 코스피, 또 내리막 타나",
-   "source": "머니투데이",
+   "date": "2026-12-07",
+   "time": "11:01",
+   "title": "알테오젠 날고 한미약품 뛰고…제약·바이오 영업익 '풍년'",
+   "source": "SBS Biz",
+   "summary": "국내 주요 제약·바이오 기업들의 올해 영업이익이 지난해보다 50% 가까이 늘어날 것으로 전망됩니다. 의약품 위탁개발생산(CDMO) 사업의 성장과 국산 신약의 해외 판매 확대가 실적 개선을 이끌고 있습니다. 오늘(7일) 금융정보업체...",
+   "url": "https://n.news.naver.com/mnews/article/374/0000547947",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "time": "09:58",
+   "title": "코스피, 장중 하락 전환해 5,100대로 밀려…외국인 3천억 순매도",
+   "source": "연합뉴스",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=21%EB%A7%8C%EC%A0%84%EC%9E%90%C2%B7140%EB%A7%8C%EB%8B%89%EC%8A%A4%20%ED%99%98%ED%98%B8%EB%8F%84%20%27%EC%9E%A0%EA%B9%90%27%E2%80%A65%25%20%EA%B8%89%EB%9D%BD%20%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EB%98%90%20%EB%82%B4%EB%A6%AC%EB%A7%89%20%ED%83%80%EB%82%98",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%EC%A4%91%20%ED%95%98%EB%9D%BD%20%EC%A0%84%ED%99%98%ED%95%B4%205%2C100%EB%8C%80%EB%A1%9C%20%EB%B0%80%EB%A0%A4%E2%80%A6%EC%99%B8%EA%B5%AD%EC%9D%B8%203%EC%B2%9C%EC%96%B5%20%EC%88%9C%EB%A7%A4%EB%8F%84",
    "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-07",
+   "time": "09:31",
+   "title": "코스피, 강세 출발 후 장초반 상승폭 축소…삼전닉스 강보합(종합)",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EA%B0%95%EC%84%B8%20%EC%B6%9C%EB%B0%9C%20%ED%9B%84%20%EC%9E%A5%EC%B4%88%EB%B0%98%20%EC%83%81%EC%8A%B9%ED%8F%AD%20%EC%B6%95%EC%86%8C%E2%80%A6%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4%20%EA%B0%95%EB%B3%B4%ED%95%A9%28%EC%A2%85%ED%95%A9%29",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-07",
+   "time": "09:30",
+   "title": "딜사이트S, 11월 월간 베스트 전문가에 ‘나영호·황금맥’ 전문가 공동 선정… 흔들리는 장세 속 빛난 실전 수익률과 대응력",
+   "source": "딜사이트",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%94%9C%EC%82%AC%EC%9D%B4%ED%8A%B8S%2C%2011%EC%9B%94%20%EC%9B%94%EA%B0%84%20%EB%B2%A0%EC%8A%A4%ED%8A%B8%20%EC%A0%84%EB%AC%B8%EA%B0%80%EC%97%90%20%E2%80%98%EB%82%98%EC%98%81%ED%98%B8%C2%B7%ED%99%A9%EA%B8%88%EB%A7%A5%E2%80%99%20%EC%A0%84%EB%AC%B8%EA%B0%80%20%EA%B3%B5%EB%8F%99%20%EC%84%A0%EC%A0%95%E2%80%A6%20%ED%9D%94%EB%93%A4%EB%A6%AC%EB%8A%94%20%EC%9E%A5%EC%84%B8%20%EC%86%8D%20%EB%B9%9B%EB%82%9C%20%EC%8B%A4%EC%A0%84%20",
+   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1142,7 +1143,7 @@
  "code": "196170",
  "name": "알테오젠",
  "market": "KOSDAQ GLOBAL",
- "as_of": "2026-12-04",
+ "as_of": "2026-12-07",
  "disclosures": [
   {
    "date": "2026-11-27",
@@ -1176,14 +1177,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-06",
-   -45644.0,
-   97434.0,
-   -53436.0,
-   201000.0,
-   0.1625
-  ],
   [
    "2026-11-09",
    137053.0,
@@ -1335,6 +1328,14 @@
    -26007.0,
    192600.0,
    0.16820000000000002
+  ],
+  [
+   "2026-12-04",
+   40989.0,
+   -102774.0,
+   62546.0,
+   183100.0,
+   0.1685
   ]
  ],
  "tracked": true

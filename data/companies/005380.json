@@ -47,12 +47,12 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 548342.0,
-  "per": 9.42,
-  "cns_per": 8.2,
+  "market_cap_eok": 545290.0,
+  "per": 9.36,
+  "cns_per": 8.15,
   "cns_eps": 32883.0,
-  "pbr": 0.61,
-  "dividend_yield": 0.035699999999999996,
+  "pbr": 0.6,
+  "dividend_yield": 0.0371,
   "target": 481667.0,
   "recomm": 4.0,
   "roe": 0.0661,
@@ -289,10 +289,6 @@
  "tracked": true,
  "as_of": "2026-12-07",
  "history": [
-  [
-   "2025-11-27",
-   261500.0
-  ],
   [
    "2025-11-28",
    261500.0
@@ -1287,18 +1283,22 @@
   ],
   [
    "2026-12-04",
-   269500.0
+   271000.0
+  ],
+  [
+   "2026-12-07",
+   268000.0
   ]
  ],
  "price": {
-  "close": 269500.0,
-  "r1m": -0.06260869565217386,
-  "r3m": -0.2972620599739244,
-  "pos52": 0.053456221198156684,
+  "close": 268000.0,
+  "r1m": -0.0462633451957295,
+  "r3m": -0.31806615776081426,
+  "pos52": 0.05069124423963134,
   "hi52": 783000.0,
   "lo52": 240500.0,
-  "vol20": 476770.4,
-  "last_date": "2026-12-04"
+  "vol20": 466055.3,
+  "last_date": "2026-12-07"
  },
  "disclosures": [
   {
@@ -1333,14 +1333,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-06",
-   -72995.0,
-   112997.0,
-   -37497.0,
-   281000.0,
-   0.24059999999999998
-  ],
   [
    "2026-11-09",
    30715.0,
@@ -1492,73 +1484,78 @@
    -49649.0,
    279000.0,
    0.2394
+  ],
+  [
+   "2026-12-04",
+   -164793.0,
+   26406.0,
+   143701.0,
+   271000.0,
+   0.2379
   ]
  ],
  "news": [
   {
    "date": "2026-12-07",
-   "time": "08:00",
-   "title": "\"로보택시 경쟁, 기술에서 운영으로\"…KAMA, 국내 산업 생태계 구축 제언",
-   "source": "뉴스핌",
+   "time": "15:47",
+   "title": "공장 올스톱으로 비화한 LG엔솔 사이버공격…산업계 확산 우려",
+   "source": "연합뉴스",
+   "summary": "생산 타격 현실화에 매출 차질 우려…현대차도 생산 차질 가능성 주시 삼성전자·SK하이닉스 등 주요 기업, 대응 강도 격상 조성흠 장하나 송정은 임성호 장보인 김민지 기자 = LG에너지솔루션이 외부 사이버 공격으로 글로벌 생산라인 전부를 가동...",
+   "url": "https://n.news.naver.com/mnews/article/001/0016484710",
+   "impact": "주의",
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "time": "15:47",
+   "title": "美 반도체주 약세에 코스피도 뒷걸음…외인 매도에 5223 마감",
+   "source": "한국경제신문",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%22%EB%A1%9C%EB%B3%B4%ED%83%9D%EC%8B%9C%20%EA%B2%BD%EC%9F%81%2C%20%EA%B8%B0%EC%88%A0%EC%97%90%EC%84%9C%20%EC%9A%B4%EC%98%81%EC%9C%BC%EB%A1%9C%22%E2%80%A6KAMA%2C%20%EA%B5%AD%EB%82%B4%20%EC%82%B0%EC%97%85%20%EC%83%9D%ED%83%9C%EA%B3%84%20%EA%B5%AC%EC%B6%95%20%EC%A0%9C%EC%96%B8",
-   "impact": "중립",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E7%BE%8E%20%EB%B0%98%EB%8F%84%EC%B2%B4%EC%A3%BC%20%EC%95%BD%EC%84%B8%EC%97%90%20%EC%BD%94%EC%8A%A4%ED%94%BC%EB%8F%84%20%EB%92%B7%EA%B1%B8%EC%9D%8C%E2%80%A6%EC%99%B8%EC%9D%B8%20%EB%A7%A4%EB%8F%84%EC%97%90%205223%20%EB%A7%88%EA%B0%90",
+   "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-07",
-   "time": "07:59",
-   "title": "현대차그룹, PV5 기술 스토리 영상 국내 광고상 2관왕",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%98%84%EB%8C%80%EC%B0%A8%EA%B7%B8%EB%A3%B9%2C%20PV5%20%EA%B8%B0%EC%88%A0%20%EC%8A%A4%ED%86%A0%EB%A6%AC%20%EC%98%81%EC%83%81%20%EA%B5%AD%EB%82%B4%20%EA%B4%91%EA%B3%A0%EC%83%81%202%EA%B4%80%EC%99%95",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "07:58",
-   "title": "무협 \"내년 수출 1조4000억달러 전망\"…반도체가 절반 견인",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%AC%B4%ED%98%91%20%22%EB%82%B4%EB%85%84%20%EC%88%98%EC%B6%9C%201%EC%A1%B04000%EC%96%B5%EB%8B%AC%EB%9F%AC%20%EC%A0%84%EB%A7%9D%22%E2%80%A6%EB%B0%98%EB%8F%84%EC%B2%B4%EA%B0%80%20%EC%A0%88%EB%B0%98%20%EA%B2%AC%EC%9D%B8",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "07:00",
-   "title": "그룹 부회장 오르고, 회사 대표 되고…올해 대기업 인사서 힘받은 CFO들",
-   "source": "인베스트조선",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B7%B8%EB%A3%B9%20%EB%B6%80%ED%9A%8C%EC%9E%A5%20%EC%98%A4%EB%A5%B4%EA%B3%A0%2C%20%ED%9A%8C%EC%82%AC%20%EB%8C%80%ED%91%9C%20%EB%90%98%EA%B3%A0%E2%80%A6%EC%98%AC%ED%95%B4%20%EB%8C%80%EA%B8%B0%EC%97%85%20%EC%9D%B8%EC%82%AC%EC%84%9C%20%ED%9E%98%EB%B0%9B%EC%9D%80%20CFO%EB%93%A4",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "04:24",
-   "title": "\"로봇산업, 3~5년 뒤 지금의 AI만큼 커진다\"",
-   "source": "이데일리",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%22%EB%A1%9C%EB%B4%87%EC%82%B0%EC%97%85%2C%203~5%EB%85%84%20%EB%92%A4%20%EC%A7%80%EA%B8%88%EC%9D%98%20AI%EB%A7%8C%ED%81%BC%20%EC%BB%A4%EC%A7%84%EB%8B%A4%22",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "02:17",
-   "title": "테슬라 추격 나선 현대차그룹… 자율주행 ‘투트랙 전략’",
-   "source": "국민일보",
-   "summary": "2년 뒤 테슬라를 따라잡겠다고 공언한 현대자동차그룹이 자율주행 기술 진화를 위해 ‘협업’이란 전략을 택했다. 현대자동차는 쏘카와의 협업을, 기아는 카카오모빌리티와의 협업을 각각 추진하는 중이다. 각 전략은 정부의 전기차 산업 경쟁력...",
-   "url": "https://n.news.naver.com/mnews/article/005/0001889578",
+   "time": "15:46",
+   "title": "현대ENG, 충전 할인 지킨다…차액 환급",
+   "source": "SBS Biz",
+   "summary": "현대엔지니어링이 현대차와 기아 차주들에게 제공하던 전기차 충전 할인을 계속 유지하기로 했습니다. 저희 SBS Biz 보도 이후 전격적으로 내려진 결정인데요. 이미 인상된 요금으로 충전한 고객들에게는 차액을 모두 돌려주는 등 신속한 고객 보호...",
+   "url": "https://n.news.naver.com/mnews/article/374/0000548025",
    "impact": "중립",
    "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "time": "15:14",
+   "title": "현대차그룹·구몬학습, ‘대한민국 공공브랜드 대상’ 수상",
+   "source": "스포츠서울",
+   "summary": "현대자동차그룹이 문학을 통해 미래 에너지인 수소에 대한 대중의 이해와 공감대를 높인 공로를 인정받았다. 현대차그룹은 구몬학습과 함께 진행한 ‘수소 스토리’ 창작 문학 공모전으로 지난 4일 ‘제4회 대한민국 공공브랜드 대상’에서 시민참여...",
+   "url": "https://n.news.naver.com/mnews/article/468/0001285931",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "time": "15:10",
+   "title": "현대차 정몽구 재단, 한국과 인도네시아를 잇는 글로벌 인재 네트워크...",
+   "source": "매일경제",
+   "summary": "현대자동차 정몽구 재단이 지난 5일(현지시간) 인도네시아 자카르타에서 ‘2026 인도네시아 홈커밍 데이’를 개최했다고 7일 밝혔다. 이날 행사에는 CMK 글로벌 스칼라십을 통해 한국에서 유학한 인도네시아 출신 동문 등 40여명이 참석했다. 재단은...",
+   "url": "https://n.news.naver.com/mnews/article/009/0005774356",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "time": "14:58",
+   "title": "중국산 테슬라 모델Y, 기아 쏘렌토 추월…수입차 첫 연간 1위 '초읽기'",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A4%91%EA%B5%AD%EC%82%B0%20%ED%85%8C%EC%8A%AC%EB%9D%BC%20%EB%AA%A8%EB%8D%B8Y%2C%20%EA%B8%B0%EC%95%84%20%EC%8F%98%EB%A0%8C%ED%86%A0%20%EC%B6%94%EC%9B%94%E2%80%A6%EC%88%98%EC%9E%85%EC%B0%A8%20%EC%B2%AB%20%EC%97%B0%EA%B0%84%201%EC%9C%84%20%27%EC%B4%88%EC%9D%BD%EA%B8%B0%27",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
   }
  ]
 }

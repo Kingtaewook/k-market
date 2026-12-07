@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 659.0,
+   "op_income": 13.0,
+   "net_income": -19.0,
+   "op_margin": 0.02,
+   "roe": 0.0466,
+   "debt_ratio": 1.5619999999999998
+  },
+  {
    "period": "2026.06",
    "revenue": 500.0,
    "op_income": 8.0,
@@ -31,36 +40,23 @@
    "period": "2025.09",
    "revenue": 429.0,
    "op_income": -2.0,
-   "net_income": 6.0,
+   "net_income": 5.0,
    "op_margin": -0.0039000000000000003,
    "roe": null,
    "debt_ratio": 0.8554
-  },
-  {
-   "period": "2025.06",
-   "revenue": 383.0,
-   "op_income": 12.0,
-   "net_income": -2.0,
-   "op_margin": 0.032,
-   "roe": null,
-   "debt_ratio": null
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 576.0,
-  "per": 30.89,
-  "pbr": 1.46,
-  "roe": 0.1026,
-  "debt_ratio": 1.2087999999999999,
-  "op_margin": 0.0151
+  "market_cap_eok": 609.0,
+  "per": 35.83,
+  "pbr": 1.64,
+  "roe": 0.0466,
+  "debt_ratio": 1.5619999999999998,
+  "op_margin": 0.02
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-21",
-   9020.0
-  ],
   [
    "2025-11-28",
    9430.0
@@ -274,13 +270,17 @@
    2305.0
   ],
   [
-   "2026-11-30",
-   2440.0
+   "2026-12-04",
+   2600.0
+  ],
+  [
+   "2026-12-07",
+   2580.0
   ]
  ],
  "code": "234030",
  "name": "싸이닉솔루션",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-30"
+ "as_of": "2026-12-07"
 }

@@ -1,12 +1,21 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 78.0,
+   "op_income": -32.0,
+   "net_income": -24.0,
+   "op_margin": -0.4052,
+   "roe": -0.24109999999999998,
+   "debt_ratio": 2.391
+  },
+  {
    "period": "2026.06",
    "revenue": 151.0,
    "op_income": -28.0,
    "net_income": -15.0,
    "op_margin": -0.1837,
-   "roe": -0.3284,
+   "roe": -0.3176,
    "debt_ratio": 2.0606999999999998
   },
   {
@@ -15,51 +24,38 @@
    "op_income": -17.0,
    "net_income": -43.0,
    "op_margin": -0.1356,
-   "roe": -0.3247,
+   "roe": -0.31420000000000003,
    "debt_ratio": 2.7385
   },
   {
    "period": "2025.12",
-   "revenue": -19.0,
-   "op_income": 2.0,
-   "net_income": -81.0,
-   "op_margin": -0.0895,
-   "roe": -0.24739999999999998,
+   "revenue": 119.0,
+   "op_income": -14.0,
+   "net_income": -69.0,
+   "op_margin": -0.1197,
+   "roe": -0.23739999999999997,
    "debt_ratio": 1.7730000000000001
   },
   {
    "period": "2025.09",
-   "revenue": 272.0,
-   "op_income": -12.0,
-   "net_income": -37.0,
-   "op_margin": -0.0444,
+   "revenue": 221.0,
+   "op_income": -6.0,
+   "net_income": -45.0,
+   "op_margin": -0.0258,
    "roe": null,
    "debt_ratio": 1.2573999999999999
-  },
-  {
-   "period": "2025.06",
-   "revenue": 198.0,
-   "op_income": -7.0,
-   "net_income": -18.0,
-   "op_margin": -0.0365,
-   "roe": null,
-   "debt_ratio": 1.7181
   }
  ],
  "fundamentals": {
   "market_cap_eok": 2684.0,
-  "pbr": 4.38,
-  "roe": -0.3284,
-  "debt_ratio": 2.0606999999999998,
-  "op_margin": -0.1837
+  "pbr": 5.25,
+  "roe": -0.24109999999999998,
+  "debt_ratio": 2.391,
+  "op_margin": -0.4052
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-21",
-   30300.0
-  ],
   [
    "2025-11-28",
    36350.0
@@ -273,7 +269,11 @@
    21000.0
   ],
   [
-   "2026-11-30",
+   "2026-12-04",
+   21000.0
+  ],
+  [
+   "2026-12-07",
    21000.0
   ]
  ],
@@ -281,5 +281,5 @@
  "name": "아이티켐",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-30"
+ "as_of": "2026-12-07"
 }

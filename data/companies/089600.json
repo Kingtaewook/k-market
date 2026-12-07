@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 295.0,
+   "op_income": 57.0,
+   "net_income": 51.0,
+   "op_margin": 0.192,
+   "roe": 0.0735,
+   "debt_ratio": 0.8855
+  },
+  {
    "period": "2026.06",
    "revenue": 323.0,
    "op_income": 78.0,
@@ -35,37 +44,24 @@
    "op_margin": 0.1204,
    "roe": -0.07200000000000001,
    "debt_ratio": 0.9323999999999999
-  },
-  {
-   "period": "2025.06",
-   "revenue": 263.0,
-   "op_income": 26.0,
-   "net_income": -5.0,
-   "op_margin": 0.099,
-   "roe": -0.0697,
-   "debt_ratio": 1.0195999999999998
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1435.0,
-  "per": 9.72,
-  "cns_per": 6.71,
-  "cns_eps": 1753.0,
-  "pbr": 0.69,
-  "dividend_yield": 0.057,
-  "target": 16000.0,
+  "market_cap_eok": 1532.0,
+  "per": 10.38,
+  "cns_per": 7.5,
+  "cns_eps": 1790.0,
+  "pbr": 0.72,
+  "dividend_yield": 0.053099999999999994,
+  "target": 16333.0,
   "recomm": 4.0,
-  "roe": 0.0746,
-  "debt_ratio": 0.9409000000000001,
-  "op_margin": 0.24239999999999998
+  "roe": 0.0735,
+  "debt_ratio": 0.8855,
+  "op_margin": 0.192
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-21",
-   12920.0
-  ],
   [
    "2025-11-28",
    13410.0
@@ -279,13 +275,17 @@
    12270.0
   ],
   [
-   "2026-11-30",
-   12580.0
+   "2026-12-04",
+   13090.0
+  ],
+  [
+   "2026-12-07",
+   13430.0
   ]
  ],
  "code": "089600",
  "name": "KT나스미디어",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-30"
+ "as_of": "2026-12-07"
 }

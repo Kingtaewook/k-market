@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-27",
-   144686.0
-  ],
-  [
    "2025-11-28",
    147540.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-04",
-   89100.0
+   90000.0
+  ],
+  [
+   "2026-12-07",
+   87100.0
   ]
  ],
  "price": {
-  "close": 89100.0,
-  "r1m": -0.08427543679342242,
-  "r3m": -0.15943396226415096,
-  "pos52": 0.07692009717387815,
+  "close": 87100.0,
+  "r1m": 0.03076923076923066,
+  "r3m": -0.18369259606373012,
+  "pos52": 0.06585245729274461,
   "hi52": 255907.0,
   "lo52": 75200.0,
-  "vol20": 427995.8,
-  "last_date": "2026-12-04"
+  "vol20": 407580.35,
+  "last_date": "2026-12-07"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 95989.0,
-  "per": 802.7,
-  "pbr": 5.46,
+  "market_cap_eok": 93834.0,
+  "per": 784.68,
+  "pbr": 5.34,
   "dividend_yield": 0.0011,
   "roe": 0.0067,
   "debt_ratio": 1.5709,
   "op_margin": 0.0215,
-  "cns_per": -742.5,
+  "cns_per": -725.83,
   "cns_eps": -120.0,
   "target": 131231.0,
   "recomm": 3.92
@@ -1076,66 +1076,67 @@
  "news": [
   {
    "date": "2026-12-07",
-   "time": "08:11",
-   "title": "NH투자證 \"에코프로비엠, 유증 지분 희석…목표가 12만5000원↓\"",
-   "source": "이투데이",
+   "time": "15:40",
+   "title": "‘이젠 사이버 해킹까지 난리’ 요동치는 주가…결국 웃는 건 보안주? [투자360]",
+   "source": "헤럴드경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=NH%ED%88%AC%EC%9E%90%E8%AD%89%20%22%EC%97%90%EC%BD%94%ED%94%84%EB%A1%9C%EB%B9%84%EC%97%A0%2C%20%EC%9C%A0%EC%A6%9D%20%EC%A7%80%EB%B6%84%20%ED%9D%AC%EC%84%9D%E2%80%A6%EB%AA%A9%ED%91%9C%EA%B0%80%2012%EB%A7%8C5000%EC%9B%90%E2%86%93%22",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%98%EC%9D%B4%EC%A0%A0%20%EC%82%AC%EC%9D%B4%EB%B2%84%20%ED%95%B4%ED%82%B9%EA%B9%8C%EC%A7%80%20%EB%82%9C%EB%A6%AC%E2%80%99%20%EC%9A%94%EB%8F%99%EC%B9%98%EB%8A%94%20%EC%A3%BC%EA%B0%80%E2%80%A6%EA%B2%B0%EA%B5%AD%20%EC%9B%83%EB%8A%94%20%EA%B1%B4%20%EB%B3%B4%EC%95%88%EC%A3%BC%3F%20%5B%ED%88%AC%EC%9E%90360%5D",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-07",
-   "time": "08:05",
-   "title": "에코프로비엠, 2028년 펀더멘털 풀 체인지…니켈 제련이 이익 절반-NH",
-   "source": "이데일리",
-   "summary": "NH투자증권이 에코프로비엠(247540)에 대해 이익 구성이 바뀌는 만큼 평가 방식을 바꿔야 한다며 목표주가를 24만원에서 12만5000원으로 낮췄다. 다만 니켈 제련 사업이 본격 반영되는 2028년에는 실적이 시장 예상을 크게 웃돌 것으로 보고...",
-   "url": "https://n.news.naver.com/mnews/article/018/0006421057",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "time": "17:06",
-   "title": "증시요약(2) - 코스닥 마감시황",
+   "time": "15:03",
+   "title": "외국계 순매수,도 상위종목(코스닥) 금액기준",
    "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%8B%9C%EC%9A%94%EC%95%BD%282%29%20-%20%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EB%A7%88%EA%B0%90%EC%8B%9C%ED%99%A9",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29%20%EA%B8%88%EC%95%A1%EA%B8%B0%EC%A4%80",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-07",
+   "time": "11:21",
+   "title": "코스피, 장중 반등해 5,300선 탈환 시도…코스닥도 상승 전환(종합)",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%EC%A4%91%20%EB%B0%98%EB%93%B1%ED%95%B4%205%2C300%EC%84%A0%20%ED%83%88%ED%99%98%20%EC%8B%9C%EB%8F%84%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EB%8F%84%20%EC%83%81%EC%8A%B9%20%EC%A0%84%ED%99%98%28%EC%A2%85%ED%95%A9%29",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-07",
+   "time": "10:10",
+   "title": "딜사이트S, ETF로 준비하는 ‘평생 연금 포트폴리오’… 박재호 전문가 전략 눈길",
+   "source": "딜사이트",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%94%9C%EC%82%AC%EC%9D%B4%ED%8A%B8S%2C%20ETF%EB%A1%9C%20%EC%A4%80%EB%B9%84%ED%95%98%EB%8A%94%20%E2%80%98%ED%8F%89%EC%83%9D%20%EC%97%B0%EA%B8%88%20%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4%E2%80%99%E2%80%A6%20%EB%B0%95%EC%9E%AC%ED%98%B8%20%EC%A0%84%EB%AC%B8%EA%B0%80%20%EC%A0%84%EB%9E%B5%20%EB%88%88%EA%B8%B8",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-04",
-   "time": "16:55",
-   "title": "21만전자·140만닉스 환호도 '잠깐'…5% 급락 코스피, 또 내리막 타나",
-   "source": "머니투데이",
+   "date": "2026-12-07",
+   "time": "09:58",
+   "title": "코스피, 장중 하락 전환해 5,100대로 밀려…외국인 3천억 순매도",
+   "source": "연합뉴스",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=21%EB%A7%8C%EC%A0%84%EC%9E%90%C2%B7140%EB%A7%8C%EB%8B%89%EC%8A%A4%20%ED%99%98%ED%98%B8%EB%8F%84%20%27%EC%9E%A0%EA%B9%90%27%E2%80%A65%25%20%EA%B8%89%EB%9D%BD%20%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EB%98%90%20%EB%82%B4%EB%A6%AC%EB%A7%89%20%ED%83%80%EB%82%98",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%EC%A4%91%20%ED%95%98%EB%9D%BD%20%EC%A0%84%ED%99%98%ED%95%B4%205%2C100%EB%8C%80%EB%A1%9C%20%EB%B0%80%EB%A0%A4%E2%80%A6%EC%99%B8%EA%B5%AD%EC%9D%B8%203%EC%B2%9C%EC%96%B5%20%EC%88%9C%EB%A7%A4%EB%8F%84",
    "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-04",
-   "time": "16:19",
-   "title": "\"아침에 팔 걸\"…5600 뚫었던 코스피, 오픈AI·젠슨황 쇼크에 5% 급락",
-   "source": "머니투데이",
+   "date": "2026-12-07",
+   "time": "09:39",
+   "title": "에코프로비엠, 삼원계 양극재 수요 불확실성·지분 희석 반영…목표가↓-NH",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%22%EC%95%84%EC%B9%A8%EC%97%90%20%ED%8C%94%20%EA%B1%B8%22%E2%80%A65600%20%EB%9A%AB%EC%97%88%EB%8D%98%20%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%98%A4%ED%94%88AI%C2%B7%EC%A0%A0%EC%8A%A8%ED%99%A9%20%EC%87%BC%ED%81%AC%EC%97%90%205%25%20%EA%B8%89%EB%9D%BD",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-04",
-   "time": "16:10",
-   "title": "오전엔 5600, 오후엔 5200…외국인 ‘팔자’에 코스피 5% 급락 마감[투자360]",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EC%A0%84%EC%97%94%205600%2C%20%EC%98%A4%ED%9B%84%EC%97%94%205200%E2%80%A6%EC%99%B8%EA%B5%AD%EC%9D%B8%20%E2%80%98%ED%8C%94%EC%9E%90%E2%80%99%EC%97%90%20%EC%BD%94%EC%8A%A4%ED%94%BC%205%25%20%EA%B8%89%EB%9D%BD%20%EB%A7%88%EA%B0%90%5B%ED%88%AC%EC%9E%90360%5D",
-   "impact": "주의",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%90%EC%BD%94%ED%94%84%EB%A1%9C%EB%B9%84%EC%97%A0%2C%20%EC%82%BC%EC%9B%90%EA%B3%84%20%EC%96%91%EA%B7%B9%EC%9E%AC%20%EC%88%98%EC%9A%94%20%EB%B6%88%ED%99%95%EC%8B%A4%EC%84%B1%C2%B7%EC%A7%80%EB%B6%84%20%ED%9D%AC%EC%84%9D%20%EB%B0%98%EC%98%81%E2%80%A6%EB%AA%A9%ED%91%9C%EA%B0%80%E2%86%93-NH",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1143,7 +1144,7 @@
  "code": "247540",
  "name": "에코프로비엠",
  "market": "KOSDAQ GLOBAL",
- "as_of": "2026-12-04",
+ "as_of": "2026-12-07",
  "disclosures": [
   {
    "date": "2026-11-27",
@@ -1177,14 +1178,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-06",
-   -149420.0,
-   71444.0,
-   76598.0,
-   84500.0,
-   0.1379
-  ],
   [
    "2026-11-09",
    -64027.0,
@@ -1336,6 +1329,14 @@
    -60808.0,
    95200.0,
    0.1422
+  ],
+  [
+   "2026-12-04",
+   15403.0,
+   -105320.0,
+   89713.0,
+   90000.0,
+   0.1427
   ]
  ],
  "tracked": true

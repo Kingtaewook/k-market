@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 32.0,
+   "op_income": 20.0,
+   "net_income": 18.0,
+   "op_margin": 0.6283,
+   "roe": null,
+   "debt_ratio": 0.053899999999999997
+  },
+  {
    "period": "2026.06",
    "revenue": 45.0,
    "op_income": 28.0,
@@ -33,35 +42,22 @@
    "op_income": 16.0,
    "net_income": 14.0,
    "op_margin": 0.44939999999999997,
-   "roe": 0.07690000000000001,
-   "debt_ratio": 0.0629
-  },
-  {
-   "period": "2025.06",
-   "revenue": 66.0,
-   "op_income": 39.0,
-   "net_income": 32.0,
-   "op_margin": 0.5977,
-   "roe": 0.0934,
-   "debt_ratio": 0.059699999999999996
+   "roe": null,
+   "debt_ratio": null
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 417.0,
-  "per": 7.4,
+  "market_cap_eok": 422.0,
+  "per": 7.1,
   "pbr": 0.47,
-  "dividend_yield": 0.0796,
+  "dividend_yield": 0.07769999999999999,
   "roe": 0.0646,
-  "debt_ratio": 0.052199999999999996,
-  "op_margin": 0.6374
+  "debt_ratio": 0.053899999999999997,
+  "op_margin": 0.6283
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-21",
-   2080.0
-  ],
   [
    "2025-11-28",
    2125.0
@@ -275,13 +271,17 @@
    1516.0
   ],
   [
-   "2026-11-30",
-   1517.0
+   "2026-12-04",
+   1547.0
+  ],
+  [
+   "2026-12-07",
+   1533.0
   ]
  ],
  "code": "440290",
  "name": "HB인베스트먼트",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-30"
+ "as_of": "2026-12-07"
 }

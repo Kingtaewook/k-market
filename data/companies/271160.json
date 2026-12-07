@@ -9,13 +9,55 @@
    5450.0
   ],
   [
-   "2026-11-30",
-   5380.0
+   "2026-12-04",
+   8310.0
+  ],
+  [
+   "2026-12-07",
+   6950.0
   ]
  ],
  "code": "271160",
  "name": "하나에어로",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": null
+ "as_of": "2026-12-07",
+ "quarters": [
+  {
+   "period": "2026.09",
+   "revenue": 101.0,
+   "op_income": 6.0,
+   "net_income": 0.0,
+   "op_margin": 0.06,
+   "roe": null,
+   "debt_ratio": 1.2387000000000001
+  },
+  {
+   "period": "2025.12",
+   "revenue": 53.0,
+   "op_income": -13.0,
+   "net_income": -21.0,
+   "op_margin": -0.2395,
+   "roe": null,
+   "debt_ratio": 3.0525
+  },
+  {
+   "period": "2025.09",
+   "revenue": 83.0,
+   "op_income": 19.0,
+   "net_income": 18.0,
+   "op_margin": 0.22519999999999998,
+   "roe": null,
+   "debt_ratio": null
+  }
+ ],
+ "fundamentals": {
+  "market_cap_eok": 1232.0,
+  "per": 25.55,
+  "pbr": 2.31,
+  "debt_ratio": 1.2387000000000001,
+  "op_margin": 0.06
+ },
+ "source": "네이버 증권",
+ "unit": "억원"
 }

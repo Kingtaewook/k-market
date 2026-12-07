@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 14818.0,
+   "op_income": 88.0,
+   "net_income": 64.0,
+   "op_margin": 0.0059,
+   "roe": 0.0728,
+   "debt_ratio": 11.5658
+  },
+  {
    "period": "2026.06",
    "revenue": 22994.0,
    "op_income": 581.0,
@@ -35,33 +44,20 @@
    "op_margin": -0.0014000000000000002,
    "roe": 0.0304,
    "debt_ratio": 9.8218
-  },
-  {
-   "period": "2025.06",
-   "revenue": 4710.0,
-   "op_income": 264.0,
-   "net_income": 217.0,
-   "op_margin": 0.056100000000000004,
-   "roe": 0.0276,
-   "debt_ratio": 10.7434
   }
  ],
  "fundamentals": {
   "market_cap_eok": 3329.0,
-  "per": 6.42,
-  "pbr": 0.37,
-  "dividend_yield": 0.0859,
-  "roe": 0.0693,
-  "debt_ratio": 14.6613,
-  "op_margin": 0.0253
+  "per": 6.08,
+  "pbr": 0.36,
+  "dividend_yield": 0.0848,
+  "roe": 0.0728,
+  "debt_ratio": 11.5658,
+  "op_margin": 0.0059
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-21",
-   4805.0
-  ],
   [
    "2025-11-28",
    4765.0
@@ -275,7 +271,11 @@
    5800.0
   ],
   [
-   "2026-11-30",
+   "2026-12-04",
+   5880.0
+  ],
+  [
+   "2026-12-07",
    6000.0
   ]
  ],
@@ -283,5 +283,5 @@
  "name": "LS증권",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-30"
+ "as_of": "2026-12-07"
 }

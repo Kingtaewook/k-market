@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 9.0,
+   "op_income": -12.0,
+   "net_income": -16.0,
+   "op_margin": -1.3559,
+   "roe": null,
+   "debt_ratio": 1.5706
+  },
+  {
    "period": "2026.06",
    "revenue": 17.0,
    "op_income": -19.0,
@@ -23,9 +32,9 @@
    "revenue": 12.0,
    "op_income": -30.0,
    "net_income": -26.0,
-   "op_margin": -2.4257,
-   "roe": -0.29100000000000004,
-   "debt_ratio": 1.4243999999999999
+   "op_margin": -2.428,
+   "roe": null,
+   "debt_ratio": 1.4244999999999999
   },
   {
    "period": "2025.09",
@@ -33,33 +42,20 @@
    "op_income": -17.0,
    "net_income": -17.0,
    "op_margin": -4.8598,
-   "roe": -0.2053,
-   "debt_ratio": 1.361
-  },
-  {
-   "period": "2025.06",
-   "revenue": 46.0,
-   "op_income": 8.0,
-   "net_income": -53.0,
-   "op_margin": 0.18289999999999998,
    "roe": null,
    "debt_ratio": null
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 97.1,
-  "pbr": 0.24,
+  "market_cap_eok": 133.0,
+  "pbr": 0.35,
   "roe": -0.29100000000000004,
-  "debt_ratio": 1.5874000000000001,
-  "op_margin": -1.1589
+  "debt_ratio": 1.5706,
+  "op_margin": -1.3559
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-21",
-   3930.0
-  ],
   [
    "2025-11-28",
    4370.0
@@ -273,13 +269,17 @@
    595.0
   ],
   [
-   "2026-11-30",
-   660.0
+   "2026-12-04",
+   935.0
+  ],
+  [
+   "2026-12-07",
+   903.0
   ]
  ],
  "code": "455180",
  "name": "케이지에이",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-30"
+ "as_of": "2026-12-07"
 }

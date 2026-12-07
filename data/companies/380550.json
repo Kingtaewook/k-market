@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 4.0,
+   "op_income": -57.0,
+   "net_income": -64.0,
+   "op_margin": -13.1383,
+   "roe": null,
+   "debt_ratio": 0.7020000000000001
+  },
+  {
    "period": "2026.06",
    "revenue": 8.0,
    "op_income": -52.0,
@@ -21,11 +30,11 @@
   {
    "period": "2025.12",
    "revenue": 6.0,
-   "op_income": -43.0,
-   "net_income": -48.0,
-   "op_margin": -7.6645,
-   "roe": 1.4101,
-   "debt_ratio": 0.3811
+   "op_income": -44.0,
+   "net_income": -49.0,
+   "op_margin": -7.74,
+   "roe": null,
+   "debt_ratio": 0.3821
   },
   {
    "period": "2025.09",
@@ -34,32 +43,19 @@
    "net_income": -68.0,
    "op_margin": -5.5423,
    "roe": null,
-   "debt_ratio": 0.7569
-  },
-  {
-   "period": "2025.06",
-   "revenue": 8.0,
-   "op_income": -34.0,
-   "net_income": -59.0,
-   "op_margin": -4.4612,
-   "roe": null,
    "debt_ratio": null
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 764.0,
-  "pbr": 2.29,
+  "market_cap_eok": 750.0,
+  "pbr": 2.74,
   "roe": 1.4101,
-  "debt_ratio": 0.4193,
-  "op_margin": -6.6874
+  "debt_ratio": 0.7020000000000001,
+  "op_margin": -13.1383
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-21",
-   20800.0
-  ],
   [
    "2025-11-28",
    24400.0
@@ -273,13 +269,17 @@
    5900.0
   ],
   [
-   "2026-11-30",
-   6260.0
+   "2026-12-04",
+   6100.0
+  ],
+  [
+   "2026-12-07",
+   6150.0
   ]
  ],
  "code": "380550",
  "name": "뉴로핏",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-30"
+ "as_of": "2026-12-07"
 }

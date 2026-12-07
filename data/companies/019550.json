@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 33.0,
+   "op_income": 6.0,
+   "net_income": 6.0,
+   "op_margin": 0.18739999999999998,
+   "roe": 0.09,
+   "debt_ratio": 0.0332
+  },
+  {
    "period": "2026.06",
    "revenue": 52.0,
    "op_income": 26.0,
@@ -35,32 +44,19 @@
    "op_margin": 0.41659999999999997,
    "roe": 0.0572,
    "debt_ratio": 0.0292
-  },
-  {
-   "period": "2025.06",
-   "revenue": 43.0,
-   "op_income": 11.0,
-   "net_income": 11.0,
-   "op_margin": 0.2541,
-   "roe": 0.0558,
-   "debt_ratio": 0.0358
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 415.0,
-  "per": 2.81,
-  "pbr": 0.27,
-  "roe": 0.10060000000000001,
-  "debt_ratio": 0.04019999999999999,
-  "op_margin": 0.5022
+  "market_cap_eok": 428.0,
+  "per": 3.22,
+  "pbr": 0.28,
+  "roe": 0.09,
+  "debt_ratio": 0.0332,
+  "op_margin": 0.18739999999999998
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-21",
-   1338.0
-  ],
   [
    "2025-11-28",
    1400.0
@@ -274,13 +270,17 @@
    481.0
   ],
   [
-   "2026-11-30",
-   515.0
+   "2026-12-04",
+   507.0
+  ],
+  [
+   "2026-12-07",
+   531.0
   ]
  ],
  "code": "019550",
  "name": "SBI인베스트먼트",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-30"
+ "as_of": "2026-12-07"
 }

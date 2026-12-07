@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-27",
-   110500.0
-  ],
-  [
    "2025-11-28",
    107800.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-04",
-   48750.0
+   49250.0
+  ],
+  [
+   "2026-12-07",
+   48850.0
   ]
  ],
  "price": {
-  "close": 48750.0,
-  "r1m": -0.08878504672897192,
-  "r3m": -0.43836405529953915,
-  "pos52": 0.08022549869904597,
+  "close": 48850.0,
+  "r1m": 0.025183630640083887,
+  "r3m": -0.4404352806414662,
+  "pos52": 0.08109280138768431,
   "hi52": 154800.0,
   "lo52": 39500.0,
-  "vol20": 897447.2,
-  "last_date": "2026-12-04"
+  "vol20": 884354.35,
+  "last_date": "2026-12-07"
  },
  "quarters": [
   {
@@ -1059,13 +1059,13 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 149377.0,
-  "per": 7.66,
+  "market_cap_eok": 149683.0,
+  "per": 7.68,
   "pbr": 2.01,
   "roe": 0.3023,
   "debt_ratio": 1.7412,
   "op_margin": 0.1423,
-  "cns_per": 8.8,
+  "cns_per": 8.82,
   "cns_eps": 5539.0,
   "target": 93864.0,
   "recomm": 4.0
@@ -1074,66 +1074,67 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-06",
-   "time": "14:49",
-   "title": "선박 발주량 줄고, 中 경쟁 심화… 내년 조선 수주 17% 감소 전망",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%84%A0%EB%B0%95%20%EB%B0%9C%EC%A3%BC%EB%9F%89%20%EC%A4%84%EA%B3%A0%2C%20%E4%B8%AD%20%EA%B2%BD%EC%9F%81%20%EC%8B%AC%ED%99%94%E2%80%A6%20%EB%82%B4%EB%85%84%20%EC%A1%B0%EC%84%A0%20%EC%88%98%EC%A3%BC%2017%25%20%EA%B0%90%EC%86%8C%20%EC%A0%84%EB%A7%9D",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-06",
-   "time": "14:44",
-   "title": "내년 조선업 수주 줄지만..가스선·플랜트 파죽지세에 호황은 지속",
-   "source": "파이낸셜",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%82%B4%EB%85%84%20%EC%A1%B0%EC%84%A0%EC%97%85%20%EC%88%98%EC%A3%BC%20%EC%A4%84%EC%A7%80%EB%A7%8C..%EA%B0%80%EC%8A%A4%EC%84%A0%C2%B7%ED%94%8C%EB%9E%9C%ED%8A%B8%20%ED%8C%8C%EC%A3%BD%EC%A7%80%EC%84%B8%EC%97%90%20%ED%98%B8%ED%99%A9%EC%9D%80%20%EC%A7%80%EC%86%8D",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-06",
-   "time": "06:01",
-   "title": "삼성重은 자사주 소각, 현대重은 배당… 조선 3사 주주 환원 방식 다른...",
-   "source": "조선비즈",
-   "summary": "삼성重, 결손금 남아… 배당가능이익 확보 못 해 현대重은 결손금 해소하고 배당 재개 한화오션도 결손금 해소… 주주 환원은 검토 중 국내 조선 3사의 주주 환원이 제각각인 흐름을 보이고 있다. 삼성중공업은 과거 조선업 불황기에 쌓은...",
-   "url": "https://n.news.naver.com/mnews/article/366/0001209635",
-   "impact": "긍정",
-   "auto": true
-  },
-  {
-   "date": "2026-12-05",
-   "time": "13:00",
-   "title": "한화오션, 칠레 해군총장 만나 호위함·잠수함 세일즈…중남미 특수선...",
-   "source": "뉴시스",
-   "summary": "한화오션이 칠레 해군에 현지 건조와 기술 이전을 포함한 맞춤형 함정 협력 방안을 제시하며 중남미 특수선 영토 확장에 나섰다. 5일 업계에 따르면 한화오션은 지난 1~3일(현지시간) 칠레에서 열린 국제 해양 기술·방산 전시회 '엑스포나발 2026...",
-   "url": "https://n.news.naver.com/mnews/article/003/0014365267",
+   "date": "2026-12-07",
+   "time": "14:58",
+   "title": "한화오션 '칠레 맞춤' 잠수함 공개..정부, 금융지원 거들어",
+   "source": "파이낸셜뉴스",
+   "summary": "한화오션이 칠레의 군 현대화를 겨냥한 맞춤형 잠수함과 호위함을 공개했다. 정부도 한국무역보험공사가 금융지원 의향을 밝히는 등 지원사격에 나섰다. 한화오션은 7일 중남미 최대 해양방산 전시회인 '엑스포나발(Expo Naval) 2026'에서 국내기업...",
+   "url": "https://n.news.naver.com/mnews/article/014/0005615366",
    "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-12-05",
-   "time": "11:04",
-   "title": "K-조선, 수주는 늘었는데 점유율은 하락…중국과 격차 확대",
-   "source": "머니투데이",
+   "date": "2026-12-07",
+   "time": "14:31",
+   "title": "한화오션, 韓 기업 중 유일 중남미 최대 해양방산 전시회 참가",
+   "source": "헤럴드경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=K-%EC%A1%B0%EC%84%A0%2C%20%EC%88%98%EC%A3%BC%EB%8A%94%20%EB%8A%98%EC%97%88%EB%8A%94%EB%8D%B0%20%EC%A0%90%EC%9C%A0%EC%9C%A8%EC%9D%80%20%ED%95%98%EB%9D%BD%E2%80%A6%EC%A4%91%EA%B5%AD%EA%B3%BC%20%EA%B2%A9%EC%B0%A8%20%ED%99%95%EB%8C%80",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98%2C%20%E9%9F%93%20%EA%B8%B0%EC%97%85%20%EC%A4%91%20%EC%9C%A0%EC%9D%BC%20%EC%A4%91%EB%82%A8%EB%AF%B8%20%EC%B5%9C%EB%8C%80%20%ED%95%B4%EC%96%91%EB%B0%A9%EC%82%B0%20%EC%A0%84%EC%8B%9C%ED%9A%8C%20%EC%B0%B8%EA%B0%80",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-05",
-   "time": "09:00",
-   "title": "내년 K-조선 수주 17% 줄어도…고가 선박 인도에 호황 지속",
-   "source": "이투데이",
+   "date": "2026-12-07",
+   "time": "14:15",
+   "title": "한화오션, 중남미 최대 해양방산전 참가…남미 진출 교두보 마련",
+   "source": "컨슈머타임스",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%82%B4%EB%85%84%20K-%EC%A1%B0%EC%84%A0%20%EC%88%98%EC%A3%BC%2017%25%20%EC%A4%84%EC%96%B4%EB%8F%84%E2%80%A6%EA%B3%A0%EA%B0%80%20%EC%84%A0%EB%B0%95%20%EC%9D%B8%EB%8F%84%EC%97%90%20%ED%98%B8%ED%99%A9%20%EC%A7%80%EC%86%8D",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98%2C%20%EC%A4%91%EB%82%A8%EB%AF%B8%20%EC%B5%9C%EB%8C%80%20%ED%95%B4%EC%96%91%EB%B0%A9%EC%82%B0%EC%A0%84%20%EC%B0%B8%EA%B0%80%E2%80%A6%EB%82%A8%EB%AF%B8%20%EC%A7%84%EC%B6%9C%20%EA%B5%90%EB%91%90%EB%B3%B4%20%EB%A7%88%EB%A0%A8",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-07",
+   "time": "14:04",
+   "title": "한화오션, 칠레 함정 교체 수요 공략…기술이전·정비 지원 제안",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98%2C%20%EC%B9%A0%EB%A0%88%20%ED%95%A8%EC%A0%95%20%EA%B5%90%EC%B2%B4%20%EC%88%98%EC%9A%94%20%EA%B3%B5%EB%9E%B5%E2%80%A6%EA%B8%B0%EC%88%A0%EC%9D%B4%EC%A0%84%C2%B7%EC%A0%95%EB%B9%84%20%EC%A7%80%EC%9B%90%20%EC%A0%9C%EC%95%88",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-07",
+   "time": "13:45",
+   "title": "칠레 노후 함정 교체 겨냥…한화오션, 맞춤형 승부수",
+   "source": "서울경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%B9%A0%EB%A0%88%20%EB%85%B8%ED%9B%84%20%ED%95%A8%EC%A0%95%20%EA%B5%90%EC%B2%B4%20%EA%B2%A8%EB%83%A5%E2%80%A6%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98%2C%20%EB%A7%9E%EC%B6%A4%ED%98%95%20%EC%8A%B9%EB%B6%80%EC%88%98",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-07",
+   "time": "12:30",
+   "title": "한화오션, 칠레 해군에 맞춤형 호위함·잠수함 제안…교두보 마련",
+   "source": "매일경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98%2C%20%EC%B9%A0%EB%A0%88%20%ED%95%B4%EA%B5%B0%EC%97%90%20%EB%A7%9E%EC%B6%A4%ED%98%95%20%ED%98%B8%EC%9C%84%ED%95%A8%C2%B7%EC%9E%A0%EC%88%98%ED%95%A8%20%EC%A0%9C%EC%95%88%E2%80%A6%EA%B5%90%EB%91%90%EB%B3%B4%20%EB%A7%88%EB%A0%A8",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1141,7 +1142,7 @@
  "code": "042660",
  "name": "한화오션",
  "market": "KOSPI",
- "as_of": "2026-12-04",
+ "as_of": "2026-12-07",
  "disclosures": [
   {
    "date": "2026-12-03",
@@ -1151,14 +1152,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-06",
-   28739.0,
-   51390.0,
-   -85482.0,
-   47650.0,
-   0.09970000000000001
-  ],
   [
    "2026-11-09",
    -69689.0,
@@ -1310,6 +1303,14 @@
    -163561.0,
    52200.0,
    0.1045
+  ],
+  [
+   "2026-12-04",
+   -2785.0,
+   -4143.0,
+   7124.0,
+   49250.0,
+   0.10400000000000001
   ]
  ],
  "tracked": true

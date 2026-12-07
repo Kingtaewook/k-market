@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-27",
-   554000.0
-  ],
-  [
    "2025-11-28",
    535000.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-04",
-   253500.0
+   255000.0
+  ],
+  [
+   "2026-12-07",
+   252000.0
   ]
  ],
  "price": {
-  "close": 253500.0,
-  "r1m": -0.11826086956521742,
-  "r3m": -0.4192439862542955,
-  "pos52": 0.0339943342776204,
+  "close": 252000.0,
+  "r1m": -0.03816793893129766,
+  "r3m": -0.43875278396436523,
+  "pos52": 0.031161473087818695,
   "hi52": 765000.0,
   "lo52": 235500.0,
-  "vol20": 231447.75,
-  "last_date": "2026-12-04"
+  "vol20": 226863.65,
+  "last_date": "2026-12-07"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 266077.0,
-  "per": 10.62,
-  "pbr": 2.6,
-  "dividend_yield": 0.037000000000000005,
+  "market_cap_eok": 264502.0,
+  "per": 10.56,
+  "pbr": 2.59,
+  "dividend_yield": 0.0398,
   "roe": 0.2925,
   "debt_ratio": 1.7353999999999998,
   "op_margin": 0.1563,
-  "cns_per": 9.55,
+  "cns_per": 9.5,
   "cns_eps": 26531.0,
   "target": 562522.0,
   "recomm": 4.0
@@ -1074,6 +1074,60 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-07",
+   "time": "14:51",
+   "title": "울산시, 세계 최초 트럭에서 중형 암모니아 추진선으로 연료 공급 성...",
+   "source": "국제신문",
+   "summary": "울산시가 세계 최초로 트럭에서 중형 암모니아 추진선으로 연료를 직접 공급(벙커링)하는 기술 실증에 성공했다. 시는 7일 HD현대중공업에서 중형 암모니아 추진선 트럭-선박 간(TTS·Truck to Ship) 암모니아 연료공급 실증 기념행사를 개최했다....",
+   "url": "https://n.news.naver.com/mnews/article/658/0000163261",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "time": "13:58",
+   "title": "[단독] HJ중공업, 10년 만에 CB 발행 추진…군산조선소 인수에 2000억 투입",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%8B%A8%EB%8F%85%5D%20HJ%EC%A4%91%EA%B3%B5%EC%97%85%2C%2010%EB%85%84%20%EB%A7%8C%EC%97%90%20CB%20%EB%B0%9C%ED%96%89%20%EC%B6%94%EC%A7%84%E2%80%A6%EA%B5%B0%EC%82%B0%EC%A1%B0%EC%84%A0%EC%86%8C%20%EC%9D%B8%EC%88%98%EC%97%90%202000%EC%96%B5%20%ED%88%AC%EC%9E%85",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-07",
+   "time": "12:15",
+   "title": "세계 최초 암모니아 추진선에 연료공급 성공",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%84%B8%EA%B3%84%20%EC%B5%9C%EC%B4%88%20%EC%95%94%EB%AA%A8%EB%8B%88%EC%95%84%20%EC%B6%94%EC%A7%84%EC%84%A0%EC%97%90%20%EC%97%B0%EB%A3%8C%EA%B3%B5%EA%B8%89%20%EC%84%B1%EA%B3%B5",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-07",
+   "time": "11:35",
+   "title": "HJ중공업, 군산조선소 인수위해 CB발행 추진",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=HJ%EC%A4%91%EA%B3%B5%EC%97%85%2C%20%EA%B5%B0%EC%82%B0%EC%A1%B0%EC%84%A0%EC%86%8C%20%EC%9D%B8%EC%88%98%EC%9C%84%ED%95%B4%20CB%EB%B0%9C%ED%96%89%20%EC%B6%94%EC%A7%84",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-07",
+   "time": "10:35",
+   "title": "\"HD현대마린솔루션, 조선업 둔화해도 성장할 것\" 삼성證",
+   "source": "파이낸셜",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%22HD%ED%98%84%EB%8C%80%EB%A7%88%EB%A6%B0%EC%86%94%EB%A3%A8%EC%85%98%2C%20%EC%A1%B0%EC%84%A0%EC%97%85%20%EB%91%94%ED%99%94%ED%95%B4%EB%8F%84%20%EC%84%B1%EC%9E%A5%ED%95%A0%20%EA%B2%83%22%20%EC%82%BC%EC%84%B1%E8%AD%89",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-06",
    "time": "16:16",
@@ -1083,67 +1137,12 @@
    "url": "https://n.news.naver.com/mnews/article/009/0005773910",
    "impact": "중립",
    "auto": true
-  },
-  {
-   "date": "2026-12-06",
-   "time": "14:49",
-   "title": "선박 발주량 줄고, 中 경쟁 심화… 내년 조선 수주 17% 감소 전망",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%84%A0%EB%B0%95%20%EB%B0%9C%EC%A3%BC%EB%9F%89%20%EC%A4%84%EA%B3%A0%2C%20%E4%B8%AD%20%EA%B2%BD%EC%9F%81%20%EC%8B%AC%ED%99%94%E2%80%A6%20%EB%82%B4%EB%85%84%20%EC%A1%B0%EC%84%A0%20%EC%88%98%EC%A3%BC%2017%25%20%EA%B0%90%EC%86%8C%20%EC%A0%84%EB%A7%9D",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-06",
-   "time": "14:44",
-   "title": "내년 조선업 수주 줄지만..가스선·플랜트 파죽지세에 호황은 지속",
-   "source": "파이낸셜",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%82%B4%EB%85%84%20%EC%A1%B0%EC%84%A0%EC%97%85%20%EC%88%98%EC%A3%BC%20%EC%A4%84%EC%A7%80%EB%A7%8C..%EA%B0%80%EC%8A%A4%EC%84%A0%C2%B7%ED%94%8C%EB%9E%9C%ED%8A%B8%20%ED%8C%8C%EC%A3%BD%EC%A7%80%EC%84%B8%EC%97%90%20%ED%98%B8%ED%99%A9%EC%9D%80%20%EC%A7%80%EC%86%8D",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-05",
-   "time": "11:04",
-   "title": "K-조선, 수주는 늘었는데 점유율은 하락…중국과 격차 확대",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=K-%EC%A1%B0%EC%84%A0%2C%20%EC%88%98%EC%A3%BC%EB%8A%94%20%EB%8A%98%EC%97%88%EB%8A%94%EB%8D%B0%20%EC%A0%90%EC%9C%A0%EC%9C%A8%EC%9D%80%20%ED%95%98%EB%9D%BD%E2%80%A6%EC%A4%91%EA%B5%AD%EA%B3%BC%20%EA%B2%A9%EC%B0%A8%20%ED%99%95%EB%8C%80",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-04",
-   "time": "22:00",
-   "title": "한국 회사 '돈잔치' 벌이던 곳이…주가 폭락에 '공포' 덮쳤다 [종목+]",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EA%B5%AD%20%ED%9A%8C%EC%82%AC%20%27%EB%8F%88%EC%9E%94%EC%B9%98%27%20%EB%B2%8C%EC%9D%B4%EB%8D%98%20%EA%B3%B3%EC%9D%B4%E2%80%A6%EC%A3%BC%EA%B0%80%20%ED%8F%AD%EB%9D%BD%EC%97%90%20%27%EA%B3%B5%ED%8F%AC%27%20%EB%8D%AE%EC%B3%A4%EB%8B%A4%20%5B%EC%A2%85%EB%AA%A9%2B%5D",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-04",
-   "time": "18:52",
-   "title": "삼성전자 첫 ‘2000불 탑’ AI 메모리로 새 역사…HBM4 세계 최초 양산",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EC%B2%AB%20%E2%80%982000%EB%B6%88%20%ED%83%91%E2%80%99%20AI%20%EB%A9%94%EB%AA%A8%EB%A6%AC%EB%A1%9C%20%EC%83%88%20%EC%97%AD%EC%82%AC%E2%80%A6HBM4%20%EC%84%B8%EA%B3%84%20%EC%B5%9C%EC%B4%88%20%EC%96%91%EC%82%B0",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "329180",
  "name": "HD현대중공업",
  "market": "KOSPI",
- "as_of": "2026-12-04",
+ "as_of": "2026-12-07",
  "disclosures": [
   {
    "date": "2026-11-24",
@@ -1177,14 +1176,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-06",
-   30038.0,
-   11766.0,
-   -41192.0,
-   262000.0,
-   0.1402
-  ],
   [
    "2026-11-09",
    11654.0,
@@ -1336,6 +1327,14 @@
    2946.0,
    273000.0,
    0.13390000000000002
+  ],
+  [
+   "2026-12-04",
+   10291.0,
+   -13868.0,
+   4061.0,
+   255000.0,
+   0.1328
   ]
  ],
  "tracked": true

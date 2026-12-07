@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 1.0,
+   "op_income": -36.0,
+   "net_income": -35.0,
+   "op_margin": -66.782,
+   "roe": -0.5802,
+   "debt_ratio": 0.9407
+  },
+  {
    "period": "2026.06",
    "revenue": 8.0,
    "op_income": -22.0,
@@ -35,31 +44,18 @@
    "op_margin": -0.9134,
    "roe": -0.6207,
    "debt_ratio": 0.7118000000000001
-  },
-  {
-   "period": "2025.06",
-   "revenue": 0.0,
-   "op_income": -37.0,
-   "net_income": -39.0,
-   "op_margin": -94.4717,
-   "roe": -0.7140000000000001,
-   "debt_ratio": 0.7645000000000001
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 2118.0,
-  "pbr": 10.77,
-  "roe": -0.4215,
-  "debt_ratio": 0.8572,
-  "op_margin": -2.9024
+  "market_cap_eok": 2046.0,
+  "pbr": 12.34,
+  "roe": -0.5802,
+  "debt_ratio": 0.9407,
+  "op_margin": -66.782
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-21",
-   61300.0
-  ],
   [
    "2025-11-28",
    66000.0
@@ -273,13 +269,17 @@
    13530.0
   ],
   [
-   "2026-11-30",
-   14100.0
+   "2026-12-04",
+   13710.0
+  ],
+  [
+   "2026-12-07",
+   13620.0
   ]
  ],
  "code": "287840",
  "name": "인투셀",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-30"
+ "as_of": "2026-12-07"
 }

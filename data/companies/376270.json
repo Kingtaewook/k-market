@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 109.0,
+   "op_income": -11.0,
+   "net_income": 38.0,
+   "op_margin": -0.0964,
+   "roe": -0.4484,
+   "debt_ratio": 1.7448
+  },
+  {
    "period": "2026.06",
    "revenue": 46.0,
    "op_income": -29.0,
@@ -35,33 +44,20 @@
    "op_margin": -1.2043000000000001,
    "roe": null,
    "debt_ratio": 0.9292
-  },
-  {
-   "period": "2025.06",
-   "revenue": 28.0,
-   "op_income": -29.0,
-   "net_income": -33.0,
-   "op_margin": -1.0208,
-   "roe": null,
-   "debt_ratio": 0.6636
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 2011.0,
-  "pbr": 13.81,
+  "market_cap_eok": 2093.0,
+  "pbr": 5.01,
   "target": 50000.0,
   "recomm": 4.0,
-  "roe": -1.1505,
-  "debt_ratio": 2.5012,
-  "op_margin": -0.625
+  "roe": -0.4484,
+  "debt_ratio": 1.7448,
+  "op_margin": -0.0964
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-21",
-   38000.0
-  ],
   [
    "2025-11-28",
    46800.0
@@ -275,13 +271,17 @@
    26650.0
   ],
   [
-   "2026-11-30",
-   27750.0
+   "2026-12-04",
+   27200.0
+  ],
+  [
+   "2026-12-07",
+   28850.0
   ]
  ],
  "code": "376270",
  "name": "HEM파마",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-30"
+ "as_of": "2026-12-07"
 }

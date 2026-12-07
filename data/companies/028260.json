@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-27",
-   231500.0
-  ],
-  [
    "2025-11-28",
    225000.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-04",
-   288500.0
+   292500.0
+  ],
+  [
+   "2026-12-07",
+   296000.0
   ]
  ],
  "price": {
-  "close": 288500.0,
-  "r1m": -0.08702531645569622,
-  "r3m": -0.21389645776566757,
-  "pos52": 0.1646525679758308,
+  "close": 296000.0,
+  "r1m": 0.07052441229656425,
+  "r3m": -0.22916666666666663,
+  "pos52": 0.18731117824773413,
   "hi52": 565000.0,
   "lo52": 234000.0,
-  "vol20": 290428.8,
-  "last_date": "2026-12-04"
+  "vol20": 280783.0,
+  "last_date": "2026-12-07"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 467853.0,
-  "per": 17.31,
-  "pbr": 0.54,
-  "dividend_yield": 0.0092,
+  "market_cap_eok": 480016.0,
+  "per": 17.76,
+  "pbr": 0.55,
+  "dividend_yield": 0.0097,
   "roe": 0.043,
   "debt_ratio": 0.45840000000000003,
   "op_margin": 0.09519999999999999,
-  "cns_per": 16.39,
+  "cns_per": 16.81,
   "cns_eps": 17607.0,
   "target": 484286.0,
   "recomm": 4.0
@@ -1076,65 +1076,63 @@
  "news": [
   {
    "date": "2026-12-07",
-   "time": "08:13",
-   "title": "[특징주] 美 반도체 급락에도 'S7' 강세…삼성전기 2.59%↑",
-   "source": "뉴스핌",
+   "time": "15:47",
+   "title": "美 반도체주 약세에 코스피도 뒷걸음…외인 매도에 5223 마감",
+   "source": "한국경제신문",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%8A%B9%EC%A7%95%EC%A3%BC%5D%20%E7%BE%8E%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EA%B8%89%EB%9D%BD%EC%97%90%EB%8F%84%20%27S7%27%20%EA%B0%95%EC%84%B8%E2%80%A6%EC%82%BC%EC%84%B1%EC%A0%84%EA%B8%B0%202.59%25%E2%86%91",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E7%BE%8E%20%EB%B0%98%EB%8F%84%EC%B2%B4%EC%A3%BC%20%EC%95%BD%EC%84%B8%EC%97%90%20%EC%BD%94%EC%8A%A4%ED%94%BC%EB%8F%84%20%EB%92%B7%EA%B1%B8%EC%9D%8C%E2%80%A6%EC%99%B8%EC%9D%B8%20%EB%A7%A4%EB%8F%84%EC%97%90%205223%20%EB%A7%88%EA%B0%90",
    "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-07",
-   "time": "08:00",
-   "title": "삼성물산 건설, '미전실 DNA' 전면 배치…관리형 리더십 전환",
-   "source": "딜사이트",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EB%AC%BC%EC%82%B0%20%EA%B1%B4%EC%84%A4%2C%20%27%EB%AF%B8%EC%A0%84%EC%8B%A4%20DNA%27%20%EC%A0%84%EB%A9%B4%20%EB%B0%B0%EC%B9%98%E2%80%A6%EA%B4%80%EB%A6%AC%ED%98%95%20%EB%A6%AC%EB%8D%94%EC%8B%AD%20%EC%A0%84%ED%99%98",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-06",
-   "time": "17:09",
-   "title": "1.2조원 베트남 LNG터미널, 韓中 6개 컨소시엄 수주경쟁",
-   "source": "매일경제",
-   "summary": "포스코이앤씨와 삼성물산이 약 1조2000억원 규모의 베트남 붕앙 액화천연가스(LNG) 터미널 공사 입찰에 각각 참여한다. 베트남 국영 가스회사 페트로베트남가스(PV가스)가 발주한 사업으로 한국과 베트남 기업이 꾸린 컨소시엄 2곳 외에 중국...",
-   "url": "https://n.news.naver.com/mnews/article/009/0005773955",
+   "time": "15:07",
+   "title": "광주 첫 래미안 연내 불투명…현대건설, 8년 연속 수주 1위",
+   "source": "디지털타임스",
+   "summary": "삼성물산이 올해 마지막 정비사업 수주 대상으로 삼았던 광주 신가동 재개발 사업의 연내 시공사 선정이 불투명해졌다. 조합이 기존 시공사인 DL이앤씨 등과 계약 해지 관련 분쟁을 해결하지 못하면서 당초 예정됐던 시공사 선정 일정이 연기됐기...",
+   "url": "https://n.news.naver.com/mnews/article/029/0003063182",
    "impact": "긍정",
    "auto": true
   },
   {
-   "date": "2026-12-06",
-   "time": "15:34",
-   "title": "한섬, '사델스 앳 키스' 크리스마스 다이닝 사전 예약 진행",
-   "source": "뉴스핌",
+   "date": "2026-12-07",
+   "time": "15:03",
+   "title": "외국계 순매수,도 상위종목(코스피) 금액기준",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EC%84%AC%2C%20%27%EC%82%AC%EB%8D%B8%EC%8A%A4%20%EC%95%B3%20%ED%82%A4%EC%8A%A4%27%20%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4%20%EB%8B%A4%EC%9D%B4%EB%8B%9D%20%EC%82%AC%EC%A0%84%20%EC%98%88%EC%95%BD%20%EC%A7%84%ED%96%89",
-   "impact": "중립",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29%20%EA%B8%88%EC%95%A1%EA%B8%B0%EC%A4%80",
+   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-04",
-   "time": null,
-   "title": "주식등의대량보유상황보고서(일반)",
-   "source": "DART 공시",
-   "summary": "이재용",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000627",
-   "impact": "중립",
-   "auto": true,
-   "kind": "공시"
+   "date": "2026-12-07",
+   "time": "14:43",
+   "title": "코스피, 장중 2%대 하락 딛고 보합권…외국인은 매도 지속 [fn오후시황...",
+   "source": "파이낸셜뉴스",
+   "summary": "코스피가 장중 2% 넘는 하락폭을 만회하고 상승 전환했다. 외국인 매도세가 이어지는 가운데 삼성전자와 SK하이닉스는 약세지만 SK와 삼성물산 등이 오르고 있다. 코스닥도 낙폭을 회복해 강보합세를 보이고 있다. 7일 한국거래소에...",
+   "url": "https://n.news.naver.com/mnews/article/014/0005615356",
+   "impact": "주의",
+   "auto": true
   },
   {
-   "date": "2026-12-04",
-   "time": "20:03",
-   "title": "베트남 LNG 터미널 EPC 입찰에 포스코이앤씨·삼성물산 참여",
-   "source": "파이낸셜",
+   "date": "2026-12-07",
+   "time": "14:42",
+   "title": "여의도 재건축 삼성·현대·대우·GS '4강 구도'…재초환 변수",
+   "source": "뉴시스",
+   "summary": "서울 여의도 재건축 단지 9곳이 잇따라 시공사를 확정하면서 삼성물산·현대건설·대우건설·GS건설의 '4강 구도'가 나타나고 있다. 대형 건설사 4곳이 약 7조원 규모의 시공권을 나눠 가진 가운데, 재건축초과이익환수제(재초환) 부담금 부과가...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014367997",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "time": "14:11",
+   "title": "\"겨울 강추위 실종\"…삼성패션·LF·한섬 등 패션업계, '4분기 대목' 걱정",
+   "source": "뉴스핌",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B2%A0%ED%8A%B8%EB%82%A8%20LNG%20%ED%84%B0%EB%AF%B8%EB%84%90%20EPC%20%EC%9E%85%EC%B0%B0%EC%97%90%20%ED%8F%AC%EC%8A%A4%EC%BD%94%EC%9D%B4%EC%95%A4%EC%94%A8%C2%B7%EC%82%BC%EC%84%B1%EB%AC%BC%EC%82%B0%20%EC%B0%B8%EC%97%AC",
+   "url": "https://search.naver.com/search.naver?where=news&query=%22%EA%B2%A8%EC%9A%B8%20%EA%B0%95%EC%B6%94%EC%9C%84%20%EC%8B%A4%EC%A2%85%22%E2%80%A6%EC%82%BC%EC%84%B1%ED%8C%A8%EC%85%98%C2%B7LF%C2%B7%ED%95%9C%EC%84%AC%20%EB%93%B1%20%ED%8C%A8%EC%85%98%EC%97%85%EA%B3%84%2C%20%274%EB%B6%84%EA%B8%B0%20%EB%8C%80%EB%AA%A9%27%20%EA%B1%B1%EC%A0%95",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
@@ -1143,7 +1141,7 @@
  "code": "028260",
  "name": "삼성물산",
  "market": "KOSPI",
- "as_of": "2026-12-04",
+ "as_of": "2026-12-07",
  "disclosures": [
   {
    "date": "2026-12-04",
@@ -1165,14 +1163,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-06",
-   -108818.0,
-   124212.0,
-   -13250.0,
-   276500.0,
-   0.30329999999999996
-  ],
   [
    "2026-11-09",
    -111690.0,
@@ -1324,6 +1314,14 @@
    -27316.0,
    301500.0,
    0.30260000000000004
+  ],
+  [
+   "2026-12-04",
+   -3134.0,
+   28928.0,
+   -23346.0,
+   292500.0,
+   0.3025
   ]
  ],
  "tracked": true

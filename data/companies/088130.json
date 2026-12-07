@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 927.0,
+   "op_income": 154.0,
+   "net_income": 83.0,
+   "op_margin": 0.16620000000000001,
+   "roe": 0.1246,
+   "debt_ratio": 1.4538
+  },
+  {
    "period": "2026.06",
    "revenue": 555.0,
    "op_income": 10.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.1978,
    "roe": -0.0223,
    "debt_ratio": 1.3938
-  },
-  {
-   "period": "2025.06",
-   "revenue": 2105.0,
-   "op_income": 405.0,
-   "net_income": 585.0,
-   "op_margin": 0.19219999999999998,
-   "roe": 0.0219,
-   "debt_ratio": 1.5814
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 948.0,
-  "per": 4.32,
-  "pbr": 0.48,
-  "dividend_yield": 0.0287,
-  "roe": 0.1286,
-  "debt_ratio": 1.3436000000000001,
-  "op_margin": 0.0179
+  "market_cap_eok": 925.0,
+  "per": 4.22,
+  "pbr": 0.46,
+  "dividend_yield": 0.028300000000000002,
+  "roe": 0.1246,
+  "debt_ratio": 1.4538,
+  "op_margin": 0.16620000000000001
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-21",
-   3810.0
-  ],
   [
    "2025-11-28",
    3860.0
@@ -275,13 +271,17 @@
    5180.0
   ],
   [
-   "2026-11-30",
-   5420.0
+   "2026-12-04",
+   5280.0
+  ],
+  [
+   "2026-12-07",
+   5290.0
   ]
  ],
  "code": "088130",
  "name": "동아엘텍",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-30"
+ "as_of": "2026-12-07"
 }

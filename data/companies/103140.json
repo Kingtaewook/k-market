@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-27",
-   99700.0
-  ],
-  [
    "2025-11-28",
    99200.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-04",
-   51900.0
+   52200.0
+  ],
+  [
+   "2026-12-07",
+   53400.0
   ]
  ],
  "price": {
-  "close": 51900.0,
-  "r1m": -0.10517241379310349,
-  "r3m": -0.3380102040816326,
-  "pos52": 0.07340241796200346,
+  "close": 53400.0,
+  "r1m": 0.0249520153550864,
+  "r3m": -0.3019607843137255,
+  "pos52": 0.08635578583765112,
   "hi52": 159200.0,
   "lo52": 43400.0,
-  "vol20": 76101.3,
-  "last_date": "2026-12-04"
+  "vol20": 74282.6,
+  "last_date": "2026-12-07"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 14545.0,
-  "per": 6.27,
-  "pbr": 0.58,
-  "dividend_yield": 0.0318,
+  "market_cap_eok": 14965.0,
+  "per": 6.45,
+  "pbr": 0.6,
+  "dividend_yield": 0.032799999999999996,
   "roe": 0.0987,
   "debt_ratio": 1.0712000000000002,
   "op_margin": 0.0664,
-  "cns_per": 5.69,
+  "cns_per": 5.86,
   "cns_eps": 9118.0,
   "target": 87800.0,
   "recomm": 4.0
@@ -1074,6 +1074,28 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-07",
+   "time": "10:56",
+   "title": "풍산(103140) 소폭 상승세 +3.08%",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%92%8D%EC%82%B0%28103140%29%20%EC%86%8C%ED%8F%AD%20%EC%83%81%EC%8A%B9%EC%84%B8%20%2B3.08%25",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-07",
+   "time": "10:21",
+   "title": "소주에서 ‘꽃향기’가 난다…나라셀라 ‘나라25’ 출시, 한국 술 프리미엄 가능성 제시",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%86%8C%EC%A3%BC%EC%97%90%EC%84%9C%20%E2%80%98%EA%BD%83%ED%96%A5%EA%B8%B0%E2%80%99%EA%B0%80%20%EB%82%9C%EB%8B%A4%E2%80%A6%EB%82%98%EB%9D%BC%EC%85%80%EB%9D%BC%20%E2%80%98%EB%82%98%EB%9D%BC25%E2%80%99%20%EC%B6%9C%EC%8B%9C%2C%20%ED%95%9C%EA%B5%AD%20%EC%88%A0%20%ED%94%84%EB%A6%AC%EB%AF%B8%EC%97%84%20%EA%B0%80%EB%8A%A5%EC%84%B1%20%EC%A0%9C%EC%8B%9C",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-03",
    "time": "10:16",
@@ -1117,34 +1139,12 @@
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-28",
-   "time": "19:37",
-   "title": "안동소주 신제품 ‘NARA 25’ 출시… 국내외 주류시장 공략 나서",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%95%88%EB%8F%99%EC%86%8C%EC%A3%BC%20%EC%8B%A0%EC%A0%9C%ED%92%88%20%E2%80%98NARA%2025%E2%80%99%20%EC%B6%9C%EC%8B%9C%E2%80%A6%20%EA%B5%AD%EB%82%B4%EC%99%B8%20%EC%A3%BC%EB%A5%98%EC%8B%9C%EC%9E%A5%20%EA%B3%B5%EB%9E%B5%20%EB%82%98%EC%84%9C",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-11-27",
-   "time": "10:17",
-   "title": "[장중수급포착] 풍산, 외국인 5일 연속 순매수행진... 주가 +5.52%",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20%ED%92%8D%EC%82%B0%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%205%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%88%9C%EB%A7%A4%EC%88%98%ED%96%89%EC%A7%84...%20%EC%A3%BC%EA%B0%80%20%2B5.52%25",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "103140",
  "name": "풍산",
  "market": "KOSPI",
- "as_of": "2026-12-04",
+ "as_of": "2026-12-07",
  "disclosures": [
   {
    "date": "2026-11-03",
@@ -1178,14 +1178,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-06",
-   26806.0,
-   -3779.0,
-   -22934.0,
-   52100.0,
-   0.128
-  ],
   [
    "2026-11-09",
    10739.0,
@@ -1337,6 +1329,14 @@
    -29706.0,
    53800.0,
    0.13449999999999998
+  ],
+  [
+   "2026-12-04",
+   -10135.0,
+   6339.0,
+   3772.0,
+   52200.0,
+   0.13269999999999998
   ]
  ],
  "tracked": true

@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-27",
-   389500.0
-  ],
-  [
    "2025-11-28",
    383000.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-04",
-   452000.0
+   455000.0
+  ],
+  [
+   "2026-12-07",
+   434500.0
   ]
  ],
  "price": {
-  "close": 452000.0,
-  "r1m": 0.0660377358490567,
-  "r3m": -0.3067484662576687,
-  "pos52": 0.2052505966587112,
+  "close": 434500.0,
+  "r1m": 0.3578125000000001,
+  "r3m": -0.3406676783004552,
+  "pos52": 0.18436754176610978,
   "hi52": 1118000.0,
   "lo52": 280000.0,
-  "vol20": 155628.7,
-  "last_date": "2026-12-04"
+  "vol20": 150085.85,
+  "last_date": "2026-12-07"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 99440.0,
-  "per": 44.69,
-  "pbr": 6.27,
-  "dividend_yield": 0.006,
+  "market_cap_eok": 95590.0,
+  "per": 42.96,
+  "pbr": 6.03,
+  "dividend_yield": 0.006500000000000001,
   "roe": 0.1491,
   "debt_ratio": 4.5409,
   "op_margin": 0.06309999999999999,
-  "cns_per": 36.29,
+  "cns_per": 34.88,
   "cns_eps": 12456.0,
   "target": 665714.0,
   "recomm": 4.0
@@ -1075,68 +1075,68 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-06",
-   "time": "06:35",
-   "title": "잘나가던 K방산 '고비'…수주 급감\u001a시총 약 100조원 감소",
-   "source": "연합뉴스",
+   "date": "2026-12-07",
+   "time": "14:09",
+   "title": "AI 입은 K9·K2…K-방산, ‘K-DEX 2026’서 유무인 복합 미래 전장 펼친다",
+   "source": "이투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9E%98%EB%82%98%EA%B0%80%EB%8D%98%20K%EB%B0%A9%EC%82%B0%20%27%EA%B3%A0%EB%B9%84%27%E2%80%A6%EC%88%98%EC%A3%BC%20%EA%B8%89%EA%B0%90%1A%EC%8B%9C%EC%B4%9D%20%EC%95%BD%20100%EC%A1%B0%EC%9B%90%20%EA%B0%90%EC%86%8C",
+   "url": "https://search.naver.com/search.naver?where=news&query=AI%20%EC%9E%85%EC%9D%80%20K9%C2%B7K2%E2%80%A6K-%EB%B0%A9%EC%82%B0%2C%20%E2%80%98K-DEX%202026%E2%80%99%EC%84%9C%20%EC%9C%A0%EB%AC%B4%EC%9D%B8%20%EB%B3%B5%ED%95%A9%20%EB%AF%B8%EB%9E%98%20%EC%A0%84%EC%9E%A5%20%ED%8E%BC%EC%B9%9C%EB%8B%A4",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-04",
-   "time": "09:14",
-   "title": "[모닝 리포트] 다올투자증권 \"K-방산, 나토 품질인증으로 EU 공급망 문턱 통과\"",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%AA%A8%EB%8B%9D%20%EB%A6%AC%ED%8F%AC%ED%8A%B8%5D%20%EB%8B%A4%EC%98%AC%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C%20%22K-%EB%B0%A9%EC%82%B0%2C%20%EB%82%98%ED%86%A0%20%ED%92%88%EC%A7%88%EC%9D%B8%EC%A6%9D%EC%9C%BC%EB%A1%9C%20EU%20%EA%B3%B5%EA%B8%89%EB%A7%9D%20%EB%AC%B8%ED%84%B1%20%ED%86%B5%EA%B3%BC%22",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-04",
-   "time": "08:49",
-   "title": "대신증권 \"내년 한\u001a독 국방예산 증액…K방산 기회 넓어진다\"",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%8C%80%EC%8B%A0%EC%A6%9D%EA%B6%8C%20%22%EB%82%B4%EB%85%84%20%ED%95%9C%1A%EB%8F%85%20%EA%B5%AD%EB%B0%A9%EC%98%88%EC%82%B0%20%EC%A6%9D%EC%95%A1%E2%80%A6K%EB%B0%A9%EC%82%B0%20%EA%B8%B0%ED%9A%8C%20%EB%84%93%EC%96%B4%EC%A7%84%EB%8B%A4%22",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-03",
+   "date": "2026-12-07",
    "time": "14:08",
-   "title": "호르무즈 긴장 다시 고조…현대로템 11% 등 방산株 급등[이런국장 저런주식]",
-   "source": "서울경제",
+   "title": "오후장 기술적 분석 특징주 B(코스피)",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%98%B8%EB%A5%B4%EB%AC%B4%EC%A6%88%20%EA%B8%B4%EC%9E%A5%20%EB%8B%A4%EC%8B%9C%20%EA%B3%A0%EC%A1%B0%E2%80%A6%ED%98%84%EB%8C%80%EB%A1%9C%ED%85%9C%2011%25%20%EB%93%B1%20%EB%B0%A9%EC%82%B0%E6%A0%AA%20%EA%B8%89%EB%93%B1%5B%EC%9D%B4%EB%9F%B0%EA%B5%AD%EC%9E%A5%20%EC%A0%80%EB%9F%B0%EC%A3%BC%EC%8B%9D%5D",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "11:32",
-   "title": "전력주서 튄 '반등' 불꽃, 에너지까지 번졌다…코스피·코스닥 '쌍끌이 축포'",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A0%84%EB%A0%A5%EC%A3%BC%EC%84%9C%20%ED%8A%84%20%27%EB%B0%98%EB%93%B1%27%20%EB%B6%88%EA%BD%83%2C%20%EC%97%90%EB%84%88%EC%A7%80%EA%B9%8C%EC%A7%80%20%EB%B2%88%EC%A1%8C%EB%8B%A4%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%C2%B7%EC%BD%94%EC%8A%A4%EB%8B%A5%20%27%EC%8C%8D%EB%81%8C%EC%9D%B4%20%EC%B6%95%ED%8F%AC%27",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%ED%9B%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-03",
-   "time": "10:17",
-   "title": "[장중수급포착] LIG디펜스앤에어로스페이스, 외국인 6일 연속 순매수행진... 주가 +3.55%",
-   "source": "뉴스핌",
+   "date": "2026-12-07",
+   "time": "11:32",
+   "title": "한화·LIG, K-DEX서 핵심 방산 설루션 공개",
+   "source": "헤럴드경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20LIG%EB%94%94%ED%8E%9C%EC%8A%A4%EC%95%A4%EC%97%90%EC%96%B4%EB%A1%9C%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%206%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%88%9C%EB%A7%A4%EC%88%98%ED%96%89%EC%A7%84...%20%EC%A3%BC%EA%B0%80%20%2B3.55%25",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%C2%B7LIG%2C%20K-DEX%EC%84%9C%20%ED%95%B5%EC%8B%AC%20%EB%B0%A9%EC%82%B0%20%EC%84%A4%EB%A3%A8%EC%85%98%20%EA%B3%B5%EA%B0%9C",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-07",
+   "time": "10:54",
+   "title": "한화, 글로벌 방산 톱20 진입…LIG D&A·현대로템도 약진",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%2C%20%EA%B8%80%EB%A1%9C%EB%B2%8C%20%EB%B0%A9%EC%82%B0%20%ED%86%B120%20%EC%A7%84%EC%9E%85%E2%80%A6LIG%20D%26A%C2%B7%ED%98%84%EB%8C%80%EB%A1%9C%ED%85%9C%EB%8F%84%20%EC%95%BD%EC%A7%84",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-07",
+   "time": "10:38",
+   "title": "오전장 기술적 분석 특징주 B(코스피)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EC%A0%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-07",
+   "time": "10:26",
+   "title": "LIG D&A, K-DEX서 통합 대드론체계 공개한다",
+   "source": "파이낸셜",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=LIG%20D%26A%2C%20K-DEX%EC%84%9C%20%ED%86%B5%ED%95%A9%20%EB%8C%80%EB%93%9C%EB%A1%A0%EC%B2%B4%EA%B3%84%20%EA%B3%B5%EA%B0%9C%ED%95%9C%EB%8B%A4",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1144,7 +1144,7 @@
  "code": "079550",
  "name": "LIG넥스원",
  "market": "KOSPI",
- "as_of": "2026-12-04",
+ "as_of": "2026-12-07",
  "disclosures": [
   {
    "date": "2026-11-30",
@@ -1178,14 +1178,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-06",
-   19449.0,
-   -3383.0,
-   -16040.0,
-   320000.0,
-   0.275
-  ],
   [
    "2026-11-09",
    289.0,
@@ -1337,6 +1329,14 @@
    -14594.0,
    488500.0,
    0.2814
+  ],
+  [
+   "2026-12-04",
+   15254.0,
+   173485.0,
+   -190198.0,
+   455000.0,
+   0.2821
   ]
  ],
  "tracked": true

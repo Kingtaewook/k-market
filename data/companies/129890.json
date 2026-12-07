@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 156.0,
+   "op_income": -4.0,
+   "net_income": 3.0,
+   "op_margin": -0.025,
+   "roe": 0.079,
+   "debt_ratio": 0.7442
+  },
+  {
    "period": "2026.06",
    "revenue": 208.0,
    "op_income": -3.0,
@@ -21,47 +30,34 @@
   {
    "period": "2025.12",
    "revenue": 252.0,
-   "op_income": -8.0,
+   "op_income": -11.0,
    "net_income": 23.0,
-   "op_margin": -0.032799999999999996,
+   "op_margin": -0.0431,
    "roe": 0.10800000000000001,
    "debt_ratio": 0.6705
   },
   {
    "period": "2025.09",
    "revenue": 193.0,
-   "op_income": 11.0,
+   "op_income": 12.0,
    "net_income": 12.0,
-   "op_margin": 0.0591,
+   "op_margin": 0.0637,
    "roe": null,
    "debt_ratio": 0.7714
-  },
-  {
-   "period": "2025.06",
-   "revenue": 159.0,
-   "op_income": 9.0,
-   "net_income": 8.0,
-   "op_margin": 0.0536,
-   "roe": null,
-   "debt_ratio": 0.7818999999999999
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 450.0,
-  "per": 9.88,
-  "pbr": 0.8,
-  "dividend_yield": 0.174,
-  "roe": 0.095,
-  "debt_ratio": 0.7253000000000001,
-  "op_margin": -0.0148
+  "market_cap_eok": 434.0,
+  "per": 9.52,
+  "pbr": 0.77,
+  "dividend_yield": 0.1814,
+  "roe": 0.079,
+  "debt_ratio": 0.7442,
+  "op_margin": -0.025
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-21",
-   966.0
-  ],
   [
    "2025-11-28",
    1058.0
@@ -275,13 +271,17 @@
    995.0
   ],
   [
-   "2026-11-30",
-   988.0
+   "2026-12-04",
+   960.0
+  ],
+  [
+   "2026-12-07",
+   952.0
   ]
  ],
  "code": "129890",
  "name": "앱코",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-30"
+ "as_of": "2026-12-07"
 }

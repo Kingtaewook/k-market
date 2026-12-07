@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 73.0,
+   "op_income": -17.0,
+   "net_income": 14.0,
+   "op_margin": -0.2348,
+   "roe": null,
+   "debt_ratio": 0.11789999999999999
+  },
+  {
    "period": "2026.06",
    "revenue": 74.0,
    "op_income": 5.0,
@@ -19,31 +28,31 @@
    "debt_ratio": 0.6809999999999999
   },
   {
-   "period": "2025.06",
+   "period": "2025.12",
    "revenue": null,
    "op_income": -76.0,
-   "net_income": -40.0,
+   "net_income": -74.0,
    "op_margin": null,
    "roe": null,
-   "debt_ratio": null
+   "debt_ratio": 0.4928
   },
   {
-   "period": "2025.03",
+   "period": "2025.09",
    "revenue": null,
-   "op_income": -76.0,
-   "net_income": -70.0,
+   "op_income": -107.0,
+   "net_income": -83.0,
    "op_margin": null,
    "roe": null,
    "debt_ratio": null
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 15921.0,
-  "pbr": 93.6,
-  "target": 25000.0,
+  "market_cap_eok": 14710.0,
+  "pbr": 20.7,
+  "target": 40000.0,
   "recomm": 4.0,
-  "debt_ratio": 0.6689,
-  "op_margin": 0.07150000000000001
+  "debt_ratio": 0.11789999999999999,
+  "op_margin": -0.2348
  },
  "source": "네이버 증권",
  "unit": "억원",
@@ -109,13 +118,17 @@
    31100.0
   ],
   [
-   "2026-11-30",
-   32200.0
+   "2026-12-04",
+   31750.0
+  ],
+  [
+   "2026-12-07",
+   29750.0
   ]
  ],
  "code": "950260",
  "name": "인제니아테라퓨틱스(Reg.S)",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-30"
+ "as_of": "2026-12-07"
 }

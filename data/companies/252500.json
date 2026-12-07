@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 102.0,
+   "op_income": -8.0,
+   "net_income": -12.0,
+   "op_margin": -0.0806,
+   "roe": null,
+   "debt_ratio": 0.779
+  },
+  {
    "period": "2026.06",
    "revenue": 104.0,
    "op_income": -12.0,
@@ -33,34 +42,21 @@
    "op_income": 4.0,
    "net_income": 8.0,
    "op_margin": 0.0374,
-   "roe": 0.024399999999999998,
-   "debt_ratio": 0.1152
-  },
-  {
-   "period": "2025.06",
-   "revenue": 105.0,
-   "op_income": 3.0,
-   "net_income": 2.0,
-   "op_margin": 0.0252,
    "roe": null,
    "debt_ratio": null
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 196.0,
-  "pbr": 0.51,
-  "dividend_yield": 0.0212,
+  "market_cap_eok": 183.0,
+  "pbr": 0.49,
+  "dividend_yield": 0.0229,
   "roe": 0.0288,
-  "debt_ratio": 0.7295,
-  "op_margin": -0.1182
+  "debt_ratio": 0.779,
+  "op_margin": -0.0806
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-21",
-   4090.0
-  ],
   [
    "2025-11-28",
    4140.0
@@ -274,13 +270,17 @@
    2340.0
   ],
   [
-   "2026-11-30",
-   2360.0
+   "2026-12-04",
+   2225.0
+  ],
+  [
+   "2026-12-07",
+   2210.0
   ]
  ],
  "code": "252500",
  "name": "세화피앤씨",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-30"
+ "as_of": "2026-12-07"
 }

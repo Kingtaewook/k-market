@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 252.0,
+   "op_income": 3.0,
+   "net_income": 1.0,
+   "op_margin": 0.0126,
+   "roe": -0.2243,
+   "debt_ratio": 0.67
+  },
+  {
    "period": "2026.06",
    "revenue": 116.0,
    "op_income": -28.0,
@@ -35,31 +44,18 @@
    "op_margin": -0.08810000000000001,
    "roe": -0.1684,
    "debt_ratio": 0.9328
-  },
-  {
-   "period": "2025.06",
-   "revenue": 127.0,
-   "op_income": -52.0,
-   "net_income": -81.0,
-   "op_margin": -0.4089,
-   "roe": -0.1721,
-   "debt_ratio": 0.8076000000000001
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 200.0,
-  "pbr": 0.4,
-  "roe": -0.2579,
-  "debt_ratio": 0.8908,
-  "op_margin": -0.2427
+  "market_cap_eok": 210.0,
+  "pbr": 0.47,
+  "roe": -0.2243,
+  "debt_ratio": 0.67,
+  "op_margin": 0.0126
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-21",
-   2973.0
-  ],
   [
    "2025-11-28",
    2956.0
@@ -273,13 +269,17 @@
    1329.0
   ],
   [
-   "2026-11-30",
-   1321.0
+   "2026-12-04",
+   1390.0
+  ],
+  [
+   "2026-12-07",
+   1390.0
   ]
  ],
  "code": "032800",
  "name": "판타지오",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-30"
+ "as_of": "2026-12-07"
 }

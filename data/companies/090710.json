@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 226.0,
+   "op_income": -39.0,
+   "net_income": -164.0,
+   "op_margin": -0.1722,
+   "roe": -0.2158,
+   "debt_ratio": 0.3356
+  },
+  {
    "period": "2026.06",
    "revenue": 254.0,
    "op_income": -53.0,
@@ -35,31 +44,18 @@
    "op_margin": -0.0787,
    "roe": 0.0235,
    "debt_ratio": 0.38130000000000003
-  },
-  {
-   "period": "2025.06",
-   "revenue": 526.0,
-   "op_income": 10.0,
-   "net_income": 4.0,
-   "op_margin": 0.0181,
-   "roe": 0.0189,
-   "debt_ratio": 0.4938
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 8828.0,
-  "pbr": 6.93,
-  "roe": -0.1697,
-  "debt_ratio": 0.2952,
-  "op_margin": -0.2084
+  "market_cap_eok": 8756.0,
+  "pbr": 7.42,
+  "roe": -0.2158,
+  "debt_ratio": 0.3356,
+  "op_margin": -0.1722
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-21",
-   4975.0
-  ],
   [
    "2025-11-28",
    5330.0
@@ -273,13 +269,17 @@
    7250.0
   ],
   [
-   "2026-11-30",
-   7360.0
+   "2026-12-04",
+   6690.0
+  ],
+  [
+   "2026-12-07",
+   7300.0
   ]
  ],
  "code": "090710",
  "name": "휴림로봇",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-30"
+ "as_of": "2026-12-07"
 }

@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 777.0,
+   "op_income": 106.0,
+   "net_income": 43.0,
+   "op_margin": 0.1366,
+   "roe": 0.0018,
+   "debt_ratio": 0.1913
+  },
+  {
    "period": "2026.06",
    "revenue": 788.0,
    "op_income": 142.0,
@@ -35,31 +44,19 @@
    "op_margin": -0.6061,
    "roe": -0.2683,
    "debt_ratio": 0.3521
-  },
-  {
-   "period": "2025.06",
-   "revenue": 460.0,
-   "op_income": -188.0,
-   "net_income": -342.0,
-   "op_margin": -0.40759999999999996,
-   "roe": -0.2564,
-   "debt_ratio": 0.2964
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1179.0,
-  "pbr": 0.05,
-  "roe": -0.1045,
-  "debt_ratio": 0.2827,
-  "op_margin": 0.1795
+  "market_cap_eok": 1110.0,
+  "pbr": 0.25,
+  "roe": 0.0018,
+  "debt_ratio": 0.1913,
+  "op_margin": 0.1366,
+  "per": 59.94
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-21",
-   17800.0
-  ],
   [
    "2025-11-28",
    17100.0
@@ -273,13 +270,17 @@
    1877.0
   ],
   [
-   "2026-11-30",
-   1972.0
+   "2026-12-04",
+   1871.0
+  ],
+  [
+   "2026-12-07",
+   1858.0
   ]
  ],
  "code": "900300",
  "name": "오가닉티코스메틱",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-30"
+ "as_of": "2026-12-07"
 }

@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-27",
-   180700.0
-  ],
-  [
    "2025-11-28",
    193300.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-04",
+   64300.0
+  ],
+  [
+   "2026-12-07",
    63600.0
   ]
  ],
  "price": {
   "close": 63600.0,
-  "r1m": 0.056478405315614655,
-  "r3m": -0.30869565217391304,
+  "r1m": 0.06176961602671116,
+  "r3m": -0.3109425785482124,
   "pos52": 0.08477459597391551,
   "hi52": 225000.0,
   "lo52": 48650.0,
-  "vol20": 306295.3,
-  "last_date": "2026-12-04"
+  "vol20": 299658.6,
+  "last_date": "2026-12-07"
  },
  "quarters": [
   {
@@ -1071,66 +1071,64 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-04",
-   "time": "16:06",
-   "title": "[HIF 2026] 최지우 한국거래소 본부장보 “코스닥, 바이오 성장 발판…획일적 기술평가 탈피”",
-   "source": "조선경제i",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5BHIF%202026%5D%20%EC%B5%9C%EC%A7%80%EC%9A%B0%20%ED%95%9C%EA%B5%AD%EA%B1%B0%EB%9E%98%EC%86%8C%20%EB%B3%B8%EB%B6%80%EC%9E%A5%EB%B3%B4%20%E2%80%9C%EC%BD%94%EC%8A%A4%EB%8B%A5%2C%20%EB%B0%94%EC%9D%B4%EC%98%A4%20%EC%84%B1%EC%9E%A5%20%EB%B0%9C%ED%8C%90%E2%80%A6%ED%9A%8D%EC%9D%BC%EC%A0%81%20%EA%B8%B0%EC%88%A0%ED%8F%89%EA%B0%80%20%ED%83%88%ED%94%BC%E2%80%9D",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "09:03",
-   "title": "더코디(224060) +8.98%, 리가켐바이오 +5.33%, 에이비엘바이오 +5.35%, 앱클론 +5.33%, 아이엠바이오로직스 +5.30%",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%8D%94%EC%BD%94%EB%94%94%28224060%29%20%2B8.98%25%2C%20%EB%A6%AC%EA%B0%80%EC%BC%90%EB%B0%94%EC%9D%B4%EC%98%A4%20%2B5.33%25%2C%20%EC%97%90%EC%9D%B4%EB%B9%84%EC%97%98%EB%B0%94%EC%9D%B4%EC%98%A4%20%2B5.35%25%2C%20%EC%95%B1%ED%81%B4%EB%A1%A0%20%2B5.33",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "07:32",
-   "title": "리가켐 매출 받치던 두 축 흔들…반등 분수령은 얀센 LCB84 옵션",
-   "source": "이데일리",
-   "summary": "이 기사는 2026년12월01일 07시30분에 팜이데일리 프리미엄 콘텐츠로 선공개 되었습니다. 리가켐바이오(141080)사이언스(이하 리가켐바이오)의 매출을 떠받쳐 온 두 축이 동시에 흔들리고 있다. 얀센에서 받은 선급금을 나눠 인식하던 매출은...",
-   "url": "https://n.news.naver.com/mnews/article/018/0006418618",
+   "date": "2026-12-07",
+   "time": "15:47",
+   "title": "리가켐 창업자 김용주 회장, 대표직에 7개월만에 복귀",
+   "source": "서울경제",
+   "summary": "김용주 리가켐바이오(141080)사이언스 회장이 약 7개월 만에 대표이사직에 복귀한다. 7일 오리온그룹은 정기 임원 인사를 통해 김용주 리가켐바이오 회장을 대표이사로 내정했다고 밝혔다. 김 회장은 내년 3월 정기주주총회와 이사회를 거쳐...",
+   "url": "https://n.news.naver.com/mnews/article/011/0004690216",
    "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-12-01",
-   "time": "17:20",
-   "title": "증안펀드 '20조+α' 기대감 속 코스닥 바이오 대형주도 들썩",
-   "source": "파이낸셜",
+   "date": "2026-12-07",
+   "time": "15:20",
+   "title": "리가켐바이오 김용주 회장, 7개월여 만에 대표이사 복귀",
+   "source": "아시아경제",
+   "summary": "리가켐바이오 창업자 김용주 회장이 다시 경영 일선에 선다. 지난 5월 대표이사에서 물러난 지 7개월여 만이다. 리가켐바이오의 최대주주인 오리온그룹은 7일 2027년도 정기 임원인사를 발표하고 김 회장을 리가켐바이오 대표이사로 내정했다고...",
+   "url": "https://n.news.naver.com/mnews/article/277/0005852997",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "time": "14:08",
+   "title": "리가켐바이오 창업자 김용주, 대표 복귀…신약 개발 진두지휘",
+   "source": "조선비즈",
+   "summary": "공동창업자 박세진 대표 일신상 사유로 사의 채제욱 부사장, 사장 승진…ADC 사업 총괄 국민성장펀드 통해 5000억원 규모 투자 유치 기술수출 넘어 후기 임상 개발 추진 국내 대표 항체·약물접합체(ADC) 개발 기업 리가켐바이오사이언스(리가켐바이오)...",
+   "url": "https://n.news.naver.com/mnews/article/366/0001209916",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "time": "13:06",
+   "title": "리가켐바이오 김용주 회장, 7개월 만에 대표 복귀",
+   "source": "이투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%95%88%ED%8E%80%EB%93%9C%20%2720%EC%A1%B0%2B%CE%B1%27%20%EA%B8%B0%EB%8C%80%EA%B0%90%20%EC%86%8D%20%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EB%B0%94%EC%9D%B4%EC%98%A4%20%EB%8C%80%ED%98%95%EC%A3%BC%EB%8F%84%20%EB%93%A4%EC%8D%A9",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%A6%AC%EA%B0%80%EC%BC%90%EB%B0%94%EC%9D%B4%EC%98%A4%20%EA%B9%80%EC%9A%A9%EC%A3%BC%20%ED%9A%8C%EC%9E%A5%2C%207%EA%B0%9C%EC%9B%94%20%EB%A7%8C%EC%97%90%20%EB%8C%80%ED%91%9C%20%EB%B3%B5%EA%B7%80",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-01",
-   "time": "15:03",
-   "title": "외국계 순매수,도 상위종목(코스닥) 금액기준",
-   "source": "인포스탁",
+   "date": "2026-12-07",
+   "time": "10:29",
+   "title": "리가켐바이오 창업자 김용주 회장, 대표직에 복귀",
+   "source": "연합뉴스",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29%20%EA%B8%88%EC%95%A1%EA%B8%B0%EC%A4%80",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%A6%AC%EA%B0%80%EC%BC%90%EB%B0%94%EC%9D%B4%EC%98%A4%20%EC%B0%BD%EC%97%85%EC%9E%90%20%EA%B9%80%EC%9A%A9%EC%A3%BC%20%ED%9A%8C%EC%9E%A5%2C%20%EB%8C%80%ED%91%9C%EC%A7%81%EC%97%90%20%EB%B3%B5%EA%B7%80",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-11-30",
-   "time": "14:14",
-   "title": "배 띄우고 과자·옷 팔아 번 돈, M&A로…'현금부자' 기업들 금고 연다 [fn마켓워치]",
-   "source": "파이낸셜",
+   "date": "2026-12-07",
+   "time": "10:24",
+   "title": "[인사] 오리온그룹",
+   "source": "컨슈머타임스",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B0%B0%20%EB%9D%84%EC%9A%B0%EA%B3%A0%20%EA%B3%BC%EC%9E%90%C2%B7%EC%98%B7%20%ED%8C%94%EC%95%84%20%EB%B2%88%20%EB%8F%88%2C%20M%26A%EB%A1%9C%E2%80%A6%27%ED%98%84%EA%B8%88%EB%B6%80%EC%9E%90%27%20%EA%B8%B0%EC%97%85%EB%93%A4%20%EA%B8%88%EA%B3%A0%20%EC%97%B0%EB%8B%A4%20%5Bfn%EB%A7%88%EC%BC%93%EC%9B%8C%EC%B9%98%5D",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9D%B8%EC%82%AC%5D%20%EC%98%A4%EB%A6%AC%EC%98%A8%EA%B7%B8%EB%A3%B9",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
@@ -1139,7 +1137,7 @@
  "code": "141080",
  "name": "리가켐바이오",
  "market": "KOSDAQ GLOBAL",
- "as_of": "2026-12-04",
+ "as_of": "2026-12-07",
  "disclosures": [
   {
    "date": "2026-11-27",
@@ -1173,14 +1171,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-06",
-   -77449.0,
-   67646.0,
-   7364.0,
-   59900.0,
-   0.1401
-  ],
   [
    "2026-11-09",
    66539.0,
@@ -1332,6 +1322,14 @@
    10677.0,
    70000.0,
    0.1303
+  ],
+  [
+   "2026-12-04",
+   31175.0,
+   -49262.0,
+   18754.0,
+   64300.0,
+   0.1317
   ]
  ],
  "tracked": true

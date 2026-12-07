@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 103.0,
+   "op_income": 6.0,
+   "net_income": 6.0,
+   "op_margin": 0.0623,
+   "roe": 0.1679,
+   "debt_ratio": 1.6543
+  },
+  {
    "period": "2026.06",
    "revenue": 92.0,
    "op_income": 11.0,
@@ -35,32 +44,19 @@
    "op_margin": 0.0679,
    "roe": 0.0603,
    "debt_ratio": 0.6709
-  },
-  {
-   "period": "2025.06",
-   "revenue": 78.0,
-   "op_income": -1.0,
-   "net_income": 0.0,
-   "op_margin": -0.016,
-   "roe": 0.0036,
-   "debt_ratio": 0.6581
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 219.0,
-  "per": 8.51,
-  "pbr": 0.92,
-  "roe": 0.1765,
-  "debt_ratio": 1.6969,
-  "op_margin": 0.12
+  "market_cap_eok": 216.0,
+  "per": 5.75,
+  "pbr": 0.89,
+  "roe": 0.1679,
+  "debt_ratio": 1.6543,
+  "op_margin": 0.0623
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-21",
-   1787.0
-  ],
   [
    "2025-11-28",
    1876.0
@@ -274,13 +270,17 @@
    1209.0
   ],
   [
-   "2026-11-30",
-   1200.0
+   "2026-12-04",
+   1218.0
+  ],
+  [
+   "2026-12-07",
+   1185.0
   ]
  ],
  "code": "462980",
  "name": "아이지넷",
  "market": "KOSDAQ",
  "tracked": false,
- "as_of": "2026-11-30"
+ "as_of": "2026-12-07"
 }
