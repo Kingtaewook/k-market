@@ -1074,6 +1074,28 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-08",
+   "time": "06:10",
+   "title": "中 우시 임상 생산 두 배로…삼성바이오 미래 일감 쟁탈전",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E4%B8%AD%20%EC%9A%B0%EC%8B%9C%20%EC%9E%84%EC%83%81%20%EC%83%9D%EC%82%B0%20%EB%91%90%20%EB%B0%B0%EB%A1%9C%E2%80%A6%EC%82%BC%EC%84%B1%EB%B0%94%EC%9D%B4%EC%98%A4%20%EB%AF%B8%EB%9E%98%20%EC%9D%BC%EA%B0%90%20%EC%9F%81%ED%83%88%EC%A0%84",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "05:00",
+   "title": "공장 짓고 인수하고?글로벌 CDMO 생산시설 확보전",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B3%B5%EC%9E%A5%20%EC%A7%93%EA%B3%A0%20%EC%9D%B8%EC%88%98%ED%95%98%EA%B3%A0%3F%EA%B8%80%EB%A1%9C%EB%B2%8C%20CDMO%20%EC%83%9D%EC%82%B0%EC%8B%9C%EC%84%A4%20%ED%99%95%EB%B3%B4%EC%A0%84",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-07",
    "time": null,
    "title": "최대주주등소유주식변동신고서",
@@ -1086,55 +1108,32 @@
   },
   {
    "date": "2026-12-07",
-   "time": "15:47",
-   "title": "美 반도체주 약세에 코스피도 뒷걸음…외인 매도에 5223 마감",
+   "time": "18:35",
+   "title": "07일, 거래소 외국인 순매수상위에 운수장비 업종 4종목",
    "source": "한국경제신문",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E7%BE%8E%20%EB%B0%98%EB%8F%84%EC%B2%B4%EC%A3%BC%20%EC%95%BD%EC%84%B8%EC%97%90%20%EC%BD%94%EC%8A%A4%ED%94%BC%EB%8F%84%20%EB%92%B7%EA%B1%B8%EC%9D%8C%E2%80%A6%EC%99%B8%EC%9D%B8%20%EB%A7%A4%EB%8F%84%EC%97%90%205223%20%EB%A7%88%EA%B0%90",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "11:21",
-   "title": "코스피, 장중 반등해 5,300선 탈환 시도…코스닥도 상승 전환(종합)",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%EC%A4%91%20%EB%B0%98%EB%93%B1%ED%95%B4%205%2C300%EC%84%A0%20%ED%83%88%ED%99%98%20%EC%8B%9C%EB%8F%84%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EB%8F%84%20%EC%83%81%EC%8A%B9%20%EC%A0%84%ED%99%98%28%EC%A2%85%ED%95%A9%29",
+   "url": "https://search.naver.com/search.naver?where=news&query=07%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EC%88%98%EC%83%81%EC%9C%84%EC%97%90%20%EC%9A%B4%EC%88%98%EC%9E%A5%EB%B9%84%20%EC%97%85%EC%A2%85%204%EC%A2%85%EB%AA%A9",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-07",
-   "time": "09:58",
-   "title": "코스피, 장중 하락 전환해 5,100대로 밀려…외국인 3천억 순매도",
+   "time": "16:24",
+   "title": "[K-빅바이오 동행]③ 생산 분업 넘어 조달망 활용…원가 경쟁력 셈법",
+   "source": "블로터",
+   "summary": "삼성바이오로직스와 셀트리온의 생산 협력이 양사의 원부자재 조달망 공유로 이어지고 있다. 삼성바이오로직스는 해외 고객사가 기존 공급처를 통해 자재를 직접 제공할 수 있게 해왔다. 셀트리온의 바이오의약품 원부자재 매입액은 2년 새 두 배...",
+   "url": "https://n.news.naver.com/mnews/article/293/0000094383",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "time": "16:14",
+   "title": "코스피, 등락 거듭 속 0.3% 내린 5,200대 마감…코스닥도 내려(종합)",
    "source": "연합뉴스",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%EC%A4%91%20%ED%95%98%EB%9D%BD%20%EC%A0%84%ED%99%98%ED%95%B4%205%2C100%EB%8C%80%EB%A1%9C%20%EB%B0%80%EB%A0%A4%E2%80%A6%EC%99%B8%EA%B5%AD%EC%9D%B8%203%EC%B2%9C%EC%96%B5%20%EC%88%9C%EB%A7%A4%EB%8F%84",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "09:50",
-   "title": "코스피, 장초반 하락 전환하며 5200선 내줘…코스닥도 약세",
-   "source": "아시아 경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%EC%B4%88%EB%B0%98%20%ED%95%98%EB%9D%BD%20%EC%A0%84%ED%99%98%ED%95%98%EB%A9%B0%205200%EC%84%A0%20%EB%82%B4%EC%A4%98%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EB%8F%84%20%EC%95%BD%EC%84%B8",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "09:50",
-   "title": "코스피, 상승분 반납하고 1% 하락 전환…삼전·하닉도↓",
-   "source": "이데일리",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%83%81%EC%8A%B9%EB%B6%84%20%EB%B0%98%EB%82%A9%ED%95%98%EA%B3%A0%201%25%20%ED%95%98%EB%9D%BD%20%EC%A0%84%ED%99%98%E2%80%A6%EC%82%BC%EC%A0%84%C2%B7%ED%95%98%EB%8B%89%EB%8F%84%E2%86%93",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EB%93%B1%EB%9D%BD%20%EA%B1%B0%EB%93%AD%20%EC%86%8D%200.3%25%20%EB%82%B4%EB%A6%B0%205%2C200%EB%8C%80%20%EB%A7%88%EA%B0%90%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EB%8F%84%20%EB%82%B4%EB%A0%A4%28%EC%A2%85%ED%95%A9%29",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"

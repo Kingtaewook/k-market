@@ -1075,6 +1075,39 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-08",
+   "time": "07:53",
+   "title": "IBK證, “내년 조선업, 수주량보다 선박 구성에 주목?LNG선 중요”",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=IBK%E8%AD%89%2C%20%E2%80%9C%EB%82%B4%EB%85%84%20%EC%A1%B0%EC%84%A0%EC%97%85%2C%20%EC%88%98%EC%A3%BC%EB%9F%89%EB%B3%B4%EB%8B%A4%20%EC%84%A0%EB%B0%95%20%EA%B5%AC%EC%84%B1%EC%97%90%20%EC%A3%BC%EB%AA%A9%3FLNG%EC%84%A0%20%EC%A4%91%EC%9A%94%E2%80%9D",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "06:00",
+   "title": "세계 방산기업 매출 사상 최대… 韓기업 중 KAI만 ‘역성장’",
+   "source": "서울경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%84%B8%EA%B3%84%20%EB%B0%A9%EC%82%B0%EA%B8%B0%EC%97%85%20%EB%A7%A4%EC%B6%9C%20%EC%82%AC%EC%83%81%20%EC%B5%9C%EB%8C%80%E2%80%A6%20%E9%9F%93%EA%B8%B0%EC%97%85%20%EC%A4%91%20KAI%EB%A7%8C%20%E2%80%98%EC%97%AD%EC%84%B1%EC%9E%A5%E2%80%99",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "05:30",
+   "title": "'SMR 선점' 뛰어든 K기업…\"확정 수주 없는 설비투자 경계해야\"",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%27SMR%20%EC%84%A0%EC%A0%90%27%20%EB%9B%B0%EC%96%B4%EB%93%A0%20K%EA%B8%B0%EC%97%85%E2%80%A6%22%ED%99%95%EC%A0%95%20%EC%88%98%EC%A3%BC%20%EC%97%86%EB%8A%94%20%EC%84%A4%EB%B9%84%ED%88%AC%EC%9E%90%20%EA%B2%BD%EA%B3%84%ED%95%B4%EC%95%BC%22",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-07",
    "time": "14:51",
    "title": "울산시, 세계 최초 트럭에서 중형 암모니아 추진선으로 연료 공급 성...",
@@ -1105,38 +1138,6 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "11:35",
-   "title": "HJ중공업, 군산조선소 인수위해 CB발행 추진",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=HJ%EC%A4%91%EA%B3%B5%EC%97%85%2C%20%EA%B5%B0%EC%82%B0%EC%A1%B0%EC%84%A0%EC%86%8C%20%EC%9D%B8%EC%88%98%EC%9C%84%ED%95%B4%20CB%EB%B0%9C%ED%96%89%20%EC%B6%94%EC%A7%84",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "10:35",
-   "title": "\"HD현대마린솔루션, 조선업 둔화해도 성장할 것\" 삼성證",
-   "source": "파이낸셜",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%22HD%ED%98%84%EB%8C%80%EB%A7%88%EB%A6%B0%EC%86%94%EB%A3%A8%EC%85%98%2C%20%EC%A1%B0%EC%84%A0%EC%97%85%20%EB%91%94%ED%99%94%ED%95%B4%EB%8F%84%20%EC%84%B1%EC%9E%A5%ED%95%A0%20%EA%B2%83%22%20%EC%82%BC%EC%84%B1%E8%AD%89",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-06",
-   "time": "16:16",
-   "title": "HD현대중공업, 고부가 가스船·첨단 전투함…블루오션 뚫고 103억弗 수...",
-   "source": "매일경제",
-   "summary": "100억불 탑 HD현대중공업은 1972년 조선사업 시작 이래 축적한 설계·생산 기술을 바탕으로 선박 건조, 해양플랜트, 해군 함정, 선박용 엔진 사업을 아우르며 국내 조선산업의 맏형 역할을 하고 있다. 특히 고부가가치 선박인 가스 운반선과 최첨단...",
-   "url": "https://n.news.naver.com/mnews/article/009/0005773910",
-   "impact": "중립",
-   "auto": true
   }
  ],
  "code": "329180",

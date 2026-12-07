@@ -1075,6 +1075,46 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-08",
+   "time": "07:02",
+   "title": "한화의 KAI 인수, 창과 방패 논리 따져보니…",
+   "source": "신동아",
+   "summary": "‘항공우주산업 경쟁력’ 한화, ‘독과점’ 맞받은 KAI ● “지역 경제·생태계 위축” vs “협력 시너지·글로벌 추세” ● “국내 유일 KAI도 사실상 독점적 지위” ● 대주주 수출입은행 “현재 매각 계획 없어”…가능성엔 여지 ● KAI, 방산 5개사...",
+   "url": "https://n.news.naver.com/mnews/article/262/0000019910",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-08",
+   "time": "06:01",
+   "title": "세계 방산기업 매출 사상 최대… 韓기업 중 KAI만 ‘역성장’",
+   "source": "서울경제",
+   "summary": "지난해 세계 주요 방산 기업의 무기·군사 서비스 매출이 사상 최고치를 기록했다. 국내 방산 4사 합산 매출은 18% 증가해 주요 기업들을 크게 앞섰으나 한국항공우주(047810)(KAI)는 유일하게 역성장한 것으로 나타났다. 스웨덴...",
+   "url": "https://n.news.naver.com/mnews/article/011/0004690404",
+   "impact": "긍정",
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "time": "16:23",
+   "title": "KAI, 글로벌 방산 100대 기업 '71위→81위' 역주행",
+   "source": "시대신문",
+   "summary": "세계 방산 시장이 사상 최대 호황을 맞은 가운데 한국항공우주산업(KAI)의 글로벌 순위가 10계단 밀려났다. 국내 방산기업 중 방산 매출이 줄어든 곳도 KAI뿐이다. K방산 수출 수주가 둔화하고 KAI의 재무구조마저 나빠지면서 글로벌 공룡들과...",
+   "url": "https://n.news.naver.com/mnews/article/417/0001167034",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "time": "16:11",
+   "title": "KAI, 'K-DEX 2026'서 미래 육군 항공전력 청사진 제시",
+   "source": "이데일리",
+   "summary": "충남 계룡대에서 열린 '대한민국 국제방위산업전시회(KADEX)'에서 관람객들이 KAI 부스에서 KF-21을 살펴보고 있다. (사진=뉴스1) 한국항공우주산업(KAI)이 인공지능(AI) 기반 유무인복합체계를 앞세워 미래 육군 항공전력 발전을 위한 청사진을...",
+   "url": "https://n.news.naver.com/mnews/article/018/0006421486",
+   "impact": "중립",
+   "auto": true
+  },
+  {
    "date": "2026-12-07",
    "time": "15:21",
    "title": "세계 방산기업 무기 판매액 2025년 ‘사상 최대’?한화 20위",
@@ -1092,49 +1132,6 @@
    "source": "뉴스핌",
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=KAI%2C%20%EA%B5%AD%EC%A0%9C%EC%A7%80%EC%83%81%EA%B5%B0%EB%B0%A9%EC%9C%84%EC%82%B0%EC%97%85%EC%A0%84%20%EC%B0%B8%EA%B0%80%E2%80%A6%EC%9C%A0%EB%AC%B4%EC%9D%B8%EB%B3%B5%ED%95%A9%EC%B2%B4%EA%B3%84%20%EA%B8%B0%EC%88%A0%20%EA%B3%B5%EA%B0%9C",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "14:09",
-   "title": "AI 입은 K9·K2…K-방산, ‘K-DEX 2026’서 유무인 복합 미래 전장 펼친다",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=AI%20%EC%9E%85%EC%9D%80%20K9%C2%B7K2%E2%80%A6K-%EB%B0%A9%EC%82%B0%2C%20%E2%80%98K-DEX%202026%E2%80%99%EC%84%9C%20%EC%9C%A0%EB%AC%B4%EC%9D%B8%20%EB%B3%B5%ED%95%A9%20%EB%AF%B8%EB%9E%98%20%EC%A0%84%EC%9E%A5%20%ED%8E%BC%EC%B9%9C%EB%8B%A4",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "12:23",
-   "title": "무인기 싣는 공격헬기 구상…KAI, K-DEX서 'KAH' 형상 공개",
-   "source": "파이낸셜",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%AC%B4%EC%9D%B8%EA%B8%B0%20%EC%8B%A3%EB%8A%94%20%EA%B3%B5%EA%B2%A9%ED%97%AC%EA%B8%B0%20%EA%B5%AC%EC%83%81%E2%80%A6KAI%2C%20K-DEX%EC%84%9C%20%27KAH%27%20%ED%98%95%EC%83%81%20%EA%B3%B5%EA%B0%9C",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "11:56",
-   "title": "AI·무인체계 미래 방산기술 한자리에…K-DEX서 첨단무기 공개(종합)",
-   "source": "연합뉴스",
-   "summary": "한화, 육해공우주 초연결 방산 설루션…현대로템, 차세대 지상무기체계 LIG D&A, 통합 대드론체계 공개…KAI, 미래 육군 항공전력 제시 장하나 최평천 기자 = 국내 주요 방산기업들이 인공지능(AI)과 무인체계 기술을 접목한 차세대 무기체계를...",
-   "url": "https://n.news.naver.com/mnews/article/001/0016484015",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-07",
-   "time": "11:53",
-   "title": "KAI, K-DEX서 차세대 공격헬기·무인기 총집결",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=KAI%2C%20K-DEX%EC%84%9C%20%EC%B0%A8%EC%84%B8%EB%8C%80%20%EA%B3%B5%EA%B2%A9%ED%97%AC%EA%B8%B0%C2%B7%EB%AC%B4%EC%9D%B8%EA%B8%B0%20%EC%B4%9D%EC%A7%91%EA%B2%B0",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"

@@ -1076,6 +1076,17 @@
  "news": [
   {
    "date": "2026-12-07",
+   "time": "18:35",
+   "title": "07일, 거래소 외국인 순매수상위에 운수장비 업종 4종목",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=07%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EC%88%98%EC%83%81%EC%9C%84%EC%97%90%20%EC%9A%B4%EC%88%98%EC%9E%A5%EB%B9%84%20%EC%97%85%EC%A2%85%204%EC%A2%85%EB%AA%A9",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-07",
    "time": "12:15",
    "title": "세계 최초 암모니아 추진선에 연료공급 성공",
    "source": "헤럴드경제",
@@ -1127,17 +1138,6 @@
    "url": "https://n.news.naver.com/mnews/article/648/0000053296",
    "impact": "긍정",
    "auto": true
-  },
-  {
-   "date": "2026-12-05",
-   "time": "09:00",
-   "title": "내년 K-조선 수주 17% 줄어도…고가 선박 인도에 호황 지속",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%82%B4%EB%85%84%20K-%EC%A1%B0%EC%84%A0%20%EC%88%98%EC%A3%BC%2017%25%20%EC%A4%84%EC%96%B4%EB%8F%84%E2%80%A6%EA%B3%A0%EA%B0%80%20%EC%84%A0%EB%B0%95%20%EC%9D%B8%EB%8F%84%EC%97%90%20%ED%98%B8%ED%99%A9%20%EC%A7%80%EC%86%8D",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "009540",

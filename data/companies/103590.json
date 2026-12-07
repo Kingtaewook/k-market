@@ -1076,6 +1076,17 @@
  "news": [
   {
    "date": "2026-12-07",
+   "time": "15:41",
+   "title": "정기변경 앞둔 코스피200·코스닥150…대덕전자·대한광통신 편입 주목",
+   "source": "이데일리",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A0%95%EA%B8%B0%EB%B3%80%EA%B2%BD%20%EC%95%9E%EB%91%94%20%EC%BD%94%EC%8A%A4%ED%94%BC200%C2%B7%EC%BD%94%EC%8A%A4%EB%8B%A5150%E2%80%A6%EB%8C%80%EB%8D%95%EC%A0%84%EC%9E%90%C2%B7%EB%8C%80%ED%95%9C%EA%B4%91%ED%86%B5%EC%8B%A0%20%ED%8E%B8%EC%9E%85%20%EC%A3%BC%EB%AA%A9",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-07",
    "time": "09:01",
    "title": "KBI메탈(024840) +5.47%, 가온전선 +4.76%, LS +4.68%, 대원전선 +4.32%, 일진전기 +4.25%",
    "source": "인포스탁",
@@ -1126,17 +1137,6 @@
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%BC%EC%A7%84%EC%A0%84%EA%B8%B0%28103590%29%20%EC%86%8C%ED%8F%AD%20%EC%83%81%EC%8A%B9%EC%84%B8%20%2B8.05%25%2C%205%EA%B1%B0%EB%9E%98%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%83%81%EC%8A%B9",
    "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "11:32",
-   "title": "전력주서 튄 '반등' 불꽃, 에너지까지 번졌다…코스피·코스닥 '쌍끌이 축포'",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A0%84%EB%A0%A5%EC%A3%BC%EC%84%9C%20%ED%8A%84%20%27%EB%B0%98%EB%93%B1%27%20%EB%B6%88%EA%BD%83%2C%20%EC%97%90%EB%84%88%EC%A7%80%EA%B9%8C%EC%A7%80%20%EB%B2%88%EC%A1%8C%EB%8B%A4%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%C2%B7%EC%BD%94%EC%8A%A4%EB%8B%A5%20%27%EC%8C%8D%EB%81%8C%EC%9D%B4%20%EC%B6%95%ED%8F%AC%27",
-   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   }

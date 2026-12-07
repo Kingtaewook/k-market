@@ -1074,6 +1074,17 @@
  "news": [
   {
    "date": "2026-12-07",
+   "time": "18:05",
+   "title": "주식대차거래 상환 상위종목(코스피)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A3%BC%EC%8B%9D%EB%8C%80%EC%B0%A8%EA%B1%B0%EB%9E%98%20%EC%83%81%ED%99%98%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-07",
    "time": "14:05",
    "title": "대한상의, 첨단분야 청년 700명 취업 지원…30여개 기업 참여",
    "source": "뉴스핌",
@@ -1126,16 +1137,6 @@
    "impact": "주의",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-05",
-   "time": "07:01",
-   "title": "[단독] 263억 나인원한남 산 형, 19살 동생에게 68억 집 팔았다…알고...",
-   "source": "헤럴드경제",
-   "summary": "곽동신 한미반도체 회장의 장남 곽호성 씨가 차남인 동생 곽호중 씨에게 서울 강남구 도곡동 고급빌라 상지카일룸을 매도한 것으로 나타났다. 최근 서울 용산구 나인원한남을 약 263억원에 매입한 곽호성 씨가 기존에 보유하던 주택을 동생에게...",
-   "url": "https://n.news.naver.com/mnews/article/016/0002732850",
-   "impact": "중립",
-   "auto": true
   }
  ],
  "code": "042700",
@@ -1147,12 +1148,6 @@
    "date": "2026-12-03",
    "title": "기업설명회(IR)개최(안내공시)",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800123",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-12-02",
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000093",
    "impact": "중립"
   }
  ],

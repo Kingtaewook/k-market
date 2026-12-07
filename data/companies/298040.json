@@ -1075,6 +1075,17 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-08",
+   "time": "08:10",
+   "title": "조현준 회장의 '기술·친환경 경영' 결실…효성그룹 전 계열사 '퀀텀점프'",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A1%B0%ED%98%84%EC%A4%80%20%ED%9A%8C%EC%9E%A5%EC%9D%98%20%27%EA%B8%B0%EC%88%A0%C2%B7%EC%B9%9C%ED%99%98%EA%B2%BD%20%EA%B2%BD%EC%98%81%27%20%EA%B2%B0%EC%8B%A4%E2%80%A6%ED%9A%A8%EC%84%B1%EA%B7%B8%EB%A3%B9%20%EC%A0%84%20%EA%B3%84%EC%97%B4%EC%82%AC%20%27%ED%80%80%ED%85%80%EC%A0%90%ED%94%84%27",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-07",
    "time": "09:59",
    "title": "美 변압기 15% 공급 부족 속 中 장비 배제 본격화… 효성·HD현대·LS, 북미 수주",
@@ -1124,17 +1135,6 @@
    "source": "머니투데이",
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%BC%EB%8B%A8%20%ED%8C%8C%EC%97%85%20%EB%A9%88%EC%B7%84%EC%A7%80%EB%A7%8C%E2%80%A6%ED%9A%A8%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85%2C%204400%EB%A7%8C%EC%9B%90%20%EC%9E%84%EA%B8%88%20%EA%B2%A9%EC%B0%A8%20%EC%A2%81%ED%9E%90%EA%B9%8C",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-04",
-   "time": "15:46",
-   "title": "효성티앤씨 '10억달러 수출의 탑'…효성重 김정현 석탑산업훈장",
-   "source": "파이낸셜",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%9A%A8%EC%84%B1%ED%8B%B0%EC%95%A4%EC%94%A8%20%2710%EC%96%B5%EB%8B%AC%EB%9F%AC%20%EC%88%98%EC%B6%9C%EC%9D%98%20%ED%83%91%27%E2%80%A6%ED%9A%A8%EC%84%B1%E9%87%8D%20%EA%B9%80%EC%A0%95%ED%98%84%20%EC%84%9D%ED%83%91%EC%82%B0%EC%97%85%ED%9B%88%EC%9E%A5",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"

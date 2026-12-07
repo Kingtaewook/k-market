@@ -1074,6 +1074,38 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-08",
+   "time": "07:53",
+   "title": "IBK證, “내년 조선업, 수주량보다 선박 구성에 주목?LNG선 중요”",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=IBK%E8%AD%89%2C%20%E2%80%9C%EB%82%B4%EB%85%84%20%EC%A1%B0%EC%84%A0%EC%97%85%2C%20%EC%88%98%EC%A3%BC%EB%9F%89%EB%B3%B4%EB%8B%A4%20%EC%84%A0%EB%B0%95%20%EA%B5%AC%EC%84%B1%EC%97%90%20%EC%A3%BC%EB%AA%A9%3FLNG%EC%84%A0%20%EC%A4%91%EC%9A%94%E2%80%9D",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "06:01",
+   "title": "10대 건설사 넘은 '해외수주 3인방'…플랜트·병원서 잭팟",
+   "source": "아이뉴스24",
+   "summary": "국내 기업의 올해 해외건설 수주액은 한국수력원자력 실적을 제외하면 지난해보다 증가한 것으로 나타났다. 삼성E&A와 삼성중공업, 쌍용건설이 화공플랜트와 해양플랜트 등 주력 공종에서 대형 프로젝트를 잇달아 확보한 결과다. 중동 정세...",
+   "url": "https://n.news.naver.com/mnews/article/031/0001081972",
+   "impact": "긍정",
+   "auto": true
+  },
+  {
+   "date": "2026-12-08",
+   "time": "05:50",
+   "title": "中증설에 긴장하는 조선업계..내년 국내 선박 수주 줄어든다",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E4%B8%AD%EC%A6%9D%EC%84%A4%EC%97%90%20%EA%B8%B4%EC%9E%A5%ED%95%98%EB%8A%94%20%EC%A1%B0%EC%84%A0%EC%97%85%EA%B3%84..%EB%82%B4%EB%85%84%20%EA%B5%AD%EB%82%B4%20%EC%84%A0%EB%B0%95%20%EC%88%98%EC%A3%BC%20%EC%A4%84%EC%96%B4%EB%93%A0%EB%8B%A4",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-07",
    "time": null,
    "title": "최대주주등소유주식변동신고서",
@@ -1086,53 +1118,22 @@
   },
   {
    "date": "2026-12-07",
+   "time": "18:05",
+   "title": "주식대차거래 잔고감소 상위종목(코스피)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A3%BC%EC%8B%9D%EB%8C%80%EC%B0%A8%EA%B1%B0%EB%9E%98%20%EC%9E%94%EA%B3%A0%EA%B0%90%EC%86%8C%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-07",
    "time": "10:00",
    "title": "코스피 상승전환, 투자금이 중요한 시점 \"연 5.2%부터\"?DSR무관,?신규.대환 즉시입금 서비스 운영중!!『씽크풀스탁론』",
    "source": "딜사이트",
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%83%81%EC%8A%B9%EC%A0%84%ED%99%98%2C%20%ED%88%AC%EC%9E%90%EA%B8%88%EC%9D%B4%20%EC%A4%91%EC%9A%94%ED%95%9C%20%EC%8B%9C%EC%A0%90%20%22%EC%97%B0%205.2%25%EB%B6%80%ED%84%B0%22%3FDSR%EB%AC%B4%EA%B4%80%2C%3F%EC%8B%A0%EA%B7%9C.%EB%8C%80%ED%99%98%20%EC%A6%89%EC%8B%9C%EC%9E%85%EA%B8%88%20%EC%84%9C%EB%B9%84%EC%8A%A4%20%EC%9A%B4%EC%98%81%EC%A4%91%21%21",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "09:07",
-   "title": "법무법인 광장, 아시아 IP 어워즈 특허소송·저작권 2개 부문 수상",
-   "source": "조선경제i",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B2%95%EB%AC%B4%EB%B2%95%EC%9D%B8%20%EA%B4%91%EC%9E%A5%2C%20%EC%95%84%EC%8B%9C%EC%95%84%20IP%20%EC%96%B4%EC%9B%8C%EC%A6%88%20%ED%8A%B9%ED%97%88%EC%86%8C%EC%86%A1%C2%B7%EC%A0%80%EC%9E%91%EA%B6%8C%202%EA%B0%9C%20%EB%B6%80%EB%AC%B8%20%EC%88%98%EC%83%81",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "00:03",
-   "title": "삼성중공업·협력사 상생 협약",
-   "source": "중앙일보",
-   "summary": "삼성중공업이 지난 4일 거제조선소에서 협력사들과 ‘동반성장 상생협약’을 체결했다고 6일 밝혔다. 체결식엔 남궁금성 조선소장을 비롯해 사내협력사 협의회 회장인 윤진석 대표 등 협력사 대표 93명이 참석했다. 삼성중공업은 “협력사와의...",
-   "url": "https://n.news.naver.com/mnews/article/025/0003570490",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-06",
-   "time": "23:42",
-   "title": "회사 힘들 때 월급 반납했는데 “이제 다시 돌려드립니다”…훈훈한...",
-   "source": "서울경제",
-   "summary": "회사가 어려울 때 월급을 반납했던 직원들을 삼성중공업은 잊지 않았다. 조선업 호황을 맞은 삼성중공업이 이미 회사를 떠난 직원들에게도 불황기에 반납한 임금을 돌려주기로 해 화제다. 4일 삼성중공업 등에 따르면 회사는 지난 2일 불황기 임금...",
-   "url": "https://n.news.naver.com/mnews/article/011/0004689960",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-06",
-   "time": "14:49",
-   "title": "선박 발주량 줄고, 中 경쟁 심화… 내년 조선 수주 17% 감소 전망",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%84%A0%EB%B0%95%20%EB%B0%9C%EC%A3%BC%EB%9F%89%20%EC%A4%84%EA%B3%A0%2C%20%E4%B8%AD%20%EA%B2%BD%EC%9F%81%20%EC%8B%AC%ED%99%94%E2%80%A6%20%EB%82%B4%EB%85%84%20%EC%A1%B0%EC%84%A0%20%EC%88%98%EC%A3%BC%2017%25%20%EA%B0%90%EC%86%8C%20%EC%A0%84%EB%A7%9D",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"

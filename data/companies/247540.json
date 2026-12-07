@@ -1076,6 +1076,28 @@
  "news": [
   {
    "date": "2026-12-07",
+   "time": "16:14",
+   "title": "코스피, 등락 거듭 속 0.3% 내린 5,200대 마감…코스닥도 내려(종합)",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EB%93%B1%EB%9D%BD%20%EA%B1%B0%EB%93%AD%20%EC%86%8D%200.3%25%20%EB%82%B4%EB%A6%B0%205%2C200%EB%8C%80%20%EB%A7%88%EA%B0%90%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EB%8F%84%20%EB%82%B4%EB%A0%A4%28%EC%A2%85%ED%95%A9%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-07",
+   "time": "16:08",
+   "title": "AI 투심 위축 속 코스피 5220선 마감…코스닥도 0.58% 하락",
+   "source": "아시아 경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=AI%20%ED%88%AC%EC%8B%AC%20%EC%9C%84%EC%B6%95%20%EC%86%8D%20%EC%BD%94%EC%8A%A4%ED%94%BC%205220%EC%84%A0%20%EB%A7%88%EA%B0%90%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EB%8F%84%200.58%25%20%ED%95%98%EB%9D%BD",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-07",
    "time": "15:40",
    "title": "‘이젠 사이버 해킹까지 난리’ 요동치는 주가…결국 웃는 건 보안주? [투자360]",
    "source": "헤럴드경제",
@@ -1114,28 +1136,6 @@
    "source": "딜사이트",
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%EB%94%9C%EC%82%AC%EC%9D%B4%ED%8A%B8S%2C%20ETF%EB%A1%9C%20%EC%A4%80%EB%B9%84%ED%95%98%EB%8A%94%20%E2%80%98%ED%8F%89%EC%83%9D%20%EC%97%B0%EA%B8%88%20%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4%E2%80%99%E2%80%A6%20%EB%B0%95%EC%9E%AC%ED%98%B8%20%EC%A0%84%EB%AC%B8%EA%B0%80%20%EC%A0%84%EB%9E%B5%20%EB%88%88%EA%B8%B8",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "09:58",
-   "title": "코스피, 장중 하락 전환해 5,100대로 밀려…외국인 3천억 순매도",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%EC%A4%91%20%ED%95%98%EB%9D%BD%20%EC%A0%84%ED%99%98%ED%95%B4%205%2C100%EB%8C%80%EB%A1%9C%20%EB%B0%80%EB%A0%A4%E2%80%A6%EC%99%B8%EA%B5%AD%EC%9D%B8%203%EC%B2%9C%EC%96%B5%20%EC%88%9C%EB%A7%A4%EB%8F%84",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "09:39",
-   "title": "에코프로비엠, 삼원계 양극재 수요 불확실성·지분 희석 반영…목표가↓-NH",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%90%EC%BD%94%ED%94%84%EB%A1%9C%EB%B9%84%EC%97%A0%2C%20%EC%82%BC%EC%9B%90%EA%B3%84%20%EC%96%91%EA%B7%B9%EC%9E%AC%20%EC%88%98%EC%9A%94%20%EB%B6%88%ED%99%95%EC%8B%A4%EC%84%B1%C2%B7%EC%A7%80%EB%B6%84%20%ED%9D%AC%EC%84%9D%20%EB%B0%98%EC%98%81%E2%80%A6%EB%AA%A9%ED%91%9C%EA%B0%80%E2%86%93-NH",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"

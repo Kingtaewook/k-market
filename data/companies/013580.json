@@ -1075,6 +1075,17 @@
   {
    "date": "2026-12-07",
    "time": null,
+   "title": "기타경영사항(자율공시)",
+   "source": "DART 공시",
+   "summary": "계룡건설산업",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800537",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-07",
+   "time": null,
    "title": "주주명부폐쇄기간또는기준일설정",
    "source": "DART 공시",
    "summary": "계룡건설산업",
@@ -1082,6 +1093,17 @@
    "impact": "중립",
    "auto": true,
    "kind": "공시"
+  },
+  {
+   "date": "2026-12-07",
+   "time": "15:51",
+   "title": "계룡건설산업(주) 기타 경영사항(자율공시)",
+   "source": "거래소 공시",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B3%84%EB%A3%A1%EA%B1%B4%EC%84%A4%EC%82%B0%EC%97%85%28%EC%A3%BC%29%20%EA%B8%B0%ED%83%80%20%EA%B2%BD%EC%98%81%EC%82%AC%ED%95%AD%28%EC%9E%90%EC%9C%A8%EA%B3%B5%EC%8B%9C%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
   },
   {
    "date": "2026-12-07",
@@ -1115,28 +1137,6 @@
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "09:30",
-   "title": "계룡건설(013580) 소폭 상승세 +3.06%, 외국계 매수 유입, 3거래일 연속 상승",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B3%84%EB%A3%A1%EA%B1%B4%EC%84%A4%28013580%29%20%EC%86%8C%ED%8F%AD%20%EC%83%81%EC%8A%B9%EC%84%B8%20%2B3.06%25%2C%20%EC%99%B8%EA%B5%AD%EA%B3%84%20%EB%A7%A4%EC%88%98%20%EC%9C%A0%EC%9E%85%2C%203%EA%B1%B0%EB%9E%98%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%83%81%EC%8A%B9",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "10:19",
-   "title": "[장중수급포착] 계룡건설, 외국인 6일 연속 순매수행진... 주가 +1.49%",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20%EA%B3%84%EB%A3%A1%EA%B1%B4%EC%84%A4%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%206%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%88%9C%EB%A7%A4%EC%88%98%ED%96%89%EC%A7%84...%20%EC%A3%BC%EA%B0%80%20%2B1.49%25",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "013580",
@@ -1144,6 +1144,12 @@
  "market": "KOSPI",
  "as_of": "2026-12-07",
  "disclosures": [
+  {
+   "date": "2026-12-07",
+   "title": "기타경영사항(자율공시)",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800537",
+   "impact": "중립"
+  },
   {
    "date": "2026-12-07",
    "title": "주주명부폐쇄기간또는기준일설정",

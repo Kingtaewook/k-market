@@ -1075,68 +1075,65 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-07",
-   "time": null,
-   "title": "조회공시요구(풍문또는보도)에대한답변(미확정)",
-   "source": "DART 공시",
-   "summary": "삼성전자",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800533",
-   "impact": "중립",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-12-07",
-   "time": null,
-   "title": "조회공시요구(풍문또는보도)",
-   "source": "DART 공시",
-   "summary": "유가증권시장본부",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800248",
-   "impact": "중립",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "15:47",
-   "title": "美 반도체주 약세에 코스피도 뒷걸음…외인 매도에 5223 마감",
-   "source": "한국경제신문",
+   "date": "2026-12-08",
+   "time": "08:20",
+   "title": "10월 경상흑자 503.6억달러 ‘역대 2위’…두달 연속 500억달러 넘겨",
+   "source": "헤럴드경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E7%BE%8E%20%EB%B0%98%EB%8F%84%EC%B2%B4%EC%A3%BC%20%EC%95%BD%EC%84%B8%EC%97%90%20%EC%BD%94%EC%8A%A4%ED%94%BC%EB%8F%84%20%EB%92%B7%EA%B1%B8%EC%9D%8C%E2%80%A6%EC%99%B8%EC%9D%B8%20%EB%A7%A4%EB%8F%84%EC%97%90%205223%20%EB%A7%88%EA%B0%90",
+   "url": "https://search.naver.com/search.naver?where=news&query=10%EC%9B%94%20%EA%B2%BD%EC%83%81%ED%9D%91%EC%9E%90%20503.6%EC%96%B5%EB%8B%AC%EB%9F%AC%20%E2%80%98%EC%97%AD%EB%8C%80%202%EC%9C%84%E2%80%99%E2%80%A6%EB%91%90%EB%8B%AC%20%EC%97%B0%EC%86%8D%20500%EC%96%B5%EB%8B%AC%EB%9F%AC%20%EB%84%98%EA%B2%A8",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "08:18",
+   "title": "삼성 월렛, 연간 결제액 100조 돌파…국내 간편결제 최초",
+   "source": "뉴스1",
+   "summary": "삼성전자의 통합 디지털 지갑 서비스 '삼성 월렛'이 국내 간편결제 서비스 최초로 연간 결제 금액 100조 원을 돌파했다. 삼성전자(005930)는 올해 들어 이달 7일까지 삼성 월렛의 누적 결제 금액이 100조 원을 넘어섰다고 8일 밝혔다. 지난해 전체 결제...",
+   "url": "https://n.news.naver.com/mnews/article/421/0009331848",
+   "impact": "긍정",
+   "auto": true
+  },
+  {
+   "date": "2026-12-08",
+   "time": "08:16",
+   "title": "美기술주 급락에 프리마켓 ‘비상등’…삼전·SK하닉 2% 안팎 하락",
+   "source": "디지털타임스",
+   "summary": "간밤 뉴욕증시에서 메모리 반도체 가격 정점 우려와 테슬라·스페이스X 합병 무산 악재로 주요 기술주가 일제히 하락하면서 8일 국내 증시도 프리마켓에서 약세로 출발했다. 삼성전자와 SK하이닉스 등 국내 반도체 투톱은 2% 안팎의...",
+   "url": "https://n.news.naver.com/mnews/article/029/0003063297",
    "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
+   "auto": true
   },
   {
-   "date": "2026-12-07",
-   "time": "15:45",
-   "title": "반도체·완제품 쪼개진 삼성전자 노조…주총 복병은 ‘여론’",
-   "source": "중앙일보",
-   "summary": "삼성전자가 전국삼성전자노동조합(전삼노)의 반도체 부문 특별경영성과급 재협상 요구를 공식 거부했다. 삼성전자는 7일 전삼노에 보낸 공문에서 “2026년 임금협약 및 2026년 성과급 노사 합의는 노사 간 적법한 절차를 거쳐 체결된 합의로서...",
-   "url": "https://n.news.naver.com/mnews/article/025/0003570681",
+   "date": "2026-12-08",
+   "time": "08:15",
+   "title": "美 AI주 급락 여파…프리마켓서 삼전닉스 2% 안팎 하락 [이런국장 저런...",
+   "source": "서울경제",
+   "summary": "삼성전자와 SK하이닉스가 8일 프리마켓에서 2% 안팎 하락하고 있다. 엔비디아의 재무 내부통제와 대중국 수출 규제를 둘러싼 불확실성에 미국 인공지능(AI) 관련주가 급락하면서 국내 반도체주에도 매도세가 번졌다. 8일 넥스트레이드에...",
+   "url": "https://n.news.naver.com/mnews/article/011/0004690444",
+   "impact": "주의",
+   "auto": true
+  },
+  {
+   "date": "2026-12-08",
+   "time": "08:14",
+   "title": "램마겟돈 살벌하지만…갤럭시S27 출고가 사실상 동결될 듯",
+   "source": "뉴스1",
+   "summary": "메모리 반도체 가격 급등으로 스마트폰 제조사의 원가 부담이 커지는 가운데 삼성전자(005930)의 차기 플래그십 스마트폰 '갤럭시S27' 시리즈 출고가는 사실상 동결될 것이라는 전망이 나왔다. 유럽 시장에서 일반형과 플러스는 올해 10월...",
+   "url": "https://n.news.naver.com/mnews/article/421/0009331843",
    "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-12-07",
-   "time": "15:44",
-   "title": "[단독] 삼성전자 전삼노, DS 성과급 연내 가처분 추진…독자 개편안도...",
-   "source": "데일리안",
-   "summary": "삼성전자가 전국삼성전자노동조합(전삼노)의 성과급 재협상 요구를 공식 거부한 가운데 전삼노가 반도체(DS)부문 특별경영성과급 지급금지 가처분 신청을 연내 추진한다. 내년도 임금·단체협약(임단협)을 위한 독자적인 성과급 요구안도 수일 이내...",
-   "url": "https://n.news.naver.com/mnews/article/119/0003163474",
-   "impact": "중립",
+   "date": "2026-12-08",
+   "time": "08:13",
+   "title": "\"메모리값 정점 우려\" 프리마켓서 삼전 2%↓ SK하닉 3%↓",
+   "source": "뉴시스",
+   "summary": "삼성전자와 SK하이닉스 주가가 8일 프리마켓에서 동반 약세를 나타내고 있다. 인공지능(AI) 설비투자 둔화와 메모리 반도체 가격 정점 우려로 간밤 미국 뉴욕증시에서 반도체 관련주가 급락한데다 글로벌 투자은행(IB) 번스타인이 양사...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014369130",
+   "impact": "주의",
    "auto": true
-  },
-  {
-   "date": "2026-12-07",
-   "time": "15:42",
-   "title": "삼성전자(주) 조회공시 요구(풍문 또는 보도)에 대한 답변(미확정)",
-   "source": "거래소 공시",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%28%EC%A3%BC%29%20%EC%A1%B0%ED%9A%8C%EA%B3%B5%EC%8B%9C%20%EC%9A%94%EA%B5%AC%28%ED%92%8D%EB%AC%B8%20%EB%98%90%EB%8A%94%20%EB%B3%B4%EB%8F%84%29%EC%97%90%20%EB%8C%80%ED%95%9C%20%EB%8B%B5%EB%B3%80%28%EB%AF%B8%ED%99%95%EC%A0%95%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "005930",
@@ -1144,6 +1141,12 @@
  "market": "KOSPI",
  "as_of": "2026-12-07",
  "disclosures": [
+  {
+   "date": "2026-12-07",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000446",
+   "impact": "중립"
+  },
   {
    "date": "2026-12-07",
    "title": "조회공시요구(풍문또는보도)에대한답변(미확정)",
@@ -1172,12 +1175,6 @@
    "date": "2026-12-03",
    "title": "임원ㆍ주요주주특정증권등소유상황보고서",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000318",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-12-03",
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000080",
    "impact": "중립"
   }
  ],

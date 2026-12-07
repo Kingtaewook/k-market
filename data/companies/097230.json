@@ -1072,6 +1072,17 @@
   {
    "date": "2026-12-07",
    "time": null,
+   "title": "조회공시요구(풍문또는보도)에대한답변(미확정)",
+   "source": "DART 공시",
+   "summary": "HJ중공업",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800690",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-07",
+   "time": null,
    "title": "조회공시요구(풍문또는보도)",
    "source": "DART 공시",
    "summary": "유가증권시장본부",
@@ -1082,11 +1093,11 @@
   },
   {
    "date": "2026-12-07",
-   "time": "15:05",
-   "title": "(주)에이치제이중공업 조회공시 요구(풍문 또는 보도)",
+   "time": "16:46",
+   "title": "(주)에이치제이중공업 조회공시 요구(풍문 또는 보도)에 대한 답변(미확정)",
    "source": "거래소 공시",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EC%97%90%EC%9D%B4%EC%B9%98%EC%A0%9C%EC%9D%B4%EC%A4%91%EA%B3%B5%EC%97%85%20%EC%A1%B0%ED%9A%8C%EA%B3%B5%EC%8B%9C%20%EC%9A%94%EA%B5%AC%28%ED%92%8D%EB%AC%B8%20%EB%98%90%EB%8A%94%20%EB%B3%B4%EB%8F%84%29",
+   "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EC%97%90%EC%9D%B4%EC%B9%98%EC%A0%9C%EC%9D%B4%EC%A4%91%EA%B3%B5%EC%97%85%20%EC%A1%B0%ED%9A%8C%EA%B3%B5%EC%8B%9C%20%EC%9A%94%EA%B5%AC%28%ED%92%8D%EB%AC%B8%20%EB%98%90%EB%8A%94%20%EB%B3%B4%EB%8F%84%29%EC%97%90%20%EB%8C%80%ED%95%9C%20%EB%8B%B5%EB%B3%80%28%EB%AF%B8%ED%99%95%EC%A0%95%29",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
@@ -1103,14 +1114,13 @@
   },
   {
    "date": "2026-12-07",
-   "time": "11:35",
+   "time": "11:36",
    "title": "HJ중공업, 군산조선소 인수위해 CB발행 추진",
    "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=HJ%EC%A4%91%EA%B3%B5%EC%97%85%2C%20%EA%B5%B0%EC%82%B0%EC%A1%B0%EC%84%A0%EC%86%8C%20%EC%9D%B8%EC%88%98%EC%9C%84%ED%95%B4%20CB%EB%B0%9C%ED%96%89%20%EC%B6%94%EC%A7%84",
+   "summary": "HJ중공업이 10년 만에 전환사채(CB) 발행에 나선다. 2000억원을 조달해 군산조선소 인수대금으로 투입할 계획이다. 조선업 호황에도 영도조선소의 생산능력 한계로 추가 수주에 어려움을 겪어온 HJ중공업이 군산조선소 확보를 통해 대형 선박...",
+   "url": "https://n.news.naver.com/mnews/article/016/0002733501",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
+   "auto": true
   },
   {
    "date": "2026-12-07",
@@ -1122,17 +1132,6 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-04",
-   "time": "18:05",
-   "title": "주식대차거래 잔고증가 상위종목(코스피)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A3%BC%EC%8B%9D%EB%8C%80%EC%B0%A8%EA%B1%B0%EB%9E%98%20%EC%9E%94%EA%B3%A0%EC%A6%9D%EA%B0%80%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "097230",
@@ -1140,6 +1139,12 @@
  "market": "KOSPI",
  "as_of": "2026-12-07",
  "disclosures": [
+  {
+   "date": "2026-12-07",
+   "title": "조회공시요구(풍문또는보도)에대한답변(미확정)",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800690",
+   "impact": "중립"
+  },
   {
    "date": "2026-12-07",
    "title": "조회공시요구(풍문또는보도)",

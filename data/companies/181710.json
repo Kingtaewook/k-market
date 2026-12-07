@@ -287,7 +287,7 @@
  "name": "NHN",
  "market": "KOSPI",
  "tracked": true,
- "as_of": "2026-12-07",
+ "as_of": "2026-12-08",
  "history": [
   [
    "2025-11-28",
@@ -1496,6 +1496,17 @@
  ],
  "news": [
   {
+   "date": "2026-12-08",
+   "time": "08:13",
+   "title": "\"NHN, AI 데이터센터 수익 확대 기대…목표가 ↑\"-키움",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%22NHN%2C%20AI%20%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0%20%EC%88%98%EC%9D%B5%20%ED%99%95%EB%8C%80%20%EA%B8%B0%EB%8C%80%E2%80%A6%EB%AA%A9%ED%91%9C%EA%B0%80%20%E2%86%91%22-%ED%82%A4%EC%9B%80",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-07",
    "time": "15:32",
    "title": "광주 국가 AI 데이터센터 해킹…GPU 드라이버 취약점 뚫렸다",
@@ -1548,16 +1559,6 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "09:00",
-   "title": "NHN클라우드 광주 데이터센터 해킹…현재까지 개인정보 유출 미확인",
-   "source": "뉴스1",
-   "summary": "엔에이치엔(NHN)(181710)의 클라우드 자회사 NHN클라우드 데이터센터에서 해킹 사고가 발생했다. NHN클라우드는 지난 6일 공지를 통해 \"운영 중인 클라우드 서비스에서 외부인의 비인가 접근 및 악성코드 설치에 따른 보안 침해사고가 발생한 사실이...",
-   "url": "https://n.news.naver.com/mnews/article/421/0009329726",
-   "impact": "중립",
-   "auto": true
   }
  ]
 }

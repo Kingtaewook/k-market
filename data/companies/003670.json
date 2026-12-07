@@ -1075,6 +1075,17 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-08",
+   "time": "06:40",
+   "title": "해킹에 15개 공장 ‘STOP’…LG엔솔, 보안 사고에 수주 행진 막히나 [biz-플러스]",
+   "source": "서울경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%B4%ED%82%B9%EC%97%90%2015%EA%B0%9C%20%EA%B3%B5%EC%9E%A5%20%E2%80%98STOP%E2%80%99%E2%80%A6LG%EC%97%94%EC%86%94%2C%20%EB%B3%B4%EC%95%88%20%EC%82%AC%EA%B3%A0%EC%97%90%20%EC%88%98%EC%A3%BC%20%ED%96%89%EC%A7%84%20%EB%A7%89%ED%9E%88%EB%82%98%20%5Bbiz-%ED%94%8C%EB%9F%AC%EC%8A%A4%5D",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-06",
    "time": "10:18",
    "title": "코스피 상승하자 하락 베팅 늘어…공매도 잔액 15조 넘겨 [마켓시그널]",
@@ -1125,17 +1136,6 @@
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%ED%8F%AC%EC%8A%A4%EC%BD%94%ED%93%A8%EC%B2%98%EC%97%A0%2C%20%EC%9E%84%EC%9B%90%E3%86%8D%EC%A3%BC%EC%9A%94%EC%A3%BC%EC%A3%BC%20%ED%8A%B9%EC%A0%95%EC%A6%9D%EA%B6%8C%EB%93%B1%20%EC%86%8C%EC%9C%A0%EC%A3%BC%EC%8B%9D%EC%88%98%20%EB%B3%80%EB%8F%99",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "10:17",
-   "title": "[장중수급포착] 포스코퓨처엠, 외국인 8일 연속 순매수행진... 주가 +2.33%",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20%ED%8F%AC%EC%8A%A4%EC%BD%94%ED%93%A8%EC%B2%98%EC%97%A0%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%208%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%88%9C%EB%A7%A4%EC%88%98%ED%96%89%EC%A7%84...%20%EC%A3%BC%EA%B0%80%20%2B2.33%25",
-   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   }

@@ -1075,6 +1075,50 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-08",
+   "time": "06:00",
+   "title": "세계 방산기업 매출 사상 최대… 韓기업 중 KAI만 ‘역성장’",
+   "source": "서울경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%84%B8%EA%B3%84%20%EB%B0%A9%EC%82%B0%EA%B8%B0%EC%97%85%20%EB%A7%A4%EC%B6%9C%20%EC%82%AC%EC%83%81%20%EC%B5%9C%EB%8C%80%E2%80%A6%20%E9%9F%93%EA%B8%B0%EC%97%85%20%EC%A4%91%20KAI%EB%A7%8C%20%E2%80%98%EC%97%AD%EC%84%B1%EC%9E%A5%E2%80%99",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-07",
+   "time": null,
+   "title": "[기재정정]타법인주식및출자증권처분결정(종속회사의주요경영사항)",
+   "source": "DART 공시",
+   "summary": "한화시스템",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800796",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-07",
+   "time": "17:44",
+   "title": "드론 방어벽에 위성 감시망까지…한화 ‘초연결 방산’ 공개",
+   "source": "서울경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%93%9C%EB%A1%A0%20%EB%B0%A9%EC%96%B4%EB%B2%BD%EC%97%90%20%EC%9C%84%EC%84%B1%20%EA%B0%90%EC%8B%9C%EB%A7%9D%EA%B9%8C%EC%A7%80%E2%80%A6%ED%95%9C%ED%99%94%20%E2%80%98%EC%B4%88%EC%97%B0%EA%B2%B0%20%EB%B0%A9%EC%82%B0%E2%80%99%20%EA%B3%B5%EA%B0%9C",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-07",
+   "time": "17:10",
+   "title": "한화시스템(주) (정정)타법인 주식 및 출자증권 처분결정(종속회사의 주요경영사항)",
+   "source": "거래소 공시",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%8B%9C%EC%8A%A4%ED%85%9C%28%EC%A3%BC%29%20%28%EC%A0%95%EC%A0%95%29%ED%83%80%EB%B2%95%EC%9D%B8%20%EC%A3%BC%EC%8B%9D%20%EB%B0%8F%20%EC%B6%9C%EC%9E%90%EC%A6%9D%EA%B6%8C%20%EC%B2%98%EB%B6%84%EA%B2%B0%EC%A0%95%28%EC%A2%85%EC%86%8D%ED%9A%8C%EC%82%AC%EC%9D%98%20%EC%A3%BC%EC%9A%94%EA%B2%BD%EC%98%81%EC%82%AC%ED%95%AD%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-07",
    "time": "15:31",
    "title": "한화시스템, 정찰위성 '납품' 넘어 '운영'해 데이터 판매키로",
@@ -1095,50 +1139,6 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "14:11",
-   "title": "KAI, 국제지상군방위산업전 참가…유무인복합체계 기술 공개",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=KAI%2C%20%EA%B5%AD%EC%A0%9C%EC%A7%80%EC%83%81%EA%B5%B0%EB%B0%A9%EC%9C%84%EC%82%B0%EC%97%85%EC%A0%84%20%EC%B0%B8%EA%B0%80%E2%80%A6%EC%9C%A0%EB%AC%B4%EC%9D%B8%EB%B3%B5%ED%95%A9%EC%B2%B4%EA%B3%84%20%EA%B8%B0%EC%88%A0%20%EA%B3%B5%EA%B0%9C",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "12:30",
-   "title": "한화오션, 칠레 해군에 맞춤형 호위함·잠수함 제안…교두보 마련",
-   "source": "매일경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98%2C%20%EC%B9%A0%EB%A0%88%20%ED%95%B4%EA%B5%B0%EC%97%90%20%EB%A7%9E%EC%B6%A4%ED%98%95%20%ED%98%B8%EC%9C%84%ED%95%A8%C2%B7%EC%9E%A0%EC%88%98%ED%95%A8%20%EC%A0%9C%EC%95%88%E2%80%A6%EA%B5%90%EB%91%90%EB%B3%B4%20%EB%A7%88%EB%A0%A8",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "11:32",
-   "title": "한화·LIG, K-DEX서 핵심 방산 설루션 공개",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%C2%B7LIG%2C%20K-DEX%EC%84%9C%20%ED%95%B5%EC%8B%AC%20%EB%B0%A9%EC%82%B0%20%EC%84%A4%EB%A3%A8%EC%85%98%20%EA%B3%B5%EA%B0%9C",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "11:00",
-   "title": "국토부 “2028년 UAM 초기 서비스 시작”",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B5%AD%ED%86%A0%EB%B6%80%20%E2%80%9C2028%EB%85%84%20UAM%20%EC%B4%88%EA%B8%B0%20%EC%84%9C%EB%B9%84%EC%8A%A4%20%EC%8B%9C%EC%9E%91%E2%80%9D",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "272210",
@@ -1146,6 +1146,12 @@
  "market": "KOSPI",
  "as_of": "2026-12-07",
  "disclosures": [
+  {
+   "date": "2026-12-07",
+   "title": "[기재정정]타법인주식및출자증권처분결정(종속회사의주요경영사항)",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800796",
+   "impact": "중립"
+  },
   {
    "date": "2026-12-04",
    "title": "단일판매ㆍ공급계약체결",

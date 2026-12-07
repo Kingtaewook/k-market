@@ -1075,6 +1075,17 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-08",
+   "time": "06:05",
+   "title": "AI 서버 성장률 36→30→10%…슈퍼사이클에 '경고등'",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=AI%20%EC%84%9C%EB%B2%84%20%EC%84%B1%EC%9E%A5%EB%A5%A0%2036%E2%86%9230%E2%86%9210%25%E2%80%A6%EC%8A%88%ED%8D%BC%EC%82%AC%EC%9D%B4%ED%81%B4%EC%97%90%20%27%EA%B2%BD%EA%B3%A0%EB%93%B1%27",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-07",
    "time": "11:30",
    "title": "전력 기기에서 기판으로 ? 돈이 옮겨붙는 자리를 미리 읽는다",
@@ -1126,17 +1137,6 @@
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=ETF%20%EC%8B%9C%EC%9E%A5%EC%84%9C%2010%EC%A1%B0%EC%9B%90%EC%9D%B4%20%EC%9B%80%EC%A7%81%EC%9D%B8%EB%8B%A4%E2%80%A6%EC%96%B4%EB%8A%90%20%EC%A2%85%EB%AA%A9%EC%9D%B4%20%EC%88%98%ED%98%9C%EB%B3%BC%EA%B9%8C%3F%5B%EC%A3%BC%E6%9C%AB%EB%A8%B8%EB%8B%88%5D",
    "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-05",
-   "time": "09:00",
-   "title": "[이번주 증시는?] 6일간 달리더니 하루 만에 '와르르'…코스피 뒤흔든 오픈AI의 경고",
-   "source": "파이낸셜",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9D%B4%EB%B2%88%EC%A3%BC%20%EC%A6%9D%EC%8B%9C%EB%8A%94%3F%5D%206%EC%9D%BC%EA%B0%84%20%EB%8B%AC%EB%A6%AC%EB%8D%94%EB%8B%88%20%ED%95%98%EB%A3%A8%20%EB%A7%8C%EC%97%90%20%27%EC%99%80%EB%A5%B4%EB%A5%B4%27%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%20%EB%92%A4%ED%9D%94%EB%93%A0%20%EC%98%A4%ED%94%88AI%EC%9D%98%20%EA%B2%BD%EA%B3%A0",
-   "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   }

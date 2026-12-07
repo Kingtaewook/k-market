@@ -1075,66 +1075,67 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-07",
-   "time": "14:08",
-   "title": "오후장 기술적 분석 특징주 B(코스닥)",
-   "source": "인포스탁",
+   "date": "2026-12-08",
+   "time": "06:50",
+   "title": "[단독] 코스닥협회, 기술특례기업 시총 기준 상폐 5년 유예 요구",
+   "source": "헤럴드경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%ED%9B%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%8B%A8%EB%8F%85%5D%20%EC%BD%94%EC%8A%A4%EB%8B%A5%ED%98%91%ED%9A%8C%2C%20%EA%B8%B0%EC%88%A0%ED%8A%B9%EB%A1%80%EA%B8%B0%EC%97%85%20%EC%8B%9C%EC%B4%9D%20%EA%B8%B0%EC%A4%80%20%EC%83%81%ED%8F%90%205%EB%85%84%20%EC%9C%A0%EC%98%88%20%EC%9A%94%EA%B5%AC",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-07",
-   "time": "11:21",
-   "title": "코스피, 장중 반등해 5,300선 탈환 시도…코스닥도 상승 전환(종합)",
-   "source": "연합뉴스",
+   "time": null,
+   "title": "[기재정정]주요사항보고서(회사합병결정)",
+   "source": "DART 공시",
+   "summary": "알테오젠",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000423",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-07",
+   "time": null,
+   "title": "[기재정정]증권신고서(합병)",
+   "source": "DART 공시",
+   "summary": "알테오젠",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000414",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-07",
+   "time": "21:00",
+   "title": "대전시, ‘글로벌 바이오산업 중심도시’ 도약",
+   "source": "헤럴드경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%EC%A4%91%20%EB%B0%98%EB%93%B1%ED%95%B4%205%2C300%EC%84%A0%20%ED%83%88%ED%99%98%20%EC%8B%9C%EB%8F%84%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EB%8F%84%20%EC%83%81%EC%8A%B9%20%EC%A0%84%ED%99%98%28%EC%A2%85%ED%95%A9%29",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%8C%80%EC%A0%84%EC%8B%9C%2C%20%E2%80%98%EA%B8%80%EB%A1%9C%EB%B2%8C%20%EB%B0%94%EC%9D%B4%EC%98%A4%EC%82%B0%EC%97%85%20%EC%A4%91%EC%8B%AC%EB%8F%84%EC%8B%9C%E2%80%99%20%EB%8F%84%EC%95%BD",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-07",
-   "time": "11:01",
-   "title": "알테오젠 날고 한미약품 뛰고…제약·바이오 영업익 '풍년'",
-   "source": "SBS Biz",
-   "summary": "국내 주요 제약·바이오 기업들의 올해 영업이익이 지난해보다 50% 가까이 늘어날 것으로 전망됩니다. 의약품 위탁개발생산(CDMO) 사업의 성장과 국산 신약의 해외 판매 확대가 실적 개선을 이끌고 있습니다. 오늘(7일) 금융정보업체...",
-   "url": "https://n.news.naver.com/mnews/article/374/0000547947",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-07",
-   "time": "09:58",
-   "title": "코스피, 장중 하락 전환해 5,100대로 밀려…외국인 3천억 순매도",
-   "source": "연합뉴스",
+   "time": "18:35",
+   "title": "07일, 기관 코스닥에서 주성엔지니어링(-5.89%), 심텍(-5.87%) 등 순매도",
+   "source": "한국경제신문",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%EC%A4%91%20%ED%95%98%EB%9D%BD%20%EC%A0%84%ED%99%98%ED%95%B4%205%2C100%EB%8C%80%EB%A1%9C%20%EB%B0%80%EB%A0%A4%E2%80%A6%EC%99%B8%EA%B5%AD%EC%9D%B8%203%EC%B2%9C%EC%96%B5%20%EC%88%9C%EB%A7%A4%EB%8F%84",
+   "url": "https://search.naver.com/search.naver?where=news&query=07%EC%9D%BC%2C%20%EA%B8%B0%EA%B4%80%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EC%A3%BC%EC%84%B1%EC%97%94%EC%A7%80%EB%8B%88%EC%96%B4%EB%A7%81%28-5.89%25%29%2C%20%EC%8B%AC%ED%85%8D%28-5.87%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EB%8F%84",
    "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-07",
-   "time": "09:31",
-   "title": "코스피, 강세 출발 후 장초반 상승폭 축소…삼전닉스 강보합(종합)",
-   "source": "연합뉴스",
+   "time": "18:35",
+   "title": "07일, 외국인 코스닥에서 대한광통신(+8.01%), 안랩(+15.81%) 등 순매수",
+   "source": "한국경제신문",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EA%B0%95%EC%84%B8%20%EC%B6%9C%EB%B0%9C%20%ED%9B%84%20%EC%9E%A5%EC%B4%88%EB%B0%98%20%EC%83%81%EC%8A%B9%ED%8F%AD%20%EC%B6%95%EC%86%8C%E2%80%A6%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4%20%EA%B0%95%EB%B3%B4%ED%95%A9%28%EC%A2%85%ED%95%A9%29",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "09:30",
-   "title": "딜사이트S, 11월 월간 베스트 전문가에 ‘나영호·황금맥’ 전문가 공동 선정… 흔들리는 장세 속 빛난 실전 수익률과 대응력",
-   "source": "딜사이트",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%94%9C%EC%82%AC%EC%9D%B4%ED%8A%B8S%2C%2011%EC%9B%94%20%EC%9B%94%EA%B0%84%20%EB%B2%A0%EC%8A%A4%ED%8A%B8%20%EC%A0%84%EB%AC%B8%EA%B0%80%EC%97%90%20%E2%80%98%EB%82%98%EC%98%81%ED%98%B8%C2%B7%ED%99%A9%EA%B8%88%EB%A7%A5%E2%80%99%20%EC%A0%84%EB%AC%B8%EA%B0%80%20%EA%B3%B5%EB%8F%99%20%EC%84%A0%EC%A0%95%E2%80%A6%20%ED%9D%94%EB%93%A4%EB%A6%AC%EB%8A%94%20%EC%9E%A5%EC%84%B8%20%EC%86%8D%20%EB%B9%9B%EB%82%9C%20%EC%8B%A4%EC%A0%84%20",
+   "url": "https://search.naver.com/search.naver?where=news&query=07%EC%9D%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EB%8C%80%ED%95%9C%EA%B4%91%ED%86%B5%EC%8B%A0%28%2B8.01%25%29%2C%20%EC%95%88%EB%9E%A9%28%2B15.81%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EC%88%98",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
@@ -1146,34 +1147,16 @@
  "as_of": "2026-12-07",
  "disclosures": [
   {
-   "date": "2026-11-27",
-   "title": "(주)알테오젠 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(상승)",
-   "id": 206007503
+   "date": "2026-12-07",
+   "title": "[기재정정]주요사항보고서(회사합병결정)",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000423",
+   "impact": "중립"
   },
   {
-   "date": "2026-11-26",
-   "title": "(주)알테오젠 투자판단 관련 주요경영사항(ALTB4 라이선스 계약 파트너사 MSD로부터 판매 마일스톤 수령 예정)",
-   "id": 203257828
-  },
-  {
-   "date": "2026-11-20",
-   "title": "(주)알테오젠 (정정)전환주식의 전환가액 조정",
-   "id": 197674029
-  },
-  {
-   "date": "2026-11-20",
-   "title": "(주)알테오젠 전환주식의 전환가액 조정",
-   "id": 197332527
-  },
-  {
-   "date": "2026-11-19",
-   "title": "(주)알테오젠 추가상장(주식매수선택권행사)",
-   "id": 195859913
-  },
-  {
-   "date": "2026-11-12",
-   "title": "(주)알테오젠 (정정)회사합병 결정(소규모합병)",
-   "id": 187873145
+   "date": "2026-12-07",
+   "title": "[기재정정]증권신고서(합병)",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000414",
+   "impact": "중립"
   }
  ],
  "flows": [
