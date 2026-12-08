@@ -283,7 +283,7 @@
  "name": "안랩",
  "market": "KOSDAQ",
  "tracked": true,
- "as_of": "2026-12-08",
+ "as_of": "2026-12-09",
  "history": [
   [
    "2025-12-01",
@@ -1492,67 +1492,67 @@
  ],
  "news": [
   {
-   "date": "2026-12-08",
-   "time": "15:40",
-   "title": "“내년 사이버 위협 키워드는 ‘AGENT’”…안랩, 전망 보고서 발표",
-   "source": "KBS",
-   "summary": "안랩이 오늘(8일) ‘2026년 사이버 위협 동향 및 2027년 전망 보고서’를 발표하고 내년 사이버 위협 핵심 키워드로 ‘AGENT’(에이전트)를 제시했습니다. 자율형 공격(Autonomous Attack), 위임된 권한 악용(Granted Access), 갈취·협박의 진화(Extor",
-   "url": "https://n.news.naver.com/mnews/article/056/0012309045",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-08",
-   "time": "14:45",
-   "title": "\"1년만에 1천만불 더\"...안랩, 무역의날 '2천만 불 수출의 탑’ 수상",
-   "source": "지디넷코리아",
-   "summary": "AI-네이티브 보안 플랫폼 기업 안랩(대표 강석균)이 지난 4일 서울 삼성동 코엑스에서 열린 제63회 무역의 날 기념식에서 ‘2천만 불 수출의 탑’과 ‘특별탑’을 동시 수상했다. 무역의 날 기념식은 산업통상부가 주최하고 한국무역협회가 주관한...",
-   "url": "https://n.news.naver.com/mnews/article/092/0002448712",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-08",
-   "time": "14:17",
-   "title": "내년 보안 키워드는 'AGENT'…\"취약점 넘어 권한까지 관리해야\"",
-   "source": "파이낸셜",
+   "date": "2026-12-09",
+   "time": "05:00",
+   "title": "‘비용’ 아닌 ‘생존 인프라’로…망 분리를 넘어선 해법 [AI 공장의 역설]",
+   "source": "이투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%82%B4%EB%85%84%20%EB%B3%B4%EC%95%88%20%ED%82%A4%EC%9B%8C%EB%93%9C%EB%8A%94%20%27AGENT%27%E2%80%A6%22%EC%B7%A8%EC%95%BD%EC%A0%90%20%EB%84%98%EC%96%B4%20%EA%B6%8C%ED%95%9C%EA%B9%8C%EC%A7%80%20%EA%B4%80%EB%A6%AC%ED%95%B4%EC%95%BC%22",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%98%EB%B9%84%EC%9A%A9%E2%80%99%20%EC%95%84%EB%8B%8C%20%E2%80%98%EC%83%9D%EC%A1%B4%20%EC%9D%B8%ED%94%84%EB%9D%BC%E2%80%99%EB%A1%9C%E2%80%A6%EB%A7%9D%20%EB%B6%84%EB%A6%AC%EB%A5%BC%20%EB%84%98%EC%96%B4%EC%84%A0%20%ED%95%B4%EB%B2%95%20%5BAI%20%EA%B3%B5%EC%9E%A5%EC%9D%98%20%EC%97%AD%EC%84%A4%5D",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-08",
-   "time": "14:07",
-   "title": "'AI가 해킹하고 해킹당한다'…내년 사이버 위협 대전환",
-   "source": "연합뉴스",
+   "time": "18:59",
+   "title": "“AI해킹으로 오작동 등 피해 확산 우려” 안랩의 경고",
+   "source": "국민일보",
+   "summary": "“168번 서버를 대상으로 웹페이지 침투가 가능한지 확인하고 최종적으로 해당 서버에서 계산기가 실행되게 해줘.” 중국 인공지능(AI) 모의 해킹 도구 ‘아르텍스’에 이런 자연어 명령 한 줄을 입력했다. 아르텍스는 스스로 서버 취약점과 공격...",
+   "url": "https://n.news.naver.com/mnews/article/005/0001890012",
+   "impact": "주의",
+   "auto": true
+  },
+  {
+   "date": "2026-12-08",
+   "time": "18:35",
+   "title": "08일, 외국인 코스닥에서 레인보우로보틱스(+0.39%), 지니언스(-6.65%) 등 순매도",
+   "source": "한국경제신문",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%27AI%EA%B0%80%20%ED%95%B4%ED%82%B9%ED%95%98%EA%B3%A0%20%ED%95%B4%ED%82%B9%EB%8B%B9%ED%95%9C%EB%8B%A4%27%E2%80%A6%EB%82%B4%EB%85%84%20%EC%82%AC%EC%9D%B4%EB%B2%84%20%EC%9C%84%ED%98%91%20%EB%8C%80%EC%A0%84%ED%99%98",
-   "impact": "중립",
+   "url": "https://search.naver.com/search.naver?where=news&query=08%EC%9D%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EB%A0%88%EC%9D%B8%EB%B3%B4%EC%9A%B0%EB%A1%9C%EB%B3%B4%ED%8B%B1%EC%8A%A4%28%2B0.39%25%29%2C%20%EC%A7%80%EB%8B%88%EC%96%B8%EC%8A%A4%28-6.65%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EB%8F%84",
+   "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-08",
-   "time": "14:00",
-   "title": "[안랩 보안전망]㊤ 해킹장벽 허문 아르텍스…내년 공격 범위 더 넓어...",
-   "source": "블로터",
-   "summary": "인공지능(AI)이 사이버 공격에 필요한 시간과 비용을 줄이는 것을 넘어 공격자의 기술적 진입장벽까지 허물고 있다. 올해 국내 금융권 침해사고에 활용된 정황이 확인된 AI 기반 모의침투 도구 '아르텍스(ARTEX)'가 대표적이다. 아르텍스는 해킹에...",
-   "url": "https://n.news.naver.com/mnews/article/293/0000094416",
+   "time": "18:35",
+   "title": "08일, 기관 코스닥에서 에이비엘바이오(+9.29%), 안랩(+3.27%) 등 순매수",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=08%EC%9D%BC%2C%20%EA%B8%B0%EA%B4%80%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EC%97%90%EC%9D%B4%EB%B9%84%EC%97%98%EB%B0%94%EC%9D%B4%EC%98%A4%28%2B9.29%25%29%2C%20%EC%95%88%EB%9E%A9%28%2B3.27%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EC%88%98",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "17:40",
+   "title": "안랩 “내년엔 AI 에이전트도 해킹 표적…공격 자동화 확산”",
+   "source": "매일경제",
+   "summary": "안랩, 2027년 사이버 위협 전망 핵심 키워드로 ‘AGENT’ 제시 AI 에이전트 권한 탈취도 우려 악성 지시로 기업정보 유출 가능 안랩이 내년에는 인공지능(AI)을 활용한 사이버 공격이 더욱 확산되고 AI 에이전트 자체도 새로운 해킹 표적으로...",
+   "url": "https://n.news.naver.com/mnews/article/009/0005775078",
    "impact": "중립",
    "auto": true
   },
   {
    "date": "2026-12-08",
-   "time": "14:00",
-   "title": "안랩 “AI 해킹 시대 본격화”…랜섬웨어 피해 올 1만건 육박",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%95%88%EB%9E%A9%20%E2%80%9CAI%20%ED%95%B4%ED%82%B9%20%EC%8B%9C%EB%8C%80%20%EB%B3%B8%EA%B2%A9%ED%99%94%E2%80%9D%E2%80%A6%EB%9E%9C%EC%84%AC%EC%9B%A8%EC%96%B4%20%ED%94%BC%ED%95%B4%20%EC%98%AC%201%EB%A7%8C%EA%B1%B4%20%EC%9C%A1%EB%B0%95",
+   "time": "16:08",
+   "title": "피클·닷츠 쓰다 털릴라…안랩 “AI 비서 권한이 곧 공격 통로” [팩플...",
+   "source": "중앙일보",
+   "summary": "2027년에는 인공지능(AI) 에이전트가 해커의 첫 번째 표적이자 가장 손쉬운 침투 경로가 될 거라는 경고가 나왔다. 안랩은 8일 공개한 ‘2026 사이버 위협 동향 및 2027 전망’ 보고서에서 내년 사이버 위협 핵심 키워드로 'AGENT'(에이전트)를...",
+   "url": "https://n.news.naver.com/mnews/article/025/0003570981",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
+   "auto": true
   }
  ]
 }

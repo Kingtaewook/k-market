@@ -287,7 +287,7 @@
  "name": "현대차",
  "market": "KOSPI",
  "tracked": true,
- "as_of": "2026-12-08",
+ "as_of": "2026-12-09",
  "history": [
   [
    "2025-12-01",
@@ -1496,68 +1496,67 @@
  ],
  "news": [
   {
-   "date": "2026-12-08",
-   "time": "15:42",
-   "title": "현대차 싼타페 하이브리드 미국서 '질주'…연간 최다 판매 경신",
-   "source": "매일신문",
-   "summary": "현대자동차 싼타페 하이브리드(HEV)가 미국 시장에서 연간 최다 판매 기록을 경신했다. 8일 현대차 기업설명(IR)에 따르면 올해 1~11월 미국 시장에서 싼타페 HEV는 총 6만3천801대가 팔렸다. 지난해 기록한 연간 최다 판매량(5만8천811대)을 이미...",
-   "url": "https://n.news.naver.com/mnews/article/088/0001044681",
+   "date": "2026-12-09",
+   "time": "08:16",
+   "title": "[모닝 리포트] \"코스피, FOMC 경계감에 상승 제한…업종별 차별화 전망\"",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%AA%A8%EB%8B%9D%20%EB%A6%AC%ED%8F%AC%ED%8A%B8%5D%20%22%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20FOMC%20%EA%B2%BD%EA%B3%84%EA%B0%90%EC%97%90%20%EC%83%81%EC%8A%B9%20%EC%A0%9C%ED%95%9C%E2%80%A6%EC%97%85%EC%A2%85%EB%B3%84%20%EC%B0%A8%EB%B3%84%ED%99%94%20%EC%A0%84%EB%A7%9D%22",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "07:31",
+   "title": "타임X·애드바이오텍 반전 전략 통했다…지속성은 ‘미지수’[바이오맥짚기]",
+   "source": "이데일리",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%83%80%EC%9E%84X%C2%B7%EC%95%A0%EB%93%9C%EB%B0%94%EC%9D%B4%EC%98%A4%ED%85%8D%20%EB%B0%98%EC%A0%84%20%EC%A0%84%EB%9E%B5%20%ED%86%B5%ED%96%88%EB%8B%A4%E2%80%A6%EC%A7%80%EC%86%8D%EC%84%B1%EC%9D%80%20%E2%80%98%EB%AF%B8%EC%A7%80%EC%88%98%E2%80%99%5B%EB%B0%94%EC%9D%B4%EC%98%A4%EB%A7%A5%EC%A7%9A%EA%B8%B0%5D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "07:26",
+   "title": "[증시키워드] 삼성SDI 전고체 기대·포스코 순환매…반도체는 中 주문 축소 해석 주목",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%A6%9D%EC%8B%9C%ED%82%A4%EC%9B%8C%EB%93%9C%5D%20%EC%82%BC%EC%84%B1SDI%20%EC%A0%84%EA%B3%A0%EC%B2%B4%20%EA%B8%B0%EB%8C%80%C2%B7%ED%8F%AC%EC%8A%A4%EC%BD%94%20%EC%88%9C%ED%99%98%EB%A7%A4%E2%80%A6%EB%B0%98%EB%8F%84%EC%B2%B4%EB%8A%94%20%E4%B8%AD%20%EC%A3%BC%EB%AC%B8%20%EC%B6%95%EC%86%8C%20%ED%95%B4%EC%84%9D%20%EC%A3%BC%EB%AA%A9",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "07:01",
+   "title": "자동차는 스마트폰이 아니다 [기자수첩-산업]",
+   "source": "데일리안",
+   "summary": "\"자율주행은 저희가 좀 늦었습니다.\" 지난 3일 현대차 울산 전기차 신공장 준공식에서 만난 정의선 현대차그룹 회장은 자율주행 기술 경쟁에서 현대차가 뒤처져 있다는 사실을 인정했다. 전기차 시장에서 테슬라와 경쟁할 만큼 상품성을 끌어올린...",
+   "url": "https://n.news.naver.com/mnews/article/119/0003164135",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-09",
+   "time": "06:58",
+   "title": "“중국차 전면 금지하겠다”는 미국…현대차에 호재일까? [잇슈 머니...",
+   "source": "KBS",
+   "summary": "잇슈머니 시작합니다. 권혁중 경제평론가 나오셨습니다. 첫 번째 키워드 '미국, 중국차 막는다'입니다. 미국이 중국 자동차를 아예 팔지 못하게 하는 법을 만든다고요? [답변] 미국 하원 중국특별위원회는 12월 3일(현지 시각) 중국 자동차를 미국...",
+   "url": "https://n.news.naver.com/mnews/article/056/0012309519",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-09",
+   "time": "06:30",
+   "title": "정부, 5대 그룹에 새 상생 방안 주문…협력사 수익성 개선 초점",
+   "source": "아이뉴스24",
+   "summary": "정부가 삼성·SK·현대차·LG·한화 등 5대 그룹에 협력사와의 상생을 위한 신규 사업 과제 발굴을 요청했다. 반도체를 중심으로 일부 대기업의 실적이 크게 개선된 반면 중소·중견기업의 수익성은 악화하는 등 기업 간 양극화가 심화한 데 따른 조치로...",
+   "url": "https://n.news.naver.com/mnews/article/031/0001082335",
    "impact": "긍정",
    "auto": true
-  },
-  {
-   "date": "2026-12-08",
-   "time": "15:40",
-   "title": "기아 車공장서 국회의장 맞이한 정의선 “전기차 세액공제 감사”",
-   "source": "동아일보",
-   "summary": "정의선 현대차그룹 회장이 8일 조정식 국회의장을 만나 전기차 국내생산세액공제 도입에 대한 감사의 뜻을 나타냈다. 정 회장은 전기차 구매 고객의 부담을 낮추는 방안을 모색하겠다는 의지도 전했다. 현대자동차와 국회의장실은 8일 조 의장이 경기...",
-   "url": "https://n.news.naver.com/mnews/article/020/0003768199",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-08",
-   "time": "15:39",
-   "title": "코스피, 장 초반 하락 딛고 2%대 상승…5300선 회복",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%20%EC%B4%88%EB%B0%98%20%ED%95%98%EB%9D%BD%20%EB%94%9B%EA%B3%A0%202%25%EB%8C%80%20%EC%83%81%EC%8A%B9%E2%80%A65300%EC%84%A0%20%ED%9A%8C%EB%B3%B5",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "15:32",
-   "title": "KAMA “국산차 올해 수출로 버텼지만…내년 수출?생산 동반 감소 우려”",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=KAMA%20%E2%80%9C%EA%B5%AD%EC%82%B0%EC%B0%A8%20%EC%98%AC%ED%95%B4%20%EC%88%98%EC%B6%9C%EB%A1%9C%20%EB%B2%84%ED%85%BC%EC%A7%80%EB%A7%8C%E2%80%A6%EB%82%B4%EB%85%84%20%EC%88%98%EC%B6%9C%3F%EC%83%9D%EC%82%B0%20%EB%8F%99%EB%B0%98%20%EA%B0%90%EC%86%8C%20%EC%9A%B0%EB%A0%A4%E2%80%9D",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "15:18",
-   "title": "국회의장 만난 정의선 “EV 세액공제 감사...소비자 부담 경감 모색”",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B5%AD%ED%9A%8C%EC%9D%98%EC%9E%A5%20%EB%A7%8C%EB%82%9C%20%EC%A0%95%EC%9D%98%EC%84%A0%20%E2%80%9CEV%20%EC%84%B8%EC%95%A1%EA%B3%B5%EC%A0%9C%20%EA%B0%90%EC%82%AC...%EC%86%8C%EB%B9%84%EC%9E%90%20%EB%B6%80%EB%8B%B4%20%EA%B2%BD%EA%B0%90%20%EB%AA%A8%EC%83%89%E2%80%9D",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "15:04",
-   "title": "정의선 회장 \"전기차 생산세액공제 감사, 성과로 보답할 것\"",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A0%95%EC%9D%98%EC%84%A0%20%ED%9A%8C%EC%9E%A5%20%22%EC%A0%84%EA%B8%B0%EC%B0%A8%20%EC%83%9D%EC%82%B0%EC%84%B8%EC%95%A1%EA%B3%B5%EC%A0%9C%20%EA%B0%90%EC%82%AC%2C%20%EC%84%B1%EA%B3%BC%EB%A1%9C%20%EB%B3%B4%EB%8B%B5%ED%95%A0%20%EA%B2%83%22",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ]
 }

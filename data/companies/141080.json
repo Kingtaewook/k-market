@@ -1071,6 +1071,17 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-09",
+   "time": "08:00",
+   "title": "리가켐바이오, ‘71세 창업주’ 재등판 이유는",
+   "source": "딜사이트",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%A6%AC%EA%B0%80%EC%BC%90%EB%B0%94%EC%9D%B4%EC%98%A4%2C%20%E2%80%9871%EC%84%B8%20%EC%B0%BD%EC%97%85%EC%A3%BC%E2%80%99%20%EC%9E%AC%EB%93%B1%ED%8C%90%20%EC%9D%B4%EC%9C%A0%EB%8A%94",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-08",
    "time": "13:22",
    "title": "기술수출 2년 공백·中 ADC 추격…리가켐, 창업자 김용주 다시 꺼냈다",
@@ -1122,17 +1133,6 @@
    "url": "https://n.news.naver.com/mnews/article/018/0006421665",
    "impact": "중립",
    "auto": true
-  },
-  {
-   "date": "2026-12-07",
-   "time": "18:35",
-   "title": "07일, 기관 코스닥에서 엑스게이트(+7.26%), 아톤(+29.89%) 등 순매수",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=07%EC%9D%BC%2C%20%EA%B8%B0%EA%B4%80%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EC%97%91%EC%8A%A4%EA%B2%8C%EC%9D%B4%ED%8A%B8%28%2B7.26%25%29%2C%20%EC%95%84%ED%86%A4%28%2B29.89%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EC%88%98",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "141080",

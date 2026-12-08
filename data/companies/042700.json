@@ -1073,6 +1073,50 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-09",
+   "time": "08:00",
+   "title": "\"연 5.2%부터\"?DSR무관하게 대출가능한?『씽크풀스탁론』",
+   "source": "딜사이트",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%22%EC%97%B0%205.2%25%EB%B6%80%ED%84%B0%22%3FDSR%EB%AC%B4%EA%B4%80%ED%95%98%EA%B2%8C%20%EB%8C%80%EC%B6%9C%EA%B0%80%EB%8A%A5%ED%95%9C%3F%E3%80%8E%EC%94%BD%ED%81%AC%ED%92%80%EC%8A%A4%ED%83%81%EB%A1%A0%E3%80%8F",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "18:35",
+   "title": "08일, 기관 거래소에서 SK하이닉스(+2.92%), 한미약품(-6.86%) 등 순매도",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=08%EC%9D%BC%2C%20%EA%B8%B0%EA%B4%80%20%EA%B1%B0%EB%9E%98%EC%86%8C%EC%97%90%EC%84%9C%20SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%28%2B2.92%25%29%2C%20%ED%95%9C%EB%AF%B8%EC%95%BD%ED%92%88%28-6.86%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EB%8F%84",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "18:35",
+   "title": "08일, 외국인 거래소에서 코스맥스(-3.33%), KODEX SK하이닉스단일종목레버리지(+6.01%) 등 순매수",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=08%EC%9D%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EA%B1%B0%EB%9E%98%EC%86%8C%EC%97%90%EC%84%9C%20%EC%BD%94%EC%8A%A4%EB%A7%A5%EC%8A%A4%28-3.33%25%29%2C%20KODEX%20SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%EB%8B%A8%EC%9D%BC%EC%A2%85%EB%AA%A9%EB%A0%88%EB%B2%84%EB%A6%AC%EC%A7%80%28%2B6.01%25%29%20%EB%93%B1%20",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "15:51",
+   "title": "코스피 외국인 순매수,도 상위20종목",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%8420%EC%A2%85%EB%AA%A9",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-08",
    "time": "14:01",
    "title": "“회장님도 물렸다”…기업 오너들의 쌈짓돈 투자 성적표 보니 [중기...",
@@ -1092,50 +1136,6 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "09:06",
-   "title": "피에스케이홀딩스(031980) -4.12%, ISC -3.81%, 유니테스트 -3.43%, 한미반도체 -3.40%, 져스텍 -3.39%",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%94%BC%EC%97%90%EC%8A%A4%EC%BC%80%EC%9D%B4%ED%99%80%EB%94%A9%EC%8A%A4%28031980%29%20-4.12%25%2C%20ISC%20-3.81%25%2C%20%EC%9C%A0%EB%8B%88%ED%85%8C%EC%8A%A4%ED%8A%B8%20-3.43%25%2C%20%ED%95%9C%EB%AF%B8%EB%B0%98%EB%8F%84%EC%B2%B4%20-3.",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "18:05",
-   "title": "주식대차거래 상환 상위종목(코스피)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A3%BC%EC%8B%9D%EB%8C%80%EC%B0%A8%EA%B1%B0%EB%9E%98%20%EC%83%81%ED%99%98%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "14:05",
-   "title": "대한상의, 첨단분야 청년 700명 취업 지원…30여개 기업 참여",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%8C%80%ED%95%9C%EC%83%81%EC%9D%98%2C%20%EC%B2%A8%EB%8B%A8%EB%B6%84%EC%95%BC%20%EC%B2%AD%EB%85%84%20700%EB%AA%85%20%EC%B7%A8%EC%97%85%20%EC%A7%80%EC%9B%90%E2%80%A630%EC%97%AC%EA%B0%9C%20%EA%B8%B0%EC%97%85%20%EC%B0%B8%EC%97%AC",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "12:04",
-   "title": "美·대만 반도체 규제 공조 강화…삼성·하이닉스 촉각",
-   "source": "딜사이트",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E7%BE%8E%C2%B7%EB%8C%80%EB%A7%8C%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EA%B7%9C%EC%A0%9C%20%EA%B3%B5%EC%A1%B0%20%EA%B0%95%ED%99%94%E2%80%A6%EC%82%BC%EC%84%B1%C2%B7%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%20%EC%B4%89%EA%B0%81",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "042700",
@@ -1145,9 +1145,33 @@
  "disclosures": [
   {
    "date": "2026-12-03",
-   "title": "기업설명회(IR)개최(안내공시)",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800123",
-   "impact": "중립"
+   "title": "한미반도체(주) 기업설명회(IR) 개최(안내공시)",
+   "id": 212629648
+  },
+  {
+   "date": "2026-11-30",
+   "title": "한미반도체(주) (정정)신규시설투자등(자율공시)",
+   "id": 207720333
+  },
+  {
+   "date": "2026-11-25",
+   "title": "한미반도체(주) 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(하락)",
+   "id": 201491662
+  },
+  {
+   "date": "2026-11-24",
+   "title": "한미반도체(주) 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(상승)",
+   "id": 199750988
+  },
+  {
+   "date": "2026-11-20",
+   "title": "한미반도체(주) 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(하락)",
+   "id": 197576304
+  },
+  {
+   "date": "2026-11-18",
+   "title": "한미반도체(주) 기업설명회(IR) 개최(안내공시)",
+   "id": 194087969
   }
  ],
  "flows": [

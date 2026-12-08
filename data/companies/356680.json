@@ -282,7 +282,7 @@
  "name": "엑스게이트",
  "market": "KOSDAQ",
  "tracked": true,
- "as_of": "2026-12-08",
+ "as_of": "2026-12-09",
  "disclosures": [
   {
    "date": "2026-12-04",
@@ -292,6 +292,17 @@
   }
  ],
  "news": [
+  {
+   "date": "2026-12-09",
+   "time": "07:53",
+   "title": "반도체 흔들리자 '종목 장세' 기대…코스닥 중소형주 볕 드나",
+   "source": "아시아 경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B0%98%EB%8F%84%EC%B2%B4%20%ED%9D%94%EB%93%A4%EB%A6%AC%EC%9E%90%20%27%EC%A2%85%EB%AA%A9%20%EC%9E%A5%EC%84%B8%27%20%EA%B8%B0%EB%8C%80%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EC%A4%91%EC%86%8C%ED%98%95%EC%A3%BC%20%EB%B3%95%20%EB%93%9C%EB%82%98",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-08",
    "time": "14:20",
@@ -344,17 +355,6 @@
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EA%B8%B0%EA%B4%80%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%8420%EC%A2%85%EB%AA%A9",
    "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "15:41",
-   "title": "오늘의 인기검색 20종목",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EB%8A%98%EC%9D%98%20%EC%9D%B8%EA%B8%B0%EA%B2%80%EC%83%89%2020%EC%A2%85%EB%AA%A9",
-   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   }

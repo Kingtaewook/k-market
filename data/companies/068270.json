@@ -1076,6 +1076,27 @@
  "news": [
   {
    "date": "2026-12-08",
+   "time": "16:40",
+   "title": "부영·셀트리온 총수일가 경영 전면에…이사회 안건 99.5% 원안 통과(종...",
+   "source": "아시아경제",
+   "summary": "대기업집단 총수일가의 계열회사 경영 참여가 확대되고 있지만 이를 견제해야 할 이사회와 소수주주의 감시 기능은 여전히 제한적인 것으로 나타났다. 부영은 계열사 10곳 중 8곳 이상에 총수일가가 등기이사로 이름을 올렸고 셀트리온과 KG는...",
+   "url": "https://n.news.naver.com/mnews/article/277/0005853639",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-08",
+   "time": "16:02",
+   "title": "코스피 5328.41 마감…비반도체 밀고 삼전닉스 '뒷심'",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%205328.41%20%EB%A7%88%EA%B0%90%E2%80%A6%EB%B9%84%EB%B0%98%EB%8F%84%EC%B2%B4%20%EB%B0%80%EA%B3%A0%20%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4%20%27%EB%92%B7%EC%8B%AC%27",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-08",
    "time": "15:39",
    "title": "코스피, 장 초반 하락 딛고 2%대 상승…5300선 회복",
    "source": "한국경제신문",
@@ -1114,27 +1135,6 @@
    "source": "연합뉴스",
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%EB%8C%80%EA%B8%B0%EC%97%85%20%EC%83%81%EC%9E%A5%EC%82%AC%2010%EA%B3%B3%20%EC%A4%91%203%EA%B3%B3%EC%97%90%20%EC%B4%9D%EC%88%98%20%EC%9D%BC%EA%B0%80%20%EB%AF%B8%EB%93%B1%EA%B8%B0%20%EC%9E%84%EC%9B%90%E2%80%A6%EC%97%AD%EB%8C%80%20%EC%B5%9C%EA%B3%A0",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "11:38",
-   "title": "셀트리온 유방암 치료제, 오리지널과 동등·안전성 입증",
-   "source": "헤럴드경제",
-   "summary": "셀트리온의 유방암 치료제 ‘허쥬마(성분명 트라스투주맙)’ 피하주사(SC) 제형이 오리지널 의약품과의 직접 비교 임상에서 약동학적 동등성과 안전성을 입증했다. 셀트리온은 지난 4일부터 6일까지 싱가포르에서 열린 ‘유럽임상종양학회...",
-   "url": "https://n.news.naver.com/mnews/article/016/0002734036",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-08",
-   "time": "11:22",
-   "title": "코스피, 기관 매수에 강보합 전환…코스닥은 낙폭 축소",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EA%B8%B0%EA%B4%80%20%EB%A7%A4%EC%88%98%EC%97%90%20%EA%B0%95%EB%B3%B4%ED%95%A9%20%EC%A0%84%ED%99%98%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%20%EB%82%99%ED%8F%AD%20%EC%B6%95%EC%86%8C",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"

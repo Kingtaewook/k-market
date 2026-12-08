@@ -1074,6 +1074,39 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-09",
+   "time": "08:20",
+   "title": "두산, 올해도 최전방 장병들에 찻잔 건네..36년 간 4000만잔",
+   "source": "파이낸셜",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%91%90%EC%82%B0%2C%20%EC%98%AC%ED%95%B4%EB%8F%84%20%EC%B5%9C%EC%A0%84%EB%B0%A9%20%EC%9E%A5%EB%B3%91%EB%93%A4%EC%97%90%20%EC%B0%BB%EC%9E%94%20%EA%B1%B4%EB%84%A4..36%EB%85%84%20%EA%B0%84%204000%EB%A7%8C%EC%9E%94",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "07:26",
+   "title": "[증시키워드] 삼성SDI 전고체 기대·포스코 순환매…반도체는 中 주문 축소 해석 주목",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%A6%9D%EC%8B%9C%ED%82%A4%EC%9B%8C%EB%93%9C%5D%20%EC%82%BC%EC%84%B1SDI%20%EC%A0%84%EA%B3%A0%EC%B2%B4%20%EA%B8%B0%EB%8C%80%C2%B7%ED%8F%AC%EC%8A%A4%EC%BD%94%20%EC%88%9C%ED%99%98%EB%A7%A4%E2%80%A6%EB%B0%98%EB%8F%84%EC%B2%B4%EB%8A%94%20%E4%B8%AD%20%EC%A3%BC%EB%AC%B8%20%EC%B6%95%EC%86%8C%20%ED%95%B4%EC%84%9D%20%EC%A3%BC%EB%AA%A9",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "16:03",
+   "title": "美 정부 텍사스발전 전력 구매처 접촉…정부 “사업성 문제없다”[거세지는 美 투자 청구서]",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E7%BE%8E%20%EC%A0%95%EB%B6%80%20%ED%85%8D%EC%82%AC%EC%8A%A4%EB%B0%9C%EC%A0%84%20%EC%A0%84%EB%A0%A5%20%EA%B5%AC%EB%A7%A4%EC%B2%98%20%EC%A0%91%EC%B4%89%E2%80%A6%EC%A0%95%EB%B6%80%20%E2%80%9C%EC%82%AC%EC%97%85%EC%84%B1%20%EB%AC%B8%EC%A0%9C%EC%97%86%EB%8B%A4%E2%80%9D%5B%EA%B1%B0%EC%84%B8%EC%A7%80%EB%8A%94%20%E7%BE%8E%20%ED%88%AC%EC%9E%90%20%EC%B2%AD%EA%B5%AC%EC%84%9C%5D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-08",
    "time": "15:03",
    "title": "외국계 순매수,도 상위종목(코스피) 수량기준",
@@ -1103,39 +1136,6 @@
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=07%EC%9D%BC%2C%20%EA%B8%B0%EA%B4%80%20%EA%B1%B0%EB%9E%98%EC%86%8C%EC%97%90%EC%84%9C%20SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%28-1.52%25%29%2C%20KODEX%20%EC%BD%94%EC%8A%A4%EB%8B%A5150%EB%A0%88%EB%B2%84%EB%A6%AC%EC%A7%80%28-3.02%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EB%8F%84",
    "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "18:05",
-   "title": "주식대차거래 잔고감소 상위종목(코스피)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A3%BC%EC%8B%9D%EB%8C%80%EC%B0%A8%EA%B1%B0%EB%9E%98%20%EC%9E%94%EA%B3%A0%EA%B0%90%EC%86%8C%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "18:05",
-   "title": "주식대차거래 상환 상위종목(코스피)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A3%BC%EC%8B%9D%EB%8C%80%EC%B0%A8%EA%B1%B0%EB%9E%98%20%EC%83%81%ED%99%98%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "08:00",
-   "title": "\"연 5.2%부터\"?DSR무관하게 대출가능한?『씽크풀스탁론』",
-   "source": "딜사이트",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%22%EC%97%B0%205.2%25%EB%B6%80%ED%84%B0%22%3FDSR%EB%AC%B4%EA%B4%80%ED%95%98%EA%B2%8C%20%EB%8C%80%EC%B6%9C%EA%B0%80%EB%8A%A5%ED%95%9C%3F%E3%80%8E%EC%94%BD%ED%81%AC%ED%92%80%EC%8A%A4%ED%83%81%EB%A1%A0%E3%80%8F",
-   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   }

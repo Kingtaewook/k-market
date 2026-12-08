@@ -1075,6 +1075,17 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-09",
+   "time": "07:00",
+   "title": "삼성그룹, 성과급 '대박'에 부장보다 못 받는 임원 속출할까",
+   "source": "인베스트조선",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EA%B7%B8%EB%A3%B9%2C%20%EC%84%B1%EA%B3%BC%EA%B8%89%20%27%EB%8C%80%EB%B0%95%27%EC%97%90%20%EB%B6%80%EC%9E%A5%EB%B3%B4%EB%8B%A4%20%EB%AA%BB%20%EB%B0%9B%EB%8A%94%20%EC%9E%84%EC%9B%90%20%EC%86%8D%EC%B6%9C%ED%95%A0%EA%B9%8C",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-08",
    "time": "15:03",
    "title": "외국계 순매수,도 상위종목(코스피) 수량기준",
@@ -1127,17 +1138,6 @@
    "url": "https://n.news.naver.com/mnews/article/003/0014369245",
    "impact": "긍정",
    "auto": true
-  },
-  {
-   "date": "2026-12-08",
-   "time": "08:18",
-   "title": "\"美 전력 인프라 빗장 풀렸다\"…건설주 다시 '들썩' [종목+]",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%22%E7%BE%8E%20%EC%A0%84%EB%A0%A5%20%EC%9D%B8%ED%94%84%EB%9D%BC%20%EB%B9%97%EC%9E%A5%20%ED%92%80%EB%A0%B8%EB%8B%A4%22%E2%80%A6%EA%B1%B4%EC%84%A4%EC%A3%BC%20%EB%8B%A4%EC%8B%9C%20%27%EB%93%A4%EC%8D%A9%27%20%5B%EC%A2%85%EB%AA%A9%2B%5D",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "028050",
@@ -1147,9 +1147,33 @@
  "disclosures": [
   {
    "date": "2026-12-03",
-   "title": "단일판매ㆍ공급계약체결",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800117",
-   "impact": "긍정"
+   "title": "삼성이앤에이(주) 주식선물 2단계 가격제한폭 확대요건 도달(상승)",
+   "id": 212664550
+  },
+  {
+   "date": "2026-12-03",
+   "title": "삼성이앤에이(주) 단일판매ㆍ공급계약체결",
+   "id": 212619700
+  },
+  {
+   "date": "2026-11-30",
+   "title": "삼성이앤에이(주) (정정)단일판매ㆍ공급계약체결",
+   "id": 207920632
+  },
+  {
+   "date": "2026-11-30",
+   "title": "삼성이앤에이(주) (정정)단일판매ㆍ공급계약체결",
+   "id": 207891450
+  },
+  {
+   "date": "2026-11-27",
+   "title": "삼성이앤에이(주) 기타 경영사항(자율공시)",
+   "id": 206265987
+  },
+  {
+   "date": "2026-11-25",
+   "title": "삼성이앤에이(주) 기업설명회(IR) 개최(안내공시)",
+   "id": 201669557
   }
  ],
  "flows": [

@@ -1075,6 +1075,28 @@
  "news": [
   {
    "date": "2026-12-08",
+   "time": "18:05",
+   "title": "주식대차거래 잔고감소 상위종목(코스피)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A3%BC%EC%8B%9D%EB%8C%80%EC%B0%A8%EA%B1%B0%EB%9E%98%20%EC%9E%94%EA%B3%A0%EA%B0%90%EC%86%8C%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "18:05",
+   "title": "주식대차거래 상환 상위종목(코스피)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A3%BC%EC%8B%9D%EB%8C%80%EC%B0%A8%EA%B1%B0%EB%9E%98%20%EC%83%81%ED%99%98%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-08",
    "time": "14:43",
    "title": "오후장★테마동향",
    "source": "인포스탁",
@@ -1114,28 +1136,6 @@
    "url": "https://n.news.naver.com/mnews/article/015/0005363177",
    "impact": "중립",
    "auto": true
-  },
-  {
-   "date": "2026-12-08",
-   "time": "09:26",
-   "title": "빅웨이브로보틱스, 삼성중공업에 피지컬AI 플랫폼 공급…상한가",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B9%85%EC%9B%A8%EC%9D%B4%EB%B8%8C%EB%A1%9C%EB%B3%B4%ED%8B%B1%EC%8A%A4%2C%20%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85%EC%97%90%20%ED%94%BC%EC%A7%80%EC%BB%ACAI%20%ED%94%8C%EB%9E%AB%ED%8F%BC%20%EA%B3%B5%EA%B8%89%E2%80%A6%EC%83%81%ED%95%9C%EA%B0%80",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "08:57",
-   "title": "[리포트 브리핑]삼성중공업, '고선가 물량이 이끄는 이익 성장, FLNG·FDC 가 더해진다' 목표가 21,000원 - 리딩투자증권",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%A6%AC%ED%8F%AC%ED%8A%B8%20%EB%B8%8C%EB%A6%AC%ED%95%91%5D%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85%2C%20%27%EA%B3%A0%EC%84%A0%EA%B0%80%20%EB%AC%BC%EB%9F%89%EC%9D%B4%20%EC%9D%B4%EB%81%84%EB%8A%94%20%EC%9D%B4%EC%9D%B5%20%EC%84%B1%EC%9E%A5%2C%20FLNG%C2%B7FDC%20%EA%B0%80%20%EB%8D%94%ED%95%B4%EC%A7%84%EB%8B%A4%27%20%EB%AA%A9%ED%91%9C%EA%B0%80%2021%2C",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "010140",

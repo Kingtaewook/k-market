@@ -281,7 +281,7 @@
  "name": "마음AI",
  "market": "KOSDAQ",
  "tracked": true,
- "as_of": "2026-12-08",
+ "as_of": "2026-12-09",
  "disclosures": [
   {
    "date": "2026-09-23",
@@ -315,6 +315,16 @@
   }
  ],
  "news": [
+  {
+   "date": "2026-12-08",
+   "time": "16:29",
+   "title": "마음AI 유태준 \"피지컬 AI 병목은 현장 행동 데이터…RaaS로 뚫겠다\"",
+   "source": "머니투데이",
+   "summary": "\"춤추고 뜀박질하는 대단한 휴머노이드 로봇, 왜 산업 현장엔 없을까요? 병목은 현장 행동 데이터입니다.\" 유태준 마음AI 대표는 8일 서울 동대문디자인플라자(DDP)에서 열린 '국민소통포럼' 세션3 주제발표에서 이같이 말했다. 이날 포럼은...",
+   "url": "https://n.news.naver.com/mnews/article/008/0005452419",
+   "impact": "중립",
+   "auto": true
+  },
   {
    "date": "2026-12-08",
    "time": "15:38",
@@ -364,17 +374,6 @@
    "source": "인포스탁",
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%EB%A7%88%EC%9D%8CAI%2C%20CES%202027%EC%84%9C%20%27%EC%9D%BC%ED%95%98%EB%8A%94%20%ED%94%BC%EC%A7%80%EC%BB%AC%20AI%27%20%EC%84%A0%EB%B3%B4%EC%9D%B8%EB%8B%A4%E2%80%A6%EB%91%90%EC%82%B0%EB%B0%A5%EC%BA%A3%20%EC%9E%A5%EB%B9%84%20%EC%9E%90%EC%9C%A8%EC%9E%91%EC%97%85%20%EB%93%B1%20%EA%B3%B5%EA%B0%9C",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "05:00",
-   "title": "[알림]'K-성장엔진, AI 인프라' 국민소통포럼 오늘 개최",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%95%8C%EB%A6%BC%5D%27K-%EC%84%B1%EC%9E%A5%EC%97%94%EC%A7%84%2C%20AI%20%EC%9D%B8%ED%94%84%EB%9D%BC%27%20%EA%B5%AD%EB%AF%BC%EC%86%8C%ED%86%B5%ED%8F%AC%EB%9F%BC%20%EC%98%A4%EB%8A%98%20%EA%B0%9C%EC%B5%9C",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"

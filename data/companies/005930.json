@@ -1075,66 +1075,68 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-08",
-   "time": "15:47",
-   "title": "메모리값 정점 우려에도 삼전 0.5%↑ SK하닉 2.8%↑[핫스탁](종합)",
-   "source": "뉴시스",
-   "summary": "글로벌 반도체 주가를 짓누른 반도체값 정점 우려에도 불구하고 삼성전자와 SK하이닉스가 8일 동반 강세로 장을 마쳤다. 한국거래소에 따르면 삼성전자는 이날 전 거래일보다 054% 상승한 18만6500원에 거래를 마무리했다. SK하이닉스는 2.76...",
-   "url": "https://n.news.naver.com/mnews/article/003/0014370692",
+   "date": "2026-12-09",
+   "time": null,
+   "title": "타법인주식및출자증권취득결정",
+   "source": "DART 공시",
+   "summary": "삼성전자",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800008",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-09",
+   "time": null,
+   "title": "유상증자결정(종속회사의주요경영사항)",
+   "source": "DART 공시",
+   "summary": "삼성전자",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800011",
    "impact": "주의",
-   "auto": true
+   "auto": true,
+   "kind": "공시"
   },
   {
-   "date": "2026-12-08",
-   "time": "15:43",
-   "title": "삼성전자는 주주환원, 하이닉스는 가격 매력",
-   "source": "한국경제",
-   "summary": "삼성전자와 SK하이닉스를 담은 상장지수펀드(ETF)의 반도체 투자 전략이 달라지고 있다. 삼성전자의 추가 주주환원을 기대하며 비중을 대폭 늘리는 한편 하반기 상대적으로 낙폭이 컸던 SK하이닉스를 새로 편입하는 움직임도 나타났다. 4일...",
-   "url": "https://n.news.naver.com/mnews/article/015/0005363324",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-08",
-   "time": "15:43",
-   "title": "송혜자 AI전략위 지역특별위원장 \"지역주민 삶 변화해야 진짜 AI 대전환\"",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%86%A1%ED%98%9C%EC%9E%90%20AI%EC%A0%84%EB%9E%B5%EC%9C%84%20%EC%A7%80%EC%97%AD%ED%8A%B9%EB%B3%84%EC%9C%84%EC%9B%90%EC%9E%A5%20%22%EC%A7%80%EC%97%AD%EC%A3%BC%EB%AF%BC%20%EC%82%B6%20%EB%B3%80%ED%99%94%ED%95%B4%EC%95%BC%20%EC%A7%84%EC%A7%9C%20AI%20%EB%8C%80%EC%A0%84%ED%99%98%22",
+   "date": "2026-12-09",
+   "time": null,
+   "title": "타법인주식및출자증권취득결정(종속회사의주요경영사항)",
+   "source": "DART 공시",
+   "summary": "삼성전자",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800009",
    "impact": "중립",
    "auto": true,
-   "kind": "뉴스"
+   "kind": "공시"
   },
   {
-   "date": "2026-12-08",
-   "time": "15:42",
-   "title": "돌아온 외국인 '삼전닉스' 6조 매수…연말 반등 불붙을까",
-   "source": "한국경제",
-   "summary": "올해만 216조원어치를 팔아치우며 ‘셀코리아’를 주도한 외국인이 국내 증시로 복귀하고 있다. 11월 말부터 6거래일 연속 순매수에 나선 것이다. 특히 외국인들이 올해 가장 많이 팔았던 반도체에 집중되는 모양새다. ‘반짝 매수 후 매도’...",
-   "url": "https://n.news.naver.com/mnews/article/015/0005363323",
+   "date": "2026-12-09",
+   "time": "08:19",
+   "title": "[속보]삼성전자, 미국 데이터센터 냉각업체 모덱서스 19조원에 인수…...",
+   "source": "문화일보",
+   "summary": "삼성전자가 미국 데이터센터 냉각·공조 설비업체 모덱서스 솔루션스를 19조 원에 인수한다. 삼성전자 역대 최대 규모의 인수·합병(M&A)이다. 삼성전자는 미국 법인(SEA)을 통해 모덱서스 지분 100%를 144억6000만달러(약 19조200억 원)에 현금...",
+   "url": "https://n.news.naver.com/mnews/article/021/0002838668",
    "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-12-08",
-   "time": "15:41",
-   "title": "[속보] 코스피 2% 상승 마감...3거래일 만에 반등",
-   "source": "YTN",
-   "summary": "코스피, 2.00% 오른 5,328.41에 장 종료 코스닥, 3.15% 오른 729.53에 장 종료 삼성전자, 0.81% 오른 18만 7천 원에 거래 마감 SK하이닉스, 2.92% 오른 127만 원에 거래 마감 원·달러 환율. 5.8원 오른 1,320.2원(15:30 기준) ◇ 자세한 ",
-   "url": "https://n.news.naver.com/mnews/article/052/0002443802",
+   "date": "2026-12-09",
+   "time": "08:19",
+   "title": "삼성전자, 미국 모덱서스 19조 원에 인수…역대 최대 M&A",
+   "source": "서울경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%2C%20%EB%AF%B8%EA%B5%AD%20%EB%AA%A8%EB%8D%B1%EC%84%9C%EC%8A%A4%2019%EC%A1%B0%20%EC%9B%90%EC%97%90%20%EC%9D%B8%EC%88%98%E2%80%A6%EC%97%AD%EB%8C%80%20%EC%B5%9C%EB%8C%80%20M%26A",
    "impact": "긍정",
-   "auto": true
-  },
-  {
-   "date": "2026-12-08",
-   "time": "15:41",
-   "title": "오늘의 인기검색 20종목",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EB%8A%98%EC%9D%98%20%EC%9D%B8%EA%B8%B0%EA%B2%80%EC%83%89%2020%EC%A2%85%EB%AA%A9",
-   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "08:18",
+   "title": "[속보]삼성전자, 美 공조업체 모덱서스 19조원에 인수",
+   "source": "아이뉴스24",
+   "summary": "삼성전자가 미국 데이터센터·상업용 공조기기 업체 모덱서스 솔루션스(Modexus Solutions)를 약 19조원에 인수한다. 삼성전자 역대 최대 규모 인수·합병(M&A)이다. 삼성전자는 9일 공시를 통해 미국법인(SEA)이 모덱서스 지분 100%를 144억6000만달러...",
+   "url": "https://n.news.naver.com/mnews/article/031/0001082344",
+   "impact": "중립",
+   "auto": true
   }
  ],
  "code": "005930",
@@ -1142,6 +1144,24 @@
  "market": "KOSPI",
  "as_of": "2026-12-08",
  "disclosures": [
+  {
+   "date": "2026-12-09",
+   "title": "타법인주식및출자증권취득결정",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800008",
+   "impact": "중립"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "유상증자결정(종속회사의주요경영사항)",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800011",
+   "impact": "주의"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "타법인주식및출자증권취득결정(종속회사의주요경영사항)",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800009",
+   "impact": "중립"
+  },
   {
    "date": "2026-12-07",
    "title": "임원ㆍ주요주주특정증권등소유상황보고서",
@@ -1158,24 +1178,6 @@
    "date": "2026-12-07",
    "title": "조회공시요구(풍문또는보도)",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800248",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-12-04",
-   "title": "주식등의대량보유상황보고서(일반)",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000637",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-12-04",
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000176",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-12-03",
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000318",
    "impact": "중립"
   }
  ],

@@ -1075,6 +1075,17 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-09",
+   "time": "07:10",
+   "title": "[엠디엠 자금지도] 파주 미분양 유동화에 묶인 여의도 지분…담보 해제 수순",
+   "source": "딜사이트",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%97%A0%EB%94%94%EC%97%A0%20%EC%9E%90%EA%B8%88%EC%A7%80%EB%8F%84%5D%20%ED%8C%8C%EC%A3%BC%20%EB%AF%B8%EB%B6%84%EC%96%91%20%EC%9C%A0%EB%8F%99%ED%99%94%EC%97%90%20%EB%AC%B6%EC%9D%B8%20%EC%97%AC%EC%9D%98%EB%8F%84%20%EC%A7%80%EB%B6%84%E2%80%A6%EB%8B%B4%EB%B3%B4%20%ED%95%B4%EC%A0%9C%20%EC%88%98%EC%88%9C",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-08",
    "time": "14:50",
    "title": "\"7단지도 단독입찰?\"…반환점 돈 '30조 목동 재건축' 경쟁입찰 제로",
@@ -1128,16 +1139,6 @@
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "22:37",
-   "title": "DL이앤씨 노조, 금요일 기자회견...\"제보 내용 공개\"",
-   "source": "YTN",
-   "summary": "이해욱 DL그룹 회장의 갑질 의혹에 대한 근로감독과 수사가 동시에 진행되는 가운데, DL이앤씨 노동조합도 행동에 나섭니다. 기자회견을 열어 갑질 피해 사례들을 공개하고, 이 회장을 규탄하는 피켓시위도 벌일 예정입니다. 김웅래 기자입니다. [기자]...",
-   "url": "https://n.news.naver.com/mnews/article/052/0002443427",
-   "impact": "중립",
-   "auto": true
   }
  ],
  "code": "375500",

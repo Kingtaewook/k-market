@@ -1073,6 +1073,50 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-09",
+   "time": "08:00",
+   "title": "\"연 5.2%부터\"?DSR무관하게 대출가능한?『씽크풀스탁론』",
+   "source": "딜사이트",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%22%EC%97%B0%205.2%25%EB%B6%80%ED%84%B0%22%3FDSR%EB%AC%B4%EA%B4%80%ED%95%98%EA%B2%8C%20%EB%8C%80%EC%B6%9C%EA%B0%80%EB%8A%A5%ED%95%9C%3F%E3%80%8E%EC%94%BD%ED%81%AC%ED%92%80%EC%8A%A4%ED%83%81%EB%A1%A0%E3%80%8F",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "17:43",
+   "title": "일하는 로봇으로 승부하는 K휴머노이드",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%BC%ED%95%98%EB%8A%94%20%EB%A1%9C%EB%B4%87%EC%9C%BC%EB%A1%9C%20%EC%8A%B9%EB%B6%80%ED%95%98%EB%8A%94%20K%ED%9C%B4%EB%A8%B8%EB%85%B8%EC%9D%B4%EB%93%9C",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "17:36",
+   "title": "반도체 고점론 막아준 순환매…코스피 5300 회복",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B0%98%EB%8F%84%EC%B2%B4%20%EA%B3%A0%EC%A0%90%EB%A1%A0%20%EB%A7%89%EC%95%84%EC%A4%80%20%EC%88%9C%ED%99%98%EB%A7%A4%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%205300%20%ED%9A%8C%EB%B3%B5",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "16:02",
+   "title": "코스피 5328.41 마감…비반도체 밀고 삼전닉스 '뒷심'",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%205328.41%20%EB%A7%88%EA%B0%90%E2%80%A6%EB%B9%84%EB%B0%98%EB%8F%84%EC%B2%B4%20%EB%B0%80%EA%B3%A0%20%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4%20%27%EB%92%B7%EC%8B%AC%27",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-08",
    "time": "14:20",
    "title": "1억원 이상 매수체결 상위 20 종목(코스닥)",
@@ -1090,50 +1134,6 @@
    "source": "머니투데이",
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4%20%ED%98%BC%EC%A1%B0%20%EC%86%8D%20%E9%9D%9E%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%95%BD%EC%A7%84%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%205200%20%ED%9A%8C%EB%B3%B5",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "13:02",
-   "title": "1억원 이상 매도체결 상위 20 종목(코스닥)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EB%8F%84%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "12:39",
-   "title": "로보티즈(108490) 소폭 상승세 +3.18%",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%A1%9C%EB%B3%B4%ED%8B%B0%EC%A6%88%28108490%29%20%EC%86%8C%ED%8F%AD%20%EC%83%81%EC%8A%B9%EC%84%B8%20%2B3.18%25",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "09:24",
-   "title": "코스피·코스닥 초반 약세…美 반도체 투심냉각 부담",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%C2%B7%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EC%B4%88%EB%B0%98%20%EC%95%BD%EC%84%B8%E2%80%A6%E7%BE%8E%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%ED%88%AC%EC%8B%AC%EB%83%89%EA%B0%81%20%EB%B6%80%EB%8B%B4",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "05:19",
-   "title": "휴머노이드 90% 만드는 중국…韓 반격 카드는",
-   "source": "이데일리",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%9C%B4%EB%A8%B8%EB%85%B8%EC%9D%B4%EB%93%9C%2090%25%20%EB%A7%8C%EB%93%9C%EB%8A%94%20%EC%A4%91%EA%B5%AD%E2%80%A6%E9%9F%93%20%EB%B0%98%EA%B2%A9%20%EC%B9%B4%EB%93%9C%EB%8A%94",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"

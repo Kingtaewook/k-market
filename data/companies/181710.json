@@ -287,7 +287,7 @@
  "name": "NHN",
  "market": "KOSPI",
  "tracked": true,
- "as_of": "2026-12-08",
+ "as_of": "2026-12-09",
  "history": [
   [
    "2025-12-01",
@@ -1496,69 +1496,68 @@
  ],
  "news": [
   {
-   "date": "2026-12-08",
-   "time": "15:47",
-   "title": "NHN페이코, 해킹에 606만명 규모 개인정보 유출",
-   "source": "인포스탁",
+   "date": "2026-12-09",
+   "time": "06:48",
+   "title": "NHN페이코 해킹의 경고…클라우드 뚫리면 고객사도 위험",
+   "source": "헤럴드경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=NHN%ED%8E%98%EC%9D%B4%EC%BD%94%2C%20%ED%95%B4%ED%82%B9%EC%97%90%20606%EB%A7%8C%EB%AA%85%20%EA%B7%9C%EB%AA%A8%20%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C",
+   "url": "https://search.naver.com/search.naver?where=news&query=NHN%ED%8E%98%EC%9D%B4%EC%BD%94%20%ED%95%B4%ED%82%B9%EC%9D%98%20%EA%B2%BD%EA%B3%A0%E2%80%A6%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C%20%EB%9A%AB%EB%A6%AC%EB%A9%B4%20%EA%B3%A0%EA%B0%9D%EC%82%AC%EB%8F%84%20%EC%9C%84%ED%97%98",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "21:35",
+   "title": "페이코 606만명·현대카드 80만명 정보 유출…금융권 해킹 비상",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%8E%98%EC%9D%B4%EC%BD%94%20606%EB%A7%8C%EB%AA%85%C2%B7%ED%98%84%EB%8C%80%EC%B9%B4%EB%93%9C%2080%EB%A7%8C%EB%AA%85%20%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%E2%80%A6%EA%B8%88%EC%9C%B5%EA%B6%8C%20%ED%95%B4%ED%82%B9%20%EB%B9%84%EC%83%81",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-08",
-   "time": "15:44",
-   "title": "NHN페이코 606만명 개인정보 유출…NHN클라우드 해킹 여파",
-   "source": "한겨레",
-   "summary": "간편결제 서비스 엔에이치엔(NHN)페이코에서 해킹 공격으로 회원 606만명의 개인정보가 유출되는 사고가 발생했다. 전날 엔에이치엔클라우드 해킹 사고의 여파인 것으로 추정된다. 페이코는 지난 5일 외부인의 비인가 접근과 악성코드 설치로 보안...",
-   "url": "https://n.news.naver.com/mnews/article/028/0002835898",
+   "time": "18:35",
+   "title": "‘간편결제’ 페이코, 606만건 유출…현대카드는 가맹점주 80만명 털려",
+   "source": "서울경제",
+   "summary": "NHN(181710)페이코가 외부 해킹 공격으로 개인 회원 약 570만 명과 가맹점 회원 약 36만 명의 개인정보를 유출당한 것으로 확인됐다. 유출된 정보에는 이름과 휴대폰 번호, 계좌번호를 비롯해 일부 회원의 주민등록번호와 신분증 사본까지 포함됐다....",
+   "url": "https://n.news.naver.com/mnews/article/011/0004690775",
    "impact": "중립",
    "auto": true
   },
   {
    "date": "2026-12-08",
-   "time": "15:15",
-   "title": "NHN페이코, 개인 570만·가맹점 36만 회원 정보 유출",
-   "source": "컨슈머타임스",
+   "time": "18:30",
+   "title": "“결국 터질 게 터졌다” 설마 했는데…‘역대 최대’ 매출이라던 NHN, 보안 인력은 ‘반전’",
+   "source": "헤럴드경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=NHN%ED%8E%98%EC%9D%B4%EC%BD%94%2C%20%EA%B0%9C%EC%9D%B8%20570%EB%A7%8C%C2%B7%EA%B0%80%EB%A7%B9%EC%A0%90%2036%EB%A7%8C%20%ED%9A%8C%EC%9B%90%20%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C",
-   "impact": "중립",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%9C%EA%B2%B0%EA%B5%AD%20%ED%84%B0%EC%A7%88%20%EA%B2%8C%20%ED%84%B0%EC%A1%8C%EB%8B%A4%E2%80%9D%20%EC%84%A4%EB%A7%88%20%ED%96%88%EB%8A%94%EB%8D%B0%E2%80%A6%E2%80%98%EC%97%AD%EB%8C%80%20%EC%B5%9C%EB%8C%80%E2%80%99%20%EB%A7%A4%EC%B6%9C%EC%9D%B4%EB%9D%BC%EB%8D%98%20NHN%2C%20%EB%B3%B4%EC%95%88%20%EC%9D%B8%EB%A0%A5%EC%9D%80%20%E2%80%98%EB%B0%98%EC%A0%84%E2%80%99",
+   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-08",
-   "time": "15:04",
-   "title": "NHN페이코 해킹에 606만명 개인정보 유출…계좌번호·CI 등 털려",
-   "source": "딜사이트",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=NHN%ED%8E%98%EC%9D%B4%EC%BD%94%20%ED%95%B4%ED%82%B9%EC%97%90%20606%EB%A7%8C%EB%AA%85%20%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%E2%80%A6%EA%B3%84%EC%A2%8C%EB%B2%88%ED%98%B8%C2%B7CI%20%EB%93%B1%20%ED%84%B8%EB%A0%A4",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "14:53",
-   "title": "NHN페이코 해킹에 606만명 정보 유출…간편결제 최대 규모",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=NHN%ED%8E%98%EC%9D%B4%EC%BD%94%20%ED%95%B4%ED%82%B9%EC%97%90%20606%EB%A7%8C%EB%AA%85%20%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%E2%80%A6%EA%B0%84%ED%8E%B8%EA%B2%B0%EC%A0%9C%20%EC%B5%9C%EB%8C%80%20%EA%B7%9C%EB%AA%A8",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "14:48",
-   "title": "NHN페이코, 해킹으로 회원 606만 명 개인정보 유출",
+   "time": "18:20",
+   "title": "간편결제도 털렸다…페이코, 606만건 정보 유출",
    "source": "서울경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=NHN%ED%8E%98%EC%9D%B4%EC%BD%94%2C%20%ED%95%B4%ED%82%B9%EC%9C%BC%EB%A1%9C%20%ED%9A%8C%EC%9B%90%20606%EB%A7%8C%20%EB%AA%85%20%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B0%84%ED%8E%B8%EA%B2%B0%EC%A0%9C%EB%8F%84%20%ED%84%B8%EB%A0%B8%EB%8B%A4%E2%80%A6%ED%8E%98%EC%9D%B4%EC%BD%94%2C%20606%EB%A7%8C%EA%B1%B4%20%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "18:16",
+   "title": "NHN 해킹 도미노…페이코 606만명 개인정보까지 뚫렸다",
+   "source": "한겨레",
+   "summary": "간편결제 서비스 엔에이치엔(NHN)페이코에서 해킹 공격으로 회원 약 606만명의 개인정보가 유출됐다. 전날 해킹 피해 사실이 알려진 같은 그룹 계열사 엔에이치엔클라우드의 광주 국가 인공지능(AI) 데이터센터 침해를 시작으로, 네트워크로 연결된 판교...",
+   "url": "https://n.news.naver.com/mnews/article/028/0002835948",
+   "impact": "중립",
+   "auto": true
   }
  ]
 }

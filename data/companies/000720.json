@@ -1075,6 +1075,17 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-09",
+   "time": "07:00",
+   "title": "[지식산업센터 돋보기] 마곡 더그리드, 공실 경쟁에 쌓인 이자…분양가 딜레마",
+   "source": "딜사이트",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%A7%80%EC%8B%9D%EC%82%B0%EC%97%85%EC%84%BC%ED%84%B0%20%EB%8F%8B%EB%B3%B4%EA%B8%B0%5D%20%EB%A7%88%EA%B3%A1%20%EB%8D%94%EA%B7%B8%EB%A6%AC%EB%93%9C%2C%20%EA%B3%B5%EC%8B%A4%20%EA%B2%BD%EC%9F%81%EC%97%90%20%EC%8C%93%EC%9D%B8%20%EC%9D%B4%EC%9E%90%E2%80%A6%EB%B6%84%EC%96%91%EA%B0%80%20%EB%94%9C%EB%A0%88%EB%A7%88",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-08",
    "time": "14:50",
    "title": "\"7단지도 단독입찰?\"…반환점 돈 '30조 목동 재건축' 경쟁입찰 제로",
@@ -1126,17 +1137,6 @@
    "url": "https://n.news.naver.com/mnews/article/011/0004690527",
    "impact": "중립",
    "auto": true
-  },
-  {
-   "date": "2026-12-08",
-   "time": "10:55",
-   "title": "출격 앞둔 디에이치 반포124 \"분양가 3.3㎡당 9768만원\"",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%B6%9C%EA%B2%A9%20%EC%95%9E%EB%91%94%20%EB%94%94%EC%97%90%EC%9D%B4%EC%B9%98%20%EB%B0%98%ED%8F%AC124%20%22%EB%B6%84%EC%96%91%EA%B0%80%203.3%E3%8E%A1%EB%8B%B9%209768%EB%A7%8C%EC%9B%90%22",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "000720",
