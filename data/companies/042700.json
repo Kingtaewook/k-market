@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-28",
-   123600.0
-  ],
-  [
    "2025-12-01",
    121700.0
   ],
@@ -999,17 +995,21 @@
   [
    "2026-12-07",
    167500.0
+  ],
+  [
+   "2026-12-08",
+   171000.0
   ]
  ],
  "price": {
-  "close": 167500.0,
-  "r1m": 0.025719534598897642,
-  "r3m": -0.30353430353430355,
-  "pos52": 0.1696113074204947,
+  "close": 171000.0,
+  "r1m": 0.04715248009797923,
+  "r3m": -0.3006134969325154,
+  "pos52": 0.1808544812078381,
   "hi52": 426000.0,
   "lo52": 114700.0,
-  "vol20": 654975.7,
-  "last_date": "2026-12-07"
+  "vol20": 652581.4,
+  "last_date": "2026-12-08"
  },
  "quarters": [
   {
@@ -1059,10 +1059,10 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 159648.0,
-  "per": 83.46,
-  "pbr": 20.33,
-  "dividend_yield": 0.004699999999999999,
+  "market_cap_eok": 162984.0,
+  "per": 85.2,
+  "pbr": 20.75,
+  "dividend_yield": 0.0048,
   "roe": 0.266,
   "debt_ratio": 0.1591,
   "op_margin": 0.5015999999999999,
@@ -1072,6 +1072,38 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-08",
+   "time": "14:01",
+   "title": "“회장님도 물렸다”…기업 오너들의 쌈짓돈 투자 성적표 보니 [중기...",
+   "source": "헤럴드경제",
+   "summary": "곽동신 한미반도체 회장, 267억 매입…66억 평가손실 김준식 대동 회장, 사재 20억 투입…수익률 -44% 윤상현 부회장, 한국콜마 주식 매입단가 대비 56% 상승 [헤럴드경제=홍석희 기자] 올해 자기 회사 주식을 사들인 중견기업 오너들의 투자...",
+   "url": "https://n.news.naver.com/mnews/article/016/0002734114",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-08",
+   "time": "10:38",
+   "title": "오전장 기술적 분석 특징주 B(코스피)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EC%A0%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "09:06",
+   "title": "피에스케이홀딩스(031980) -4.12%, ISC -3.81%, 유니테스트 -3.43%, 한미반도체 -3.40%, 져스텍 -3.39%",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%94%BC%EC%97%90%EC%8A%A4%EC%BC%80%EC%9D%B4%ED%99%80%EB%94%A9%EC%8A%A4%28031980%29%20-4.12%25%2C%20ISC%20-3.81%25%2C%20%EC%9C%A0%EB%8B%88%ED%85%8C%EC%8A%A4%ED%8A%B8%20-3.43%25%2C%20%ED%95%9C%EB%AF%B8%EB%B0%98%EB%8F%84%EC%B2%B4%20-3.",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-07",
    "time": "18:05",
@@ -1104,45 +1136,12 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "07:24",
-   "title": "[오늘의 IR] 한미반도체ㆍLG화학ㆍ인텔리빅스 등",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%98%A4%EB%8A%98%EC%9D%98%20IR%5D%20%ED%95%9C%EB%AF%B8%EB%B0%98%EB%8F%84%EC%B2%B4%E3%86%8DLG%ED%99%94%ED%95%99%E3%86%8D%EC%9D%B8%ED%85%94%EB%A6%AC%EB%B9%85%EC%8A%A4%20%EB%93%B1",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-06",
-   "time": "10:18",
-   "title": "코스피 상승하자 하락 베팅 늘어…공매도 잔액 15조 넘겨 [마켓시그널]",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%83%81%EC%8A%B9%ED%95%98%EC%9E%90%20%ED%95%98%EB%9D%BD%20%EB%B2%A0%ED%8C%85%20%EB%8A%98%EC%96%B4%E2%80%A6%EA%B3%B5%EB%A7%A4%EB%8F%84%20%EC%9E%94%EC%95%A1%2015%EC%A1%B0%20%EB%84%98%EA%B2%A8%20%5B%EB%A7%88%EC%BC%93%EC%8B%9C%EA%B7%B8%EB%84%90%5D",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-06",
-   "time": "06:10",
-   "title": "최근 코스피 상승에도 하락장 베팅 늘어…공매도 잔고 증가",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%B5%9C%EA%B7%BC%20%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%83%81%EC%8A%B9%EC%97%90%EB%8F%84%20%ED%95%98%EB%9D%BD%EC%9E%A5%20%EB%B2%A0%ED%8C%85%20%EB%8A%98%EC%96%B4%E2%80%A6%EA%B3%B5%EB%A7%A4%EB%8F%84%20%EC%9E%94%EA%B3%A0%20%EC%A6%9D%EA%B0%80",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "042700",
  "name": "한미반도체",
  "market": "KOSPI",
- "as_of": "2026-12-07",
+ "as_of": "2026-12-08",
  "disclosures": [
   {
    "date": "2026-12-03",
@@ -1152,14 +1151,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-09",
-   1914.0,
-   63003.0,
-   -67899.0,
-   157500.0,
-   0.0761
-  ],
   [
    "2026-11-10",
    100477.0,
@@ -1311,6 +1302,14 @@
    16683.0,
    170200.0,
    0.0796
+  ],
+  [
+   "2026-12-07",
+   5446.0,
+   -20303.0,
+   14899.0,
+   167500.0,
+   0.0776
   ]
  ],
  "tracked": true

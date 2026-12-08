@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-28",
-   122000.0
-  ],
-  [
    "2025-12-01",
    121900.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-07",
-   77400.0
+   77700.0
+  ],
+  [
+   "2026-12-08",
+   78900.0
   ]
  ],
  "price": {
-  "close": 77400.0,
-  "r1m": -0.0337078651685393,
-  "r3m": -0.040892193308550207,
-  "pos52": 0.2361904761904762,
+  "close": 78900.0,
+  "r1m": -0.014981273408239737,
+  "r3m": -0.0025284450063211006,
+  "pos52": 0.26476190476190475,
   "hi52": 117500.0,
   "lo52": 65000.0,
-  "vol20": 224783.55,
-  "last_date": "2026-12-07"
+  "vol20": 230182.05,
+  "last_date": "2026-12-08"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 56979.0,
-  "per": 26.6,
-  "pbr": 2.42,
+  "market_cap_eok": 58083.0,
+  "per": 27.11,
+  "pbr": 2.47,
   "dividend_yield": 0.0078000000000000005,
   "roe": 0.10220000000000001,
   "debt_ratio": 0.3369,
   "op_margin": 0.055,
-  "cns_per": 38.93,
+  "cns_per": 39.69,
   "cns_eps": 1988.0,
   "target": 117500.0,
   "recomm": 4.0
@@ -1074,6 +1074,59 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-08",
+   "time": "14:30",
+   "title": "유한화학, '2억불 수출의 탑' 수상…원료의약품 해외 공급 성과",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9C%A0%ED%95%9C%ED%99%94%ED%95%99%2C%20%272%EC%96%B5%EB%B6%88%20%EC%88%98%EC%B6%9C%EC%9D%98%20%ED%83%91%27%20%EC%88%98%EC%83%81%E2%80%A6%EC%9B%90%EB%A3%8C%EC%9D%98%EC%95%BD%ED%92%88%20%ED%95%B4%EC%99%B8%20%EA%B3%B5%EA%B8%89%20%EC%84%B1%EA%B3%BC",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "14:13",
+   "title": "\"원료의약품 생산\"…유한화학, '2억불 수출의 탑'",
+   "source": "뉴시스",
+   "summary": "유한양행의 자회사 유한화학이 연간 수출금액 2억 달러를 넘어 무역의 날 기념행사에서 상을 받았다. 유한화학은 지난 4일 서울 강남구 코엑스에서 개최한 제63회 무역의 날 기념식에서 '2억불 수출의 탑'을 수상했다고 8일 밝혔다. 회사는 지난해...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014370179",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-08",
+   "time": "13:12",
+   "title": "유한화학, 원료의약품 수출 2억 달러 돌파…2028년 생산능력 127만 리터로",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9C%A0%ED%95%9C%ED%99%94%ED%95%99%2C%20%EC%9B%90%EB%A3%8C%EC%9D%98%EC%95%BD%ED%92%88%20%EC%88%98%EC%B6%9C%202%EC%96%B5%20%EB%8B%AC%EB%9F%AC%20%EB%8F%8C%ED%8C%8C%E2%80%A62028%EB%85%84%20%EC%83%9D%EC%82%B0%EB%8A%A5%EB%A0%A5%20127%EB%A7%8C%20%EB%A6%AC%ED%84%B0%EB%A1%9C",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "12:37",
+   "title": "유한화학, 원료의약품 ‘2억불 수출의 탑’ 수상",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9C%A0%ED%95%9C%ED%99%94%ED%95%99%2C%20%EC%9B%90%EB%A3%8C%EC%9D%98%EC%95%BD%ED%92%88%20%E2%80%982%EC%96%B5%EB%B6%88%20%EC%88%98%EC%B6%9C%EC%9D%98%20%ED%83%91%E2%80%99%20%EC%88%98%EC%83%81",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "09:01",
+   "title": "유한양행, 개방형 혁신…신약 파이프라인 30여개로 확대",
+   "source": "한국경제",
+   "summary": "유한양행(조욱제 대표·사진)이 ‘2026 한국의경영대상’에서 ‘한국의 창업정신 리더’를 수상했다. 이번 수상은 창업자 유일한 박사의 숭고한 기업가 정신을 계승하는 데 그치지 않고 시대 변화와 글로벌 산업 트렌드에 맞춰 유한양행만의...",
+   "url": "https://n.news.naver.com/mnews/article/015/0005363145",
+   "impact": "중립",
+   "auto": true
+  },
   {
    "date": "2026-12-07",
    "time": "08:02",
@@ -1083,65 +1136,12 @@
    "url": "https://n.news.naver.com/mnews/article/018/0006421054",
    "impact": "중립",
    "auto": true
-  },
-  {
-   "date": "2026-12-06",
-   "time": "13:39",
-   "title": "제약사, 건기식 쪼개 다이소 간다",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A0%9C%EC%95%BD%EC%82%AC%2C%20%EA%B1%B4%EA%B8%B0%EC%8B%9D%20%EC%AA%BC%EA%B0%9C%20%EB%8B%A4%EC%9D%B4%EC%86%8C%20%EA%B0%84%EB%8B%A4",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-05",
-   "time": "07:01",
-   "title": "대표가 두 명이면 계약서엔 누가 사인할까요?…100년 유한양행의 ‘투...",
-   "source": "서울경제",
-   "summary": "안녕하세요. 서울경제신문 ‘박홍용의 바이오 프리즘’입니다. 여러분, 회사 대표가 두 명이면 기술수출 계약서에 두 사람 모두 사인해야 할까요? 한 사람이 해외 출장 중이라면 다른 대표가 먼저 도장을 찍어도 계약이 성립할까요? 답은 회사가 법인...",
-   "url": "https://n.news.naver.com/mnews/article/011/0004689668",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "time": "15:43",
-   "title": "<신제품·신기술>유한양행, 국내 유일 개별인정원료 ‘유한잇몸유산균...",
-   "source": "헤럴드경제",
-   "summary": "유한양행이 국내 유일 개별인정형 잇몸유산균 원료 ‘OraCMU’를 함유한 건강기능식품 ‘유한잇몸유산균 Q’(사진)를 최근 선보였다. 기능성 원료인 OraCMU는 식약처로부터 ‘잇몸건강에 도움을 줄 수 있음’ 기능성을 구내 처음 인정받은...",
-   "url": "https://n.news.naver.com/mnews/article/016/0002732758",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-03",
-   "time": "17:09",
-   "title": "증시요약(8) - 기술적 분석 특징주 B(코스피)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%8B%9C%EC%9A%94%EC%95%BD%288%29%20-%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "16:09",
-   "title": "유한양행, '2026 지역사회공헌 인정제' 보건복지부 장관 표창 수상",
-   "source": "컨슈머타임스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9C%A0%ED%95%9C%EC%96%91%ED%96%89%2C%20%272026%20%EC%A7%80%EC%97%AD%EC%82%AC%ED%9A%8C%EA%B3%B5%ED%97%8C%20%EC%9D%B8%EC%A0%95%EC%A0%9C%27%20%EB%B3%B4%EA%B1%B4%EB%B3%B5%EC%A7%80%EB%B6%80%20%EC%9E%A5%EA%B4%80%20%ED%91%9C%EC%B0%BD%20%EC%88%98%EC%83%81",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "000100",
  "name": "유한양행",
  "market": "KOSPI",
- "as_of": "2026-12-07",
+ "as_of": "2026-12-08",
  "disclosures": [
   {
    "date": "2026-11-20",
@@ -1175,14 +1175,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-09",
-   -39979.0,
-   47467.0,
-   -7957.0,
-   78000.0,
-   0.2208
-  ],
   [
    "2026-11-10",
    -208.0,
@@ -1334,6 +1326,14 @@
    58083.0,
    77500.0,
    0.2104
+  ],
+  [
+   "2026-12-07",
+   22460.0,
+   -13603.0,
+   -7873.0,
+   77700.0,
+   0.2107
   ]
  ],
  "tracked": true

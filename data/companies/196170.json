@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-28",
-   410118.0
-  ],
-  [
    "2025-12-01",
    417043.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-07",
-   180600.0
+   180100.0
+  ],
+  [
+   "2026-12-08",
+   183500.0
   ]
  ],
  "price": {
-  "close": 180600.0,
-  "r1m": -0.10149253731343288,
-  "r3m": -0.36853146853146856,
-  "pos52": 0.11039522275477331,
+  "close": 183500.0,
+  "r1m": -0.08706467661691542,
+  "r3m": -0.33754512635379064,
+  "pos52": 0.12178832403551505,
   "hi52": 407040.0,
   "lo52": 152500.0,
-  "vol20": 483909.1,
-  "last_date": "2026-12-07"
+  "vol20": 468274.0,
+  "last_date": "2026-12-08"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 125824.0,
-  "per": 59.66,
-  "pbr": 23.32,
+  "market_cap_eok": 127845.0,
+  "per": 60.62,
+  "pbr": 23.69,
   "dividend_yield": 0.0016,
   "roe": 0.46299999999999997,
   "debt_ratio": 0.35719999999999996,
   "op_margin": 0.6586,
-  "cns_per": 45.9,
+  "cns_per": 46.63,
   "cns_eps": 3935.0,
   "target": 391667.0,
   "recomm": 4.0
@@ -1076,67 +1076,66 @@
  "news": [
   {
    "date": "2026-12-08",
-   "time": "06:50",
-   "title": "[단독] 코스닥협회, 기술특례기업 시총 기준 상폐 5년 유예 요구",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%8B%A8%EB%8F%85%5D%20%EC%BD%94%EC%8A%A4%EB%8B%A5%ED%98%91%ED%9A%8C%2C%20%EA%B8%B0%EC%88%A0%ED%8A%B9%EB%A1%80%EA%B8%B0%EC%97%85%20%EC%8B%9C%EC%B4%9D%20%EA%B8%B0%EC%A4%80%20%EC%83%81%ED%8F%90%205%EB%85%84%20%EC%9C%A0%EC%98%88%20%EC%9A%94%EA%B5%AC",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-07",
    "time": null,
-   "title": "[기재정정]주요사항보고서(회사합병결정)",
+   "title": "[첨부정정]증권신고서(합병)",
    "source": "DART 공시",
    "summary": "알테오젠",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000423",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000014",
    "impact": "중립",
    "auto": true,
    "kind": "공시"
   },
   {
-   "date": "2026-12-07",
-   "time": null,
-   "title": "[기재정정]증권신고서(합병)",
-   "source": "DART 공시",
-   "summary": "알테오젠",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000414",
-   "impact": "중립",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "21:00",
-   "title": "대전시, ‘글로벌 바이오산업 중심도시’ 도약",
-   "source": "헤럴드경제",
+   "date": "2026-12-08",
+   "time": "15:50",
+   "title": "코스피, 2% 상승해 5300선…코스닥도 3%대↑",
+   "source": "아시아 경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%8C%80%EC%A0%84%EC%8B%9C%2C%20%E2%80%98%EA%B8%80%EB%A1%9C%EB%B2%8C%20%EB%B0%94%EC%9D%B4%EC%98%A4%EC%82%B0%EC%97%85%20%EC%A4%91%EC%8B%AC%EB%8F%84%EC%8B%9C%E2%80%99%20%EB%8F%84%EC%95%BD",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "18:35",
-   "title": "07일, 기관 코스닥에서 주성엔지니어링(-5.89%), 심텍(-5.87%) 등 순매도",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=07%EC%9D%BC%2C%20%EA%B8%B0%EA%B4%80%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EC%A3%BC%EC%84%B1%EC%97%94%EC%A7%80%EB%8B%88%EC%96%B4%EB%A7%81%28-5.89%25%29%2C%20%EC%8B%AC%ED%85%8D%28-5.87%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EB%8F%84",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "18:35",
-   "title": "07일, 외국인 코스닥에서 대한광통신(+8.01%), 안랩(+15.81%) 등 순매수",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=07%EC%9D%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EB%8C%80%ED%95%9C%EA%B4%91%ED%86%B5%EC%8B%A0%28%2B8.01%25%29%2C%20%EC%95%88%EB%9E%A9%28%2B15.81%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EC%88%98",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%202%25%20%EC%83%81%EC%8A%B9%ED%95%B4%205300%EC%84%A0%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EB%8F%84%203%25%EB%8C%80%E2%86%91",
    "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "13:24",
+   "title": "코스피, 강보합 전환…코스닥도 소폭 상승",
+   "source": "아시아 경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EA%B0%95%EB%B3%B4%ED%95%A9%20%EC%A0%84%ED%99%98%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EB%8F%84%20%EC%86%8C%ED%8F%AD%20%EC%83%81%EC%8A%B9",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "13:22",
+   "title": "알테오젠, 올해 세 번째 판매 마일스톤도 확보 가능성…MSD, 적응증 확...",
+   "source": "이데일리",
+   "summary": "알테오젠(196170)이 MSD(머크)로부터 올해 세 번째 판매 마일스톤(단계별 기술료)을 확보할 가능성이 높은 것으로 분석된다. 올해 알테오젠은 면역항암제 ‘키트루다 큐렉스’의 연 매출 기준 달성에 따른 마일스톤을 두 차례 확보했다. 최근...",
+   "url": "https://n.news.naver.com/mnews/article/018/0006422026",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-08",
+   "time": "11:22",
+   "title": "코스피, 기관 매수에 강보합 전환…코스닥은 낙폭 축소",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EA%B8%B0%EA%B4%80%20%EB%A7%A4%EC%88%98%EC%97%90%20%EA%B0%95%EB%B3%B4%ED%95%A9%20%EC%A0%84%ED%99%98%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%20%EB%82%99%ED%8F%AD%20%EC%B6%95%EC%86%8C",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "11:12",
+   "title": "“기술특례기업은 상폐 적용 5년 유예해야”",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%9C%EA%B8%B0%EC%88%A0%ED%8A%B9%EB%A1%80%EA%B8%B0%EC%97%85%EC%9D%80%20%EC%83%81%ED%8F%90%20%EC%A0%81%EC%9A%A9%205%EB%85%84%20%EC%9C%A0%EC%98%88%ED%95%B4%EC%95%BC%E2%80%9D",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1144,8 +1143,14 @@
  "code": "196170",
  "name": "알테오젠",
  "market": "KOSDAQ GLOBAL",
- "as_of": "2026-12-07",
+ "as_of": "2026-12-08",
  "disclosures": [
+  {
+   "date": "2026-12-08",
+   "title": "[첨부정정]증권신고서(합병)",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000014",
+   "impact": "중립"
+  },
   {
    "date": "2026-12-07",
    "title": "[기재정정]주요사항보고서(회사합병결정)",
@@ -1160,14 +1165,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-09",
-   137053.0,
-   -174187.0,
-   43955.0,
-   166900.0,
-   0.16449999999999998
-  ],
   [
    "2026-11-10",
    121489.0,
@@ -1319,6 +1316,14 @@
    62546.0,
    183100.0,
    0.1685
+  ],
+  [
+   "2026-12-07",
+   39296.0,
+   -42463.0,
+   15559.0,
+   180100.0,
+   0.16899999999999998
   ]
  ],
  "tracked": true

@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-28",
-   77500.0
-  ],
-  [
    "2025-12-01",
    74500.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-07",
-   54900.0
+   55600.0
+  ],
+  [
+   "2026-12-08",
+   58600.0
   ]
  ],
  "price": {
-  "close": 54900.0,
-  "r1m": 0.09145129224652093,
-  "r3m": -0.22017045454545459,
-  "pos52": 0.07698476343223737,
+  "close": 58600.0,
+  "r1m": 0.16500994035785288,
+  "r3m": -0.15440115440115443,
+  "pos52": 0.10665597433841219,
   "hi52": 170000.0,
   "lo52": 45300.0,
-  "vol20": 398441.1,
-  "last_date": "2026-12-07"
+  "vol20": 405048.5,
+  "last_date": "2026-12-08"
  },
  "quarters": [
   {
@@ -1059,19 +1059,41 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 35586.0,
-  "pbr": 11.68,
+  "market_cap_eok": 37985.0,
+  "pbr": 12.46,
   "roe": -0.17010000000000003,
   "debt_ratio": 0.3385,
   "op_margin": -0.8287,
   "target": 65333.0,
   "recomm": 3.67,
-  "cns_per": -68.88,
+  "cns_per": -73.53,
   "cns_eps": -797.0
  },
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-08",
+   "time": "15:22",
+   "title": "[TOP's Pick] 벡트로보틱스, 슈퍼매틱스 손잡고 AI 기반 초전도체 사업 본격화",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5BTOP%27s%20Pick%5D%20%EB%B2%A1%ED%8A%B8%EB%A1%9C%EB%B3%B4%ED%8B%B1%EC%8A%A4%2C%20%EC%8A%88%ED%8D%BC%EB%A7%A4%ED%8B%B1%EC%8A%A4%20%EC%86%90%EC%9E%A1%EA%B3%A0%20AI%20%EA%B8%B0%EB%B0%98%20%EC%B4%88%EC%A0%84%EB%8F%84%EC%B2%B4%20%EC%82%AC%EC%97%85%20%EB%B3%B8%EA%B2%A9%ED%99%94",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "14:00",
+   "title": "[리더십] 박정원은 미래 설계하고 박지원은 기술로 완성한다…두산의 재도약",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%A6%AC%EB%8D%94%EC%8B%AD%5D%20%EB%B0%95%EC%A0%95%EC%9B%90%EC%9D%80%20%EB%AF%B8%EB%9E%98%20%EC%84%A4%EA%B3%84%ED%95%98%EA%B3%A0%20%EB%B0%95%EC%A7%80%EC%9B%90%EC%9D%80%20%EA%B8%B0%EC%88%A0%EB%A1%9C%20%EC%99%84%EC%84%B1%ED%95%9C%EB%8B%A4%E2%80%A6%EB%91%90%EC%82%B0%EC%9D%98%20%EC%9E%AC%EB%8F%84%EC%95%BD",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-07",
    "time": "17:10",
@@ -1115,34 +1137,12 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-04",
-   "time": "15:00",
-   "title": "두산로보틱스 주식회사 주식선물 2단계 가격제한폭 확대요건 도달(하락)",
-   "source": "공시",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%91%90%EC%82%B0%EB%A1%9C%EB%B3%B4%ED%8B%B1%EC%8A%A4%20%EC%A3%BC%EC%8B%9D%ED%9A%8C%EC%82%AC%20%EC%A3%BC%EC%8B%9D%EC%84%A0%EB%AC%BC%202%EB%8B%A8%EA%B3%84%20%EA%B0%80%EA%B2%A9%EC%A0%9C%ED%95%9C%ED%8F%AD%20%ED%99%95%EB%8C%80%EC%9A%94%EA%B1%B4%20%EB%8F%84%EB%8B%AC%28%ED%95%98%EB%9D%BD%29",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "10:23",
-   "title": "[장중수급포착] 두산로보틱스, 외국인/기관 동시 순매수… 주가 +3.58%",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20%EB%91%90%EC%82%B0%EB%A1%9C%EB%B3%B4%ED%8B%B1%EC%8A%A4%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8/%EA%B8%B0%EA%B4%80%20%EB%8F%99%EC%8B%9C%20%EC%88%9C%EB%A7%A4%EC%88%98%E2%80%A6%20%EC%A3%BC%EA%B0%80%20%2B3.58%25",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "454910",
  "name": "두산로보틱스",
  "market": "KOSPI",
- "as_of": "2026-12-07",
+ "as_of": "2026-12-08",
  "disclosures": [
   {
    "date": "2026-12-04",
@@ -1176,14 +1176,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-09",
-   18284.0,
-   -26714.0,
-   5507.0,
-   48400.0,
-   0.0487
-  ],
   [
    "2026-11-10",
    25989.0,
@@ -1335,6 +1327,14 @@
    53341.0,
    56500.0,
    0.043
+  ],
+  [
+   "2026-12-07",
+   -83983.0,
+   17533.0,
+   66055.0,
+   55600.0,
+   0.0418
   ]
  ],
  "tracked": true

@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-28",
-   225000.0
-  ],
-  [
    "2025-12-01",
    226500.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-07",
-   296000.0
+   301000.0
+  ],
+  [
+   "2026-12-08",
+   313000.0
   ]
  ],
  "price": {
-  "close": 296000.0,
-  "r1m": 0.07052441229656425,
-  "r3m": -0.22916666666666663,
-  "pos52": 0.18731117824773413,
+  "close": 313000.0,
+  "r1m": 0.13200723327305597,
+  "r3m": -0.18062827225130895,
+  "pos52": 0.23867069486404835,
   "hi52": 565000.0,
   "lo52": 234000.0,
-  "vol20": 280783.0,
-  "last_date": "2026-12-07"
+  "vol20": 289840.3,
+  "last_date": "2026-12-08"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 480016.0,
-  "per": 17.76,
-  "pbr": 0.55,
-  "dividend_yield": 0.0097,
+  "market_cap_eok": 507585.0,
+  "per": 18.78,
+  "pbr": 0.58,
+  "dividend_yield": 0.0095,
   "roe": 0.043,
   "debt_ratio": 0.45840000000000003,
   "op_margin": 0.09519999999999999,
-  "cns_per": 16.81,
+  "cns_per": 17.78,
   "cns_eps": 17607.0,
   "target": 484286.0,
   "recomm": 4.0
@@ -1076,65 +1076,64 @@
  "news": [
   {
    "date": "2026-12-08",
-   "time": "08:18",
-   "title": "\"美 전력 인프라 빗장 풀렸다\"…건설주 다시 '들썩' [종목+]",
-   "source": "한국경제신문",
+   "time": "15:03",
+   "title": "외국계 순매수,도 상위종목(코스피) 금액기준",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%22%E7%BE%8E%20%EC%A0%84%EB%A0%A5%20%EC%9D%B8%ED%94%84%EB%9D%BC%20%EB%B9%97%EC%9E%A5%20%ED%92%80%EB%A0%B8%EB%8B%A4%22%E2%80%A6%EA%B1%B4%EC%84%A4%EC%A3%BC%20%EB%8B%A4%EC%8B%9C%20%27%EB%93%A4%EC%8D%A9%27%20%5B%EC%A2%85%EB%AA%A9%2B%5D",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29%20%EA%B8%88%EC%95%A1%EA%B8%B0%EC%A4%80",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "14:50",
+   "title": "\"7단지도 단독입찰?\"…반환점 돈 '30조 목동 재건축' 경쟁입찰 제로",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%227%EB%8B%A8%EC%A7%80%EB%8F%84%20%EB%8B%A8%EB%8F%85%EC%9E%85%EC%B0%B0%3F%22%E2%80%A6%EB%B0%98%ED%99%98%EC%A0%90%20%EB%8F%88%20%2730%EC%A1%B0%20%EB%AA%A9%EB%8F%99%20%EC%9E%AC%EA%B1%B4%EC%B6%95%27%20%EA%B2%BD%EC%9F%81%EC%9E%85%EC%B0%B0%20%EC%A0%9C%EB%A1%9C",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-08",
-   "time": "05:30",
-   "title": "'SMR 선점' 뛰어든 K기업…\"확정 수주 없는 설비투자 경계해야\"",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%27SMR%20%EC%84%A0%EC%A0%90%27%20%EB%9B%B0%EC%96%B4%EB%93%A0%20K%EA%B8%B0%EC%97%85%E2%80%A6%22%ED%99%95%EC%A0%95%20%EC%88%98%EC%A3%BC%20%EC%97%86%EB%8A%94%20%EC%84%A4%EB%B9%84%ED%88%AC%EC%9E%90%20%EA%B2%BD%EA%B3%84%ED%95%B4%EC%95%BC%22",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "18:35",
-   "title": "07일, 거래소 외국인 순매도상위에 전기,전자 업종 9종목",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=07%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EB%8F%84%EC%83%81%EC%9C%84%EC%97%90%20%EC%A0%84%EA%B8%B0%2C%EC%A0%84%EC%9E%90%20%EC%97%85%EC%A2%85%209%EC%A2%85%EB%AA%A9",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "17:48",
-   "title": "못생겨서 더 '힙하네'…지드래곤도 푹 빠진 짝짝이 운동화",
-   "source": "한국경제",
-   "summary": "팬덤이 있는 브랜드(한섬), 매출이 검증된 브랜드(삼성물산), 숨은 디자이너 브랜드(LF). 국내 주요 패션기업들이 저마다 다른 기준으로 해외 브랜드 확보 경쟁에 나섰다. 소비자 취향이 잘게 나뉘면서 자체 브랜드만으로는 공략하기 어려운 고객층까지...",
-   "url": "https://n.news.naver.com/mnews/article/015/0005362926",
+   "time": "14:37",
+   "title": "삼성물산 르메르, 한남 플래그십서 롤랑 토포르 특별전",
+   "source": "더팩트",
+   "summary": "파리 이어 전 세계 두 번째 전시 삼성물산 패션부문이 수입·전개하는 프랑스 브랜드 르메르(LEMAIRE)가 파리에 이어 서울에서 전 세계 두 번째로 롤랑 토포르(Roland Topor) 특별전을 연다. 삼성물산 패선부문은 오는 27일까지 서울 용산구에 위치한...",
+   "url": "https://n.news.naver.com/mnews/article/629/0000559508",
    "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-12-07",
-   "time": "17:01",
-   "title": "삼성E&A가 띄운 연말 '잭팟' 기대감… 해외건설 다음 '빅딜'은?",
-   "source": "머니투데이",
+   "date": "2026-12-08",
+   "time": "14:31",
+   "title": "“잘 가, 루이·후이”…에버랜드 쌍둥이 판다 11일 마지막 공개",
+   "source": "매일경제",
+   "summary": "삼성물산 리조트부문 에버랜드는 쌍둥이 자이언트 판다 ‘루이바오’와 ‘후이바오’의 일반 공개를 11일까지로 마치고, 중국으로 떠나는 새로운 출발을 응원하기 위해 오는 15일 환송 행사를 진행한다고 8일 밝혔다. 이번 환송 행사는 오는 15일 오전...",
+   "url": "https://n.news.naver.com/mnews/article/009/0005774916",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-08",
+   "time": "14:20",
+   "title": "1억원 이상 매도체결 상위 20 종목(코스피)",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1E%26A%EA%B0%80%20%EB%9D%84%EC%9A%B4%20%EC%97%B0%EB%A7%90%20%27%EC%9E%AD%ED%8C%9F%27%20%EA%B8%B0%EB%8C%80%EA%B0%90%E2%80%A6%20%ED%95%B4%EC%99%B8%EA%B1%B4%EC%84%A4%20%EB%8B%A4%EC%9D%8C%20%27%EB%B9%85%EB%94%9C%27%EC%9D%80%3F",
+   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EB%8F%84%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-07",
-   "time": "16:14",
-   "title": "코스피, 등락 거듭 속 0.3% 내린 5,200대 마감…코스닥도 내려(종합)",
-   "source": "연합뉴스",
+   "date": "2026-12-08",
+   "time": "14:08",
+   "title": "삼전닉스 혼조 속 非반도체 약진…코스피 5200 회복",
+   "source": "머니투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EB%93%B1%EB%9D%BD%20%EA%B1%B0%EB%93%AD%20%EC%86%8D%200.3%25%20%EB%82%B4%EB%A6%B0%205%2C200%EB%8C%80%20%EB%A7%88%EA%B0%90%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EB%8F%84%20%EB%82%B4%EB%A0%A4%28%EC%A2%85%ED%95%A9%29",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4%20%ED%98%BC%EC%A1%B0%20%EC%86%8D%20%E9%9D%9E%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%95%BD%EC%A7%84%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%205200%20%ED%9A%8C%EB%B3%B5",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
@@ -1143,7 +1142,7 @@
  "code": "028260",
  "name": "삼성물산",
  "market": "KOSPI",
- "as_of": "2026-12-07",
+ "as_of": "2026-12-08",
  "disclosures": [
   {
    "date": "2026-12-04",
@@ -1159,14 +1158,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-09",
-   -111690.0,
-   115004.0,
-   -3116.0,
-   267500.0,
-   0.30260000000000004
-  ],
   [
    "2026-11-10",
    -21113.0,
@@ -1318,6 +1309,14 @@
    -23346.0,
    292500.0,
    0.3025
+  ],
+  [
+   "2026-12-07",
+   -52026.0,
+   46459.0,
+   3903.0,
+   301000.0,
+   0.30219999999999997
   ]
  ],
  "tracked": true

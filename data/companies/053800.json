@@ -47,10 +47,10 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 21441.0,
-  "per": 47.9,
-  "pbr": 4.53,
-  "dividend_yield": 0.0084,
+  "market_cap_eok": 22142.0,
+  "per": 49.47,
+  "pbr": 4.68,
+  "dividend_yield": 0.0073,
   "roe": 0.11689999999999999,
   "debt_ratio": 0.3397,
   "op_margin": 0.1376
@@ -285,10 +285,6 @@
  "tracked": true,
  "as_of": "2026-12-08",
  "history": [
-  [
-   "2025-11-28",
-   60200.0
-  ],
   [
    "2025-12-01",
    60700.0
@@ -1284,17 +1280,21 @@
   [
    "2026-12-07",
    192700.0
+  ],
+  [
+   "2026-12-08",
+   199000.0
   ]
  ],
  "price": {
-  "close": 192700.0,
-  "r1m": 0.8985221674876847,
-  "r3m": 2.374781085814361,
-  "pos52": 0.9323258869908015,
+  "close": 199000.0,
+  "r1m": 0.9605911330049262,
+  "r3m": 2.509700176366843,
+  "pos52": 0.973718791064389,
   "hi52": 203000.0,
   "lo52": 50800.0,
-  "vol20": 855163.0,
-  "last_date": "2026-12-07"
+  "vol20": 863813.75,
+  "last_date": "2026-12-08"
  },
  "disclosures": [
   {
@@ -1329,14 +1329,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-09",
-   -1188.0,
-   30065.0,
-   -28878.0,
-   105900.0,
-   0.2924
-  ],
   [
    "2026-11-10",
    -60195.0,
@@ -1488,72 +1480,79 @@
    88183.0,
    166400.0,
    0.2919
+  ],
+  [
+   "2026-12-07",
+   67184.0,
+   -44973.0,
+   -40423.0,
+   192700.0,
+   0.2982
   ]
  ],
  "news": [
   {
    "date": "2026-12-08",
-   "time": "07:15",
-   "title": "[증시키워드] 美 반도체 또 급락…삼전·SK하닉 약세 속 보안주로 쏠린 눈",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%A6%9D%EC%8B%9C%ED%82%A4%EC%9B%8C%EB%93%9C%5D%20%E7%BE%8E%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EB%98%90%20%EA%B8%89%EB%9D%BD%E2%80%A6%EC%82%BC%EC%A0%84%C2%B7SK%ED%95%98%EB%8B%89%20%EC%95%BD%EC%84%B8%20%EC%86%8D%20%EB%B3%B4%EC%95%88%EC%A3%BC%EB%A1%9C%20%EC%8F%A0%EB%A6%B0%20%EB%88%88",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "20:00",
-   "title": "(주)안랩 매매거래정지 예고",
-   "source": "코스닥 공시",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EC%95%88%EB%9E%A9%20%EB%A7%A4%EB%A7%A4%EA%B1%B0%EB%9E%98%EC%A0%95%EC%A7%80%20%EC%98%88%EA%B3%A0",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "18:35",
-   "title": "07일, 기관 코스닥에서 주성엔지니어링(-5.89%), 심텍(-5.87%) 등 순매도",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=07%EC%9D%BC%2C%20%EA%B8%B0%EA%B4%80%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EC%A3%BC%EC%84%B1%EC%97%94%EC%A7%80%EB%8B%88%EC%96%B4%EB%A7%81%28-5.89%25%29%2C%20%EC%8B%AC%ED%85%8D%28-5.87%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EB%8F%84",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "18:35",
-   "title": "07일, 외국인 코스닥에서 대한광통신(+8.01%), 안랩(+15.81%) 등 순매수",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=07%EC%9D%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EB%8C%80%ED%95%9C%EA%B4%91%ED%86%B5%EC%8B%A0%28%2B8.01%25%29%2C%20%EC%95%88%EB%9E%A9%28%2B15.81%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EC%88%98",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "18:07",
-   "title": "안랩, 보안 수출 2000만 달러 달성…사우디 합작사 ‘성장 견인’",
-   "source": "서울경제",
-   "summary": "안랩(053800)이 인공지능(AI) 기반 보안 기술을 앞세워 수출 2000만 달러를 달성했다. 사우디아라비아 합작법인 ‘라킨’을 통한 중동 수출 확대가 성장을 이끌었다. 안랩은 이달 4일 서울 삼성동 코엑스에서 열린 제63회 무역의 날 기념식에서...",
-   "url": "https://n.news.naver.com/mnews/article/011/0004690320",
+   "time": "15:40",
+   "title": "“내년 사이버 위협 키워드는 ‘AGENT’”…안랩, 전망 보고서 발표",
+   "source": "KBS",
+   "summary": "안랩이 오늘(8일) ‘2026년 사이버 위협 동향 및 2027년 전망 보고서’를 발표하고 내년 사이버 위협 핵심 키워드로 ‘AGENT’(에이전트)를 제시했습니다. 자율형 공격(Autonomous Attack), 위임된 권한 악용(Granted Access), 갈취·협박의 진화(Extor",
+   "url": "https://n.news.naver.com/mnews/article/056/0012309045",
    "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-12-07",
-   "time": "17:10",
-   "title": "[안랩 넥스트]㊦ MSP 전문 안랩클라우드메이트의 다음 스텝 'AX'",
+   "date": "2026-12-08",
+   "time": "14:45",
+   "title": "\"1년만에 1천만불 더\"...안랩, 무역의날 '2천만 불 수출의 탑’ 수상",
+   "source": "지디넷코리아",
+   "summary": "AI-네이티브 보안 플랫폼 기업 안랩(대표 강석균)이 지난 4일 서울 삼성동 코엑스에서 열린 제63회 무역의 날 기념식에서 ‘2천만 불 수출의 탑’과 ‘특별탑’을 동시 수상했다. 무역의 날 기념식은 산업통상부가 주최하고 한국무역협회가 주관한...",
+   "url": "https://n.news.naver.com/mnews/article/092/0002448712",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-08",
+   "time": "14:17",
+   "title": "내년 보안 키워드는 'AGENT'…\"취약점 넘어 권한까지 관리해야\"",
+   "source": "파이낸셜",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%82%B4%EB%85%84%20%EB%B3%B4%EC%95%88%20%ED%82%A4%EC%9B%8C%EB%93%9C%EB%8A%94%20%27AGENT%27%E2%80%A6%22%EC%B7%A8%EC%95%BD%EC%A0%90%20%EB%84%98%EC%96%B4%20%EA%B6%8C%ED%95%9C%EA%B9%8C%EC%A7%80%20%EA%B4%80%EB%A6%AC%ED%95%B4%EC%95%BC%22",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "14:07",
+   "title": "'AI가 해킹하고 해킹당한다'…내년 사이버 위협 대전환",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%27AI%EA%B0%80%20%ED%95%B4%ED%82%B9%ED%95%98%EA%B3%A0%20%ED%95%B4%ED%82%B9%EB%8B%B9%ED%95%9C%EB%8B%A4%27%E2%80%A6%EB%82%B4%EB%85%84%20%EC%82%AC%EC%9D%B4%EB%B2%84%20%EC%9C%84%ED%98%91%20%EB%8C%80%EC%A0%84%ED%99%98",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "14:00",
+   "title": "[안랩 보안전망]㊤ 해킹장벽 허문 아르텍스…내년 공격 범위 더 넓어...",
    "source": "블로터",
-   "summary": "보안 사업을 기반으로 블록체인과 인공지능전환(AX) 시장으로 영역을 넓히는 안랩의 자회사별 성장 전략과 수익성 확보 과제를 살펴봅니다. 안랩의 클라우드관리서비스(MSP) 전문 자회사 안랩클라우드메이트가 기업의 AX를 새로운 수익원으로...",
-   "url": "https://n.news.naver.com/mnews/article/293/0000094390",
+   "summary": "인공지능(AI)이 사이버 공격에 필요한 시간과 비용을 줄이는 것을 넘어 공격자의 기술적 진입장벽까지 허물고 있다. 올해 국내 금융권 침해사고에 활용된 정황이 확인된 AI 기반 모의침투 도구 '아르텍스(ARTEX)'가 대표적이다. 아르텍스는 해킹에...",
+   "url": "https://n.news.naver.com/mnews/article/293/0000094416",
    "impact": "중립",
    "auto": true
+  },
+  {
+   "date": "2026-12-08",
+   "time": "14:00",
+   "title": "안랩 “AI 해킹 시대 본격화”…랜섬웨어 피해 올 1만건 육박",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%95%88%EB%9E%A9%20%E2%80%9CAI%20%ED%95%B4%ED%82%B9%20%EC%8B%9C%EB%8C%80%20%EB%B3%B8%EA%B2%A9%ED%99%94%E2%80%9D%E2%80%A6%EB%9E%9C%EC%84%AC%EC%9B%A8%EC%96%B4%20%ED%94%BC%ED%95%B4%20%EC%98%AC%201%EB%A7%8C%EA%B1%B4%20%EC%9C%A1%EB%B0%95",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
   }
  ]
 }

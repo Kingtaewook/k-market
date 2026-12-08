@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-28",
-   193300.0
-  ],
-  [
    "2025-12-01",
    195800.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-07",
-   63600.0
+   64100.0
+  ],
+  [
+   "2026-12-08",
+   67200.0
   ]
  ],
  "price": {
-  "close": 63600.0,
-  "r1m": 0.06176961602671116,
-  "r3m": -0.3109425785482124,
-  "pos52": 0.08477459597391551,
+  "close": 67200.0,
+  "r1m": 0.12186978297161932,
+  "r3m": -0.24748040313549835,
+  "pos52": 0.10518854550609583,
   "hi52": 225000.0,
   "lo52": 48650.0,
-  "vol20": 299658.6,
-  "last_date": "2026-12-07"
+  "vol20": 308296.4,
+  "last_date": "2026-12-08"
  },
  "quarters": [
   {
@@ -1059,8 +1059,8 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 23553.0,
-  "pbr": 3.0,
+  "market_cap_eok": 24886.0,
+  "pbr": 3.17,
   "roe": -0.3144,
   "debt_ratio": 0.1963,
   "op_margin": -3.4706,
@@ -1070,6 +1070,39 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-08",
+   "time": "13:22",
+   "title": "기술수출 2년 공백·中 ADC 추격…리가켐, 창업자 김용주 다시 꺼냈다",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B8%B0%EC%88%A0%EC%88%98%EC%B6%9C%202%EB%85%84%20%EA%B3%B5%EB%B0%B1%C2%B7%E4%B8%AD%20ADC%20%EC%B6%94%EA%B2%A9%E2%80%A6%EB%A6%AC%EA%B0%80%EC%BC%90%2C%20%EC%B0%BD%EC%97%85%EC%9E%90%20%EA%B9%80%EC%9A%A9%EC%A3%BC%20%EB%8B%A4%EC%8B%9C%20%EA%BA%BC%EB%83%88%EB%8B%A4",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "09:04",
+   "title": "에이비엘바이오(298380) -9.51%, 리가켐바이오 -8.49%, 더코디 -7.73%, 에임드바이오 -6.19%, 에이프릴바이오 -5.04%",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%90%EC%9D%B4%EB%B9%84%EC%97%98%EB%B0%94%EC%9D%B4%EC%98%A4%28298380%29%20-9.51%25%2C%20%EB%A6%AC%EA%B0%80%EC%BC%90%EB%B0%94%EC%9D%B4%EC%98%A4%20-8.49%25%2C%20%EB%8D%94%EC%BD%94%EB%94%94%20-7.73%25%2C%20%EC%97%90%EC%9E%84%EB%93%9C%EB%B0%94%EC%9D%B4%EC%98%A4%20-6",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "09:02",
+   "title": "(주)리가켐 바이오사이언스 주식선물 2단계 가격제한폭 확대요건 도달(하락)",
+   "source": "공시",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EB%A6%AC%EA%B0%80%EC%BC%90%20%EB%B0%94%EC%9D%B4%EC%98%A4%EC%82%AC%EC%9D%B4%EC%96%B8%EC%8A%A4%20%EC%A3%BC%EC%8B%9D%EC%84%A0%EB%AC%BC%202%EB%8B%A8%EA%B3%84%20%EA%B0%80%EA%B2%A9%EC%A0%9C%ED%95%9C%ED%8F%AD%20%ED%99%95%EB%8C%80%EC%9A%94%EA%B1%B4%20%EB%8F%84%EB%8B%AC%28%ED%95%98%EB%9D%BD%29",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-08",
    "time": "00:31",
@@ -1100,46 +1133,18 @@
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "16:23",
-   "title": "김용주 리가켐바이오 회장, 대표 복귀…ADC 핵심 인력도 승진",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B9%80%EC%9A%A9%EC%A3%BC%20%EB%A6%AC%EA%B0%80%EC%BC%90%EB%B0%94%EC%9D%B4%EC%98%A4%20%ED%9A%8C%EC%9E%A5%2C%20%EB%8C%80%ED%91%9C%20%EB%B3%B5%EA%B7%80%E2%80%A6ADC%20%ED%95%B5%EC%8B%AC%20%EC%9D%B8%EB%A0%A5%EB%8F%84%20%EC%8A%B9%EC%A7%84",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "15:46",
-   "title": "리가켐 창업자 김용주 회장, 대표직에 7개월만에 복귀",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%A6%AC%EA%B0%80%EC%BC%90%20%EC%B0%BD%EC%97%85%EC%9E%90%20%EA%B9%80%EC%9A%A9%EC%A3%BC%20%ED%9A%8C%EC%9E%A5%2C%20%EB%8C%80%ED%91%9C%EC%A7%81%EC%97%90%207%EA%B0%9C%EC%9B%94%EB%A7%8C%EC%97%90%20%EB%B3%B5%EA%B7%80",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "15:20",
-   "title": "리가켐바이오 김용주 회장, 7개월여 만에 대표이사 복귀",
-   "source": "아시아 경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%A6%AC%EA%B0%80%EC%BC%90%EB%B0%94%EC%9D%B4%EC%98%A4%20%EA%B9%80%EC%9A%A9%EC%A3%BC%20%ED%9A%8C%EC%9E%A5%2C%207%EA%B0%9C%EC%9B%94%EC%97%AC%20%EB%A7%8C%EC%97%90%20%EB%8C%80%ED%91%9C%EC%9D%B4%EC%82%AC%20%EB%B3%B5%EA%B7%80",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "141080",
  "name": "리가켐바이오",
  "market": "KOSDAQ GLOBAL",
- "as_of": "2026-12-07",
+ "as_of": "2026-12-08",
  "disclosures": [
+  {
+   "date": "2026-12-08",
+   "title": "(주)리가켐 바이오사이언스 주식선물 2단계 가격제한폭 확대요건 도달(하락)",
+   "id": 217528542
+  },
   {
    "date": "2026-11-27",
    "title": "(주)리가켐 바이오사이언스 주식선물 3단계 가격제한폭 확대요건 도달(상승)",
@@ -1164,22 +1169,9 @@
    "date": "2026-11-16",
    "title": "(주)리가켐 바이오사이언스 주식선물 2단계 가격제한폭 확대요건 도달(하락)",
    "id": 191769344
-  },
-  {
-   "date": "2026-11-11",
-   "title": "(주)리가켐 바이오사이언스 주식선물 2단계 가격제한폭 확대요건 도달(상승)",
-   "id": 186186568
   }
  ],
  "flows": [
-  [
-   "2026-11-09",
-   66539.0,
-   -71684.0,
-   5758.0,
-   55800.0,
-   0.142
-  ],
   [
    "2026-11-10",
    23122.0,
@@ -1331,6 +1323,14 @@
    18754.0,
    64300.0,
    0.1317
+  ],
+  [
+   "2026-12-07",
+   -33726.0,
+   25136.0,
+   8650.0,
+   64100.0,
+   0.1306
   ]
  ],
  "tracked": true

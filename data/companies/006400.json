@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-28",
-   299500.0
-  ],
-  [
    "2025-12-01",
    299000.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-07",
-   441500.0
+   444000.0
+  ],
+  [
+   "2026-12-08",
+   474500.0
   ]
  ],
  "price": {
-  "close": 441500.0,
-  "r1m": -0.06954689146469972,
-  "r3m": -0.18391866913123844,
-  "pos52": 0.3933189655172414,
+  "close": 474500.0,
+  "r1m": 0.0,
+  "r3m": -0.1047169811320755,
+  "pos52": 0.4644396551724138,
   "hi52": 723000.0,
   "lo52": 259000.0,
-  "vol20": 565374.95,
-  "last_date": "2026-12-07"
+  "vol20": 551799.15,
+  "last_date": "2026-12-08"
  },
  "quarters": [
   {
@@ -1059,13 +1059,13 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 355785.0,
-  "per": 61.49,
-  "pbr": 1.52,
+  "market_cap_eok": 382378.0,
+  "per": 66.09,
+  "pbr": 1.63,
   "roe": 0.026600000000000002,
   "debt_ratio": 0.6653,
   "op_margin": 0.087,
-  "cns_per": 42.35,
+  "cns_per": 45.51,
   "cns_eps": 10426.0,
   "target": 768429.0,
   "recomm": 3.95
@@ -1074,67 +1074,67 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-07",
-   "time": "18:35",
-   "title": "07일, 기관 거래소에서 SK하이닉스(-1.52%), KODEX 코스닥150레버리지(-3.02%) 등 순매도",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=07%EC%9D%BC%2C%20%EA%B8%B0%EA%B4%80%20%EA%B1%B0%EB%9E%98%EC%86%8C%EC%97%90%EC%84%9C%20SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%28-1.52%25%29%2C%20KODEX%20%EC%BD%94%EC%8A%A4%EB%8B%A5150%EB%A0%88%EB%B2%84%EB%A6%AC%EC%A7%80%28-3.02%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EB%8F%84",
-   "impact": "주의",
+   "date": "2026-12-08",
+   "time": null,
+   "title": "최대주주등소유주식변동신고서",
+   "source": "DART 공시",
+   "summary": "삼성SDI",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800170",
+   "impact": "중립",
    "auto": true,
-   "kind": "뉴스"
+   "kind": "공시"
   },
   {
-   "date": "2026-12-07",
-   "time": "18:35",
-   "title": "07일, 거래소 외국인 순매수상위에 운수장비 업종 4종목",
-   "source": "한국경제신문",
+   "date": "2026-12-08",
+   "time": "15:05",
+   "title": "2차전지株 동반 '강세'…글로벌 전기차 배터리 양극재 수요 확대 기대감 [종목 NOW]",
+   "source": "파이낸셜",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=07%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EC%88%98%EC%83%81%EC%9C%84%EC%97%90%20%EC%9A%B4%EC%88%98%EC%9E%A5%EB%B9%84%20%EC%97%85%EC%A2%85%204%EC%A2%85%EB%AA%A9",
+   "url": "https://search.naver.com/search.naver?where=news&query=2%EC%B0%A8%EC%A0%84%EC%A7%80%E6%A0%AA%20%EB%8F%99%EB%B0%98%20%27%EA%B0%95%EC%84%B8%27%E2%80%A6%EA%B8%80%EB%A1%9C%EB%B2%8C%20%EC%A0%84%EA%B8%B0%EC%B0%A8%20%EB%B0%B0%ED%84%B0%EB%A6%AC%20%EC%96%91%EA%B7%B9%EC%9E%AC%20%EC%88%98%EC%9A%94%20%ED%99%95%EB%8C%80%20%EA%B8%B0%EB%8C%80%EA%B0%90%20%5B%EC%A2%85%EB%AA%A9%20NOW%5D",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-07",
-   "time": "17:07",
-   "title": "증시요약(1) - 코스피 마감시황",
+   "date": "2026-12-08",
+   "time": "14:20",
+   "title": "1억원 이상 매수체결 상위 20 종목(코스피)",
    "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%8B%9C%EC%9A%94%EC%95%BD%281%29%20-%20%EC%BD%94%EC%8A%A4%ED%94%BC%20%EB%A7%88%EA%B0%90%EC%8B%9C%ED%99%A9",
+   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EC%88%98%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-07",
-   "time": "16:30",
-   "title": "EV 수요 바짝 추격한 ESS…K배터리 '플랜A'로 부상",
+   "date": "2026-12-08",
+   "time": "14:08",
+   "title": "삼전닉스 혼조 속 非반도체 약진…코스피 5200 회복",
    "source": "머니투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=EV%20%EC%88%98%EC%9A%94%20%EB%B0%94%EC%A7%9D%20%EC%B6%94%EA%B2%A9%ED%95%9C%20ESS%E2%80%A6K%EB%B0%B0%ED%84%B0%EB%A6%AC%20%27%ED%94%8C%EB%9E%9CA%27%EB%A1%9C%20%EB%B6%80%EC%83%81",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4%20%ED%98%BC%EC%A1%B0%20%EC%86%8D%20%E9%9D%9E%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%95%BD%EC%A7%84%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%205200%20%ED%9A%8C%EB%B3%B5",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-07",
-   "time": "16:08",
-   "title": "AI 투심 위축 속 코스피 5220선 마감…코스닥도 0.58% 하락",
-   "source": "아시아 경제",
+   "date": "2026-12-08",
+   "time": "12:08",
+   "title": "오전장 기술적 분석 특징주 B(코스피)",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=AI%20%ED%88%AC%EC%8B%AC%20%EC%9C%84%EC%B6%95%20%EC%86%8D%20%EC%BD%94%EC%8A%A4%ED%94%BC%205220%EC%84%A0%20%EB%A7%88%EA%B0%90%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EB%8F%84%200.58%25%20%ED%95%98%EB%9D%BD",
-   "impact": "주의",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EC%A0%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-07",
-   "time": "15:40",
-   "title": "‘이젠 사이버 해킹까지 난리’ 요동치는 주가…결국 웃는 건 보안주? [투자360]",
-   "source": "헤럴드경제",
+   "date": "2026-12-08",
+   "time": "09:58",
+   "title": "LG에너지솔루션(373220) +4.47%, 삼성SDI +2.38%, SK이노베이션 +1.55%",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%98%EC%9D%B4%EC%A0%A0%20%EC%82%AC%EC%9D%B4%EB%B2%84%20%ED%95%B4%ED%82%B9%EA%B9%8C%EC%A7%80%20%EB%82%9C%EB%A6%AC%E2%80%99%20%EC%9A%94%EB%8F%99%EC%B9%98%EB%8A%94%20%EC%A3%BC%EA%B0%80%E2%80%A6%EA%B2%B0%EA%B5%AD%20%EC%9B%83%EB%8A%94%20%EA%B1%B4%20%EB%B3%B4%EC%95%88%EC%A3%BC%3F%20%5B%ED%88%AC%EC%9E%90360%5D",
+   "url": "https://search.naver.com/search.naver?where=news&query=LG%EC%97%90%EB%84%88%EC%A7%80%EC%86%94%EB%A3%A8%EC%85%98%28373220%29%20%2B4.47%25%2C%20%EC%82%BC%EC%84%B1SDI%20%2B2.38%25%2C%20SK%EC%9D%B4%EB%85%B8%EB%B2%A0%EC%9D%B4%EC%85%98%20%2B1.55%25",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
@@ -1143,48 +1143,16 @@
  "code": "006400",
  "name": "삼성SDI",
  "market": "KOSPI",
- "as_of": "2026-12-07",
+ "as_of": "2026-12-08",
  "disclosures": [
   {
-   "date": "2026-11-26",
-   "title": "삼성SDI(주) 주식 소각 결정",
-   "id": 203191841
-  },
-  {
-   "date": "2026-11-24",
-   "title": "삼성SDI(주) 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(상승)",
-   "id": 199780843
-  },
-  {
-   "date": "2026-11-16",
-   "title": "삼성SDI(주) (정정)연결재무제표기준영업(잠정)실적(공정공시)",
-   "id": 192030278
-  },
-  {
-   "date": "2026-11-10",
-   "title": "삼성SDI(주) 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(상승)",
-   "id": 185003538
-  },
-  {
-   "date": "2026-11-09",
-   "title": "삼성SDI(주) 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(하락)",
-   "id": 184068311
-  },
-  {
-   "date": "2026-11-04",
-   "title": "삼성SDI(주) 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(상승)",
-   "id": 178581738
+   "date": "2026-12-08",
+   "title": "최대주주등소유주식변동신고서",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800170",
+   "impact": "중립"
   }
  ],
  "flows": [
-  [
-   "2026-11-09",
-   -168584.0,
-   -157365.0,
-   327701.0,
-   409000.0,
-   0.2413
-  ],
   [
    "2026-11-10",
    141359.0,
@@ -1336,6 +1304,14 @@
    -35991.0,
    455000.0,
    0.2458
+  ],
+  [
+   "2026-12-07",
+   29489.0,
+   -66357.0,
+   37498.0,
+   444000.0,
+   0.24609999999999999
   ]
  ],
  "tracked": true

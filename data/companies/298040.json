@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-28",
-   1901000.0
-  ],
-  [
    "2025-12-01",
    1806000.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-07",
-   2198000.0
+   2230000.0
+  ],
+  [
+   "2026-12-08",
+   2194000.0
   ]
  ],
  "price": {
-  "close": 2198000.0,
-  "r1m": 0.3635235732009925,
-  "r3m": -0.2586846543001686,
-  "pos52": 0.21795265908392253,
+  "close": 2194000.0,
+  "r1m": 0.3610421836228288,
+  "r3m": -0.22582921665490474,
+  "pos52": 0.2167230249000922,
   "hi52": 4742000.0,
   "lo52": 1489000.0,
-  "vol20": 54663.75,
-  "last_date": "2026-12-07"
+  "vol20": 54024.5,
+  "last_date": "2026-12-08"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 204954.0,
-  "per": 31.32,
-  "pbr": 7.59,
-  "dividend_yield": 0.0034999999999999996,
+  "market_cap_eok": 204581.0,
+  "per": 31.26,
+  "pbr": 7.58,
+  "dividend_yield": 0.0034000000000000002,
   "roe": 0.2683,
   "debt_ratio": 2.0894999999999997,
   "op_margin": 0.1399,
-  "cns_per": 26.85,
+  "cns_per": 26.8,
   "cns_eps": 81863.0,
   "target": 3416667.0,
   "recomm": 4.0
@@ -1074,6 +1074,39 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-08",
+   "time": "12:05",
+   "title": "코스피 상승률 상위 20종목(직전 30분 기준)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%83%81%EC%8A%B9%EB%A5%A0%20%EC%83%81%EC%9C%84%2020%EC%A2%85%EB%AA%A9%28%EC%A7%81%EC%A0%84%2030%EB%B6%84%20%EA%B8%B0%EC%A4%80%29",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "09:53",
+   "title": "[리포트 브리핑]효성중공업, '4분기 이익 급증 전망, 765kV 성장 가속' 목표가 4,200,000원 - 유안타증권",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%A6%AC%ED%8F%AC%ED%8A%B8%20%EB%B8%8C%EB%A6%AC%ED%95%91%5D%ED%9A%A8%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85%2C%20%274%EB%B6%84%EA%B8%B0%20%EC%9D%B4%EC%9D%B5%20%EA%B8%89%EC%A6%9D%20%EC%A0%84%EB%A7%9D%2C%20765kV%20%EC%84%B1%EC%9E%A5%20%EA%B0%80%EC%86%8D%27%20%EB%AA%A9%ED%91%9C%EA%B0%80%204%2C200%2C000%EC%9B%90%20-",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "09:03",
+   "title": "HD현대일렉트릭(267260) -5.58%, 선도전기 -4.42%, 효성중공업 -4.05%, LS ELECTRIC -3.27%, 보성파워텍 -3.15%",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=HD%ED%98%84%EB%8C%80%EC%9D%BC%EB%A0%89%ED%8A%B8%EB%A6%AD%28267260%29%20-5.58%25%2C%20%EC%84%A0%EB%8F%84%EC%A0%84%EA%B8%B0%20-4.42%25%2C%20%ED%9A%A8%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85%20-4.05%25%2C%20LS%20ELECT",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-08",
    "time": "08:10",
@@ -1106,44 +1139,12 @@
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-04",
-   "time": "19:10",
-   "title": "효성중공업 노조, 파업 종료·상시 교섭… 갈등 진정 국면",
-   "source": "서울경제",
-   "summary": "효성중공업(298040) 사무기술직 노동조합이 약 3주간 이어온 전면파업을 종료하고 상시 교섭에 나선다. 노사 갈등이 일단 진정 국면에 접어들었지만 경쟁사 대비 낮은 보상 수준과 사내 처우 격차 등 핵심 쟁점은 남아 있다. 효성중공업 사무기술직...",
-   "url": "https://n.news.naver.com/mnews/article/011/0004689621",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "time": "17:43",
-   "title": "오픈AI 성장정체 우려에 휘청…코스피·코스닥 매도 사이드카",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%ED%94%88AI%20%EC%84%B1%EC%9E%A5%EC%A0%95%EC%B2%B4%20%EC%9A%B0%EB%A0%A4%EC%97%90%20%ED%9C%98%EC%B2%AD%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%C2%B7%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EB%A7%A4%EB%8F%84%20%EC%82%AC%EC%9D%B4%EB%93%9C%EC%B9%B4",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-04",
-   "time": "17:40",
-   "title": "일단 파업 멈췄지만…효성중공업, 4400만원 임금 격차 좁힐까",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%BC%EB%8B%A8%20%ED%8C%8C%EC%97%85%20%EB%A9%88%EC%B7%84%EC%A7%80%EB%A7%8C%E2%80%A6%ED%9A%A8%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85%2C%204400%EB%A7%8C%EC%9B%90%20%EC%9E%84%EA%B8%88%20%EA%B2%A9%EC%B0%A8%20%EC%A2%81%ED%9E%90%EA%B9%8C",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "298040",
  "name": "효성중공업",
  "market": "KOSPI",
- "as_of": "2026-12-07",
+ "as_of": "2026-12-08",
  "disclosures": [
   {
    "date": "2026-12-04",
@@ -1177,14 +1178,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-09",
-   13180.0,
-   -8543.0,
-   -4563.0,
-   1512000.0,
-   0.24850000000000003
-  ],
   [
    "2026-11-10",
    12818.0,
@@ -1336,6 +1329,14 @@
    4298.0,
    2217000.0,
    0.259
+  ],
+  [
+   "2026-12-07",
+   -8079.0,
+   5339.0,
+   2649.0,
+   2230000.0,
+   0.2579
   ]
  ],
  "tracked": true

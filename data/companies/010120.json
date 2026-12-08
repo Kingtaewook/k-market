@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-28",
-   92000.0
-  ],
-  [
    "2025-12-01",
    88600.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-07",
-   153000.0
+   156000.0
+  ],
+  [
+   "2026-12-08",
+   153400.0
   ]
  ],
  "price": {
-  "close": 153000.0,
-  "r1m": 0.2857142857142858,
-  "r3m": -0.26086956521739135,
-  "pos52": 0.2571428571428571,
+  "close": 153400.0,
+  "r1m": 0.2890756302521009,
+  "r3m": -0.23491271820448878,
+  "pos52": 0.2587755102040816,
   "hi52": 335000.0,
   "lo52": 90000.0,
-  "vol20": 784404.25,
-  "last_date": "2026-12-07"
+  "vol20": 780227.95,
+  "last_date": "2026-12-08"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 229500.0,
-  "per": 49.5,
-  "pbr": 9.07,
+  "market_cap_eok": 230100.0,
+  "per": 49.63,
+  "pbr": 9.09,
   "dividend_yield": 0.0039000000000000003,
   "roe": 0.20670000000000002,
   "debt_ratio": 1.4561000000000002,
   "op_margin": 0.1244,
-  "cns_per": 40.97,
+  "cns_per": 41.08,
   "cns_eps": 3734.0,
   "target": 253895.0,
   "recomm": 4.0
@@ -1076,67 +1076,67 @@
  "news": [
   {
    "date": "2026-12-08",
-   "time": "06:05",
-   "title": "AI 서버 성장률 36→30→10%…슈퍼사이클에 '경고등'",
+   "time": "14:22",
+   "title": "대한전선, 정보보호·지속가능조달 국제표준 획득…ESG 경영 강화",
    "source": "뉴스핌",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=AI%20%EC%84%9C%EB%B2%84%20%EC%84%B1%EC%9E%A5%EB%A5%A0%2036%E2%86%9230%E2%86%9210%25%E2%80%A6%EC%8A%88%ED%8D%BC%EC%82%AC%EC%9D%B4%ED%81%B4%EC%97%90%20%27%EA%B2%BD%EA%B3%A0%EB%93%B1%27",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "06:00",
-   "title": "LB PE, LS파워솔루션 592억 추가 회수…잔여 지분 37%",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=LB%20PE%2C%20LS%ED%8C%8C%EC%9B%8C%EC%86%94%EB%A3%A8%EC%85%98%20592%EC%96%B5%20%EC%B6%94%EA%B0%80%20%ED%9A%8C%EC%88%98%E2%80%A6%EC%9E%94%EC%97%AC%20%EC%A7%80%EB%B6%84%2037%25",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%8C%80%ED%95%9C%EC%A0%84%EC%84%A0%2C%20%EC%A0%95%EB%B3%B4%EB%B3%B4%ED%98%B8%C2%B7%EC%A7%80%EC%86%8D%EA%B0%80%EB%8A%A5%EC%A1%B0%EB%8B%AC%20%EA%B5%AD%EC%A0%9C%ED%91%9C%EC%A4%80%20%ED%9A%8D%EB%93%9D%E2%80%A6ESG%20%EA%B2%BD%EC%98%81%20%EA%B0%95%ED%99%94",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-07",
-   "time": "18:35",
-   "title": "07일, 거래소 외국인 순매도상위에 전기,전자 업종 9종목",
-   "source": "한국경제신문",
+   "date": "2026-12-08",
+   "time": "14:02",
+   "title": "美 전력망 투자 확대에 LS일렉트릭 수혜 기대…구자균 회장 ‘뚝심 경영’ 결실",
+   "source": "이투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=07%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EB%8F%84%EC%83%81%EC%9C%84%EC%97%90%20%EC%A0%84%EA%B8%B0%2C%EC%A0%84%EC%9E%90%20%EC%97%85%EC%A2%85%209%EC%A2%85%EB%AA%A9",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "18:35",
-   "title": "07일, 거래소 기관 순매수상위에 전기,전자 업종 3종목",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=07%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EA%B8%B0%EA%B4%80%20%EC%88%9C%EB%A7%A4%EC%88%98%EC%83%81%EC%9C%84%EC%97%90%20%EC%A0%84%EA%B8%B0%2C%EC%A0%84%EC%9E%90%20%EC%97%85%EC%A2%85%203%EC%A2%85%EB%AA%A9",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E7%BE%8E%20%EC%A0%84%EB%A0%A5%EB%A7%9D%20%ED%88%AC%EC%9E%90%20%ED%99%95%EB%8C%80%EC%97%90%20LS%EC%9D%BC%EB%A0%89%ED%8A%B8%EB%A6%AD%20%EC%88%98%ED%98%9C%20%EA%B8%B0%EB%8C%80%E2%80%A6%EA%B5%AC%EC%9E%90%EA%B7%A0%20%ED%9A%8C%EC%9E%A5%20%E2%80%98%EB%9A%9D%EC%8B%AC%20%EA%B2%BD%EC%98%81%E2%80%99%20%EA%B2%B0%EC%8B%A4",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-07",
-   "time": "15:03",
-   "title": "외국계 순매수,도 상위종목(코스피) 수량기준",
+   "date": "2026-12-08",
+   "time": "10:38",
+   "title": "오전장 기술적 분석 특징주 B(코스피)",
    "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29%20%EC%88%98%EB%9F%89%EA%B8%B0%EC%A4%80",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EC%A0%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-07",
-   "time": "10:00",
-   "title": "코스피 상승전환, 투자금이 중요한 시점 \"연 5.2%부터\"?DSR무관,?신규.대환 즉시입금 서비스 운영중!!『씽크풀스탁론』",
+   "date": "2026-12-08",
+   "time": "10:10",
+   "title": "시장 역전의 기회, 이 정보 하나로 결정!!",
    "source": "딜사이트",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%83%81%EC%8A%B9%EC%A0%84%ED%99%98%2C%20%ED%88%AC%EC%9E%90%EA%B8%88%EC%9D%B4%20%EC%A4%91%EC%9A%94%ED%95%9C%20%EC%8B%9C%EC%A0%90%20%22%EC%97%B0%205.2%25%EB%B6%80%ED%84%B0%22%3FDSR%EB%AC%B4%EA%B4%80%2C%3F%EC%8B%A0%EA%B7%9C.%EB%8C%80%ED%99%98%20%EC%A6%89%EC%8B%9C%EC%9E%85%EA%B8%88%20%EC%84%9C%EB%B9%84%EC%8A%A4%20%EC%9A%B4%EC%98%81%EC%A4%91%21%21",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%8B%9C%EC%9E%A5%20%EC%97%AD%EC%A0%84%EC%9D%98%20%EA%B8%B0%ED%9A%8C%2C%20%EC%9D%B4%20%EC%A0%95%EB%B3%B4%20%ED%95%98%EB%82%98%EB%A1%9C%20%EA%B2%B0%EC%A0%95%21%21",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "09:54",
+   "title": "[리포트 브리핑]LS ELECTRIC, '실적 추정치 상향은 이제 시작' 목표가 300,000원 - 유안타증권",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%A6%AC%ED%8F%AC%ED%8A%B8%20%EB%B8%8C%EB%A6%AC%ED%95%91%5DLS%20ELECTRIC%2C%20%27%EC%8B%A4%EC%A0%81%20%EC%B6%94%EC%A0%95%EC%B9%98%20%EC%83%81%ED%96%A5%EC%9D%80%20%EC%9D%B4%EC%A0%9C%20%EC%8B%9C%EC%9E%91%27%20%EB%AA%A9%ED%91%9C%EA%B0%80%20300%2C000%EC%9B%90%20-%20%EC%9C%A0%EC%95%88%ED%83%80%EC%A6%9D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "09:03",
+   "title": "HD현대일렉트릭(267260) -5.58%, 선도전기 -4.42%, 효성중공업 -4.05%, LS ELECTRIC -3.27%, 보성파워텍 -3.15%",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=HD%ED%98%84%EB%8C%80%EC%9D%BC%EB%A0%89%ED%8A%B8%EB%A6%AD%28267260%29%20-5.58%25%2C%20%EC%84%A0%EB%8F%84%EC%A0%84%EA%B8%B0%20-4.42%25%2C%20%ED%9A%A8%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85%20-4.05%25%2C%20LS%20ELECT",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1144,7 +1144,7 @@
  "code": "010120",
  "name": "LS ELECTRIC",
  "market": "KOSPI",
- "as_of": "2026-12-07",
+ "as_of": "2026-12-08",
  "disclosures": [
   {
    "date": "2026-12-04",
@@ -1160,14 +1160,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-09",
-   -14671.0,
-   10270.0,
-   9395.0,
-   109200.0,
-   0.187
-  ],
   [
    "2026-11-10",
    5328.0,
@@ -1319,6 +1311,14 @@
    -21493.0,
    160600.0,
    0.18530000000000002
+  ],
+  [
+   "2026-12-07",
+   -176139.0,
+   55537.0,
+   120000.0,
+   156000.0,
+   0.1841
   ]
  ],
  "tracked": true

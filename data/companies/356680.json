@@ -47,9 +47,9 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 9705.0,
-  "per": 165.85,
-  "pbr": 20.61,
+  "market_cap_eok": 9305.0,
+  "per": 159.02,
+  "pbr": 19.76,
   "roe": 0.1322,
   "debt_ratio": 0.4056,
   "op_margin": -0.1416
@@ -293,6 +293,50 @@
  ],
  "news": [
   {
+   "date": "2026-12-08",
+   "time": "14:20",
+   "title": "1억원 이상 매도체결 상위 20 종목(코스닥)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EB%8F%84%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "09:30",
+   "title": "딜사이트S, 11월 월간 베스트 전문가에 ‘나영호·황금맥’ 전문가 공동 선정… 흔들리는 장세 속 빛난 실전 수익률과 대응력",
+   "source": "딜사이트",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%94%9C%EC%82%AC%EC%9D%B4%ED%8A%B8S%2C%2011%EC%9B%94%20%EC%9B%94%EA%B0%84%20%EB%B2%A0%EC%8A%A4%ED%8A%B8%20%EC%A0%84%EB%AC%B8%EA%B0%80%EC%97%90%20%E2%80%98%EB%82%98%EC%98%81%ED%98%B8%C2%B7%ED%99%A9%EA%B8%88%EB%A7%A5%E2%80%99%20%EC%A0%84%EB%AC%B8%EA%B0%80%20%EA%B3%B5%EB%8F%99%20%EC%84%A0%EC%A0%95%E2%80%A6%20%ED%9D%94%EB%93%A4%EB%A6%AC%EB%8A%94%20%EC%9E%A5%EC%84%B8%20%EC%86%8D%20%EB%B9%9B%EB%82%9C%20%EC%8B%A4%EC%A0%84%20",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "09:01",
+   "title": "아이씨티케이(456010) -9.75%, 엑스게이트 -7.65%, 케이씨에스 -8.57%, 한컴위드 -9.41%, 큐에스아이 -8.89%",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%95%84%EC%9D%B4%EC%94%A8%ED%8B%B0%EC%BC%80%EC%9D%B4%28456010%29%20-9.75%25%2C%20%EC%97%91%EC%8A%A4%EA%B2%8C%EC%9D%B4%ED%8A%B8%20-7.65%25%2C%20%EC%BC%80%EC%9D%B4%EC%94%A8%EC%97%90%EC%8A%A4%20-8.57%25%2C%20%ED%95%9C%EC%BB%B4%EC%9C%84%EB%93%9C%20-9.4",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "08:42",
+   "title": "주요 증권사 수익률 상위 개인 투자자 전일 매수/매도 상위 종목 현황 (2026.12.07 기준)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A3%BC%EC%9A%94%20%EC%A6%9D%EA%B6%8C%EC%82%AC%20%EC%88%98%EC%9D%B5%EB%A5%A0%20%EC%83%81%EC%9C%84%20%EA%B0%9C%EC%9D%B8%20%ED%88%AC%EC%9E%90%EC%9E%90%20%EC%A0%84%EC%9D%BC%20%EB%A7%A4%EC%88%98/%EB%A7%A4%EB%8F%84%20%EC%83%81%EC%9C%84%20%EC%A2%85%EB%AA%A9%20%ED%98%84%ED%99%A9%20%282026.12.07%20%EA%B8%B0%EC%A4%80%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-07",
    "time": "15:51",
    "title": "코스닥 기관 순매수,도 상위20종목",
@@ -313,57 +357,9 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "15:03",
-   "title": "외국계 순매수,도 상위종목(코스닥) 금액기준",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29%20%EA%B8%88%EC%95%A1%EA%B8%B0%EC%A4%80",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "15:03",
-   "title": "외국계 순매수,도 상위종목(코스닥) 수량기준",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29%20%EC%88%98%EB%9F%89%EA%B8%B0%EC%A4%80",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "14:20",
-   "title": "1억원 이상 매도체결 상위 20 종목(코스닥)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EB%8F%84%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "14:02",
-   "title": "인기검색 20종목",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B8%EA%B8%B0%EA%B2%80%EC%83%89%2020%EC%A2%85%EB%AA%A9",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "history": [
-  [
-   "2025-11-28",
-   7970.0
-  ],
   [
    "2025-12-01",
    8110.0
@@ -1359,27 +1355,23 @@
   [
    "2026-12-07",
    34000.0
+  ],
+  [
+   "2026-12-08",
+   32600.0
   ]
  ],
  "price": {
-  "close": 34000.0,
-  "r1m": 1.8523489932885906,
-  "r3m": 2.000882612533098,
-  "pos52": 0.9473684210526315,
+  "close": 32600.0,
+  "r1m": 1.7348993288590604,
+  "r3m": 1.8103448275862069,
+  "pos52": 0.8998302207130731,
   "hi52": 35550.0,
   "lo52": 6100.0,
-  "vol20": 4621804.45,
-  "last_date": "2026-12-07"
+  "vol20": 4790044.05,
+  "last_date": "2026-12-08"
  },
  "flows": [
-  [
-   "2026-11-09",
-   25013.0,
-   -5397.0,
-   -18563.0,
-   12390.0,
-   0.009399999999999999
-  ],
   [
    "2026-11-10",
    112161.0,
@@ -1531,6 +1523,14 @@
    -758973.0,
    31650.0,
    0.0659
+  ],
+  [
+   "2026-12-07",
+   -566426.0,
+   383781.0,
+   151505.0,
+   34000.0,
+   0.0455
   ]
  ]
 }

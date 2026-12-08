@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-28",
-   852000.0
-  ],
-  [
    "2025-12-01",
    813000.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-07",
-   709000.0
+   714000.0
+  ],
+  [
+   "2026-12-08",
+   716000.0
   ]
  ],
  "price": {
-  "close": 709000.0,
-  "r1m": 0.07587253414264028,
-  "r3m": -0.31761308950914335,
-  "pos52": 0.13051470588235295,
+  "close": 716000.0,
+  "r1m": 0.08649468892260992,
+  "r3m": -0.302823758519961,
+  "pos52": 0.13694852941176472,
   "hi52": 1655000.0,
   "lo52": 567000.0,
-  "vol20": 154086.65,
-  "last_date": "2026-12-07"
+  "vol20": 150048.45,
+  "last_date": "2026-12-08"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 365585.0,
-  "per": 25.0,
-  "pbr": 3.28,
-  "dividend_yield": 0.0097,
+  "market_cap_eok": 369194.0,
+  "per": 25.24,
+  "pbr": 3.31,
+  "dividend_yield": 0.009899999999999999,
   "roe": 0.1452,
   "debt_ratio": 2.0522,
   "op_margin": 0.0747,
-  "cns_per": 22.45,
+  "cns_per": 22.67,
   "cns_eps": 31579.0,
   "target": 1203810.0,
   "recomm": 4.0
@@ -1076,73 +1076,74 @@
  "news": [
   {
    "date": "2026-12-08",
-   "time": "08:00",
-   "title": "[한화 성장 재구성] [한화에어로스페이스] 폴란드서 K9·천무 팔고 드론 매입…K방산의 다음 과제 '상호구매'",
-   "source": "딜사이트",
+   "time": "15:10",
+   "title": "[르포] K2·K9 넘어 AI·무인전력으로…K-방산, 미래 전장 주도권 경쟁",
+   "source": "뉴스핌",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%95%9C%ED%99%94%20%EC%84%B1%EC%9E%A5%20%EC%9E%AC%EA%B5%AC%EC%84%B1%5D%20%5B%ED%95%9C%ED%99%94%EC%97%90%EC%96%B4%EB%A1%9C%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4%5D%20%ED%8F%B4%EB%9E%80%EB%93%9C%EC%84%9C%20K9%C2%B7%EC%B2%9C%EB%AC%B4%20%ED%8C%94%EA%B3%A0%20%EB%93%9C%EB%A1%A0%20%EB%A7%A4%EC%9E%85%E2%80%A6K%EB%B0%A9%EC%82%B0%EC%9D%98%20%EB%8B%A4%EC%9D%8C%20%EA%B3%BC%EC%A0%9C%20%27%EC%83%81%ED%98%B8%EA%B5%AC%EB%A7%A4",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%A5%B4%ED%8F%AC%5D%20K2%C2%B7K9%20%EB%84%98%EC%96%B4%20AI%C2%B7%EB%AC%B4%EC%9D%B8%EC%A0%84%EB%A0%A5%EC%9C%BC%EB%A1%9C%E2%80%A6K-%EB%B0%A9%EC%82%B0%2C%20%EB%AF%B8%EB%9E%98%20%EC%A0%84%EC%9E%A5%20%EC%A3%BC%EB%8F%84%EA%B6%8C%20%EA%B2%BD%EC%9F%81",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-08",
-   "time": "06:00",
-   "title": "세계 방산기업 매출 사상 최대… 韓기업 중 KAI만 ‘역성장’",
+   "time": "15:06",
+   "title": "K9·K2 넘어 '미래 전장' 판다…K-방산, 통합 솔루션으로 수출 영토 넓힌다 [K-DEX 가보니]",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=K9%C2%B7K2%20%EB%84%98%EC%96%B4%20%27%EB%AF%B8%EB%9E%98%20%EC%A0%84%EC%9E%A5%27%20%ED%8C%90%EB%8B%A4%E2%80%A6K-%EB%B0%A9%EC%82%B0%2C%20%ED%86%B5%ED%95%A9%20%EC%86%94%EB%A3%A8%EC%85%98%EC%9C%BC%EB%A1%9C%20%EC%88%98%EC%B6%9C%20%EC%98%81%ED%86%A0%20%EB%84%93%ED%9E%8C%EB%8B%A4%20%5BK-DEX%20%EA%B0%80%EB%B3%B4%EB%8B%88%5D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "13:59",
+   "title": "[현장] 위성 모형부터 차륜형 자주포까지…한화, K-DEX서 미래 전장 청...",
+   "source": "뉴시스",
+   "summary": "거대한 발사체와 위성 모형부터 차륜형 자주포까지, 우주와 지상을 아우르는 한화의 미래 전장 청사진이 한자리에 펼쳐졌다. 한화에어로스페이스와 한화시스템은 8일 경기 고양시 킨텍스에서 막을 올린 '대한민국 국제지상군방위산업전(K-DEX...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014370138",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-08",
+   "time": "13:57",
+   "title": "[르포] 전차 옆엔 무인로봇, 하늘엔 AI 조종사…K-방산이 그리는 미래 전장 [K-DEX 가보니]",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%A5%B4%ED%8F%AC%5D%20%EC%A0%84%EC%B0%A8%20%EC%98%86%EC%97%94%20%EB%AC%B4%EC%9D%B8%EB%A1%9C%EB%B4%87%2C%20%ED%95%98%EB%8A%98%EC%97%94%20AI%20%EC%A1%B0%EC%A2%85%EC%82%AC%E2%80%A6K-%EB%B0%A9%EC%82%B0%EC%9D%B4%20%EA%B7%B8%EB%A6%AC%EB%8A%94%20%EB%AF%B8%EB%9E%98%20%EC%A0%84%EC%9E%A5%20%5BK-DEX%20%EA%B0%80%EB%B3%B4%EB%8B%88%5D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "11:00",
+   "title": "테슬라?스페이스X, 3.6조 달러 초대형 합병 무산",
    "source": "서울경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%84%B8%EA%B3%84%20%EB%B0%A9%EC%82%B0%EA%B8%B0%EC%97%85%20%EB%A7%A4%EC%B6%9C%20%EC%82%AC%EC%83%81%20%EC%B5%9C%EB%8C%80%E2%80%A6%20%E9%9F%93%EA%B8%B0%EC%97%85%20%EC%A4%91%20KAI%EB%A7%8C%20%E2%80%98%EC%97%AD%EC%84%B1%EC%9E%A5%E2%80%99",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%85%8C%EC%8A%AC%EB%9D%BC%3F%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4X%2C%203.6%EC%A1%B0%20%EB%8B%AC%EB%9F%AC%20%EC%B4%88%EB%8C%80%ED%98%95%20%ED%95%A9%EB%B3%91%20%EB%AC%B4%EC%82%B0",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "11:00",
+   "title": "은행서 돈 빌리는 금융사들…2금융권 대출 100조 돌파",
+   "source": "서울경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%80%ED%96%89%EC%84%9C%20%EB%8F%88%20%EB%B9%8C%EB%A6%AC%EB%8A%94%20%EA%B8%88%EC%9C%B5%EC%82%AC%EB%93%A4%E2%80%A62%EA%B8%88%EC%9C%B5%EA%B6%8C%20%EB%8C%80%EC%B6%9C%20100%EC%A1%B0%20%EB%8F%8C%ED%8C%8C",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "05:00",
-   "title": "\"대체 기업이 없다\" 구조 취약성 수면 위로…기존 제재땐 軍전력 비상 [K-방산, 룰의 재설계]",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%22%EB%8C%80%EC%B2%B4%20%EA%B8%B0%EC%97%85%EC%9D%B4%20%EC%97%86%EB%8B%A4%22%20%EA%B5%AC%EC%A1%B0%20%EC%B7%A8%EC%95%BD%EC%84%B1%20%EC%88%98%EB%A9%B4%20%EC%9C%84%EB%A1%9C%E2%80%A6%EA%B8%B0%EC%A1%B4%20%EC%A0%9C%EC%9E%AC%EB%95%90%20%E8%BB%8D%EC%A0%84%EB%A0%A5%20%EB%B9%84%EC%83%81%20%5BK-%EB%B0%A9%EC%82%B0%2C%20%EB%A3%B0%EC%9D%98%20%EC%9E%AC%EC%84%A4%EA%B3%84%5D",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "05:00",
-   "title": "[단독] 한화·LIG, 동시 제재 대비…방사청, 입찰 제한 예외 넓힌다 [K-방산, 룰의 재설계]",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%8B%A8%EB%8F%85%5D%20%ED%95%9C%ED%99%94%C2%B7LIG%2C%20%EB%8F%99%EC%8B%9C%20%EC%A0%9C%EC%9E%AC%20%EB%8C%80%EB%B9%84%E2%80%A6%EB%B0%A9%EC%82%AC%EC%B2%AD%2C%20%EC%9E%85%EC%B0%B0%20%EC%A0%9C%ED%95%9C%20%EC%98%88%EC%99%B8%20%EB%84%93%ED%9E%8C%EB%8B%A4%20%5BK-%EB%B0%A9%EC%82%B0%2C%20%EB%A3%B0%EC%9D%98%20%EC%9E%AC%EC%84%A4%EA%B3%84%5D",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "00:02",
-   "title": "165만원→ 70만원대 '털썩'…목표가 줄하향에도 '매수' 외친 이유 [종...",
-   "source": "이데일리",
-   "summary": "국내 방산 대장주 한화에어로스페이스(012450)의 주가가 올해 고점 대비 반토막 수준으로 내려앉으며 6년 만에 연간 하락 위기에 놓였다. 신규 수주 공백에 따른 성장 정점(피크아웃) 우려와 3분기 실적 부진이 겹치면서 투자심리가 위축된 탓이다....",
-   "url": "https://n.news.naver.com/mnews/article/018/0006421674",
-   "impact": "주의",
-   "auto": true
-  },
-  {
-   "date": "2026-12-07",
-   "time": "18:27",
-   "title": "금호타이어, 방산 접수… 軍 무인차량에 탑재",
-   "source": "파이낸셜뉴스",
-   "summary": "금호타이어가 군용 무인차량에 에어리스 타이어를 공급한다. 대상은 한화에어로스페이스가 방위사업청과 양산계약을 맺은 다목적 무인차량 '아리온스멧(Arion-SMET)'이다. 금호타이어는 이를 계기로 방산·로보틱스 등 특수 모빌리티로 에어리스 타이어...",
-   "url": "https://n.news.naver.com/mnews/article/014/0005615559",
-   "impact": "중립",
-   "auto": true
   }
  ],
  "code": "012450",
  "name": "한화에어로스페이스",
  "market": "KOSPI",
- "as_of": "2026-12-07",
+ "as_of": "2026-12-08",
  "disclosures": [
   {
    "date": "2026-12-04",
@@ -1152,14 +1153,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-09",
-   -2144.0,
-   3511.0,
-   -1401.0,
-   638000.0,
-   0.4515
-  ],
   [
    "2026-11-10",
    -16629.0,
@@ -1311,6 +1304,14 @@
    -11862.0,
    728000.0,
    0.4489
+  ],
+  [
+   "2026-12-07",
+   9137.0,
+   -5048.0,
+   -4064.0,
+   714000.0,
+   0.449
   ]
  ],
  "tracked": true

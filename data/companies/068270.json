@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-28",
-   176907.0
-  ],
-  [
    "2025-12-01",
    177098.0
   ],
@@ -999,17 +995,21 @@
   [
    "2026-12-07",
    217500.0
+  ],
+  [
+   "2026-12-08",
+   219500.0
   ]
  ],
  "price": {
-  "close": 217500.0,
-  "r1m": 0.043165467625899234,
-  "r3m": 0.16747181964573277,
-  "pos52": 0.7307044486277618,
+  "close": 219500.0,
+  "r1m": 0.052757793764987904,
+  "r3m": 0.198798470780994,
+  "pos52": 0.7554740909541267,
   "hi52": 239244.0,
   "lo52": 158500.0,
-  "vol20": 532080.9,
-  "last_date": "2026-12-07"
+  "vol20": 506251.2,
+  "last_date": "2026-12-08"
  },
  "quarters": [
   {
@@ -1059,15 +1059,15 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 504881.0,
-  "per": 39.14,
-  "pbr": 2.86,
+  "market_cap_eok": 509524.0,
+  "per": 39.5,
+  "pbr": 2.88,
   "dividend_yield": 0.0033,
   "roe": 0.0776,
   "debt_ratio": 0.3118,
   "op_margin": 0.33340000000000003,
-  "cns_per": 36.64,
-  "cns_eps": 5936.0,
+  "cns_per": 37.0,
+  "cns_eps": 5932.0,
   "target": 297500.0,
   "recomm": 4.0
  },
@@ -1076,63 +1076,65 @@
  "news": [
   {
    "date": "2026-12-08",
-   "time": "00:34",
-   "title": "셀트리온 “유방암 치료제 피하주사 제형, 임상서 오리지널과 동등 효...",
-   "source": "조선일보",
-   "summary": "자체 기술 적용… 임상 1상 결과 발표 韓·유럽 등서 품목 허가 절차 진행 셀트리온이 유방암 치료제 ‘허쥬마(성분명 트라스투주맙)’의 피하주사(SC) 제형 임상 1상 결과를 지난 4~6일 싱가포르에서 열린 유럽임상종양학회 아시아 총회에서 발표했다고...",
-   "url": "https://n.news.naver.com/mnews/article/023/0004013974",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-07",
-   "time": "21:10",
-   "title": "셀트리온 허쥬마 SC, 임상 1상서 오리지널과 동등성 확인",
-   "source": "문화일보",
-   "summary": "셀트리온의 유방암 치료제 ‘허쥬마’의 피하주사(SC) 제형 ‘CT-P6 SC’가 임상 1상에서 오리지널 의약품과 약동학적 동등성을 입증했다. 셀트리온은 지난 4~6일 싱가포르에서 열린 ‘유럽임상종양학회 아시아 총회(ESMO ASIA 2026)’에서 CT-P6 SC의...",
-   "url": "https://n.news.naver.com/mnews/article/021/0002838321",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-07",
-   "time": "18:35",
-   "title": "07일, 거래소 외국인 순매수상위에 운수장비 업종 4종목",
+   "time": "15:39",
+   "title": "코스피, 장 초반 하락 딛고 2%대 상승…5300선 회복",
    "source": "한국경제신문",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=07%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EC%88%98%EC%83%81%EC%9C%84%EC%97%90%20%EC%9A%B4%EC%88%98%EC%9E%A5%EB%B9%84%20%EC%97%85%EC%A2%85%204%EC%A2%85%EB%AA%A9",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%20%EC%B4%88%EB%B0%98%20%ED%95%98%EB%9D%BD%20%EB%94%9B%EA%B3%A0%202%25%EB%8C%80%20%EC%83%81%EC%8A%B9%E2%80%A65300%EC%84%A0%20%ED%9A%8C%EB%B3%B5",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-07",
-   "time": "16:24",
-   "title": "[K-빅바이오 동행]③ 생산 분업 넘어 조달망 활용…원가 경쟁력 셈법",
-   "source": "블로터",
-   "summary": "삼성바이오로직스와 셀트리온의 생산 협력이 양사의 원부자재 조달망 공유로 이어지고 있다. 삼성바이오로직스는 해외 고객사가 기존 공급처를 통해 자재를 직접 제공할 수 있게 해왔다. 셀트리온의 바이오의약품 원부자재 매입액은 2년 새 두 배...",
-   "url": "https://n.news.naver.com/mnews/article/293/0000094383",
+   "date": "2026-12-08",
+   "time": "14:00",
+   "title": "폴리텍대, 송도서 AI·바이오 인력 연 320명 키운다",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%8F%B4%EB%A6%AC%ED%85%8D%EB%8C%80%2C%20%EC%86%A1%EB%8F%84%EC%84%9C%20AI%C2%B7%EB%B0%94%EC%9D%B4%EC%98%A4%20%EC%9D%B8%EB%A0%A5%20%EC%97%B0%20320%EB%AA%85%20%ED%82%A4%EC%9A%B4%EB%8B%A4",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "13:02",
+   "title": "1억원 이상 매도체결 상위 20 종목(코스피)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EB%8F%84%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "12:00",
+   "title": "대기업 상장사 10곳 중 3곳에 총수 일가 미등기 임원…역대 최고",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%8C%80%EA%B8%B0%EC%97%85%20%EC%83%81%EC%9E%A5%EC%82%AC%2010%EA%B3%B3%20%EC%A4%91%203%EA%B3%B3%EC%97%90%20%EC%B4%9D%EC%88%98%20%EC%9D%BC%EA%B0%80%20%EB%AF%B8%EB%93%B1%EA%B8%B0%20%EC%9E%84%EC%9B%90%E2%80%A6%EC%97%AD%EB%8C%80%20%EC%B5%9C%EA%B3%A0",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "11:38",
+   "title": "셀트리온 유방암 치료제, 오리지널과 동등·안전성 입증",
+   "source": "헤럴드경제",
+   "summary": "셀트리온의 유방암 치료제 ‘허쥬마(성분명 트라스투주맙)’ 피하주사(SC) 제형이 오리지널 의약품과의 직접 비교 임상에서 약동학적 동등성과 안전성을 입증했다. 셀트리온은 지난 4일부터 6일까지 싱가포르에서 열린 ‘유럽임상종양학회...",
+   "url": "https://n.news.naver.com/mnews/article/016/0002734036",
    "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-12-07",
-   "time": "16:07",
-   "title": "셀트리온, 허쥬마 피하주사 1상 첫 공개…오리지널과 동등성 확인",
-   "source": "서울경제",
+   "date": "2026-12-08",
+   "time": "11:22",
+   "title": "코스피, 기관 매수에 강보합 전환…코스닥은 낙폭 축소",
+   "source": "연합뉴스",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%85%80%ED%8A%B8%EB%A6%AC%EC%98%A8%2C%20%ED%97%88%EC%A5%AC%EB%A7%88%20%ED%94%BC%ED%95%98%EC%A3%BC%EC%82%AC%201%EC%83%81%20%EC%B2%AB%20%EA%B3%B5%EA%B0%9C%E2%80%A6%EC%98%A4%EB%A6%AC%EC%A7%80%EB%84%90%EA%B3%BC%20%EB%8F%99%EB%93%B1%EC%84%B1%20%ED%99%95%EC%9D%B8",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "16:00",
-   "title": "한경협, 스타트업 100곳 성장 지원 '더하기 창업' 성과 공유",
-   "source": "이데일리",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EA%B2%BD%ED%98%91%2C%20%EC%8A%A4%ED%83%80%ED%8A%B8%EC%97%85%20100%EA%B3%B3%20%EC%84%B1%EC%9E%A5%20%EC%A7%80%EC%9B%90%20%27%EB%8D%94%ED%95%98%EA%B8%B0%20%EC%B0%BD%EC%97%85%27%20%EC%84%B1%EA%B3%BC%20%EA%B3%B5%EC%9C%A0",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EA%B8%B0%EA%B4%80%20%EB%A7%A4%EC%88%98%EC%97%90%20%EA%B0%95%EB%B3%B4%ED%95%A9%20%EC%A0%84%ED%99%98%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%20%EB%82%99%ED%8F%AD%20%EC%B6%95%EC%86%8C",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
@@ -1141,7 +1143,7 @@
  "code": "068270",
  "name": "셀트리온",
  "market": "KOSPI",
- "as_of": "2026-12-07",
+ "as_of": "2026-12-08",
  "disclosures": [
   {
    "date": "2026-11-12",
@@ -1175,14 +1177,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-09",
-   -35323.0,
-   95410.0,
-   -101132.0,
-   211000.0,
-   0.2555
-  ],
   [
    "2026-11-10",
    57989.0,
@@ -1334,6 +1328,14 @@
    -107707.0,
    217500.0,
    0.2612
+  ],
+  [
+   "2026-12-07",
+   50693.0,
+   -2219.0,
+   -47732.0,
+   217500.0,
+   0.2621
   ]
  ],
  "tracked": true

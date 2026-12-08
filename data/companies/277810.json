@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-28",
-   435000.0
-  ],
-  [
    "2025-12-01",
    425500.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-07",
-   517000.0
+   522000.0
+  ],
+  [
+   "2026-12-08",
+   519000.0
   ]
  ],
  "price": {
-  "close": 517000.0,
-  "r1m": 0.5907692307692307,
-  "r3m": 0.1540178571428572,
-  "pos52": 0.32158590308370044,
+  "close": 519000.0,
+  "r1m": 0.5969230769230769,
+  "r3m": 0.19861431870669755,
+  "pos52": 0.3245227606461087,
   "hi52": 979000.0,
   "lo52": 298000.0,
-  "vol20": 217973.55,
-  "last_date": "2026-12-07"
+  "vol20": 226349.0,
+  "last_date": "2026-12-08"
  },
  "quarters": [
   {
@@ -1059,9 +1059,9 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 100297.0,
+  "market_cap_eok": 100685.0,
   "per": 7904.11,
-  "pbr": 76.65,
+  "pbr": 76.95,
   "roe": -0.0012,
   "debt_ratio": 0.08689999999999999,
   "op_margin": -0.1275,
@@ -1073,66 +1073,67 @@
  "news": [
   {
    "date": "2026-12-08",
-   "time": "07:56",
-   "title": "레인보우 손잡은 현대로템, 3000억 베팅한 LIG D&A…'로봇개' 맞대결",
-   "source": "뉴스1",
-   "summary": "군의 다족보행로봇(로봇개) 구매 사업을 두고 삼성전자 자회사 레인보우로보틱스와 손잡은 현대로템(064350)과 미국 로봇기업 인수에 3000억 원 수준을 투자한 LIG 디펜스&에어로스페이스(079550·LIG D&A)가 맞붙을 전망이다. 현대로템은 육군에 납품한...",
-   "url": "https://n.news.naver.com/mnews/article/421/0009331830",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-08",
-   "time": "05:19",
-   "title": "휴머노이드 90% 만드는 중국…韓 반격 카드는",
-   "source": "이데일리",
+   "time": "15:50",
+   "title": "코스피, 2% 상승해 5300선…코스닥도 3%대↑",
+   "source": "아시아 경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%9C%B4%EB%A8%B8%EB%85%B8%EC%9D%B4%EB%93%9C%2090%25%20%EB%A7%8C%EB%93%9C%EB%8A%94%20%EC%A4%91%EA%B5%AD%E2%80%A6%E9%9F%93%20%EB%B0%98%EA%B2%A9%20%EC%B9%B4%EB%93%9C%EB%8A%94",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "05:17",
-   "title": "춤추는 로봇은 넘치는데…일하는 휴머노이드 어딨나",
-   "source": "이데일리",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%B6%A4%EC%B6%94%EB%8A%94%20%EB%A1%9C%EB%B4%87%EC%9D%80%20%EB%84%98%EC%B9%98%EB%8A%94%EB%8D%B0%E2%80%A6%EC%9D%BC%ED%95%98%EB%8A%94%20%ED%9C%B4%EB%A8%B8%EB%85%B8%EC%9D%B4%EB%93%9C%20%EC%96%B4%EB%94%A8%EB%82%98",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "18:35",
-   "title": "07일, 외국인 코스닥에서 대한광통신(+8.01%), 안랩(+15.81%) 등 순매수",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=07%EC%9D%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EB%8C%80%ED%95%9C%EA%B4%91%ED%86%B5%EC%8B%A0%28%2B8.01%25%29%2C%20%EC%95%88%EB%9E%A9%28%2B15.81%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EC%88%98",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%202%25%20%EC%83%81%EC%8A%B9%ED%95%B4%205300%EC%84%A0%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EB%8F%84%203%25%EB%8C%80%E2%86%91",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-07",
-   "time": "16:14",
-   "title": "코스피, 등락 거듭 속 0.3% 내린 5,200대 마감…코스닥도 내려(종합)",
-   "source": "연합뉴스",
+   "date": "2026-12-08",
+   "time": "15:03",
+   "title": "외국계 순매수,도 상위종목(코스닥) 금액기준",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EB%93%B1%EB%9D%BD%20%EA%B1%B0%EB%93%AD%20%EC%86%8D%200.3%25%20%EB%82%B4%EB%A6%B0%205%2C200%EB%8C%80%20%EB%A7%88%EA%B0%90%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EB%8F%84%20%EB%82%B4%EB%A0%A4%28%EC%A2%85%ED%95%A9%29",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29%20%EA%B8%88%EC%95%A1%EA%B8%B0%EC%A4%80",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "14:20",
+   "title": "1억원 이상 매도체결 상위 20 종목(코스닥)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EB%8F%84%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-07",
-   "time": "15:56",
-   "title": "[마켓뷰] AI 악재에 투자 심리 회복 못 해…코스피, 소폭 하락",
-   "source": "조선경제i",
+   "date": "2026-12-08",
+   "time": "14:08",
+   "title": "삼전닉스 혼조 속 非반도체 약진…코스피 5200 회복",
+   "source": "머니투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%A7%88%EC%BC%93%EB%B7%B0%5D%20AI%20%EC%95%85%EC%9E%AC%EC%97%90%20%ED%88%AC%EC%9E%90%20%EC%8B%AC%EB%A6%AC%20%ED%9A%8C%EB%B3%B5%20%EB%AA%BB%20%ED%95%B4%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%86%8C%ED%8F%AD%20%ED%95%98%EB%9D%BD",
-   "impact": "주의",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4%20%ED%98%BC%EC%A1%B0%20%EC%86%8D%20%E9%9D%9E%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%95%BD%EC%A7%84%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%205200%20%ED%9A%8C%EB%B3%B5",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "13:24",
+   "title": "코스피, 강보합 전환…코스닥도 소폭 상승",
+   "source": "아시아 경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EA%B0%95%EB%B3%B4%ED%95%A9%20%EC%A0%84%ED%99%98%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EB%8F%84%20%EC%86%8C%ED%8F%AD%20%EC%83%81%EC%8A%B9",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "11:22",
+   "title": "코스피, 기관 매수에 강보합 전환…코스닥은 낙폭 축소",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EA%B8%B0%EA%B4%80%20%EB%A7%A4%EC%88%98%EC%97%90%20%EA%B0%95%EB%B3%B4%ED%95%A9%20%EC%A0%84%ED%99%98%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%20%EB%82%99%ED%8F%AD%20%EC%B6%95%EC%86%8C",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1140,7 +1141,7 @@
  "code": "277810",
  "name": "레인보우로보틱스",
  "market": "KOSDAQ",
- "as_of": "2026-12-07",
+ "as_of": "2026-12-08",
  "disclosures": [
   {
    "date": "2026-12-04",
@@ -1174,14 +1175,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-09",
-   -1288.0,
-   2074.0,
-   -50.0,
-   300500.0,
-   0.0555
-  ],
   [
    "2026-11-10",
    10911.0,
@@ -1333,6 +1326,14 @@
    141485.0,
    513000.0,
    0.0536
+  ],
+  [
+   "2026-12-07",
+   12124.0,
+   -6874.0,
+   -5104.0,
+   522000.0,
+   0.0545
   ]
  ],
  "tracked": true

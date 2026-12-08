@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-28",
-   147540.0
-  ],
-  [
    "2025-12-01",
    156398.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-07",
-   87100.0
+   87800.0
+  ],
+  [
+   "2026-12-08",
+   97400.0
   ]
  ],
  "price": {
-  "close": 87100.0,
-  "r1m": 0.03076923076923066,
-  "r3m": -0.18369259606373012,
-  "pos52": 0.06585245729274461,
+  "close": 97400.0,
+  "r1m": 0.15266272189349106,
+  "r3m": -0.07061068702290074,
+  "pos52": 0.12285080268058238,
   "hi52": 255907.0,
   "lo52": 75200.0,
-  "vol20": 407580.35,
-  "last_date": "2026-12-07"
+  "vol20": 407274.95,
+  "last_date": "2026-12-08"
  },
  "quarters": [
   {
@@ -1059,84 +1059,84 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 93834.0,
-  "per": 784.68,
-  "pbr": 5.34,
-  "dividend_yield": 0.0011,
+  "market_cap_eok": 104930.0,
+  "per": 877.48,
+  "pbr": 5.97,
+  "dividend_yield": 0.0012,
   "roe": 0.0067,
   "debt_ratio": 1.5709,
   "op_margin": 0.0215,
-  "cns_per": -725.83,
-  "cns_eps": -120.0,
-  "target": 131231.0,
-  "recomm": 3.92
+  "cns_per": -825.42,
+  "cns_eps": -118.0,
+  "target": 130786.0,
+  "recomm": 3.93
  },
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-07",
-   "time": "16:14",
-   "title": "코스피, 등락 거듭 속 0.3% 내린 5,200대 마감…코스닥도 내려(종합)",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EB%93%B1%EB%9D%BD%20%EA%B1%B0%EB%93%AD%20%EC%86%8D%200.3%25%20%EB%82%B4%EB%A6%B0%205%2C200%EB%8C%80%20%EB%A7%88%EA%B0%90%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EB%8F%84%20%EB%82%B4%EB%A0%A4%28%EC%A2%85%ED%95%A9%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "16:08",
-   "title": "AI 투심 위축 속 코스피 5220선 마감…코스닥도 0.58% 하락",
+   "date": "2026-12-08",
+   "time": "15:50",
+   "title": "코스피, 2% 상승해 5300선…코스닥도 3%대↑",
    "source": "아시아 경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=AI%20%ED%88%AC%EC%8B%AC%20%EC%9C%84%EC%B6%95%20%EC%86%8D%20%EC%BD%94%EC%8A%A4%ED%94%BC%205220%EC%84%A0%20%EB%A7%88%EA%B0%90%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EB%8F%84%200.58%25%20%ED%95%98%EB%9D%BD",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "15:40",
-   "title": "‘이젠 사이버 해킹까지 난리’ 요동치는 주가…결국 웃는 건 보안주? [투자360]",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%98%EC%9D%B4%EC%A0%A0%20%EC%82%AC%EC%9D%B4%EB%B2%84%20%ED%95%B4%ED%82%B9%EA%B9%8C%EC%A7%80%20%EB%82%9C%EB%A6%AC%E2%80%99%20%EC%9A%94%EB%8F%99%EC%B9%98%EB%8A%94%20%EC%A3%BC%EA%B0%80%E2%80%A6%EA%B2%B0%EA%B5%AD%20%EC%9B%83%EB%8A%94%20%EA%B1%B4%20%EB%B3%B4%EC%95%88%EC%A3%BC%3F%20%5B%ED%88%AC%EC%9E%90360%5D",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "15:03",
-   "title": "외국계 순매수,도 상위종목(코스닥) 금액기준",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29%20%EA%B8%88%EC%95%A1%EA%B8%B0%EC%A4%80",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%202%25%20%EC%83%81%EC%8A%B9%ED%95%B4%205300%EC%84%A0%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EB%8F%84%203%25%EB%8C%80%E2%86%91",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-07",
-   "time": "11:21",
-   "title": "코스피, 장중 반등해 5,300선 탈환 시도…코스닥도 상승 전환(종합)",
-   "source": "연합뉴스",
+   "date": "2026-12-08",
+   "time": "15:39",
+   "title": "코스피, 장 초반 하락 딛고 2%대 상승…5300선 회복",
+   "source": "한국경제신문",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%EC%A4%91%20%EB%B0%98%EB%93%B1%ED%95%B4%205%2C300%EC%84%A0%20%ED%83%88%ED%99%98%20%EC%8B%9C%EB%8F%84%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EB%8F%84%20%EC%83%81%EC%8A%B9%20%EC%A0%84%ED%99%98%28%EC%A2%85%ED%95%A9%29",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%20%EC%B4%88%EB%B0%98%20%ED%95%98%EB%9D%BD%20%EB%94%9B%EA%B3%A0%202%25%EB%8C%80%20%EC%83%81%EC%8A%B9%E2%80%A65300%EC%84%A0%20%ED%9A%8C%EB%B3%B5",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "15:05",
+   "title": "2차전지株 동반 '강세'…글로벌 전기차 배터리 양극재 수요 확대 기대감 [종목 NOW]",
+   "source": "파이낸셜",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=2%EC%B0%A8%EC%A0%84%EC%A7%80%E6%A0%AA%20%EB%8F%99%EB%B0%98%20%27%EA%B0%95%EC%84%B8%27%E2%80%A6%EA%B8%80%EB%A1%9C%EB%B2%8C%20%EC%A0%84%EA%B8%B0%EC%B0%A8%20%EB%B0%B0%ED%84%B0%EB%A6%AC%20%EC%96%91%EA%B7%B9%EC%9E%AC%20%EC%88%98%EC%9A%94%20%ED%99%95%EB%8C%80%20%EA%B8%B0%EB%8C%80%EA%B0%90%20%5B%EC%A2%85%EB%AA%A9%20NOW%5D",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-07",
-   "time": "10:10",
-   "title": "딜사이트S, ETF로 준비하는 ‘평생 연금 포트폴리오’… 박재호 전문가 전략 눈길",
-   "source": "딜사이트",
+   "date": "2026-12-08",
+   "time": "14:08",
+   "title": "코스피·코스닥 동반 반등…기관 매수에 오후장 상승폭 확대[fn오후시황]",
+   "source": "파이낸셜",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%94%9C%EC%82%AC%EC%9D%B4%ED%8A%B8S%2C%20ETF%EB%A1%9C%20%EC%A4%80%EB%B9%84%ED%95%98%EB%8A%94%20%E2%80%98%ED%8F%89%EC%83%9D%20%EC%97%B0%EA%B8%88%20%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4%E2%80%99%E2%80%A6%20%EB%B0%95%EC%9E%AC%ED%98%B8%20%EC%A0%84%EB%AC%B8%EA%B0%80%20%EC%A0%84%EB%9E%B5%20%EB%88%88%EA%B8%B8",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%C2%B7%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EB%8F%99%EB%B0%98%20%EB%B0%98%EB%93%B1%E2%80%A6%EA%B8%B0%EA%B4%80%20%EB%A7%A4%EC%88%98%EC%97%90%20%EC%98%A4%ED%9B%84%EC%9E%A5%20%EC%83%81%EC%8A%B9%ED%8F%AD%20%ED%99%95%EB%8C%80%5Bfn%EC%98%A4%ED%9B%84%EC%8B%9C%ED%99%A9%5D",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "14:08",
+   "title": "삼전닉스 혼조 속 非반도체 약진…코스피 5200 회복",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4%20%ED%98%BC%EC%A1%B0%20%EC%86%8D%20%E9%9D%9E%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%95%BD%EC%A7%84%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%205200%20%ED%9A%8C%EB%B3%B5",
    "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "14:01",
+   "title": "(주)에코프로비엠 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(상승)",
+   "source": "공시",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EC%97%90%EC%BD%94%ED%94%84%EB%A1%9C%EB%B9%84%EC%97%A0%20%EC%A3%BC%EC%8B%9D%EC%84%A0%EB%AC%BC%E3%86%8D%EC%A3%BC%EC%8B%9D%EC%98%B5%EC%85%98%202%EB%8B%A8%EA%B3%84%20%EA%B0%80%EA%B2%A9%EC%A0%9C%ED%95%9C%ED%8F%AD%20%ED%99%95%EB%8C%80%EC%9A%94%EA%B1%B4%20%EB%8F%84%EB%8B%AC%28%EC%83%81%EC%8A%B9%29",
+   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1144,8 +1144,13 @@
  "code": "247540",
  "name": "에코프로비엠",
  "market": "KOSDAQ GLOBAL",
- "as_of": "2026-12-07",
+ "as_of": "2026-12-08",
  "disclosures": [
+  {
+   "date": "2026-12-08",
+   "title": "(주)에코프로비엠 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(상승)",
+   "id": 217726530
+  },
   {
    "date": "2026-11-27",
    "title": "(주)에코프로비엠 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(상승)",
@@ -1170,22 +1175,9 @@
    "date": "2026-11-24",
    "title": "(주)에코프로비엠 (정정)타법인주식및출자증권취득결정",
    "id": 200119998
-  },
-  {
-   "date": "2026-11-24",
-   "title": "(주)에코프로비엠 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(상승)",
-   "id": 199763646
   }
  ],
  "flows": [
-  [
-   "2026-11-09",
-   -64027.0,
-   -88265.0,
-   151182.0,
-   75800.0,
-   0.1369
-  ],
   [
    "2026-11-10",
    -20215.0,
@@ -1337,6 +1329,14 @@
    89713.0,
    90000.0,
    0.1427
+  ],
+  [
+   "2026-12-07",
+   -31030.0,
+   -54876.0,
+   85376.0,
+   87800.0,
+   0.1421
   ]
  ],
  "tracked": true

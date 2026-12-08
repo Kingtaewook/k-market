@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-28",
-   111900.0
-  ],
-  [
    "2025-12-01",
    111100.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-07",
-   118000.0
+   118400.0
+  ],
+  [
+   "2026-12-08",
+   119000.0
   ]
  ],
  "price": {
-  "close": 118000.0,
-  "r1m": -0.06571654790182102,
-  "r3m": -0.3655913978494624,
-  "pos52": 0.11014788373278939,
+  "close": 119000.0,
+  "r1m": -0.05779889152810769,
+  "r3m": -0.3497267759562842,
+  "pos52": 0.11524732279449261,
   "hi52": 292500.0,
   "lo52": 96400.0,
-  "vol20": 165075.55,
-  "last_date": "2026-12-07"
+  "vol20": 163805.45,
+  "last_date": "2026-12-08"
  },
  "quarters": [
   {
@@ -1059,21 +1059,65 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 25013.0,
-  "per": 32.79,
-  "pbr": 4.22,
-  "dividend_yield": 0.006999999999999999,
+  "market_cap_eok": 25224.0,
+  "per": 33.06,
+  "pbr": 4.26,
+  "dividend_yield": 0.0072,
   "roe": 0.1381,
   "debt_ratio": 0.1207,
   "op_margin": 0.3043,
-  "cns_per": 29.85,
-  "cns_eps": 3953.0,
-  "target": 210000.0,
+  "cns_per": 30.48,
+  "cns_eps": 3904.0,
+  "target": 208000.0,
   "recomm": 4.0
  },
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-08",
+   "time": "12:46",
+   "title": "경기도일자리재단, AI 기반 ‘경력번역기’ 직업상담 우수사례 대상",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B2%BD%EA%B8%B0%EB%8F%84%EC%9D%BC%EC%9E%90%EB%A6%AC%EC%9E%AC%EB%8B%A8%2C%20AI%20%EA%B8%B0%EB%B0%98%20%E2%80%98%EA%B2%BD%EB%A0%A5%EB%B2%88%EC%97%AD%EA%B8%B0%E2%80%99%20%EC%A7%81%EC%97%85%EC%83%81%EB%8B%B4%20%EC%9A%B0%EC%88%98%EC%82%AC%EB%A1%80%20%EB%8C%80%EC%83%81",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "10:03",
+   "title": "자사주 소각 의무화 9개월…상장사 75% 한 주도 안 없앴다",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9E%90%EC%82%AC%EC%A3%BC%20%EC%86%8C%EA%B0%81%20%EC%9D%98%EB%AC%B4%ED%99%94%209%EA%B0%9C%EC%9B%94%E2%80%A6%EC%83%81%EC%9E%A5%EC%82%AC%2075%25%20%ED%95%9C%20%EC%A3%BC%EB%8F%84%20%EC%95%88%20%EC%97%86%EC%95%B4%EB%8B%A4",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "09:06",
+   "title": "피에스케이홀딩스(031980) -4.12%, ISC -3.81%, 유니테스트 -3.43%, 한미반도체 -3.40%, 져스텍 -3.39%",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%94%BC%EC%97%90%EC%8A%A4%EC%BC%80%EC%9D%B4%ED%99%80%EB%94%A9%EC%8A%A4%28031980%29%20-4.12%25%2C%20ISC%20-3.81%25%2C%20%EC%9C%A0%EB%8B%88%ED%85%8C%EC%8A%A4%ED%8A%B8%20-3.43%25%2C%20%ED%95%9C%EB%AF%B8%EB%B0%98%EB%8F%84%EC%B2%B4%20-3.",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "08:31",
+   "title": "전일자 주요 지분 변동 공시",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A0%84%EC%9D%BC%EC%9E%90%20%EC%A3%BC%EC%9A%94%20%EC%A7%80%EB%B6%84%20%EB%B3%80%EB%8F%99%20%EA%B3%B5%EC%8B%9C",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-08",
    "time": "08:12",
@@ -1095,55 +1139,12 @@
    "impact": "중립",
    "auto": true,
    "kind": "공시"
-  },
-  {
-   "date": "2026-12-07",
-   "time": null,
-   "title": "주식등의대량보유상황보고서(약식)",
-   "source": "DART 공시",
-   "summary": "GICPrivateLimited",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000257",
-   "impact": "중립",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "16:08",
-   "title": "AI 투심 위축 속 코스피 5220선 마감…코스닥도 0.58% 하락",
-   "source": "아시아 경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=AI%20%ED%88%AC%EC%8B%AC%20%EC%9C%84%EC%B6%95%20%EC%86%8D%20%EC%BD%94%EC%8A%A4%ED%94%BC%205220%EC%84%A0%20%EB%A7%88%EA%B0%90%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EB%8F%84%200.58%25%20%ED%95%98%EB%9D%BD",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-06",
-   "time": "16:05",
-   "title": "AI 칩 검사 부품 수요 이끌어…수출액 역대 최대",
-   "source": "한국경제",
-   "summary": "반도체 테스트 솔루션 기업 아이에스시(ISC·대표 김정렬·사진)가 ‘1억불 수출의 탑’을 수상했다. 인공지능(AI) 인프라 투자 열풍에 맞춰 사업구조를 재편하고 연구개발(R&D)에 주력한 결과다. 아이에스시는 2001년 설립된 이후 전자 및 자동차...",
-   "url": "https://n.news.naver.com/mnews/article/015/0005362444",
-   "impact": "긍정",
-   "auto": true
-  },
-  {
-   "date": "2026-12-04",
-   "time": "18:45",
-   "title": "[더벨]ISC, 무역의 날 '1억불 수출의 탑' 수상",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%8D%94%EB%B2%A8%5DISC%2C%20%EB%AC%B4%EC%97%AD%EC%9D%98%20%EB%82%A0%20%271%EC%96%B5%EB%B6%88%20%EC%88%98%EC%B6%9C%EC%9D%98%20%ED%83%91%27%20%EC%88%98%EC%83%81",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "095340",
  "name": "ISC",
  "market": "KOSDAQ",
- "as_of": "2026-12-07",
+ "as_of": "2026-12-08",
  "disclosures": [
   {
    "date": "2026-12-07",
@@ -1159,14 +1160,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-09",
-   -29438.0,
-   34183.0,
-   -4823.0,
-   123500.0,
-   0.2673
-  ],
   [
    "2026-11-10",
    -58031.0,
@@ -1318,6 +1311,14 @@
    66789.0,
    124300.0,
    0.26030000000000003
+  ],
+  [
+   "2026-12-07",
+   -22462.0,
+   5655.0,
+   16704.0,
+   118400.0,
+   0.2588
   ]
  ],
  "tracked": true

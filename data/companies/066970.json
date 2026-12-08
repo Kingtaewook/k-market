@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-28",
-   125200.0
-  ],
-  [
    "2025-12-01",
    128100.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-07",
-   69700.0
+   70500.0
+  ],
+  [
+   "2026-12-08",
+   76700.0
   ]
  ],
  "price": {
-  "close": 69700.0,
-  "r1m": -0.08650065530799478,
-  "r3m": -0.39126637554585153,
-  "pos52": 0.041949413942011106,
+  "close": 76700.0,
+  "r1m": 0.005242463958060384,
+  "r3m": -0.32541776605101147,
+  "pos52": 0.0851326341764343,
   "hi52": 225000.0,
   "lo52": 62900.0,
-  "vol20": 394989.5,
-  "last_date": "2026-12-07"
+  "vol20": 392919.1,
+  "last_date": "2026-12-08"
  },
  "quarters": [
   {
@@ -1059,12 +1059,12 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 28359.0,
-  "pbr": 3.7,
+  "market_cap_eok": 31208.0,
+  "pbr": 4.07,
   "roe": -0.4279,
   "debt_ratio": 3.7232,
   "op_margin": -0.030299999999999997,
-  "cns_per": -31.16,
+  "cns_per": -34.29,
   "cns_eps": -2237.0,
   "target": 163000.0,
   "recomm": 3.94
@@ -1074,7 +1074,62 @@
  "news": [
   {
    "date": "2026-12-08",
-   "time": "06:40",
+   "time": "14:43",
+   "title": "오후장★테마동향",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%ED%9B%84%EC%9E%A5%E2%98%85%ED%85%8C%EB%A7%88%EB%8F%99%ED%96%A5",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "12:39",
+   "title": "(주)엘앤에프 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(상승)",
+   "source": "공시",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EC%97%98%EC%95%A4%EC%97%90%ED%94%84%20%EC%A3%BC%EC%8B%9D%EC%84%A0%EB%AC%BC%E3%86%8D%EC%A3%BC%EC%8B%9D%EC%98%B5%EC%85%98%202%EB%8B%A8%EA%B3%84%20%EA%B0%80%EA%B2%A9%EC%A0%9C%ED%95%9C%ED%8F%AD%20%ED%99%95%EB%8C%80%EC%9A%94%EA%B1%B4%20%EB%8F%84%EB%8B%AC%28%EC%83%81%EC%8A%B9%29",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "11:22",
+   "title": "\"내 주식 모처럼 빨간불인데\"…증권가 경고 나선 까닭 [종목+]",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%22%EB%82%B4%20%EC%A3%BC%EC%8B%9D%20%EB%AA%A8%EC%B2%98%EB%9F%BC%20%EB%B9%A8%EA%B0%84%EB%B6%88%EC%9D%B8%EB%8D%B0%22%E2%80%A6%EC%A6%9D%EA%B6%8C%EA%B0%80%20%EA%B2%BD%EA%B3%A0%20%EB%82%98%EC%84%A0%20%EA%B9%8C%EB%8B%AD%20%5B%EC%A2%85%EB%AA%A9%2B%5D",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "11:00",
+   "title": "테슬라?스페이스X, 3.6조 달러 초대형 합병 무산",
+   "source": "서울경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%85%8C%EC%8A%AC%EB%9D%BC%3F%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4X%2C%203.6%EC%A1%B0%20%EB%8B%AC%EB%9F%AC%20%EC%B4%88%EB%8C%80%ED%98%95%20%ED%95%A9%EB%B3%91%20%EB%AC%B4%EC%82%B0",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "11:00",
+   "title": "기업 노린 글로벌 랜섬웨어 71% 급증…제조업 보안 비상",
+   "source": "서울경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B8%B0%EC%97%85%20%EB%85%B8%EB%A6%B0%20%EA%B8%80%EB%A1%9C%EB%B2%8C%20%EB%9E%9C%EC%84%AC%EC%9B%A8%EC%96%B4%2071%25%20%EA%B8%89%EC%A6%9D%E2%80%A6%EC%A0%9C%EC%A1%B0%EC%97%85%20%EB%B3%B4%EC%95%88%20%EB%B9%84%EC%83%81",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "08:32",
    "title": "해킹에 15개 공장 ‘STOP’…LG엔솔, 보안 사고에 수주 행진 막히나 [biz-플러스]",
    "source": "서울경제",
    "summary": "",
@@ -1082,67 +1137,12 @@
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-05",
-   "time": "06:41",
-   "title": "\"간만에 달린다\" 주가 30% 뛰었는데...급제동? 다음주 변수는[김근희의 증시랩업]",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%22%EA%B0%84%EB%A7%8C%EC%97%90%20%EB%8B%AC%EB%A6%B0%EB%8B%A4%22%20%EC%A3%BC%EA%B0%80%2030%25%20%EB%9B%B0%EC%97%88%EB%8A%94%EB%8D%B0...%EA%B8%89%EC%A0%9C%EB%8F%99%3F%20%EB%8B%A4%EC%9D%8C%EC%A3%BC%20%EB%B3%80%EC%88%98%EB%8A%94%5B%EA%B9%80%EA%B7%BC%ED%9D%AC%EC%9D%98%20%EC%A6%9D%EC%8B%9C%EB%9E%A9%EC%97%85%5D",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-04",
-   "time": "11:06",
-   "title": "코스피 상승률 상위 20종목(직전 30분 기준)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%83%81%EC%8A%B9%EB%A5%A0%20%EC%83%81%EC%9C%84%2020%EC%A2%85%EB%AA%A9%28%EC%A7%81%EC%A0%84%2030%EB%B6%84%20%EA%B8%B0%EC%A4%80%29",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-04",
-   "time": "10:18",
-   "title": "[장중수급포착] 엘앤에프, 외국인/기관 동시 순매수… 주가 +3.05%",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20%EC%97%98%EC%95%A4%EC%97%90%ED%94%84%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8/%EA%B8%B0%EA%B4%80%20%EB%8F%99%EC%8B%9C%20%EC%88%9C%EB%A7%A4%EC%88%98%E2%80%A6%20%EC%A3%BC%EA%B0%80%20%2B3.05%25",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-03",
-   "time": null,
-   "title": "불성실공시법인지정예고",
-   "source": "DART 공시",
-   "summary": "유가증권시장본부",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800778",
-   "impact": "주의",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-12-03",
-   "time": null,
-   "title": "[기재정정]주요사항보고서(전환사채권발행결정)",
-   "source": "DART 공시",
-   "summary": "엘앤에프",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000450",
-   "impact": "주의",
-   "auto": true,
-   "kind": "공시"
   }
  ],
  "code": "066970",
  "name": "엘앤에프",
  "market": "KOSPI",
- "as_of": "2026-12-07",
+ "as_of": "2026-12-08",
  "disclosures": [
   {
    "date": "2026-12-03",
@@ -1158,14 +1158,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-09",
-   -8554.0,
-   -17904.0,
-   28102.0,
-   69900.0,
-   0.14679999999999999
-  ],
   [
    "2026-11-10",
    86443.0,
@@ -1317,6 +1309,14 @@
    -75611.0,
    70100.0,
    0.1505
+  ],
+  [
+   "2026-12-07",
+   2043.0,
+   6069.0,
+   -7078.0,
+   70500.0,
+   0.1514
   ]
  ],
  "tracked": true

@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-28",
-   175700.0
-  ],
-  [
    "2025-12-01",
    170400.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-07",
-   69600.0
+   70300.0
+  ],
+  [
+   "2026-12-08",
+   68900.0
   ]
  ],
  "price": {
-  "close": 69600.0,
-  "r1m": -0.025210084033613467,
-  "r3m": -0.4528301886792453,
-  "pos52": 0.05725699067909454,
+  "close": 68900.0,
+  "r1m": -0.03501400560224088,
+  "r3m": -0.45447347585114806,
+  "pos52": 0.05415002219263205,
   "hi52": 282000.0,
   "lo52": 56700.0,
-  "vol20": 419653.15,
-  "last_date": "2026-12-07"
+  "vol20": 426803.45,
+  "last_date": "2026-12-08"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 75963.0,
-  "per": 9.67,
-  "pbr": 2.12,
-  "dividend_yield": 0.0087,
+  "market_cap_eok": 75199.0,
+  "per": 9.57,
+  "pbr": 2.1,
+  "dividend_yield": 0.0086,
   "roe": 0.243,
   "debt_ratio": 1.4816,
   "op_margin": 0.1525,
-  "cns_per": 9.6,
+  "cns_per": 9.5,
   "cns_eps": 7252.0,
   "target": 153573.0,
   "recomm": 4.0
@@ -1076,71 +1076,74 @@
  "news": [
   {
    "date": "2026-12-08",
-   "time": "07:56",
-   "title": "레인보우 손잡은 현대로템, 3000억 베팅한 LIG D&A…'로봇개' 맞대결",
-   "source": "뉴스1",
-   "summary": "군의 다족보행로봇(로봇개) 구매 사업을 두고 삼성전자 자회사 레인보우로보틱스와 손잡은 현대로템(064350)과 미국 로봇기업 인수에 3000억 원 수준을 투자한 LIG 디펜스&에어로스페이스(079550·LIG D&A)가 맞붙을 전망이다. 현대로템은 육군에 납품한...",
-   "url": "https://n.news.naver.com/mnews/article/421/0009331830",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-08",
-   "time": "06:00",
-   "title": "세계 방산기업 매출 사상 최대… 韓기업 중 KAI만 ‘역성장’",
-   "source": "서울경제",
+   "time": "15:26",
+   "title": "[카드] 'K-DEX 참가' 현대로템, 그룹 방산 부문 시너지 강조",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%84%B8%EA%B3%84%20%EB%B0%A9%EC%82%B0%EA%B8%B0%EC%97%85%20%EB%A7%A4%EC%B6%9C%20%EC%82%AC%EC%83%81%20%EC%B5%9C%EB%8C%80%E2%80%A6%20%E9%9F%93%EA%B8%B0%EC%97%85%20%EC%A4%91%20KAI%EB%A7%8C%20%E2%80%98%EC%97%AD%EC%84%B1%EC%9E%A5%E2%80%99",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%B9%B4%EB%93%9C%5D%20%27K-DEX%20%EC%B0%B8%EA%B0%80%27%20%ED%98%84%EB%8C%80%EB%A1%9C%ED%85%9C%2C%20%EA%B7%B8%EB%A3%B9%20%EB%B0%A9%EC%82%B0%20%EB%B6%80%EB%AC%B8%20%EC%8B%9C%EB%84%88%EC%A7%80%20%EA%B0%95%EC%A1%B0",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-08",
-   "time": "05:00",
-   "title": "[단독] 현대위아, 특수사업부 직원 전적 동의 착수…미래사업 재편 마무리 수순",
+   "time": "15:10",
+   "title": "[르포] K2·K9 넘어 AI·무인전력으로…K-방산, 미래 전장 주도권 경쟁",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%A5%B4%ED%8F%AC%5D%20K2%C2%B7K9%20%EB%84%98%EC%96%B4%20AI%C2%B7%EB%AC%B4%EC%9D%B8%EC%A0%84%EB%A0%A5%EC%9C%BC%EB%A1%9C%E2%80%A6K-%EB%B0%A9%EC%82%B0%2C%20%EB%AF%B8%EB%9E%98%20%EC%A0%84%EC%9E%A5%20%EC%A3%BC%EB%8F%84%EA%B6%8C%20%EA%B2%BD%EC%9F%81",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "15:06",
+   "title": "K9·K2 넘어 '미래 전장' 판다…K-방산, 통합 솔루션으로 수출 영토 넓힌다 [K-DEX 가보니]",
    "source": "이투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%8B%A8%EB%8F%85%5D%20%ED%98%84%EB%8C%80%EC%9C%84%EC%95%84%2C%20%ED%8A%B9%EC%88%98%EC%82%AC%EC%97%85%EB%B6%80%20%EC%A7%81%EC%9B%90%20%EC%A0%84%EC%A0%81%20%EB%8F%99%EC%9D%98%20%EC%B0%A9%EC%88%98%E2%80%A6%EB%AF%B8%EB%9E%98%EC%82%AC%EC%97%85%20%EC%9E%AC%ED%8E%B8%20%EB%A7%88%EB%AC%B4%EB%A6%AC%20%EC%88%98%EC%88%9C",
+   "url": "https://search.naver.com/search.naver?where=news&query=K9%C2%B7K2%20%EB%84%98%EC%96%B4%20%27%EB%AF%B8%EB%9E%98%20%EC%A0%84%EC%9E%A5%27%20%ED%8C%90%EB%8B%A4%E2%80%A6K-%EB%B0%A9%EC%82%B0%2C%20%ED%86%B5%ED%95%A9%20%EC%86%94%EB%A3%A8%EC%85%98%EC%9C%BC%EB%A1%9C%20%EC%88%98%EC%B6%9C%20%EC%98%81%ED%86%A0%20%EB%84%93%ED%9E%8C%EB%8B%A4%20%5BK-DEX%20%EA%B0%80%EB%B3%B4%EB%8B%88%5D",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-07",
-   "time": "16:48",
-   "title": "우주산업 경쟁력 강화 간담회",
-   "source": "연합뉴스",
-   "summary": "이용배 현대로템 대표이사(왼쪽부터)와 오태석 우주항공청장, 이부환 한화에어로스페이스 대표이사가 7일 서울 종로구 정부서울청사에서 열린 우주산업 경쟁력 강화 간담회에 참석하고 있다. 2026.12.7",
-   "url": "https://n.news.naver.com/mnews/article/001/0016484947",
+   "date": "2026-12-08",
+   "time": "13:57",
+   "title": "[르포] 전차 옆엔 무인로봇, 하늘엔 AI 조종사…K-방산이 그리는 미래 전장 [K-DEX 가보니]",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%A5%B4%ED%8F%AC%5D%20%EC%A0%84%EC%B0%A8%20%EC%98%86%EC%97%94%20%EB%AC%B4%EC%9D%B8%EB%A1%9C%EB%B4%87%2C%20%ED%95%98%EB%8A%98%EC%97%94%20AI%20%EC%A1%B0%EC%A2%85%EC%82%AC%E2%80%A6K-%EB%B0%A9%EC%82%B0%EC%9D%B4%20%EA%B7%B8%EB%A6%AC%EB%8A%94%20%EB%AF%B8%EB%9E%98%20%EC%A0%84%EC%9E%A5%20%5BK-DEX%20%EA%B0%80%EB%B3%B4%EB%8B%88%5D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "12:42",
+   "title": "\"저스트 캔 두!\" 외친 이용배 현대로템 사장…\"K-방산 수요 지속\"",
+   "source": "디지털데일리",
+   "summary": "이용배 현대로템 사장이 내년 방산 수출 확대에 대한 자신감을 내비쳤다. 이용배 사장은 8일 경기 고양시 킨텍스에서 개막한 '대한민국 국제지상군방위산업전(K-DEX 2026)'에서 <디지털데일리>와 만나 폴란드 외 추가 수출 기대감에 대해 \"We can do it...",
+   "url": "https://n.news.naver.com/mnews/article/138/0002251339",
    "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-12-07",
-   "time": "16:43",
-   "title": "인사하는 현대로템-한화에어로스페이스 대표이사",
+   "date": "2026-12-08",
+   "time": "11:41",
+   "title": "기아\u001a현대로템, 'K-DEX 2026' 참가…현대차그룹 방산 기술 총집결",
    "source": "연합뉴스",
-   "summary": "이용배 현대로템 대표이사(왼쪽)와 이부환 한화에어로스페이스 대표이사가 7일 서울 종로구 정부서울청사에서 열린 우주산업 경쟁력 강화 간담회에서 인사하고 있다. 2026.12.7",
-   "url": "https://n.news.naver.com/mnews/article/001/0016484928",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B8%B0%EC%95%84%1A%ED%98%84%EB%8C%80%EB%A1%9C%ED%85%9C%2C%20%27K-DEX%202026%27%20%EC%B0%B8%EA%B0%80%E2%80%A6%ED%98%84%EB%8C%80%EC%B0%A8%EA%B7%B8%EB%A3%B9%20%EB%B0%A9%EC%82%B0%20%EA%B8%B0%EC%88%A0%20%EC%B4%9D%EC%A7%91%EA%B2%B0",
    "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-07",
-   "time": "16:09",
-   "title": "현대로템·LIG D&A, '군용 로봇개' 수주전서 맞붙는다",
-   "source": "데일리안",
-   "summary": "현대로템과 LIG 디펜스앤에어로스페이스(LIG D&A)가 군용 다족보행로봇(로봇개) 시장에서 맞붙을 전망이다. 전차와 유도무기 등 기존 무기체계 사업에서 협력해온 두 기업이 차세대 무인전투체계 시장에서는 경쟁자로 만나는 셈이다. 7일 방산업계에...",
-   "url": "https://n.news.naver.com/mnews/article/119/0003163500",
-   "impact": "긍정",
-   "auto": true
+   "auto": true,
+   "kind": "뉴스"
   }
  ],
  "code": "064350",
  "name": "현대로템",
  "market": "KOSPI",
- "as_of": "2026-12-07",
+ "as_of": "2026-12-08",
  "disclosures": [
   {
    "date": "2026-12-03",
@@ -1174,14 +1177,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-09",
-   -22768.0,
-   53580.0,
-   -33779.0,
-   69500.0,
-   0.3924
-  ],
   [
    "2026-11-10",
    43268.0,
@@ -1331,6 +1326,14 @@
    -57448.0,
    4392.0,
    53749.0,
+   70300.0,
+   0.3899
+  ],
+  [
+   "2026-12-07",
+   7709.0,
+   -9942.0,
+   2285.0,
    70300.0,
    0.3899
   ]

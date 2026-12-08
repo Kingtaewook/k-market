@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-28",
-   25550.0
-  ],
-  [
    "2025-12-01",
    25500.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-07",
-   67400.0
+   67700.0
+  ],
+  [
+   "2026-12-08",
+   68700.0
   ]
  ],
  "price": {
-  "close": 67400.0,
-  "r1m": 0.09951060358890707,
-  "r3m": 0.40416666666666656,
-  "pos52": 0.9384941675503712,
+  "close": 68700.0,
+  "r1m": 0.12071778140293632,
+  "r3m": 0.39776195320447605,
+  "pos52": 0.9660657476139979,
   "hi52": 70300.0,
   "lo52": 23150.0,
-  "vol20": 2346350.55,
-  "last_date": "2026-12-07"
+  "vol20": 2327572.6,
+  "last_date": "2026-12-08"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 132104.0,
-  "per": 17.87,
-  "pbr": 2.6,
-  "dividend_yield": 0.011899999999999999,
+  "market_cap_eok": 134652.0,
+  "per": 18.21,
+  "pbr": 2.65,
+  "dividend_yield": 0.011699999999999999,
   "roe": 0.1536,
   "debt_ratio": 1.2987,
   "op_margin": 0.172,
-  "cns_per": 15.15,
+  "cns_per": 15.44,
   "cns_eps": 4449.0,
   "target": 82455.0,
   "recomm": 4.0
@@ -1074,6 +1074,60 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-08",
+   "time": "15:03",
+   "title": "외국계 순매수,도 상위종목(코스피) 수량기준",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29%20%EC%88%98%EB%9F%89%EA%B8%B0%EC%A4%80",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "11:33",
+   "title": "10대 건설사 직원 3106명 줄었다… 플랜트 수주 한파 직격탄",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=10%EB%8C%80%20%EA%B1%B4%EC%84%A4%EC%82%AC%20%EC%A7%81%EC%9B%90%203106%EB%AA%85%20%EC%A4%84%EC%97%88%EB%8B%A4%E2%80%A6%20%ED%94%8C%EB%9E%9C%ED%8A%B8%20%EC%88%98%EC%A3%BC%20%ED%95%9C%ED%8C%8C%20%EC%A7%81%EA%B2%A9%ED%83%84",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "10:33",
+   "title": "[리포트 브리핑]삼성E&A, '모든 것이 청신호!' 목표가 85,000원 - 유안타증권",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%A6%AC%ED%8F%AC%ED%8A%B8%20%EB%B8%8C%EB%A6%AC%ED%95%91%5D%EC%82%BC%EC%84%B1E%26A%2C%20%27%EB%AA%A8%EB%93%A0%20%EA%B2%83%EC%9D%B4%20%EC%B2%AD%EC%8B%A0%ED%98%B8%21%27%20%EB%AA%A9%ED%91%9C%EA%B0%80%2085%2C000%EC%9B%90%20-%20%EC%9C%A0%EC%95%88%ED%83%80%EC%A6%9D%EA%B6%8C",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "09:49",
+   "title": "삼성E&A, 그룹사 투자·해외 수주 확대 기대…목표가↑-유안타",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1E%26A%2C%20%EA%B7%B8%EB%A3%B9%EC%82%AC%20%ED%88%AC%EC%9E%90%C2%B7%ED%95%B4%EC%99%B8%20%EC%88%98%EC%A3%BC%20%ED%99%95%EB%8C%80%20%EA%B8%B0%EB%8C%80%E2%80%A6%EB%AA%A9%ED%91%9C%EA%B0%80%E2%86%91-%EC%9C%A0%EC%95%88%ED%83%80",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "09:19",
+   "title": "유안타證 \"삼성E&A, 연간 수주 가이던스 12조→19조원 상향…목표가↑...",
+   "source": "뉴시스",
+   "summary": "유안타증권은 8일 삼성E&A에 대해 올해 연간 수주 가이던스가 12조원에서 19조원으로 상향 조정되고, 향후 추가 수주와 실적 추정치 상향 가능성도 충분하다고 분석했다. 이에 목표주가를 8만5000원으로 상향, 투자의견은 '매수'를 유지했다....",
+   "url": "https://n.news.naver.com/mnews/article/003/0014369245",
+   "impact": "긍정",
+   "auto": true
+  },
   {
    "date": "2026-12-08",
    "time": "08:18",
@@ -1084,65 +1138,12 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "06:01",
-   "title": "10대 건설사 넘은 '해외수주 3인방'…플랜트·병원서 잭팟",
-   "source": "아이뉴스24",
-   "summary": "국내 기업의 올해 해외건설 수주액은 한국수력원자력 실적을 제외하면 지난해보다 증가한 것으로 나타났다. 삼성E&A와 삼성중공업, 쌍용건설이 화공플랜트와 해양플랜트 등 주력 공종에서 대형 프로젝트를 잇달아 확보한 결과다. 중동 정세...",
-   "url": "https://n.news.naver.com/mnews/article/031/0001081972",
-   "impact": "긍정",
-   "auto": true
-  },
-  {
-   "date": "2026-12-08",
-   "time": "06:00",
-   "title": "삼성 반도체 ‘웨이퍼 이송장치’ 설계도 유출... 쟁점은 ‘산업기술’ 인정 여부",
-   "source": "조선경제i",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%E2%80%98%EC%9B%A8%EC%9D%B4%ED%8D%BC%20%EC%9D%B4%EC%86%A1%EC%9E%A5%EC%B9%98%E2%80%99%20%EC%84%A4%EA%B3%84%EB%8F%84%20%EC%9C%A0%EC%B6%9C...%20%EC%9F%81%EC%A0%90%EC%9D%80%20%E2%80%98%EC%82%B0%EC%97%85%EA%B8%B0%EC%88%A0%E2%80%99%20%EC%9D%B8%EC%A0%95%20%EC%97%AC%EB%B6%80",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "17:01",
-   "title": "삼성E&A가 띄운 연말 '잭팟' 기대감… 해외건설 다음 '빅딜'은?",
-   "source": "머니투데이",
-   "summary": "삼성E&A가 3.6조원 규모의 수주 잭팟을 터트린 가운데 다른 국내 대형 건설사들도 연말 대형 프로젝트 수주에 속도를 내고 있다. 현대건설과 대우건설이 참여를 추진 중인 LNG(액화천연가스) 사업의 최종투자결정이 이달 예정돼 있고 차세대...",
-   "url": "https://n.news.naver.com/mnews/article/008/0005451849",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-07",
-   "time": "09:21",
-   "title": "삼성전자 현금 20조 '빅딜' 임박했나…일제히 들썩인 종목들",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%ED%98%84%EA%B8%88%2020%EC%A1%B0%20%27%EB%B9%85%EB%94%9C%27%20%EC%9E%84%EB%B0%95%ED%96%88%EB%82%98%E2%80%A6%EC%9D%BC%EC%A0%9C%ED%9E%88%20%EB%93%A4%EC%8D%A9%EC%9D%B8%20%EC%A2%85%EB%AA%A9%EB%93%A4",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-04",
-   "time": "17:08",
-   "title": "증시요약(7) - 기술적 분석 특징주 A(코스피)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%8B%9C%EC%9A%94%EC%95%BD%287%29%20-%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20A%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "028050",
  "name": "삼성E&A",
  "market": "KOSPI",
- "as_of": "2026-12-07",
+ "as_of": "2026-12-08",
  "disclosures": [
   {
    "date": "2026-12-03",
@@ -1152,14 +1153,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-09",
-   -185631.0,
-   98397.0,
-   -164165.0,
-   60500.0,
-   0.4114
-  ],
   [
    "2026-11-10",
    -225171.0,
@@ -1311,6 +1304,14 @@
    -519870.0,
    67100.0,
    0.40619999999999995
+  ],
+  [
+   "2026-12-07",
+   -59076.0,
+   -80411.0,
+   -107305.0,
+   67700.0,
+   0.406
   ]
  ],
  "tracked": true

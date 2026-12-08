@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-11-28",
-   67000.0
-  ],
-  [
    "2025-12-01",
    64100.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-07",
-   80800.0
+   81600.0
+  ],
+  [
+   "2026-12-08",
+   81900.0
   ]
  ],
  "price": {
-  "close": 80800.0,
-  "r1m": 0.03192848020434225,
-  "r3m": -0.36327817178881006,
-  "pos52": 0.12173263629574309,
+  "close": 81900.0,
+  "r1m": 0.04597701149425282,
+  "r3m": -0.37671232876712324,
+  "pos52": 0.1299477221807319,
   "hi52": 198400.0,
   "lo52": 64500.0,
-  "vol20": 414229.2,
-  "last_date": "2026-12-07"
+  "vol20": 393434.05,
+  "last_date": "2026-12-08"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 89975.0,
-  "per": 20.51,
-  "pbr": 1.01,
-  "dividend_yield": 0.0101,
+  "market_cap_eok": 91200.0,
+  "per": 20.79,
+  "pbr": 1.02,
+  "dividend_yield": 0.009899999999999999,
   "roe": 0.0518,
   "debt_ratio": 1.4953,
   "op_margin": 0.0355,
-  "cns_per": 20.53,
+  "cns_per": 20.81,
   "cns_eps": 3935.0,
   "target": 137522.0,
   "recomm": 3.96
@@ -1076,73 +1076,73 @@
  "news": [
   {
    "date": "2026-12-08",
-   "time": "08:18",
-   "title": "\"美 전력 인프라 빗장 풀렸다\"…건설주 다시 '들썩' [종목+]",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%22%E7%BE%8E%20%EC%A0%84%EB%A0%A5%20%EC%9D%B8%ED%94%84%EB%9D%BC%20%EB%B9%97%EC%9E%A5%20%ED%92%80%EB%A0%B8%EB%8B%A4%22%E2%80%A6%EA%B1%B4%EC%84%A4%EC%A3%BC%20%EB%8B%A4%EC%8B%9C%20%27%EB%93%A4%EC%8D%A9%27%20%5B%EC%A2%85%EB%AA%A9%2B%5D",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "05:30",
-   "title": "'SMR 선점' 뛰어든 K기업…\"확정 수주 없는 설비투자 경계해야\"",
+   "time": "14:50",
+   "title": "\"7단지도 단독입찰?\"…반환점 돈 '30조 목동 재건축' 경쟁입찰 제로",
    "source": "머니투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%27SMR%20%EC%84%A0%EC%A0%90%27%20%EB%9B%B0%EC%96%B4%EB%93%A0%20K%EA%B8%B0%EC%97%85%E2%80%A6%22%ED%99%95%EC%A0%95%20%EC%88%98%EC%A3%BC%20%EC%97%86%EB%8A%94%20%EC%84%A4%EB%B9%84%ED%88%AC%EC%9E%90%20%EA%B2%BD%EA%B3%84%ED%95%B4%EC%95%BC%22",
+   "url": "https://search.naver.com/search.naver?where=news&query=%227%EB%8B%A8%EC%A7%80%EB%8F%84%20%EB%8B%A8%EB%8F%85%EC%9E%85%EC%B0%B0%3F%22%E2%80%A6%EB%B0%98%ED%99%98%EC%A0%90%20%EB%8F%88%20%2730%EC%A1%B0%20%EB%AA%A9%EB%8F%99%20%EC%9E%AC%EA%B1%B4%EC%B6%95%27%20%EA%B2%BD%EC%9F%81%EC%9E%85%EC%B0%B0%20%EC%A0%9C%EB%A1%9C",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "14:07",
+   "title": "국민안전산업펀드 105억원 결성…AI·드론·로봇 등 재난안전기업에 투자",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B5%AD%EB%AF%BC%EC%95%88%EC%A0%84%EC%82%B0%EC%97%85%ED%8E%80%EB%93%9C%20105%EC%96%B5%EC%9B%90%20%EA%B2%B0%EC%84%B1%E2%80%A6AI%C2%B7%EB%93%9C%EB%A1%A0%C2%B7%EB%A1%9C%EB%B4%87%20%EB%93%B1%20%EC%9E%AC%EB%82%9C%EC%95%88%EC%A0%84%EA%B8%B0%EC%97%85%EC%97%90%20%ED%88%AC%EC%9E%90",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "13:56",
+   "title": "현대·삼성·GS, 정비사업 수주 나란히 역대 최대…GS도 첫 10조 눈앞",
+   "source": "더팩트",
+   "summary": "현대건설·삼성물산 각 14·12조원대…3사 합산 36조원 넘어 GS건설, 우선협상 사업장 관건…연내 수주하면 11조 넘을듯 현대건설과 삼성물산, GS건설이 올해 도시정비사업에서 각각 역대 최대 수주 실적을 냈다. 지난해 현대건설이 국내 건설사...",
+   "url": "https://n.news.naver.com/mnews/article/629/0000559472",
+   "impact": "긍정",
+   "auto": true
+  },
+  {
+   "date": "2026-12-08",
+   "time": "11:40",
+   "title": "두산건설, 도시정비수주 6조 '눈앞'…\"창사 이래 최대 실적\"",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%91%90%EC%82%B0%EA%B1%B4%EC%84%A4%2C%20%EB%8F%84%EC%8B%9C%EC%A0%95%EB%B9%84%EC%88%98%EC%A3%BC%206%EC%A1%B0%20%27%EB%88%88%EC%95%9E%27%E2%80%A6%22%EC%B0%BD%EC%82%AC%20%EC%9D%B4%EB%9E%98%20%EC%B5%9C%EB%8C%80%20%EC%8B%A4%EC%A0%81%22",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-08",
-   "time": "04:33",
-   "title": "중수청, 힐튼 부지 개발 의혹 현대건설 등 압수수색",
-   "source": "동아일보",
-   "summary": "서울 중구 서울역 인근 옛 밀레니엄 힐튼호텔 부지 복합개발사업과 관련한 금융자문 수수료 의혹을 수사 중인 서울중대범죄수사청(서울중수청)이 시공사인 현대건설에 대한 강제수사에 나섰다. 7일 서울중수청과 서울지방국세청 등에 따르면...",
-   "url": "https://n.news.naver.com/mnews/article/020/0003768092",
-   "impact": "주의",
+   "time": "11:01",
+   "title": "서울 아파트 절반 이상 직전 거래보다 싸게 팔렸다",
+   "source": "서울경제",
+   "summary": "■ 공공주도 공급·정비사업 동시 가속: 서울 도심복합사업 11곳이 LH와 SH로 나뉘어 추진되며 사업 속도가 빨라질 전망이고, 현대건설은 마천5구역 수주로 올해 정비사업 누적 수주액 14조 원을 돌파했다. 공공·민간 양쪽에서 공급 확대 움직임이...",
+   "url": "https://n.news.naver.com/mnews/article/011/0004690527",
+   "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-12-07",
-   "time": null,
-   "title": "[기재정정]단일판매ㆍ공급계약체결",
-   "source": "DART 공시",
-   "summary": "현대건설",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800852",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-12-07",
-   "time": null,
-   "title": "투자판단관련주요경영사항",
-   "source": "DART 공시",
-   "summary": "현대건설",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800245",
+   "date": "2026-12-08",
+   "time": "10:55",
+   "title": "출격 앞둔 디에이치 반포124 \"분양가 3.3㎡당 9768만원\"",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%B6%9C%EA%B2%A9%20%EC%95%9E%EB%91%94%20%EB%94%94%EC%97%90%EC%9D%B4%EC%B9%98%20%EB%B0%98%ED%8F%AC124%20%22%EB%B6%84%EC%96%91%EA%B0%80%203.3%E3%8E%A1%EB%8B%B9%209768%EB%A7%8C%EC%9B%90%22",
    "impact": "중립",
    "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "18:39",
-   "title": "중수청, '밀레니엄힐튼 부지 개발사업' 관련 현대건설 등 압수수색",
-   "source": "뉴시스",
-   "summary": "서울지방중대범죄수사청이 서울 중구 옛 밀레니엄 힐튼호텔 부지를 개발하는 '이오타 서울1'과 관련해 시공사 현대건설과 와이디427PFV 등에 대한 강제수사에 착수했다. 7일 법조계에 따르면 서울중수청은 지난 4일 현대건설과 사업시행사 와이디427PFV...",
-   "url": "https://n.news.naver.com/mnews/article/003/0014368815",
-   "impact": "주의",
-   "auto": true
+   "kind": "뉴스"
   }
  ],
  "code": "000720",
  "name": "현대건설",
  "market": "KOSPI",
- "as_of": "2026-12-07",
+ "as_of": "2026-12-08",
  "disclosures": [
   {
    "date": "2026-12-07",
@@ -1170,14 +1170,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-09",
-   41147.0,
-   -1988.0,
-   -39164.0,
-   73600.0,
-   0.26280000000000003
-  ],
   [
    "2026-11-10",
    40624.0,
@@ -1329,6 +1321,14 @@
    -34822.0,
    81200.0,
    0.2659
+  ],
+  [
+   "2026-12-07",
+   10749.0,
+   -17114.0,
+   6385.0,
+   81600.0,
+   0.2662
   ]
  ],
  "tracked": true
