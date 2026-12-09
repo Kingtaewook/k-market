@@ -1841,6 +1841,48 @@
     if (x.kind === "golden") return `기준봉 ${esc(i.base || "")} (거래량 평소의 ${i.vbase}배) → 눌림 ${esc(i.pull || "")} → 5일 고가 돌파`;
     return "";
   }
+
+  // ---------- 🟣 보라봉 통합검색기 (매일 16:05 저장된 최근 60거래일 보라봉을 기간·기준으로 걸러 봄)
+  let PURPLE = null;
+  const PURPLE_DEF = { win: 20, high: 15, body: 9, range: 15, amt: 500 };
+  const purpleOpt = () => { try { return { ...PURPLE_DEF, ...JSON.parse(localStorage.getItem("km-purple") || "{}") }; } catch { return { ...PURPLE_DEF }; } };
+  async function loadPurple() {
+    const c = window.KM_CONFIG?.supabase;
+    if (!c?.url || !TOKEN) return;
+    try {
+      const r = await fetch(`${c.url}/rest/v1/member_data?id=eq.purple&select=data`, { headers: { apikey: c.anonKey, Authorization: `Bearer ${TOKEN}` }, cache: "no-store" });
+      if (r.ok) PURPLE = (await r.json())[0]?.data || { events: [] };
+    } catch { /* 다음에 다시 */ }
+  }
+  function purpleBody() {
+    if (PURPLE === null) { PURPLE = false; loadPurple().then(rerender); }
+    if (!PURPLE) return `<div class="empty">불러오는 중…</div>`;
+    const o = purpleOpt();
+    const ev = (PURPLE.events || []).filter((e) => e.ago !== null && e.ago < o.win && e.high_pct >= o.high && e.body_pct >= o.body && e.range_pct >= o.range && e.amt >= o.amt * 1e8);
+    const by = {};
+    for (const e of ev) (by[e.code] ||= []).push(e);
+    const rows = Object.values(by).map((es) => { const last = es.reduce((a, b) => (b.date > a.date ? b : a)); return { last, n: es.length }; }).sort((a, b) => a.last.ago - b.last.ago || b.last.amt - a.last.amt);
+    const inp = (k, l, w = 54) => `<label style="font-size:12.5px">${l} <input data-pk="${k}" type="number" value="${o[k]}" style="width:${w}px"></label>`;
+    return `<div class="purple-opt" style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:10px">
+        <span style="font-size:12.5px">기간 ${[5, 10, 20, 60].map((w) => `<a class="chip ${o.win === w ? "on" : ""}" data-pwin="${w}" href="javascript:void 0">${w}일</a>`).join(" ")}</span>
+        ${inp("high", "고가(기준가 대비) %")} ${inp("body", "몸통(시가→종가) %")} ${inp("range", "폭(저가→고가) %")} ${inp("amt", "거래대금 억", 70)}
+        <a class="chip" data-preset href="javascript:void 0">기본값</a></div>
+      ${rows.length ? `<div class="table-wrap"><table><thead><tr><th>종목</th><th>최근 보라봉</th><th class="r">경과</th><th class="r">횟수</th><th class="r">거래대금</th><th class="r">시가</th><th class="r">고가</th><th class="r">저가</th><th class="r">종가</th><th class="r">지금</th><th class="r">보라봉 종가 대비</th></tr></thead><tbody>
+        ${rows.map(({ last: e, n }) => { const q = ALL[e.code] || {}, now = isNum(q.close) ? q.close : e.last_close, d = now / e.c - 1;
+          return `<tr class="link" data-go="#/company/${e.code}"><td>${logoMark(e.code, e.name)}<span class="stock-name">${esc(e.name)}</span></td>
+          <td class="num">${esc(e.date.slice(5).replace("-", "/"))}</td><td class="r num">${e.ago === 0 ? "오늘" : e.ago + "일 전"}</td><td class="r num">${n}회</td>
+          <td class="r num">${won(e.amt / 1e8)}억</td><td class="r num">${won(e.o)}</td><td class="r num up">${won(e.h)}</td><td class="r num">${won(e.l)}</td><td class="r num">${won(e.c)}</td>
+          <td class="r num">${won(now)}</td><td class="r num ${cls(d)}"><b>${pct(d, 1)}</b></td></tr>`; }).join("")}</tbody></table></div>`
+        : `<div class="empty">조건에 맞는 보라봉이 없어요.</div>`}
+      <p class="muted" style="font-size:12px;margin-top:8px">보라봉 = 같은 날 4가지 모두: 고가가 기준가(권리락 반영) 대비 +${o.high}% · 종가가 시가 대비 +${o.body}% · 고가가 저가 대비 +${o.range}% · 거래대금 ${won(o.amt)}억 이상(증권사 실제 값).
+        ${esc(String(PURPLE.updated_at || "").replace("T", " ").slice(0, 16))} 기준${PURPLE.confirmed === false ? " · 마지막 날은 장중 미완성 봉" : ""} · 매일 16:05 갱신 · 종목당 한 줄(가장 최근 보라봉)</p>`;
+  }
+  function wirePurple() {
+    const save = (o) => { try { localStorage.setItem("km-purple", JSON.stringify(o)); } catch { /* 저장 안 돼도 이번 화면은 적용 */ } rerender(); };
+    document.querySelectorAll("[data-pwin]").forEach((a) => a.addEventListener("click", () => save({ ...purpleOpt(), win: +a.dataset.pwin })));
+    document.querySelectorAll("[data-pk]").forEach((i) => i.addEventListener("change", () => save({ ...purpleOpt(), [i.dataset.pk]: +i.value || 0 })));
+    document.querySelector("[data-preset]")?.addEventListener("click", () => save({ ...PURPLE_DEF }));
+  }
   async function pageSignals(kind, day) {
     if (!CAN_SIGNAL()) return `<div class="card empty" style="padding:28px">🎯 실시간 신호는 <b>관리자가 열어 준 회원</b>만 볼 수 있어요.</div>`;
     await loadSignals();
@@ -1849,9 +1891,10 @@
     const d = day && days.includes(day) ? day : days[0];
     const list = SIGNALS.filter((x) => x.date === d && (K === "all" || x.kind === K));
     const cnt = (k) => SIGNALS.filter((x) => x.date === d && (k === "all" || x.kind === k)).length;
-    const tabs = [["all", "전체"], ...Object.entries(SIG_KIND).map(([k, [ic, l]]) => [k, `${ic} ${l}`]), ["watch", "👀 눌림목 관찰 후보"]];
+    const tabs = [["all", "전체"], ...Object.entries(SIG_KIND).map(([k, [ic, l]]) => [k, `${ic} ${l}`]), ["purple", "🟣 보라봉"], ["watch", "👀 눌림목 관찰 후보"]];
     let body;
-    if (kind === "watch") {
+    if (kind === "purple") body = purpleBody();
+    else if (kind === "watch") {
       if (SIGNAL_CAND === null) { SIGNAL_CAND = []; SB.from("signal_cand").select("code,name,base,trend,inside,alerted_date,last_price").order("name").then((r) => { if (!r.error) { SIGNAL_CAND = r.data; rerender(); } }); }
       body = SIGNAL_CAND.length ? `<div class="table-wrap"><table><thead><tr><th>종목</th><th class="r">현재가</th><th class="r">오늘</th><th>기준봉</th><th>추세</th><th>상태</th></tr></thead><tbody>
         ${SIGNAL_CAND.map((c) => { const q = ALL[c.code] || {}; return `<tr class="link" data-go="#/company/${c.code}"><td>${logoMark(c.code, c.name)}<span class="stock-name">${esc(c.name)}</span></td>
@@ -1871,8 +1914,8 @@
     return `<div class="page-head"><div><h1>🎯 신호</h1><p class="lede">조건에 맞은 종목이 종류별로 모여요. 휴대폰에는 "새 신호가 모였어요" 요약만 가요. 참고용 정보이며 매수·매도 권유가 아니에요.</p></div>
         <button class="btn sm" id="sig-refresh">새로고침</button></div>
       ${signalCard()}
-      <div class="seg" style="display:flex;flex-wrap:wrap;gap:4px">${tabs.map(([k, l]) => `<a class="${(kind === "watch" ? "watch" : K) === k ? "on" : ""}" href="#/signals/${k}${k !== "watch" && d ? "/" + d : ""}" style="padding:6px 10px">${l}${k !== "watch" ? ` <b class="num">${cnt(k)}</b>` : ""}</a>`).join("")}</div>
-      ${kind !== "watch" && days.length ? `<div class="chips section" style="margin-top:10px">${days.slice(0, 10).map((x) => `<a class="chip ${x === d ? "on" : ""}" href="#/signals/${K}/${x}">${x.slice(5).replace("-", "/")}</a>`).join("")}</div>` : ""}
+      <div class="seg" style="display:flex;flex-wrap:wrap;gap:4px">${tabs.map(([k, l]) => `<a class="${(kind === "watch" || kind === "purple" ? kind : K) === k ? "on" : ""}" href="#/signals/${k}${k !== "watch" && k !== "purple" && d ? "/" + d : ""}" style="padding:6px 10px">${l}${k !== "watch" && k !== "purple" ? ` <b class="num">${cnt(k)}</b>` : ""}</a>`).join("")}</div>
+      ${kind !== "watch" && kind !== "purple" && days.length ? `<div class="chips section" style="margin-top:10px">${days.slice(0, 10).map((x) => `<a class="chip ${x === d ? "on" : ""}" href="#/signals/${K}/${x}">${x.slice(5).replace("-", "/")}</a>`).join("")}</div>` : ""}
       <div class="card section">${body}</div>`;
   }
 
@@ -2136,7 +2179,8 @@
     wireSearch("home-q"); wireSearch("q"); wireSearch("cq"); wireInstall(); wireGate();
     if (page === "admin") wireAdmin();
     if ((page === "alerts" || page === "signals") && USER) wireAlerts();
-    document.getElementById("sig-refresh")?.addEventListener("click", async () => { await loadSignals(true); SIGNAL_CAND = null; rerender(); });
+    document.getElementById("sig-refresh")?.addEventListener("click", async () => { await loadSignals(true); SIGNAL_CAND = null; PURPLE = null; rerender(); });
+    if (page === "signals") wirePurple();
     if (page === "market") wireMarket();
     if (page === "sectors" && !parts[1]) wireSectors();
     document.getElementById("tstar")?.addEventListener("click", (e) => toggleTheme(e.currentTarget).then(rerender));
