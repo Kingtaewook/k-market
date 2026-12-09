@@ -1075,69 +1075,65 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-09",
-   "time": "15:45",
-   "title": "[현장] 한화, 'K-DEX'서 국방 AI 기술력 과시…발길 멈추게 한 '초연결 전장'",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%98%84%EC%9E%A5%5D%20%ED%95%9C%ED%99%94%2C%20%27K-DEX%27%EC%84%9C%20%EA%B5%AD%EB%B0%A9%20AI%20%EA%B8%B0%EC%88%A0%EB%A0%A5%20%EA%B3%BC%EC%8B%9C%E2%80%A6%EB%B0%9C%EA%B8%B8%20%EB%A9%88%EC%B6%94%EA%B2%8C%20%ED%95%9C%20%27%EC%B4%88%EC%97%B0%EA%B2%B0%20%EC%A0%84%EC%9E%A5%27",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "15:09",
-   "title": "한화시스템, 레이저 무기 협력 위해 伊 레오나르도와 맞손",
-   "source": "뉴스1",
-   "summary": "한화시스템(272210)은 9일 경기 고양시 킨텍스에서 열린 대한민국 국제지상군방위산업전(K-DEX 2026)에서 이탈리아 방산기업 레오나르도와 레이저 사업 분야 협력을 위한 업무협약(MOU)을 체결했다고 밝혔다. 양사는 레오나르도의 대드론 체계에...",
-   "url": "https://n.news.naver.com/mnews/article/421/0009335607",
+   "date": "2026-12-10",
+   "time": "07:00",
+   "title": "한화시스템·쎄트렉아이부터 인텔리안테크·텔레픽스까지…K-우주기업...",
+   "source": "스포츠서울",
+   "summary": "글로벌 우주산업의 무게중심이 로켓 발사에서 위성통신과 데이터 분석, 인공지능(AI) 활용 영역으로 빠르게 옮겨가고 있다. 국내에서도 한화시스템과 쎄트렉아이, 인텔리안테크, 텔레픽스 등이 위성 제조와 통신 장비, 영상 분석 기술을 앞세워...",
+   "url": "https://n.news.naver.com/mnews/article/468/0001286753",
    "impact": "중립",
    "auto": true
   },
   {
    "date": "2026-12-09",
-   "time": "14:40",
-   "title": "오후장 특징주★(코스피)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%ED%9B%84%EC%9E%A5%20%ED%8A%B9%EC%A7%95%EC%A3%BC%E2%98%85%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "time": "18:11",
+   "title": "한화, K-DEX 2026에서 우주·AI 통합 방산 솔루션 공개",
+   "source": "주간동아",
+   "summary": "한화에어로스페이스와 한화시스템이 12월 11일까지 경기 고양시 킨텍스에서 열리는 ‘대한민국 국제지상군방위산업전(K-DEX 2026)’에 참가해 우주 인프라와 인공지능(AI)을 무기체계에 잇는 ‘초연결 통합 방산 솔루션’을 제시한다. 한화는 이번...",
+   "url": "https://n.news.naver.com/mnews/article/037/0000039287",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
+   "auto": true
   },
   {
    "date": "2026-12-09",
-   "time": "14:35",
-   "title": "KAI, 美 IMSAR와 손잡고 '미르온' 대드론 임무 검증",
+   "time": "17:24",
+   "title": "한화에어로, 오스탈USA 인수 실사 마무리…계약 조건 협상 중",
    "source": "뉴스핌",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=KAI%2C%20%E7%BE%8E%20IMSAR%EC%99%80%20%EC%86%90%EC%9E%A1%EA%B3%A0%20%27%EB%AF%B8%EB%A5%B4%EC%98%A8%27%20%EB%8C%80%EB%93%9C%EB%A1%A0%20%EC%9E%84%EB%AC%B4%20%EA%B2%80%EC%A6%9D",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%97%90%EC%96%B4%EB%A1%9C%2C%20%EC%98%A4%EC%8A%A4%ED%83%88USA%20%EC%9D%B8%EC%88%98%20%EC%8B%A4%EC%82%AC%20%EB%A7%88%EB%AC%B4%EB%A6%AC%E2%80%A6%EA%B3%84%EC%95%BD%20%EC%A1%B0%EA%B1%B4%20%ED%98%91%EC%83%81%20%EC%A4%91",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-09",
-   "time": "14:31",
-   "title": "[현장] K-방산 심장 뛴 '미래 전장'…한화·현대차그룹·대한항공, 유무인 복합체계 승부수",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%98%84%EC%9E%A5%5D%20K-%EB%B0%A9%EC%82%B0%20%EC%8B%AC%EC%9E%A5%20%EB%9B%B4%20%27%EB%AF%B8%EB%9E%98%20%EC%A0%84%EC%9E%A5%27%E2%80%A6%ED%95%9C%ED%99%94%C2%B7%ED%98%84%EB%8C%80%EC%B0%A8%EA%B7%B8%EB%A3%B9%C2%B7%EB%8C%80%ED%95%9C%ED%95%AD%EA%B3%B5%2C%20%EC%9C%A0%EB%AC%B4%EC%9D%B8%20%EB%B3%B5%ED%95%A9%EC%B2%B4%EA%B3%84%20%EC%8A%B9%EB%B6%80%EC%88%98",
+   "time": "17:17",
+   "title": "한화, 발사체 운용부터 '천광' 수출까지 유럽과 협력",
+   "source": "시대신문",
+   "summary": "한화에어로스페이스와 한화시스템이 유럽 기업들과 손잡고 우주수송과 레이저 방공 분야에서 해외 사업을 넓힌다. 한화에어로스페이스는 노르웨이 기업의 해외 지상국을 활용해 발사체 운용 기반을 확보하고, 한화시스템은 이탈리아 방산기업의...",
+   "url": "https://n.news.naver.com/mnews/article/417/0001167349",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
+   "auto": true
   },
   {
    "date": "2026-12-09",
-   "time": "14:23",
-   "title": "한화시스템, 伊 레오나르도와 레이저 무기 '천광' 수출 협력",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%8B%9C%EC%8A%A4%ED%85%9C%2C%20%E4%BC%8A%20%EB%A0%88%EC%98%A4%EB%82%98%EB%A5%B4%EB%8F%84%EC%99%80%20%EB%A0%88%EC%9D%B4%EC%A0%80%20%EB%AC%B4%EA%B8%B0%20%27%EC%B2%9C%EA%B4%91%27%20%EC%88%98%EC%B6%9C%20%ED%98%91%EB%A0%A5",
+   "time": "16:22",
+   "title": "한화시스템, 伊 레오나르도와 천광 수출 ‘맞손’",
+   "source": "서울경제",
+   "summary": "한화시스템(272210)이 이탈리아 방산 기업 레오나르도와 손잡고 한국형 레이저 무기 천광 수출에 속도를 낸다. 한화시스템은 경기 킨텍스에서 열린 2026 대한민국 국제지상군방위산업전(K-DEX)에서 레오나르도와 레이저 사업 분야 협력을 위한...",
+   "url": "https://n.news.naver.com/mnews/article/011/0004691104",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
+   "auto": true
+  },
+  {
+   "date": "2026-12-09",
+   "time": "16:14",
+   "title": "한화시스템, 레이저 무기 '천광' 수출 시동",
+   "source": "디지털데일리",
+   "summary": "한화시스템이 이탈리아 방산기업 레오나르도와 손잡고 국산 레이저 대공무기 '천광'의 글로벌 시장 진출에 나선다. 한화시스템은 9일 경기 고양시 킨텍스에서 열린 '대한민국 국제지상군방위산업전(K-DEX 2026)'에서 레오나르도와 레이저 사업 분야...",
+   "url": "https://n.news.naver.com/mnews/article/138/0002251553",
+   "impact": "중립",
+   "auto": true
   }
  ],
  "code": "272210",
@@ -1150,12 +1146,6 @@
    "title": "[기재정정]타법인주식및출자증권처분결정(종속회사의주요경영사항)",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800796",
    "impact": "중립"
-  },
-  {
-   "date": "2026-12-04",
-   "title": "단일판매ㆍ공급계약체결",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800096",
-   "impact": "긍정"
   }
  ],
  "flows": [

@@ -1076,6 +1076,38 @@
  "news": [
   {
    "date": "2026-12-09",
+   "time": null,
+   "title": "타인에대한채무보증결정",
+   "source": "DART 공시",
+   "summary": "DL이앤씨",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800481",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "16:14",
+   "title": "디엘이앤씨 주식회사 타인에대한채무보증결정",
+   "source": "거래소 공시",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%94%94%EC%97%98%EC%9D%B4%EC%95%A4%EC%94%A8%20%EC%A3%BC%EC%8B%9D%ED%9A%8C%EC%82%AC%20%ED%83%80%EC%9D%B8%EC%97%90%EB%8C%80%ED%95%9C%EC%B1%84%EB%AC%B4%EB%B3%B4%EC%A6%9D%EA%B2%B0%EC%A0%95",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "16:09",
+   "title": "DL이앤씨, NATM기법 적용 산림훼손 최소화",
+   "source": "매일경제",
+   "summary": "토목부문 도로·교통시설 우수상 / '새만금~전주 고속도로 제7공구' DL이앤씨가 시공한 '새만금~전주 고속도로 건설공사 제7공구'가 제22회 토목건축기술대상 토목 부문 도로·교통시설 우수상을 받았다. 제7공구는 왕복 4차로 4.28㎞ 구간으로...",
+   "url": "https://n.news.naver.com/mnews/article/009/0005775535",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-09",
    "time": "14:07",
    "title": "한밤중 직원 400명 불러낸 회장님…직원들 '작심 폭로' 예고",
    "source": "이데일리",
@@ -1105,39 +1137,6 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "11:40",
-   "title": "두산건설, 도시정비수주 6조 '눈앞'…\"창사 이래 최대 실적\"",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%91%90%EC%82%B0%EA%B1%B4%EC%84%A4%2C%20%EB%8F%84%EC%8B%9C%EC%A0%95%EB%B9%84%EC%88%98%EC%A3%BC%206%EC%A1%B0%20%27%EB%88%88%EC%95%9E%27%E2%80%A6%22%EC%B0%BD%EC%82%AC%20%EC%9D%B4%EB%9E%98%20%EC%B5%9C%EB%8C%80%20%EC%8B%A4%EC%A0%81%22",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "11:33",
-   "title": "10대 건설사 직원 3106명 줄었다… 플랜트 수주 한파 직격탄",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=10%EB%8C%80%20%EA%B1%B4%EC%84%A4%EC%82%AC%20%EC%A7%81%EC%9B%90%203106%EB%AA%85%20%EC%A4%84%EC%97%88%EB%8B%A4%E2%80%A6%20%ED%94%8C%EB%9E%9C%ED%8A%B8%20%EC%88%98%EC%A3%BC%20%ED%95%9C%ED%8C%8C%20%EC%A7%81%EA%B2%A9%ED%83%84",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "08:18",
-   "title": "\"美 전력 인프라 빗장 풀렸다\"…건설주 다시 '들썩' [종목+]",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%22%E7%BE%8E%20%EC%A0%84%EB%A0%A5%20%EC%9D%B8%ED%94%84%EB%9D%BC%20%EB%B9%97%EC%9E%A5%20%ED%92%80%EB%A0%B8%EB%8B%A4%22%E2%80%A6%EA%B1%B4%EC%84%A4%EC%A3%BC%20%EB%8B%A4%EC%8B%9C%20%27%EB%93%A4%EC%8D%A9%27%20%5B%EC%A2%85%EB%AA%A9%2B%5D",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "375500",
@@ -1146,10 +1145,10 @@
  "as_of": "2026-12-09",
  "disclosures": [
   {
-   "date": "2026-12-04",
-   "title": "단일판매ㆍ공급계약체결",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800323",
-   "impact": "긍정"
+   "date": "2026-12-09",
+   "title": "타인에대한채무보증결정",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800481",
+   "impact": "중립"
   }
  ],
  "flows": [

@@ -1075,65 +1075,68 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-09",
-   "time": "15:25",
-   "title": "반도체·데이터센터 책임자 부사장으로…한미글로벌, SMR 전담팀 신설",
-   "source": "아시아 경제",
+   "date": "2026-12-10",
+   "time": "07:00",
+   "title": "연일 급등하는 지주사株…'주가누르기 방지법' 속 트로이 목마는?",
+   "source": "한국경제신문",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B0%98%EB%8F%84%EC%B2%B4%C2%B7%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0%20%EC%B1%85%EC%9E%84%EC%9E%90%20%EB%B6%80%EC%82%AC%EC%9E%A5%EC%9C%BC%EB%A1%9C%E2%80%A6%ED%95%9C%EB%AF%B8%EA%B8%80%EB%A1%9C%EB%B2%8C%2C%20SMR%20%EC%A0%84%EB%8B%B4%ED%8C%80%20%EC%8B%A0%EC%84%A4",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%B0%EC%9D%BC%20%EA%B8%89%EB%93%B1%ED%95%98%EB%8A%94%20%EC%A7%80%EC%A3%BC%EC%82%AC%E6%A0%AA%E2%80%A6%27%EC%A3%BC%EA%B0%80%EB%88%84%EB%A5%B4%EA%B8%B0%20%EB%B0%A9%EC%A7%80%EB%B2%95%27%20%EC%86%8D%20%ED%8A%B8%EB%A1%9C%EC%9D%B4%20%EB%AA%A9%EB%A7%88%EB%8A%94%3F",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "06:00",
+   "title": "연말 배당 공식이 바뀐다…대형주 3곳 중 2곳 ‘해 넘겨 배당’",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%B0%EB%A7%90%20%EB%B0%B0%EB%8B%B9%20%EA%B3%B5%EC%8B%9D%EC%9D%B4%20%EB%B0%94%EB%80%90%EB%8B%A4%E2%80%A6%EB%8C%80%ED%98%95%EC%A3%BC%203%EA%B3%B3%20%EC%A4%91%202%EA%B3%B3%20%E2%80%98%ED%95%B4%20%EB%84%98%EA%B2%A8%20%EB%B0%B0%EB%8B%B9%E2%80%99",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-09",
-   "time": "15:02",
-   "title": "반포에 또 '래미안' 깃발…미도1차 현설 삼성물산만 참석",
-   "source": "뉴시스",
-   "summary": "강세훈 기자, 한희승 인턴기자 = 삼성물산이 서울 서초구 반포 재건축 시장에서 래미안 타운 확장에 한 걸음 더 다가섰다. 반포미도1차아파트 재건축 시공사 선정 2차 현장설명회에 단독 참석하면서 수의계약 가능성이 커졌다. 9일...",
-   "url": "https://n.news.naver.com/mnews/article/003/0014373004",
+   "time": "22:24",
+   "title": "로봇?메디테크?AI 데이터센터…삼성, B2B 중심 신사업 확장 속도낸다",
+   "source": "서울경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%A1%9C%EB%B4%87%3F%EB%A9%94%EB%94%94%ED%85%8C%ED%81%AC%3FAI%20%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0%E2%80%A6%EC%82%BC%EC%84%B1%2C%20B2B%20%EC%A4%91%EC%8B%AC%20%EC%8B%A0%EC%82%AC%EC%97%85%20%ED%99%95%EC%9E%A5%20%EC%86%8D%EB%8F%84%EB%82%B8%EB%8B%A4",
    "impact": "중립",
-   "auto": true
+   "auto": true,
+   "kind": "뉴스"
   },
   {
    "date": "2026-12-09",
-   "time": "14:22",
-   "title": "에잇세컨즈, '2026년 FW 시즌 슈퍼세일' 실시",
-   "source": "전자신문",
-   "summary": "삼성물산 패션부문이 전개하는 에잇세컨즈는 겨울 시즌을 맞아 오는 10일부터 내년 1월 6일까지 '2026년 가을·겨울(FW) 시즌 슈퍼세일'을 진행한다고 9일 밝혔다. 에잇세컨즈는 전국 오프라인 매장과 온라인 쇼핑 플랫폼 SSF샵에서 2026년 FW 시즌 의류와...",
-   "url": "https://n.news.naver.com/mnews/article/030/0003494995",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-09",
-   "time": "11:30",
-   "title": "“AI 인프라는 10년 레이스 지금은 한국의 황금기”",
+   "time": "20:40",
+   "title": "미국에서 삼성 투자 알리는 ‘이 사람’, “지금이 한국의 황금기”…누군가 보니",
    "source": "헤럴드경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%9CAI%20%EC%9D%B8%ED%94%84%EB%9D%BC%EB%8A%94%2010%EB%85%84%20%EB%A0%88%EC%9D%B4%EC%8A%A4%20%EC%A7%80%EA%B8%88%EC%9D%80%20%ED%95%9C%EA%B5%AD%EC%9D%98%20%ED%99%A9%EA%B8%88%EA%B8%B0%E2%80%9D",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%AF%B8%EA%B5%AD%EC%97%90%EC%84%9C%20%EC%82%BC%EC%84%B1%20%ED%88%AC%EC%9E%90%20%EC%95%8C%EB%A6%AC%EB%8A%94%20%E2%80%98%EC%9D%B4%20%EC%82%AC%EB%9E%8C%E2%80%99%2C%20%E2%80%9C%EC%A7%80%EA%B8%88%EC%9D%B4%20%ED%95%9C%EA%B5%AD%EC%9D%98%20%ED%99%A9%EA%B8%88%EA%B8%B0%E2%80%9D%E2%80%A6%EB%88%84%EA%B5%B0%EA%B0%80%20%EB%B3%B4%EB%8B%88",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-09",
-   "time": "11:22",
-   "title": "[어바웃 삼성重] 해양플랜트 베테랑 윤균중 복귀…FLNG 실력 발휘하나",
-   "source": "블로터",
-   "summary": "삼성중공업이 해양플랜트 설계·엔지니어링 분야에서 20년 넘게 경력을 쌓은 윤균중 부사장을 친정으로 불러들였다. 삼성물산으로 자리를 옮긴 지 약 2년 만의 복귀다. 윤 부사장의 복귀와 관련해 삼성중공업의 FLNG(부유식 LNG생산설비) 수주...",
-   "url": "https://n.news.naver.com/mnews/article/293/0000094479",
-   "impact": "중립",
-   "auto": true
+   "time": "18:35",
+   "title": "09일, 거래소 외국인 순매도상위에 전기,전자 업종 7종목",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=09%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EB%8F%84%EC%83%81%EC%9C%84%EC%97%90%20%EC%A0%84%EA%B8%B0%2C%EC%A0%84%EC%9E%90%20%EC%97%85%EC%A2%85%207%EC%A2%85%EB%AA%A9",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
   },
   {
    "date": "2026-12-09",
-   "time": "10:55",
-   "title": "14억 정부안에 86억 얹은 국회…반도체 공장 지을 '용접·배관공' 키운다",
+   "time": "16:14",
+   "title": "AI 투심 위축·FOMC 경계감에 코스피 5260선 후퇴…코스닥도 하락",
    "source": "아시아 경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=14%EC%96%B5%20%EC%A0%95%EB%B6%80%EC%95%88%EC%97%90%2086%EC%96%B5%20%EC%96%B9%EC%9D%80%20%EA%B5%AD%ED%9A%8C%E2%80%A6%EB%B0%98%EB%8F%84%EC%B2%B4%20%EA%B3%B5%EC%9E%A5%20%EC%A7%80%EC%9D%84%20%27%EC%9A%A9%EC%A0%91%C2%B7%EB%B0%B0%EA%B4%80%EA%B3%B5%27%20%ED%82%A4%EC%9A%B4%EB%8B%A4",
-   "impact": "중립",
+   "url": "https://search.naver.com/search.naver?where=news&query=AI%20%ED%88%AC%EC%8B%AC%20%EC%9C%84%EC%B6%95%C2%B7FOMC%20%EA%B2%BD%EA%B3%84%EA%B0%90%EC%97%90%20%EC%BD%94%EC%8A%A4%ED%94%BC%205260%EC%84%A0%20%ED%9B%84%ED%87%B4%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EB%8F%84%20%ED%95%98%EB%9D%BD",
+   "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1144,10 +1147,34 @@
  "as_of": "2026-12-09",
  "disclosures": [
   {
-   "date": "2026-12-04",
-   "title": "주식등의대량보유상황보고서(일반)",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000627",
-   "impact": "중립"
+   "date": "2026-11-27",
+   "title": "삼성물산(주) (정정)단일판매ㆍ공급계약체결",
+   "id": 206360947
+  },
+  {
+   "date": "2026-11-25",
+   "title": "삼성물산(주) 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(하락)",
+   "id": 201279696
+  },
+  {
+   "date": "2026-11-19",
+   "title": "삼성물산(주) (정정)단일판매ㆍ공급계약체결",
+   "id": 195944752
+  },
+  {
+   "date": "2026-11-09",
+   "title": "삼성물산(주) 투자판단 관련 주요경영사항",
+   "id": 183776286
+  },
+  {
+   "date": "2026-11-06",
+   "title": "삼성물산(주) (정정)타법인 주식 및 출자증권 취득결정(종속회사의 주요경영사항)",
+   "id": 182795588
+  },
+  {
+   "date": "2026-11-06",
+   "title": "삼성물산(주) 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(하락)",
+   "id": 182032361
   }
  ],
  "flows": [

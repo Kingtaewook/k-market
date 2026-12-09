@@ -1071,13 +1071,34 @@
  "news": [
   {
    "date": "2026-12-09",
-   "time": "15:44",
-   "title": "HJ중공업, 7900TEU급 컨테이너선 4척 인도… ‘코타 오네·오사카’ 명...",
-   "source": "조선비즈",
-   "summary": "HJ중공업은 9일 7900TEU(1TEU는 20피트 컨테이너 1개)급 컨테이너선 2척의 명명식을 진행했다. 이날 오전 HJ중공업은 부산 영도조선소에서 7900TEU급 컨테이너선 2척의 명명식을 진행했다고 밝혔다. 해당 선박들은 지난 2024년 HJ중공업이 수주한...",
-   "url": "https://n.news.naver.com/mnews/article/366/0001210527",
+   "time": "18:59",
+   "title": "HJ重 7900TEU급 컨선 2척 조기 인도…납기 경쟁력 입증",
+   "source": "국제신문",
+   "summary": "HJ중공업이 7900TEU급 친환경 컨테이너선 2척의 동시 명명식을 열었다. 계획보다 최대 2개월 이르게 선주사에 선박을 인도하면서 중·대형 친환경 컨테이너선 시장에서의 입지를 공고히 했다. HJ중공업은 9일 부산 영도조선소에서 7900TEU급 친환경...",
+   "url": "https://n.news.naver.com/mnews/article/658/0000163530",
    "impact": "중립",
    "auto": true
+  },
+  {
+   "date": "2026-12-09",
+   "time": "17:56",
+   "title": "HJ중공업, 7900TEU급 컨테이너선 4척 인도…최대 2개월 납기 단축",
+   "source": "디지털데일리",
+   "summary": "HJ중공업이 2024년 수주한 중·대형 컨테이너선 4척의 인도를 마무리했다. 애초 계획보다 최대 2개월 앞당겨 선박을 인도하며 건조 일정을 단축했다. HJ중공업은 부산 영도조선소에서 7900TEU급 친환경 컨테이너선 2척의 동시 명명식을 개최했다고...",
+   "url": "https://n.news.naver.com/mnews/article/138/0002251578",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-09",
+   "time": "17:07",
+   "title": "HJ중공업, 컨테이너선 4척 조기 인도",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=HJ%EC%A4%91%EA%B3%B5%EC%97%85%2C%20%EC%BB%A8%ED%85%8C%EC%9D%B4%EB%84%88%EC%84%A0%204%EC%B2%99%20%EC%A1%B0%EA%B8%B0%20%EC%9D%B8%EB%8F%84",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
   },
   {
    "date": "2026-12-09",
@@ -1111,28 +1132,6 @@
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-07",
-   "time": null,
-   "title": "조회공시요구(풍문또는보도)에대한답변(미확정)",
-   "source": "DART 공시",
-   "summary": "HJ중공업",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800690",
-   "impact": "중립",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-12-07",
-   "time": null,
-   "title": "조회공시요구(풍문또는보도)",
-   "source": "DART 공시",
-   "summary": "유가증권시장본부",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800473",
-   "impact": "중립",
-   "auto": true,
-   "kind": "공시"
   }
  ],
  "code": "097230",

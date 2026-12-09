@@ -1073,6 +1073,60 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-10",
+   "time": "07:55",
+   "title": "로보티즈, 수주잔고 100만개 돌파…내년 생산능력 확대 주목-iM",
+   "source": "이데일리",
+   "summary": "iM증권은 10일 로보티즈(108490)에 대해 액추에이터(구동장치) 수주잔고가 빠르게 증가하는 가운데 내년 우즈베키스탄 신규 공장 가동을 기점으로 본격적인 실적 개선이 나타날 것으로 전망했다. 투자의견은 ‘매수’를 유지하고 목표주가는 기존...",
+   "url": "https://n.news.naver.com/mnews/article/018/0006423136",
+   "impact": "긍정",
+   "auto": true
+  },
+  {
+   "date": "2026-12-10",
+   "time": "07:52",
+   "title": "로보틱스:휴머노이드, CES만이 모멘텀이 아니다",
+   "source": "한국투자증권",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%A1%9C%EB%B3%B4%ED%8B%B1%EC%8A%A4%3A%ED%9C%B4%EB%A8%B8%EB%85%B8%EC%9D%B4%EB%93%9C%2C%20CES%EB%A7%8C%EC%9D%B4%20%EB%AA%A8%EB%A9%98%ED%85%80%EC%9D%B4%20%EC%95%84%EB%8B%88%EB%8B%A4",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "06:00",
+   "title": "李 \"IR 안 하면 자격 없다\" 질타 한 달 만에…IBK투자증권, 코스닥 상장사 50곳 여의도로 불러냈다",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E6%9D%8E%20%22IR%20%EC%95%88%20%ED%95%98%EB%A9%B4%20%EC%9E%90%EA%B2%A9%20%EC%97%86%EB%8B%A4%22%20%EC%A7%88%ED%83%80%20%ED%95%9C%20%EB%8B%AC%20%EB%A7%8C%EC%97%90%E2%80%A6IBK%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C%2C%20%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EC%83%81%EC%9E%A5%EC%82%AC%2050%EA%B3%B3%20%EC%97%AC%EC%9D%98%EB%8F%84%EB%A1%9C%20%EB%B6%88%EB%9F%AC%EB%83%88%EB%8B%A4",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "18:35",
+   "title": "09일, 기관 코스닥에서 삼현(+9.33%), 에스피지(+0.59%) 등 순매수",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=09%EC%9D%BC%2C%20%EA%B8%B0%EA%B4%80%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EC%82%BC%ED%98%84%28%2B9.33%25%29%2C%20%EC%97%90%EC%8A%A4%ED%94%BC%EC%A7%80%28%2B0.59%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EC%88%98",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "16:15",
+   "title": "코스피, '슈퍼 목요일' 앞두고 1%대 하락 5,260…코스닥 약보합(종합)",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%27%EC%8A%88%ED%8D%BC%20%EB%AA%A9%EC%9A%94%EC%9D%BC%27%20%EC%95%9E%EB%91%90%EA%B3%A0%201%25%EB%8C%80%20%ED%95%98%EB%9D%BD%205%2C260%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EC%95%BD%EB%B3%B4%ED%95%A9%28%EC%A2%85%ED%95%A9%29",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-09",
    "time": "14:20",
    "title": "1억원 이상 매수체결 상위 20 종목(코스닥)",
@@ -1080,61 +1134,6 @@
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EC%88%98%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "14:05",
-   "title": "외인·기관 1조원 넘게 팔았다…코스피 5270선 등락 [fn오후시황]",
-   "source": "파이낸셜",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EC%9D%B8%C2%B7%EA%B8%B0%EA%B4%80%201%EC%A1%B0%EC%9B%90%20%EB%84%98%EA%B2%8C%20%ED%8C%94%EC%95%98%EB%8B%A4%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%205270%EC%84%A0%20%EB%93%B1%EB%9D%BD%20%5Bfn%EC%98%A4%ED%9B%84%EC%8B%9C%ED%99%A9%5D",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "09:35",
-   "title": "외국인·기관 동반 '팔자'에 코스피 5290선…코스닥은 1%대 약세",
-   "source": "아시아 경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EC%9D%B8%C2%B7%EA%B8%B0%EA%B4%80%20%EB%8F%99%EB%B0%98%20%27%ED%8C%94%EC%9E%90%27%EC%97%90%20%EC%BD%94%EC%8A%A4%ED%94%BC%205290%EC%84%A0%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%201%25%EB%8C%80%20%EC%95%BD%EC%84%B8",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "09:34",
-   "title": "‘빅 이벤트’ 앞두고 몸 사리는 코스피, 1%대 하락 출발[투자360]",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%98%EB%B9%85%20%EC%9D%B4%EB%B2%A4%ED%8A%B8%E2%80%99%20%EC%95%9E%EB%91%90%EA%B3%A0%20%EB%AA%B8%20%EC%82%AC%EB%A6%AC%EB%8A%94%20%EC%BD%94%EC%8A%A4%ED%94%BC%2C%201%25%EB%8C%80%20%ED%95%98%EB%9D%BD%20%EC%B6%9C%EB%B0%9C%5B%ED%88%AC%EC%9E%90360%5D",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "09:33",
-   "title": "코스피, '슈퍼 목요일' 경계에 장초반 약세…삼전닉스 2% 안팎↓(종합)",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%27%EC%8A%88%ED%8D%BC%20%EB%AA%A9%EC%9A%94%EC%9D%BC%27%20%EA%B2%BD%EA%B3%84%EC%97%90%20%EC%9E%A5%EC%B4%88%EB%B0%98%20%EC%95%BD%EC%84%B8%E2%80%A6%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4%202%25%20%EC%95%88%ED%8C%8E%E2%86%93%28%EC%A2%85%ED%95%A9%29",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "09:19",
-   "title": "미 반도체주 하락·FOMC 경계감에 양대 증시 1%대 하락 출발",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%AF%B8%20%EB%B0%98%EB%8F%84%EC%B2%B4%EC%A3%BC%20%ED%95%98%EB%9D%BD%C2%B7FOMC%20%EA%B2%BD%EA%B3%84%EA%B0%90%EC%97%90%20%EC%96%91%EB%8C%80%20%EC%A6%9D%EC%8B%9C%201%25%EB%8C%80%20%ED%95%98%EB%9D%BD%20%EC%B6%9C%EB%B0%9C",
-   "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1146,9 +1145,33 @@
  "disclosures": [
   {
    "date": "2026-12-04",
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000656",
-   "impact": "중립"
+   "title": "(주)로보티즈 주식선물 2단계 가격제한폭 확대요건 도달(하락)",
+   "id": 215316577
+  },
+  {
+   "date": "2026-11-24",
+   "title": "(주)로보티즈 주식선물 3단계 가격제한폭 확대요건 도달(상승)",
+   "id": 199816923
+  },
+  {
+   "date": "2026-11-24",
+   "title": "(주)로보티즈 주식선물 2단계 가격제한폭 확대요건 도달(상승)",
+   "id": 199746858
+  },
+  {
+   "date": "2026-11-20",
+   "title": "(주)로보티즈 단일판매ㆍ공급계약체결",
+   "id": 197129965
+  },
+  {
+   "date": "2026-11-18",
+   "title": "(주)로보티즈 주식선물 2단계 가격제한폭 확대요건 도달(상승)",
+   "id": 193796708
+  },
+  {
+   "date": "2026-11-17",
+   "title": "(주)로보티즈 주식선물 2단계 가격제한폭 확대요건 도달(하락)",
+   "id": 192679194
   }
  ],
  "flows": [

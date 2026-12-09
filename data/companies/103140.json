@@ -1075,6 +1075,16 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-10",
+   "time": "07:00",
+   "title": "[단독] 한화도 탐낸 탄약 강자 풍산, 이번엔 대한항공과 무인기 협력...",
+   "source": "디지털데일리",
+   "summary": "-김영주 풍산 부사장, K-DEX 2026서 대한항공과 비공개 회동 -풍산 방산부문 매각설 관련 \"한화와 이야기 끝났지만, 매각설 죽은 건 아냐\" 국내 대표 탄약 전문기업 풍산이 대한항공과 무인기 사업 협력을 논의했다. 기존 탄약사업을 넘어 드론·대드론...",
+   "url": "https://n.news.naver.com/mnews/article/138/0002251594",
+   "impact": "중립",
+   "auto": true
+  },
+  {
    "date": "2026-12-09",
    "time": "11:31",
    "title": "정부, AI DC·반도체 16.4조 기업투자 속도전",
@@ -1125,17 +1135,6 @@
    "source": "인포스탁",
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%ED%92%8D%EC%82%B0%28103140%29%20%EC%86%8C%ED%8F%AD%20%EC%83%81%EC%8A%B9%EC%84%B8%20%2B3.18%25",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "10:56",
-   "title": "풍산(103140) 소폭 상승세 +3.08%",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%92%8D%EC%82%B0%28103140%29%20%EC%86%8C%ED%8F%AD%20%EC%83%81%EC%8A%B9%EC%84%B8%20%2B3.08%25",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"

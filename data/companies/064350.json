@@ -1075,67 +1075,66 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-09",
-   "time": "15:46",
-   "title": "육해공 무인전력 통합…현대로템·NC AI·HD현대重·대한항공 맞손",
+   "date": "2026-12-10",
+   "time": "07:56",
+   "title": "방위산업:방산에서도 중요해지는 사이버보안",
+   "source": "한국투자증권",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B0%A9%EC%9C%84%EC%82%B0%EC%97%85%3A%EB%B0%A9%EC%82%B0%EC%97%90%EC%84%9C%EB%8F%84%20%EC%A4%91%EC%9A%94%ED%95%B4%EC%A7%80%EB%8A%94%20%EC%82%AC%EC%9D%B4%EB%B2%84%EB%B3%B4%EC%95%88",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "00:34",
+   "title": "현대로템, HD현대重·대한항공·NC와 ‘군사용 AI’ 개발 나선다",
+   "source": "조선일보",
+   "summary": "방산 1위 한화에 맞서 ‘AI 동맹 ' 현대로템, HD현대중공업, 대한항공과 게임사 엔씨의 자회사 NC AI가 공동으로 군사용 인공지능(AI) 개발에 나선다. 무인 차량·무인 수상정·무인기 등 전투용 무인 장비가 작전을 수행할 최적의 방안을 지휘관에게...",
+   "url": "https://n.news.naver.com/mnews/article/023/0004014445",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-10",
+   "time": "00:31",
+   "title": "대한항공-현대로템-HD현대중-NC AI 손잡고… 육해공 무인전력 통합 AI...",
    "source": "동아일보",
-   "summary": "대한항공과 현대로템, HD현대중공업, NC AI가 육·해·공 무인전력을 통합 운용하는 인공지능(AI) 플랫폼 개발 협력에 나선다. 각 기업이 보유한 무인체계와 AI 기술을 결합해 미래 전장에 대응하고 국방 AI 기술의 자립 기반을 마련한다는 구상이다....",
-   "url": "https://n.news.naver.com/mnews/article/020/0003768512",
+   "summary": "대한항공과 현대로템, HD현대중공업, NC AI가 육해공 무인전력을 통합 운용하는 인공지능(AI) 플랫폼 개발 협력에 나선다. 각 기업이 보유한 무인체계와 AI 기술을 결합해 미래 전장에 대응하고 국방 AI 기술의 자립 기반을 마련한다는 구상이다....",
+   "url": "https://n.news.naver.com/mnews/article/020/0003768615",
    "impact": "중립",
    "auto": true
   },
   {
    "date": "2026-12-09",
-   "time": "15:37",
-   "title": "육·해·공 무인전력 하나로 잇는다…NC AI, 방산 3사와 맞손",
-   "source": "머니투데이",
-   "summary": "NC AI가 현대로템·HD현대중공업·대한항공과 손잡고 육·해·공 무인 무기체계를 하나로 연결하는 국방 AI 플랫폼 개발에 나선다. NC AI는 9일 경기도 고양 킨텍스에서 열린 대한민국 국제지상군방위산업전시회(K-DEX 2026)에서 이들 3개사와 '다영역...",
-   "url": "https://n.news.naver.com/mnews/article/008/0005453003",
+   "time": null,
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "source": "DART 공시",
+   "summary": "현대로템",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800562",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "19:11",
+   "title": "NC AI·현대로템·HD현대重·대한항공, 국방 AI 동맹 출범",
+   "source": "TV조선",
+   "summary": "국내 인공지능(AI) 기업과 육·해·공 방산기업들이 독자적인 국방 AI 플랫폼 개발을 위해 손을 잡았다. NC AI는 경기 고양시 킨텍스에서 열린 대한민국 국제지상군방위산업전시회(K-DEX 2026)에서 현대로템, HD현대중공업, 대한항공과 '다영역...",
+   "url": "https://n.news.naver.com/mnews/article/448/0000656357",
    "impact": "중립",
    "auto": true
   },
   {
    "date": "2026-12-09",
-   "time": "15:23",
-   "title": "현대로템, 육·해·공 방산·AI 기업과 '다영역 무인체계 AI 얼라이언스' 출범",
-   "source": "컨슈머타임스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%98%84%EB%8C%80%EB%A1%9C%ED%85%9C%2C%20%EC%9C%A1%C2%B7%ED%95%B4%C2%B7%EA%B3%B5%20%EB%B0%A9%EC%82%B0%C2%B7AI%20%EA%B8%B0%EC%97%85%EA%B3%BC%20%27%EB%8B%A4%EC%98%81%EC%97%AD%20%EB%AC%B4%EC%9D%B8%EC%B2%B4%EA%B3%84%20AI%20%EC%96%BC%EB%9D%BC%EC%9D%B4%EC%96%B8%EC%8A%A4%27%20%EC%B6%9C%EB%B2%94",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "15:21",
-   "title": "현대로템·HD현대重·대한항공·NC AI, 육해공 국방 소버린 AI 개발 맞...",
-   "source": "뉴스1",
-   "summary": "현대로템(064350)과 HD현대중공업(329180), 대한항공(003490), 인공지능(AI) 전문기업 NC AI가 육·해·공 무인전력을 하나의 임무체계로 연결하는 AI 플랫폼 공동 개발에 나선다. 각 영역의 무인체계 개발 역량과 독자 AI 기술을 결합해 외산 기술...",
-   "url": "https://n.news.naver.com/mnews/article/421/0009335660",
+   "time": "17:56",
+   "title": "로템·HD현대·대한항공, 육해공 무인무기 AI동맹",
+   "source": "한국경제",
+   "summary": "현대로템과 HD현대중공업, 대한항공, NC AI가 국방 인공지능(AI) 육해공 연합 전선을 구축한다. 무인기와 무인차량, 무인수상정을 아우르는 통합 AI 플랫폼으로 미래 무기체계의 주도권을 잡는다는 구상이다. 이 4개 회사는 9일 경기 고양 킨텍스...",
+   "url": "https://n.news.naver.com/mnews/article/015/0005363879",
    "impact": "중립",
    "auto": true
-  },
-  {
-   "date": "2026-12-09",
-   "time": "14:23",
-   "title": "현대로템, HD현대重·대한항공·NC AI와 국방 AI 개발",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%98%84%EB%8C%80%EB%A1%9C%ED%85%9C%2C%20HD%ED%98%84%EB%8C%80%E9%87%8D%C2%B7%EB%8C%80%ED%95%9C%ED%95%AD%EA%B3%B5%C2%B7NC%20AI%EC%99%80%20%EA%B5%AD%EB%B0%A9%20AI%20%EA%B0%9C%EB%B0%9C",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "14:07",
-   "title": "HD현대중공업·대한항공·현대로템·NC AI, 육해공 무인무기체계 '통합구축'",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=HD%ED%98%84%EB%8C%80%EC%A4%91%EA%B3%B5%EC%97%85%C2%B7%EB%8C%80%ED%95%9C%ED%95%AD%EA%B3%B5%C2%B7%ED%98%84%EB%8C%80%EB%A1%9C%ED%85%9C%C2%B7NC%20AI%2C%20%EC%9C%A1%ED%95%B4%EA%B3%B5%20%EB%AC%B4%EC%9D%B8%EB%AC%B4%EA%B8%B0%EC%B2%B4%EA%B3%84%20%27%ED%86%B5%ED%95%A9%EA%B5%AC%EC%B6%95%27",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "064350",
@@ -1144,34 +1143,10 @@
  "as_of": "2026-12-09",
  "disclosures": [
   {
-   "date": "2026-12-03",
-   "title": "현대로템(주) 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(상승)",
-   "id": 213047364
-  },
-  {
-   "date": "2026-11-25",
-   "title": "현대로템(주) 자기주식 처분 결정",
-   "id": 201387875
-  },
-  {
-   "date": "2026-11-25",
-   "title": "현대로템(주) 임시주주총회 결과",
-   "id": 201375147
-  },
-  {
-   "date": "2026-11-17",
-   "title": "현대로템(주) (정정)단일판매ㆍ공급계약체결",
-   "id": 192944048
-  },
-  {
-   "date": "2026-10-21",
-   "title": "현대로템(주) 단일판매ㆍ공급계약체결",
-   "id": 162378621
-  },
-  {
-   "date": "2026-10-20",
-   "title": "현대로템(주) 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(하락)",
-   "id": 160900955
+   "date": "2026-12-09",
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800562",
+   "impact": "긍정"
   }
  ],
  "flows": [

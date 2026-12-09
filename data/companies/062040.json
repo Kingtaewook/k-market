@@ -1076,6 +1076,17 @@
  "news": [
   {
    "date": "2026-12-09",
+   "time": "17:44",
+   "title": "반토막 난 전력기기주…\"수요위축 우려 과도\"",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B0%98%ED%86%A0%EB%A7%89%20%EB%82%9C%20%EC%A0%84%EB%A0%A5%EA%B8%B0%EA%B8%B0%EC%A3%BC%E2%80%A6%22%EC%88%98%EC%9A%94%EC%9C%84%EC%B6%95%20%EC%9A%B0%EB%A0%A4%20%EA%B3%BC%EB%8F%84%22",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-09",
    "time": "09:03",
    "title": "HD현대일렉트릭(267260) -3.86%, 지엔씨에너지 -3.13%, 산일전기 -2.89%, LS에코에너지 -2.42%, 효성중공업 -2.69%",
    "source": "인포스탁",
@@ -1126,17 +1137,6 @@
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%22%EA%B0%84%EB%A7%8C%EC%97%90%20%EB%8B%AC%EB%A6%B0%EB%8B%A4%22%20%EC%A3%BC%EA%B0%80%2030%25%20%EB%9B%B0%EC%97%88%EB%8A%94%EB%8D%B0...%EA%B8%89%EC%A0%9C%EB%8F%99%3F%20%EB%8B%A4%EC%9D%8C%EC%A3%BC%20%EB%B3%80%EC%88%98%EB%8A%94%5B%EA%B9%80%EA%B7%BC%ED%9D%AC%EC%9D%98%20%EC%A6%9D%EC%8B%9C%EB%9E%A9%EC%97%85%5D",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-04",
-   "time": "14:56",
-   "title": "산일전기(주) 주식선물 2단계 가격제한폭 확대요건 도달(하락)",
-   "source": "공시",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%B0%EC%9D%BC%EC%A0%84%EA%B8%B0%28%EC%A3%BC%29%20%EC%A3%BC%EC%8B%9D%EC%84%A0%EB%AC%BC%202%EB%8B%A8%EA%B3%84%20%EA%B0%80%EA%B2%A9%EC%A0%9C%ED%95%9C%ED%8F%AD%20%ED%99%95%EB%8C%80%EC%9A%94%EA%B1%B4%20%EB%8F%84%EB%8B%AC%28%ED%95%98%EB%9D%BD%29",
-   "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   }

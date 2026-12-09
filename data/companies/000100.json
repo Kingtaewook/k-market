@@ -1075,6 +1075,27 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-10",
+   "time": "08:06",
+   "title": "유한양행, 탄탄해지는 본업…레이저티닙·추가 기술이전 기대 유효-현...",
+   "source": "이데일리",
+   "summary": "현대차증권은 10일 유한양행(000100)에 대해 폐암 치료제 레이저티닙의 로열티 수익 증가 속도가 시장 기대에 미치지 못하고 있지만 본업의 수익성 개선이 이어지고 있다고 평가했다. 레이저티닙 병용요법의 부작용 개선과 추가 기술이전...",
+   "url": "https://n.news.naver.com/mnews/article/018/0006423149",
+   "impact": "주의",
+   "auto": true
+  },
+  {
+   "date": "2026-12-09",
+   "time": "16:10",
+   "title": "‘한국형 ESG 경영의 효시’ 고(故) 유일한 박사, 유한양행 창립 100주년 기념 ‘한국ESG대상’ 특별상 수상",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%98%ED%95%9C%EA%B5%AD%ED%98%95%20ESG%20%EA%B2%BD%EC%98%81%EC%9D%98%20%ED%9A%A8%EC%8B%9C%E2%80%99%20%EA%B3%A0%28%E6%95%85%29%20%EC%9C%A0%EC%9D%BC%ED%95%9C%20%EB%B0%95%EC%82%AC%2C%20%EC%9C%A0%ED%95%9C%EC%96%91%ED%96%89%20%EC%B0%BD%EB%A6%BD%20100%EC%A3%BC%EB%85%84%20%EA%B8%B0%EB%85%90%20%E2%80%98%ED%95%9C%EA%B5%ADESG%EB%8C%80%EC%83%81%E2%80%99%20%ED%8A%B9%EB%B3%84%EC%83%81",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-09",
    "time": "15:02",
    "title": "유한재단, 북한이탈주민 가정 대학생 100명에 장학금 5억원 수여",
@@ -1117,27 +1138,6 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "17:11",
-   "title": "유한화학, 무역의 날 '2억불 수출의 탑' 수상",
-   "source": "컨슈머타임스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9C%A0%ED%95%9C%ED%99%94%ED%95%99%2C%20%EB%AC%B4%EC%97%AD%EC%9D%98%20%EB%82%A0%20%272%EC%96%B5%EB%B6%88%20%EC%88%98%EC%B6%9C%EC%9D%98%20%ED%83%91%27%20%EC%88%98%EC%83%81",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "17:09",
-   "title": "GS칼텍스·KT·유한양행 등 16곳 ‘한국의경영대상’ 수상",
-   "source": "조선일보",
-   "summary": "한국능률협회컨설팅(KMAC)은 8일 서울 중구 신라호텔에서 ‘2026년 제39회 한국의경영대상’ 시상식을 개최했다. 올해는 GS칼텍스, IBK기업은행, iM뱅크, KB자산운용, KT, SK텔레콤, 삼성물산 건설부문, 연세대 의료원, 유한양행 등 16개 기업·기관이...",
-   "url": "https://n.news.naver.com/mnews/article/023/0004014150",
-   "impact": "중립",
-   "auto": true
   }
  ],
  "code": "000100",

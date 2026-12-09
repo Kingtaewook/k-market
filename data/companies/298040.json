@@ -1075,6 +1075,39 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-10",
+   "time": "05:30",
+   "title": "\"내 계좌만 -17% 주르륵\"...다른 AI전력 ETF '수익률 40%' 찍을 때...왜[ETFvsETF]",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%22%EB%82%B4%20%EA%B3%84%EC%A2%8C%EB%A7%8C%20-17%25%20%EC%A3%BC%EB%A5%B4%EB%A5%B5%22...%EB%8B%A4%EB%A5%B8%20AI%EC%A0%84%EB%A0%A5%20ETF%20%27%EC%88%98%EC%9D%B5%EB%A5%A0%2040%25%27%20%EC%B0%8D%EC%9D%84%20%EB%95%8C...%EC%99%9C%5BETFvsETF%5D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "17:44",
+   "title": "반토막 난 전력기기주…\"수요위축 우려 과도\"",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B0%98%ED%86%A0%EB%A7%89%20%EB%82%9C%20%EC%A0%84%EB%A0%A5%EA%B8%B0%EA%B8%B0%EC%A3%BC%E2%80%A6%22%EC%88%98%EC%9A%94%EC%9C%84%EC%B6%95%20%EC%9A%B0%EB%A0%A4%20%EA%B3%BC%EB%8F%84%22",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "16:00",
+   "title": "'일감 확보' 넘어 '돈 되는 일감'…효성중공업, 고부가 전력기기 중심 질적 성장 이어간다",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%27%EC%9D%BC%EA%B0%90%20%ED%99%95%EB%B3%B4%27%20%EB%84%98%EC%96%B4%20%27%EB%8F%88%20%EB%90%98%EB%8A%94%20%EC%9D%BC%EA%B0%90%27%E2%80%A6%ED%9A%A8%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85%2C%20%EA%B3%A0%EB%B6%80%EA%B0%80%20%EC%A0%84%EB%A0%A5%EA%B8%B0%EA%B8%B0%20%EC%A4%91%EC%8B%AC%20%EC%A7%88%EC%A0%81%20%EC%84%B1%EC%9E%A5%20%EC%9D%B4%EC%96%B4%EA%B0%84%EB%8B%A4",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-09",
    "time": "12:08",
    "title": "오전장 기술적 분석 특징주 B(코스피)",
@@ -1103,39 +1136,6 @@
    "source": "연합뉴스",
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%EC%94%A8%ED%8B%B0%20%22%EB%82%B4%EB%85%84%20%EC%BD%94%EC%8A%A4%ED%94%BC%207%2C500%E2%80%A6AI%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%84%B1%EC%9E%A5%EC%84%B8%20%EC%A7%80%EC%86%8D%22",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "09:03",
-   "title": "HD현대일렉트릭(267260) -3.86%, 지엔씨에너지 -3.13%, 산일전기 -2.89%, LS에코에너지 -2.42%, 효성중공업 -2.69%",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=HD%ED%98%84%EB%8C%80%EC%9D%BC%EB%A0%89%ED%8A%B8%EB%A6%AD%28267260%29%20-3.86%25%2C%20%EC%A7%80%EC%97%94%EC%94%A8%EC%97%90%EB%84%88%EC%A7%80%20-3.13%25%2C%20%EC%82%B0%EC%9D%BC%EC%A0%84%EA%B8%B0%20-2.89%25%2C%20LS%EC%97%90%EC%BD%94%EC%97%90%EB%84%88%EC%A7%80",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "12:05",
-   "title": "코스피 상승률 상위 20종목(직전 30분 기준)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%83%81%EC%8A%B9%EB%A5%A0%20%EC%83%81%EC%9C%84%2020%EC%A2%85%EB%AA%A9%28%EC%A7%81%EC%A0%84%2030%EB%B6%84%20%EA%B8%B0%EC%A4%80%29",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "09:53",
-   "title": "[리포트 브리핑]효성중공업, '4분기 이익 급증 전망, 765kV 성장 가속' 목표가 4,200,000원 - 유안타증권",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%A6%AC%ED%8F%AC%ED%8A%B8%20%EB%B8%8C%EB%A6%AC%ED%95%91%5D%ED%9A%A8%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85%2C%20%274%EB%B6%84%EA%B8%B0%20%EC%9D%B4%EC%9D%B5%20%EA%B8%89%EC%A6%9D%20%EC%A0%84%EB%A7%9D%2C%20765kV%20%EC%84%B1%EC%9E%A5%20%EA%B0%80%EC%86%8D%27%20%EB%AA%A9%ED%91%9C%EA%B0%80%204%2C200%2C000%EC%9B%90%20-",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"

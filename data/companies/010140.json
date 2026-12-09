@@ -1075,6 +1075,49 @@
  "news": [
   {
    "date": "2026-12-09",
+   "time": "20:40",
+   "title": "미국에서 삼성 투자 알리는 ‘이 사람’, “지금이 한국의 황금기”…누군가 보니",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%AF%B8%EA%B5%AD%EC%97%90%EC%84%9C%20%EC%82%BC%EC%84%B1%20%ED%88%AC%EC%9E%90%20%EC%95%8C%EB%A6%AC%EB%8A%94%20%E2%80%98%EC%9D%B4%20%EC%82%AC%EB%9E%8C%E2%80%99%2C%20%E2%80%9C%EC%A7%80%EA%B8%88%EC%9D%B4%20%ED%95%9C%EA%B5%AD%EC%9D%98%20%ED%99%A9%EA%B8%88%EA%B8%B0%E2%80%9D%E2%80%A6%EB%88%84%EA%B5%B0%EA%B0%80%20%EB%B3%B4%EB%8B%88",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "18:05",
+   "title": "주식대차거래 잔고감소 상위종목(코스피)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A3%BC%EC%8B%9D%EB%8C%80%EC%B0%A8%EA%B1%B0%EB%9E%98%20%EC%9E%94%EA%B3%A0%EA%B0%90%EC%86%8C%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "18:05",
+   "title": "주식대차거래 상환 상위종목(코스피)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A3%BC%EC%8B%9D%EB%8C%80%EC%B0%A8%EA%B1%B0%EB%9E%98%20%EC%83%81%ED%99%98%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "18:04",
+   "title": "[어바웃 삼성重] 선수금이 만든 여유…차입 필요성 낮췄다",
+   "source": "블로터",
+   "summary": "삼성중공업의 자금 사정이 과거와 달라졌다. 기존에는 금융기관의 여신한도가 축소되면 자금 조달의 제약으로 이어졌지만 현재는 한도가 줄어도 이를 대체할 차입 수단을 찾을 필요성이 작은 상황이다. 대규모 수주에 따른 선수금 유입과 선박...",
+   "url": "https://n.news.naver.com/mnews/article/293/0000094523",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-09",
    "time": "15:03",
    "title": "외국계 순매수,도 상위종목(코스피) 수량기준",
    "source": "인포스탁",
@@ -1094,48 +1137,6 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "14:22",
-   "title": "한화오션, 3.2조 LNG운반선 수주…고부가 선박 경쟁력 입증",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98%2C%203.2%EC%A1%B0%20LNG%EC%9A%B4%EB%B0%98%EC%84%A0%20%EC%88%98%EC%A3%BC%E2%80%A6%EA%B3%A0%EB%B6%80%EA%B0%80%20%EC%84%A0%EB%B0%95%20%EA%B2%BD%EC%9F%81%EB%A0%A5%20%EC%9E%85%EC%A6%9D",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "11:30",
-   "title": "“AI 인프라는 10년 레이스 지금은 한국의 황금기”",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%9CAI%20%EC%9D%B8%ED%94%84%EB%9D%BC%EB%8A%94%2010%EB%85%84%20%EB%A0%88%EC%9D%B4%EC%8A%A4%20%EC%A7%80%EA%B8%88%EC%9D%80%20%ED%95%9C%EA%B5%AD%EC%9D%98%20%ED%99%A9%EA%B8%88%EA%B8%B0%E2%80%9D",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "11:22",
-   "title": "[어바웃 삼성重] 해양플랜트 베테랑 윤균중 복귀…FLNG 실력 발휘하나",
-   "source": "블로터",
-   "summary": "삼성중공업이 해양플랜트 설계·엔지니어링 분야에서 20년 넘게 경력을 쌓은 윤균중 부사장을 친정으로 불러들였다. 삼성물산으로 자리를 옮긴 지 약 2년 만의 복귀다. 윤 부사장의 복귀와 관련해 삼성중공업의 FLNG(부유식 LNG생산설비) 수주...",
-   "url": "https://n.news.naver.com/mnews/article/293/0000094479",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-09",
-   "time": "10:59",
-   "title": "빅웨이브로보틱스, 삼성중공업에 휴머노이드 공급",
-   "source": "지디넷코리아",
-   "summary": "빅웨이브로보틱스는 삼성중공업에 휴머노이드 로봇과 피지컬 인공지능(AI) 개발 플랫폼을 공급한다고 9일 밝혔다. 회사는 선박건조 현장에 특화한 피지컬 AI 구축을 본격화한다. 공급 패키지에는 자체 개발한 피지컬 AI 인프라 솔루션 하이퍼...",
-   "url": "https://n.news.naver.com/mnews/article/092/0002448836",
-   "impact": "중립",
-   "auto": true
   }
  ],
  "code": "010140",

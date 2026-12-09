@@ -1072,6 +1072,39 @@
  "news": [
   {
    "date": "2026-12-09",
+   "time": "16:55",
+   "title": "3% 넘게 떨어진 SK하이닉스…내일 새벽 4시가 중요한 이유 [이런국장 저런주식]",
+   "source": "서울경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=3%25%20%EB%84%98%EA%B2%8C%20%EB%96%A8%EC%96%B4%EC%A7%84%20SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%E2%80%A6%EB%82%B4%EC%9D%BC%20%EC%83%88%EB%B2%BD%204%EC%8B%9C%EA%B0%80%20%EC%A4%91%EC%9A%94%ED%95%9C%20%EC%9D%B4%EC%9C%A0%20%5B%EC%9D%B4%EB%9F%B0%EA%B5%AD%EC%9E%A5%20%EC%A0%80%EB%9F%B0%EC%A3%BC%EC%8B%9D%5D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "16:15",
+   "title": "코스피, '슈퍼 목요일' 앞두고 1%대 하락 5,260…코스닥 약보합(종합)",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%27%EC%8A%88%ED%8D%BC%20%EB%AA%A9%EC%9A%94%EC%9D%BC%27%20%EC%95%9E%EB%91%90%EA%B3%A0%201%25%EB%8C%80%20%ED%95%98%EB%9D%BD%205%2C260%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EC%95%BD%EB%B3%B4%ED%95%A9%28%EC%A2%85%ED%95%A9%29",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "16:13",
+   "title": "코스피, 외인·기관 팔자에 1%대 하락 마감…삼전닉스 2~3%대 떨어져",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%99%B8%EC%9D%B8%C2%B7%EA%B8%B0%EA%B4%80%20%ED%8C%94%EC%9E%90%EC%97%90%201%25%EB%8C%80%20%ED%95%98%EB%9D%BD%20%EB%A7%88%EA%B0%90%E2%80%A6%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4%202~3%25%EB%8C%80%20%EB%96%A8%EC%96%B4%EC%A0%B8",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-09",
    "time": "15:41",
    "title": "코스피, FOMC 경계감·반도체 삭풍에 하락…5260선 마감",
    "source": "한국경제신문",
@@ -1100,39 +1133,6 @@
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%EC%A4%91%20%EB%82%99%ED%8F%AD%20%EC%B6%95%EC%86%8C%ED%95%B4%20%EC%95%BD%EB%B3%B4%ED%95%A9%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%20%EB%B0%98%EB%93%B1%20%EA%B0%95%EB%B3%B4%ED%95%A9",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "10:00",
-   "title": "K-배터리, 국내 생산 3년 새 반토막…“한발 늦은 지원책에 美·유럽으로 떠났다” [비즈360]",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=K-%EB%B0%B0%ED%84%B0%EB%A6%AC%2C%20%EA%B5%AD%EB%82%B4%20%EC%83%9D%EC%82%B0%203%EB%85%84%20%EC%83%88%20%EB%B0%98%ED%86%A0%EB%A7%89%E2%80%A6%E2%80%9C%ED%95%9C%EB%B0%9C%20%EB%8A%A6%EC%9D%80%20%EC%A7%80%EC%9B%90%EC%B1%85%EC%97%90%20%E7%BE%8E%C2%B7%EC%9C%A0%EB%9F%BD%EC%9C%BC%EB%A1%9C%20%EB%96%A0%EB%82%AC%EB%8B%A4%E2%80%9D%20%5B%EB%B9%84%EC%A6%88360%5D",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "09:49",
-   "title": "삼전닉스 2%대 동반 하락…5300선 하루 만에 내줬다 [마켓시그널]",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4%202%25%EB%8C%80%20%EB%8F%99%EB%B0%98%20%ED%95%98%EB%9D%BD%E2%80%A65300%EC%84%A0%20%ED%95%98%EB%A3%A8%20%EB%A7%8C%EC%97%90%20%EB%82%B4%EC%A4%AC%EB%8B%A4%20%5B%EB%A7%88%EC%BC%93%EC%8B%9C%EA%B7%B8%EB%84%90%5D",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "09:33",
-   "title": "코스피, '슈퍼 목요일' 경계에 장초반 약세…삼전닉스 2% 안팎↓(종합)",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%27%EC%8A%88%ED%8D%BC%20%EB%AA%A9%EC%9A%94%EC%9D%BC%27%20%EA%B2%BD%EA%B3%84%EC%97%90%20%EC%9E%A5%EC%B4%88%EB%B0%98%20%EC%95%BD%EC%84%B8%E2%80%A6%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4%202%25%20%EC%95%88%ED%8C%8E%E2%86%93%28%EC%A2%85%ED%95%A9%29",
-   "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   }

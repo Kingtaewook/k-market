@@ -1087,6 +1087,17 @@
   },
   {
    "date": "2026-12-09",
+   "time": "17:46",
+   "title": "주가 하락에…CB·우선주 자금조달 비상등",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A3%BC%EA%B0%80%20%ED%95%98%EB%9D%BD%EC%97%90%E2%80%A6CB%C2%B7%EC%9A%B0%EC%84%A0%EC%A3%BC%20%EC%9E%90%EA%B8%88%EC%A1%B0%EB%8B%AC%20%EB%B9%84%EC%83%81%EB%93%B1",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-09",
    "time": "14:38",
    "title": "드론 잡는 'HPM'…LIG D&A, 에피루스와 대드론,전자기전 '동맹'",
    "source": "인포스탁",
@@ -1125,17 +1136,6 @@
    "source": "파이낸셜",
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%EB%93%9C%EB%A1%A0%20%EB%96%A8%EC%96%B4%EB%9C%A8%EB%A6%AC%EB%8A%94%20%EB%A7%88%EC%9D%B4%ED%81%AC%EB%A1%9C%ED%8C%8C..LIG%20D%26A%2C%20%E7%BE%8E%EC%97%90%ED%94%BC%EB%A3%A8%EC%8A%A4%EC%99%80%20%EA%B8%B0%EC%88%A0%ED%98%91%EB%A0%A5",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "09:58",
-   "title": "LIG D&A, 美 에피루스와 HPM 기술 ‘맞손’…대드론 역량 강화",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=LIG%20D%26A%2C%20%E7%BE%8E%20%EC%97%90%ED%94%BC%EB%A3%A8%EC%8A%A4%EC%99%80%20HPM%20%EA%B8%B0%EC%88%A0%20%E2%80%98%EB%A7%9E%EC%86%90%E2%80%99%E2%80%A6%EB%8C%80%EB%93%9C%EB%A1%A0%20%EC%97%AD%EB%9F%89%20%EA%B0%95%ED%99%94",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"

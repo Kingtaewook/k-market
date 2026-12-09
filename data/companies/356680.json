@@ -282,16 +282,51 @@
  "name": "엑스게이트",
  "market": "KOSDAQ",
  "tracked": true,
- "as_of": "2026-12-09",
+ "as_of": "2026-12-10",
  "disclosures": [
   {
    "date": "2026-12-04",
-   "title": "임원ㆍ주요주주특정증권등거래계획보고서",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000646",
-   "impact": "중립"
+   "title": "(주)엑스게이트 투자경고종목지정",
+   "id": 215870269
+  },
+  {
+   "date": "2026-12-03",
+   "title": "(주)엑스게이트 [투자주의]투자경고종목 지정예고",
+   "id": 213765687
+  },
+  {
+   "date": "2026-09-14",
+   "title": "(주)엑스게이트 (예고)단기과열종목 지정예고",
+   "id": 130822592
+  },
+  {
+   "date": "2026-06-08",
+   "title": "(주)엑스게이트 공매도 과열종목 지정(공매도 거래 금지 적용)",
+   "id": 21844350
+  },
+  {
+   "date": "2026-05-26",
+   "title": "(주)엑스게이트 [투자주의]투자경고종목 지정예고",
+   "id": 8812027
+  },
+  {
+   "date": "2026-05-06",
+   "title": "(주)엑스게이트 [투자주의]투자경고종목 지정예고",
+   "id": 1638353
   }
  ],
  "news": [
+  {
+   "date": "2026-12-09",
+   "time": "17:06",
+   "title": "증시요약(10) - 기술적 분석 특징주 B(코스닥)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%8B%9C%EC%9A%94%EC%95%BD%2810%29%20-%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-09",
    "time": "15:36",
@@ -343,17 +378,6 @@
    "source": "인포스탁",
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EB%8F%84%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "09:01",
-   "title": "아이씨티케이(456010) -9.75%, 엑스게이트 -7.65%, 케이씨에스 -8.57%, 한컴위드 -9.41%, 큐에스아이 -8.89%",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%95%84%EC%9D%B4%EC%94%A8%ED%8B%B0%EC%BC%80%EC%9D%B4%28456010%29%20-9.75%25%2C%20%EC%97%91%EC%8A%A4%EA%B2%8C%EC%9D%B4%ED%8A%B8%20-7.65%25%2C%20%EC%BC%80%EC%9D%B4%EC%94%A8%EC%97%90%EC%8A%A4%20-8.57%25%2C%20%ED%95%9C%EC%BB%B4%EC%9C%84%EB%93%9C%20-9.4",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"

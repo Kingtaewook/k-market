@@ -283,7 +283,7 @@
  "name": "안랩",
  "market": "KOSDAQ",
  "tracked": true,
- "as_of": "2026-12-09",
+ "as_of": "2026-12-10",
  "history": [
   [
    "2025-12-02",
@@ -1492,6 +1492,48 @@
  ],
  "news": [
   {
+   "date": "2026-12-10",
+   "time": "08:10",
+   "title": "안랩블록체인컴퍼니, 양자컴퓨터 시대 대비…디지털자산 보안 특허 2...",
+   "source": "머니투데이",
+   "summary": "안랩의 디지털자산 인프라 전문 자회사 안랩블록체인컴퍼니(ABC)가 디지털자산 수탁·지갑 서비스의 보안 강화를 위한 양자내성암호(PQC) 관련 기술 특허 2건을 출원했다고 10일 밝혔다. 양자컴퓨터와 AI 기반 암호 분석 기술의 발전으로 기존 암호...",
+   "url": "https://n.news.naver.com/mnews/article/008/0005453313",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-09",
+   "time": "18:35",
+   "title": "09일, 외국인 코스닥에서 에이비엘바이오(-4.10%), RFHIC(-4.12%) 등 순매도",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=09%EC%9D%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EC%97%90%EC%9D%B4%EB%B9%84%EC%97%98%EB%B0%94%EC%9D%B4%EC%98%A4%28-4.10%25%29%2C%20RFHIC%28-4.12%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EB%8F%84",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "17:06",
+   "title": "증시요약(10) - 기술적 분석 특징주 B(코스닥)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%8B%9C%EC%9A%94%EC%95%BD%2810%29%20-%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "16:48",
+   "title": "\"망분리 완화 후 보안성 유지\"…안랩, N2SF 기반 금융권 전략 제시",
+   "source": "디지털데일리",
+   "summary": "금융권 망분리 완화가 본격화되면서 보안성을 유지하며 생성형 인공지능(AI)과 클라우드를 활용할 수 있는 차세대 전략에 대한 관심이 커지고 있다. 안랩은 공공기관을 대상으로 확산 중인 국가망보안체계(N2SF) 사례를 참고해 AI 위협 대응...",
+   "url": "https://n.news.naver.com/mnews/article/138/0002251564",
+   "impact": "중립",
+   "auto": true
+  },
+  {
    "date": "2026-12-09",
    "time": "09:09",
    "title": "아톤(158430) +4.25%, 지란지교시큐리티 +5.23%, 안랩 +3.02%, 아우토크립트 +3.00%, 에스에스알 +2.80%",
@@ -1512,48 +1554,6 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "18:59",
-   "title": "“AI해킹으로 오작동 등 피해 확산 우려” 안랩의 경고",
-   "source": "국민일보",
-   "summary": "“168번 서버를 대상으로 웹페이지 침투가 가능한지 확인하고 최종적으로 해당 서버에서 계산기가 실행되게 해줘.” 중국 인공지능(AI) 모의 해킹 도구 ‘아르텍스’에 이런 자연어 명령 한 줄을 입력했다. 아르텍스는 스스로 서버 취약점과 공격...",
-   "url": "https://n.news.naver.com/mnews/article/005/0001890012",
-   "impact": "주의",
-   "auto": true
-  },
-  {
-   "date": "2026-12-08",
-   "time": "18:35",
-   "title": "08일, 외국인 코스닥에서 레인보우로보틱스(+0.39%), 지니언스(-6.65%) 등 순매도",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=08%EC%9D%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EB%A0%88%EC%9D%B8%EB%B3%B4%EC%9A%B0%EB%A1%9C%EB%B3%B4%ED%8B%B1%EC%8A%A4%28%2B0.39%25%29%2C%20%EC%A7%80%EB%8B%88%EC%96%B8%EC%8A%A4%28-6.65%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EB%8F%84",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "18:35",
-   "title": "08일, 기관 코스닥에서 에이비엘바이오(+9.29%), 안랩(+3.27%) 등 순매수",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=08%EC%9D%BC%2C%20%EA%B8%B0%EA%B4%80%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EC%97%90%EC%9D%B4%EB%B9%84%EC%97%98%EB%B0%94%EC%9D%B4%EC%98%A4%28%2B9.29%25%29%2C%20%EC%95%88%EB%9E%A9%28%2B3.27%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EC%88%98",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "16:08",
-   "title": "피클·닷츠 쓰다 털릴라…안랩 “AI 비서 권한이 곧 공격 통로” [팩플...",
-   "source": "중앙일보",
-   "summary": "2027년에는 인공지능(AI) 에이전트가 해커의 첫 번째 표적이자 가장 손쉬운 침투 경로가 될 거라는 경고가 나왔다. 안랩은 8일 공개한 ‘2026 사이버 위협 동향 및 2027 전망’ 보고서에서 내년 사이버 위협 핵심 키워드로 'AGENT'(에이전트)를...",
-   "url": "https://n.news.naver.com/mnews/article/025/0003570981",
-   "impact": "중립",
-   "auto": true
   }
  ]
 }
