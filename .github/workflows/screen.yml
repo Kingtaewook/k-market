@@ -41,6 +41,15 @@ jobs:
           GOLDEN_ONLY: "1"
           PYTHONUNBUFFERED: "1"
         run: python scripts/screen_diamond.py
+      - name: 보라봉 (최근 60거래일) 저장
+        if: ${{ inputs.save == 'yes' }}
+        env:
+          KIS_APP_KEY: ${{ secrets.KIS_APP_KEY }}
+          KIS_APP_SECRET: ${{ secrets.KIS_APP_SECRET }}
+          SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
+          SAVE_SIGNAL: "1"
+          PYTHONUNBUFFERED: "1"
+        run: python scripts/screen_purple.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:

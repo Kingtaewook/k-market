@@ -1,0 +1,32 @@
+name: 보라봉 통합검색 (수동)
+
+# 평일 16:05 저장은 '조건 검색 (눌림목)' 작업 안에서 함께 돌아요. 여기는 수동 확인용(저장 안 함)
+on:
+  workflow_dispatch: {}
+  pull_request:
+    paths: ["scripts/screen_purple.py", ".github/workflows/purple.yml"]
+
+jobs:
+  purple:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: 보라봉 검색
+        env:
+          KIS_APP_KEY: ${{ secrets.KIS_APP_KEY }}
+          KIS_APP_SECRET: ${{ secrets.KIS_APP_SECRET }}
+          SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
+          PYTHONUNBUFFERED: "1"
+        run: python scripts/screen_purple.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: purple_result
+          path: purple_result.json
+          if-no-files-found: ignore
