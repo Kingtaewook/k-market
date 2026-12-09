@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-01",
-   515000.0
-  ],
-  [
    "2025-12-02",
    520000.0
   ],
@@ -999,17 +995,21 @@
   [
    "2026-12-08",
    260500.0
+  ],
+  [
+   "2026-12-09",
+   264000.0
   ]
  ],
  "price": {
-  "close": 260500.0,
-  "r1m": -0.005725190839694694,
-  "r3m": -0.41394825646794153,
-  "pos52": 0.047214353163361665,
+  "close": 264000.0,
+  "r1m": 0.04347826086956519,
+  "r3m": -0.43042071197411,
+  "pos52": 0.053824362606232294,
   "hi52": 765000.0,
   "lo52": 235500.0,
-  "vol20": 218801.55,
-  "last_date": "2026-12-08"
+  "vol20": 209870.3,
+  "last_date": "2026-12-09"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 273424.0,
-  "per": 10.92,
-  "pbr": 2.68,
-  "dividend_yield": 0.04,
+  "market_cap_eok": 277098.0,
+  "per": 11.07,
+  "pbr": 2.71,
+  "dividend_yield": 0.0387,
   "roe": 0.2925,
   "debt_ratio": 1.7353999999999998,
   "op_margin": 0.1563,
-  "cns_per": 9.82,
+  "cns_per": 9.95,
   "cns_eps": 26531.0,
   "target": 562522.0,
   "recomm": 4.0
@@ -1076,63 +1076,63 @@
  "news": [
   {
    "date": "2026-12-09",
-   "time": "06:00",
-   "title": "무인기 띄우고 드론 잡고…K-방산, 미래 지상전 격돌",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%AC%B4%EC%9D%B8%EA%B8%B0%20%EB%9D%84%EC%9A%B0%EA%B3%A0%20%EB%93%9C%EB%A1%A0%20%EC%9E%A1%EA%B3%A0%E2%80%A6K-%EB%B0%A9%EC%82%B0%2C%20%EB%AF%B8%EB%9E%98%20%EC%A7%80%EC%83%81%EC%A0%84%20%EA%B2%A9%EB%8F%8C",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "18:29",
-   "title": "세계가 주목하는 HD현대重… 블룸버그, ‘내년 주목할 기업’ 선정",
-   "source": "디지털타임스",
-   "summary": "HD현대중공업이 블룸버그 산하 리서치 업체인 블룸버그 인텔리전스(BI)가 선정한 '2027년 주목할 50대 기업'에 이름을 올렸다. 국내 기업은 물론 세계 조선업체 중에서도 유일하게 포함됐다. 블룸버그는 중동전 이후 수요가 빠르게 늘고 있는...",
-   "url": "https://n.news.naver.com/mnews/article/029/0003063481",
-   "impact": "긍정",
-   "auto": true
-  },
-  {
-   "date": "2026-12-08",
-   "time": "18:22",
-   "title": "대한항공, HD현대重과 수출 함정용 무인기 개발",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%8C%80%ED%95%9C%ED%95%AD%EA%B3%B5%2C%20HD%ED%98%84%EB%8C%80%E9%87%8D%EA%B3%BC%20%EC%88%98%EC%B6%9C%20%ED%95%A8%EC%A0%95%EC%9A%A9%20%EB%AC%B4%EC%9D%B8%EA%B8%B0%20%EA%B0%9C%EB%B0%9C",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "18:11",
-   "title": "대한항공, HD현대중공업과 함정용 무인기 개발…AI 기반 미래 무인체...",
+   "time": "15:46",
+   "title": "육해공 무인전력 통합…현대로템·NC AI·HD현대重·대한항공 맞손",
    "source": "동아일보",
-   "summary": "대한항공은 8일 경기도 고양시 킨텍스 제2전시장에서 개막한 ‘대한민국 국제지상군방위산업전(K-DEX 2026)’에 참가해 인공지능(AI) 기반 미래 무인체계 비전과 첨단 항공우주 및 방위산업 기술력을 선보였다. K-DEX 2026은 오는 11일까지 관람객을...",
-   "url": "https://n.news.naver.com/mnews/article/020/0003768249",
+   "summary": "대한항공과 현대로템, HD현대중공업, NC AI가 육·해·공 무인전력을 통합 운용하는 인공지능(AI) 플랫폼 개발 협력에 나선다. 각 기업이 보유한 무인체계와 AI 기술을 결합해 미래 전장에 대응하고 국방 AI 기술의 자립 기반을 마련한다는 구상이다....",
+   "url": "https://n.news.naver.com/mnews/article/020/0003768512",
    "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-12-08",
-   "time": "18:01",
-   "title": "블룸버그 ‘내년 주목할 50대 기업’에 HD현대중공업",
-   "source": "서울경제",
-   "summary": "HD현대중공업이 블룸버그 인텔리전스(BI)가 선정한 ‘2027년 주목할 50대 기업’에 국내 기업 중 유일하게 이름을 올렸다. BI는 내년에 주목할 주요 기업 목록을 작성해 7일(현지시간) 공개했다. 블룸버그 산하 리서치 기관인 BI는 전 세계 기업을...",
-   "url": "https://n.news.naver.com/mnews/article/011/0004690740",
+   "date": "2026-12-09",
+   "time": "15:37",
+   "title": "육·해·공 무인전력 하나로 잇는다…NC AI, 방산 3사와 맞손",
+   "source": "머니투데이",
+   "summary": "NC AI가 현대로템·HD현대중공업·대한항공과 손잡고 육·해·공 무인 무기체계를 하나로 연결하는 국방 AI 플랫폼 개발에 나선다. NC AI는 9일 경기도 고양 킨텍스에서 열린 대한민국 국제지상군방위산업전시회(K-DEX 2026)에서 이들 3개사와 '다영역...",
+   "url": "https://n.news.naver.com/mnews/article/008/0005453003",
    "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-12-08",
-   "time": "16:38",
-   "title": "대한항공 무인기 사업 확장…수출 함정 탑재체계로",
+   "date": "2026-12-09",
+   "time": "15:21",
+   "title": "현대로템·HD현대重·대한항공·NC AI, 육해공 국방 소버린 AI 개발 맞...",
+   "source": "뉴스1",
+   "summary": "현대로템(064350)과 HD현대중공업(329180), 대한항공(003490), 인공지능(AI) 전문기업 NC AI가 육·해·공 무인전력을 하나의 임무체계로 연결하는 AI 플랫폼 공동 개발에 나선다. 각 영역의 무인체계 개발 역량과 독자 AI 기술을 결합해 외산 기술...",
+   "url": "https://n.news.naver.com/mnews/article/421/0009335660",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-09",
+   "time": "15:00",
+   "title": "중장년 용접공 키워 조선업 인력난 던다…노사발전재단·케이조선 협약",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A4%91%EC%9E%A5%EB%85%84%20%EC%9A%A9%EC%A0%91%EA%B3%B5%20%ED%82%A4%EC%9B%8C%20%EC%A1%B0%EC%84%A0%EC%97%85%20%EC%9D%B8%EB%A0%A5%EB%82%9C%20%EB%8D%98%EB%8B%A4%E2%80%A6%EB%85%B8%EC%82%AC%EB%B0%9C%EC%A0%84%EC%9E%AC%EB%8B%A8%C2%B7%EC%BC%80%EC%9D%B4%EC%A1%B0%EC%84%A0%20%ED%98%91%EC%95%BD",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "14:07",
+   "title": "HD현대중공업·대한항공·현대로템·NC AI, 육해공 무인무기체계 '통합구축'",
    "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%8C%80%ED%95%9C%ED%95%AD%EA%B3%B5%20%EB%AC%B4%EC%9D%B8%EA%B8%B0%20%EC%82%AC%EC%97%85%20%ED%99%95%EC%9E%A5%E2%80%A6%EC%88%98%EC%B6%9C%20%ED%95%A8%EC%A0%95%20%ED%83%91%EC%9E%AC%EC%B2%B4%EA%B3%84%EB%A1%9C",
+   "url": "https://search.naver.com/search.naver?where=news&query=HD%ED%98%84%EB%8C%80%EC%A4%91%EA%B3%B5%EC%97%85%C2%B7%EB%8C%80%ED%95%9C%ED%95%AD%EA%B3%B5%C2%B7%ED%98%84%EB%8C%80%EB%A1%9C%ED%85%9C%C2%B7NC%20AI%2C%20%EC%9C%A1%ED%95%B4%EA%B3%B5%20%EB%AC%B4%EC%9D%B8%EB%AC%B4%EA%B8%B0%EC%B2%B4%EA%B3%84%20%27%ED%86%B5%ED%95%A9%EA%B5%AC%EC%B6%95%27",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "14:07",
+   "title": "대한항공, 현대로템·HD현대重·NC AI와 손잡고 '국방 AI' 개발",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%8C%80%ED%95%9C%ED%95%AD%EA%B3%B5%2C%20%ED%98%84%EB%8C%80%EB%A1%9C%ED%85%9C%C2%B7HD%ED%98%84%EB%8C%80%E9%87%8D%C2%B7NC%20AI%EC%99%80%20%EC%86%90%EC%9E%A1%EA%B3%A0%20%27%EA%B5%AD%EB%B0%A9%20AI%27%20%EA%B0%9C%EB%B0%9C",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
@@ -1141,7 +1141,7 @@
  "code": "329180",
  "name": "HD현대중공업",
  "market": "KOSPI",
- "as_of": "2026-12-08",
+ "as_of": "2026-12-09",
  "disclosures": [
   {
    "date": "2026-11-24",
@@ -1175,14 +1175,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-10",
-   -138.0,
-   4490.0,
-   -4911.0,
-   264500.0,
-   0.14029999999999998
-  ],
   [
    "2026-11-11",
    -22457.0,
@@ -1334,6 +1326,14 @@
    -10154.0,
    253000.0,
    0.1341
+  ],
+  [
+   "2026-12-08",
+   2752.0,
+   -13371.0,
+   10477.0,
+   260500.0,
+   0.1334
   ]
  ],
  "tracked": true

@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-01",
-   209000.0
-  ],
-  [
    "2025-12-02",
    207500.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-08",
-   188000.0
+   187500.0
+  ],
+  [
+   "2026-12-09",
+   184200.0
   ]
  ],
  "price": {
-  "close": 188000.0,
-  "r1m": 0.15692307692307694,
-  "r3m": 0.04097452934662238,
-  "pos52": 0.39664502164502163,
+  "close": 184200.0,
+  "r1m": 0.21024967148488827,
+  "r3m": -0.041124414367516904,
+  "pos52": 0.3760822510822511,
   "hi52": 299500.0,
   "lo52": 114700.0,
-  "vol20": 264719.45,
-  "last_date": "2026-12-08"
+  "vol20": 262347.95,
+  "last_date": "2026-12-09"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 167219.0,
-  "per": 373.76,
-  "pbr": 4.2,
-  "dividend_yield": 0.0015,
+  "market_cap_eok": 163839.0,
+  "per": 366.2,
+  "pbr": 4.11,
+  "dividend_yield": 0.0013,
   "roe": 0.0111,
   "debt_ratio": 1.0446,
   "op_margin": 0.0984,
-  "cns_per": 373.02,
+  "cns_per": 365.48,
   "cns_eps": 504.0,
   "target": 225150.0,
   "recomm": 3.8
@@ -1074,6 +1074,50 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-09",
+   "time": "11:37",
+   "title": "포스코그룹, 연말 이웃사랑 성금 100억원 기탁",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%8F%AC%EC%8A%A4%EC%BD%94%EA%B7%B8%EB%A3%B9%2C%20%EC%97%B0%EB%A7%90%20%EC%9D%B4%EC%9B%83%EC%82%AC%EB%9E%91%20%EC%84%B1%EA%B8%88%20100%EC%96%B5%EC%9B%90%20%EA%B8%B0%ED%83%81",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "11:34",
+   "title": "포스코그룹, 이웃돕기 성금 100억원 기탁",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%8F%AC%EC%8A%A4%EC%BD%94%EA%B7%B8%EB%A3%B9%2C%20%EC%9D%B4%EC%9B%83%EB%8F%95%EA%B8%B0%20%EC%84%B1%EA%B8%88%20100%EC%96%B5%EC%9B%90%20%EA%B8%B0%ED%83%81",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "11:00",
+   "title": "포스코그룹, 연말 이웃돕기 성금 100억 기탁…누적 2220억",
+   "source": "파이낸셜",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%8F%AC%EC%8A%A4%EC%BD%94%EA%B7%B8%EB%A3%B9%2C%20%EC%97%B0%EB%A7%90%20%EC%9D%B4%EC%9B%83%EB%8F%95%EA%B8%B0%20%EC%84%B1%EA%B8%88%20100%EC%96%B5%20%EA%B8%B0%ED%83%81%E2%80%A6%EB%88%84%EC%A0%81%202220%EC%96%B5",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "08:25",
+   "title": "[충정로에서] 포스코 CEO 3년 임기의 무게",
+   "source": "딜사이트",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%B6%A9%EC%A0%95%EB%A1%9C%EC%97%90%EC%84%9C%5D%20%ED%8F%AC%EC%8A%A4%EC%BD%94%20CEO%203%EB%85%84%20%EC%9E%84%EA%B8%B0%EC%9D%98%20%EB%AC%B4%EA%B2%8C",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-08",
    "time": "18:35",
@@ -1095,56 +1139,12 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "15:31",
-   "title": "엄기천 배터리협회장 “국산 배터리 소재 사용하면 추가 보조금 줘야”",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%84%EA%B8%B0%EC%B2%9C%20%EB%B0%B0%ED%84%B0%EB%A6%AC%ED%98%91%ED%9A%8C%EC%9E%A5%20%E2%80%9C%EA%B5%AD%EC%82%B0%20%EB%B0%B0%ED%84%B0%EB%A6%AC%20%EC%86%8C%EC%9E%AC%20%EC%82%AC%EC%9A%A9%ED%95%98%EB%A9%B4%20%EC%B6%94%EA%B0%80%20%EB%B3%B4%EC%A1%B0%EA%B8%88%20%EC%A4%98%EC%95%BC%E2%80%9D",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "15:05",
-   "title": "2차전지株 동반 '강세'…글로벌 전기차 배터리 양극재 수요 확대 기대감 [종목 NOW]",
-   "source": "파이낸셜",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=2%EC%B0%A8%EC%A0%84%EC%A7%80%E6%A0%AA%20%EB%8F%99%EB%B0%98%20%27%EA%B0%95%EC%84%B8%27%E2%80%A6%EA%B8%80%EB%A1%9C%EB%B2%8C%20%EC%A0%84%EA%B8%B0%EC%B0%A8%20%EB%B0%B0%ED%84%B0%EB%A6%AC%20%EC%96%91%EA%B7%B9%EC%9E%AC%20%EC%88%98%EC%9A%94%20%ED%99%95%EB%8C%80%20%EA%B8%B0%EB%8C%80%EA%B0%90%20%5B%EC%A2%85%EB%AA%A9%20NOW%5D",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "14:08",
-   "title": "삼전닉스 혼조 속 非반도체 약진…코스피 5200 회복",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4%20%ED%98%BC%EC%A1%B0%20%EC%86%8D%20%E9%9D%9E%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%95%BD%EC%A7%84%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%205200%20%ED%9A%8C%EB%B3%B5",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "11:22",
-   "title": "\"내 주식 모처럼 빨간불인데\"…증권가 경고 나선 까닭 [종목+]",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%22%EB%82%B4%20%EC%A3%BC%EC%8B%9D%20%EB%AA%A8%EC%B2%98%EB%9F%BC%20%EB%B9%A8%EA%B0%84%EB%B6%88%EC%9D%B8%EB%8D%B0%22%E2%80%A6%EC%A6%9D%EA%B6%8C%EA%B0%80%20%EA%B2%BD%EA%B3%A0%20%EB%82%98%EC%84%A0%20%EA%B9%8C%EB%8B%AD%20%5B%EC%A2%85%EB%AA%A9%2B%5D",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "003670",
  "name": "포스코퓨처엠",
  "market": "KOSPI",
- "as_of": "2026-12-08",
+ "as_of": "2026-12-09",
  "disclosures": [
   {
    "date": "2026-11-24",
@@ -1178,14 +1178,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-10",
-   51250.0,
-   95873.0,
-   -146910.0,
-   166500.0,
-   0.0907
-  ],
   [
    "2026-11-11",
    8659.0,
@@ -1337,6 +1329,14 @@
    75527.0,
    174500.0,
    0.09570000000000001
+  ],
+  [
+   "2026-12-08",
+   55851.0,
+   62400.0,
+   -116335.0,
+   187500.0,
+   0.0964
   ]
  ],
  "tracked": true

@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-01",
-   813000.0
-  ],
-  [
    "2025-12-02",
    824000.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-08",
+   715000.0
+  ],
+  [
+   "2026-12-09",
    716000.0
   ]
  ],
  "price": {
   "close": 716000.0,
-  "r1m": 0.08649468892260992,
-  "r3m": -0.302823758519961,
+  "r1m": 0.12225705329153613,
+  "r3m": -0.3161413562559694,
   "pos52": 0.13694852941176472,
   "hi52": 1655000.0,
   "lo52": 567000.0,
-  "vol20": 150048.45,
-  "last_date": "2026-12-08"
+  "vol20": 139006.15,
+  "last_date": "2026-12-09"
  },
  "quarters": [
   {
@@ -1062,7 +1062,7 @@
   "market_cap_eok": 369194.0,
   "per": 25.24,
   "pbr": 3.31,
-  "dividend_yield": 0.009899999999999999,
+  "dividend_yield": 0.0098,
   "roe": 0.1452,
   "debt_ratio": 2.0522,
   "op_margin": 0.0747,
@@ -1076,65 +1076,64 @@
  "news": [
   {
    "date": "2026-12-09",
-   "time": "06:00",
-   "title": "[1209주요일정] 엔비디아 분기보고서 제출 마감일 등",
+   "time": "15:45",
+   "title": "[현장] 한화, 'K-DEX'서 국방 AI 기술력 과시…발길 멈추게 한 '초연결 전장'",
    "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B1209%EC%A3%BC%EC%9A%94%EC%9D%BC%EC%A0%95%5D%20%EC%97%94%EB%B9%84%EB%94%94%EC%95%84%20%EB%B6%84%EA%B8%B0%EB%B3%B4%EA%B3%A0%EC%84%9C%20%EC%A0%9C%EC%B6%9C%20%EB%A7%88%EA%B0%90%EC%9D%BC%20%EB%93%B1",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%98%84%EC%9E%A5%5D%20%ED%95%9C%ED%99%94%2C%20%27K-DEX%27%EC%84%9C%20%EA%B5%AD%EB%B0%A9%20AI%20%EA%B8%B0%EC%88%A0%EB%A0%A5%20%EA%B3%BC%EC%8B%9C%E2%80%A6%EB%B0%9C%EA%B8%B8%20%EB%A9%88%EC%B6%94%EA%B2%8C%20%ED%95%9C%20%27%EC%B4%88%EC%97%B0%EA%B2%B0%20%EC%A0%84%EC%9E%A5%27",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-09",
-   "time": "06:00",
-   "title": "[가봤더니] 레이저 장갑차·자폭 무인기 총출동한 K-DEX, 방산업계 '선제 투자' 경쟁",
-   "source": "딜사이트",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EA%B0%80%EB%B4%A4%EB%8D%94%EB%8B%88%5D%20%EB%A0%88%EC%9D%B4%EC%A0%80%20%EC%9E%A5%EA%B0%91%EC%B0%A8%C2%B7%EC%9E%90%ED%8F%AD%20%EB%AC%B4%EC%9D%B8%EA%B8%B0%20%EC%B4%9D%EC%B6%9C%EB%8F%99%ED%95%9C%20K-DEX%2C%20%EB%B0%A9%EC%82%B0%EC%97%85%EA%B3%84%20%27%EC%84%A0%EC%A0%9C%20%ED%88%AC%EC%9E%90%27%20%EA%B2%BD%EC%9F%81",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "05:00",
-   "title": "AI 공장 돌리면서 보안은 ‘뒷전’… 10대 주요 제조기업 중 9곳 투자 미달 [AI 공장의 역설]",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=AI%20%EA%B3%B5%EC%9E%A5%20%EB%8F%8C%EB%A6%AC%EB%A9%B4%EC%84%9C%20%EB%B3%B4%EC%95%88%EC%9D%80%20%E2%80%98%EB%92%B7%EC%A0%84%E2%80%99%E2%80%A6%2010%EB%8C%80%20%EC%A3%BC%EC%9A%94%20%EC%A0%9C%EC%A1%B0%EA%B8%B0%EC%97%85%20%EC%A4%91%209%EA%B3%B3%20%ED%88%AC%EC%9E%90%20%EB%AF%B8%EB%8B%AC%20%5BAI%20%EA%B3%B5%EC%9E%A5%EC%9D%98%20%EC%97%AD%EC%84%A4%5D",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "18:00",
-   "title": "올해 방산주 최대 63% 급락…다시 해뜰날 올까",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%AC%ED%95%B4%20%EB%B0%A9%EC%82%B0%EC%A3%BC%20%EC%B5%9C%EB%8C%80%2063%25%20%EA%B8%89%EB%9D%BD%E2%80%A6%EB%8B%A4%EC%8B%9C%20%ED%95%B4%EB%9C%B0%EB%82%A0%20%EC%98%AC%EA%B9%8C",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "17:45",
-   "title": "한화에어로, 佛 방산기업과 맞손…EU 장거리 정밀타격 시장 공략",
-   "source": "뉴스1",
-   "summary": "한화에어로스페이스(012450)가 프랑스 차세대 다연장유도무기체계를 개발 중인 현지 방산기업들과 손잡고 글로벌 장거리 정밀타격 시장 공략에 나선다. 유럽의 방산 블록화에 대응해 현지 기업과의 협력을 강화하고 시장 입지를 넓히겠다는...",
-   "url": "https://n.news.naver.com/mnews/article/421/0009333687",
+   "time": "15:42",
+   "title": "“지구 어디서든 발사체 추적”… 한화에어로, 노르웨이와 우주 동맹",
+   "source": "매일경제",
+   "summary": "전 세계 지상국 인프라 연결해 원격 수신 체계 발사장 벗어나도 비행 정보 끊김 없이 확보 우주발사체 민간 체계종합 기업 위상 공고화 상업용 우주발사 서비스 글로벌 영토 확장 시동 한화에어로스페이스가 글로벌 우주발사체 운용 기반 확보에...",
+   "url": "https://n.news.naver.com/mnews/article/009/0005775506",
    "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-12-08",
-   "time": "17:43",
-   "title": "[기업] 한화에어로, 프랑스 방산기업과 다연장체계 사업 협력",
-   "source": "YTN",
-   "summary": "한화에어로스페이스가 프랑스 주요 방산기업들과 손잡고 유럽 장거리 정밀타격 무기 시장에서 입지 확대에 나섭니다. 한화에어로스페이스는 경기 고양시 킨텍스에서 열린 '대한민국 국제지상군방위산업전'에서 프랑스 방산기업 사프란 일렉트로닉스...",
-   "url": "https://n.news.naver.com/mnews/article/052/0002443895",
+   "date": "2026-12-09",
+   "time": "15:00",
+   "title": "한화에어로, 노르웨이 KSAT와 글로벌 우주발사체 운용 기반 확보 나선다",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%97%90%EC%96%B4%EB%A1%9C%2C%20%EB%85%B8%EB%A5%B4%EC%9B%A8%EC%9D%B4%20KSAT%EC%99%80%20%EA%B8%80%EB%A1%9C%EB%B2%8C%20%EC%9A%B0%EC%A3%BC%EB%B0%9C%EC%82%AC%EC%B2%B4%20%EC%9A%B4%EC%9A%A9%20%EA%B8%B0%EB%B0%98%20%ED%99%95%EB%B3%B4%20%EB%82%98%EC%84%A0%EB%8B%A4",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "14:43",
+   "title": "\"유럽 방산의 일원으로\"…이부환 한화에어로 대표의 현지화 승부수",
+   "source": "디지털데일리",
+   "summary": "\"유럽 현지 방산기업과의 전략적 파트너십과 공동개발을 통해 유럽 시장 공략에 속도를 내겠다.\" 이부환 한화에어로스페이스 대표는 9일 경기 고양시 킨텍스에서 열린 '대한민국 국제지상군방위산업전'(K-DEX 2026)에서 유럽 안보 싱크탱크 글로브섹...",
+   "url": "https://n.news.naver.com/mnews/article/138/0002251515",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-09",
+   "time": "14:37",
+   "title": "한화에어로, 노르웨이 KSAT과 맞손…글로벌 우주발사 인프라 확보",
+   "source": "아시아 경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%97%90%EC%96%B4%EB%A1%9C%2C%20%EB%85%B8%EB%A5%B4%EC%9B%A8%EC%9D%B4%20KSAT%EA%B3%BC%20%EB%A7%9E%EC%86%90%E2%80%A6%EA%B8%80%EB%A1%9C%EB%B2%8C%20%EC%9A%B0%EC%A3%BC%EB%B0%9C%EC%82%AC%20%EC%9D%B8%ED%94%84%EB%9D%BC%20%ED%99%95%EB%B3%B4",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "14:35",
+   "title": "\"獨 드론 특화 공장 추진\"…한화에어로 '현지화·공동개발'로 유럽 공...",
+   "source": "이데일리",
+   "summary": "이부환 한화에어로스페이스 대표이사 사장이 9일 경기도 고양시 킨텍스에서 열린 '글로브섹(GLOBSEC) 코리아 다이얼로그: 동맹의 새로운 지평' 세미나에 참석했다. (사진=이데일리 박민웅 기자) 한화에어로스페이스가 독일에 드론 특화 공장 건립을...",
+   "url": "https://n.news.naver.com/mnews/article/018/0006422782",
    "impact": "중립",
    "auto": true
   }
@@ -1142,7 +1141,7 @@
  "code": "012450",
  "name": "한화에어로스페이스",
  "market": "KOSPI",
- "as_of": "2026-12-08",
+ "as_of": "2026-12-09",
  "disclosures": [
   {
    "date": "2026-12-04",
@@ -1152,14 +1151,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-10",
-   -16629.0,
-   -19367.0,
-   -2219.0,
-   656000.0,
-   0.45130000000000003
-  ],
   [
    "2026-11-11",
    -16673.0,
@@ -1311,6 +1302,14 @@
    -4064.0,
    714000.0,
    0.449
+  ],
+  [
+   "2026-12-08",
+   8797.0,
+   -4809.0,
+   -3956.0,
+   715000.0,
+   0.44920000000000004
   ]
  ],
  "tracked": true

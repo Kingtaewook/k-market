@@ -47,13 +47,13 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 20949.0,
-  "per": 24.32,
-  "cns_per": 19.74,
-  "cns_eps": 3282.0,
-  "pbr": 1.33,
-  "dividend_yield": 0.008,
-  "target": 95000.0,
+  "market_cap_eok": 20626.0,
+  "per": 23.94,
+  "cns_per": 19.48,
+  "cns_eps": 3275.0,
+  "pbr": 1.31,
+  "dividend_yield": 0.0077,
+  "target": 93500.0,
   "recomm": 4.0,
   "roe": 0.0594,
   "debt_ratio": 0.9840000000000001,
@@ -289,10 +289,6 @@
  "tracked": true,
  "as_of": "2026-12-09",
  "history": [
-  [
-   "2025-12-01",
-   33350.0
-  ],
   [
    "2025-12-02",
    33600.0
@@ -1287,18 +1283,22 @@
   ],
   [
    "2026-12-08",
-   64800.0
+   62800.0
+  ],
+  [
+   "2026-12-09",
+   63800.0
   ]
  ],
  "price": {
-  "close": 64800.0,
-  "r1m": 0.12110726643598624,
-  "r3m": 0.08180300500834714,
-  "pos52": 0.6009852216748769,
+  "close": 63800.0,
+  "r1m": 0.049342105263157965,
+  "r3m": 0.10380622837370246,
+  "pos52": 0.5845648604269293,
   "hi52": 89100.0,
   "lo52": 28200.0,
-  "vol20": 374011.4,
-  "last_date": "2026-12-08"
+  "vol20": 323489.9,
+  "last_date": "2026-12-09"
  },
  "disclosures": [
   {
@@ -1333,14 +1333,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-10",
-   54331.0,
-   86068.0,
-   -112086.0,
-   77400.0,
-   0.1358
-  ],
   [
    "2026-11-11",
    155503.0,
@@ -1492,72 +1484,81 @@
    -24674.0,
    62400.0,
    0.1479
+  ],
+  [
+   "2026-12-08",
+   -36254.0,
+   63006.0,
+   -27136.0,
+   62800.0,
+   0.1463
   ]
  ],
  "news": [
   {
    "date": "2026-12-09",
-   "time": "06:48",
-   "title": "NHN페이코 해킹의 경고…클라우드 뚫리면 고객사도 위험",
+   "time": "15:15",
+   "title": "NHN페이코·삼성證·제주銀 연쇄 해킹에 금융권 초비상… 금융감독원 현장점검 착수",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=NHN%ED%8E%98%EC%9D%B4%EC%BD%94%C2%B7%EC%82%BC%EC%84%B1%E8%AD%89%C2%B7%EC%A0%9C%EC%A3%BC%E9%8A%80%20%EC%97%B0%EC%87%84%20%ED%95%B4%ED%82%B9%EC%97%90%20%EA%B8%88%EC%9C%B5%EA%B6%8C%20%EC%B4%88%EB%B9%84%EC%83%81%E2%80%A6%20%EA%B8%88%EC%9C%B5%EA%B0%90%EB%8F%85%EC%9B%90%20%ED%98%84%EC%9E%A5%EC%A0%90%EA%B2%80%20%EC%B0%A9%EC%88%98",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "14:28",
+   "title": "[ET특징주]NHN, 570만명 개인정보 유출 사고에 하락세",
+   "source": "전자신문",
+   "summary": "NHN이 약 570만명의 회원 개인정보 유출 사고에 하락세다. NHN(181710)은 12월 9일 오후 2시 23분 기준 전 거래일보다 2.62% 하락한 63,100원에 거래되고 있다. NHN페이코는 전날 외부인의 무단 침입과 악성코드 감염으로 개인정보가 노출된 사실을 지난...",
+   "url": "https://n.news.naver.com/mnews/article/030/0003495003",
+   "impact": "주의",
+   "auto": true
+  },
+  {
+   "date": "2026-12-09",
+   "time": "11:26",
+   "title": "NHN클라우드 해킹에…고객사 ‘연쇄 경고등’",
    "source": "헤럴드경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=NHN%ED%8E%98%EC%9D%B4%EC%BD%94%20%ED%95%B4%ED%82%B9%EC%9D%98%20%EA%B2%BD%EA%B3%A0%E2%80%A6%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C%20%EB%9A%AB%EB%A6%AC%EB%A9%B4%20%EA%B3%A0%EA%B0%9D%EC%82%AC%EB%8F%84%20%EC%9C%84%ED%97%98",
+   "url": "https://search.naver.com/search.naver?where=news&query=NHN%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C%20%ED%95%B4%ED%82%B9%EC%97%90%E2%80%A6%EA%B3%A0%EA%B0%9D%EC%82%AC%20%E2%80%98%EC%97%B0%EC%87%84%20%EA%B2%BD%EA%B3%A0%EB%93%B1%E2%80%99",
    "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-08",
-   "time": "21:35",
-   "title": "페이코 606만명·현대카드 80만명 정보 유출…금융권 해킹 비상",
-   "source": "이투데이",
+   "date": "2026-12-09",
+   "time": "10:30",
+   "title": "‘복지도 AI 시대’ 사회보장 AI 심포지엄·AX 스프린트 성과공유회 열려",
+   "source": "헤럴드경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%8E%98%EC%9D%B4%EC%BD%94%20606%EB%A7%8C%EB%AA%85%C2%B7%ED%98%84%EB%8C%80%EC%B9%B4%EB%93%9C%2080%EB%A7%8C%EB%AA%85%20%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%E2%80%A6%EA%B8%88%EC%9C%B5%EA%B6%8C%20%ED%95%B4%ED%82%B9%20%EB%B9%84%EC%83%81",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%98%EB%B3%B5%EC%A7%80%EB%8F%84%20AI%20%EC%8B%9C%EB%8C%80%E2%80%99%20%EC%82%AC%ED%9A%8C%EB%B3%B4%EC%9E%A5%20AI%20%EC%8B%AC%ED%8F%AC%EC%A7%80%EC%97%84%C2%B7AX%20%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8%20%EC%84%B1%EA%B3%BC%EA%B3%B5%EC%9C%A0%ED%9A%8C%20%EC%97%B4%EB%A0%A4",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-08",
-   "time": "18:35",
-   "title": "‘간편결제’ 페이코, 606만건 유출…현대카드는 가맹점주 80만명 털려",
-   "source": "서울경제",
-   "summary": "NHN(181710)페이코가 외부 해킹 공격으로 개인 회원 약 570만 명과 가맹점 회원 약 36만 명의 개인정보를 유출당한 것으로 확인됐다. 유출된 정보에는 이름과 휴대폰 번호, 계좌번호를 비롯해 일부 회원의 주민등록번호와 신분증 사본까지 포함됐다....",
-   "url": "https://n.news.naver.com/mnews/article/011/0004690775",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-08",
-   "time": "18:30",
-   "title": "“결국 터질 게 터졌다” 설마 했는데…‘역대 최대’ 매출이라던 NHN, 보안 인력은 ‘반전’",
-   "source": "헤럴드경제",
+   "date": "2026-12-09",
+   "time": "10:05",
+   "title": "코스피 상승률 상위 20종목(직전 30분 기준)",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%9C%EA%B2%B0%EA%B5%AD%20%ED%84%B0%EC%A7%88%20%EA%B2%8C%20%ED%84%B0%EC%A1%8C%EB%8B%A4%E2%80%9D%20%EC%84%A4%EB%A7%88%20%ED%96%88%EB%8A%94%EB%8D%B0%E2%80%A6%E2%80%98%EC%97%AD%EB%8C%80%20%EC%B5%9C%EB%8C%80%E2%80%99%20%EB%A7%A4%EC%B6%9C%EC%9D%B4%EB%9D%BC%EB%8D%98%20NHN%2C%20%EB%B3%B4%EC%95%88%20%EC%9D%B8%EB%A0%A5%EC%9D%80%20%E2%80%98%EB%B0%98%EC%A0%84%E2%80%99",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%83%81%EC%8A%B9%EB%A5%A0%20%EC%83%81%EC%9C%84%2020%EC%A2%85%EB%AA%A9%28%EC%A7%81%EC%A0%84%2030%EB%B6%84%20%EA%B8%B0%EC%A4%80%29",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-08",
-   "time": "18:20",
-   "title": "간편결제도 털렸다…페이코, 606만건 정보 유출",
+   "date": "2026-12-09",
+   "time": "09:49",
+   "title": "삼전닉스 2%대 동반 하락…5300선 하루 만에 내줬다 [마켓시그널]",
    "source": "서울경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B0%84%ED%8E%B8%EA%B2%B0%EC%A0%9C%EB%8F%84%20%ED%84%B8%EB%A0%B8%EB%8B%A4%E2%80%A6%ED%8E%98%EC%9D%B4%EC%BD%94%2C%20606%EB%A7%8C%EA%B1%B4%20%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C",
-   "impact": "중립",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4%202%25%EB%8C%80%20%EB%8F%99%EB%B0%98%20%ED%95%98%EB%9D%BD%E2%80%A65300%EC%84%A0%20%ED%95%98%EB%A3%A8%20%EB%A7%8C%EC%97%90%20%EB%82%B4%EC%A4%AC%EB%8B%A4%20%5B%EB%A7%88%EC%BC%93%EC%8B%9C%EA%B7%B8%EB%84%90%5D",
+   "impact": "주의",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "18:16",
-   "title": "NHN 해킹 도미노…페이코 606만명 개인정보까지 뚫렸다",
-   "source": "한겨레",
-   "summary": "간편결제 서비스 엔에이치엔(NHN)페이코에서 해킹 공격으로 회원 약 606만명의 개인정보가 유출됐다. 전날 해킹 피해 사실이 알려진 같은 그룹 계열사 엔에이치엔클라우드의 광주 국가 인공지능(AI) 데이터센터 침해를 시작으로, 네트워크로 연결된 판교...",
-   "url": "https://n.news.naver.com/mnews/article/028/0002835948",
-   "impact": "중립",
-   "auto": true
   }
  ]
 }

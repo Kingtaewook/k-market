@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-01",
-   121900.0
-  ],
-  [
    "2025-12-02",
    120000.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-08",
-   78900.0
+   78400.0
+  ],
+  [
+   "2026-12-09",
+   79200.0
   ]
  ],
  "price": {
-  "close": 78900.0,
-  "r1m": -0.014981273408239737,
-  "r3m": -0.0025284450063211006,
-  "pos52": 0.26476190476190475,
+  "close": 79200.0,
+  "r1m": 0.01538461538461533,
+  "r3m": -0.010000000000000009,
+  "pos52": 0.2704761904761905,
   "hi52": 117500.0,
   "lo52": 65000.0,
-  "vol20": 230182.05,
-  "last_date": "2026-12-08"
+  "vol20": 232903.0,
+  "last_date": "2026-12-09"
  },
  "quarters": [
   {
@@ -1059,21 +1059,65 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 58083.0,
-  "per": 27.11,
-  "pbr": 2.47,
-  "dividend_yield": 0.0078000000000000005,
+  "market_cap_eok": 58304.0,
+  "per": 27.22,
+  "pbr": 2.48,
+  "dividend_yield": 0.0076,
   "roe": 0.10220000000000001,
   "debt_ratio": 0.3369,
   "op_margin": 0.055,
-  "cns_per": 39.69,
-  "cns_eps": 1988.0,
-  "target": 117500.0,
+  "cns_per": 39.42,
+  "cns_eps": 2009.0,
+  "target": 118077.0,
   "recomm": 4.0
  },
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-09",
+   "time": "15:02",
+   "title": "유한재단, 북한이탈주민 가정 대학생 100명에 장학금 5억원 수여",
+   "source": "컨슈머타임스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9C%A0%ED%95%9C%EC%9E%AC%EB%8B%A8%2C%20%EB%B6%81%ED%95%9C%EC%9D%B4%ED%83%88%EC%A3%BC%EB%AF%BC%20%EA%B0%80%EC%A0%95%20%EB%8C%80%ED%95%99%EC%83%9D%20100%EB%AA%85%EC%97%90%20%EC%9E%A5%ED%95%99%EA%B8%88%205%EC%96%B5%EC%9B%90%20%EC%88%98%EC%97%AC",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "15:02",
+   "title": "유한재단, 위기 가정 대학생 391명에 생활비 장학금 지급",
+   "source": "컨슈머타임스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9C%A0%ED%95%9C%EC%9E%AC%EB%8B%A8%2C%20%EC%9C%84%EA%B8%B0%20%EA%B0%80%EC%A0%95%20%EB%8C%80%ED%95%99%EC%83%9D%20391%EB%AA%85%EC%97%90%20%EC%83%9D%ED%99%9C%EB%B9%84%20%EC%9E%A5%ED%95%99%EA%B8%88%20%EC%A7%80%EA%B8%89",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "10:55",
+   "title": "[제약+] 종근당바이오, 톡신 '티엠버스' 인도네시아 허가 획득 外",
+   "source": "딜사이트",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%A0%9C%EC%95%BD%2B%5D%20%EC%A2%85%EA%B7%BC%EB%8B%B9%EB%B0%94%EC%9D%B4%EC%98%A4%2C%20%ED%86%A1%EC%8B%A0%20%27%ED%8B%B0%EC%97%A0%EB%B2%84%EC%8A%A4%27%20%EC%9D%B8%EB%8F%84%EB%84%A4%EC%8B%9C%EC%95%84%20%ED%97%88%EA%B0%80%20%ED%9A%8D%EB%93%9D%20%E5%A4%96",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "10:26",
+   "title": "[카드] 유한재단, 민,관 협력 복지지원 확대…대학생 391명 장학금 지원",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%B9%B4%EB%93%9C%5D%20%EC%9C%A0%ED%95%9C%EC%9E%AC%EB%8B%A8%2C%20%EB%AF%BC%2C%EA%B4%80%20%ED%98%91%EB%A0%A5%20%EB%B3%B5%EC%A7%80%EC%A7%80%EC%9B%90%20%ED%99%95%EB%8C%80%E2%80%A6%EB%8C%80%ED%95%99%EC%83%9D%20391%EB%AA%85%20%EC%9E%A5%ED%95%99%EA%B8%88%20%EC%A7%80%EC%9B%90",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-08",
    "time": "17:11",
@@ -1094,54 +1138,12 @@
    "url": "https://n.news.naver.com/mnews/article/023/0004014150",
    "impact": "중립",
    "auto": true
-  },
-  {
-   "date": "2026-12-08",
-   "time": "17:05",
-   "title": "유한재단 \"북한이탈주민 가정 대학생에 장학금\"",
-   "source": "뉴시스",
-   "summary": "유한재단이 북한이탈주민 가정 대학생 100명에게 장학금 5억원을 전달했다. 유한재단은 지난 7일 서울 동작구 유한양행 본사 4층 대연수실에서 '2026년도 북한이탈주민 가정 대학생 장학금 수여식'을 개최했다고 8일 밝혔다. 재단은 평양에서 태어나...",
-   "url": "https://n.news.naver.com/mnews/article/003/0014370959",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-08",
-   "time": "16:53",
-   "title": "유한재단, 북한이탈주민 가정 대학생 100명에 장학금 5억 지원",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9C%A0%ED%95%9C%EC%9E%AC%EB%8B%A8%2C%20%EB%B6%81%ED%95%9C%EC%9D%B4%ED%83%88%EC%A3%BC%EB%AF%BC%20%EA%B0%80%EC%A0%95%20%EB%8C%80%ED%95%99%EC%83%9D%20100%EB%AA%85%EC%97%90%20%EC%9E%A5%ED%95%99%EA%B8%88%205%EC%96%B5%20%EC%A7%80%EC%9B%90",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "16:31",
-   "title": "유한재단, 북한이탈주민 가정에 장학금 5억원 지원",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9C%A0%ED%95%9C%EC%9E%AC%EB%8B%A8%2C%20%EB%B6%81%ED%95%9C%EC%9D%B4%ED%83%88%EC%A3%BC%EB%AF%BC%20%EA%B0%80%EC%A0%95%EC%97%90%20%EC%9E%A5%ED%95%99%EA%B8%88%205%EC%96%B5%EC%9B%90%20%EC%A7%80%EC%9B%90",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "16:16",
-   "title": "곳간 4500억 채워 새 대표 맞는 유한양행… ‘공장·신약’ 속도",
-   "source": "디지털타임스",
-   "summary": "유한양행이 4500억원이 넘는 곳간을 채운 채 새 경영진을 맞는다. 차기 대표로 유력한 김열홍·강대식 공동부대표가 각각 연구개발(R&D)과 생산 부문 수장인 만큼, 이 현금이 신약 개발과 신공장에 우선 투입될 것이란 관측이 나온다. 8일 제약...",
-   "url": "https://n.news.naver.com/mnews/article/029/0003063439",
-   "impact": "중립",
-   "auto": true
   }
  ],
  "code": "000100",
  "name": "유한양행",
  "market": "KOSPI",
- "as_of": "2026-12-08",
+ "as_of": "2026-12-09",
  "disclosures": [
   {
    "date": "2026-11-20",
@@ -1175,14 +1177,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-10",
-   -208.0,
-   4037.0,
-   -3004.0,
-   78200.0,
-   0.221
-  ],
   [
    "2026-11-11",
    27916.0,
@@ -1334,6 +1328,14 @@
    -7873.0,
    77700.0,
    0.2107
+  ],
+  [
+   "2026-12-08",
+   73255.0,
+   -10618.0,
+   -62376.0,
+   78400.0,
+   0.2118
   ]
  ],
  "tracked": true

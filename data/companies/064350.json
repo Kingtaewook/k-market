@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-01",
-   170400.0
-  ],
-  [
    "2025-12-02",
    169500.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-08",
-   68900.0
+   69200.0
+  ],
+  [
+   "2026-12-09",
+   68600.0
   ]
  ],
  "price": {
-  "close": 68900.0,
-  "r1m": -0.03501400560224088,
-  "r3m": -0.45447347585114806,
-  "pos52": 0.05415002219263205,
+  "close": 68600.0,
+  "r1m": -0.012949640287769792,
+  "r3m": -0.4559873116574148,
+  "pos52": 0.052818464269862406,
   "hi52": 282000.0,
   "lo52": 56700.0,
-  "vol20": 426803.45,
-  "last_date": "2026-12-08"
+  "vol20": 430350.6,
+  "last_date": "2026-12-09"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 75199.0,
-  "per": 9.57,
-  "pbr": 2.1,
-  "dividend_yield": 0.0086,
+  "market_cap_eok": 74872.0,
+  "per": 9.53,
+  "pbr": 2.09,
+  "dividend_yield": 0.0087,
   "roe": 0.243,
   "debt_ratio": 1.4816,
   "op_margin": 0.1525,
-  "cns_per": 9.5,
+  "cns_per": 9.46,
   "cns_eps": 7252.0,
   "target": 153573.0,
   "recomm": 4.0
@@ -1076,63 +1076,64 @@
  "news": [
   {
    "date": "2026-12-09",
-   "time": "06:01",
-   "title": "무인기 띄우고 드론 잡고…K-방산, 미래 지상전 격돌",
-   "source": "서울경제",
-   "summary": "현대로템(064350)·한화(000880)·한국항공우주(047810)산업(KAI)·LIG디펜스앤에어로스페이스(079550)(LIG D&A) 등 국내 주요 방산 기업들이 첫 통합 지상군 방산 전시회에서 무인·인공지능(AI) 기술을 앞세워 미래전 핵심 무기를 공개했다. 드론과 로봇이...",
-   "url": "https://n.news.naver.com/mnews/article/011/0004690855",
+   "time": "15:46",
+   "title": "육해공 무인전력 통합…현대로템·NC AI·HD현대重·대한항공 맞손",
+   "source": "동아일보",
+   "summary": "대한항공과 현대로템, HD현대중공업, NC AI가 육·해·공 무인전력을 통합 운용하는 인공지능(AI) 플랫폼 개발 협력에 나선다. 각 기업이 보유한 무인체계와 AI 기술을 결합해 미래 전장에 대응하고 국방 AI 기술의 자립 기반을 마련한다는 구상이다....",
+   "url": "https://n.news.naver.com/mnews/article/020/0003768512",
    "impact": "중립",
    "auto": true
   },
   {
    "date": "2026-12-09",
-   "time": "06:00",
-   "title": "[가봤더니] 레이저 장갑차·자폭 무인기 총출동한 K-DEX, 방산업계 '선제 투자' 경쟁",
-   "source": "딜사이트",
+   "time": "15:37",
+   "title": "육·해·공 무인전력 하나로 잇는다…NC AI, 방산 3사와 맞손",
+   "source": "머니투데이",
+   "summary": "NC AI가 현대로템·HD현대중공업·대한항공과 손잡고 육·해·공 무인 무기체계를 하나로 연결하는 국방 AI 플랫폼 개발에 나선다. NC AI는 9일 경기도 고양 킨텍스에서 열린 대한민국 국제지상군방위산업전시회(K-DEX 2026)에서 이들 3개사와 '다영역...",
+   "url": "https://n.news.naver.com/mnews/article/008/0005453003",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-09",
+   "time": "15:23",
+   "title": "현대로템, 육·해·공 방산·AI 기업과 '다영역 무인체계 AI 얼라이언스' 출범",
+   "source": "컨슈머타임스",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EA%B0%80%EB%B4%A4%EB%8D%94%EB%8B%88%5D%20%EB%A0%88%EC%9D%B4%EC%A0%80%20%EC%9E%A5%EA%B0%91%EC%B0%A8%C2%B7%EC%9E%90%ED%8F%AD%20%EB%AC%B4%EC%9D%B8%EA%B8%B0%20%EC%B4%9D%EC%B6%9C%EB%8F%99%ED%95%9C%20K-DEX%2C%20%EB%B0%A9%EC%82%B0%EC%97%85%EA%B3%84%20%27%EC%84%A0%EC%A0%9C%20%ED%88%AC%EC%9E%90%27%20%EA%B2%BD%EC%9F%81",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%98%84%EB%8C%80%EB%A1%9C%ED%85%9C%2C%20%EC%9C%A1%C2%B7%ED%95%B4%C2%B7%EA%B3%B5%20%EB%B0%A9%EC%82%B0%C2%B7AI%20%EA%B8%B0%EC%97%85%EA%B3%BC%20%27%EB%8B%A4%EC%98%81%EC%97%AD%20%EB%AC%B4%EC%9D%B8%EC%B2%B4%EA%B3%84%20AI%20%EC%96%BC%EB%9D%BC%EC%9D%B4%EC%96%B8%EC%8A%A4%27%20%EC%B6%9C%EB%B2%94",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-09",
-   "time": "00:02",
-   "title": "[사진] 한화 자폭드론 공개",
-   "source": "중앙일보",
-   "summary": "대한민국 국제지상군방위산업전(K-DEX 2026)이 8일 경기도 고양시 킨텍스에서 개막했다. 이날 행사는 한화시스템과 현대로템, 한국항공우주(KAI) 등이 참가해 차세대 무기체계를 선보였다. 사진은 이날 한화에어로스페이스가 공개한 자폭드론.",
-   "url": "https://n.news.naver.com/mnews/article/025/0003571085",
+   "time": "15:21",
+   "title": "현대로템·HD현대重·대한항공·NC AI, 육해공 국방 소버린 AI 개발 맞...",
+   "source": "뉴스1",
+   "summary": "현대로템(064350)과 HD현대중공업(329180), 대한항공(003490), 인공지능(AI) 전문기업 NC AI가 육·해·공 무인전력을 하나의 임무체계로 연결하는 AI 플랫폼 공동 개발에 나선다. 각 영역의 무인체계 개발 역량과 독자 AI 기술을 결합해 외산 기술...",
+   "url": "https://n.news.naver.com/mnews/article/421/0009335660",
    "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-12-08",
-   "time": "18:26",
-   "title": "[현장] 드론 띄우고 드론 잡는다… 달라진 K방산 전시장",
-   "source": "동아일보",
-   "summary": "8일 경기도 고양시 킨텍스 제2전시장. 미국 록히드마틴의 고속 헬기와 현대로템의 성능개량형 K2 전차가 전시장 통로를 사이에 두고 마주 보고 있었다. 현대자동차그룹 통합 전시관에는 전차와 화포, 군용차량이 줄지어 배치됐고 인근에는 미국...",
-   "url": "https://n.news.naver.com/mnews/article/020/0003768255",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-08",
-   "time": "18:13",
-   "title": "우주 AIDC·4족보행 로봇… K방산 '미래 新무기' 집결",
-   "source": "파이낸셜뉴스",
-   "summary": "K방산이 미래전 솔루션을 제시했다. 유무인복합체계에 그치지 않고 우주 인공지능(AI) 활용까지 나아갔다. 한화와 현대로템, LIG디펜스앤에어로스페이스(LIG D&A), 한국항공우주산업(KAI) 등 주요 방산기업들은 8일 경기 고양시 킨텍스에서 개막한...",
-   "url": "https://n.news.naver.com/mnews/article/014/0005616173",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-08",
-   "time": "18:00",
-   "title": "올해 방산주 최대 63% 급락…다시 해뜰날 올까",
-   "source": "이투데이",
+   "date": "2026-12-09",
+   "time": "14:23",
+   "title": "현대로템, HD현대重·대한항공·NC AI와 국방 AI 개발",
+   "source": "뉴스핌",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%AC%ED%95%B4%20%EB%B0%A9%EC%82%B0%EC%A3%BC%20%EC%B5%9C%EB%8C%80%2063%25%20%EA%B8%89%EB%9D%BD%E2%80%A6%EB%8B%A4%EC%8B%9C%20%ED%95%B4%EB%9C%B0%EB%82%A0%20%EC%98%AC%EA%B9%8C",
-   "impact": "주의",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%98%84%EB%8C%80%EB%A1%9C%ED%85%9C%2C%20HD%ED%98%84%EB%8C%80%E9%87%8D%C2%B7%EB%8C%80%ED%95%9C%ED%95%AD%EA%B3%B5%C2%B7NC%20AI%EC%99%80%20%EA%B5%AD%EB%B0%A9%20AI%20%EA%B0%9C%EB%B0%9C",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "14:07",
+   "title": "HD현대중공업·대한항공·현대로템·NC AI, 육해공 무인무기체계 '통합구축'",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=HD%ED%98%84%EB%8C%80%EC%A4%91%EA%B3%B5%EC%97%85%C2%B7%EB%8C%80%ED%95%9C%ED%95%AD%EA%B3%B5%C2%B7%ED%98%84%EB%8C%80%EB%A1%9C%ED%85%9C%C2%B7NC%20AI%2C%20%EC%9C%A1%ED%95%B4%EA%B3%B5%20%EB%AC%B4%EC%9D%B8%EB%AC%B4%EA%B8%B0%EC%B2%B4%EA%B3%84%20%27%ED%86%B5%ED%95%A9%EA%B5%AC%EC%B6%95%27",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1140,7 +1141,7 @@
  "code": "064350",
  "name": "현대로템",
  "market": "KOSPI",
- "as_of": "2026-12-08",
+ "as_of": "2026-12-09",
  "disclosures": [
   {
    "date": "2026-12-03",
@@ -1174,14 +1175,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-10",
-   43268.0,
-   -12974.0,
-   -30216.0,
-   72300.0,
-   0.39299999999999996
-  ],
   [
    "2026-11-11",
    -28796.0,
@@ -1333,6 +1326,14 @@
    2285.0,
    70300.0,
    0.3899
+  ],
+  [
+   "2026-12-08",
+   -15200.0,
+   -25387.0,
+   40372.0,
+   69200.0,
+   0.38939999999999997
   ]
  ],
  "tracked": true

@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-01",
-   177098.0
-  ],
-  [
    "2025-12-02",
    175573.0
   ],
@@ -999,17 +995,21 @@
   [
    "2026-12-08",
    219500.0
+  ],
+  [
+   "2026-12-09",
+   222000.0
   ]
  ],
  "price": {
-  "close": 219500.0,
-  "r1m": 0.052757793764987904,
-  "r3m": 0.198798470780994,
-  "pos52": 0.7554740909541267,
+  "close": 222000.0,
+  "r1m": 0.05213270142180093,
+  "r3m": 0.21245221190606234,
+  "pos52": 0.7864361438620826,
   "hi52": 239244.0,
   "lo52": 158500.0,
-  "vol20": 506251.2,
-  "last_date": "2026-12-08"
+  "vol20": 485432.8,
+  "last_date": "2026-12-09"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 509524.0,
-  "per": 39.5,
-  "pbr": 2.88,
+  "market_cap_eok": 515327.0,
+  "per": 39.95,
+  "pbr": 2.92,
   "dividend_yield": 0.0033,
   "roe": 0.0776,
   "debt_ratio": 0.3118,
   "op_margin": 0.33340000000000003,
-  "cns_per": 37.0,
+  "cns_per": 37.42,
   "cns_eps": 5932.0,
   "target": 297500.0,
   "recomm": 4.0
@@ -1075,66 +1075,65 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-08",
-   "time": "16:40",
-   "title": "부영·셀트리온 총수일가 경영 전면에…이사회 안건 99.5% 원안 통과(종...",
-   "source": "아시아경제",
-   "summary": "대기업집단 총수일가의 계열회사 경영 참여가 확대되고 있지만 이를 견제해야 할 이사회와 소수주주의 감시 기능은 여전히 제한적인 것으로 나타났다. 부영은 계열사 10곳 중 8곳 이상에 총수일가가 등기이사로 이름을 올렸고 셀트리온과 KG는...",
-   "url": "https://n.news.naver.com/mnews/article/277/0005853639",
+   "date": "2026-12-09",
+   "time": "14:57",
+   "title": "셀트리온 옴리클로, 美 지역 보험사서 오리지널 대체약 지정",
+   "source": "매일경제",
+   "summary": "내년 1월부터 오리지널 대신 보험 적용 앱토즈마도 지역 보험사 처방집 등재 신규 제품군 보험 환급 기반 확대 셀트리온의 알레르기 질환 치료제 ‘옴리클로’가 미국 지역 기반 건강보험사에서 오리지널 의약품을 대체할 치료제로 지정됐다. 대형...",
+   "url": "https://n.news.naver.com/mnews/article/009/0005775480",
    "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-12-08",
-   "time": "16:02",
-   "title": "코스피 5328.41 마감…비반도체 밀고 삼전닉스 '뒷심'",
-   "source": "머니투데이",
+   "date": "2026-12-09",
+   "time": "14:41",
+   "title": "셀트리온 옴리클로, 美 뉴욕·버몬트 보험사 처방집 등재",
+   "source": "컨슈머타임스",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%205328.41%20%EB%A7%88%EA%B0%90%E2%80%A6%EB%B9%84%EB%B0%98%EB%8F%84%EC%B2%B4%20%EB%B0%80%EA%B3%A0%20%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4%20%27%EB%92%B7%EC%8B%AC%27",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%85%80%ED%8A%B8%EB%A6%AC%EC%98%A8%20%EC%98%B4%EB%A6%AC%ED%81%B4%EB%A1%9C%2C%20%E7%BE%8E%20%EB%89%B4%EC%9A%95%C2%B7%EB%B2%84%EB%AA%AC%ED%8A%B8%20%EB%B3%B4%ED%97%98%EC%82%AC%20%EC%B2%98%EB%B0%A9%EC%A7%91%20%EB%93%B1%EC%9E%AC",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-08",
-   "time": "15:39",
-   "title": "코스피, 장 초반 하락 딛고 2%대 상승…5300선 회복",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%20%EC%B4%88%EB%B0%98%20%ED%95%98%EB%9D%BD%20%EB%94%9B%EA%B3%A0%202%25%EB%8C%80%20%EC%83%81%EC%8A%B9%E2%80%A65300%EC%84%A0%20%ED%9A%8C%EB%B3%B5",
+   "date": "2026-12-09",
+   "time": "14:37",
+   "title": "셀트리온 옴리클로, 美보험사 오리지널 대체약 지정",
+   "source": "노컷뉴스",
+   "summary": "셀트리온은 알레르기 질환 치료제 '옴리클로'(성분명 오말리주맙)가 미국 지역 보험사 처방집에서 오리지널 의약품을 대신할 치료제로 지정됐다고 9일 밝혔다. 옴리클로는 내년 1월부터 미국 뉴욕주와 버몬트주를 중심으로 사업을 하는 지역...",
+   "url": "https://n.news.naver.com/mnews/article/079/0004218530",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
+   "auto": true
   },
   {
-   "date": "2026-12-08",
-   "time": "14:00",
-   "title": "폴리텍대, 송도서 AI·바이오 인력 연 320명 키운다",
+   "date": "2026-12-09",
+   "time": "10:30",
+   "title": "395억 투자 유치에 드론 4000대 공급계약…대기업·스타트업 협업 성과",
    "source": "헤럴드경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%8F%B4%EB%A6%AC%ED%85%8D%EB%8C%80%2C%20%EC%86%A1%EB%8F%84%EC%84%9C%20AI%C2%B7%EB%B0%94%EC%9D%B4%EC%98%A4%20%EC%9D%B8%EB%A0%A5%20%EC%97%B0%20320%EB%AA%85%20%ED%82%A4%EC%9A%B4%EB%8B%A4",
+   "url": "https://search.naver.com/search.naver?where=news&query=395%EC%96%B5%20%ED%88%AC%EC%9E%90%20%EC%9C%A0%EC%B9%98%EC%97%90%20%EB%93%9C%EB%A1%A0%204000%EB%8C%80%20%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD%E2%80%A6%EB%8C%80%EA%B8%B0%EC%97%85%C2%B7%EC%8A%A4%ED%83%80%ED%8A%B8%EC%97%85%20%ED%98%91%EC%97%85%20%EC%84%B1%EA%B3%BC",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "10:27",
+   "title": "셀트리온 옴리클로, 美 지역 보험사 처방집 등재",
+   "source": "파이낸셜",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%85%80%ED%8A%B8%EB%A6%AC%EC%98%A8%20%EC%98%B4%EB%A6%AC%ED%81%B4%EB%A1%9C%2C%20%E7%BE%8E%20%EC%A7%80%EC%97%AD%20%EB%B3%B4%ED%97%98%EC%82%AC%20%EC%B2%98%EB%B0%A9%EC%A7%91%20%EB%93%B1%EC%9E%AC",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-08",
-   "time": "13:02",
-   "title": "1억원 이상 매도체결 상위 20 종목(코스피)",
-   "source": "인포스탁",
+   "date": "2026-12-09",
+   "time": "10:21",
+   "title": "[BioS]셀트리온 '옴리클로', 美기반 보험사 \"오리지널 대체약 지정\"",
+   "source": "이투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EB%8F%84%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "12:00",
-   "title": "대기업 상장사 10곳 중 3곳에 총수 일가 미등기 임원…역대 최고",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%8C%80%EA%B8%B0%EC%97%85%20%EC%83%81%EC%9E%A5%EC%82%AC%2010%EA%B3%B3%20%EC%A4%91%203%EA%B3%B3%EC%97%90%20%EC%B4%9D%EC%88%98%20%EC%9D%BC%EA%B0%80%20%EB%AF%B8%EB%93%B1%EA%B8%B0%20%EC%9E%84%EC%9B%90%E2%80%A6%EC%97%AD%EB%8C%80%20%EC%B5%9C%EA%B3%A0",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5BBioS%5D%EC%85%80%ED%8A%B8%EB%A6%AC%EC%98%A8%20%27%EC%98%B4%EB%A6%AC%ED%81%B4%EB%A1%9C%27%2C%20%E7%BE%8E%EA%B8%B0%EB%B0%98%20%EB%B3%B4%ED%97%98%EC%82%AC%20%22%EC%98%A4%EB%A6%AC%EC%A7%80%EB%84%90%20%EB%8C%80%EC%B2%B4%EC%95%BD%20%EC%A7%80%EC%A0%95%22",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
@@ -1143,7 +1142,7 @@
  "code": "068270",
  "name": "셀트리온",
  "market": "KOSPI",
- "as_of": "2026-12-08",
+ "as_of": "2026-12-09",
  "disclosures": [
   {
    "date": "2026-11-12",
@@ -1177,14 +1176,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-10",
-   57989.0,
-   -31377.0,
-   -65570.0,
-   204500.0,
-   0.2564
-  ],
   [
    "2026-11-11",
    93199.0,
@@ -1336,6 +1327,14 @@
    -47732.0,
    217500.0,
    0.2621
+  ],
+  [
+   "2026-12-08",
+   14558.0,
+   31929.0,
+   -46174.0,
+   219500.0,
+   0.2625
   ]
  ],
  "tracked": true

@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-01",
-   746000.0
-  ],
-  [
    "2025-12-02",
    781000.0
   ],
@@ -999,17 +995,21 @@
   [
    "2026-12-08",
    544000.0
+  ],
+  [
+   "2026-12-09",
+   508000.0
   ]
  ],
  "price": {
-  "close": 544000.0,
-  "r1m": 0.45066666666666677,
-  "r3m": -0.25274725274725274,
-  "pos52": 0.18265682656826568,
+  "close": 508000.0,
+  "r1m": 0.4411347517730497,
+  "r3m": -0.3235685752330226,
+  "pos52": 0.14944649446494465,
   "hi52": 1430000.0,
   "lo52": 346000.0,
-  "vol20": 200228.15,
-  "last_date": "2026-12-08"
+  "vol20": 202112.1,
+  "last_date": "2026-12-09"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 196096.0,
-  "per": 23.26,
-  "pbr": 8.49,
-  "dividend_yield": 0.016399999999999998,
+  "market_cap_eok": 183119.0,
+  "per": 21.72,
+  "pbr": 7.93,
+  "dividend_yield": 0.0167,
   "roe": 0.4128,
   "debt_ratio": 1.347,
   "op_margin": 0.24109999999999998,
-  "cns_per": 22.67,
+  "cns_per": 21.17,
   "cns_eps": 24001.0,
   "target": 831158.0,
   "recomm": 4.0
@@ -1076,66 +1076,66 @@
  "news": [
   {
    "date": "2026-12-09",
-   "time": "08:03",
-   "title": "흥국證 \"HD현대, 자회사 호실적에 올해 영업익 12.8조 전망…목표가 22만원↑\"",
-   "source": "이투데이",
+   "time": "15:36",
+   "title": "코스피 하락률 상위 50종목",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%9D%A5%EA%B5%AD%E8%AD%89%20%22HD%ED%98%84%EB%8C%80%2C%20%EC%9E%90%ED%9A%8C%EC%82%AC%20%ED%98%B8%EC%8B%A4%EC%A0%81%EC%97%90%20%EC%98%AC%ED%95%B4%20%EC%98%81%EC%97%85%EC%9D%B5%2012.8%EC%A1%B0%20%EC%A0%84%EB%A7%9D%E2%80%A6%EB%AA%A9%ED%91%9C%EA%B0%80%2022%EB%A7%8C%EC%9B%90%E2%86%91%22",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%ED%95%98%EB%9D%BD%EB%A5%A0%20%EC%83%81%EC%9C%84%2050%EC%A2%85%EB%AA%A9",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "15:03",
+   "title": "외국계 순매수,도 상위종목(코스피) 금액기준",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29%20%EA%B8%88%EC%95%A1%EA%B8%B0%EC%A4%80",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-08",
-   "time": "18:35",
-   "title": "08일, 외국인 거래소에서 SK하이닉스(+2.92%), 삼성전자(+0.81%) 등 순매도",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=08%EC%9D%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EA%B1%B0%EB%9E%98%EC%86%8C%EC%97%90%EC%84%9C%20SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%28%2B2.92%25%29%2C%20%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%28%2B0.81%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EB%8F%84",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "09:03",
-   "title": "HD현대일렉트릭(267260) -5.58%, 선도전기 -4.42%, 효성중공업 -4.05%, LS ELECTRIC -3.27%, 보성파워텍 -3.15%",
+   "date": "2026-12-09",
+   "time": "14:20",
+   "title": "1억원 이상 매도체결 상위 20 종목(코스피)",
    "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=HD%ED%98%84%EB%8C%80%EC%9D%BC%EB%A0%89%ED%8A%B8%EB%A6%AD%28267260%29%20-5.58%25%2C%20%EC%84%A0%EB%8F%84%EC%A0%84%EA%B8%B0%20-4.42%25%2C%20%ED%9A%A8%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85%20-4.05%25%2C%20LS%20ELECT",
+   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EB%8F%84%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-08",
-   "time": "06:05",
-   "title": "AI 서버 성장률 36→30→10%…슈퍼사이클에 '경고등'",
-   "source": "뉴스핌",
+   "date": "2026-12-09",
+   "time": "14:08",
+   "title": "오후장 기술적 분석 특징주 B(코스피)",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=AI%20%EC%84%9C%EB%B2%84%20%EC%84%B1%EC%9E%A5%EB%A5%A0%2036%E2%86%9230%E2%86%9210%25%E2%80%A6%EC%8A%88%ED%8D%BC%EC%82%AC%EC%9D%B4%ED%81%B4%EC%97%90%20%27%EA%B2%BD%EA%B3%A0%EB%93%B1%27",
-   "impact": "주의",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%ED%9B%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-07",
+   "date": "2026-12-09",
+   "time": "12:08",
+   "title": "오전장 기술적 분석 특징주 B(코스피)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EC%A0%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-09",
    "time": "11:30",
-   "title": "전력 기기에서 기판으로 ? 돈이 옮겨붙는 자리를 미리 읽는다",
-   "source": "딜사이트",
+   "title": "오전 11:30 현재 코스피는 47:53으로 매수우위, 매수강세 업종은 서비스업(1.00%↓)",
+   "source": "서울경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A0%84%EB%A0%A5%20%EA%B8%B0%EA%B8%B0%EC%97%90%EC%84%9C%20%EA%B8%B0%ED%8C%90%EC%9C%BC%EB%A1%9C%20%3F%20%EB%8F%88%EC%9D%B4%20%EC%98%AE%EA%B2%A8%EB%B6%99%EB%8A%94%20%EC%9E%90%EB%A6%AC%EB%A5%BC%20%EB%AF%B8%EB%A6%AC%20%EC%9D%BD%EB%8A%94%EB%8B%A4",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "11:17",
-   "title": "에이치디현대일렉트릭(주) 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(상승)",
-   "source": "공시",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%90%EC%9D%B4%EC%B9%98%EB%94%94%ED%98%84%EB%8C%80%EC%9D%BC%EB%A0%89%ED%8A%B8%EB%A6%AD%28%EC%A3%BC%29%20%EC%A3%BC%EC%8B%9D%EC%84%A0%EB%AC%BC%E3%86%8D%EC%A3%BC%EC%8B%9D%EC%98%B5%EC%85%98%202%EB%8B%A8%EA%B3%84%20%EA%B0%80%EA%B2%A9%EC%A0%9C%ED%95%9C%ED%8F%AD%20%ED%99%95%EB%8C%80%EC%9A%94%EA%B1%B4%20%EB%8F%84%EB%8B%AC%28%EC%83%81%EC%8A%B9%29",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EC%A0%84%2011%3A30%20%ED%98%84%EC%9E%AC%20%EC%BD%94%EC%8A%A4%ED%94%BC%EB%8A%94%2047%3A53%EC%9C%BC%EB%A1%9C%20%EB%A7%A4%EC%88%98%EC%9A%B0%EC%9C%84%2C%20%EB%A7%A4%EC%88%98%EA%B0%95%EC%84%B8%20%EC%97%85%EC%A2%85%EC%9D%80%20%EC%84%9C%EB%B9%84%EC%8A%A4%EC%97%85%281.00%25%E2%86%93%29",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
@@ -1144,7 +1144,7 @@
  "code": "267260",
  "name": "HD현대일렉트릭",
  "market": "KOSPI",
- "as_of": "2026-12-08",
+ "as_of": "2026-12-09",
  "disclosures": [
   {
    "date": "2026-12-07",
@@ -1178,14 +1178,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-10",
-   43636.0,
-   -27071.0,
-   -14498.0,
-   391500.0,
-   0.3373
-  ],
   [
    "2026-11-11",
    18561.0,
@@ -1337,6 +1329,14 @@
    14482.0,
    564000.0,
    0.33880000000000005
+  ],
+  [
+   "2026-12-08",
+   -29696.0,
+   -12866.0,
+   41962.0,
+   544000.0,
+   0.33759999999999996
   ]
  ],
  "tracked": true

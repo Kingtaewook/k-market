@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-01",
-   97300.0
-  ],
-  [
    "2025-12-02",
    99500.0
   ],
@@ -999,17 +995,21 @@
   [
    "2026-12-08",
    55200.0
+  ],
+  [
+   "2026-12-09",
+   54800.0
   ]
  ],
  "price": {
-  "close": 55200.0,
-  "r1m": 0.05950095969289837,
-  "r3m": -0.29591836734693877,
-  "pos52": 0.10189982728842832,
+  "close": 54800.0,
+  "r1m": 0.07450980392156858,
+  "r3m": -0.31414267834793497,
+  "pos52": 0.09844559585492228,
   "hi52": 159200.0,
   "lo52": 43400.0,
-  "vol20": 74584.45,
-  "last_date": "2026-12-08"
+  "vol20": 74874.0,
+  "last_date": "2026-12-09"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 15469.0,
-  "per": 6.67,
-  "pbr": 0.62,
-  "dividend_yield": 0.0318,
+  "market_cap_eok": 15357.0,
+  "per": 6.62,
+  "pbr": 0.61,
+  "dividend_yield": 0.0308,
   "roe": 0.0987,
   "debt_ratio": 1.0712000000000002,
   "op_margin": 0.0664,
-  "cns_per": 6.05,
+  "cns_per": 6.01,
   "cns_eps": 9118.0,
   "target": 87800.0,
   "recomm": 4.0
@@ -1074,6 +1074,28 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-09",
+   "time": "11:31",
+   "title": "정부, AI DC·반도체 16.4조 기업투자 속도전",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A0%95%EB%B6%80%2C%20AI%20DC%C2%B7%EB%B0%98%EB%8F%84%EC%B2%B4%2016.4%EC%A1%B0%20%EA%B8%B0%EC%97%85%ED%88%AC%EC%9E%90%20%EC%86%8D%EB%8F%84%EC%A0%84",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "08:00",
+   "title": "당진·울산 14조 AIDC 빗장 푼다…16.4조 기업투자 물꼬",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%8B%B9%EC%A7%84%C2%B7%EC%9A%B8%EC%82%B0%2014%EC%A1%B0%20AIDC%20%EB%B9%97%EC%9E%A5%20%ED%91%BC%EB%8B%A4%E2%80%A616.4%EC%A1%B0%20%EA%B8%B0%EC%97%85%ED%88%AC%EC%9E%90%20%EB%AC%BC%EA%BC%AC",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-09",
    "time": "08:00",
@@ -1117,34 +1139,12 @@
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "10:21",
-   "title": "소주에서 ‘꽃향기’가 난다…나라셀라 ‘나라25’ 출시, 한국 술 프리미엄 가능성 제시",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%86%8C%EC%A3%BC%EC%97%90%EC%84%9C%20%E2%80%98%EA%BD%83%ED%96%A5%EA%B8%B0%E2%80%99%EA%B0%80%20%EB%82%9C%EB%8B%A4%E2%80%A6%EB%82%98%EB%9D%BC%EC%85%80%EB%9D%BC%20%E2%80%98%EB%82%98%EB%9D%BC25%E2%80%99%20%EC%B6%9C%EC%8B%9C%2C%20%ED%95%9C%EA%B5%AD%20%EC%88%A0%20%ED%94%84%EB%A6%AC%EB%AF%B8%EC%97%84%20%EA%B0%80%EB%8A%A5%EC%84%B1%20%EC%A0%9C%EC%8B%9C",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "10:16",
-   "title": "[장중수급포착] 풍산, 외국인 9일 연속 순매수행진... 주가 +3.78%",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20%ED%92%8D%EC%82%B0%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%209%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%88%9C%EB%A7%A4%EC%88%98%ED%96%89%EC%A7%84...%20%EC%A3%BC%EA%B0%80%20%2B3.78%25",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "103140",
  "name": "풍산",
  "market": "KOSPI",
- "as_of": "2026-12-08",
+ "as_of": "2026-12-09",
  "disclosures": [
   {
    "date": "2026-11-03",
@@ -1178,14 +1178,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-10",
-   10130.0,
-   -3483.0,
-   -6942.0,
-   52300.0,
-   0.12890000000000001
-  ],
   [
    "2026-11-11",
    7980.0,
@@ -1337,6 +1329,14 @@
    -11800.0,
    53800.0,
    0.1333
+  ],
+  [
+   "2026-12-08",
+   6673.0,
+   14993.0,
+   -21598.0,
+   55200.0,
+   0.13369999999999999
   ]
  ],
  "tracked": true

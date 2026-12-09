@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-01",
-   156398.0
-  ],
-  [
    "2025-12-02",
    156694.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-08",
+   97000.0
+  ],
+  [
+   "2026-12-09",
    97400.0
   ]
  ],
  "price": {
   "close": 97400.0,
-  "r1m": 0.15266272189349106,
-  "r3m": -0.07061068702290074,
+  "r1m": 0.2849604221635884,
+  "r3m": -0.15230635335073972,
   "pos52": 0.12285080268058238,
   "hi52": 255907.0,
   "lo52": 75200.0,
-  "vol20": 407274.95,
-  "last_date": "2026-12-08"
+  "vol20": 393125.6,
+  "last_date": "2026-12-09"
  },
  "quarters": [
   {
@@ -1062,128 +1062,98 @@
   "market_cap_eok": 104930.0,
   "per": 877.48,
   "pbr": 5.97,
-  "dividend_yield": 0.0012,
+  "dividend_yield": 0.001,
   "roe": 0.0067,
   "debt_ratio": 1.5709,
   "op_margin": 0.0215,
   "cns_per": -825.42,
   "cns_eps": -118.0,
   "target": 130786.0,
-  "recomm": 3.93
+  "recomm": 3.86
  },
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-08",
-   "time": "18:35",
-   "title": "08일, 기관 코스닥에서 에이비엘바이오(+9.29%), 안랩(+3.27%) 등 순매수",
-   "source": "한국경제신문",
+   "date": "2026-12-09",
+   "time": null,
+   "title": "주식등의대량보유상황보고서(일반)",
+   "source": "DART 공시",
+   "summary": "에코프로",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000204",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "11:16",
+   "title": "코스피, 장중 낙폭 축소해 약보합…코스닥은 반등 강보합",
+   "source": "연합뉴스",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=08%EC%9D%BC%2C%20%EA%B8%B0%EA%B4%80%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EC%97%90%EC%9D%B4%EB%B9%84%EC%97%98%EB%B0%94%EC%9D%B4%EC%98%A4%28%2B9.29%25%29%2C%20%EC%95%88%EB%9E%A9%28%2B3.27%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EC%88%98",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%EC%A4%91%20%EB%82%99%ED%8F%AD%20%EC%B6%95%EC%86%8C%ED%95%B4%20%EC%95%BD%EB%B3%B4%ED%95%A9%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%20%EB%B0%98%EB%93%B1%20%EA%B0%95%EB%B3%B4%ED%95%A9",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-08",
-   "time": "18:35",
-   "title": "08일, 외국인 코스닥에서 주성엔지니어링(+6.46%), 에코프로(+8.66%) 등 순매수",
-   "source": "한국경제신문",
+   "date": "2026-12-09",
+   "time": "09:49",
+   "title": "삼전닉스 2%대 동반 하락…5300선 하루 만에 내줬다 [마켓시그널]",
+   "source": "서울경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=08%EC%9D%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EC%A3%BC%EC%84%B1%EC%97%94%EC%A7%80%EB%8B%88%EC%96%B4%EB%A7%81%28%2B6.46%25%29%2C%20%EC%97%90%EC%BD%94%ED%94%84%EB%A1%9C%28%2B8.66%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EC%88%98",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4%202%25%EB%8C%80%20%EB%8F%99%EB%B0%98%20%ED%95%98%EB%9D%BD%E2%80%A65300%EC%84%A0%20%ED%95%98%EB%A3%A8%20%EB%A7%8C%EC%97%90%20%EB%82%B4%EC%A4%AC%EB%8B%A4%20%5B%EB%A7%88%EC%BC%93%EC%8B%9C%EA%B7%B8%EB%84%90%5D",
+   "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-08",
-   "time": "17:36",
-   "title": "반도체 고점론 막아준 순환매…코스피 5300 회복",
+   "date": "2026-12-09",
+   "time": "09:33",
+   "title": "코스피, '슈퍼 목요일' 경계에 장초반 약세…삼전닉스 2% 안팎↓(종합)",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%27%EC%8A%88%ED%8D%BC%20%EB%AA%A9%EC%9A%94%EC%9D%BC%27%20%EA%B2%BD%EA%B3%84%EC%97%90%20%EC%9E%A5%EC%B4%88%EB%B0%98%20%EC%95%BD%EC%84%B8%E2%80%A6%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4%202%25%20%EC%95%88%ED%8C%8E%E2%86%93%28%EC%A2%85%ED%95%A9%29",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "09:19",
+   "title": "미 반도체주 하락·FOMC 경계감에 양대 증시 1%대 하락 출발",
    "source": "머니투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B0%98%EB%8F%84%EC%B2%B4%20%EA%B3%A0%EC%A0%90%EB%A1%A0%20%EB%A7%89%EC%95%84%EC%A4%80%20%EC%88%9C%ED%99%98%EB%A7%A4%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%205300%20%ED%9A%8C%EB%B3%B5",
-   "impact": "중립",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%AF%B8%20%EB%B0%98%EB%8F%84%EC%B2%B4%EC%A3%BC%20%ED%95%98%EB%9D%BD%C2%B7FOMC%20%EA%B2%BD%EA%B3%84%EA%B0%90%EC%97%90%20%EC%96%91%EB%8C%80%20%EC%A6%9D%EC%8B%9C%201%25%EB%8C%80%20%ED%95%98%EB%9D%BD%20%EC%B6%9C%EB%B0%9C",
+   "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-08",
-   "time": "16:40",
-   "title": "‘전약후강’ 코스피, 2% 반등 5300선 마감…반도체 ‘선방’·LG엔솔 8%↑[투자360]",
-   "source": "헤럴드경제",
+   "date": "2026-12-09",
+   "time": "09:11",
+   "title": "코스피, 미 반도체 삭풍에 하락 출발…5200선 등락",
+   "source": "한국경제신문",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%98%EC%A0%84%EC%95%BD%ED%9B%84%EA%B0%95%E2%80%99%20%EC%BD%94%EC%8A%A4%ED%94%BC%2C%202%25%20%EB%B0%98%EB%93%B1%205300%EC%84%A0%20%EB%A7%88%EA%B0%90%E2%80%A6%EB%B0%98%EB%8F%84%EC%B2%B4%20%E2%80%98%EC%84%A0%EB%B0%A9%E2%80%99%C2%B7LG%EC%97%94%EC%86%94%208%25%E2%86%91%5B%ED%88%AC%EC%9E%90360%5D",
-   "impact": "중립",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EB%AF%B8%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%82%AD%ED%92%8D%EC%97%90%20%ED%95%98%EB%9D%BD%20%EC%B6%9C%EB%B0%9C%E2%80%A65200%EC%84%A0%20%EB%93%B1%EB%9D%BD",
+   "impact": "주의",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "16:13",
-   "title": "아침엔 -2%, 마감은 +2%…코스피 5300선 되찾았다",
-   "source": "더팩트",
-   "summary": "LG엔솔 7.95%·에코프로비엠 11.83% 급등 코스닥도 전 거래일 대비 3.15% 상승 마감 코스피와 코스닥이 장 초반 2%대 하락을 뒤집고 나란히 상승 마감했다. 이차전지주가 급등하고 반도체 대형주도 반등하면서 코스피는 5300선을 되찾았다....",
-   "url": "https://n.news.naver.com/mnews/article/629/0000559597",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-08",
-   "time": "16:10",
-   "title": "[마감시황]코스닥, 기관 매수에 729.53 마감…에코프로비엠 11.83% 급등",
-   "source": "서울신문",
-   "summary": "코스닥이 장 초반 약세를 딛고 3% 넘게 반등하며 마감했다. 시가총액 상위 종목 전반에 매수세가 퍼졌고 2차전지, 반도체, 제약·바이오, 로봇 관련주가 동반 강세를 보였다. 8일 오후 3시 30분 기준, 한국거래소에 따르면 코스닥지수는...",
-   "url": "https://n.news.naver.com/mnews/article/081/0003707055",
-   "impact": "긍정",
-   "auto": true
   }
  ],
  "code": "247540",
  "name": "에코프로비엠",
  "market": "KOSDAQ GLOBAL",
- "as_of": "2026-12-08",
+ "as_of": "2026-12-09",
  "disclosures": [
   {
-   "date": "2026-12-08",
-   "title": "(주)에코프로비엠 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(상승)",
-   "id": 217726530
-  },
-  {
-   "date": "2026-11-27",
-   "title": "(주)에코프로비엠 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(상승)",
-   "id": 205592677
-  },
-  {
-   "date": "2026-11-24",
-   "title": "(주)에코프로비엠 유상증자결정(종속회사의 주요경영사항)",
-   "id": 200128483
-  },
-  {
-   "date": "2026-11-24",
-   "title": "(주)에코프로비엠 (정정)유상증자결정(종속회사의 주요경영사항)",
-   "id": 200127533
-  },
-  {
-   "date": "2026-11-24",
-   "title": "(주)에코프로비엠 타법인주식및출자증권취득결정",
-   "id": 200120001
-  },
-  {
-   "date": "2026-11-24",
-   "title": "(주)에코프로비엠 (정정)타법인주식및출자증권취득결정",
-   "id": 200119998
+   "date": "2026-12-09",
+   "title": "주식등의대량보유상황보고서(일반)",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000204",
+   "impact": "중립"
   }
  ],
  "flows": [
-  [
-   "2026-11-10",
-   -20215.0,
-   153501.0,
-   -132809.0,
-   81200.0,
-   0.1363
-  ],
   [
    "2026-11-11",
    40275.0,
@@ -1335,6 +1305,14 @@
    85376.0,
    87800.0,
    0.1421
+  ],
+  [
+   "2026-12-08",
+   73502.0,
+   138600.0,
+   -211042.0,
+   97000.0,
+   0.1435
   ]
  ],
  "tracked": true

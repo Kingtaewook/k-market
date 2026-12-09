@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-01",
-   64100.0
-  ],
-  [
    "2025-12-02",
    65900.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-08",
-   81900.0
+   82200.0
+  ],
+  [
+   "2026-12-09",
+   79400.0
   ]
  ],
  "price": {
-  "close": 81900.0,
-  "r1m": 0.04597701149425282,
-  "r3m": -0.37671232876712324,
-  "pos52": 0.1299477221807319,
+  "close": 79400.0,
+  "r1m": 0.07880434782608692,
+  "r3m": -0.405688622754491,
+  "pos52": 0.11127707244212098,
   "hi52": 198400.0,
   "lo52": 64500.0,
-  "vol20": 393434.05,
-  "last_date": "2026-12-08"
+  "vol20": 394751.5,
+  "last_date": "2026-12-09"
  },
  "quarters": [
   {
@@ -1059,90 +1059,89 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 91200.0,
-  "per": 20.79,
-  "pbr": 1.02,
-  "dividend_yield": 0.009899999999999999,
+  "market_cap_eok": 88416.0,
+  "per": 20.15,
+  "pbr": 0.99,
+  "dividend_yield": 0.0098,
   "roe": 0.0518,
   "debt_ratio": 1.4953,
   "op_margin": 0.0355,
-  "cns_per": 20.81,
-  "cns_eps": 3935.0,
-  "target": 137522.0,
-  "recomm": 3.96
+  "cns_per": 20.31,
+  "cns_eps": 3909.0,
+  "target": 134682.0,
+  "recomm": 3.95
  },
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
   {
    "date": "2026-12-09",
-   "time": "07:00",
-   "title": "[지식산업센터 돋보기] 마곡 더그리드, 공실 경쟁에 쌓인 이자…분양가 딜레마",
-   "source": "딜사이트",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%A7%80%EC%8B%9D%EC%82%B0%EC%97%85%EC%84%BC%ED%84%B0%20%EB%8F%8B%EB%B3%B4%EA%B8%B0%5D%20%EB%A7%88%EA%B3%A1%20%EB%8D%94%EA%B7%B8%EB%A6%AC%EB%93%9C%2C%20%EA%B3%B5%EC%8B%A4%20%EA%B2%BD%EC%9F%81%EC%97%90%20%EC%8C%93%EC%9D%B8%20%EC%9D%B4%EC%9E%90%E2%80%A6%EB%B6%84%EC%96%91%EA%B0%80%20%EB%94%9C%EB%A0%88%EB%A7%88",
+   "time": "15:19",
+   "title": "현대건설, 터너·호흐티프와 북미·유럽 원전 시장 공략",
+   "source": "TV조선",
+   "summary": "현대건설이 미국과 독일 대형 건설사와 함께 글로벌 원전 시장 공략에 나선다. 현대건설은 현지시간으로 8일 미국 뉴욕에 위치한 터너(Turner Construction Company) 본사에서 세계적인 건설사 ACS그룹 산하의 터너, 호흐티프(HOCHTIEF)와 함께...",
+   "url": "https://n.news.naver.com/mnews/article/448/0000656304",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "14:50",
-   "title": "\"7단지도 단독입찰?\"…반환점 돈 '30조 목동 재건축' 경쟁입찰 제로",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%227%EB%8B%A8%EC%A7%80%EB%8F%84%20%EB%8B%A8%EB%8F%85%EC%9E%85%EC%B0%B0%3F%22%E2%80%A6%EB%B0%98%ED%99%98%EC%A0%90%20%EB%8F%88%20%2730%EC%A1%B0%20%EB%AA%A9%EB%8F%99%20%EC%9E%AC%EA%B1%B4%EC%B6%95%27%20%EA%B2%BD%EC%9F%81%EC%9E%85%EC%B0%B0%20%EC%A0%9C%EB%A1%9C",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "14:07",
-   "title": "국민안전산업펀드 105억원 결성…AI·드론·로봇 등 재난안전기업에 투자",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B5%AD%EB%AF%BC%EC%95%88%EC%A0%84%EC%82%B0%EC%97%85%ED%8E%80%EB%93%9C%20105%EC%96%B5%EC%9B%90%20%EA%B2%B0%EC%84%B1%E2%80%A6AI%C2%B7%EB%93%9C%EB%A1%A0%C2%B7%EB%A1%9C%EB%B4%87%20%EB%93%B1%20%EC%9E%AC%EB%82%9C%EC%95%88%EC%A0%84%EA%B8%B0%EC%97%85%EC%97%90%20%ED%88%AC%EC%9E%90",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "13:56",
-   "title": "현대·삼성·GS, 정비사업 수주 나란히 역대 최대…GS도 첫 10조 눈앞",
-   "source": "더팩트",
-   "summary": "현대건설·삼성물산 각 14·12조원대…3사 합산 36조원 넘어 GS건설, 우선협상 사업장 관건…연내 수주하면 11조 넘을듯 현대건설과 삼성물산, GS건설이 올해 도시정비사업에서 각각 역대 최대 수주 실적을 냈다. 지난해 현대건설이 국내 건설사...",
-   "url": "https://n.news.naver.com/mnews/article/629/0000559472",
-   "impact": "긍정",
    "auto": true
   },
   {
-   "date": "2026-12-08",
-   "time": "11:40",
-   "title": "두산건설, 도시정비수주 6조 '눈앞'…\"창사 이래 최대 실적\"",
-   "source": "머니투데이",
+   "date": "2026-12-09",
+   "time": "14:48",
+   "title": "현대건설, 美·獨 건설사와 원전 동맹…북미·유럽 시장 공략",
+   "source": "아이뉴스24",
+   "summary": "현대건설이 미국과 독일의 대형 건설사와 손잡고 북미·유럽 원전시장 공략에 나선다. 기존 원자력 전문기업과의 협력에 더해 현지 건설사의 시공 역량과 사업 네트워크를 확보해 글로벌 원전 수주 경쟁력을 높인다는 전략이다. 현대건설은 지난 8일...",
+   "url": "https://n.news.naver.com/mnews/article/031/0001082529",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-09",
+   "time": "14:34",
+   "title": "산·연 협력으로 SMR 해외 시장 정조준...원자력연, '선진원자로 수출...",
+   "source": "전자신문",
+   "summary": "한국원자력연구원이 현대건설·한국전력기술과 함께, 추진 중인 SMR 사업 성과를 알리는 자리를 마련했다. 원자력연은 9일 김천 로제니아 호텔에서 '민관합작 선진원자로 수출기반 구축사업' 성과공유회를 가졌다. 지난해 착수한 해당 사업은...",
+   "url": "https://n.news.naver.com/mnews/article/030/0003495012",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-09",
+   "time": "13:38",
+   "title": "현대건설, 美·獨 유력건설사와 원전 협력",
+   "source": "아시아 경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%91%90%EC%82%B0%EA%B1%B4%EC%84%A4%2C%20%EB%8F%84%EC%8B%9C%EC%A0%95%EB%B9%84%EC%88%98%EC%A3%BC%206%EC%A1%B0%20%27%EB%88%88%EC%95%9E%27%E2%80%A6%22%EC%B0%BD%EC%82%AC%20%EC%9D%B4%EB%9E%98%20%EC%B5%9C%EB%8C%80%20%EC%8B%A4%EC%A0%81%22",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%98%84%EB%8C%80%EA%B1%B4%EC%84%A4%2C%20%E7%BE%8E%C2%B7%E7%8D%A8%20%EC%9C%A0%EB%A0%A5%EA%B1%B4%EC%84%A4%EC%82%AC%EC%99%80%20%EC%9B%90%EC%A0%84%20%ED%98%91%EB%A0%A5",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-08",
-   "time": "11:01",
-   "title": "서울 아파트 절반 이상 직전 거래보다 싸게 팔렸다",
+   "date": "2026-12-09",
+   "time": "13:00",
+   "title": "현대건설, 북미?유럽 원전 시장 공략 강화…터너?호흐티프와 ‘맞손’",
    "source": "서울경제",
-   "summary": "■ 공공주도 공급·정비사업 동시 가속: 서울 도심복합사업 11곳이 LH와 SH로 나뉘어 추진되며 사업 속도가 빨라질 전망이고, 현대건설은 마천5구역 수주로 올해 정비사업 누적 수주액 14조 원을 돌파했다. 공공·민간 양쪽에서 공급 확대 움직임이...",
-   "url": "https://n.news.naver.com/mnews/article/011/0004690527",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%98%84%EB%8C%80%EA%B1%B4%EC%84%A4%2C%20%EB%B6%81%EB%AF%B8%3F%EC%9C%A0%EB%9F%BD%20%EC%9B%90%EC%A0%84%20%EC%8B%9C%EC%9E%A5%20%EA%B3%B5%EB%9E%B5%20%EA%B0%95%ED%99%94%E2%80%A6%ED%84%B0%EB%84%88%3F%ED%98%B8%ED%9D%90%ED%8B%B0%ED%94%84%EC%99%80%20%E2%80%98%EB%A7%9E%EC%86%90%E2%80%99",
    "impact": "중립",
-   "auto": true
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "11:03",
+   "title": "현대건설, 美 터너·獨 호흐티프와 맞손…북미·유럽 원전시장 공략 확대",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%98%84%EB%8C%80%EA%B1%B4%EC%84%A4%2C%20%E7%BE%8E%20%ED%84%B0%EB%84%88%C2%B7%E7%8D%A8%20%ED%98%B8%ED%9D%90%ED%8B%B0%ED%94%84%EC%99%80%20%EB%A7%9E%EC%86%90%E2%80%A6%EB%B6%81%EB%AF%B8%C2%B7%EC%9C%A0%EB%9F%BD%20%EC%9B%90%EC%A0%84%EC%8B%9C%EC%9E%A5%20%EA%B3%B5%EB%9E%B5%20%ED%99%95%EB%8C%80",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
   }
  ],
  "code": "000720",
  "name": "현대건설",
  "market": "KOSPI",
- "as_of": "2026-12-08",
+ "as_of": "2026-12-09",
  "disclosures": [
   {
    "date": "2026-12-07",
@@ -1170,14 +1169,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-10",
-   40624.0,
-   93446.0,
-   -133349.0,
-   83500.0,
-   0.2636
-  ],
   [
    "2026-11-11",
    -7524.0,
@@ -1328,6 +1319,14 @@
    -17114.0,
    6385.0,
    81600.0,
+   0.2662
+  ],
+  [
+   "2026-12-08",
+   1257.0,
+   -8921.0,
+   8183.0,
+   82200.0,
    0.2662
   ]
  ],

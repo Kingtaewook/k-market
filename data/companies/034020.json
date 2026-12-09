@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-01",
-   74900.0
-  ],
-  [
    "2025-12-02",
    75000.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-08",
-   49700.0
+   49650.0
+  ],
+  [
+   "2026-12-09",
+   49850.0
   ]
  ],
  "price": {
-  "close": 49700.0,
-  "r1m": 0.10077519379844957,
-  "r3m": -0.4446927374301676,
-  "pos52": 0.11210317460317461,
+  "close": 49850.0,
+  "r1m": 0.1715628672150411,
+  "r3m": -0.4563794983642312,
+  "pos52": 0.11359126984126984,
   "hi52": 139200.0,
   "lo52": 38400.0,
-  "vol20": 2564095.1,
-  "last_date": "2026-12-08"
+  "vol20": 2485270.55,
+  "last_date": "2026-12-09"
  },
  "quarters": [
   {
@@ -1059,13 +1059,13 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 318359.0,
-  "per": 146.61,
-  "pbr": 4.27,
+  "market_cap_eok": 319320.0,
+  "per": 147.05,
+  "pbr": 4.28,
   "roe": 0.0287,
   "debt_ratio": 1.456,
   "op_margin": 0.0587,
-  "cns_per": 115.85,
+  "cns_per": 116.2,
   "cns_eps": 429.0,
   "target": 100429.0,
   "recomm": 4.0
@@ -1075,67 +1075,66 @@
  "news": [
   {
    "date": "2026-12-09",
-   "time": "08:20",
-   "title": "두산, 올해도 최전방 장병들에 찻잔 건네..36년 간 4000만잔",
-   "source": "파이낸셜",
+   "time": "15:45",
+   "title": "두산에너빌리티, 체코 스코다JS와 두코바니 원전 기자재 현지화 논의",
+   "source": "아시아경제",
+   "summary": "두산에너빌리티가 체코 두코바니 원전 5·6호기 기자재 공급을 위해 현지 기업과 협력을 넓힌다. 두산에너빌리티는 체코 원전 기자재 전문기업 스코다JS의 카렐 베드나르 최고경영자(CEO) 등 경영진이 경남 창원 본사를 방문했다고 9일 밝혔다. 두...",
+   "url": "https://n.news.naver.com/mnews/article/277/0005854221",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-09",
+   "time": "15:32",
+   "title": "두산에너빌리티, 체코 스코다JS와 원전 기자재 현지화 협력",
+   "source": "이투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%91%90%EC%82%B0%2C%20%EC%98%AC%ED%95%B4%EB%8F%84%20%EC%B5%9C%EC%A0%84%EB%B0%A9%20%EC%9E%A5%EB%B3%91%EB%93%A4%EC%97%90%20%EC%B0%BB%EC%9E%94%20%EA%B1%B4%EB%84%A4..36%EB%85%84%20%EA%B0%84%204000%EB%A7%8C%EC%9E%94",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0%2C%20%EC%B2%B4%EC%BD%94%20%EC%8A%A4%EC%BD%94%EB%8B%A4JS%EC%99%80%20%EC%9B%90%EC%A0%84%20%EA%B8%B0%EC%9E%90%EC%9E%AC%20%ED%98%84%EC%A7%80%ED%99%94%20%ED%98%91%EB%A0%A5",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-09",
-   "time": "07:26",
-   "title": "[증시키워드] 삼성SDI 전고체 기대·포스코 순환매…반도체는 中 주문 축소 해석 주목",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%A6%9D%EC%8B%9C%ED%82%A4%EC%9B%8C%EB%93%9C%5D%20%EC%82%BC%EC%84%B1SDI%20%EC%A0%84%EA%B3%A0%EC%B2%B4%20%EA%B8%B0%EB%8C%80%C2%B7%ED%8F%AC%EC%8A%A4%EC%BD%94%20%EC%88%9C%ED%99%98%EB%A7%A4%E2%80%A6%EB%B0%98%EB%8F%84%EC%B2%B4%EB%8A%94%20%E4%B8%AD%20%EC%A3%BC%EB%AC%B8%20%EC%B6%95%EC%86%8C%20%ED%95%B4%EC%84%9D%20%EC%A3%BC%EB%AA%A9",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "16:03",
-   "title": "美 정부 텍사스발전 전력 구매처 접촉…정부 “사업성 문제없다”[거세지는 美 투자 청구서]",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E7%BE%8E%20%EC%A0%95%EB%B6%80%20%ED%85%8D%EC%82%AC%EC%8A%A4%EB%B0%9C%EC%A0%84%20%EC%A0%84%EB%A0%A5%20%EA%B5%AC%EB%A7%A4%EC%B2%98%20%EC%A0%91%EC%B4%89%E2%80%A6%EC%A0%95%EB%B6%80%20%E2%80%9C%EC%82%AC%EC%97%85%EC%84%B1%20%EB%AC%B8%EC%A0%9C%EC%97%86%EB%8B%A4%E2%80%9D%5B%EA%B1%B0%EC%84%B8%EC%A7%80%EB%8A%94%20%E7%BE%8E%20%ED%88%AC%EC%9E%90%20%EC%B2%AD%EA%B5%AC%EC%84%9C%5D",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "15:03",
-   "title": "외국계 순매수,도 상위종목(코스피) 수량기준",
+   "time": "10:55",
+   "title": "1억원 이상 매도체결 상위 20 종목(코스피)",
    "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29%20%EC%88%98%EB%9F%89%EA%B8%B0%EC%A4%80",
+   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EB%8F%84%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "10:30",
+   "title": "395억 투자 유치에 드론 4000대 공급계약…대기업·스타트업 협업 성과",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=395%EC%96%B5%20%ED%88%AC%EC%9E%90%20%EC%9C%A0%EC%B9%98%EC%97%90%20%EB%93%9C%EB%A1%A0%204000%EB%8C%80%20%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD%E2%80%A6%EB%8C%80%EA%B8%B0%EC%97%85%C2%B7%EC%8A%A4%ED%83%80%ED%8A%B8%EC%97%85%20%ED%98%91%EC%97%85%20%EC%84%B1%EA%B3%BC",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-08",
-   "time": "05:30",
-   "title": "'SMR 선점' 뛰어든 K기업…\"확정 수주 없는 설비투자 경계해야\"",
+   "date": "2026-12-09",
+   "time": "09:35",
+   "title": "외국인·기관 동반 '팔자'에 코스피 5290선…코스닥은 1%대 약세",
+   "source": "아시아 경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EC%9D%B8%C2%B7%EA%B8%B0%EA%B4%80%20%EB%8F%99%EB%B0%98%20%27%ED%8C%94%EC%9E%90%27%EC%97%90%20%EC%BD%94%EC%8A%A4%ED%94%BC%205290%EC%84%A0%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%201%25%EB%8C%80%20%EC%95%BD%EC%84%B8",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "09:12",
+   "title": "두산그룹, 36년째 전방 군부대에 '사랑의 차' 전달",
    "source": "머니투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%27SMR%20%EC%84%A0%EC%A0%90%27%20%EB%9B%B0%EC%96%B4%EB%93%A0%20K%EA%B8%B0%EC%97%85%E2%80%A6%22%ED%99%95%EC%A0%95%20%EC%88%98%EC%A3%BC%20%EC%97%86%EB%8A%94%20%EC%84%A4%EB%B9%84%ED%88%AC%EC%9E%90%20%EA%B2%BD%EA%B3%84%ED%95%B4%EC%95%BC%22",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "18:35",
-   "title": "07일, 기관 거래소에서 SK하이닉스(-1.52%), KODEX 코스닥150레버리지(-3.02%) 등 순매도",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=07%EC%9D%BC%2C%20%EA%B8%B0%EA%B4%80%20%EA%B1%B0%EB%9E%98%EC%86%8C%EC%97%90%EC%84%9C%20SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%28-1.52%25%29%2C%20KODEX%20%EC%BD%94%EC%8A%A4%EB%8B%A5150%EB%A0%88%EB%B2%84%EB%A6%AC%EC%A7%80%28-3.02%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EB%8F%84",
-   "impact": "주의",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%91%90%EC%82%B0%EA%B7%B8%EB%A3%B9%2C%2036%EB%85%84%EC%A7%B8%20%EC%A0%84%EB%B0%A9%20%EA%B5%B0%EB%B6%80%EB%8C%80%EC%97%90%20%27%EC%82%AC%EB%9E%91%EC%9D%98%20%EC%B0%A8%27%20%EC%A0%84%EB%8B%AC",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1143,7 +1142,7 @@
  "code": "034020",
  "name": "두산에너빌리티",
  "market": "KOSPI",
- "as_of": "2026-12-08",
+ "as_of": "2026-12-09",
  "disclosures": [
   {
    "date": "2026-12-04",
@@ -1177,14 +1176,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-10",
-   485550.0,
-   50979.0,
-   -527952.0,
-   46650.0,
-   0.22399999999999998
-  ],
   [
    "2026-11-11",
    -246936.0,
@@ -1336,6 +1327,14 @@
    128816.0,
    49950.0,
    0.221
+  ],
+  [
+   "2026-12-08",
+   -280502.0,
+   -168769.0,
+   450059.0,
+   49650.0,
+   0.2208
   ]
  ],
  "tracked": true

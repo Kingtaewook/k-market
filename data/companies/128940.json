@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-01",
-   451000.0
-  ],
-  [
    "2025-12-02",
    430000.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-08",
-   448000.0
+   447500.0
+  ],
+  [
+   "2026-12-09",
+   462000.0
   ]
  ],
  "price": {
-  "close": 448000.0,
-  "r1m": -0.03759398496240607,
-  "r3m": -0.04883227176220806,
-  "pos52": 0.42318840579710143,
+  "close": 462000.0,
+  "r1m": -0.03448275862068961,
+  "r3m": -0.0657229524772498,
+  "pos52": 0.463768115942029,
   "hi52": 647000.0,
   "lo52": 302000.0,
-  "vol20": 109584.8,
-  "last_date": "2026-12-08"
+  "vol20": 107263.95,
+  "last_date": "2026-12-09"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 57011.0,
-  "per": 30.34,
-  "pbr": 4.16,
-  "dividend_yield": 0.0042,
+  "market_cap_eok": 58793.0,
+  "per": 31.29,
+  "pbr": 4.28,
+  "dividend_yield": 0.0045000000000000005,
   "roe": 0.1482,
   "debt_ratio": 0.42729999999999996,
   "op_margin": 0.1002,
-  "cns_per": 16.72,
+  "cns_per": 17.24,
   "cns_eps": 26802.0,
   "target": 678750.0,
   "recomm": 4.0
@@ -1076,72 +1076,74 @@
  "news": [
   {
    "date": "2026-12-09",
-   "time": "07:01",
-   "title": "황상연 대표 사임에…내년 주총서 힘겨루기 예고",
-   "source": "서울경제",
-   "summary": "한미약품그룹 대주주 간 경영권 갈등이 다시 격화하고 있다. 신동국 한양정밀 회장 측의 지지를 받아 선임된 것으로 알려진 황상연 한미약품 대표가 최근 사임 의사를 밝혔기 때문이다. 8일 업계에 따르면 내년 3월 임종훈 사내이사 등 한미사이언스...",
-   "url": "https://n.news.naver.com/mnews/article/011/0004690877",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-08",
-   "time": "18:35",
-   "title": "08일, 기관 거래소에서 SK하이닉스(+2.92%), 한미약품(-6.86%) 등 순매도",
-   "source": "한국경제신문",
+   "time": "11:35",
+   "title": "코스피 하락률 상위 20종목(직전 30분 기준)",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=08%EC%9D%BC%2C%20%EA%B8%B0%EA%B4%80%20%EA%B1%B0%EB%9E%98%EC%86%8C%EC%97%90%EC%84%9C%20SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%28%2B2.92%25%29%2C%20%ED%95%9C%EB%AF%B8%EC%95%BD%ED%92%88%28-6.86%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EB%8F%84",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%ED%95%98%EB%9D%BD%EB%A5%A0%20%EC%83%81%EC%9C%84%2020%EC%A2%85%EB%AA%A9%28%EC%A7%81%EC%A0%84%2030%EB%B6%84%20%EA%B8%B0%EC%A4%80%29",
    "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-08",
-   "time": "18:34",
-   "title": "[분석] TPD·mRNA 넘어 CGT·ADC·sdAb…한미약품 항암 R&D '퍼스트 무버'",
+   "date": "2026-12-09",
+   "time": "11:00",
+   "title": "지분싸움 이겨도 경영권 못 가져…'이중권력 딜레마' 빠진 한미그룹",
+   "source": "아시아경제",
+   "summary": "황상연 한미약품 대표가 취임 8개월여 만에 물러나기로 하면서 한미그룹의 경영권 향방에 다시 관심이 쏠리고 있다. 신동국 한양정밀 회장이 지주사인 한미사이언스 지분을 공격적으로 늘리고 있지만 핵심 사업회사인 한미약품 이사회에서는 송영숙...",
+   "url": "https://n.news.naver.com/mnews/article/277/0005854014",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-09",
+   "time": "11:00",
+   "title": "한미약품, 심혈관질환 위험도별 맞춤형 치료 전략 공유",
    "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%B6%84%EC%84%9D%5D%20TPD%C2%B7mRNA%20%EB%84%98%EC%96%B4%20CGT%C2%B7ADC%C2%B7sdAb%E2%80%A6%ED%95%9C%EB%AF%B8%EC%95%BD%ED%92%88%20%ED%95%AD%EC%95%94%20R%26D%20%27%ED%8D%BC%EC%8A%A4%ED%8A%B8%20%EB%AC%B4%EB%B2%84%27",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EB%AF%B8%EC%95%BD%ED%92%88%2C%20%EC%8B%AC%ED%98%88%EA%B4%80%EC%A7%88%ED%99%98%20%EC%9C%84%ED%97%98%EB%8F%84%EB%B3%84%20%EB%A7%9E%EC%B6%A4%ED%98%95%20%EC%B9%98%EB%A3%8C%20%EC%A0%84%EB%9E%B5%20%EA%B3%B5%EC%9C%A0",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-08",
-   "time": "18:30",
-   "title": "황상연 한미약품 대표 사임…“경영 갈등과 무관”",
-   "source": "딜사이트",
+   "date": "2026-12-09",
+   "time": "10:15",
+   "title": "[장중수급포착] 한미약품, 외국인 7일 연속 순매수행진... 주가 +2.23%",
+   "source": "뉴스핌",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%99%A9%EC%83%81%EC%97%B0%20%ED%95%9C%EB%AF%B8%EC%95%BD%ED%92%88%20%EB%8C%80%ED%91%9C%20%EC%82%AC%EC%9E%84%E2%80%A6%E2%80%9C%EA%B2%BD%EC%98%81%20%EA%B0%88%EB%93%B1%EA%B3%BC%20%EB%AC%B4%EA%B4%80%E2%80%9D",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20%ED%95%9C%EB%AF%B8%EC%95%BD%ED%92%88%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%207%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%88%9C%EB%A7%A4%EC%88%98%ED%96%89%EC%A7%84...%20%EC%A3%BC%EA%B0%80%20%2B2.23%25",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "08:50",
+   "title": "한미약품 첫 외부 CEO 황상연 대표, 취임 9개월 만에 퇴진…경영권 향방은?",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EB%AF%B8%EC%95%BD%ED%92%88%20%EC%B2%AB%20%EC%99%B8%EB%B6%80%20CEO%20%ED%99%A9%EC%83%81%EC%97%B0%20%EB%8C%80%ED%91%9C%2C%20%EC%B7%A8%EC%9E%84%209%EA%B0%9C%EC%9B%94%20%EB%A7%8C%EC%97%90%20%ED%87%B4%EC%A7%84%E2%80%A6%EA%B2%BD%EC%98%81%EA%B6%8C%20%ED%96%A5%EB%B0%A9%EC%9D%80%3F",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-08",
-   "time": "17:49",
-   "title": "한미약품 “차기 대표 조만간 선임”…황상연 사임에 “경영권 갈등과...",
-   "source": "조선비즈",
-   "summary": "한미약품이 황상연 대표이사의 사임에 따라 차기 대표이사 선임 절차에 착수했다. 회사는 황 대표의 사임이 경영권 갈등과는 무관한 개인적 사유에 따른 것이라며, 대표이사 공백으로 인한 경영 차질은 없다고 밝혔다. 한미약품은 8일 입장문을 통해...",
-   "url": "https://n.news.naver.com/mnews/article/366/0001210270",
+   "date": "2026-12-09",
+   "time": "08:37",
+   "title": "[모닝 리포트] \"한미약품·올릭스, 비만 치료제 차별화 기회 여전\"",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%AA%A8%EB%8B%9D%20%EB%A6%AC%ED%8F%AC%ED%8A%B8%5D%20%22%ED%95%9C%EB%AF%B8%EC%95%BD%ED%92%88%C2%B7%EC%98%AC%EB%A6%AD%EC%8A%A4%2C%20%EB%B9%84%EB%A7%8C%20%EC%B9%98%EB%A3%8C%EC%A0%9C%20%EC%B0%A8%EB%B3%84%ED%99%94%20%EA%B8%B0%ED%9A%8C%20%EC%97%AC%EC%A0%84%22",
    "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-08",
-   "time": "17:30",
-   "title": "정통 한미맨도, 외부 CEO도 퇴진… 한미약품, 흔들리는 리더십",
-   "source": "이코노미스트",
-   "summary": "한미약품이 올해 들어서만 두 번째 대표이사 교체를 맞는다. 지주사 한미사이언스 지분을 37%대까지 끌어올린 신동국 한양정밀 회장과 창업주 일가 간 경영권 분쟁이 장기화하면서, 전문경영인 체제도 좀처럼 안착하지 못하고 있다. 지난 7일 열린...",
-   "url": "https://n.news.naver.com/mnews/article/243/0000106922",
-   "impact": "중립",
-   "auto": true
+   "auto": true,
+   "kind": "뉴스"
   }
  ],
  "code": "128940",
  "name": "한미약품",
  "market": "KOSPI",
- "as_of": "2026-12-08",
+ "as_of": "2026-12-09",
  "disclosures": [
   {
    "date": "2026-11-25",
@@ -1175,14 +1177,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-10",
-   1904.0,
-   21870.0,
-   -23396.0,
-   489000.0,
-   0.10779999999999999
-  ],
   [
    "2026-11-11",
    616.0,
@@ -1333,6 +1327,14 @@
    -15600.0,
    -3092.0,
    479500.0,
+   0.1058
+  ],
+  [
+   "2026-12-08",
+   11272.0,
+   -56351.0,
+   44580.0,
+   447500.0,
    0.1058
   ]
  ],

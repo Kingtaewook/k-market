@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-01",
-   45350.0
-  ],
-  [
    "2025-12-02",
    45550.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-08",
-   64600.0
+   65000.0
+  ],
+  [
+   "2026-12-09",
+   67000.0
   ]
  ],
  "price": {
-  "close": 64600.0,
-  "r1m": 0.28174603174603186,
-  "r3m": -0.07317073170731703,
-  "pos52": 0.14896650035637918,
+  "close": 67000.0,
+  "r1m": 0.3535353535353536,
+  "r3m": -0.057665260196905765,
+  "pos52": 0.1660727013542409,
   "hi52": 184000.0,
   "lo52": 43700.0,
-  "vol20": 587210.35,
-  "last_date": "2026-12-08"
+  "vol20": 592721.05,
+  "last_date": "2026-12-09"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 122042.0,
-  "per": 165.64,
-  "pbr": 2.95,
-  "dividend_yield": 0.0079,
+  "market_cap_eok": 126576.0,
+  "per": 171.79,
+  "pbr": 3.06,
+  "dividend_yield": 0.0077,
   "roe": 0.0166,
   "debt_ratio": 1.4071,
   "op_margin": 0.1192,
-  "cns_per": 108.94,
+  "cns_per": 112.98,
   "cns_eps": 593.0,
   "target": 95250.0,
   "recomm": 3.88
@@ -1076,65 +1076,65 @@
  "news": [
   {
    "date": "2026-12-09",
-   "time": "00:02",
-   "title": "[사진] 한화 자폭드론 공개",
-   "source": "중앙일보",
-   "summary": "대한민국 국제지상군방위산업전(K-DEX 2026)이 8일 경기도 고양시 킨텍스에서 개막했다. 이날 행사는 한화시스템과 현대로템, 한국항공우주(KAI) 등이 참가해 차세대 무기체계를 선보였다. 사진은 이날 한화에어로스페이스가 공개한 자폭드론.",
-   "url": "https://n.news.naver.com/mnews/article/025/0003571085",
+   "time": "15:45",
+   "title": "[현장] 한화, 'K-DEX'서 국방 AI 기술력 과시…발길 멈추게 한 '초연결 전장'",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%98%84%EC%9E%A5%5D%20%ED%95%9C%ED%99%94%2C%20%27K-DEX%27%EC%84%9C%20%EA%B5%AD%EB%B0%A9%20AI%20%EA%B8%B0%EC%88%A0%EB%A0%A5%20%EA%B3%BC%EC%8B%9C%E2%80%A6%EB%B0%9C%EA%B8%B8%20%EB%A9%88%EC%B6%94%EA%B2%8C%20%ED%95%9C%20%27%EC%B4%88%EC%97%B0%EA%B2%B0%20%EC%A0%84%EC%9E%A5%27",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "15:09",
+   "title": "한화시스템, 레이저 무기 협력 위해 伊 레오나르도와 맞손",
+   "source": "뉴스1",
+   "summary": "한화시스템(272210)은 9일 경기 고양시 킨텍스에서 열린 대한민국 국제지상군방위산업전(K-DEX 2026)에서 이탈리아 방산기업 레오나르도와 레이저 사업 분야 협력을 위한 업무협약(MOU)을 체결했다고 밝혔다. 양사는 레오나르도의 대드론 체계에...",
+   "url": "https://n.news.naver.com/mnews/article/421/0009335607",
    "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-12-08",
-   "time": "18:26",
-   "title": "우주 AIDC·4족보행 로봇… K방산 '미래 新무기' 집결",
-   "source": "파이낸셜",
+   "date": "2026-12-09",
+   "time": "14:40",
+   "title": "오후장 특징주★(코스피)",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9A%B0%EC%A3%BC%20AIDC%C2%B74%EC%A1%B1%EB%B3%B4%ED%96%89%20%EB%A1%9C%EB%B4%87%E2%80%A6%20K%EB%B0%A9%EC%82%B0%20%27%EB%AF%B8%EB%9E%98%20%E6%96%B0%EB%AC%B4%EA%B8%B0%27%20%EC%A7%91%EA%B2%B0",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%ED%9B%84%EC%9E%A5%20%ED%8A%B9%EC%A7%95%EC%A3%BC%E2%98%85%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-08",
-   "time": "17:06",
-   "title": "[르포] '수출 효자' K9도 뒤로 밀렸다…드론·AI에 꽂힌 K방산",
-   "source": "아시아 경제",
+   "date": "2026-12-09",
+   "time": "14:35",
+   "title": "KAI, 美 IMSAR와 손잡고 '미르온' 대드론 임무 검증",
+   "source": "뉴스핌",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%A5%B4%ED%8F%AC%5D%20%27%EC%88%98%EC%B6%9C%20%ED%9A%A8%EC%9E%90%27%20K9%EB%8F%84%20%EB%92%A4%EB%A1%9C%20%EB%B0%80%EB%A0%B8%EB%8B%A4%E2%80%A6%EB%93%9C%EB%A1%A0%C2%B7AI%EC%97%90%20%EA%BD%82%ED%9E%8C%20K%EB%B0%A9%EC%82%B0",
+   "url": "https://search.naver.com/search.naver?where=news&query=KAI%2C%20%E7%BE%8E%20IMSAR%EC%99%80%20%EC%86%90%EC%9E%A1%EA%B3%A0%20%27%EB%AF%B8%EB%A5%B4%EC%98%A8%27%20%EB%8C%80%EB%93%9C%EB%A1%A0%20%EC%9E%84%EB%AC%B4%20%EA%B2%80%EC%A6%9D",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-08",
-   "time": "16:22",
-   "title": "우주에서 보고 쏜다..한화, 초연결 미래전 구상",
-   "source": "파이낸셜",
+   "date": "2026-12-09",
+   "time": "14:31",
+   "title": "[현장] K-방산 심장 뛴 '미래 전장'…한화·현대차그룹·대한항공, 유무인 복합체계 승부수",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9A%B0%EC%A3%BC%EC%97%90%EC%84%9C%20%EB%B3%B4%EA%B3%A0%20%EC%8F%9C%EB%8B%A4..%ED%95%9C%ED%99%94%2C%20%EC%B4%88%EC%97%B0%EA%B2%B0%20%EB%AF%B8%EB%9E%98%EC%A0%84%20%EA%B5%AC%EC%83%81",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%98%84%EC%9E%A5%5D%20K-%EB%B0%A9%EC%82%B0%20%EC%8B%AC%EC%9E%A5%20%EB%9B%B4%20%27%EB%AF%B8%EB%9E%98%20%EC%A0%84%EC%9E%A5%27%E2%80%A6%ED%95%9C%ED%99%94%C2%B7%ED%98%84%EB%8C%80%EC%B0%A8%EA%B7%B8%EB%A3%B9%C2%B7%EB%8C%80%ED%95%9C%ED%95%AD%EA%B3%B5%2C%20%EC%9C%A0%EB%AC%B4%EC%9D%B8%20%EB%B3%B5%ED%95%A9%EC%B2%B4%EA%B3%84%20%EC%8A%B9%EB%B6%80%EC%88%98",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-08",
-   "time": "16:20",
-   "title": "로봇·드론·AI가 바꿀 미래 전쟁은..국제지상군방위산업전 개막",
-   "source": "머니투데이",
+   "date": "2026-12-09",
+   "time": "14:23",
+   "title": "한화시스템, 伊 레오나르도와 레이저 무기 '천광' 수출 협력",
+   "source": "뉴스핌",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%A1%9C%EB%B4%87%C2%B7%EB%93%9C%EB%A1%A0%C2%B7AI%EA%B0%80%20%EB%B0%94%EA%BF%80%20%EB%AF%B8%EB%9E%98%20%EC%A0%84%EC%9F%81%EC%9D%80..%EA%B5%AD%EC%A0%9C%EC%A7%80%EC%83%81%EA%B5%B0%EB%B0%A9%EC%9C%84%EC%82%B0%EC%97%85%EC%A0%84%20%EA%B0%9C%EB%A7%89",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "15:59",
-   "title": "정비부터 AI·로봇까지, 새 일감 찾는 K방산",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A0%95%EB%B9%84%EB%B6%80%ED%84%B0%20AI%C2%B7%EB%A1%9C%EB%B4%87%EA%B9%8C%EC%A7%80%2C%20%EC%83%88%20%EC%9D%BC%EA%B0%90%20%EC%B0%BE%EB%8A%94%20K%EB%B0%A9%EC%82%B0",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%8B%9C%EC%8A%A4%ED%85%9C%2C%20%E4%BC%8A%20%EB%A0%88%EC%98%A4%EB%82%98%EB%A5%B4%EB%8F%84%EC%99%80%20%EB%A0%88%EC%9D%B4%EC%A0%80%20%EB%AC%B4%EA%B8%B0%20%27%EC%B2%9C%EA%B4%91%27%20%EC%88%98%EC%B6%9C%20%ED%98%91%EB%A0%A5",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
@@ -1143,7 +1143,7 @@
  "code": "272210",
  "name": "한화시스템",
  "market": "KOSPI",
- "as_of": "2026-12-08",
+ "as_of": "2026-12-09",
  "disclosures": [
   {
    "date": "2026-12-07",
@@ -1159,14 +1159,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-10",
-   133454.0,
-   29545.0,
-   -162404.0,
-   53500.0,
-   0.0935
-  ],
   [
    "2026-11-11",
    98241.0,
@@ -1318,6 +1310,14 @@
    -21727.0,
    64000.0,
    0.0968
+  ],
+  [
+   "2026-12-08",
+   -46057.0,
+   65631.0,
+   -19525.0,
+   65000.0,
+   0.0965
   ]
  ],
  "tracked": true
