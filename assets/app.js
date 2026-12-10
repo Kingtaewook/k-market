@@ -1138,7 +1138,7 @@
   const IS_ADMIN = () => !!PROFILE?.is_admin;
   // 승인된 회원인가? (승인제를 끄거나, 회원 정보 표가 아직 없으면 로그인만으로 통과)
   const CAN_SEE = () => !APPROVAL() || (USER && (!PROFILE_OK || PROFILE?.status === "approved"));
-  const LOCKED_PAGES = new Set(["themes", "sectors", "news", "my", "admin", "brief"]);
+  const LOCKED_PAGES = new Set(["themes", "sectors", "news", "my", "admin", "brief", "purple"]);
   // 긍정 뉴스는 관리자가 열어준 회원만 (회원별 권한)
   // 관리자 '회원 화면 미리보기': 켜면 관리자도 일반 회원(긍정 뉴스 권한 없음)처럼 보여요
   const PREVIEW = () => { try { return IS_ADMIN() && localStorage.getItem("km_preview") === "1"; } catch { return false; } };
@@ -1217,7 +1217,7 @@
     if (!el) return;
     if (!SB) { el.innerHTML = ""; return; }
     el.innerHTML = USER
-      ? `${CAN_SIGNAL() ? `<a class="btn sm admin-btn" href="#/signals" title="신호">🎯</a>` : ""}<a class="btn sm admin-btn bell" href="#/alerts" title="알람">🔔${UNREAD() ? `<b class="dot num">${UNREAD()}</b>` : ""}</a>${IS_ADMIN() ? `<button class="btn sm admin-btn ${PREVIEW() ? "primary" : ""}" id="preview" title="회원 화면 미리보기">👁<span class="lbl"> ${PREVIEW() ? "회원 화면 보는 중" : "회원 화면"}</span></button>` : ""}${IS_ADMIN() ? `<a class="btn sm admin-btn ${PENDING_N ? "primary" : ""}" href="#/admin" title="회원 관리">👥<span class="lbl"> 회원 관리</span>${PENDING_N ? ` <b class="num">${PENDING_N}</b>` : ""}</a>` : ""}<a class="btn sm" href="#/my">내 투자</a><button class="btn sm ghost" id="logout" title="${esc(USER.email)}">로그아웃</button>`
+      ? `${CAN_SIGNAL() ? `<a class="btn sm admin-btn" href="#/purple" title="보라봉">🟣<span class="lbl"> 보라봉</span></a>` : ""}<a class="btn sm admin-btn bell" href="#/alerts" title="알람">🔔${UNREAD() ? `<b class="dot num">${UNREAD()}</b>` : ""}</a>${IS_ADMIN() ? `<button class="btn sm admin-btn ${PREVIEW() ? "primary" : ""}" id="preview" title="회원 화면 미리보기">👁<span class="lbl"> ${PREVIEW() ? "회원 화면 보는 중" : "회원 화면"}</span></button>` : ""}${IS_ADMIN() ? `<a class="btn sm admin-btn ${PENDING_N ? "primary" : ""}" href="#/admin" title="회원 관리">👥<span class="lbl"> 회원 관리</span>${PENDING_N ? ` <b class="num">${PENDING_N}</b>` : ""}</a>` : ""}<a class="btn sm" href="#/my">내 투자</a><button class="btn sm ghost" id="logout" title="${esc(USER.email)}">로그아웃</button>`
       : `${APPROVAL() ? `<button class="btn sm" id="signup">회원가입</button>` : ""}<button class="btn sm primary" id="login">로그인</button>`;
     document.getElementById("signup")?.addEventListener("click", () => openAuth("signup"));
     document.getElementById("login")?.addEventListener("click", () => openAuth("login"));
@@ -1792,7 +1792,7 @@
   function pageAlerts() {
     const html = `<div class="page-head"><div><h1>알람</h1><p class="lede">관리자 공지와 관심종목 알람이 여기 쌓여요. 다 본 알람은 지울 수 있어요.</p></div>
       ${NOTIF.length ? `<button class="btn" id="al-clear">모두 지우기</button>` : ""}</div>
-      ${CAN_SIGNAL() ? `<a class="card section" href="#/signals" style="display:block"><b>🎯 신호 모음 보기 →</b> <span class="muted" style="font-size:12.5px">눌림목 · 💎 다이아몬드 · 🥇 황금 다이아몬드 · 휴대폰 알림 켜기</span></a>` : ""}
+      ${CAN_SIGNAL() ? `<a class="card section" href="#/purple" style="display:block"><b>🟣 보라봉 보기 →</b> <span class="muted" style="font-size:12.5px">20봉 안 보라봉 종목 · 매일 16:05 갱신</span></a>` : ""}
       ${!PROFILE_OK ? `<div class="empty">알람 저장소 준비 중이에요.</div>` : NOTIF.length ? `<div class="alist">${NOTIF.map((n) => `<div class="card aitem ${n.created_at > seenAt() ? "new" : ""}">
         <span class="aic">${NICON[n.kind] || "🔔"}</span>
         <div class="abody">${n.link ? `<a href="${esc(n.link)}" ${/^https?:/.test(n.link) ? 'target="_blank" rel="noopener"' : ""}><b>${esc(n.title)}</b></a>` : `<b>${esc(n.title)}</b>`}
@@ -1841,6 +1841,102 @@
     if (x.kind === "golden") return `기준봉 ${esc(i.base || "")} (거래량 평소의 ${i.vbase}배) → 눌림 ${esc(i.pull || "")} → 5일 고가 돌파`;
     return "";
   }
+
+  // ---------- 🟣 보라봉 통합검색기 (매일 16:05 저장된 최근 60거래일 보라봉을 기간·기준으로 걸러 봄)
+  let PURPLE = null;
+  const PURPLE_DEF = { win: 20, high: 15, body: 9, range: 15, amt: 500 };
+  const purpleOpt = () => { try { return { ...PURPLE_DEF, ...JSON.parse(localStorage.getItem("km-purple") || "{}") }; } catch { return { ...PURPLE_DEF }; } };
+  async function loadPurple() {
+    const c = window.KM_CONFIG?.supabase;
+    if (!c?.url || !TOKEN) return;
+    try {
+      const r = await fetch(`${c.url}/rest/v1/member_data?id=eq.purple&select=data`, { headers: { apikey: c.anonKey, Authorization: `Bearer ${TOKEN}` }, cache: "no-store" });
+      if (r.ok) PURPLE = (await r.json())[0]?.data || { events: [] };
+    } catch { /* 다음에 다시 */ }
+  }
+  function purpleBody() {
+    if (PURPLE === null) { PURPLE = false; loadPurple().then(rerender); }
+    if (!PURPLE) return `<div class="empty">불러오는 중…</div>`;
+    const o = purpleOpt();
+    const ev = (PURPLE.events || []).filter((e) => e.ago !== null && e.ago < o.win && e.high_pct >= o.high && e.body_pct >= o.body && e.range_pct >= o.range && e.amt >= o.amt * 1e8);
+    const by = {};
+    for (const e of ev) (by[e.code] ||= []).push(e);
+    const rows = Object.values(by).map((es) => { const last = es.reduce((a, b) => (b.date > a.date ? b : a)); return { last, n: es.length }; }).sort((a, b) => a.last.ago - b.last.ago || b.last.amt - a.last.amt);
+    const inp = (k, l, w = 54) => `<label style="font-size:12.5px">${l} <input data-pk="${k}" type="number" value="${o[k]}" style="width:${w}px"></label>`;
+    return `<div class="purple-opt" style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:10px">
+        <span style="font-size:12.5px">기간 ${[5, 10, 20, 60].map((w) => `<a class="chip ${o.win === w ? "on" : ""}" data-pwin="${w}" href="javascript:void 0">${w}일</a>`).join(" ")}</span>
+        ${inp("high", "고가(기준가 대비) %")} ${inp("body", "몸통(시가→종가) %")} ${inp("range", "폭(저가→고가) %")} ${inp("amt", "거래대금 억", 70)}
+        <a class="chip" data-preset href="javascript:void 0">기본값</a></div>
+      ${rows.length ? `<div class="table-wrap"><table><thead><tr><th>종목</th><th>최근 보라봉</th><th class="r">경과</th><th class="r">횟수</th><th class="r">거래대금</th><th class="r">시가</th><th class="r">고가</th><th class="r">저가</th><th class="r">종가</th><th class="r">지금</th><th class="r">보라봉 종가 대비</th></tr></thead><tbody>
+        ${rows.map(({ last: e, n }) => { const q = ALL[e.code] || {}, now = isNum(q.close) ? q.close : e.last_close, d = now / e.c - 1;
+          return `<tr class="link" data-go="#/company/${e.code}"><td>${logoMark(e.code, e.name)}<span class="stock-name">${esc(e.name)}</span></td>
+          <td class="num">${esc(e.date.slice(5).replace("-", "/"))}</td><td class="r num">${e.ago === 0 ? "오늘" : e.ago + "일 전"}</td><td class="r num">${n}회</td>
+          <td class="r num">${won(e.amt / 1e8)}억</td><td class="r num">${won(e.o)}</td><td class="r num up">${won(e.h)}</td><td class="r num">${won(e.l)}</td><td class="r num">${won(e.c)}</td>
+          <td class="r num">${won(now)}</td><td class="r num ${cls(d)}"><b>${pct(d, 1)}</b></td></tr>`; }).join("")}</tbody></table></div>`
+        : `<div class="empty">조건에 맞는 보라봉이 없어요.</div>`}
+      <p class="muted" style="font-size:12px;margin-top:8px">보라봉 = 같은 날 4가지 모두: 고가가 기준가(권리락 반영) 대비 +${o.high}% · 종가가 시가 대비 +${o.body}% · 고가가 저가 대비 +${o.range}% · 거래대금 ${won(o.amt)}억 이상(증권사 실제 값).
+        ${esc(String(PURPLE.updated_at || "").replace("T", " ").slice(0, 16))} 기준${PURPLE.confirmed === false ? " · 마지막 날은 장중 미완성 봉" : ""} · 매일 16:05 갱신 · 종목당 한 줄(가장 최근 보라봉)</p>`;
+  }
+  function wirePurple() {
+    const save = (o) => { try { localStorage.setItem("km-purple", JSON.stringify(o)); } catch { /* 저장 안 돼도 이번 화면은 적용 */ } rerender(); };
+    document.querySelectorAll("[data-pwin]").forEach((a) => a.addEventListener("click", () => save({ ...purpleOpt(), win: +a.dataset.pwin })));
+    document.querySelectorAll("[data-pk]").forEach((i) => i.addEventListener("change", () => save({ ...purpleOpt(), [i.dataset.pk]: +i.value || 0 })));
+    document.querySelector("[data-preset]")?.addEventListener("click", () => save({ ...PURPLE_DEF }));
+  }
+
+  // ------------------------------------------------------------ 🟣 보라봉 (12/10 태욱 전략: 20봉 안 보라봉 종목에서 선점)
+  // 보라봉 = 같은 날 ① 고가 ≥ 전일 종가 +15% ② 종가 ≥ 시가 +9% ③ 고가 ≥ 저가 +15% ④ 거래대금 ≥ 1,000억 (증권사 실제 값)
+  // 편입 유지: 20봉 안 · 이탈: 21봉째. 매일 16:05 갱신 (최근 60거래일 저장 → 화면에서 기간·기준을 바꿔 봄)
+  const PP_DEF = { win: 20, high: 15, body: 9, range: 15, amt: 1000, sort: "recent" };
+  const ppOpt = () => { try { return { ...PP_DEF, ...JSON.parse(localStorage.getItem("km-purple2") || "{}") }; } catch { return { ...PP_DEF }; } };
+  function pagePurple() {
+    if (!CAN_SIGNAL()) return `<div class="card empty" style="padding:28px">🟣 보라봉은 <b>관리자가 열어 준 회원</b>만 볼 수 있어요.</div>`;
+    if (PURPLE === null) { PURPLE = false; loadPurple().then(rerender); }
+    const o = ppOpt();
+    const head = `<div class="page-head"><div><h1>🟣 보라봉</h1><p class="lede">최근 ${o.win}봉 안에 보라봉이 나온 종목이에요. 이 안에서 선점할 종목을 고르세요. 참고용 정보이며 매수·매도 권유가 아니에요.</p></div>
+      <button class="btn sm" id="pp-refresh">새로고침</button></div>`;
+    if (!PURPLE) return head + `<div class="card empty">불러오는 중…</div>`;
+    const ev = (PURPLE.events || []).filter((e) => e.ago !== null && e.ago !== undefined && e.ago < o.win && e.high_pct >= o.high && e.body_pct >= o.body && e.range_pct >= o.range && e.amt >= o.amt * 1e8);
+    const by = {};
+    for (const e of ev) (by[e.code] ||= []).push(e);
+    let rows = Object.values(by).map((es) => {
+      const e = es.reduce((a, b) => (b.date > a.date ? b : a)), q = ALL[e.code] || {}, now = isNum(q.close) ? q.close : e.last_close;
+      return { e, n: es.length, now, vsC: now / e.c - 1, toH: e.h / now - 1, vsO: now / e.o - 1, todayAmt: q.amount, chg: q.chg };
+    });
+    const sorters = { recent: (a, b) => a.e.ago - b.e.ago || b.e.amt - a.e.amt, near: (a, b) => Math.abs(a.vsC) - Math.abs(b.vsC), amt: (a, b) => b.e.amt - a.e.amt, count: (a, b) => b.n - a.n || a.e.ago - b.e.ago };
+    rows.sort(sorters[o.sort] || sorters.recent);
+    const fresh = rows.filter((r) => r.e.ago === 0).length, leaving = rows.filter((r) => r.e.ago >= o.win - 2).length;
+    const num = (k, l, w = 56) => `<label class="pp-f">${l}<input data-pk="${k}" type="number" value="${o[k]}" style="width:${w}px"></label>`;
+    const custom = o.high !== PP_DEF.high || o.body !== PP_DEF.body || o.range !== PP_DEF.range || o.amt !== PP_DEF.amt;
+    return head + `
+      <div class="grid-3 section" style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px">
+        <div class="card" style="padding:14px"><div class="muted" style="font-size:12px">편입 종목</div><div class="num" style="font-size:24px;font-weight:800">${rows.length}</div></div>
+        <div class="card" style="padding:14px"><div class="muted" style="font-size:12px">오늘 새로 편입</div><div class="num" style="font-size:24px;font-weight:800;color:#8b5cf6">${fresh}</div></div>
+        <div class="card" style="padding:14px"><div class="muted" style="font-size:12px">곧 이탈 (${o.win - 2}~${o.win - 1}봉)</div><div class="num" style="font-size:24px;font-weight:800">${leaving}</div></div></div>
+      <div class="card section" style="padding:12px 14px;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font-size:12.5px">
+        <span>기간 ${[5, 10, 20, 60].map((w) => `<a class="chip ${o.win === w ? "on" : ""}" data-pwin="${w}" href="javascript:void 0">${w}봉</a>`).join(" ")}</span>
+        <span>정렬 ${[["recent", "최근 발생"], ["near", "보라봉 종가 근처"], ["amt", "거래대금"], ["count", "횟수"]].map(([k, l]) => `<a class="chip ${o.sort === k ? "on" : ""}" data-psort="${k}" href="javascript:void 0">${l}</a>`).join(" ")}</span>
+        <details ${custom ? "open" : ""} style="width:100%"><summary class="muted" style="cursor:pointer">기준 바꾸기${custom ? " (바뀜)" : ""}</summary>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:8px">${num("high", "고가(전일 종가 대비) %")} ${num("body", "시가→종가 %")} ${num("range", "저가→고가 %")} ${num("amt", "거래대금 억", 72)}
+          <a class="chip" data-preset href="javascript:void 0">기본값</a></div></details></div>
+      <div class="card section">${rows.length ? `<div class="table-wrap"><table><thead><tr><th>종목</th><th>보라봉</th><th class="r">횟수</th><th class="r">보라봉 거래대금</th><th class="r">시가</th><th class="r">고가</th><th class="r">저가</th><th class="r">종가</th><th class="r">지금</th><th class="r">보라봉 종가 대비</th><th class="r">고가까지</th><th class="r">오늘 거래대금</th></tr></thead><tbody>
+        ${rows.map(({ e, n, now, vsC, toH, todayAmt, chg }) => `<tr class="link" data-go="#/company/${e.code}"><td>${logoMark(e.code, e.name)}<span class="stock-name">${esc(e.name)}</span>${e.ago === 0 ? ' <span class="badge" style="background:#ede9fe;color:#6d28d9">NEW</span>' : e.ago >= o.win - 2 ? ' <span class="badge">곧 이탈</span>' : ""}</td>
+          <td class="num">${esc(e.date.slice(5).replace("-", "/"))} <span class="muted">${e.ago === 0 ? "오늘" : e.ago + "봉 전"}</span></td><td class="r num">${n}</td>
+          <td class="r num">${won(e.amt / 1e8)}억</td><td class="r num">${won(e.o)}</td><td class="r num up">${won(e.h)}</td><td class="r num">${won(e.l)}</td><td class="r num">${won(e.c)}</td>
+          <td class="r num">${won(now)} <span class="${cls(chg)}" style="font-size:11.5px">${isNum(chg) ? pct(chg, 1) : ""}</span></td><td class="r num ${cls(vsC)}"><b>${pct(vsC, 1)}</b></td>
+          <td class="r num">${toH > 0 ? pct(toH, 1) : '<b class="up">돌파</b>'}</td><td class="r num">${isNum(todayAmt) && todayAmt ? won(todayAmt / 1e8) + "억" : ""}</td></tr>`).join("")}</tbody></table></div>`
+        : `<div class="empty">조건에 맞는 보라봉 종목이 없어요.</div>`}
+      <p class="muted" style="font-size:12px;margin-top:10px">보라봉 = 같은 날 4가지 모두: 고가 ≥ 전일 종가 +${o.high}% · 종가 ≥ 시가 +${o.body}% · 고가 ≥ 저가 +${o.range}% · 거래대금 ≥ ${won(o.amt)}억(증권사 실제 값) · 편입 ${o.win}봉 유지, ${o.win + 1}봉째 이탈 · 종목당 한 줄(가장 최근 보라봉)
+        · ${esc(String(PURPLE.updated_at || "").replace("T", " ").slice(0, 16))} 기준${PURPLE.confirmed === false ? " (마지막 날은 장중 미완성 봉)" : ""} · 매일 16:05 갱신</p></div>`;
+  }
+  function wirePP() {
+    const save = (x) => { try { localStorage.setItem("km-purple2", JSON.stringify(x)); } catch { /* 이번 화면만 적용 */ } rerender(); };
+    document.querySelectorAll("[data-pwin]").forEach((a) => a.addEventListener("click", () => save({ ...ppOpt(), win: +a.dataset.pwin })));
+    document.querySelectorAll("[data-psort]").forEach((a) => a.addEventListener("click", () => save({ ...ppOpt(), sort: a.dataset.psort })));
+    document.querySelectorAll("[data-pk]").forEach((i) => i.addEventListener("change", () => save({ ...ppOpt(), [i.dataset.pk]: +i.value || 0 })));
+    document.querySelector("[data-preset]")?.addEventListener("click", () => save({ ...PP_DEF, win: ppOpt().win, sort: ppOpt().sort }));
+    document.getElementById("pp-refresh")?.addEventListener("click", () => { PURPLE = null; rerender(); });
+  }
   async function pageSignals(kind, day) {
     if (!CAN_SIGNAL()) return `<div class="card empty" style="padding:28px">🎯 실시간 신호는 <b>관리자가 열어 준 회원</b>만 볼 수 있어요.</div>`;
     await loadSignals();
@@ -1849,9 +1945,10 @@
     const d = day && days.includes(day) ? day : days[0];
     const list = SIGNALS.filter((x) => x.date === d && (K === "all" || x.kind === K));
     const cnt = (k) => SIGNALS.filter((x) => x.date === d && (k === "all" || x.kind === k)).length;
-    const tabs = [["all", "전체"], ...Object.entries(SIG_KIND).map(([k, [ic, l]]) => [k, `${ic} ${l}`]), ["watch", "👀 눌림목 관찰 후보"]];
+    const tabs = [["all", "전체"], ...Object.entries(SIG_KIND).map(([k, [ic, l]]) => [k, `${ic} ${l}`]), ["purple", "🟣 보라봉"], ["watch", "👀 눌림목 관찰 후보"]];
     let body;
-    if (kind === "watch") {
+    if (kind === "purple") body = purpleBody();
+    else if (kind === "watch") {
       if (SIGNAL_CAND === null) { SIGNAL_CAND = []; SB.from("signal_cand").select("code,name,base,trend,inside,alerted_date,last_price").order("name").then((r) => { if (!r.error) { SIGNAL_CAND = r.data; rerender(); } }); }
       body = SIGNAL_CAND.length ? `<div class="table-wrap"><table><thead><tr><th>종목</th><th class="r">현재가</th><th class="r">오늘</th><th>기준봉</th><th>추세</th><th>상태</th></tr></thead><tbody>
         ${SIGNAL_CAND.map((c) => { const q = ALL[c.code] || {}; return `<tr class="link" data-go="#/company/${c.code}"><td>${logoMark(c.code, c.name)}<span class="stock-name">${esc(c.name)}</span></td>
@@ -1871,8 +1968,8 @@
     return `<div class="page-head"><div><h1>🎯 신호</h1><p class="lede">조건에 맞은 종목이 종류별로 모여요. 휴대폰에는 "새 신호가 모였어요" 요약만 가요. 참고용 정보이며 매수·매도 권유가 아니에요.</p></div>
         <button class="btn sm" id="sig-refresh">새로고침</button></div>
       ${signalCard()}
-      <div class="seg" style="display:flex;flex-wrap:wrap;gap:4px">${tabs.map(([k, l]) => `<a class="${(kind === "watch" ? "watch" : K) === k ? "on" : ""}" href="#/signals/${k}${k !== "watch" && d ? "/" + d : ""}" style="padding:6px 10px">${l}${k !== "watch" ? ` <b class="num">${cnt(k)}</b>` : ""}</a>`).join("")}</div>
-      ${kind !== "watch" && days.length ? `<div class="chips section" style="margin-top:10px">${days.slice(0, 10).map((x) => `<a class="chip ${x === d ? "on" : ""}" href="#/signals/${K}/${x}">${x.slice(5).replace("-", "/")}</a>`).join("")}</div>` : ""}
+      <div class="seg" style="display:flex;flex-wrap:wrap;gap:4px">${tabs.map(([k, l]) => `<a class="${(kind === "watch" || kind === "purple" ? kind : K) === k ? "on" : ""}" href="#/signals/${k}${k !== "watch" && k !== "purple" && d ? "/" + d : ""}" style="padding:6px 10px">${l}${k !== "watch" && k !== "purple" ? ` <b class="num">${cnt(k)}</b>` : ""}</a>`).join("")}</div>
+      ${kind !== "watch" && kind !== "purple" && days.length ? `<div class="chips section" style="margin-top:10px">${days.slice(0, 10).map((x) => `<a class="chip ${x === d ? "on" : ""}" href="#/signals/${K}/${x}">${x.slice(5).replace("-", "/")}</a>`).join("")}</div>` : ""}
       <div class="card section">${body}</div>`;
   }
 
@@ -1906,7 +2003,7 @@
           ${p.status !== "approved" ? `<button class="btn primary sm" data-set="approved" data-id="${p.id}">✅ 승인</button>` : `<button class="btn sm" data-set="pending" data-id="${p.id}">승인 취소</button>`}
           ${p.status !== "rejected" ? `<button class="btn sm" data-set="rejected" data-id="${p.id}">거절</button>` : `<button class="btn sm" data-set="pending" data-id="${p.id}">대기로 되돌리기</button>`}</div>
           ${p.status === "approved" ? `<label class="pos-toggle"><input type="checkbox" data-pos="${p.id}" ${p.can_positive ? "checked" : ""}> 긍정·악재 뉴스 · 관심 테마 점수 보기 허용</label>
-            <label class="pos-toggle"><input type="checkbox" data-sig="${p.id}" ${p.can_signal ? "checked" : ""}> 🎯 실시간 신호 알림 받기 허용 (눌림목 · 💎 5분봉 다이아몬드)</label>` : ""}`}
+            <label class="pos-toggle"><input type="checkbox" data-sig="${p.id}" ${p.can_signal ? "checked" : ""}> 🟣 보라봉 보기 허용</label>` : ""}`}
       </div>`).join("")}</div>` : `<div class="empty">${adminTab === "pending" ? "승인 대기 중인 회원이 없어요." : "없어요."}</div>`}
       <p class="muted" style="font-size:12px;margin-top:12px">회원을 완전히 삭제하려면 Supabase → Authentication → Users 에서 삭제하세요 (회원 정보도 함께 지워져요).</p>`;
   }
@@ -1916,8 +2013,8 @@
       c.disabled = true;
       const r = await SB.from("profiles").update({ can_signal: c.checked }).eq("id", c.dataset.sig);
       if (r.error) { alertBox("변경하지 못했어요: " + r.error.message); c.checked = !c.checked; c.disabled = false; return; }
-      if (c.checked) await sendNotif([c.dataset.sig], "perm", "눌림목 실시간 알림이 열렸어요", "알람 화면에서 '휴대폰 알림 켜기'를 누르면 조건에 맞는 종목이 나올 때 바로 알려드려요.", "#/alerts");
-      alertBox(c.checked ? "눌림목 알림을 열어줬어요" : "눌림목 알림을 닫았어요"); c.disabled = false;
+      if (c.checked) await sendNotif([c.dataset.sig], "perm", "🟣 보라봉이 열렸어요", "위쪽 🟣 보라봉 버튼에서 20봉 안 보라봉 종목을 볼 수 있어요.", "#/purple");
+      alertBox(c.checked ? "보라봉을 열어줬어요" : "보라봉을 닫았어요"); c.disabled = false;
     }));
     document.querySelectorAll("[data-pos]").forEach((c) => c.addEventListener("change", async () => {
       c.disabled = true;
@@ -2127,7 +2224,7 @@
     else if (page === "news") html = pageNews();
     else if (page === "admin") html = await pageAdmin();
     else if (page === "alerts") html = USER ? pageAlerts() : gateCard("알람");
-    else if (page === "signals") html = USER ? await pageSignals(parts[1], parts[2]) : gateCard("신호");
+    else if (page === "purple" || page === "signals") html = USER ? pagePurple() : gateCard("보라봉");
     else if (page === "my") html = await pageMy(parts[1]);
     else if (page === "terms") html = pageTerms();
     else if (page === "brief") { if (!JOURNAL) { const m = await memberData(); if (m.journal || m.review) [JOURNAL, REVIEW] = [m.journal || { days: {} }, m.review || {}]; } html = pageBrief(parts[1], parts[2]); }
@@ -2135,8 +2232,9 @@
     $app.innerHTML = html;
     wireSearch("home-q"); wireSearch("q"); wireSearch("cq"); wireInstall(); wireGate();
     if (page === "admin") wireAdmin();
-    if ((page === "alerts" || page === "signals") && USER) wireAlerts();
-    document.getElementById("sig-refresh")?.addEventListener("click", async () => { await loadSignals(true); SIGNAL_CAND = null; rerender(); });
+    if (page === "alerts" && USER) wireAlerts();
+    document.getElementById("sig-refresh")?.addEventListener("click", async () => { await loadSignals(true); SIGNAL_CAND = null; PURPLE = null; rerender(); });
+    if (page === "purple" || page === "signals") wirePP();
     if (page === "market") wireMarket();
     if (page === "sectors" && !parts[1]) wireSectors();
     document.getElementById("tstar")?.addEventListener("click", (e) => toggleTheme(e.currentTarget).then(rerender));
@@ -2269,7 +2367,7 @@
   }
   function afterLive() { renderStatus(); if (safeToRerender()) rerender(); else renderDock(); }
   // 전 종목 시세(가장 큰 묶음)는 그 숫자를 쓰는 화면에서만 받음 → Supabase 전송량 절약
-  const ROWS_PAGES = new Set(["home", "market", "themes", "sectors", "brief", "my"]);
+  const ROWS_PAGES = new Set(["home", "market", "themes", "sectors", "brief", "my", "purple"]);
   async function pullServer(flash = true) {
     const c = window.KM_CONFIG?.supabase;
     if (!c?.url) return;

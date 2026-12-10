@@ -1,6 +1,6 @@
 name: 조건 검색 (눌림목)
 
-# 평일 16:05 Supabase(kis-market)가 save=yes 로 불러 눌림목 알림 후보를 저장. 수동 실행·PR 에서도 실행(저장 안 함)
+# 평일 16:05 Supabase(kis-market)가 save=yes 로 불러 🟣 보라봉(최근 60거래일)을 저장. save=no 는 눌림목 검색 확인용
 on:
   workflow_dispatch:
     inputs:
@@ -24,23 +24,25 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
-      - name: 검색
+      - name: 검색 (눌림목 · 수동 확인용)
+        if: ${{ inputs.save != 'yes' }}
         env:
           KIS_APP_KEY: ${{ secrets.KIS_APP_KEY }}
           KIS_APP_SECRET: ${{ secrets.KIS_APP_SECRET }}
           BASE_DAYS: ${{ inputs.base_days || '20' }}
           SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
-          SAVE_SIGNAL: ${{ inputs.save == 'yes' && '1' || '0' }}
+          SAVE_SIGNAL: "0"
           PYTHONUNBUFFERED: "1"
         run: python scripts/screen_pullback.py
-      - name: 황금 다이아몬드 (일봉) 저장
+      - name: 보라봉 (최근 60거래일) 저장
         if: ${{ inputs.save == 'yes' }}
         env:
+          KIS_APP_KEY: ${{ secrets.KIS_APP_KEY }}
+          KIS_APP_SECRET: ${{ secrets.KIS_APP_SECRET }}
           SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
           SAVE_SIGNAL: "1"
-          GOLDEN_ONLY: "1"
           PYTHONUNBUFFERED: "1"
-        run: python scripts/screen_diamond.py
+        run: python scripts/screen_purple.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
