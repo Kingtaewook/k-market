@@ -58,7 +58,7 @@ async function usdkrw(): Promise<{ rate: number; chg: number | null } | null> {
   return null;
 }
 
-// ---------------------------------------------------------------- 눌림목 실시간 알림
+// ---------------------------------------------------------------- (12/10 태욱 요청으로 중지) 눌림목 실시간 알림 — 지금은 부르지 않음
 // 후보(signal_cand: 매일 16:05 GitHub 작업이 저장) 의 현재가를 1분마다 받아
 // 60분봉 5·10 이동평균(확정 봉 + 지금 만들어지는 봉) 사이로 "들어오는 순간" 알림 → 사이트 알람 + 휴대폰 푸시
 // 받는 사람: 승인 회원 중 관리자가 '눌림목 알림'을 켜 준 회원 (+ 관리자). 한 종목은 하루 한 번만
@@ -235,7 +235,7 @@ Deno.serve(async (req) => {
       else if (hm >= 545 && hm <= 935 && (hm - 545) % 15 === 0) jobs.push(["update-data.yml", { mode: "live" }]);  // 09:05~15:35 15분마다
       if (hm === 947) jobs.push(["update-data.yml", { mode: "close" }]);   // 15:47 장 마감 전체
       if (hm === 1212) jobs.push(["update-data.yml", { mode: "nxt" }]);    // 20:12 NXT 마감
-      if (hm === 965) jobs.push(["screen.yml", { save: "yes" }]);          // 16:05 내일 눌림목 알림 후보 저장
+      if (hm === 965) jobs.push(["screen.yml", { save: "yes" }]);          // 16:05 🟣 보라봉(최근 60거래일) 저장
       for (const [wf, inputs] of jobs) {
         try {
           const g = await fetch(`https://api.github.com/repos/Kingtaewook/k-market/actions/workflows/${wf}/dispatches`, {
@@ -254,7 +254,6 @@ Deno.serve(async (req) => {
     const market = nxt ? "NX" : "J";
     const date = kst.toISOString().slice(0, 10);
     const hhmm = kst.toISOString().slice(11, 16);
-    try { await flushSummary(admin, date); } catch (e) { console.log("summary 실패", String(e)); }  // 지난 분에 생긴 신호 요약 알림
 
     const nowIso = new Date().toISOString();
     const stamp = new Date(Date.now() + 9 * 3600_000).toISOString().slice(0, 16) + "+09:00";
@@ -283,11 +282,6 @@ Deno.serve(async (req) => {
     }
     await admin.from("live_cache").upsert({ id: 2, data: { updated_at: stamp, date, idx, fx, series }, updated_at: nowIso });
 
-    // 3-1) [매분, 정규장 09:00~15:30] 눌림목 후보 확인 → 진입하면 알림
-    if (hm >= 540 && hm <= 930 && day >= 1 && day <= 5) {
-      try { const r = await signalStep(admin, token, hm, date); if (r.signal) console.log("signal hits", r.signal); }
-      catch (e) { console.log("signal 실패", String(e)); }
-    }
 
     // 4) [5분마다] 전 종목 시세 → live_cache id=1
     const { data: prevRow } = await admin.from("live_cache").select("data").eq("id", 1).maybeSingle();
@@ -326,11 +320,6 @@ Deno.serve(async (req) => {
       try { await fetchChunk(k); } catch (e) { fails++; console.log("chunk", k, String(e)); }
     }
     if (got < 300 && !nxt) return json({ error: `받은 종목이 너무 적음(${got})`, fails }, 502);
-    // 5분봉 다이아몬드 (정규장 · 평일)
-    if (!nxt && day >= 1 && day <= 5) {
-      try { const d = await diamondStep(admin, rows, hm, date); if (d.diamond) console.log("diamond hits", d.diamond); }
-      catch (e) { console.log("diamond 실패", String(e)); }
-    }
     const data = {
       updated_at: stamp, date, session: nxt ? "nxt" : "regular", source: "한국투자증권" + (nxt ? " · NXT" : "") + " · 5분",
       kospi: idx.kospi || prev.kospi || null, idx, fx,

@@ -1,10 +1,11 @@
 """보라봉 통합검색기 (태욱 요청 2026-12-10)
 
 보라봉 = 같은 일봉에서 4가지 모두
-  ① 고가 >= 기준가 × 1.15      (기준가 = 거래소 기준가. 권리락·배당락 날엔 전일 종가와 다름)
+  ① 고가 >= 전일 종가 × 1.15   (수정주가 기준 → 권리락·배당락 날도 맞음)
   ② 종가 >= 시가 × 1.09
   ③ 고가 >= 저가 × 1.15
-  ④ 거래대금 >= 500억 원        (증권사 실제 거래대금)
+  ④ 거래대금 >= 1,000억 원      (증권사 실제 거래대금 · 태욱 12/10 기준)
+편입 유지: 20봉 안 / 이탈: 21봉째
 
 최근 60거래일 동안의 보라봉을 모두 찾아 저장 → 화면에서 기간(5/10/20/60일)·기준을 바꿔 걸러 봄.
 기준을 바꿔 볼 수 있게 느슨한 기준(고가 +10%·몸통 +6%·폭 +10%·300억)으로 넉넉히 모아 둠.
@@ -30,7 +31,7 @@ WINDOW = int(os.environ.get("P_WINDOW", "60"))            # 저장할 거래일 
 # 저장용 느슨한 기준 (화면에서 더 엄격하게 거름)
 LOOSE = {"high": 0.10, "body": 0.06, "range": 0.10, "amt": 300e8}
 # 기본(태욱 정의) 기준 — 로그 출력용
-STRICT = {"high": 0.15, "body": 0.09, "range": 0.15, "amt": 500e8}
+STRICT = {"high": 0.15, "body": 0.09, "range": 0.15, "amt": 1000e8}
 
 
 def passes(e, k):
@@ -63,7 +64,7 @@ def naver_scan(row):
 
 
 def kis_days(code, start, end):
-    """증권사 일봉: {날짜: {o,h,l,c,amt,base}} — base(기준가) = 종가 − 전일대비"""
+    """증권사 일봉(수정주가): {날짜: {o,h,l,c,amt,prev}} — prev = 전일 종가"""
     out = {}
     j, _ = sources.kis_call("/uapi/domestic-stock/v1/quotations/inquire-daily-itemchartprice", "FHKST03010100",
                             {"FID_COND_MRKT_DIV_CODE": "J", "FID_INPUT_ISCD": code, "FID_INPUT_DATE_1": start.replace("-", ""),
@@ -81,7 +82,11 @@ def kis_days(code, start, end):
             diff = abs(diff)
         out[f"{d[:4]}-{d[4:6]}-{d[6:]}"] = {"o": float(o.get("stck_oprc") or 0), "h": float(o.get("stck_hgpr") or 0),
                                              "l": float(o.get("stck_lwpr") or 0), "c": c, "amt": float(o.get("acml_tr_pbmn") or 0),
-                                             "base": c - diff if c else 0}
+                                             "prev": c - diff if c else 0}
+    days = sorted(out)
+    for a, b in zip(days, days[1:]):  # 바로 앞 거래일 종가가 있으면 그걸로 (전일 종가)
+        if out[a]["c"]:
+            out[b]["prev"] = out[a]["c"]
     return out
 
 
@@ -94,7 +99,7 @@ def main():
     print(f"대상 {len(listing)} · 1차 후보 {len(cands)}종목 ({sum(len(c['dates']) for c in cands)}일) · {time.time()-t0:.0f}초")
     events, fails = [], 0
     for c in cands:
-        start = min(c["dates"])
+        start = (dt.date.fromisoformat(min(c["dates"])) - dt.timedelta(days=10)).isoformat()
         try:
             k = kis_days(c["code"], start, max(c["dates"])) if sources.kis_ready() else {}
         except Exception as e:  # noqa: BLE001
@@ -102,11 +107,11 @@ def main():
             k, fails = {}, fails + 1
         for d in c["dates"]:
             x = k.get(d)
-            if not x or not (x["o"] and x["l"] and x["base"]):
+            if not x or not (x["o"] and x["l"] and x["prev"]):
                 continue
             e = {"code": c["code"], "name": c["name"], "date": d, "o": x["o"], "h": x["h"], "l": x["l"], "c": x["c"],
-                 "base": round(x["base"]), "amt": x["amt"],
-                 "high_pct": round((x["h"] / x["base"] - 1) * 100, 1), "body_pct": round((x["c"] / x["o"] - 1) * 100, 1),
+                 "prev": round(x["prev"]), "amt": x["amt"],
+                 "high_pct": round((x["h"] / x["prev"] - 1) * 100, 1), "body_pct": round((x["c"] / x["o"] - 1) * 100, 1),
                  "range_pct": round((x["h"] / x["l"] - 1) * 100, 1)}
             if passes(e, LOOSE):
                 td = c["trade_days"]
@@ -137,7 +142,7 @@ def main():
     for ago, e, n in sorted(rows, key=lambda x: x[0]):
         chg = (e["last_close"] / e["c"] - 1) * 100
         print(f"{e['name']}({e['code']}) 최근 {e['date']} ({ago}거래일 전) · {n}회 · 거래대금 {e['amt']/1e8:,.0f}억 · "
-              f"시{e['o']:,.0f} 고{e['h']:,.0f} 저{e['l']:,.0f} 종{e['c']:,.0f} (기준가 {e['base']:,}) · "
+              f"시{e['o']:,.0f} 고{e['h']:,.0f} 저{e['l']:,.0f} 종{e['c']:,.0f} (전일 종가 {e['prev']:,}) · "
               f"고가+{e['high_pct']}% 몸통+{e['body_pct']}% 폭+{e['range_pct']}% · 보라봉 종가 대비 지금 {chg:+.1f}%")
     out = {"updated_at": now.isoformat(timespec="minutes"), "last_date": last_date, "confirmed": confirmed,
            "window": WINDOW, "loose": LOOSE, "events": events}
