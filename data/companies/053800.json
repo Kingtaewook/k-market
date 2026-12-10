@@ -47,10 +47,10 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 21508.0,
-  "per": 48.05,
-  "pbr": 4.55,
-  "dividend_yield": 0.006999999999999999,
+  "market_cap_eok": 23755.0,
+  "per": 53.07,
+  "pbr": 5.02,
+  "dividend_yield": 0.0072,
   "roe": 0.11689999999999999,
   "debt_ratio": 0.3397,
   "op_margin": 0.1376
@@ -285,10 +285,6 @@
  "tracked": true,
  "as_of": "2026-12-10",
  "history": [
-  [
-   "2025-12-02",
-   60900.0
-  ],
   [
    "2025-12-03",
    61600.0
@@ -1284,17 +1280,21 @@
   [
    "2026-12-09",
    193300.0
+  ],
+  [
+   "2026-12-10",
+   213500.0
   ]
  ],
  "price": {
-  "close": 193300.0,
-  "r1m": 0.8253068932955618,
-  "r3m": 2.403169014084507,
-  "pos52": 0.9036144578313253,
-  "hi52": 208500.0,
+  "close": 213500.0,
+  "r1m": 0.867891513560805,
+  "r3m": 2.7390542907180384,
+  "pos52": 0.915588069780529,
+  "hi52": 228500.0,
   "lo52": 50800.0,
-  "vol20": 841417.75,
-  "last_date": "2026-12-09"
+  "vol20": 865308.3,
+  "last_date": "2026-12-10"
  },
  "disclosures": [
   {
@@ -1329,14 +1329,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-11",
-   63831.0,
-   -30467.0,
-   -33533.0,
-   116600.0,
-   0.2917
-  ],
   [
    "2026-11-12",
    -55961.0,
@@ -1488,69 +1480,78 @@
    -44986.0,
    199000.0,
    0.2948
+  ],
+  [
+   "2026-12-09",
+   -27555.0,
+   1362.0,
+   26273.0,
+   193300.0,
+   0.29109999999999997
   ]
  ],
  "news": [
   {
    "date": "2026-12-10",
-   "time": "08:10",
-   "title": "안랩블록체인컴퍼니, 양자컴퓨터 시대 대비…디지털자산 보안 특허 2...",
-   "source": "머니투데이",
-   "summary": "안랩의 디지털자산 인프라 전문 자회사 안랩블록체인컴퍼니(ABC)가 디지털자산 수탁·지갑 서비스의 보안 강화를 위한 양자내성암호(PQC) 관련 기술 특허 2건을 출원했다고 10일 밝혔다. 양자컴퓨터와 AI 기반 암호 분석 기술의 발전으로 기존 암호...",
-   "url": "https://n.news.naver.com/mnews/article/008/0005453313",
+   "time": "14:20",
+   "title": "1억원 이상 매수체결 상위 20 종목(코스닥)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EC%88%98%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
    "impact": "중립",
-   "auto": true
+   "auto": true,
+   "kind": "뉴스"
   },
   {
-   "date": "2026-12-09",
-   "time": "18:35",
-   "title": "09일, 외국인 코스닥에서 에이비엘바이오(-4.10%), RFHIC(-4.12%) 등 순매도",
-   "source": "한국경제신문",
+   "date": "2026-12-10",
+   "time": "14:05",
+   "title": "코스닥 하락률 상위 20종목(직전 30분 기준)",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=09%EC%9D%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EC%97%90%EC%9D%B4%EB%B9%84%EC%97%98%EB%B0%94%EC%9D%B4%EC%98%A4%28-4.10%25%29%2C%20RFHIC%28-4.12%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EB%8F%84",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%EB%8B%A5%20%ED%95%98%EB%9D%BD%EB%A5%A0%20%EC%83%81%EC%9C%84%2020%EC%A2%85%EB%AA%A9%28%EC%A7%81%EC%A0%84%2030%EB%B6%84%20%EA%B8%B0%EC%A4%80%29",
    "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-09",
-   "time": "17:06",
-   "title": "증시요약(10) - 기술적 분석 특징주 B(코스닥)",
-   "source": "인포스탁",
+   "date": "2026-12-10",
+   "time": "11:48",
+   "title": "코스피, 개인 매도에 상승폭 1%대로 축소… 코스닥, 강보합 전환",
+   "source": "조선경제i",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%8B%9C%EC%9A%94%EC%95%BD%2810%29%20-%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EA%B0%9C%EC%9D%B8%20%EB%A7%A4%EB%8F%84%EC%97%90%20%EC%83%81%EC%8A%B9%ED%8F%AD%201%25%EB%8C%80%EB%A1%9C%20%EC%B6%95%EC%86%8C%E2%80%A6%20%EC%BD%94%EC%8A%A4%EB%8B%A5%2C%20%EA%B0%95%EB%B3%B4%ED%95%A9%20%EC%A0%84%ED%99%98",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-09",
-   "time": "16:48",
-   "title": "\"망분리 완화 후 보안성 유지\"…안랩, N2SF 기반 금융권 전략 제시",
-   "source": "디지털데일리",
-   "summary": "금융권 망분리 완화가 본격화되면서 보안성을 유지하며 생성형 인공지능(AI)과 클라우드를 활용할 수 있는 차세대 전략에 대한 관심이 커지고 있다. 안랩은 공공기관을 대상으로 확산 중인 국가망보안체계(N2SF) 사례를 참고해 AI 위협 대응...",
-   "url": "https://n.news.naver.com/mnews/article/138/0002251564",
+   "date": "2026-12-10",
+   "time": "10:48",
+   "title": "안랩블록체인컴퍼니, 양자내성암호 기술 특허 출원…\"AI발 암호 위협 ...",
+   "source": "뉴시스",
+   "summary": "안랩 디지털자산 인프라 전문 자회사 안랩블록체인컴퍼니(ABC)가 양자내성암호(PQC) 관련 기술 특허 2건을 확보했다. ABC는 디지털자산 커스터디·지갑 서비스의 보안 강화를 위한 PQC 과련 기술 특허 2건을 출원했다고 10일 밝혔다. 최근 주요국...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014374744",
    "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-12-09",
-   "time": "09:09",
-   "title": "아톤(158430) +4.25%, 지란지교시큐리티 +5.23%, 안랩 +3.02%, 아우토크립트 +3.00%, 에스에스알 +2.80%",
+   "date": "2026-12-10",
+   "time": "10:44",
+   "title": "이스트소프트(047560) +22.60%, 에스넷 +17.74%, 안랩 +9.67%, 지니언스 +8.22%, 지란지교시큐리티 +6.94%",
    "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%95%84%ED%86%A4%28158430%29%20%2B4.25%25%2C%20%EC%A7%80%EB%9E%80%EC%A7%80%EA%B5%90%EC%8B%9C%ED%81%90%EB%A6%AC%ED%8B%B0%20%2B5.23%25%2C%20%EC%95%88%EB%9E%A9%20%2B3.02%25%2C%20%EC%95%84%EC%9A%B0%ED%86%A0%ED%81%AC%EB%A6%BD%ED%8A%B8%20%2B3.00%25",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EC%8A%A4%ED%8A%B8%EC%86%8C%ED%94%84%ED%8A%B8%28047560%29%20%2B22.60%25%2C%20%EC%97%90%EC%8A%A4%EB%84%B7%20%2B17.74%25%2C%20%EC%95%88%EB%9E%A9%20%2B9.67%25%2C%20%EC%A7%80%EB%8B%88%EC%96%B8%EC%8A%A4%20%2B8.22%25%2C",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-09",
-   "time": "05:00",
-   "title": "‘비용’ 아닌 ‘생존 인프라’로…망 분리를 넘어선 해법 [AI 공장의 역설]",
-   "source": "이투데이",
+   "date": "2026-12-10",
+   "time": "10:41",
+   "title": "안랩블록체인컴퍼니, 가상 자산 보안 강화 ‘양자내성암호’ 특허 2건 출원",
+   "source": "조선경제i",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%98%EB%B9%84%EC%9A%A9%E2%80%99%20%EC%95%84%EB%8B%8C%20%E2%80%98%EC%83%9D%EC%A1%B4%20%EC%9D%B8%ED%94%84%EB%9D%BC%E2%80%99%EB%A1%9C%E2%80%A6%EB%A7%9D%20%EB%B6%84%EB%A6%AC%EB%A5%BC%20%EB%84%98%EC%96%B4%EC%84%A0%20%ED%95%B4%EB%B2%95%20%5BAI%20%EA%B3%B5%EC%9E%A5%EC%9D%98%20%EC%97%AD%EC%84%A4%5D",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%95%88%EB%9E%A9%EB%B8%94%EB%A1%9D%EC%B2%B4%EC%9D%B8%EC%BB%B4%ED%8D%BC%EB%8B%88%2C%20%EA%B0%80%EC%83%81%20%EC%9E%90%EC%82%B0%20%EB%B3%B4%EC%95%88%20%EA%B0%95%ED%99%94%20%E2%80%98%EC%96%91%EC%9E%90%EB%82%B4%EC%84%B1%EC%95%94%ED%98%B8%E2%80%99%20%ED%8A%B9%ED%97%88%202%EA%B1%B4%20%EC%B6%9C%EC%9B%90",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"

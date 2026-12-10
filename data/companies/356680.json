@@ -47,9 +47,9 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 8121.0,
-  "per": 138.78,
-  "pbr": 17.24,
+  "market_cap_eok": 8577.0,
+  "per": 146.59,
+  "pbr": 18.21,
   "roe": 0.1322,
   "debt_ratio": 0.4056,
   "op_margin": -0.1416
@@ -317,6 +317,50 @@
  ],
  "news": [
   {
+   "date": "2026-12-10",
+   "time": "11:30",
+   "title": "[주식포차] \"반도체가 흔들린 자리, 2차전지와 철강이 받아냈다\"",
+   "source": "딜사이트",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%A3%BC%EC%8B%9D%ED%8F%AC%EC%B0%A8%5D%20%22%EB%B0%98%EB%8F%84%EC%B2%B4%EA%B0%80%20%ED%9D%94%EB%93%A4%EB%A6%B0%20%EC%9E%90%EB%A6%AC%2C%202%EC%B0%A8%EC%A0%84%EC%A7%80%EC%99%80%20%EC%B2%A0%EA%B0%95%EC%9D%B4%20%EB%B0%9B%EC%95%84%EB%83%88%EB%8B%A4%22",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "10:17",
+   "title": "[장중수급포착] 엑스게이트, 외국인/기관 동시 순매수… 주가 +2.81%",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20%EC%97%91%EC%8A%A4%EA%B2%8C%EC%9D%B4%ED%8A%B8%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8/%EA%B8%B0%EA%B4%80%20%EB%8F%99%EC%8B%9C%20%EC%88%9C%EB%A7%A4%EC%88%98%E2%80%A6%20%EC%A3%BC%EA%B0%80%20%2B2.81%25",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "10:10",
+   "title": "딜사이트S, ETF로 준비하는 ‘평생 연금 포트폴리오’… 박재호 전문가 전략 눈길",
+   "source": "딜사이트",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%94%9C%EC%82%AC%EC%9D%B4%ED%8A%B8S%2C%20ETF%EB%A1%9C%20%EC%A4%80%EB%B9%84%ED%95%98%EB%8A%94%20%E2%80%98%ED%8F%89%EC%83%9D%20%EC%97%B0%EA%B8%88%20%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4%E2%80%99%E2%80%A6%20%EB%B0%95%EC%9E%AC%ED%98%B8%20%EC%A0%84%EB%AC%B8%EA%B0%80%20%EC%A0%84%EB%9E%B5%20%EB%88%88%EA%B8%B8",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "09:31",
+   "title": "엑스게이트(356680) 상승폭 확대 +7.38%",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%91%EC%8A%A4%EA%B2%8C%EC%9D%B4%ED%8A%B8%28356680%29%20%EC%83%81%EC%8A%B9%ED%8F%AD%20%ED%99%95%EB%8C%80%20%2B7.38%25",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-09",
    "time": "17:06",
    "title": "증시요약(10) - 기술적 분석 특징주 B(코스닥)",
@@ -337,57 +381,9 @@
    "impact": "주의",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "14:08",
-   "title": "오후장 기술적 분석 특징주 B(코스닥)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%ED%9B%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "09:30",
-   "title": "딜사이트S, 11월 월간 베스트 전문가에 ‘나영호·황금맥’ 전문가 공동 선정… 흔들리는 장세 속 빛난 실전 수익률과 대응력",
-   "source": "딜사이트",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%94%9C%EC%82%AC%EC%9D%B4%ED%8A%B8S%2C%2011%EC%9B%94%20%EC%9B%94%EA%B0%84%20%EB%B2%A0%EC%8A%A4%ED%8A%B8%20%EC%A0%84%EB%AC%B8%EA%B0%80%EC%97%90%20%E2%80%98%EB%82%98%EC%98%81%ED%98%B8%C2%B7%ED%99%A9%EA%B8%88%EB%A7%A5%E2%80%99%20%EC%A0%84%EB%AC%B8%EA%B0%80%20%EA%B3%B5%EB%8F%99%20%EC%84%A0%EC%A0%95%E2%80%A6%20%ED%9D%94%EB%93%A4%EB%A6%AC%EB%8A%94%20%EC%9E%A5%EC%84%B8%20%EC%86%8D%20%EB%B9%9B%EB%82%9C%20%EC%8B%A4%EC%A0%84%20",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "07:53",
-   "title": "반도체 흔들리자 '종목 장세' 기대…코스닥 중소형주 볕 드나",
-   "source": "아시아 경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B0%98%EB%8F%84%EC%B2%B4%20%ED%9D%94%EB%93%A4%EB%A6%AC%EC%9E%90%20%27%EC%A2%85%EB%AA%A9%20%EC%9E%A5%EC%84%B8%27%20%EA%B8%B0%EB%8C%80%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EC%A4%91%EC%86%8C%ED%98%95%EC%A3%BC%20%EB%B3%95%20%EB%93%9C%EB%82%98",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "14:20",
-   "title": "1억원 이상 매도체결 상위 20 종목(코스닥)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EB%8F%84%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "history": [
-  [
-   "2025-12-02",
-   7980.0
-  ],
   [
    "2025-12-03",
    8030.0
@@ -1383,27 +1379,23 @@
   [
    "2026-12-09",
    28450.0
+  ],
+  [
+   "2026-12-10",
+   30050.0
   ]
  ],
  "price": {
-  "close": 28450.0,
-  "r1m": 1.2962066182405168,
-  "r3m": 1.2561459159397304,
-  "pos52": 0.7589134125636672,
+  "close": 30050.0,
+  "r1m": 1.2095588235294117,
+  "r3m": 1.4312297734627832,
+  "pos52": 0.8132427843803056,
   "hi52": 35550.0,
   "lo52": 6100.0,
-  "vol20": 4884903.8,
-  "last_date": "2026-12-09"
+  "vol20": 5005633.1,
+  "last_date": "2026-12-10"
  },
  "flows": [
-  [
-   "2026-11-11",
-   108276.0,
-   116.0,
-   -110498.0,
-   14170.0,
-   0.0172
-  ],
   [
    "2026-11-12",
    -47850.0,
@@ -1555,6 +1547,14 @@
    -116907.0,
    32600.0,
    0.044800000000000006
+  ],
+  [
+   "2026-12-09",
+   -3022.0,
+   -175233.0,
+   192601.0,
+   28450.0,
+   0.0449
   ]
  ]
 }

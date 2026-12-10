@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-02",
-   39500.0
-  ],
-  [
    "2025-12-03",
    40400.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-09",
-   49450.0
+   49200.0
+  ],
+  [
+   "2026-12-10",
+   49700.0
   ]
  ],
  "price": {
-  "close": 49450.0,
-  "r1m": -0.016898608349900646,
-  "r3m": -0.3910098522167488,
-  "pos52": 0.15018587360594796,
+  "close": 49700.0,
+  "r1m": -0.1077199281867145,
+  "r3m": -0.40762812872467225,
+  "pos52": 0.15390334572490708,
   "hi52": 106600.0,
   "lo52": 39350.0,
-  "vol20": 251591.5,
-  "last_date": "2026-12-09"
+  "vol20": 253478.35,
+  "last_date": "2026-12-10"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 19134.0,
-  "per": 4.53,
+  "market_cap_eok": 19231.0,
+  "per": 4.55,
   "pbr": 0.38,
   "dividend_yield": 0.018000000000000002,
   "roe": 0.0892,
   "debt_ratio": 0.7901,
   "op_margin": 0.0712,
-  "cns_per": 5.76,
+  "cns_per": 5.79,
   "cns_eps": 8587.0,
   "target": 81727.0,
   "recomm": 4.05
@@ -1075,65 +1075,64 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "time": null,
-   "title": "타인에대한채무보증결정",
+   "title": "특수관계인에대한자산양도",
    "source": "DART 공시",
    "summary": "DL이앤씨",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800481",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000146",
    "impact": "중립",
    "auto": true,
    "kind": "공시"
   },
   {
-   "date": "2026-12-09",
-   "time": "16:14",
-   "title": "디엘이앤씨 주식회사 타인에대한채무보증결정",
-   "source": "거래소 공시",
+   "date": "2026-12-10",
+   "time": "15:27",
+   "title": "체코 원전 시공사 재선정…'협상 결렬' 대우·두산도 참석",
+   "source": "시사저널",
+   "summary": "삼성물산·현대건설·GS건설·대우건설·DL이앤씨·두산에너빌리티 참석 한국·체코 양국 정부, 두코바니 원전 사업 차질 없는 추진 약속 한국수력원자력(한수원)이 체코 두코바니 원전의 시공사 재선정 절차에 본격 착수했다. 지난 10월 시공계약 조건을...",
+   "url": "https://n.news.naver.com/mnews/article/586/0000144053",
+   "impact": "긍정",
+   "auto": true
+  },
+  {
+   "date": "2026-12-10",
+   "time": "15:01",
+   "title": "DL이앤씨, CDP 최고등급 'A'…글로벌 환경경영 경쟁력 확인",
+   "source": "컨슈머타임스",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%94%94%EC%97%98%EC%9D%B4%EC%95%A4%EC%94%A8%20%EC%A3%BC%EC%8B%9D%ED%9A%8C%EC%82%AC%20%ED%83%80%EC%9D%B8%EC%97%90%EB%8C%80%ED%95%9C%EC%B1%84%EB%AC%B4%EB%B3%B4%EC%A6%9D%EA%B2%B0%EC%A0%95",
+   "url": "https://search.naver.com/search.naver?where=news&query=DL%EC%9D%B4%EC%95%A4%EC%94%A8%2C%20CDP%20%EC%B5%9C%EA%B3%A0%EB%93%B1%EA%B8%89%20%27A%27%E2%80%A6%EA%B8%80%EB%A1%9C%EB%B2%8C%20%ED%99%98%EA%B2%BD%EA%B2%BD%EC%98%81%20%EA%B2%BD%EC%9F%81%EB%A0%A5%20%ED%99%95%EC%9D%B8",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-09",
-   "time": "16:09",
-   "title": "DL이앤씨, NATM기법 적용 산림훼손 최소화",
-   "source": "매일경제",
-   "summary": "토목부문 도로·교통시설 우수상 / '새만금~전주 고속도로 제7공구' DL이앤씨가 시공한 '새만금~전주 고속도로 건설공사 제7공구'가 제22회 토목건축기술대상 토목 부문 도로·교통시설 우수상을 받았다. 제7공구는 왕복 4차로 4.28㎞ 구간으로...",
-   "url": "https://n.news.naver.com/mnews/article/009/0005775535",
+   "date": "2026-12-10",
+   "time": "14:23",
+   "title": "DL이앤씨, 글로벌 기후변화 평가서 최고등급 받아",
+   "source": "디지털타임스",
+   "summary": "DL이앤씨가 글로벌 환경정보공개 평가기관인 CDP(Carbon Disclosure Project)의 ‘2026년 기후변화 대응 평가’에서 최고 등급인 A등급을 획득했다고 10일 밝혔다. CDP 평가에서 A등급은 투명한 환경정보 관리 체계와 실질적인 기후변화 대응 실행력을 두루...",
+   "url": "https://n.news.naver.com/mnews/article/029/0003063878",
    "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-12-09",
-   "time": "14:07",
-   "title": "한밤중 직원 400명 불러낸 회장님…직원들 '작심 폭로' 예고",
-   "source": "이데일리",
-   "summary": "이해욱 DL그룹 회장의 지시로 심야에 직원 수백명이 회사로 불려 나왔던 DL이앤씨(375500) 사태와 관련해 노조가 추가적인 직장 내 괴롭힘 사례를 공개한다. 이해욱 DL그룹 회장 (사진=연합뉴스) 전국건설기업노동조합 DL이앤씨지부는 오는 11일...",
-   "url": "https://n.news.naver.com/mnews/article/018/0006422751",
+   "date": "2026-12-10",
+   "time": "10:26",
+   "title": "DL이앤씨, 온실가스 10.3% 줄였다…기후변화대응평가서 A등급",
+   "source": "서울경제",
+   "summary": "DL이앤씨(375500)가 글로벌 환경정보공개 평가기관인 CDP(탄소정보공개프로젝트)의 2026년 기후변화 대응 평가에서 최고등급인 A등급을 획득했다고 10일 밝혔다. 국내에서는 매년 약 700개 기업이 CDP 평가에 응답하는데, 올해 기후변화 부문에서...",
+   "url": "https://n.news.naver.com/mnews/article/011/0004691401",
    "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-12-09",
-   "time": "07:10",
-   "title": "[엠디엠 자금지도] 파주 미분양 유동화에 묶인 여의도 지분…담보 해제 수순",
-   "source": "딜사이트",
+   "date": "2026-12-10",
+   "time": "10:17",
+   "title": "\"기후 리스크를 경영전략으로\" DL이앤씨, 글로벌 ESG 경쟁력 강화",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%97%A0%EB%94%94%EC%97%A0%20%EC%9E%90%EA%B8%88%EC%A7%80%EB%8F%84%5D%20%ED%8C%8C%EC%A3%BC%20%EB%AF%B8%EB%B6%84%EC%96%91%20%EC%9C%A0%EB%8F%99%ED%99%94%EC%97%90%20%EB%AC%B6%EC%9D%B8%20%EC%97%AC%EC%9D%98%EB%8F%84%20%EC%A7%80%EB%B6%84%E2%80%A6%EB%8B%B4%EB%B3%B4%20%ED%95%B4%EC%A0%9C%20%EC%88%98%EC%88%9C",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "14:50",
-   "title": "\"7단지도 단독입찰?\"…반환점 돈 '30조 목동 재건축' 경쟁입찰 제로",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%227%EB%8B%A8%EC%A7%80%EB%8F%84%20%EB%8B%A8%EB%8F%85%EC%9E%85%EC%B0%B0%3F%22%E2%80%A6%EB%B0%98%ED%99%98%EC%A0%90%20%EB%8F%88%20%2730%EC%A1%B0%20%EB%AA%A9%EB%8F%99%20%EC%9E%AC%EA%B1%B4%EC%B6%95%27%20%EA%B2%BD%EC%9F%81%EC%9E%85%EC%B0%B0%20%EC%A0%9C%EB%A1%9C",
+   "url": "https://search.naver.com/search.naver?where=news&query=%22%EA%B8%B0%ED%9B%84%20%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%A5%BC%20%EA%B2%BD%EC%98%81%EC%A0%84%EB%9E%B5%EC%9C%BC%EB%A1%9C%22%20DL%EC%9D%B4%EC%95%A4%EC%94%A8%2C%20%EA%B8%80%EB%A1%9C%EB%B2%8C%20ESG%20%EA%B2%BD%EC%9F%81%EB%A0%A5%20%EA%B0%95%ED%99%94",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
@@ -1142,8 +1141,14 @@
  "code": "375500",
  "name": "DL이앤씨",
  "market": "KOSPI",
- "as_of": "2026-12-09",
+ "as_of": "2026-12-10",
  "disclosures": [
+  {
+   "date": "2026-12-10",
+   "title": "특수관계인에대한자산양도",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000146",
+   "impact": "중립"
+  },
   {
    "date": "2026-12-09",
    "title": "타인에대한채무보증결정",
@@ -1152,14 +1157,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-11",
-   -60995.0,
-   -1537.0,
-   64014.0,
-   55200.0,
-   0.237
-  ],
   [
    "2026-11-12",
    -24106.0,
@@ -1311,6 +1308,14 @@
    4783.0,
    49450.0,
    0.24760000000000001
+  ],
+  [
+   "2026-12-09",
+   12022.0,
+   -30648.0,
+   18463.0,
+   49200.0,
+   0.24539999999999998
   ]
  ],
  "tracked": true

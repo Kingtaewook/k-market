@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-02",
-   1641268.0
-  ],
-  [
    "2025-12-03",
    1641268.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-09",
-   1430000.0
+   1425000.0
+  ],
+  [
+   "2026-12-10",
+   1460000.0
   ]
  ],
  "price": {
-  "close": 1430000.0,
-  "r1m": -0.05735003295978902,
-  "r3m": -0.007510990254174343,
-  "pos52": 0.34075530848091284,
+  "close": 1460000.0,
+  "r1m": -0.009497964721845276,
+  "r3m": 0.03396065000715276,
+  "pos52": 0.37726480581815347,
   "hi52": 1971704.0,
   "lo52": 1150000.0,
-  "vol20": 58739.0,
-  "last_date": "2026-12-09"
+  "vol20": 58383.25,
+  "last_date": "2026-12-10"
  },
  "quarters": [
   {
@@ -1018,7 +1018,7 @@
    "op_income": 6401.0,
    "net_income": 3911.0,
    "op_margin": 0.42950000000000005,
-   "roe": null,
+   "roe": 0.1726,
    "debt_ratio": 0.4581
   },
   {
@@ -1036,7 +1036,7 @@
    "op_income": 5808.0,
    "net_income": 4692.0,
    "op_margin": 0.462,
-   "roe": null,
+   "roe": 0.1956,
    "debt_ratio": 0.514
   },
   {
@@ -1045,7 +1045,7 @@
    "op_income": 5283.0,
    "net_income": 5100.0,
    "op_margin": 0.41090000000000004,
-   "roe": null,
+   "roe": 0.19440000000000002,
    "debt_ratio": 0.4844
   },
   {
@@ -1054,20 +1054,20 @@
    "op_income": 6335.0,
    "net_income": 5745.0,
    "op_margin": 0.5038,
-   "roe": null,
+   "roe": 0.1402,
    "debt_ratio": 0.5056
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 694422.0,
-  "per": 51.08,
-  "pbr": 7.67,
-  "roe": 0.19879999999999998,
+  "market_cap_eok": 708990.0,
+  "per": 39.68,
+  "pbr": 7.83,
+  "roe": 0.1726,
   "debt_ratio": 0.4581,
   "op_margin": 0.42950000000000005,
-  "cns_per": 36.35,
-  "cns_eps": 39337.0,
-  "target": 1952941.0,
+  "cns_per": 37.28,
+  "cns_eps": 39168.0,
+  "target": 1944444.0,
   "recomm": 4.0
  },
  "source": "네이버 증권",
@@ -1075,66 +1075,66 @@
  "news": [
   {
    "date": "2026-12-10",
-   "time": "07:38",
-   "title": "삼성바이오로직스 주가 1년 새 15.6% 하락…목표가 ‘하향’ [주가동향...",
-   "source": "조세일보",
-   "summary": "삼성바이오로직스 주가가 최근 한 달간 10% 하락하는 등 약세를 이어가고 있다. 대규모 유상증자에 따른 주식 수 증가와 신규 공장 투자 일정에 대한 불확실성이 부담으로 작용한 가운데 증권가에서는 목표주가를 낮추면서도 중장기 성장...",
-   "url": "https://n.news.naver.com/mnews/article/123/0002395823",
-   "impact": "주의",
+   "time": "15:42",
+   "title": "코스피, 반도체 강세에 1%대 상승…5350선 마감",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EA%B0%95%EC%84%B8%EC%97%90%201%25%EB%8C%80%20%EC%83%81%EC%8A%B9%E2%80%A65350%EC%84%A0%20%EB%A7%88%EA%B0%90",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "14:44",
+   "title": "내년 JP모건 헬스케어 공식 무대, K-바이오 5개사 뜬다",
+   "source": "서울경제",
+   "summary": "삼성바이오로직스(207940), 셀트리온(068270) 등 국내 제약·바이오 기업 5곳이 내년 1월 미국에서 열리는 세계 최대 제약·바이오 투자 행사인 ‘JP모건 헬스케어 콘퍼런스(JPM)’ 공식 발표 무대에 오른다. 내년 JPM에서는 셋째 날 인공지능(AI) 트랙이...",
+   "url": "https://n.news.naver.com/mnews/article/011/0004691518",
+   "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-12-09",
-   "time": "20:40",
-   "title": "미국에서 삼성 투자 알리는 ‘이 사람’, “지금이 한국의 황금기”…누군가 보니",
+   "date": "2026-12-10",
+   "time": "14:25",
+   "title": "내년 의약품 수출 130억달러 전망…바이오시밀러·CDMO·톡신이 견인",
    "source": "헤럴드경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%AF%B8%EA%B5%AD%EC%97%90%EC%84%9C%20%EC%82%BC%EC%84%B1%20%ED%88%AC%EC%9E%90%20%EC%95%8C%EB%A6%AC%EB%8A%94%20%E2%80%98%EC%9D%B4%20%EC%82%AC%EB%9E%8C%E2%80%99%2C%20%E2%80%9C%EC%A7%80%EA%B8%88%EC%9D%B4%20%ED%95%9C%EA%B5%AD%EC%9D%98%20%ED%99%A9%EA%B8%88%EA%B8%B0%E2%80%9D%E2%80%A6%EB%88%84%EA%B5%B0%EA%B0%80%20%EB%B3%B4%EB%8B%88",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%82%B4%EB%85%84%20%EC%9D%98%EC%95%BD%ED%92%88%20%EC%88%98%EC%B6%9C%20130%EC%96%B5%EB%8B%AC%EB%9F%AC%20%EC%A0%84%EB%A7%9D%E2%80%A6%EB%B0%94%EC%9D%B4%EC%98%A4%EC%8B%9C%EB%B0%80%EB%9F%AC%C2%B7CDMO%C2%B7%ED%86%A1%EC%8B%A0%EC%9D%B4%20%EA%B2%AC%EC%9D%B8",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-09",
-   "time": "18:35",
-   "title": "09일, 기관 거래소에서 현대모비스(+9.13%), 삼성에스디에스(+0.91%) 등 순매수",
-   "source": "한국경제신문",
+   "date": "2026-12-10",
+   "time": "14:24",
+   "title": "출렁였다 다시 반등 …코스피 2% 내외 상승세 유지",
+   "source": "아시아 경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=09%EC%9D%BC%2C%20%EA%B8%B0%EA%B4%80%20%EA%B1%B0%EB%9E%98%EC%86%8C%EC%97%90%EC%84%9C%20%ED%98%84%EB%8C%80%EB%AA%A8%EB%B9%84%EC%8A%A4%28%2B9.13%25%29%2C%20%EC%82%BC%EC%84%B1%EC%97%90%EC%8A%A4%EB%94%94%EC%97%90%EC%8A%A4%28%2B0.91%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EC%88%98",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%B6%9C%EB%A0%81%EC%98%80%EB%8B%A4%20%EB%8B%A4%EC%8B%9C%20%EB%B0%98%EB%93%B1%20%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%202%25%20%EB%82%B4%EC%99%B8%20%EC%83%81%EC%8A%B9%EC%84%B8%20%EC%9C%A0%EC%A7%80",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-09",
-   "time": "18:35",
-   "title": "09일, 거래소 외국인 순매수상위에 의약품 업종 3종목",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=09%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EC%88%98%EC%83%81%EC%9C%84%EC%97%90%20%EC%9D%98%EC%95%BD%ED%92%88%20%EC%97%85%EC%A2%85%203%EC%A2%85%EB%AA%A9",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "17:03",
-   "title": "증시요약(1) - 코스피 마감시황",
+   "date": "2026-12-10",
+   "time": "09:39",
+   "title": "외국계 순매수,도 상위종목(코스피) 금액기준",
    "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%8B%9C%EC%9A%94%EC%95%BD%281%29%20-%20%EC%BD%94%EC%8A%A4%ED%94%BC%20%EB%A7%88%EA%B0%90%EC%8B%9C%ED%99%A9",
-   "impact": "중립",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29%20%EA%B8%88%EC%95%A1%EA%B8%B0%EC%A4%80",
+   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-09",
-   "time": "16:15",
-   "title": "코스피, '슈퍼 목요일' 앞두고 1%대 하락 5,260…코스닥 약보합(종합)",
+   "date": "2026-12-10",
+   "time": "09:34",
+   "title": "코스피, 美반도체 '훈풍'에 2%대 상승…삼전 4%\u001a닉스 5%↑(종합)",
    "source": "연합뉴스",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%27%EC%8A%88%ED%8D%BC%20%EB%AA%A9%EC%9A%94%EC%9D%BC%27%20%EC%95%9E%EB%91%90%EA%B3%A0%201%25%EB%8C%80%20%ED%95%98%EB%9D%BD%205%2C260%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EC%95%BD%EB%B3%B4%ED%95%A9%28%EC%A2%85%ED%95%A9%29",
-   "impact": "주의",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%E7%BE%8E%EB%B0%98%EB%8F%84%EC%B2%B4%20%27%ED%9B%88%ED%92%8D%27%EC%97%90%202%25%EB%8C%80%20%EC%83%81%EC%8A%B9%E2%80%A6%EC%82%BC%EC%A0%84%204%25%1A%EB%8B%89%EC%8A%A4%205%25%E2%86%91%28%EC%A2%85%ED%95%A9%29",
+   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1142,7 +1142,7 @@
  "code": "207940",
  "name": "삼성바이오로직스",
  "market": "KOSPI",
- "as_of": "2026-12-09",
+ "as_of": "2026-12-10",
  "disclosures": [
   {
    "date": "2026-12-07",
@@ -1152,14 +1152,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-11",
-   -4581.0,
-   -4975.0,
-   9692.0,
-   1436000.0,
-   0.1259
-  ],
   [
    "2026-11-12",
    4161.0,
@@ -1311,6 +1303,14 @@
    -13487.0,
    1357000.0,
    0.1246
+  ],
+  [
+   "2026-12-09",
+   11491.0,
+   13957.0,
+   -25126.0,
+   1425000.0,
+   0.1251
   ]
  ],
  "tracked": true

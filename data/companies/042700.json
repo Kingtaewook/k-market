@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-02",
-   120500.0
-  ],
-  [
    "2025-12-03",
    121500.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-09",
-   171500.0
+   170600.0
+  ],
+  [
+   "2026-12-10",
+   170400.0
   ]
  ],
  "price": {
-  "close": 171500.0,
-  "r1m": 0.0888888888888888,
-  "r3m": -0.3153692614770459,
-  "pos52": 0.1824606488917443,
+  "close": 170400.0,
+  "r1m": -0.007571345369831062,
+  "r3m": -0.3264822134387352,
+  "pos52": 0.17892707998715066,
   "hi52": 426000.0,
   "lo52": 114700.0,
-  "vol20": 638466.85,
-  "last_date": "2026-12-09"
+  "vol20": 656284.1,
+  "last_date": "2026-12-10"
  },
  "quarters": [
   {
@@ -1059,9 +1059,9 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 163460.0,
-  "per": 85.45,
-  "pbr": 20.81,
+  "market_cap_eok": 162412.0,
+  "per": 84.9,
+  "pbr": 20.68,
   "dividend_yield": 0.004699999999999999,
   "roe": 0.266,
   "debt_ratio": 0.1591,
@@ -1073,68 +1073,68 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-09",
-   "time": "20:40",
-   "title": "미국에서 삼성 투자 알리는 ‘이 사람’, “지금이 한국의 황금기”…누군가 보니",
-   "source": "헤럴드경제",
+   "date": "2026-12-10",
+   "time": "15:03",
+   "title": "외국계 순매수,도 상위종목(코스피) 금액기준",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%AF%B8%EA%B5%AD%EC%97%90%EC%84%9C%20%EC%82%BC%EC%84%B1%20%ED%88%AC%EC%9E%90%20%EC%95%8C%EB%A6%AC%EB%8A%94%20%E2%80%98%EC%9D%B4%20%EC%82%AC%EB%9E%8C%E2%80%99%2C%20%E2%80%9C%EC%A7%80%EA%B8%88%EC%9D%B4%20%ED%95%9C%EA%B5%AD%EC%9D%98%20%ED%99%A9%EA%B8%88%EA%B8%B0%E2%80%9D%E2%80%A6%EB%88%84%EA%B5%B0%EA%B0%80%20%EB%B3%B4%EB%8B%88",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "18:35",
-   "title": "09일, 거래소 외국인 순매수상위에 의약품 업종 3종목",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=09%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EC%88%98%EC%83%81%EC%9C%84%EC%97%90%20%EC%9D%98%EC%95%BD%ED%92%88%20%EC%97%85%EC%A2%85%203%EC%A2%85%EB%AA%A9",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29%20%EA%B8%88%EC%95%A1%EA%B8%B0%EC%A4%80",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-09",
-   "time": "11:30",
-   "title": "“AI 인프라는 10년 레이스 지금은 한국의 황금기”",
-   "source": "헤럴드경제",
+   "date": "2026-12-10",
+   "time": "14:20",
+   "title": "1억원 이상 매도체결 상위 20 종목(코스피)",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%9CAI%20%EC%9D%B8%ED%94%84%EB%9D%BC%EB%8A%94%2010%EB%85%84%20%EB%A0%88%EC%9D%B4%EC%8A%A4%20%EC%A7%80%EA%B8%88%EC%9D%80%20%ED%95%9C%EA%B5%AD%EC%9D%98%20%ED%99%A9%EA%B8%88%EA%B8%B0%E2%80%9D",
+   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EB%8F%84%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-09",
-   "time": "10:55",
-   "title": "\"사람 없어! 급하다, 급해\" 14억에 86억 더…\"반도체 공장 지을 용접·배관공 키웁시다\"",
-   "source": "아시아 경제",
+   "date": "2026-12-10",
+   "time": "13:30",
+   "title": "외국계 순매수,도 상위종목(코스피) 수량기준",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%22%EC%82%AC%EB%9E%8C%20%EC%97%86%EC%96%B4%21%20%EA%B8%89%ED%95%98%EB%8B%A4%2C%20%EA%B8%89%ED%95%B4%22%2014%EC%96%B5%EC%97%90%2086%EC%96%B5%20%EB%8D%94%E2%80%A6%22%EB%B0%98%EB%8F%84%EC%B2%B4%20%EA%B3%B5%EC%9E%A5%20%EC%A7%80%EC%9D%84%20%EC%9A%A9%EC%A0%91%C2%B7%EB%B0%B0%EA%B4%80%EA%B3%B5%20%ED%82%A4%EC%9B%81%EC%8B%9C%EB%8B%A4%22",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29%20%EC%88%98%EB%9F%89%EA%B8%B0%EC%A4%80",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "11:36",
+   "title": "삼전 반등해도 사는 고수들…5거래일째 순매수 1위[주식 초고수는 지금]",
+   "source": "서울경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%A0%84%20%EB%B0%98%EB%93%B1%ED%95%B4%EB%8F%84%20%EC%82%AC%EB%8A%94%20%EA%B3%A0%EC%88%98%EB%93%A4%E2%80%A65%EA%B1%B0%EB%9E%98%EC%9D%BC%EC%A7%B8%20%EC%88%9C%EB%A7%A4%EC%88%98%201%EC%9C%84%5B%EC%A3%BC%EC%8B%9D%20%EC%B4%88%EA%B3%A0%EC%88%98%EB%8A%94%20%EC%A7%80%EA%B8%88%5D",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "10:43",
+   "title": "오전장 기술적 분석 특징주 B(코스피)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EC%A0%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-09",
-   "time": "08:00",
-   "title": "\"연 5.2%부터\"?DSR무관하게 대출가능한?『씽크풀스탁론』",
-   "source": "딜사이트",
+   "date": "2026-12-10",
+   "time": "09:02",
+   "title": "에이치브이엠(295310) +3.68%, 미래에셋증권 +3.32%, 한미반도체 +2.97%, 아주IB투자 +3.05%, 미래에셋벤처투자 +3.03%",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%22%EC%97%B0%205.2%25%EB%B6%80%ED%84%B0%22%3FDSR%EB%AC%B4%EA%B4%80%ED%95%98%EA%B2%8C%20%EB%8C%80%EC%B6%9C%EA%B0%80%EB%8A%A5%ED%95%9C%3F%E3%80%8E%EC%94%BD%ED%81%AC%ED%92%80%EC%8A%A4%ED%83%81%EB%A1%A0%E3%80%8F",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%90%EC%9D%B4%EC%B9%98%EB%B8%8C%EC%9D%B4%EC%97%A0%28295310%29%20%2B3.68%25%2C%20%EB%AF%B8%EB%9E%98%EC%97%90%EC%85%8B%EC%A6%9D%EA%B6%8C%20%2B3.32%25%2C%20%ED%95%9C%EB%AF%B8%EB%B0%98%EB%8F%84%EC%B2%B4%20%2B2.97%25%2C%20%EC%95%84%EC%A3%BCIB%ED%88%AC%EC%9E%90%20%2B",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "18:35",
-   "title": "08일, 기관 거래소에서 SK하이닉스(+2.92%), 한미약품(-6.86%) 등 순매도",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=08%EC%9D%BC%2C%20%EA%B8%B0%EA%B4%80%20%EA%B1%B0%EB%9E%98%EC%86%8C%EC%97%90%EC%84%9C%20SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%28%2B2.92%25%29%2C%20%ED%95%9C%EB%AF%B8%EC%95%BD%ED%92%88%28-6.86%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EB%8F%84",
-   "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1142,8 +1142,13 @@
  "code": "042700",
  "name": "한미반도체",
  "market": "KOSPI",
- "as_of": "2026-12-09",
+ "as_of": "2026-12-10",
  "disclosures": [
+  {
+   "date": "2026-12-10",
+   "title": "한미반도체(주) 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(상승)",
+   "id": 220652853
+  },
   {
    "date": "2026-12-03",
    "title": "한미반도체(주) 기업설명회(IR) 개최(안내공시)",
@@ -1168,22 +1173,9 @@
    "date": "2026-11-20",
    "title": "한미반도체(주) 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(하락)",
    "id": 197576304
-  },
-  {
-   "date": "2026-11-18",
-   "title": "한미반도체(주) 기업설명회(IR) 개최(안내공시)",
-   "id": 194087969
   }
  ],
  "flows": [
-  [
-   "2026-11-11",
-   -11311.0,
-   49554.0,
-   -38353.0,
-   186700.0,
-   0.0758
-  ],
   [
    "2026-11-12",
    97579.0,
@@ -1335,6 +1327,14 @@
    12286.0,
    170200.0,
    0.0783
+  ],
+  [
+   "2026-12-09",
+   89426.0,
+   -36318.0,
+   -52997.0,
+   170600.0,
+   0.0782
   ]
  ],
  "tracked": true

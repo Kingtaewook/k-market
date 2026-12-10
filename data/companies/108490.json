@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-02",
-   250000.0
-  ],
-  [
    "2025-12-03",
    255500.0
   ],
@@ -999,17 +995,21 @@
   [
    "2026-12-09",
    284000.0
+  ],
+  [
+   "2026-12-10",
+   282000.0
   ]
  ],
  "price": {
-  "close": 284000.0,
-  "r1m": 0.3990147783251232,
-  "r3m": -0.08387096774193548,
-  "pos52": 0.4174757281553398,
+  "close": 282000.0,
+  "r1m": 0.29655172413793096,
+  "r3m": -0.1282843894899537,
+  "pos52": 0.4110032362459547,
   "hi52": 464000.0,
   "lo52": 155000.0,
-  "vol20": 352874.2,
-  "last_date": "2026-12-09"
+  "vol20": 360501.25,
+  "last_date": "2026-12-10"
  },
  "quarters": [
   {
@@ -1059,12 +1059,12 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 41666.0,
-  "pbr": 11.87,
+  "market_cap_eok": 41372.0,
+  "pbr": 11.79,
   "roe": -0.028999999999999998,
   "debt_ratio": 0.0547,
   "op_margin": -0.19390000000000002,
-  "cns_per": -802.26,
+  "cns_per": -796.61,
   "cns_eps": -354.0,
   "target": 350800.0,
   "recomm": 4.0
@@ -1074,66 +1074,67 @@
  "news": [
   {
    "date": "2026-12-10",
-   "time": "07:55",
-   "title": "로보티즈, 수주잔고 100만개 돌파…내년 생산능력 확대 주목-iM",
-   "source": "이데일리",
-   "summary": "iM증권은 10일 로보티즈(108490)에 대해 액추에이터(구동장치) 수주잔고가 빠르게 증가하는 가운데 내년 우즈베키스탄 신규 공장 가동을 기점으로 본격적인 실적 개선이 나타날 것으로 전망했다. 투자의견은 ‘매수’를 유지하고 목표주가는 기존...",
-   "url": "https://n.news.naver.com/mnews/article/018/0006423136",
-   "impact": "긍정",
-   "auto": true
-  },
-  {
-   "date": "2026-12-10",
-   "time": "07:52",
-   "title": "로보틱스:휴머노이드, CES만이 모멘텀이 아니다",
-   "source": "한국투자증권",
+   "time": "14:24",
+   "title": "출렁였다 다시 반등 …코스피 2% 내외 상승세 유지",
+   "source": "아시아 경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%A1%9C%EB%B3%B4%ED%8B%B1%EC%8A%A4%3A%ED%9C%B4%EB%A8%B8%EB%85%B8%EC%9D%B4%EB%93%9C%2C%20CES%EB%A7%8C%EC%9D%B4%20%EB%AA%A8%EB%A9%98%ED%85%80%EC%9D%B4%20%EC%95%84%EB%8B%88%EB%8B%A4",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "06:00",
-   "title": "李 \"IR 안 하면 자격 없다\" 질타 한 달 만에…IBK투자증권, 코스닥 상장사 50곳 여의도로 불러냈다",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E6%9D%8E%20%22IR%20%EC%95%88%20%ED%95%98%EB%A9%B4%20%EC%9E%90%EA%B2%A9%20%EC%97%86%EB%8B%A4%22%20%EC%A7%88%ED%83%80%20%ED%95%9C%20%EB%8B%AC%20%EB%A7%8C%EC%97%90%E2%80%A6IBK%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C%2C%20%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EC%83%81%EC%9E%A5%EC%82%AC%2050%EA%B3%B3%20%EC%97%AC%EC%9D%98%EB%8F%84%EB%A1%9C%20%EB%B6%88%EB%9F%AC%EB%83%88%EB%8B%A4",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "18:35",
-   "title": "09일, 기관 코스닥에서 삼현(+9.33%), 에스피지(+0.59%) 등 순매수",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=09%EC%9D%BC%2C%20%EA%B8%B0%EA%B4%80%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EC%82%BC%ED%98%84%28%2B9.33%25%29%2C%20%EC%97%90%EC%8A%A4%ED%94%BC%EC%A7%80%28%2B0.59%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EC%88%98",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%B6%9C%EB%A0%81%EC%98%80%EB%8B%A4%20%EB%8B%A4%EC%8B%9C%20%EB%B0%98%EB%93%B1%20%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%202%25%20%EB%82%B4%EC%99%B8%20%EC%83%81%EC%8A%B9%EC%84%B8%20%EC%9C%A0%EC%A7%80",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-09",
-   "time": "16:15",
-   "title": "코스피, '슈퍼 목요일' 앞두고 1%대 하락 5,260…코스닥 약보합(종합)",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%27%EC%8A%88%ED%8D%BC%20%EB%AA%A9%EC%9A%94%EC%9D%BC%27%20%EC%95%9E%EB%91%90%EA%B3%A0%201%25%EB%8C%80%20%ED%95%98%EB%9D%BD%205%2C260%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EC%95%BD%EB%B3%B4%ED%95%A9%28%EC%A2%85%ED%95%A9%29",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "time": "14:20",
-   "title": "1억원 이상 매수체결 상위 20 종목(코스닥)",
+   "title": "1억원 이상 매도체결 상위 20 종목(코스닥)",
    "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EC%88%98%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
+   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EB%8F%84%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
    "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "10:57",
+   "title": "걷는 로봇 넘어 일하는 로봇…K-부품 '손끝 기술' 경쟁",
+   "source": "파이낸셜",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B1%B7%EB%8A%94%20%EB%A1%9C%EB%B4%87%20%EB%84%98%EC%96%B4%20%EC%9D%BC%ED%95%98%EB%8A%94%20%EB%A1%9C%EB%B4%87%E2%80%A6K-%EB%B6%80%ED%92%88%20%27%EC%86%90%EB%81%9D%20%EA%B8%B0%EC%88%A0%27%20%EA%B2%BD%EC%9F%81",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "10:43",
+   "title": "오전장 기술적 분석 특징주 B(코스닥)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EC%A0%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "10:07",
+   "title": "삼현, 휴머노이드 양산 기대에 장중 23% 급등 [종목NOW]",
+   "source": "파이낸셜",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%ED%98%84%2C%20%ED%9C%B4%EB%A8%B8%EB%85%B8%EC%9D%B4%EB%93%9C%20%EC%96%91%EC%82%B0%20%EA%B8%B0%EB%8C%80%EC%97%90%20%EC%9E%A5%EC%A4%91%2023%25%20%EA%B8%89%EB%93%B1%20%5B%EC%A2%85%EB%AA%A9NOW%5D",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "09:31",
+   "title": "양시장 장 초반 상승세…반도체주 강세",
+   "source": "아시아 경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%96%91%EC%8B%9C%EC%9E%A5%20%EC%9E%A5%20%EC%B4%88%EB%B0%98%20%EC%83%81%EC%8A%B9%EC%84%B8%E2%80%A6%EB%B0%98%EB%8F%84%EC%B2%B4%EC%A3%BC%20%EA%B0%95%EC%84%B8",
+   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1141,7 +1142,7 @@
  "code": "108490",
  "name": "로보티즈",
  "market": "KOSDAQ",
- "as_of": "2026-12-09",
+ "as_of": "2026-12-10",
  "disclosures": [
   {
    "date": "2026-12-04",
@@ -1175,14 +1176,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-11",
-   3584.0,
-   47225.0,
-   -52515.0,
-   243500.0,
-   0.068
-  ],
   [
    "2026-11-12",
    15821.0,
@@ -1334,6 +1327,14 @@
    -10541.0,
    280000.0,
    0.0799
+  ],
+  [
+   "2026-12-09",
+   2771.0,
+   29353.0,
+   -31739.0,
+   284000.0,
+   0.0783
   ]
  ],
  "tracked": true

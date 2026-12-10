@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-02",
-   24500.0
-  ],
-  [
    "2025-12-03",
    24700.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-09",
-   15790.0
+   15770.0
+  ],
+  [
+   "2026-12-10",
+   15840.0
   ]
  ],
  "price": {
-  "close": 15790.0,
-  "r1m": 0.04087013843111409,
-  "r3m": -0.2689814814814815,
-  "pos52": 0.10357470210815765,
+  "close": 15840.0,
+  "r1m": -0.026429010448678514,
+  "r3m": -0.2580796252927401,
+  "pos52": 0.10586617781851512,
   "hi52": 35350.0,
   "lo52": 13530.0,
-  "vol20": 3736563.3,
-  "last_date": "2026-12-09"
+  "vol20": 3685400.95,
+  "last_date": "2026-12-10"
  },
  "quarters": [
   {
@@ -1059,13 +1059,13 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 138952.0,
-  "per": 15.54,
-  "pbr": 3.23,
+  "market_cap_eok": 139392.0,
+  "per": 15.59,
+  "pbr": 3.24,
   "roe": 0.2187,
   "debt_ratio": 2.8879,
   "op_margin": 0.1074,
-  "cns_per": 12.67,
+  "cns_per": 12.71,
   "cns_eps": 1246.0,
   "target": 28000.0,
   "recomm": 4.0
@@ -1073,6 +1073,60 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-10",
+   "time": "13:28",
+   "title": "한화오션, FSRU 수주..이틀 새 3조7000억 채웠다",
+   "source": "파이낸셜",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98%2C%20FSRU%20%EC%88%98%EC%A3%BC..%EC%9D%B4%ED%8B%80%20%EC%83%88%203%EC%A1%B07000%EC%96%B5%20%EC%B1%84%EC%9B%A0%EB%8B%A4",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "13:27",
+   "title": "한화오션, FSRU 추가수주..이틀 새 3조7000억 채웠다",
+   "source": "파이낸셜",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98%2C%20FSRU%20%EC%B6%94%EA%B0%80%EC%88%98%EC%A3%BC..%EC%9D%B4%ED%8B%80%20%EC%83%88%203%EC%A1%B07000%EC%96%B5%20%EC%B1%84%EC%9B%A0%EB%8B%A4",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "13:00",
+   "title": "‘산재 사각지대’ 지방정부가 찾아낸다…내년 기초지자체까지 확대",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%98%EC%82%B0%EC%9E%AC%20%EC%82%AC%EA%B0%81%EC%A7%80%EB%8C%80%E2%80%99%20%EC%A7%80%EB%B0%A9%EC%A0%95%EB%B6%80%EA%B0%80%20%EC%B0%BE%EC%95%84%EB%82%B8%EB%8B%A4%E2%80%A6%EB%82%B4%EB%85%84%20%EA%B8%B0%EC%B4%88%EC%A7%80%EC%9E%90%EC%B2%B4%EA%B9%8C%EC%A7%80%20%ED%99%95%EB%8C%80",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "11:03",
+   "title": "외국계 순매수,도 상위종목(코스피) 수량기준",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29%20%EC%88%98%EB%9F%89%EA%B8%B0%EC%A4%80",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "10:06",
+   "title": "9일 만 4.7조원 따낸 조선 빅3…내년 수주 둔화 전망 속 '막판 스퍼트...",
+   "source": "더팩트",
+   "summary": "HD한국조선해양 목표 99.2%·삼성중공업 94.2% 달성 한화오션 LNG선 10척 확보…내년 호황기 지속 여부 주목 국내 조선 3사가 이달 들어 4조7000억원대 수주 소식을 전하며 연말 성적표를 끌어올리고 있다. 한화오션이 창사 이래 최대 상선...",
+   "url": "https://n.news.naver.com/mnews/article/629/0000560278",
+   "impact": "긍정",
+   "auto": true
+  },
   {
    "date": "2026-12-09",
    "time": "20:40",
@@ -1083,66 +1137,12 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "18:05",
-   "title": "주식대차거래 잔고감소 상위종목(코스피)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A3%BC%EC%8B%9D%EB%8C%80%EC%B0%A8%EA%B1%B0%EB%9E%98%20%EC%9E%94%EA%B3%A0%EA%B0%90%EC%86%8C%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "18:05",
-   "title": "주식대차거래 상환 상위종목(코스피)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A3%BC%EC%8B%9D%EB%8C%80%EC%B0%A8%EA%B1%B0%EB%9E%98%20%EC%83%81%ED%99%98%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "18:04",
-   "title": "[어바웃 삼성重] 선수금이 만든 여유…차입 필요성 낮췄다",
-   "source": "블로터",
-   "summary": "삼성중공업의 자금 사정이 과거와 달라졌다. 기존에는 금융기관의 여신한도가 축소되면 자금 조달의 제약으로 이어졌지만 현재는 한도가 줄어도 이를 대체할 차입 수단을 찾을 필요성이 작은 상황이다. 대규모 수주에 따른 선수금 유입과 선박...",
-   "url": "https://n.news.naver.com/mnews/article/293/0000094523",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-09",
-   "time": "15:03",
-   "title": "외국계 순매수,도 상위종목(코스피) 수량기준",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29%20%EC%88%98%EB%9F%89%EA%B8%B0%EC%A4%80",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "15:00",
-   "title": "중장년 용접공 키워 조선업 인력난 던다…노사발전재단·케이조선 협약",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A4%91%EC%9E%A5%EB%85%84%20%EC%9A%A9%EC%A0%91%EA%B3%B5%20%ED%82%A4%EC%9B%8C%20%EC%A1%B0%EC%84%A0%EC%97%85%20%EC%9D%B8%EB%A0%A5%EB%82%9C%20%EB%8D%98%EB%8B%A4%E2%80%A6%EB%85%B8%EC%82%AC%EB%B0%9C%EC%A0%84%EC%9E%AC%EB%8B%A8%C2%B7%EC%BC%80%EC%9D%B4%EC%A1%B0%EC%84%A0%20%ED%98%91%EC%95%BD",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "010140",
  "name": "삼성중공업",
  "market": "KOSPI",
- "as_of": "2026-12-09",
+ "as_of": "2026-12-10",
  "disclosures": [
   {
    "date": "2026-12-07",
@@ -1152,14 +1152,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-11",
-   -115443.0,
-   -9000.0,
-   127470.0,
-   16520.0,
-   0.2833
-  ],
   [
    "2026-11-12",
    1615106.0,
@@ -1311,6 +1303,14 @@
    -640936.0,
    15930.0,
    0.2863
+  ],
+  [
+   "2026-12-09",
+   -130670.0,
+   -37994.0,
+   171641.0,
+   15770.0,
+   0.2857
   ]
  ],
  "tracked": true

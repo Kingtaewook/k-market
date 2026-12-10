@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-02",
-   23500.0
-  ],
-  [
    "2025-12-03",
    22400.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-09",
-   11600.0
+   11490.0
+  ],
+  [
+   "2026-12-10",
+   11430.0
   ]
  ],
  "price": {
-  "close": 11600.0,
-  "r1m": 0.09227871939736354,
-  "r3m": -0.26813880126182965,
-  "pos52": 0.07461442267611505,
+  "close": 11430.0,
+  "r1m": 0.022361359570661987,
+  "r3m": -0.27886435331230286,
+  "pos52": 0.06752813672363485,
   "hi52": 33800.0,
   "lo52": 9810.0,
-  "vol20": 223912.25,
-  "last_date": "2026-12-09"
+  "vol20": 220252.15,
+  "last_date": "2026-12-10"
  },
  "quarters": [
   {
@@ -1059,9 +1059,9 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 10474.0,
-  "per": 5.85,
-  "pbr": 1.31,
+  "market_cap_eok": 10321.0,
+  "per": 5.76,
+  "pbr": 1.29,
   "roe": 0.3127,
   "debt_ratio": 2.3275,
   "op_margin": 0.09
@@ -1069,6 +1069,39 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-10",
+   "time": null,
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "source": "DART 공시",
+   "summary": "HJ중공업",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800264",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "12:52",
+   "title": "(주)에이치제이중공업 (정정)단일판매ㆍ공급계약체결",
+   "source": "거래소 공시",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EC%97%90%EC%9D%B4%EC%B9%98%EC%A0%9C%EC%9D%B4%EC%A4%91%EA%B3%B5%EC%97%85%20%28%EC%A0%95%EC%A0%95%29%EB%8B%A8%EC%9D%BC%ED%8C%90%EB%A7%A4%E3%86%8D%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD%EC%B2%B4%EA%B2%B0",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "12:35",
+   "title": "코스피 하락률 상위 20종목(직전 30분 기준)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%ED%95%98%EB%9D%BD%EB%A5%A0%20%EC%83%81%EC%9C%84%2020%EC%A2%85%EB%AA%A9%28%EC%A7%81%EC%A0%84%2030%EB%B6%84%20%EA%B8%B0%EC%A4%80%29",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-09",
    "time": "18:59",
@@ -1099,46 +1132,25 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "15:10",
-   "title": "HJ重, 7900TEU급 ‘코타 오네’ ‘코타 오사카’ 명명식",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=HJ%E9%87%8D%2C%207900TEU%EA%B8%89%20%E2%80%98%EC%BD%94%ED%83%80%20%EC%98%A4%EB%84%A4%E2%80%99%20%E2%80%98%EC%BD%94%ED%83%80%20%EC%98%A4%EC%82%AC%EC%B9%B4%E2%80%99%20%EB%AA%85%EB%AA%85%EC%8B%9D",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "14:58",
-   "title": "HJ중공업, 7900TEU급 친환경 컨테이너선 2척 동시 명명",
-   "source": "아시아 경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=HJ%EC%A4%91%EA%B3%B5%EC%97%85%2C%207900TEU%EA%B8%89%20%EC%B9%9C%ED%99%98%EA%B2%BD%20%EC%BB%A8%ED%85%8C%EC%9D%B4%EB%84%88%EC%84%A0%202%EC%B2%99%20%EB%8F%99%EC%8B%9C%20%EB%AA%85%EB%AA%85",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "14:32",
-   "title": "HJ중공업(097230) 소폭 상승세 +3.60%",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=HJ%EC%A4%91%EA%B3%B5%EC%97%85%28097230%29%20%EC%86%8C%ED%8F%AD%20%EC%83%81%EC%8A%B9%EC%84%B8%20%2B3.60%25",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "097230",
  "name": "HJ중공업",
  "market": "KOSPI",
- "as_of": "2026-12-09",
+ "as_of": "2026-12-10",
  "disclosures": [
+  {
+   "date": "2026-12-10",
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800264",
+   "impact": "긍정"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800263",
+   "impact": "긍정"
+  },
   {
    "date": "2026-12-07",
    "title": "조회공시요구(풍문또는보도)에대한답변(미확정)",
@@ -1153,14 +1165,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-11",
-   -23295.0,
-   -408.0,
-   23703.0,
-   11240.0,
-   0.0647
-  ],
   [
    "2026-11-12",
    3848.0,
@@ -1312,6 +1316,14 @@
    -14534.0,
    11500.0,
    0.0654
+  ],
+  [
+   "2026-12-09",
+   -3793.0,
+   1310.0,
+   2452.0,
+   11490.0,
+   0.0653
   ]
  ],
  "tracked": true

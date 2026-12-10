@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-02",
-   191900.0
-  ],
-  [
    "2025-12-03",
    189700.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-09",
-   65900.0
+   66100.0
+  ],
+  [
+   "2026-12-10",
+   64400.0
   ]
  ],
  "price": {
-  "close": 65900.0,
-  "r1m": 0.18100358422939067,
-  "r3m": -0.2702104097452934,
-  "pos52": 0.09781684150836405,
+  "close": 64400.0,
+  "r1m": 0.08783783783783794,
+  "r3m": -0.2648401826484018,
+  "pos52": 0.08931102920328891,
   "hi52": 225000.0,
   "lo52": 48650.0,
-  "vol20": 298008.45,
-  "last_date": "2026-12-09"
+  "vol20": 306360.75,
+  "last_date": "2026-12-10"
  },
  "quarters": [
   {
@@ -1059,8 +1059,8 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 24405.0,
-  "pbr": 3.11,
+  "market_cap_eok": 23850.0,
+  "pbr": 3.04,
   "roe": -0.3144,
   "debt_ratio": 0.1963,
   "op_margin": -3.4706,
@@ -1072,65 +1072,66 @@
  "news": [
   {
    "date": "2026-12-10",
-   "time": "08:14",
-   "title": "리가켐바이오 \"IKS014, 엔허투 이후·뇌전이 환자서 긍정적 반응 확인...",
-   "source": "한국경제",
-   "summary": "리가켐바이오사이언스는 파트너사인 익수다 테라퓨틱스가 중화권 및 한국을 제외한 글로벌 독점 권리를 자사로부터 확보해 개발 중인 HER2 표적 항체-약물 결합체(ADC) ‘IKS014(LCB14)’의 글로벌 임상 1상 결과를 미국 텍사스주에서 열린...",
-   "url": "https://n.news.naver.com/mnews/article/015/0005364041",
+   "time": "14:50",
+   "title": "제약바이오 연말 인사 키워드는 '신약 개발'",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A0%9C%EC%95%BD%EB%B0%94%EC%9D%B4%EC%98%A4%20%EC%97%B0%EB%A7%90%20%EC%9D%B8%EC%82%AC%20%ED%82%A4%EC%9B%8C%EB%93%9C%EB%8A%94%20%27%EC%8B%A0%EC%95%BD%20%EA%B0%9C%EB%B0%9C%27",
    "impact": "중립",
-   "auto": true
+   "auto": true,
+   "kind": "뉴스"
   },
   {
    "date": "2026-12-10",
-   "time": "08:02",
-   "title": "리가켐 ADC 'IKS014', 엔허투 치료 후에도 반응",
-   "source": "아시아 경제",
+   "time": "12:53",
+   "title": "리가켐바이오, 유방암 신약 임상서 환자 47% 종양 크기 줄어…뇌전이 환자서도 반응",
+   "source": "서울경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%A6%AC%EA%B0%80%EC%BC%90%20ADC%20%27IKS014%27%2C%20%EC%97%94%ED%97%88%ED%88%AC%20%EC%B9%98%EB%A3%8C%20%ED%9B%84%EC%97%90%EB%8F%84%20%EB%B0%98%EC%9D%91",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%A6%AC%EA%B0%80%EC%BC%90%EB%B0%94%EC%9D%B4%EC%98%A4%2C%20%EC%9C%A0%EB%B0%A9%EC%95%94%20%EC%8B%A0%EC%95%BD%20%EC%9E%84%EC%83%81%EC%84%9C%20%ED%99%98%EC%9E%90%2047%25%20%EC%A2%85%EC%96%91%20%ED%81%AC%EA%B8%B0%20%EC%A4%84%EC%96%B4%E2%80%A6%EB%87%8C%EC%A0%84%EC%9D%B4%20%ED%99%98%EC%9E%90%EC%84%9C%EB%8F%84%20%EB%B0%98%EC%9D%91",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-09",
-   "time": "09:35",
-   "title": "외국인·기관 동반 '팔자'에 코스피 5290선…코스닥은 1%대 약세",
-   "source": "아시아 경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EC%9D%B8%C2%B7%EA%B8%B0%EA%B4%80%20%EB%8F%99%EB%B0%98%20%27%ED%8C%94%EC%9E%90%27%EC%97%90%20%EC%BD%94%EC%8A%A4%ED%94%BC%205290%EC%84%A0%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%201%25%EB%8C%80%20%EC%95%BD%EC%84%B8",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "09:03",
-   "title": "에이비엘바이오(298380) -5.80%, 카나프테라퓨틱스 -5.04%, 앱클론 -4.42%, 리가켐바이오 -4.32%, 와이바이오로직스 -4.02%",
+   "date": "2026-12-10",
+   "time": "09:15",
+   "title": "리가켐 ADC 엔허투 치료 경험 환자서 반응률 47%",
    "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%90%EC%9D%B4%EB%B9%84%EC%97%98%EB%B0%94%EC%9D%B4%EC%98%A4%28298380%29%20-5.80%25%2C%20%EC%B9%B4%EB%82%98%ED%94%84%ED%85%8C%EB%9D%BC%ED%93%A8%ED%8B%B1%EC%8A%A4%20-5.04%25%2C%20%EC%95%B1%ED%81%B4%EB%A1%A0%20-4.42%25%2C%20%EB%A6%AC%EA%B0%80%EC%BC%90%EB%B0%94%EC%9D%B4%EC%98%A4%20",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%A6%AC%EA%B0%80%EC%BC%90%20ADC%20%EC%97%94%ED%97%88%ED%88%AC%20%EC%B9%98%EB%A3%8C%20%EA%B2%BD%ED%97%98%20%ED%99%98%EC%9E%90%EC%84%9C%20%EB%B0%98%EC%9D%91%EB%A5%A0%2047%25",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-09",
-   "time": "08:00",
-   "title": "리가켐바이오, ‘71세 창업주’ 재등판 이유는",
-   "source": "딜사이트",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%A6%AC%EA%B0%80%EC%BC%90%EB%B0%94%EC%9D%B4%EC%98%A4%2C%20%E2%80%9871%EC%84%B8%20%EC%B0%BD%EC%97%85%EC%A3%BC%E2%80%99%20%EC%9E%AC%EB%93%B1%ED%8C%90%20%EC%9D%B4%EC%9C%A0%EB%8A%94",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "13:22",
-   "title": "기술수출 2년 공백·中 ADC 추격…리가켐, 창업자 김용주 다시 꺼냈다",
+   "date": "2026-12-10",
+   "time": "09:14",
+   "title": "리가켐바이오 'IKS014', 엔허투 치료 후 유방암 환자서 반응률 47% 확인",
    "source": "뉴스핌",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B8%B0%EC%88%A0%EC%88%98%EC%B6%9C%202%EB%85%84%20%EA%B3%B5%EB%B0%B1%C2%B7%E4%B8%AD%20ADC%20%EC%B6%94%EA%B2%A9%E2%80%A6%EB%A6%AC%EA%B0%80%EC%BC%90%2C%20%EC%B0%BD%EC%97%85%EC%9E%90%20%EA%B9%80%EC%9A%A9%EC%A3%BC%20%EB%8B%A4%EC%8B%9C%20%EA%BA%BC%EB%83%88%EB%8B%A4",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%A6%AC%EA%B0%80%EC%BC%90%EB%B0%94%EC%9D%B4%EC%98%A4%20%27IKS014%27%2C%20%EC%97%94%ED%97%88%ED%88%AC%20%EC%B9%98%EB%A3%8C%20%ED%9B%84%20%EC%9C%A0%EB%B0%A9%EC%95%94%20%ED%99%98%EC%9E%90%EC%84%9C%20%EB%B0%98%EC%9D%91%EB%A5%A0%2047%25%20%ED%99%95%EC%9D%B8",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "09:09",
+   "title": "스카이랩스(386380) +10.32%, 프리시젼바이오 +8.77%, 레메디 +5.77%, 고영 +5.77%, 리가켐바이오 +4.70%",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%8A%A4%EC%B9%B4%EC%9D%B4%EB%9E%A9%EC%8A%A4%28386380%29%20%2B10.32%25%2C%20%ED%94%84%EB%A6%AC%EC%8B%9C%EC%A0%BC%EB%B0%94%EC%9D%B4%EC%98%A4%20%2B8.77%25%2C%20%EB%A0%88%EB%A9%94%EB%94%94%20%2B5.77%25%2C%20%EA%B3%A0%EC%98%81%20%2B5.77%25",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "09:08",
+   "title": "리가켐바이오(141080) +4.55%, 아이엠바이오로직스 +4.68%, 카나프테라퓨틱스 +4.63%, 에임드바이오 +3.99%, 에이비엘바이오 +3.86%",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%A6%AC%EA%B0%80%EC%BC%90%EB%B0%94%EC%9D%B4%EC%98%A4%28141080%29%20%2B4.55%25%2C%20%EC%95%84%EC%9D%B4%EC%97%A0%EB%B0%94%EC%9D%B4%EC%98%A4%EB%A1%9C%EC%A7%81%EC%8A%A4%20%2B4.68%25%2C%20%EC%B9%B4%EB%82%98%ED%94%84%ED%85%8C%EB%9D%BC%ED%93%A8%ED%8B%B1%EC%8A%A4%20%2B4.63%25%2C%20%EC%97%90%EC%9E%84",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
@@ -1139,7 +1140,7 @@
  "code": "141080",
  "name": "리가켐바이오",
  "market": "KOSDAQ GLOBAL",
- "as_of": "2026-12-09",
+ "as_of": "2026-12-10",
  "disclosures": [
   {
    "date": "2026-12-08",
@@ -1173,14 +1174,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-11",
-   -156942.0,
-   211488.0,
-   -53157.0,
-   65800.0,
-   0.1386
-  ],
   [
    "2026-11-12",
    -28311.0,
@@ -1332,6 +1325,14 @@
    -39506.0,
    66400.0,
    0.1304
+  ],
+  [
+   "2026-12-09",
+   -57183.0,
+   34585.0,
+   22367.0,
+   66100.0,
+   0.12789999999999999
   ]
  ],
  "tracked": true
