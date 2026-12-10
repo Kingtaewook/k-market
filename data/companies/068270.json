@@ -1076,6 +1076,49 @@
  "news": [
   {
    "date": "2026-12-10",
+   "time": "18:47",
+   "title": "셀트리온 “생산·사무 업무 디지털 전환 추진”",
+   "source": "조선비즈",
+   "summary": "셀트리온은 생산과 사무 업무 자동화를 추진한다고 10일 밝혔다. 직원들은 불필요한 근무 시간을 연간 2700시간 줄이며 중요한 업무에 집중할 수 있을 것으로 전망된다. 셀트리온은 전날 ‘셀 스마트업 업무 혁신 경진 대회’를 열고 업무 개선 사례를...",
+   "url": "https://n.news.naver.com/mnews/article/366/0001210890",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-10",
+   "time": "18:35",
+   "title": "10일, 거래소 외국인 순매수상위에 전기,전자 업종 3종목",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=10%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EC%88%98%EC%83%81%EC%9C%84%EC%97%90%20%EC%A0%84%EA%B8%B0%2C%EC%A0%84%EC%9E%90%20%EC%97%85%EC%A2%85%203%EC%A2%85%EB%AA%A9",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "16:23",
+   "title": "양시장 1%대 상승 마감…외국인은 여전히 매도",
+   "source": "아시아 경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%96%91%EC%8B%9C%EC%9E%A5%201%25%EB%8C%80%20%EC%83%81%EC%8A%B9%20%EB%A7%88%EA%B0%90%E2%80%A6%EC%99%B8%EA%B5%AD%EC%9D%B8%EC%9D%80%20%EC%97%AC%EC%A0%84%ED%9E%88%20%EB%A7%A4%EB%8F%84",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "16:04",
+   "title": "코스피, 美반도체 강세에 1.7% 상승 5,351 마감…코스닥 1%대↑(종합)",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%E7%BE%8E%EB%B0%98%EB%8F%84%EC%B2%B4%20%EA%B0%95%EC%84%B8%EC%97%90%201.7%25%20%EC%83%81%EC%8A%B9%205%2C351%20%EB%A7%88%EA%B0%90%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%201%25%EB%8C%80%E2%86%91%28%EC%A2%85%ED%95%A9%29",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-10",
    "time": "14:44",
    "title": "내년 JP모건 헬스케어 공식 무대, K-바이오 5개사 뜬다",
    "source": "서울경제",
@@ -1094,47 +1137,6 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "13:54",
-   "title": "국민성장펀드 출범 1주년 기념 및 3차 전략위원회",
-   "source": "국민일보",
-   "summary": "이억원 금융위원장과 박상진 한국산업은행장, 서정진 셀트리온 회장을 비롯한 참석자들이 10일 서울 여의도 산업은행 본관 대회의실에서 열린 국민성장펀드 출범 1주년 겸 제3차 전략위원회에서 기념촬영을 하고 있다. 이억원 금융위원장은 이날...",
-   "url": "https://n.news.naver.com/mnews/article/005/0001890432",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-10",
-   "time": "13:45",
-   "title": "셀트리온, '업무혁신 경진대회' 개최…연 2700시간 단축",
-   "source": "컨슈머타임스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%85%80%ED%8A%B8%EB%A6%AC%EC%98%A8%2C%20%27%EC%97%85%EB%AC%B4%ED%98%81%EC%8B%A0%20%EA%B2%BD%EC%A7%84%EB%8C%80%ED%9A%8C%27%20%EA%B0%9C%EC%B5%9C%E2%80%A6%EC%97%B0%202700%EC%8B%9C%EA%B0%84%20%EB%8B%A8%EC%B6%95",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "12:18",
-   "title": "기념사진 촬영하는 이억원 금융위원장",
-   "source": "연합뉴스",
-   "summary": "이억원 금융위원장이 10일 서울 여의도 산업은행에서 열린 국민성장펀드 출범 1주년 기념행사 및 제3차 전략위원회에서 서정진 셀트리온 회장을 비롯한 참석자들과 기념사진을 촬영하고 있다. 2026.12.10",
-   "url": "https://n.news.naver.com/mnews/article/001/0016491265",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-10",
-   "time": "12:17",
-   "title": "발언하는 서정진 회장",
-   "source": "연합뉴스",
-   "summary": "서정진 셀트리온 회장이 10일 서울 여의도 산업은행에서 열린 국민성장펀드 출범 1주년 기념행사 및 제3차 전략위원회에서 발언하고 있다. 2026.12.10",
-   "url": "https://n.news.naver.com/mnews/article/001/0016491257",
-   "impact": "중립",
-   "auto": true
   }
  ],
  "code": "068270",

@@ -1075,6 +1075,17 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-11",
+   "time": "06:00",
+   "title": "불황에도 땅 사들인 대형 건설사들?자체사업 확대 위해 용지 확보",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B6%88%ED%99%A9%EC%97%90%EB%8F%84%20%EB%95%85%20%EC%82%AC%EB%93%A4%EC%9D%B8%20%EB%8C%80%ED%98%95%20%EA%B1%B4%EC%84%A4%EC%82%AC%EB%93%A4%3F%EC%9E%90%EC%B2%B4%EC%82%AC%EC%97%85%20%ED%99%95%EB%8C%80%20%EC%9C%84%ED%95%B4%20%EC%9A%A9%EC%A7%80%20%ED%99%95%EB%B3%B4",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-10",
    "time": null,
    "title": "[기재정정]영업정지(종속회사의주요경영사항)",
@@ -1087,53 +1098,44 @@
   },
   {
    "date": "2026-12-10",
-   "time": "15:28",
-   "title": "현대건설 힐스테이트 이천역, 조경 부문 우수디자인 선정",
-   "source": "매일경제",
-   "summary": "현대건설은 지난 9일 산업통상부가 주최하고 한국디자인진흥원이 주관한 ‘2026 우수디자인 상품선정(Good Design Korea)’에서 총 3개 작품이 선정됐다고 10일 밝혔다. ‘우수디자인 상품선정’은 외관과 기능 등을 종합적으로 평가해 디자인 우수성을...",
-   "url": "https://n.news.naver.com/mnews/article/009/0005776102",
-   "impact": "긍정",
-   "auto": true
-  },
-  {
-   "date": "2026-12-10",
-   "time": "15:27",
-   "title": "체코 원전 시공사 재선정…'협상 결렬' 대우·두산도 참석",
-   "source": "시사저널",
-   "summary": "삼성물산·현대건설·GS건설·대우건설·DL이앤씨·두산에너빌리티 참석 한국·체코 양국 정부, 두코바니 원전 사업 차질 없는 추진 약속 한국수력원자력(한수원)이 체코 두코바니 원전의 시공사 재선정 절차에 본격 착수했다. 지난 10월 시공계약 조건을...",
-   "url": "https://n.news.naver.com/mnews/article/586/0000144053",
-   "impact": "긍정",
-   "auto": true
-  },
-  {
-   "date": "2026-12-10",
-   "time": "14:48",
-   "title": "현대건설(주) (정정)영업정지(종속회사의 주요경영사항)",
-   "source": "거래소 공시",
+   "time": "22:43",
+   "title": "'제2 홈플러스 사태' 우려… 석화·건설 카드채 유동화 4조",
+   "source": "파이낸셜",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%98%84%EB%8C%80%EA%B1%B4%EC%84%A4%28%EC%A3%BC%29%20%28%EC%A0%95%EC%A0%95%29%EC%98%81%EC%97%85%EC%A0%95%EC%A7%80%28%EC%A2%85%EC%86%8D%ED%9A%8C%EC%82%AC%EC%9D%98%20%EC%A3%BC%EC%9A%94%EA%B2%BD%EC%98%81%EC%82%AC%ED%95%AD%29",
-   "impact": "중립",
+   "url": "https://search.naver.com/search.naver?where=news&query=%27%EC%A0%9C2%20%ED%99%88%ED%94%8C%EB%9F%AC%EC%8A%A4%20%EC%82%AC%ED%83%9C%27%20%EC%9A%B0%EB%A0%A4%E2%80%A6%20%EC%84%9D%ED%99%94%C2%B7%EA%B1%B4%EC%84%A4%20%EC%B9%B4%EB%93%9C%EC%B1%84%20%EC%9C%A0%EB%8F%99%ED%99%94%204%EC%A1%B0",
+   "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-10",
-   "time": "13:27",
-   "title": "“아파트 정원이 한 폭의 풍경화로”…현대건설, 조경 디자인 최고상...",
-   "source": "디지털데일리",
-   "summary": "현대건설이 국내 주요 디자인·조경 시상식에서 잇따라 최고상을 받았다. 아파트 단지에 자연환경과 예술적 요소를 결합한 조경시설이 높은 평가를 받았다. 10일 현대건설은 지난 9일 열린 ‘2026 우수디자인 상품선정(Good Design Korea)’에서 조경 작품...",
-   "url": "https://n.news.naver.com/mnews/article/138/0002251668",
+   "time": "19:08",
+   "title": "한수원, 체코원전 시공사 재선정 착수…대우건설 등 6개사 설명회 참석",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EC%88%98%EC%9B%90%2C%20%EC%B2%B4%EC%BD%94%EC%9B%90%EC%A0%84%20%EC%8B%9C%EA%B3%B5%EC%82%AC%20%EC%9E%AC%EC%84%A0%EC%A0%95%20%EC%B0%A9%EC%88%98%E2%80%A6%EB%8C%80%EC%9A%B0%EA%B1%B4%EC%84%A4%20%EB%93%B1%206%EA%B0%9C%EC%82%AC%20%EC%84%A4%EB%AA%85%ED%9A%8C%20%EC%B0%B8%EC%84%9D",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "18:28",
+   "title": "현대건설, 디자인·조경 시상서 잇따라 수상",
+   "source": "파이낸셜뉴스",
+   "summary": "현대건설의 아파트 조경이 국내 주요 디자인·조경 시상에서 잇따라 상을 받았다. 10일 현대건설에 따르면 회사는 지난 9일 발표된 '2026 우수디자인 상품선정(Good Design Korea)'에서 3개 작품이 뽑혔다. 힐스테이트 이천역 '시그니처 라운지 가든'은...",
+   "url": "https://n.news.naver.com/mnews/article/014/0005617553",
    "impact": "중립",
    "auto": true
   },
   {
    "date": "2026-12-10",
-   "time": "12:11",
-   "title": "현대건설, 10년 거주 민간임대 909가구 공급",
-   "source": "아시아경제",
-   "summary": "현대건설은 경기도 의정부 호원동에 공공지원 민간임대 아파트 힐스테이트 회룡역파크뷰 임대홍보관을 운영하고 있다고 10일 밝혔다. 지하 3층~지상 33층 12개 동, 전용면적 39~84㎡형으로 총 1816가구 규모 단지다. 이 가운데 공공지원 민간임대 물량은...",
-   "url": "https://n.news.naver.com/mnews/article/277/0005854684",
-   "impact": "중립",
+   "time": "17:37",
+   "title": "현대건설 힐스테이트 이천역…조경 부문 우수디자인 선정",
+   "source": "매일경제",
+   "summary": "현대건설이 지난 9일 산업통상부가 주최하고 한국디자인진흥원이 주관한 '2026 우수디자인 상품선정(Good Design Korea)'에서 총 3개 작품이 선정됐다고 10일 밝혔다. 우수디자인 상품선정은 외관과 기능 등을 종합적으로 평가해 디자인 우수성을...",
+   "url": "https://n.news.naver.com/mnews/article/009/0005776276",
+   "impact": "긍정",
    "auto": true
   }
  ],

@@ -1072,6 +1072,28 @@
  "news": [
   {
    "date": "2026-12-10",
+   "time": "18:35",
+   "title": "10일, 기관 코스닥에서 알테오젠(+0.06%), 지아이이노베이션(-3.02%) 등 순매도",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=10%EC%9D%BC%2C%20%EA%B8%B0%EA%B4%80%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EC%95%8C%ED%85%8C%EC%98%A4%EC%A0%A0%28%2B0.06%25%29%2C%20%EC%A7%80%EC%95%84%EC%9D%B4%EC%9D%B4%EB%85%B8%EB%B2%A0%EC%9D%B4%EC%85%98%28-3.02%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EB%8F%84",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "16:33",
+   "title": "코스피, 엔비디아·브로드컴發 훈풍에 5350선 마감…삼전·하이닉스 동반 강세 [투자360]",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%97%94%EB%B9%84%EB%94%94%EC%95%84%C2%B7%EB%B8%8C%EB%A1%9C%EB%93%9C%EC%BB%B4%E7%99%BC%20%ED%9B%88%ED%92%8D%EC%97%90%205350%EC%84%A0%20%EB%A7%88%EA%B0%90%E2%80%A6%EC%82%BC%EC%A0%84%C2%B7%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%20%EB%8F%99%EB%B0%98%20%EA%B0%95%EC%84%B8%20%5B%ED%88%AC%EC%9E%90360%5D",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-10",
    "time": "14:00",
    "title": "‘꼼꼼하게 꼭 살펴야!’ 종목별로 다 다르다…반드시 챙겨야 할 ‘지수 정기변경’ [투자360]",
    "source": "헤럴드경제",
@@ -1110,28 +1132,6 @@
    "source": "헤럴드경제",
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A4%ED%8C%8C%20%EC%97%B0%EC%A4%80%EC%97%90%EB%8F%84%20%EB%8B%AC%EB%A6%AC%EB%8A%94%20%EC%BD%94%EC%8A%A4%ED%94%BC%E2%80%A6%E7%BE%8E%20%EB%B0%98%EB%8F%84%EC%B2%B4%EC%A3%BC%20%ED%9B%88%ED%92%8D%EC%97%90%205400%EC%84%A0%20%ED%9A%8C%EB%B3%B5%5B%ED%88%AC%EC%9E%90360%5D",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "09:31",
-   "title": "양시장 장 초반 상승세…반도체주 강세",
-   "source": "아시아 경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%96%91%EC%8B%9C%EC%9E%A5%20%EC%9E%A5%20%EC%B4%88%EB%B0%98%20%EC%83%81%EC%8A%B9%EC%84%B8%E2%80%A6%EB%B0%98%EB%8F%84%EC%B2%B4%EC%A3%BC%20%EA%B0%95%EC%84%B8",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "09:07",
-   "title": "앱튼(270520) +24.03%, 미래산업 +3.68%, 천보 +3.53%, 에코프로 +3.50%, 후성 +3.48%",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%95%B1%ED%8A%BC%28270520%29%20%2B24.03%25%2C%20%EB%AF%B8%EB%9E%98%EC%82%B0%EC%97%85%20%2B3.68%25%2C%20%EC%B2%9C%EB%B3%B4%20%2B3.53%25%2C%20%EC%97%90%EC%BD%94%ED%94%84%EB%A1%9C%20%2B3.50%25%2C%20%ED%9B%84%EC%84%B1%20",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"

@@ -1073,67 +1073,66 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-10",
-   "time": "15:48",
-   "title": "재고로 납기 맞추고 연말 추가 생산…LG엔솔, 멈춰 선 사흘 반 만회할...",
-   "source": "매일신문",
-   "summary": "'셧다운'(일시적 운영 중단) 위기를 넘긴 LG에너지솔루션이 전 세계에 흩어진 배터리 생산 공정을 다시 돌리기 시작했다. 업계에선 기존 재고로 급한 납기에 대응하고 연말 생산 일정을 조정하면 가동 중단에 따른 실적 충격은 제한적일 것으로 보고...",
-   "url": "https://n.news.naver.com/mnews/article/088/0001045189",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-10",
-   "time": "15:42",
-   "title": "코스피, 반도체 강세에 1%대 상승…5350선 마감",
-   "source": "한국경제신문",
+   "date": "2026-12-11",
+   "time": "08:19",
+   "title": "정부, LG 계열사 침해사고에 민관합동조사단 구성…조사 착수",
+   "source": "아시아 경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EA%B0%95%EC%84%B8%EC%97%90%201%25%EB%8C%80%20%EC%83%81%EC%8A%B9%E2%80%A65350%EC%84%A0%20%EB%A7%88%EA%B0%90",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "15:20",
-   "title": "LG엔솔, 초유의 공장 셧다운 일단락…생산차질 만회 과제로(종합)",
-   "source": "연합뉴스",
-   "summary": "재고로 납품 대응…연말 추가 생산으로 차질분 만회할 듯 LG엔솔, 87시간에 재가동…5주 넘게 멈춘 재규어 랜드로버와 대조 글로벌 생산망 연결의 그늘…제조업 보안체계 재점검 계기로 (서울=연합뉴스) 박초롱 기자 = 사이버 공격으로 멈춰 세웠던...",
-   "url": "https://n.news.naver.com/mnews/article/001/0016491923",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-10",
-   "time": "15:08",
-   "title": "LG엔솔, 87시간 만에 전 세계 공장 재가동…\"신뢰도 회복이 관건\"",
-   "source": "매일신문",
-   "summary": "사이버 공격으로 멈춰 섰던 LG에너지솔루션의 국내외 배터리 공장 15곳이 모두 생산을 재개했다. 지난 6일 오전 7시 세계 6개국 생산시설의 가동을 일제히 중단한 지 87시간 만이다. 10일 LG에너지솔루션에 따르면 전날 오후 10시(한국시간) 중국 난징...",
-   "url": "https://n.news.naver.com/mnews/article/088/0001045140",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-10",
-   "time": "15:00",
-   "title": "‘880’ 이어 ‘881’…대한민국 바코드 38년 만에 새 번호 도입",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%98880%E2%80%99%20%EC%9D%B4%EC%96%B4%20%E2%80%98881%E2%80%99%E2%80%A6%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%20%EB%B0%94%EC%BD%94%EB%93%9C%2038%EB%85%84%20%EB%A7%8C%EC%97%90%20%EC%83%88%20%EB%B2%88%ED%98%B8%20%EB%8F%84%EC%9E%85",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A0%95%EB%B6%80%2C%20LG%20%EA%B3%84%EC%97%B4%EC%82%AC%20%EC%B9%A8%ED%95%B4%EC%82%AC%EA%B3%A0%EC%97%90%20%EB%AF%BC%EA%B4%80%ED%95%A9%EB%8F%99%EC%A1%B0%EC%82%AC%EB%8B%A8%20%EA%B5%AC%EC%84%B1%E2%80%A6%EC%A1%B0%EC%82%AC%20%EC%B0%A9%EC%88%98",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-10",
-   "time": "15:00",
-   "title": "38년 만에 대한민국 새 바코드 등장…'880' 이어 '881' 발급",
-   "source": "머니투데이",
+   "date": "2026-12-11",
+   "time": "07:43",
+   "title": "[1211개장체크] 美 증시, AI 투자 불안·추가 금리 인상 우려에 급락",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=38%EB%85%84%20%EB%A7%8C%EC%97%90%20%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%20%EC%83%88%20%EB%B0%94%EC%BD%94%EB%93%9C%20%EB%93%B1%EC%9E%A5%E2%80%A6%27880%27%20%EC%9D%B4%EC%96%B4%20%27881%27%20%EB%B0%9C%EA%B8%89",
-   "impact": "중립",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B1211%EA%B0%9C%EC%9E%A5%EC%B2%B4%ED%81%AC%5D%20%E7%BE%8E%20%EC%A6%9D%EC%8B%9C%2C%20AI%20%ED%88%AC%EC%9E%90%20%EB%B6%88%EC%95%88%C2%B7%EC%B6%94%EA%B0%80%20%EA%B8%88%EB%A6%AC%20%EC%9D%B8%EC%83%81%20%EC%9A%B0%EB%A0%A4%EC%97%90%20%EA%B8%89%EB%9D%BD",
+   "impact": "주의",
    "auto": true,
    "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-11",
+   "time": "06:42",
+   "title": "과기정통부, LG 계열사 3곳 침해사고 조사…민관합동조사단 구성",
+   "source": "아이뉴스24",
+   "summary": "과학기술정보통신부가 LG CNS·LG에너지솔루션·LG전자 등 LG 계열사 3곳에서 발생한 침해사고와 관련해 민관합동조사단을 구성하고 본격적인 조사에 나선다. 과기정통부는 LG 계열사 침해사고로 인한 피해 현황과 사고 원인 등을 조사하기 위해...",
+   "url": "https://n.news.naver.com/mnews/article/031/0001083126",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "time": "05:29",
+   "title": "공장 다 돌지만…LG엔솔 '피해 규모·침입 경로' 여전히 안갯속",
+   "source": "파이낸셜뉴스",
+   "summary": "LG에너지솔루션이 사이버 공격으로 멈췄던 글로벌 생산시설을 모두 재가동했다. 재고 활용과 연말 추가 생산 등으로 실적 타격은 제한적일 것이라는 관측이 나온다. 하지만 정확한 피해 규모와 침입 경로는 여전히 파악되지 않고 있어 공격 주체와...",
+   "url": "https://n.news.naver.com/mnews/article/014/0005617655",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "time": "05:00",
+   "title": "로봇·가상공장 도입 늘리는 K조선…해킹 불안에 '사이버 방패' 강화 ...",
+   "source": "뉴시스",
+   "summary": "LG에너지솔루션의 공장 가동 중단 사태를 계기로 이재명 대통령이 국가전략기술 관련 시설의 보안 실태 점검을 지시하면서, 생산공정의 디지털 전환을 추진하는 국내 조선업계의 대응에 관심이 모인다. 11일 업계에 따르면 이 대통령은 전날...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014377006",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-10",
+   "time": "23:17",
+   "title": "정부, 'LG엔솔 공장 중단 사태' 민관합동조사단 조사 착수",
+   "source": "뉴스1",
+   "summary": "정부가 LG에너지솔루션(373220)이 사이버 공격으로 전 세계 공장 가동을 멈춘 것과 관련해 민관합동조사단을 꾸려 조사에 착수한다. 과학기술정보통신부는 오는 11일 LG에너지솔루션·LG CNS(064400)·LG전자(066570) 등 LG 계열사 침해 사고로 인한 피해...",
+   "url": "https://n.news.naver.com/mnews/article/421/0009339179",
+   "impact": "주의",
+   "auto": true
   }
  ],
  "code": "373220",

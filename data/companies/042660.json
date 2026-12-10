@@ -1074,6 +1074,17 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-11",
+   "time": "07:38",
+   "title": "조선:NDAA 합의안 분석: 전략 상선 발주 근거 마련",
+   "source": "한국투자증권",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A1%B0%EC%84%A0%3ANDAA%20%ED%95%A9%EC%9D%98%EC%95%88%20%EB%B6%84%EC%84%9D%3A%20%EC%A0%84%EB%9E%B5%20%EC%83%81%EC%84%A0%20%EB%B0%9C%EC%A3%BC%20%EA%B7%BC%EA%B1%B0%20%EB%A7%88%EB%A0%A8",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-10",
    "time": null,
    "title": "단일판매ㆍ공급계약체결",
@@ -1086,56 +1097,44 @@
   },
   {
    "date": "2026-12-10",
-   "time": "15:00",
-   "title": "한화오션, 4724억 규모 LNG FSRU 1척 수주… 이틀 새 ‘3.7조’ 기록",
-   "source": "조선비즈",
-   "summary": "한화오션이 10일 4724억원 규모의 부유식 LNG 저장·재기화 설비(LNG-FSRU) 1척을 수주했다. 전날 대규모 액화천연가스(LNG) 운반선 10척을 수주했다고 밝힌 것과 합하면, 이틀 새 3조7000억원 규모의 일감을 따내는 성과를 올렸다. 한화오션은...",
-   "url": "https://n.news.naver.com/mnews/article/366/0001210809",
+   "time": "18:56",
+   "title": "에너지 안보 훈풍에… 한화오션, 이틀 만 3.7조 수주",
+   "source": "디지털타임스",
+   "summary": "글로벌 에너지 공급망 재편이 국내 조선업계에 새로운 사업 기회를 열어주고 있다. 지정학적 불확실성이 커지면서 세계 각국이 에너지 공급원 다변화에 나서자 액화천연가스(LNG) 운반선뿐 아니라 LNG 수입 인프라 구축 수요까지 확대되고...",
+   "url": "https://n.news.naver.com/mnews/article/029/0003063984",
    "impact": "긍정",
    "auto": true
   },
   {
    "date": "2026-12-10",
-   "time": "13:56",
-   "title": "“8년간 70억 냈는데 하청노조만 지원”… 한화오션 노조, 금속노조 탈...",
-   "source": "조선비즈",
-   "summary": "4년 만에 두 번째 금속노조 탈퇴 투표… 내일까지 ‘탈퇴 찬성’ 측 “노동조합은 조합원들에 의해 운영되어야” 한화오션 거제사업장 생산직 직원으로 구성된 노조가 민주노총 산하 전국금속노동조합(금속노조) 탈퇴 여부를 묻는 찬반 투표를...",
-   "url": "https://n.news.naver.com/mnews/article/366/0001210770",
+   "time": "18:02",
+   "title": "한화오션, 이틀 새 '3.7조' 잭팟…4724억 규모 FSRU 추가 수주",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98%2C%20%EC%9D%B4%ED%8B%80%20%EC%83%88%20%273.7%EC%A1%B0%27%20%EC%9E%AD%ED%8C%9F%E2%80%A64724%EC%96%B5%20%EA%B7%9C%EB%AA%A8%20FSRU%20%EC%B6%94%EA%B0%80%20%EC%88%98%EC%A3%BC",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "16:07",
+   "title": "한화오션, 4724억 FSRU 수주…이틀 새 3.7조원 확보 [공시pick]",
+   "source": "조세일보",
+   "summary": "한화오션이 아시아 지역 선주와 4724억원 규모의 부유식 액화천연가스 저장·재기화 장치(FSRU) 1척 건조 계약을 체결했다고 10일 공시했다. 계약금액은 지난해 연결 기준 매출액인 12조7835억원의 3.7%에 해당한다. 선박은 오는 2029년 8월...",
+   "url": "https://n.news.naver.com/mnews/article/123/0002395908",
+   "impact": "긍정",
+   "auto": true
+  },
+  {
+   "date": "2026-12-10",
+   "time": "15:53",
+   "title": "기업 공시 [12월 10일]",
+   "source": "서울경제",
+   "summary": "▲파미셀(005690)=두산과 96억 원 규모 전자재료용 소재 공급계약 체결 ▲한화오션(042660)=아시아 지역 선주로부터 4724억 원 규모 부유식 액화천연가스 저장·재기화 설비(FSRU) 1척 수주 ▲DL이앤씨(375500)=손익 및 재무지표 개선 목적...",
+   "url": "https://n.news.naver.com/mnews/article/011/0004691565",
    "impact": "중립",
    "auto": true
-  },
-  {
-   "date": "2026-12-10",
-   "time": "13:28",
-   "title": "한화오션, FSRU 수주..이틀 새 3조7000억 채웠다",
-   "source": "파이낸셜",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98%2C%20FSRU%20%EC%88%98%EC%A3%BC..%EC%9D%B4%ED%8B%80%20%EC%83%88%203%EC%A1%B07000%EC%96%B5%20%EC%B1%84%EC%9B%A0%EB%8B%A4",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "13:27",
-   "title": "한화오션, FSRU 추가수주..이틀 새 3조7000억 채웠다",
-   "source": "파이낸셜",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98%2C%20FSRU%20%EC%B6%94%EA%B0%80%EC%88%98%EC%A3%BC..%EC%9D%B4%ED%8B%80%20%EC%83%88%203%EC%A1%B07000%EC%96%B5%20%EC%B1%84%EC%9B%A0%EB%8B%A4",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "13:26",
-   "title": "한화오션, LNG-FSRU 1척 수주…이틀간 3조7000억원 따냈다",
-   "source": "아시아 경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98%2C%20LNG-FSRU%201%EC%B2%99%20%EC%88%98%EC%A3%BC%E2%80%A6%EC%9D%B4%ED%8B%80%EA%B0%84%203%EC%A1%B07000%EC%96%B5%EC%9B%90%20%EB%94%B0%EB%83%88%EB%8B%A4",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "042660",

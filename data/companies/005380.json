@@ -287,7 +287,7 @@
  "name": "현대차",
  "market": "KOSPI",
  "tracked": true,
- "as_of": "2026-12-10",
+ "as_of": "2026-12-11",
  "history": [
   [
    "2025-12-03",
@@ -1496,67 +1496,68 @@
  ],
  "news": [
   {
-   "date": "2026-12-10",
-   "time": "15:42",
-   "title": "코스피, 3% 급등 출발했지만 상승폭 축소…외국인 매도에 5350선 마감",
+   "date": "2026-12-11",
+   "time": "08:19",
+   "title": "[증시키워드] 美 AI 자금난·긴축 공포…삼전·SK하닉·삼성전기 프리마켓 약세",
    "source": "이투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%203%25%20%EA%B8%89%EB%93%B1%20%EC%B6%9C%EB%B0%9C%ED%96%88%EC%A7%80%EB%A7%8C%20%EC%83%81%EC%8A%B9%ED%8F%AD%20%EC%B6%95%EC%86%8C%E2%80%A6%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EB%A7%A4%EB%8F%84%EC%97%90%205350%EC%84%A0%20%EB%A7%88%EA%B0%90",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%A6%9D%EC%8B%9C%ED%82%A4%EC%9B%8C%EB%93%9C%5D%20%E7%BE%8E%20AI%20%EC%9E%90%EA%B8%88%EB%82%9C%C2%B7%EA%B8%B4%EC%B6%95%20%EA%B3%B5%ED%8F%AC%E2%80%A6%EC%82%BC%EC%A0%84%C2%B7SK%ED%95%98%EB%8B%89%C2%B7%EC%82%BC%EC%84%B1%EC%A0%84%EA%B8%B0%20%ED%94%84%EB%A6%AC%EB%A7%88%EC%BC%93%20%EC%95%BD%EC%84%B8",
+   "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-10",
-   "time": "15:33",
-   "title": "현대차그룹, 인도 R&D센터 착공…글로벌 차량 개발 거점 확대",
-   "source": "조세일보",
-   "summary": "현대자동차그룹이 인도에 차량 기획부터 개발, 성능 검증까지 전 과정을 수행할 수 있는 신규 연구개발(R&D)센터를 구축한다. 인도 증권거래소에 공개된 자료에 따르면 현대차그룹은 지난 9일(현지시각) 텔랑가나주 자히라바드에서 신규 R&D센터...",
-   "url": "https://n.news.naver.com/mnews/article/123/0002395901",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-10",
-   "time": "15:33",
-   "title": "韓·체코, 두코바니 원전 1조1500억 협력 추진…13건 협약 체결로 속도전[종합]",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E9%9F%93%C2%B7%EC%B2%B4%EC%BD%94%2C%20%EB%91%90%EC%BD%94%EB%B0%94%EB%8B%88%20%EC%9B%90%EC%A0%84%201%EC%A1%B01500%EC%96%B5%20%ED%98%91%EB%A0%A5%20%EC%B6%94%EC%A7%84%E2%80%A613%EA%B1%B4%20%ED%98%91%EC%95%BD%20%EC%B2%B4%EA%B2%B0%EB%A1%9C%20%EC%86%8D%EB%8F%84%EC%A0%84%5B%EC%A2%85%ED%95%A9%5D",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "15:07",
-   "title": "현대차그룹, 인도에 7억 달러 R&D 허브...글로벌 종합 거점 도약",
+   "date": "2026-12-11",
+   "time": "07:59",
+   "title": "택시가 요즘 이상해요...웨이모 돌발 행동에 불안 확산[김창영의 실리콘밸리 룩]",
    "source": "서울경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%98%84%EB%8C%80%EC%B0%A8%EA%B7%B8%EB%A3%B9%2C%20%EC%9D%B8%EB%8F%84%EC%97%90%207%EC%96%B5%20%EB%8B%AC%EB%9F%AC%20R%26D%20%ED%97%88%EB%B8%8C...%EA%B8%80%EB%A1%9C%EB%B2%8C%20%EC%A2%85%ED%95%A9%20%EA%B1%B0%EC%A0%90%20%EB%8F%84%EC%95%BD",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%83%9D%EC%8B%9C%EA%B0%80%20%EC%9A%94%EC%A6%98%20%EC%9D%B4%EC%83%81%ED%95%B4%EC%9A%94...%EC%9B%A8%EC%9D%B4%EB%AA%A8%20%EB%8F%8C%EB%B0%9C%20%ED%96%89%EB%8F%99%EC%97%90%20%EB%B6%88%EC%95%88%20%ED%99%95%EC%82%B0%5B%EA%B9%80%EC%B0%BD%EC%98%81%EC%9D%98%20%EC%8B%A4%EB%A6%AC%EC%BD%98%EB%B0%B8%EB%A6%AC%20%EB%A3%A9%5D",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-10",
-   "time": "14:41",
-   "title": "현대차·기아, '수입차 험지' 日서 B2B로 활로…택시·물류 정조준",
-   "source": "뉴시스",
-   "summary": "현대자동차와 기아가 '수입차의 험지'로 불리는 일본에서 택시·물류 등 법인(B2B) 시장 공략에 속도를 내고 있다. 자국 브랜드 선호가 강한 일반 소비자 시장 대신, 상품성과 운영비를 꼼꼼히 따지는 법인·상용 시장에서 먼저 돌파구를 찾겠다는...",
-   "url": "https://n.news.naver.com/mnews/article/003/0014375728",
+   "date": "2026-12-11",
+   "time": "07:56",
+   "title": "현대모비스, 이제는 전동화 회복·로보틱스 확장 부각될 때-한화",
+   "source": "이데일리",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%98%84%EB%8C%80%EB%AA%A8%EB%B9%84%EC%8A%A4%2C%20%EC%9D%B4%EC%A0%9C%EB%8A%94%20%EC%A0%84%EB%8F%99%ED%99%94%20%ED%9A%8C%EB%B3%B5%C2%B7%EB%A1%9C%EB%B3%B4%ED%8B%B1%EC%8A%A4%20%ED%99%95%EC%9E%A5%20%EB%B6%80%EA%B0%81%EB%90%A0%20%EB%95%8C-%ED%95%9C%ED%99%94",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-11",
+   "time": "06:37",
+   "title": "기아 직원들 40만원 선물 받는다니 “우린 왜 안 주냐”…현대차 노조...",
+   "source": "서울경제",
+   "summary": "기아가 직원들에게 최대 40만원 상당의 선물을 지급하기로 하자 현대자동차 노동조합이 반발했다. 같은 그룹 안에서 함께 일하는 직원들 사이에 차등을 둔다는 이유에서다. 10일 자동차 업계에 따르면 기아는 지난 3일 사장 명의로 전 직원에게...",
+   "url": "https://n.news.naver.com/mnews/article/011/0004691760",
    "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-12-10",
-   "time": "14:39",
-   "title": "이동 제약 없애고 국민 안전까지…현대차의 '기술 나눔'",
-   "source": "한국경제TV",
-   "summary": "현대자동차가 모빌리티 기술을 활용해 교통약자의 이동권 증진부터 어린이 안전사고 예방, 재난 대응까지 사업 역량의 사회적 활용 범위를 넓히고 있다. 자동차의 역할을 단순한 이동 수단에서 사회문제를 해결하는 맞춤형 모빌리티 솔루션으로...",
-   "url": "https://n.news.naver.com/mnews/article/215/0001275732",
+   "date": "2026-12-11",
+   "time": "06:00",
+   "title": "[오늘의 주요일정]산업통상부(12월11일 금요일)",
+   "source": "뉴시스",
+   "summary": "▲13:00 박동일 산업통상부 차관, 현대차 상생협력 협약식(현대자동차 본사)",
+   "url": "https://n.news.naver.com/mnews/article/003/0014377035",
    "impact": "중립",
    "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "time": "05:30",
+   "title": "대당 109만원… '반쪽짜리' 전기차 세액공제",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%8C%80%EB%8B%B9%20109%EB%A7%8C%EC%9B%90%E2%80%A6%20%27%EB%B0%98%EC%AA%BD%EC%A7%9C%EB%A6%AC%27%20%EC%A0%84%EA%B8%B0%EC%B0%A8%20%EC%84%B8%EC%95%A1%EA%B3%B5%EC%A0%9C",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
   }
  ]
 }

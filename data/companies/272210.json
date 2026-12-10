@@ -1075,14 +1075,56 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-11",
+   "time": "06:50",
+   "title": "네이버 손잡은 한화, NC와 뭉친 육해공…방산업계 AI 합종연횡",
+   "source": "비즈워치",
+   "summary": "국내 방산업계가 인공지능(AI) 기술 주도권 확보를 위한 '합종연횡'에 나서고 있다. 한화시스템이 네이버클라우드 등과 손잡고 국방 특화 AI 플랫폼 개발에 나선데 이어 현대로템과 HD현대중공업, 대한항공은 NC AI와 함께 육·해·공 무인체계를 통합...",
+   "url": "https://n.news.naver.com/mnews/article/648/0000053445",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-10",
+   "time": "18:31",
+   "title": "거래소, 지배구조 공시 우수법인 5개사 선정",
+   "source": "파이낸셜뉴스",
+   "summary": "강원랜드, 콜마홀딩스, 크래프톤, 한화시스템, LG전자 등 5개사가 올해 기업지배구조보고서 공시 우수법인으로 선정됐다. 10일 한국거래소에 따르면 지난 2019년부터 기업지배구조보고서 가이드라인에 따라 지배구조 현황을 충실하고 투명하게...",
+   "url": "https://n.news.naver.com/mnews/article/014/0005617566",
+   "impact": "긍정",
+   "auto": true
+  },
+  {
+   "date": "2026-12-10",
+   "time": "17:19",
+   "title": "지배구조 공시 우수기업 살펴보니...사외이사가 이사회 의장",
+   "source": "비즈워치",
+   "summary": "한국거래소가 올해 기업지배구조보고서 공시기업 중 공시 내용이 우수한 기업 5곳을 10일 선정했다. 강원랜드, 콜마홀딩스, 크래프톤, 한화시스템, LG전자다. 한국거래소는 2019년부터 기업지배구조보고서 가이드라인에 따라 지배구조 현황을...",
+   "url": "https://n.news.naver.com/mnews/article/648/0000053439",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-10",
+   "time": "17:09",
+   "title": "증시요약(8) - 기술적 분석 특징주 B(코스피)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%8B%9C%EC%9A%94%EC%95%BD%288%29%20-%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-10",
    "time": "15:42",
    "title": "한국거래소, 코스피 5개사 지배구조보고서 우수공시법인 시상",
    "source": "머니투데이",
-   "summary": "한국거래소는 10일 강원랜드, 콜마홀딩스, 크래프톤, 한화시스템, LG전자를 '26년 기업지배구조보고서 공시우수법인'으로 시상했다고 밝혔다. 거래소는 지난 2019년부터 '기업지배구조보고서 가이드라인'에 따라 지배구조 현황을 충실하고 투명하게...",
-   "url": "https://n.news.naver.com/mnews/article/008/0005453673",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EA%B5%AD%EA%B1%B0%EB%9E%98%EC%86%8C%2C%20%EC%BD%94%EC%8A%A4%ED%94%BC%205%EA%B0%9C%EC%82%AC%20%EC%A7%80%EB%B0%B0%EA%B5%AC%EC%A1%B0%EB%B3%B4%EA%B3%A0%EC%84%9C%20%EC%9A%B0%EC%88%98%EA%B3%B5%EC%8B%9C%EB%B2%95%EC%9D%B8%20%EC%8B%9C%EC%83%81",
    "impact": "중립",
-   "auto": true
+   "auto": true,
+   "kind": "뉴스"
   },
   {
    "date": "2026-12-10",
@@ -1094,49 +1136,6 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "15:03",
-   "title": "LG전자 등 5개사, 기업지배구조보고서 공시우수법인 선정",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=LG%EC%A0%84%EC%9E%90%20%EB%93%B1%205%EA%B0%9C%EC%82%AC%2C%20%EA%B8%B0%EC%97%85%EC%A7%80%EB%B0%B0%EA%B5%AC%EC%A1%B0%EB%B3%B4%EA%B3%A0%EC%84%9C%20%EA%B3%B5%EC%8B%9C%EC%9A%B0%EC%88%98%EB%B2%95%EC%9D%B8%20%EC%84%A0%EC%A0%95",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "14:45",
-   "title": "LG전자?크래프톤?한화시스템 등 5곳, 지배구조 공시우수법인 선정",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=LG%EC%A0%84%EC%9E%90%3F%ED%81%AC%EB%9E%98%ED%94%84%ED%86%A4%3F%ED%95%9C%ED%99%94%EC%8B%9C%EC%8A%A4%ED%85%9C%20%EB%93%B1%205%EA%B3%B3%2C%20%EC%A7%80%EB%B0%B0%EA%B5%AC%EC%A1%B0%20%EA%B3%B5%EC%8B%9C%EC%9A%B0%EC%88%98%EB%B2%95%EC%9D%B8%20%EC%84%A0%EC%A0%95",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "14:34",
-   "title": "거래소, LG전자·크래프톤 등 기업지배구조보고서 공시우수법인 선정",
-   "source": "아시아 경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B1%B0%EB%9E%98%EC%86%8C%2C%20LG%EC%A0%84%EC%9E%90%C2%B7%ED%81%AC%EB%9E%98%ED%94%84%ED%86%A4%20%EB%93%B1%20%EA%B8%B0%EC%97%85%EC%A7%80%EB%B0%B0%EA%B5%AC%EC%A1%B0%EB%B3%B4%EA%B3%A0%EC%84%9C%20%EA%B3%B5%EC%8B%9C%EC%9A%B0%EC%88%98%EB%B2%95%EC%9D%B8%20%EC%84%A0%EC%A0%95",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "08:22",
-   "title": "한투證 \"방산도 사이버보안 중요…한화시스템·LIG D&A 역량 보유\"",
-   "source": "뉴스1",
-   "summary": "한국투자증권은 AI(인공지능)를 악용한 전방위 해킹으로 방산 산업에서도 사이버 보안이 중요해지고 있다 강조했다. 국내 기업 역시 투자를 확대하고 있어 방산업에 대한 비중 확대 의견을 유지했다. 장남현 한국투자증권 연구원은 10일 \"무인체계의...",
-   "url": "https://n.news.naver.com/mnews/article/421/0009336604",
-   "impact": "중립",
-   "auto": true
   }
  ],
  "code": "272210",

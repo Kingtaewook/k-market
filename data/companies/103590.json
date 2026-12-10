@@ -1076,6 +1076,28 @@
  "news": [
   {
    "date": "2026-12-10",
+   "time": "18:35",
+   "title": "10일, 거래소 외국인 순매도상위에 전기,전자 업종 9종목",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=10%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EB%8F%84%EC%83%81%EC%9C%84%EC%97%90%20%EC%A0%84%EA%B8%B0%2C%EC%A0%84%EC%9E%90%20%EC%97%85%EC%A2%85%209%EC%A2%85%EB%AA%A9",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "18:35",
+   "title": "10일, 거래소 기관 순매수상위에 전기,전자 업종 9종목",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=10%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EA%B8%B0%EA%B4%80%20%EC%88%9C%EB%A7%A4%EC%88%98%EC%83%81%EC%9C%84%EC%97%90%20%EC%A0%84%EA%B8%B0%2C%EC%A0%84%EC%9E%90%20%EC%97%85%EC%A2%85%209%EC%A2%85%EB%AA%A9",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-10",
    "time": "15:03",
    "title": "외국계 순매수,도 상위종목(코스피) 수량기준",
    "source": "인포스탁",
@@ -1115,28 +1137,6 @@
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%EC%A0%95%EA%B8%B0%EB%B3%80%EA%B2%BD%20%EC%95%9E%EB%91%94%20%EC%BD%94%EC%8A%A4%ED%94%BC200%C2%B7%EC%BD%94%EC%8A%A4%EB%8B%A5150%E2%80%A6%EB%8C%80%EB%8D%95%EC%A0%84%EC%9E%90%C2%B7%EB%8C%80%ED%95%9C%EA%B4%91%ED%86%B5%EC%8B%A0%20%ED%8E%B8%EC%9E%85%20%EC%A3%BC%EB%AA%A9",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "09:01",
-   "title": "KBI메탈(024840) +5.47%, 가온전선 +4.76%, LS +4.68%, 대원전선 +4.32%, 일진전기 +4.25%",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=KBI%EB%A9%94%ED%83%88%28024840%29%20%2B5.47%25%2C%20%EA%B0%80%EC%98%A8%EC%A0%84%EC%84%A0%20%2B4.76%25%2C%20LS%20%2B4.68%25%2C%20%EB%8C%80%EC%9B%90%EC%A0%84%EC%84%A0%20%2B4.32%25%2C%20%EC%9D%BC",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "17:02",
-   "title": "\"이런 불기둥 얼마만\" 20% 껑충…전력주 날고 반도체 뛰자 5500피 탈환",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%22%EC%9D%B4%EB%9F%B0%20%EB%B6%88%EA%B8%B0%EB%91%A5%20%EC%96%BC%EB%A7%88%EB%A7%8C%22%2020%25%20%EA%BB%91%EC%B6%A9%E2%80%A6%EC%A0%84%EB%A0%A5%EC%A3%BC%20%EB%82%A0%EA%B3%A0%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EB%9B%B0%EC%9E%90%205500%ED%94%BC%20%ED%83%88%ED%99%98",
-   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   }

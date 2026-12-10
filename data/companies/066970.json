@@ -1074,6 +1074,16 @@
  "news": [
   {
    "date": "2026-12-10",
+   "time": "17:54",
+   "title": "[재무포커스] 유동성 확보 한다지만…금리 두배 감수하고 EB 재매입",
+   "source": "서울경제",
+   "summary": "엘앤에프(066970)가 기존 해외 교환사채(EB)를 상환하기 위해 두 배에 가까운 금리를 감수하고 2억 달러 규모의 해외 전환사채(CB)를 발행하는 고육책을 선택했다. 본업의 수익성 회복이 더딘 가운데 누적된 차입금으로 재무 부담이 커지자...",
+   "url": "https://n.news.naver.com/mnews/article/011/0004691641",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-10",
    "time": "15:12",
    "title": "'중국 독무대' LFP 양극재…K소재 3사 반격",
    "source": "머니투데이",
@@ -1124,17 +1134,6 @@
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%98%EC%95%A4%EC%97%90%ED%94%84%28066970%29%20%EC%86%8C%ED%8F%AD%20%EC%83%81%EC%8A%B9%EC%84%B8%20%2B3.12%25%2C%203%EA%B1%B0%EB%9E%98%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%83%81%EC%8A%B9",
    "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "17:09",
-   "title": "증시요약(3) - 특징 테마",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%8B%9C%EC%9A%94%EC%95%BD%283%29%20-%20%ED%8A%B9%EC%A7%95%20%ED%85%8C%EB%A7%88",
-   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   }

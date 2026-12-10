@@ -1073,6 +1073,28 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-10",
+   "time": null,
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "source": "DART 공시",
+   "summary": "계룡건설산업",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800802",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "17:00",
+   "title": "계룡건설산업(주) (정정)단일판매ㆍ공급계약체결",
+   "source": "거래소 공시",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B3%84%EB%A3%A1%EA%B1%B4%EC%84%A4%EC%82%B0%EC%97%85%28%EC%A3%BC%29%20%28%EC%A0%95%EC%A0%95%29%EB%8B%A8%EC%9D%BC%ED%8C%90%EB%A7%A4%E3%86%8D%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD%EC%B2%B4%EA%B2%B0",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-09",
    "time": null,
    "title": "투자판단관련주요경영사항",
@@ -1114,28 +1136,6 @@
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-07",
-   "time": null,
-   "title": "기타경영사항(자율공시)",
-   "source": "DART 공시",
-   "summary": "계룡건설산업",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800537",
-   "impact": "중립",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-12-07",
-   "time": null,
-   "title": "주주명부폐쇄기간또는기준일설정",
-   "source": "DART 공시",
-   "summary": "계룡건설산업",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800521",
-   "impact": "중립",
-   "auto": true,
-   "kind": "공시"
   }
  ],
  "code": "013580",
@@ -1143,6 +1143,12 @@
  "market": "KOSPI",
  "as_of": "2026-12-10",
  "disclosures": [
+  {
+   "date": "2026-12-10",
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800802",
+   "impact": "긍정"
+  },
   {
    "date": "2026-12-09",
    "title": "투자판단관련주요경영사항",

@@ -1075,6 +1075,27 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-11",
+   "time": "00:34",
+   "title": "‘K방산 큰 손’ 폴란드, 獨무인차량 도입… 한국 제품은 후보군에도...",
+   "source": "조선일보",
+   "summary": "현대로템·한화에어로 UGV 국군 운용·실전 이력 없는 탓 한국산 재래식 무기를 대거 도입해 온 폴란드가 현대전의 핵심 장비로 부상한 무인지상차량(UGV)의 첫 공급사로 한국 기업이 아닌 설립 4년 차 독일 스타트업을 선택했다. 재래식 무기...",
+   "url": "https://n.news.naver.com/mnews/article/023/0004014689",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-10",
+   "time": "17:09",
+   "title": "증시요약(8) - 기술적 분석 특징주 B(코스피)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%8B%9C%EC%9A%94%EC%95%BD%288%29%20-%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-10",
    "time": "14:42",
    "title": "STX엔진, 현대로템과 625억 K1E1전차 창정비 엔진 수리 계약",
@@ -1115,26 +1136,6 @@
    "impact": "주의",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "00:34",
-   "title": "현대로템, HD현대重·대한항공·NC와 ‘군사용 AI’ 개발 나선다",
-   "source": "조선일보",
-   "summary": "방산 1위 한화에 맞서 ‘AI 동맹 ' 현대로템, HD현대중공업, 대한항공과 게임사 엔씨의 자회사 NC AI가 공동으로 군사용 인공지능(AI) 개발에 나선다. 무인 차량·무인 수상정·무인기 등 전투용 무인 장비가 작전을 수행할 최적의 방안을 지휘관에게...",
-   "url": "https://n.news.naver.com/mnews/article/023/0004014445",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-10",
-   "time": "00:31",
-   "title": "대한항공-현대로템-HD현대중-NC AI 손잡고… 육해공 무인전력 통합 AI...",
-   "source": "동아일보",
-   "summary": "대한항공과 현대로템, HD현대중공업, NC AI가 육해공 무인전력을 통합 운용하는 인공지능(AI) 플랫폼 개발 협력에 나선다. 각 기업이 보유한 무인체계와 AI 기술을 결합해 미래 전장에 대응하고 국방 AI 기술의 자립 기반을 마련한다는 구상이다....",
-   "url": "https://n.news.naver.com/mnews/article/020/0003768615",
-   "impact": "중립",
-   "auto": true
   }
  ],
  "code": "064350",
