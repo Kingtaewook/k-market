@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-02",
-   99500.0
-  ],
-  [
    "2025-12-03",
    100500.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-09",
-   54800.0
+   54600.0
+  ],
+  [
+   "2026-12-10",
+   55700.0
   ]
  ],
  "price": {
-  "close": 54800.0,
-  "r1m": 0.07450980392156858,
-  "r3m": -0.31414267834793497,
-  "pos52": 0.09844559585492228,
+  "close": 55700.0,
+  "r1m": 0.0650095602294456,
+  "r3m": -0.2931472081218274,
+  "pos52": 0.10621761658031088,
   "hi52": 159200.0,
   "lo52": 43400.0,
-  "vol20": 74874.0,
-  "last_date": "2026-12-09"
+  "vol20": 77770.4,
+  "last_date": "2026-12-10"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 15357.0,
-  "per": 6.62,
-  "pbr": 0.61,
-  "dividend_yield": 0.0308,
+  "market_cap_eok": 15610.0,
+  "per": 6.73,
+  "pbr": 0.62,
+  "dividend_yield": 0.031,
   "roe": 0.0987,
   "debt_ratio": 1.0712000000000002,
   "op_margin": 0.0664,
-  "cns_per": 6.01,
+  "cns_per": 6.11,
   "cns_eps": 9118.0,
   "target": 87800.0,
   "recomm": 4.0
@@ -1074,6 +1074,38 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-10",
+   "time": "10:31",
+   "title": "LIG D&A, 베트남 방산전시회 'VIDEX 2026' 참가",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=LIG%20D%26A%2C%20%EB%B2%A0%ED%8A%B8%EB%82%A8%20%EB%B0%A9%EC%82%B0%EC%A0%84%EC%8B%9C%ED%9A%8C%20%27VIDEX%202026%27%20%EC%B0%B8%EA%B0%80",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "10:20",
+   "title": "LIG D&A, 베트남 방산전시회 참가…천궁-II 선보여",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=LIG%20D%26A%2C%20%EB%B2%A0%ED%8A%B8%EB%82%A8%20%EB%B0%A9%EC%82%B0%EC%A0%84%EC%8B%9C%ED%9A%8C%20%EC%B0%B8%EA%B0%80%E2%80%A6%EC%B2%9C%EA%B6%81-II%20%EC%84%A0%EB%B3%B4%EC%97%AC",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "07:00",
+   "title": "[단독] 한화도 탐낸 탄약 강자 풍산, 이번엔 대한항공과 무인기 협력...",
+   "source": "디지털데일리",
+   "summary": "-김영주 풍산 부사장, K-DEX 2026서 대한항공과 비공개 회동 -풍산 방산부문 매각설 관련 \"한화와 이야기 끝났지만, 매각설 죽은 건 아냐\" 국내 대표 탄약 전문기업 풍산이 대한항공과 무인기 사업 협력을 논의했다. 기존 탄약사업을 넘어 드론·대드론...",
+   "url": "https://n.news.naver.com/mnews/article/138/0002251594",
+   "impact": "중립",
+   "auto": true
+  },
   {
    "date": "2026-12-09",
    "time": "11:31",
@@ -1106,45 +1138,12 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "18:00",
-   "title": "올해 방산주 최대 63% 급락…다시 해뜰날 올까",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%AC%ED%95%B4%20%EB%B0%A9%EC%82%B0%EC%A3%BC%20%EC%B5%9C%EB%8C%80%2063%25%20%EA%B8%89%EB%9D%BD%E2%80%A6%EB%8B%A4%EC%8B%9C%20%ED%95%B4%EB%9C%B0%EB%82%A0%20%EC%98%AC%EA%B9%8C",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "14:32",
-   "title": "풍산(103140) 소폭 상승세 +3.18%",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%92%8D%EC%82%B0%28103140%29%20%EC%86%8C%ED%8F%AD%20%EC%83%81%EC%8A%B9%EC%84%B8%20%2B3.18%25",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "10:56",
-   "title": "풍산(103140) 소폭 상승세 +3.08%",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%92%8D%EC%82%B0%28103140%29%20%EC%86%8C%ED%8F%AD%20%EC%83%81%EC%8A%B9%EC%84%B8%20%2B3.08%25",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "103140",
  "name": "풍산",
  "market": "KOSPI",
- "as_of": "2026-12-09",
+ "as_of": "2026-12-10",
  "disclosures": [
   {
    "date": "2026-11-03",
@@ -1178,14 +1177,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-11",
-   7980.0,
-   -10197.0,
-   2318.0,
-   53400.0,
-   0.1291
-  ],
   [
    "2026-11-12",
    2380.0,
@@ -1337,6 +1328,14 @@
    -21598.0,
    55200.0,
    0.13369999999999999
+  ],
+  [
+   "2026-12-09",
+   -12269.0,
+   13096.0,
+   -827.0,
+   54600.0,
+   0.1332
   ]
  ],
  "tracked": true

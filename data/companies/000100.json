@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-02",
-   120000.0
-  ],
-  [
    "2025-12-03",
    119400.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-09",
+   78900.0
+  ],
+  [
+   "2026-12-10",
    79200.0
   ]
  ],
  "price": {
   "close": 79200.0,
-  "r1m": 0.01538461538461533,
-  "r3m": -0.010000000000000009,
+  "r1m": 0.01278772378516635,
+  "r3m": 0.0038022813688212143,
   "pos52": 0.2704761904761905,
   "hi52": 117500.0,
   "lo52": 65000.0,
-  "vol20": 232903.0,
-  "last_date": "2026-12-09"
+  "vol20": 235008.1,
+  "last_date": "2026-12-10"
  },
  "quarters": [
   {
@@ -1075,67 +1075,67 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-09",
-   "time": "15:02",
-   "title": "유한재단, 북한이탈주민 가정 대학생 100명에 장학금 5억원 수여",
-   "source": "컨슈머타임스",
+   "date": "2026-12-10",
+   "time": null,
+   "title": "주주명부폐쇄기간또는기준일설정",
+   "source": "DART 공시",
+   "summary": "유한양행",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800581",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "15:44",
+   "title": "(주)유한양행 주주명부폐쇄기간 또는 기준일 설정",
+   "source": "거래소 공시",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9C%A0%ED%95%9C%EC%9E%AC%EB%8B%A8%2C%20%EB%B6%81%ED%95%9C%EC%9D%B4%ED%83%88%EC%A3%BC%EB%AF%BC%20%EA%B0%80%EC%A0%95%20%EB%8C%80%ED%95%99%EC%83%9D%20100%EB%AA%85%EC%97%90%20%EC%9E%A5%ED%95%99%EA%B8%88%205%EC%96%B5%EC%9B%90%20%EC%88%98%EC%97%AC",
+   "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EC%9C%A0%ED%95%9C%EC%96%91%ED%96%89%20%EC%A3%BC%EC%A3%BC%EB%AA%85%EB%B6%80%ED%8F%90%EC%87%84%EA%B8%B0%EA%B0%84%20%EB%98%90%EB%8A%94%20%EA%B8%B0%EC%A4%80%EC%9D%BC%20%EC%84%A4%EC%A0%95",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-09",
-   "time": "15:02",
-   "title": "유한재단, 위기 가정 대학생 391명에 생활비 장학금 지급",
-   "source": "컨슈머타임스",
+   "date": "2026-12-10",
+   "time": "14:50",
+   "title": "제약바이오 연말 인사 키워드는 '신약 개발'",
+   "source": "머니투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9C%A0%ED%95%9C%EC%9E%AC%EB%8B%A8%2C%20%EC%9C%84%EA%B8%B0%20%EA%B0%80%EC%A0%95%20%EB%8C%80%ED%95%99%EC%83%9D%20391%EB%AA%85%EC%97%90%20%EC%83%9D%ED%99%9C%EB%B9%84%20%EC%9E%A5%ED%95%99%EA%B8%88%20%EC%A7%80%EA%B8%89",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A0%9C%EC%95%BD%EB%B0%94%EC%9D%B4%EC%98%A4%20%EC%97%B0%EB%A7%90%20%EC%9D%B8%EC%82%AC%20%ED%82%A4%EC%9B%8C%EB%93%9C%EB%8A%94%20%27%EC%8B%A0%EC%95%BD%20%EA%B0%9C%EB%B0%9C%27",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "09:51",
+   "title": "한중 FTA 수혜, 콘텐츠 넘어 소비재로…전진바이오팜·콜마BNH '기대'",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EC%A4%91%20FTA%20%EC%88%98%ED%98%9C%2C%20%EC%BD%98%ED%85%90%EC%B8%A0%20%EB%84%98%EC%96%B4%20%EC%86%8C%EB%B9%84%EC%9E%AC%EB%A1%9C%E2%80%A6%EC%A0%84%EC%A7%84%EB%B0%94%EC%9D%B4%EC%98%A4%ED%8C%9C%C2%B7%EC%BD%9C%EB%A7%88BNH%20%27%EA%B8%B0%EB%8C%80%27",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "08:49",
+   "title": "[리포트 브리핑]유한양행, '탄탄해지는 본업, 시간이 필요한 레이저티닙과 기술이전' 목표가 110,000원 - 현대차증권",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%A6%AC%ED%8F%AC%ED%8A%B8%20%EB%B8%8C%EB%A6%AC%ED%95%91%5D%EC%9C%A0%ED%95%9C%EC%96%91%ED%96%89%2C%20%27%ED%83%84%ED%83%84%ED%95%B4%EC%A7%80%EB%8A%94%20%EB%B3%B8%EC%97%85%2C%20%EC%8B%9C%EA%B0%84%EC%9D%B4%20%ED%95%84%EC%9A%94%ED%95%9C%20%EB%A0%88%EC%9D%B4%EC%A0%80%ED%8B%B0%EB%8B%99%EA%B3%BC%20%EA%B8%B0%EC%88%A0%EC%9D%B4%EC%A0%84%27%20%EB%AA%A9%ED%91%9C%EA%B0%80%20110%2C000%EC%9B%90%20",
    "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-09",
-   "time": "10:55",
-   "title": "[제약+] 종근당바이오, 톡신 '티엠버스' 인도네시아 허가 획득 外",
-   "source": "딜사이트",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%A0%9C%EC%95%BD%2B%5D%20%EC%A2%85%EA%B7%BC%EB%8B%B9%EB%B0%94%EC%9D%B4%EC%98%A4%2C%20%ED%86%A1%EC%8B%A0%20%27%ED%8B%B0%EC%97%A0%EB%B2%84%EC%8A%A4%27%20%EC%9D%B8%EB%8F%84%EB%84%A4%EC%8B%9C%EC%95%84%20%ED%97%88%EA%B0%80%20%ED%9A%8D%EB%93%9D%20%E5%A4%96",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "10:26",
-   "title": "[카드] 유한재단, 민,관 협력 복지지원 확대…대학생 391명 장학금 지원",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%B9%B4%EB%93%9C%5D%20%EC%9C%A0%ED%95%9C%EC%9E%AC%EB%8B%A8%2C%20%EB%AF%BC%2C%EA%B4%80%20%ED%98%91%EB%A0%A5%20%EB%B3%B5%EC%A7%80%EC%A7%80%EC%9B%90%20%ED%99%95%EB%8C%80%E2%80%A6%EB%8C%80%ED%95%99%EC%83%9D%20391%EB%AA%85%20%EC%9E%A5%ED%95%99%EA%B8%88%20%EC%A7%80%EC%9B%90",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "17:11",
-   "title": "유한화학, 무역의 날 '2억불 수출의 탑' 수상",
-   "source": "컨슈머타임스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9C%A0%ED%95%9C%ED%99%94%ED%95%99%2C%20%EB%AC%B4%EC%97%AD%EC%9D%98%20%EB%82%A0%20%272%EC%96%B5%EB%B6%88%20%EC%88%98%EC%B6%9C%EC%9D%98%20%ED%83%91%27%20%EC%88%98%EC%83%81",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "17:09",
-   "title": "GS칼텍스·KT·유한양행 등 16곳 ‘한국의경영대상’ 수상",
-   "source": "조선일보",
-   "summary": "한국능률협회컨설팅(KMAC)은 8일 서울 중구 신라호텔에서 ‘2026년 제39회 한국의경영대상’ 시상식을 개최했다. 올해는 GS칼텍스, IBK기업은행, iM뱅크, KB자산운용, KT, SK텔레콤, 삼성물산 건설부문, 연세대 의료원, 유한양행 등 16개 기업·기관이...",
-   "url": "https://n.news.naver.com/mnews/article/023/0004014150",
+   "date": "2026-12-10",
+   "time": "08:26",
+   "title": "실적 체력 키우는 유한양행…신약 성과는 내년 이후 주목",
+   "source": "파이낸셜뉴스",
+   "summary": "유한양행이 의약품과 헬스케어 사업을 중심으로 본업의 수익성을 끌어올리고 있지만, 레이저티닙 로열티 확대와 추가 기술이전 성과를 확인하기까지는 시간이 필요하다는 분석이 나왔다. 기존 사업의 안정적인 실적이 뒷받침되는 가운데 신약...",
+   "url": "https://n.news.naver.com/mnews/article/014/0005617007",
    "impact": "중립",
    "auto": true
   }
@@ -1143,48 +1143,16 @@
  "code": "000100",
  "name": "유한양행",
  "market": "KOSPI",
- "as_of": "2026-12-09",
+ "as_of": "2026-12-10",
  "disclosures": [
   {
-   "date": "2026-11-20",
-   "title": "(주)유한양행 기업설명회(IR) 개최(안내공시)",
-   "id": 197695944
-  },
-  {
-   "date": "2026-10-30",
-   "title": "(주)유한양행 기업설명회(IR) 개최(안내공시)",
-   "id": 173760379
-  },
-  {
-   "date": "2026-10-28",
-   "title": "(주)유한양행 영업(잠정)실적(공정공시)",
-   "id": 169458994
-  },
-  {
-   "date": "2026-10-27",
-   "title": "(주)유한양행 기업설명회(IR) 개최(안내공시)",
-   "id": 168282776
-  },
-  {
-   "date": "2026-09-15",
-   "title": "(주)유한양행 단일판매ㆍ공급계약체결",
-   "id": 131259535
-  },
-  {
-   "date": "2026-09-08",
-   "title": "(주)유한양행 기업설명회(IR) 개최(안내공시)",
-   "id": 125517312
+   "date": "2026-12-10",
+   "title": "주주명부폐쇄기간또는기준일설정",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800581",
+   "impact": "중립"
   }
  ],
  "flows": [
-  [
-   "2026-11-11",
-   27916.0,
-   -24748.0,
-   -2876.0,
-   78900.0,
-   0.2211
-  ],
   [
    "2026-11-12",
    -6616.0,
@@ -1336,6 +1304,14 @@
    -62376.0,
    78400.0,
    0.2118
+  ],
+  [
+   "2026-12-09",
+   59838.0,
+   -16140.0,
+   -43576.0,
+   78900.0,
+   0.2101
   ]
  ],
  "tracked": true

@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-02",
-   94500.0
-  ],
-  [
    "2025-12-03",
    95700.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-09",
-   153000.0
+   152700.0
+  ],
+  [
+   "2026-12-10",
+   153500.0
   ]
  ],
  "price": {
-  "close": 153000.0,
-  "r1m": 0.401098901098901,
-  "r3m": -0.276595744680851,
-  "pos52": 0.2571428571428571,
+  "close": 153500.0,
+  "r1m": 0.28237259816207194,
+  "r3m": -0.25485436893203883,
+  "pos52": 0.25918367346938775,
   "hi52": 335000.0,
   "lo52": 90000.0,
-  "vol20": 759087.85,
-  "last_date": "2026-12-09"
+  "vol20": 743672.85,
+  "last_date": "2026-12-10"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 229500.0,
-  "per": 49.5,
-  "pbr": 9.07,
+  "market_cap_eok": 230250.0,
+  "per": 49.66,
+  "pbr": 9.1,
   "dividend_yield": 0.0039000000000000003,
   "roe": 0.20670000000000002,
   "debt_ratio": 1.4561000000000002,
   "op_margin": 0.1244,
-  "cns_per": 40.97,
+  "cns_per": 41.11,
   "cns_eps": 3734.0,
   "target": 253895.0,
   "recomm": 4.0
@@ -1074,6 +1074,61 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-10",
+   "time": "10:18",
+   "title": "'엉덩이 무거워야 돈 번다'…뜻밖의 반등에 벌써부터 들썩 [종목+]",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%27%EC%97%89%EB%8D%A9%EC%9D%B4%20%EB%AC%B4%EA%B1%B0%EC%9B%8C%EC%95%BC%20%EB%8F%88%20%EB%B2%88%EB%8B%A4%27%E2%80%A6%EB%9C%BB%EB%B0%96%EC%9D%98%20%EB%B0%98%EB%93%B1%EC%97%90%20%EB%B2%8C%EC%8D%A8%EB%B6%80%ED%84%B0%20%EB%93%A4%EC%8D%A9%20%5B%EC%A2%85%EB%AA%A9%2B%5D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "09:12",
+   "title": "한솔테크닉스(004710) +3.89%, HD현대에너지솔루션 +4.24%, OCI홀딩스 +3.67%, 나노신소재 +3.85%, LS ELECTRIC +3.40%",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EC%86%94%ED%85%8C%ED%81%AC%EB%8B%89%EC%8A%A4%28004710%29%20%2B3.89%25%2C%20HD%ED%98%84%EB%8C%80%EC%97%90%EB%84%88%EC%A7%80%EC%86%94%EB%A3%A8%EC%85%98%20%2B4.24%25%2C%20OCI%ED%99%80%EB%94%A9%EC%8A%A4%20%2B3.67%25%2C%20%EB%82%98%EB%85%B8%EC%8B%A0",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "18:35",
+   "title": "09일, 기관 거래소에서 삼성전자(-2.46%), SK하이닉스(-3.23%) 등 순매도",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=09%EC%9D%BC%2C%20%EA%B8%B0%EA%B4%80%20%EA%B1%B0%EB%9E%98%EC%86%8C%EC%97%90%EC%84%9C%20%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%28-2.46%25%29%2C%20SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%28-3.23%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EB%8F%84",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "18:35",
+   "title": "09일, 거래소 외국인 순매수상위에 의약품 업종 3종목",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=09%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EC%88%98%EC%83%81%EC%9C%84%EC%97%90%20%EC%9D%98%EC%95%BD%ED%92%88%20%EC%97%85%EC%A2%85%203%EC%A2%85%EB%AA%A9",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "15:51",
+   "title": "코스피 외국인 순매수,도 상위20종목",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%8420%EC%A2%85%EB%AA%A9",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-09",
    "time": "11:31",
@@ -1084,90 +1139,45 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "05:00",
-   "title": "무탄소 에너지원 ‘인공태양’, 2040년대에 상용전력 공급[대한민국 전기국가 2035⑭]",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%AC%B4%ED%83%84%EC%86%8C%20%EC%97%90%EB%84%88%EC%A7%80%EC%9B%90%20%E2%80%98%EC%9D%B8%EA%B3%B5%ED%83%9C%EC%96%91%E2%80%99%2C%202040%EB%85%84%EB%8C%80%EC%97%90%20%EC%83%81%EC%9A%A9%EC%A0%84%EB%A0%A5%20%EA%B3%B5%EA%B8%89%5B%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%20%EC%A0%84%EA%B8%B0%EA%B5%AD%EA%B0%80%202035%E2%91%AD%5D",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "18:35",
-   "title": "08일, 기관 거래소에서 SK하이닉스(+2.92%), 한미약품(-6.86%) 등 순매도",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=08%EC%9D%BC%2C%20%EA%B8%B0%EA%B4%80%20%EA%B1%B0%EB%9E%98%EC%86%8C%EC%97%90%EC%84%9C%20SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%28%2B2.92%25%29%2C%20%ED%95%9C%EB%AF%B8%EC%95%BD%ED%92%88%28-6.86%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EB%8F%84",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "18:35",
-   "title": "08일, 외국인 거래소에서 코스맥스(-3.33%), KODEX SK하이닉스단일종목레버리지(+6.01%) 등 순매수",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=08%EC%9D%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EA%B1%B0%EB%9E%98%EC%86%8C%EC%97%90%EC%84%9C%20%EC%BD%94%EC%8A%A4%EB%A7%A5%EC%8A%A4%28-3.33%25%29%2C%20KODEX%20SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%EB%8B%A8%EC%9D%BC%EC%A2%85%EB%AA%A9%EB%A0%88%EB%B2%84%EB%A6%AC%EC%A7%80%28%2B6.01%25%29%20%EB%93%B1%20",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "16:03",
-   "title": "美 정부 텍사스발전 전력 구매처 접촉…정부 “사업성 문제없다”[거세지는 美 투자 청구서]",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E7%BE%8E%20%EC%A0%95%EB%B6%80%20%ED%85%8D%EC%82%AC%EC%8A%A4%EB%B0%9C%EC%A0%84%20%EC%A0%84%EB%A0%A5%20%EA%B5%AC%EB%A7%A4%EC%B2%98%20%EC%A0%91%EC%B4%89%E2%80%A6%EC%A0%95%EB%B6%80%20%E2%80%9C%EC%82%AC%EC%97%85%EC%84%B1%20%EB%AC%B8%EC%A0%9C%EC%97%86%EB%8B%A4%E2%80%9D%5B%EA%B1%B0%EC%84%B8%EC%A7%80%EB%8A%94%20%E7%BE%8E%20%ED%88%AC%EC%9E%90%20%EC%B2%AD%EA%B5%AC%EC%84%9C%5D",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "14:22",
-   "title": "대한전선, 정보보호·지속가능조달 국제표준 획득…ESG 경영 강화",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%8C%80%ED%95%9C%EC%A0%84%EC%84%A0%2C%20%EC%A0%95%EB%B3%B4%EB%B3%B4%ED%98%B8%C2%B7%EC%A7%80%EC%86%8D%EA%B0%80%EB%8A%A5%EC%A1%B0%EB%8B%AC%20%EA%B5%AD%EC%A0%9C%ED%91%9C%EC%A4%80%20%ED%9A%8D%EB%93%9D%E2%80%A6ESG%20%EA%B2%BD%EC%98%81%20%EA%B0%95%ED%99%94",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "010120",
  "name": "LS ELECTRIC",
  "market": "KOSPI",
- "as_of": "2026-12-09",
+ "as_of": "2026-12-10",
  "disclosures": [
   {
    "date": "2026-12-04",
-   "title": "타법인주식및출자증권취득결정",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800711",
-   "impact": "중립"
+   "title": "엘에스일렉트릭 주식회사 타법인주식및출자증권취득결정",
+   "id": 215559630
   },
   {
    "date": "2026-12-04",
-   "title": "[기재정정]단일판매ㆍ공급계약체결",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800643",
-   "impact": "긍정"
+   "title": "엘에스일렉트릭 주식회사 (정정)단일판매ㆍ공급계약체결",
+   "id": 215532310
+  },
+  {
+   "date": "2026-12-04",
+   "title": "엘에스일렉트릭 주식회사 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(하락)",
+   "id": 215399538
+  },
+  {
+   "date": "2026-12-03",
+   "title": "엘에스일렉트릭 주식회사 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(상승)",
+   "id": 212733214
+  },
+  {
+   "date": "2026-12-02",
+   "title": "엘에스일렉트릭 주식회사 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(상승)",
+   "id": 210552316
+  },
+  {
+   "date": "2026-12-01",
+   "title": "엘에스일렉트릭 주식회사 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(상승)",
+   "id": 209096220
   }
  ],
  "flows": [
-  [
-   "2026-11-11",
-   -42431.0,
-   -168041.0,
-   205459.0,
-   124300.0,
-   0.1881
-  ],
   [
    "2026-11-12",
    91045.0,
@@ -1319,6 +1329,14 @@
    89998.0,
    152900.0,
    0.184
+  ],
+  [
+   "2026-12-09",
+   162936.0,
+   -82863.0,
+   -79230.0,
+   152700.0,
+   0.18469999999999998
   ]
  ],
  "tracked": true

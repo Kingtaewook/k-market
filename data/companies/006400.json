@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-02",
-   305000.0
-  ],
-  [
    "2025-12-03",
    305000.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-09",
-   463000.0
+   461000.0
+  ],
+  [
+   "2026-12-10",
+   473000.0
   ]
  ],
  "price": {
-  "close": 463000.0,
-  "r1m": 0.1320293398533008,
-  "r3m": -0.19337979094076652,
-  "pos52": 0.4396551724137931,
+  "close": 473000.0,
+  "r1m": 0.05345211581291753,
+  "r3m": -0.1568627450980392,
+  "pos52": 0.46120689655172414,
   "hi52": 723000.0,
   "lo52": 259000.0,
-  "vol20": 542670.15,
-  "last_date": "2026-12-09"
+  "vol20": 554655.2,
+  "last_date": "2026-12-10"
  },
  "quarters": [
   {
@@ -1059,13 +1059,13 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 373111.0,
-  "per": 64.48,
-  "pbr": 1.59,
+  "market_cap_eok": 381170.0,
+  "per": 65.88,
+  "pbr": 1.62,
   "roe": 0.026600000000000002,
   "debt_ratio": 0.6653,
   "op_margin": 0.087,
-  "cns_per": 44.41,
+  "cns_per": 45.37,
   "cns_eps": 10426.0,
   "target": 768429.0,
   "recomm": 3.95
@@ -1074,28 +1074,7 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-09",
-   "time": "15:03",
-   "title": "외국계 순매수,도 상위종목(코스피) 금액기준",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29%20%EA%B8%88%EC%95%A1%EA%B8%B0%EC%A4%80",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "14:27",
-   "title": "이주형 삼성D 부사장 은탑훈장… 삼성SDI·LGD 기술대상 영예",
-   "source": "매일경제",
-   "summary": "2026 코리아 테크 페스티벌 편광판 없앤 ‘리드’·올레도스 혁신 주도 삼성SDI 하이니켈 배터리로 대통령상 수상 내부 저항 30% 낮춘 각형 배터리 개발 LGD 차량용 슬라이더블 국무총리상 쾌거 삼성디스플레이가 올해 산업기술진흥 유공자 포상에서...",
-   "url": "https://n.news.naver.com/mnews/article/009/0005775459",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "time": "14:20",
    "title": "1억원 이상 매도체결 상위 20 종목(코스피)",
    "source": "인포스탁",
@@ -1106,41 +1085,64 @@
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-09",
-   "time": "13:29",
-   "title": "삼성SDI 고에너지 밀도 각형 배터리",
-   "source": "연합뉴스",
-   "summary": "9일 서울 강남구 코엑스에서 열린 '2026 코리아 테크 페스티벌'에서 참관객들이 삼성 SDI 부스를 둘러보고 있다. 2026.12.9",
-   "url": "https://n.news.naver.com/mnews/article/001/0016488863",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-09",
-   "time": "12:16",
-   "title": "삼성SDI 전기차용 고에너지밀도 각형 배터리 대한민국 기술대상 '대통...",
-   "source": "한국일보",
-   "summary": "삼성SDI가 전기차용 차세대 고에너지밀도 각형 배터리 기술로 대한민국 기술대상 대통령상을 수상했다고 9일 밝혔다. 대한민국 기술대상은 산업통상부가 주관하는 국내 최고 권위 기술상이다. 대통령상은 그 중 최고 혁신 기술을 개발한 기업에...",
-   "url": "https://n.news.naver.com/mnews/article/469/0000970352",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-09",
-   "time": "11:30",
-   "title": "“AI 인프라는 10년 레이스 지금은 한국의 황금기”",
+   "date": "2026-12-10",
+   "time": "14:00",
+   "title": "‘꼼꼼하게 꼭 살펴야!’ 종목별로 다 다르다…반드시 챙겨야 할 ‘지수 정기변경’ [투자360]",
    "source": "헤럴드경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%9CAI%20%EC%9D%B8%ED%94%84%EB%9D%BC%EB%8A%94%2010%EB%85%84%20%EB%A0%88%EC%9D%B4%EC%8A%A4%20%EC%A7%80%EA%B8%88%EC%9D%80%20%ED%95%9C%EA%B5%AD%EC%9D%98%20%ED%99%A9%EA%B8%88%EA%B8%B0%E2%80%9D",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%98%EA%BC%BC%EA%BC%BC%ED%95%98%EA%B2%8C%20%EA%BC%AD%20%EC%82%B4%ED%8E%B4%EC%95%BC%21%E2%80%99%20%EC%A2%85%EB%AA%A9%EB%B3%84%EB%A1%9C%20%EB%8B%A4%20%EB%8B%A4%EB%A5%B4%EB%8B%A4%E2%80%A6%EB%B0%98%EB%93%9C%EC%8B%9C%20%EC%B1%99%EA%B2%A8%EC%95%BC%20%ED%95%A0%20%E2%80%98%EC%A7%80%EC%88%98%20%EC%A0%95%EA%B8%B0%EB%B3%80%EA%B2%BD%E2%80%99%20%5B%ED%88%AC%EC%9E%90360%5D",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "13:02",
+   "title": "1억원 이상 매수체결 상위 20 종목(코스피)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EC%88%98%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "11:38",
+   "title": "[K-테크] 급속충전 열부하 40% 낮춘다…삼성SDI 차세대 전지 주목",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5BK-%ED%85%8C%ED%81%AC%5D%20%EA%B8%89%EC%86%8D%EC%B6%A9%EC%A0%84%20%EC%97%B4%EB%B6%80%ED%95%98%2040%25%20%EB%82%AE%EC%B6%98%EB%8B%A4%E2%80%A6%EC%82%BC%EC%84%B1SDI%20%EC%B0%A8%EC%84%B8%EB%8C%80%20%EC%A0%84%EC%A7%80%20%EC%A3%BC%EB%AA%A9",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "11:30",
+   "title": "삼성SDI·LG전자, IT지수 편출…‘변동성 주의보’",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1SDI%C2%B7LG%EC%A0%84%EC%9E%90%2C%20IT%EC%A7%80%EC%88%98%20%ED%8E%B8%EC%B6%9C%E2%80%A6%E2%80%98%EB%B3%80%EB%8F%99%EC%84%B1%20%EC%A3%BC%EC%9D%98%EB%B3%B4%E2%80%99",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "11:21",
+   "title": "시높시스, 삼성SDI와 맞손…가상환경서 배터리 공정 검증",
+   "source": "파이낸셜뉴스",
+   "summary": "시높시스가 삼성SDI와 손잡고 배터리 제조공정에 첨단 시뮬레이션 기술을 도입한다. 실제 생산라인에 적용하기 전 설비 설계와 공정 조건을 가상환경에서 검증해 시행착오를 줄이고 생산 효율을 높이는 것이 핵심이다. 시뮬레이션과 인공지능(AI)...",
+   "url": "https://n.news.naver.com/mnews/article/014/0005617222",
+   "impact": "중립",
+   "auto": true
   }
  ],
  "code": "006400",
  "name": "삼성SDI",
  "market": "KOSPI",
- "as_of": "2026-12-09",
+ "as_of": "2026-12-10",
  "disclosures": [
   {
    "date": "2026-12-08",
@@ -1150,14 +1152,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-11",
-   66910.0,
-   35664.0,
-   -96039.0,
-   480000.0,
-   0.2455
-  ],
   [
    "2026-11-12",
    -10697.0,
@@ -1309,6 +1303,14 @@
    -105025.0,
    472500.0,
    0.2464
+  ],
+  [
+   "2026-12-09",
+   -55186.0,
+   -4894.0,
+   57583.0,
+   461000.0,
+   0.24539999999999998
   ]
  ],
  "tracked": true

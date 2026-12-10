@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-02",
-   25650.0
-  ],
-  [
    "2025-12-03",
    26000.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-09",
-   67600.0
+   67000.0
+  ],
+  [
+   "2026-12-10",
+   66300.0
   ]
  ],
  "price": {
-  "close": 67600.0,
-  "r1m": 0.11735537190082646,
-  "r3m": 0.3307086614173229,
-  "pos52": 0.9427359490986215,
+  "close": 66300.0,
+  "r1m": 0.03755868544600949,
+  "r3m": 0.31547619047619047,
+  "pos52": 0.9151643690349947,
   "hi52": 70300.0,
   "lo52": 23150.0,
-  "vol20": 2248709.25,
-  "last_date": "2026-12-09"
+  "vol20": 2237718.15,
+  "last_date": "2026-12-10"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 132496.0,
-  "per": 17.92,
-  "pbr": 2.61,
-  "dividend_yield": 0.0115,
+  "market_cap_eok": 129948.0,
+  "per": 17.58,
+  "pbr": 2.56,
+  "dividend_yield": 0.011699999999999999,
   "roe": 0.1536,
   "debt_ratio": 1.2987,
   "op_margin": 0.172,
-  "cns_per": 15.19,
+  "cns_per": 14.9,
   "cns_eps": 4451.0,
   "target": 82818.0,
   "recomm": 4.0
@@ -1074,6 +1074,49 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-10",
+   "time": "13:55",
+   "title": "삼성E&A 수주 후보 61%, 기본설계 연계…발주처 '절감' 파장",
+   "source": "블로터",
+   "summary": "삼성E&A가 기본설계 단계부터 참여해 본공사 수주를 추진하는 사업 비중을 연초 30%에서 61%로 높였다. 기자재 납기가 길어지고 인건비가 오르면서 플랜트 발주처들이 사업 초기부터 건설사와 공사기간을 단축하고 투자비를 줄이는 방안을...",
+   "url": "https://n.news.naver.com/mnews/article/293/0000094554",
+   "impact": "긍정",
+   "auto": true
+  },
+  {
+   "date": "2026-12-09",
+   "time": "18:35",
+   "title": "09일, 기관 거래소에서 삼성전자(-2.46%), SK하이닉스(-3.23%) 등 순매도",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=09%EC%9D%BC%2C%20%EA%B8%B0%EA%B4%80%20%EA%B1%B0%EB%9E%98%EC%86%8C%EC%97%90%EC%84%9C%20%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%28-2.46%25%29%2C%20SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%28-3.23%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EB%8F%84",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "18:05",
+   "title": "주식대차거래 잔고감소 상위종목(코스피)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A3%BC%EC%8B%9D%EB%8C%80%EC%B0%A8%EA%B1%B0%EB%9E%98%20%EC%9E%94%EA%B3%A0%EA%B0%90%EC%86%8C%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "18:05",
+   "title": "주식대차거래 상환 상위종목(코스피)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A3%BC%EC%8B%9D%EB%8C%80%EC%B0%A8%EA%B1%B0%EB%9E%98%20%EC%83%81%ED%99%98%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-09",
    "time": "07:00",
@@ -1095,55 +1138,12 @@
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "11:33",
-   "title": "10대 건설사 직원 3106명 줄었다… 플랜트 수주 한파 직격탄",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=10%EB%8C%80%20%EA%B1%B4%EC%84%A4%EC%82%AC%20%EC%A7%81%EC%9B%90%203106%EB%AA%85%20%EC%A4%84%EC%97%88%EB%8B%A4%E2%80%A6%20%ED%94%8C%EB%9E%9C%ED%8A%B8%20%EC%88%98%EC%A3%BC%20%ED%95%9C%ED%8C%8C%20%EC%A7%81%EA%B2%A9%ED%83%84",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "10:33",
-   "title": "[리포트 브리핑]삼성E&A, '모든 것이 청신호!' 목표가 85,000원 - 유안타증권",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%A6%AC%ED%8F%AC%ED%8A%B8%20%EB%B8%8C%EB%A6%AC%ED%95%91%5D%EC%82%BC%EC%84%B1E%26A%2C%20%27%EB%AA%A8%EB%93%A0%20%EA%B2%83%EC%9D%B4%20%EC%B2%AD%EC%8B%A0%ED%98%B8%21%27%20%EB%AA%A9%ED%91%9C%EA%B0%80%2085%2C000%EC%9B%90%20-%20%EC%9C%A0%EC%95%88%ED%83%80%EC%A6%9D%EA%B6%8C",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "09:49",
-   "title": "삼성E&A, 그룹사 투자·해외 수주 확대 기대…목표가↑-유안타",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1E%26A%2C%20%EA%B7%B8%EB%A3%B9%EC%82%AC%20%ED%88%AC%EC%9E%90%C2%B7%ED%95%B4%EC%99%B8%20%EC%88%98%EC%A3%BC%20%ED%99%95%EB%8C%80%20%EA%B8%B0%EB%8C%80%E2%80%A6%EB%AA%A9%ED%91%9C%EA%B0%80%E2%86%91-%EC%9C%A0%EC%95%88%ED%83%80",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "09:19",
-   "title": "유안타證 \"삼성E&A, 연간 수주 가이던스 12조→19조원 상향…목표가↑...",
-   "source": "뉴시스",
-   "summary": "유안타증권은 8일 삼성E&A에 대해 올해 연간 수주 가이던스가 12조원에서 19조원으로 상향 조정되고, 향후 추가 수주와 실적 추정치 상향 가능성도 충분하다고 분석했다. 이에 목표주가를 8만5000원으로 상향, 투자의견은 '매수'를 유지했다....",
-   "url": "https://n.news.naver.com/mnews/article/003/0014369245",
-   "impact": "긍정",
-   "auto": true
   }
  ],
  "code": "028050",
  "name": "삼성E&A",
  "market": "KOSPI",
- "as_of": "2026-12-09",
+ "as_of": "2026-12-10",
  "disclosures": [
   {
    "date": "2026-12-03",
@@ -1177,14 +1177,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-11",
-   -232043.0,
-   159770.0,
-   -188435.0,
-   66600.0,
-   0.409
-  ],
   [
    "2026-11-12",
    -233273.0,
@@ -1335,6 +1327,14 @@
    -39044.0,
    -134915.0,
    68500.0,
+   0.4058
+  ],
+  [
+   "2026-12-09",
+   149040.0,
+   -265725.0,
+   -135913.0,
+   67000.0,
    0.4058
   ]
  ],

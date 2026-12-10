@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-02",
-   364500.0
-  ],
-  [
    "2025-12-03",
    374500.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-09",
-   413000.0
+   412500.0
+  ],
+  [
+   "2026-12-10",
+   426500.0
   ]
  ],
  "price": {
-  "close": 413000.0,
-  "r1m": 0.41196581196581206,
-  "r3m": -0.3835820895522388,
-  "pos52": 0.15871121718377088,
+  "close": 426500.0,
+  "r1m": 0.25997045790251105,
+  "r3m": -0.37279411764705883,
+  "pos52": 0.17482100238663484,
   "hi52": 1118000.0,
   "lo52": 280000.0,
-  "vol20": 141139.85,
-  "last_date": "2026-12-09"
+  "vol20": 132786.45,
+  "last_date": "2026-12-10"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 90860.0,
-  "per": 40.83,
-  "pbr": 5.73,
-  "dividend_yield": 0.006999999999999999,
+  "market_cap_eok": 93830.0,
+  "per": 42.17,
+  "pbr": 5.92,
+  "dividend_yield": 0.0070999999999999995,
   "roe": 0.1491,
   "debt_ratio": 4.5409,
   "op_margin": 0.06309999999999999,
-  "cns_per": 33.16,
+  "cns_per": 34.24,
   "cns_eps": 12456.0,
   "target": 665714.0,
   "recomm": 4.0
@@ -1075,67 +1075,67 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-09",
-   "time": null,
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "source": "DART 공시",
-   "summary": "국민연금공단",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000198",
-   "impact": "중립",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "14:38",
-   "title": "드론 잡는 'HPM'…LIG D&A, 에피루스와 대드론,전자기전 '동맹'",
-   "source": "인포스탁",
+   "date": "2026-12-10",
+   "time": "15:03",
+   "title": "KAI·LIG D&A, 신호정보 분야 공동수출 추진",
+   "source": "아시아 경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%93%9C%EB%A1%A0%20%EC%9E%A1%EB%8A%94%20%27HPM%27%E2%80%A6LIG%20D%26A%2C%20%EC%97%90%ED%94%BC%EB%A3%A8%EC%8A%A4%EC%99%80%20%EB%8C%80%EB%93%9C%EB%A1%A0%2C%EC%A0%84%EC%9E%90%EA%B8%B0%EC%A0%84%20%27%EB%8F%99%EB%A7%B9%27",
+   "url": "https://search.naver.com/search.naver?where=news&query=KAI%C2%B7LIG%20D%26A%2C%20%EC%8B%A0%ED%98%B8%EC%A0%95%EB%B3%B4%20%EB%B6%84%EC%95%BC%20%EA%B3%B5%EB%8F%99%EC%88%98%EC%B6%9C%20%EC%B6%94%EC%A7%84",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-09",
-   "time": "14:26",
-   "title": "LIG디펜스앤에어로스페이스, 임원ㆍ주요주주 특정증권등 소유주식수 변동",
-   "source": "인포스탁",
+   "date": "2026-12-10",
+   "time": "14:14",
+   "title": "KAI, LIG D&A와 방산 협력 확대…신호정보 공동수출 추진",
+   "source": "이투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=LIG%EB%94%94%ED%8E%9C%EC%8A%A4%EC%95%A4%EC%97%90%EC%96%B4%EB%A1%9C%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4%2C%20%EC%9E%84%EC%9B%90%E3%86%8D%EC%A3%BC%EC%9A%94%EC%A3%BC%EC%A3%BC%20%ED%8A%B9%EC%A0%95%EC%A6%9D%EA%B6%8C%EB%93%B1%20%EC%86%8C%EC%9C%A0%EC%A3%BC%EC%8B%9D%EC%88%98%20%EB%B3%80%EB%8F%99",
+   "url": "https://search.naver.com/search.naver?where=news&query=KAI%2C%20LIG%20D%26A%EC%99%80%20%EB%B0%A9%EC%82%B0%20%ED%98%91%EB%A0%A5%20%ED%99%95%EB%8C%80%E2%80%A6%EC%8B%A0%ED%98%B8%EC%A0%95%EB%B3%B4%20%EA%B3%B5%EB%8F%99%EC%88%98%EC%B6%9C%20%EC%B6%94%EC%A7%84",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-09",
-   "time": "12:05",
-   "title": "코스피 하락률 상위 20종목(직전 30분 기준)",
-   "source": "인포스탁",
+   "date": "2026-12-10",
+   "time": "14:08",
+   "title": "KAI, LIG D&A와 신호정보 분야 공동수출 추진",
+   "source": "머니투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%ED%95%98%EB%9D%BD%EB%A5%A0%20%EC%83%81%EC%9C%84%2020%EC%A2%85%EB%AA%A9%28%EC%A7%81%EC%A0%84%2030%EB%B6%84%20%EA%B8%B0%EC%A4%80%29",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "11:26",
-   "title": "드론 떨어뜨리는 마이크로파..LIG D&A, 美에피루스와 기술협력",
-   "source": "파이낸셜",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%93%9C%EB%A1%A0%20%EB%96%A8%EC%96%B4%EB%9C%A8%EB%A6%AC%EB%8A%94%20%EB%A7%88%EC%9D%B4%ED%81%AC%EB%A1%9C%ED%8C%8C..LIG%20D%26A%2C%20%E7%BE%8E%EC%97%90%ED%94%BC%EB%A3%A8%EC%8A%A4%EC%99%80%20%EA%B8%B0%EC%88%A0%ED%98%91%EB%A0%A5",
+   "url": "https://search.naver.com/search.naver?where=news&query=KAI%2C%20LIG%20D%26A%EC%99%80%20%EC%8B%A0%ED%98%B8%EC%A0%95%EB%B3%B4%20%EB%B6%84%EC%95%BC%20%EA%B3%B5%EB%8F%99%EC%88%98%EC%B6%9C%20%EC%B6%94%EC%A7%84",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-09",
-   "time": "09:58",
-   "title": "LIG D&A, 美 에피루스와 HPM 기술 ‘맞손’…대드론 역량 강화",
-   "source": "서울경제",
+   "date": "2026-12-10",
+   "time": "13:54",
+   "title": "KAILIG D&A, 방산 수출 협력 확대…신호정보 시장 겨냥",
+   "source": "머니투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=LIG%20D%26A%2C%20%E7%BE%8E%20%EC%97%90%ED%94%BC%EB%A3%A8%EC%8A%A4%EC%99%80%20HPM%20%EA%B8%B0%EC%88%A0%20%E2%80%98%EB%A7%9E%EC%86%90%E2%80%99%E2%80%A6%EB%8C%80%EB%93%9C%EB%A1%A0%20%EC%97%AD%EB%9F%89%20%EA%B0%95%ED%99%94",
+   "url": "https://search.naver.com/search.naver?where=news&query=KAILIG%20D%26A%2C%20%EB%B0%A9%EC%82%B0%20%EC%88%98%EC%B6%9C%20%ED%98%91%EB%A0%A5%20%ED%99%95%EB%8C%80%E2%80%A6%EC%8B%A0%ED%98%B8%EC%A0%95%EB%B3%B4%20%EC%8B%9C%EC%9E%A5%20%EA%B2%A8%EB%83%A5",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "10:31",
+   "title": "LIG D&A, 베트남 방산전시회 'VIDEX 2026' 참가",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=LIG%20D%26A%2C%20%EB%B2%A0%ED%8A%B8%EB%82%A8%20%EB%B0%A9%EC%82%B0%EC%A0%84%EC%8B%9C%ED%9A%8C%20%27VIDEX%202026%27%20%EC%B0%B8%EA%B0%80",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "10:24",
+   "title": "유도무기부터 첨단 통신까지…LIG D&A, 베트남 방산시장 공략",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9C%A0%EB%8F%84%EB%AC%B4%EA%B8%B0%EB%B6%80%ED%84%B0%20%EC%B2%A8%EB%8B%A8%20%ED%86%B5%EC%8B%A0%EA%B9%8C%EC%A7%80%E2%80%A6LIG%20D%26A%2C%20%EB%B2%A0%ED%8A%B8%EB%82%A8%20%EB%B0%A9%EC%82%B0%EC%8B%9C%EC%9E%A5%20%EA%B3%B5%EB%9E%B5",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
@@ -1144,7 +1144,7 @@
  "code": "079550",
  "name": "LIG넥스원",
  "market": "KOSPI",
- "as_of": "2026-12-09",
+ "as_of": "2026-12-10",
  "disclosures": [
   {
    "date": "2026-12-09",
@@ -1166,14 +1166,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-11",
-   9972.0,
-   -6231.0,
-   -4120.0,
-   370500.0,
-   0.2759
-  ],
   [
    "2026-11-12",
    38797.0,
@@ -1325,6 +1317,14 @@
    8020.0,
    425500.0,
    0.2828
+  ],
+  [
+   "2026-12-09",
+   9983.0,
+   -21294.0,
+   10098.0,
+   412500.0,
+   0.2826
   ]
  ],
  "tracked": true

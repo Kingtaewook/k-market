@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-02",
-   75000.0
-  ],
-  [
    "2025-12-03",
    78400.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-09",
-   49850.0
+   49650.0
+  ],
+  [
+   "2026-12-10",
+   49950.0
   ]
  ],
  "price": {
-  "close": 49850.0,
-  "r1m": 0.1715628672150411,
-  "r3m": -0.4563794983642312,
-  "pos52": 0.11359126984126984,
+  "close": 49950.0,
+  "r1m": 0.07073954983922826,
+  "r3m": -0.44438264738598443,
+  "pos52": 0.11458333333333333,
   "hi52": 139200.0,
   "lo52": 38400.0,
-  "vol20": 2485270.55,
-  "last_date": "2026-12-09"
+  "vol20": 2464875.85,
+  "last_date": "2026-12-10"
  },
  "quarters": [
   {
@@ -1059,13 +1059,13 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 319320.0,
-  "per": 147.05,
-  "pbr": 4.28,
+  "market_cap_eok": 319960.0,
+  "per": 147.35,
+  "pbr": 4.29,
   "roe": 0.0287,
   "debt_ratio": 1.456,
   "op_margin": 0.0587,
-  "cns_per": 116.2,
+  "cns_per": 116.43,
   "cns_eps": 429.0,
   "target": 100429.0,
   "recomm": 4.0
@@ -1074,29 +1074,39 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-09",
-   "time": "15:45",
-   "title": "두산에너빌리티, 체코 스코다JS와 두코바니 원전 기자재 현지화 논의",
-   "source": "아시아경제",
-   "summary": "두산에너빌리티가 체코 두코바니 원전 5·6호기 기자재 공급을 위해 현지 기업과 협력을 넓힌다. 두산에너빌리티는 체코 원전 기자재 전문기업 스코다JS의 카렐 베드나르 최고경영자(CEO) 등 경영진이 경남 창원 본사를 방문했다고 9일 밝혔다. 두...",
-   "url": "https://n.news.naver.com/mnews/article/277/0005854221",
+   "date": "2026-12-10",
+   "time": "15:27",
+   "title": "체코 원전 시공사 재선정…'협상 결렬' 대우·두산도 참석",
+   "source": "시사저널",
+   "summary": "삼성물산·현대건설·GS건설·대우건설·DL이앤씨·두산에너빌리티 참석 한국·체코 양국 정부, 두코바니 원전 사업 차질 없는 추진 약속 한국수력원자력(한수원)이 체코 두코바니 원전의 시공사 재선정 절차에 본격 착수했다. 지난 10월 시공계약 조건을...",
+   "url": "https://n.news.naver.com/mnews/article/586/0000144053",
+   "impact": "긍정",
+   "auto": true
+  },
+  {
+   "date": "2026-12-10",
+   "time": "15:08",
+   "title": "두산에너빌리티·스코다JS, '현지화 협력' 협약",
+   "source": "뉴스1",
+   "summary": "손승우 두산에너빌리티 부사장과 카렐 베드나르시 스코다JS 대표이사가 10일 서울 중구 더 그랜드 롯데 서울에서 '현지화 협력' 협약을 체결하고 있다. (공동취재) 2026.12.10/뉴스1",
+   "url": "https://n.news.naver.com/mnews/article/421/0009338219",
    "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-12-09",
-   "time": "15:32",
-   "title": "두산에너빌리티, 체코 스코다JS와 원전 기자재 현지화 협력",
-   "source": "이투데이",
+   "date": "2026-12-10",
+   "time": "13:25",
+   "title": "두산, SK실트론 M&A '9부 능선' 넘었다 [fn마켓워치]",
+   "source": "파이낸셜",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0%2C%20%EC%B2%B4%EC%BD%94%20%EC%8A%A4%EC%BD%94%EB%8B%A4JS%EC%99%80%20%EC%9B%90%EC%A0%84%20%EA%B8%B0%EC%9E%90%EC%9E%AC%20%ED%98%84%EC%A7%80%ED%99%94%20%ED%98%91%EB%A0%A5",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%91%90%EC%82%B0%2C%20SK%EC%8B%A4%ED%8A%B8%EB%A1%A0%20M%26A%20%279%EB%B6%80%20%EB%8A%A5%EC%84%A0%27%20%EB%84%98%EC%97%88%EB%8B%A4%20%5Bfn%EB%A7%88%EC%BC%93%EC%9B%8C%EC%B9%98%5D",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-09",
-   "time": "10:55",
+   "date": "2026-12-10",
+   "time": "13:02",
    "title": "1억원 이상 매도체결 상위 20 종목(코스피)",
    "source": "인포스탁",
    "summary": "",
@@ -1106,35 +1116,24 @@
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-09",
-   "time": "10:30",
-   "title": "395억 투자 유치에 드론 4000대 공급계약…대기업·스타트업 협업 성과",
-   "source": "헤럴드경제",
+   "date": "2026-12-10",
+   "time": "11:36",
+   "title": "삼전 반등해도 사는 고수들…5거래일째 순매수 1위[주식 초고수는 지금]",
+   "source": "서울경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=395%EC%96%B5%20%ED%88%AC%EC%9E%90%20%EC%9C%A0%EC%B9%98%EC%97%90%20%EB%93%9C%EB%A1%A0%204000%EB%8C%80%20%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD%E2%80%A6%EB%8C%80%EA%B8%B0%EC%97%85%C2%B7%EC%8A%A4%ED%83%80%ED%8A%B8%EC%97%85%20%ED%98%91%EC%97%85%20%EC%84%B1%EA%B3%BC",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%A0%84%20%EB%B0%98%EB%93%B1%ED%95%B4%EB%8F%84%20%EC%82%AC%EB%8A%94%20%EA%B3%A0%EC%88%98%EB%93%A4%E2%80%A65%EA%B1%B0%EB%9E%98%EC%9D%BC%EC%A7%B8%20%EC%88%9C%EB%A7%A4%EC%88%98%201%EC%9C%84%5B%EC%A3%BC%EC%8B%9D%20%EC%B4%88%EA%B3%A0%EC%88%98%EB%8A%94%20%EC%A7%80%EA%B8%88%5D",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-09",
-   "time": "09:35",
-   "title": "외국인·기관 동반 '팔자'에 코스피 5290선…코스닥은 1%대 약세",
-   "source": "아시아 경제",
+   "date": "2026-12-10",
+   "time": "11:03",
+   "title": "외국계 순매수,도 상위종목(코스피) 금액기준",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EC%9D%B8%C2%B7%EA%B8%B0%EA%B4%80%20%EB%8F%99%EB%B0%98%20%27%ED%8C%94%EC%9E%90%27%EC%97%90%20%EC%BD%94%EC%8A%A4%ED%94%BC%205290%EC%84%A0%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%201%25%EB%8C%80%20%EC%95%BD%EC%84%B8",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "09:12",
-   "title": "두산그룹, 36년째 전방 군부대에 '사랑의 차' 전달",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%91%90%EC%82%B0%EA%B7%B8%EB%A3%B9%2C%2036%EB%85%84%EC%A7%B8%20%EC%A0%84%EB%B0%A9%20%EA%B5%B0%EB%B6%80%EB%8C%80%EC%97%90%20%27%EC%82%AC%EB%9E%91%EC%9D%98%20%EC%B0%A8%27%20%EC%A0%84%EB%8B%AC",
-   "impact": "중립",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29%20%EA%B8%88%EC%95%A1%EA%B8%B0%EC%A4%80",
+   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1142,7 +1141,7 @@
  "code": "034020",
  "name": "두산에너빌리티",
  "market": "KOSPI",
- "as_of": "2026-12-09",
+ "as_of": "2026-12-10",
  "disclosures": [
   {
    "date": "2026-12-04",
@@ -1176,14 +1175,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-11",
-   -246936.0,
-   -440880.0,
-   694662.0,
-   47900.0,
-   0.2229
-  ],
   [
    "2026-11-12",
    12376.0,
@@ -1335,6 +1326,14 @@
    450059.0,
    49650.0,
    0.2208
+  ],
+  [
+   "2026-12-09",
+   -21739.0,
+   143436.0,
+   -127257.0,
+   49650.0,
+   0.2205
   ]
  ],
  "tracked": true

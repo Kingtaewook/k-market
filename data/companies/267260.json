@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-02",
-   781000.0
-  ],
-  [
    "2025-12-03",
    820000.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-09",
-   508000.0
+   507000.0
+  ],
+  [
+   "2026-12-10",
+   533000.0
   ]
  ],
  "price": {
-  "close": 508000.0,
-  "r1m": 0.4411347517730497,
-  "r3m": -0.3235685752330226,
-  "pos52": 0.14944649446494465,
+  "close": 533000.0,
+  "r1m": 0.3614303959131546,
+  "r3m": -0.2855227882037533,
+  "pos52": 0.17250922509225092,
   "hi52": 1430000.0,
   "lo52": 346000.0,
-  "vol20": 202112.1,
-  "last_date": "2026-12-09"
+  "vol20": 200647.45,
+  "last_date": "2026-12-10"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 183119.0,
-  "per": 21.72,
-  "pbr": 7.93,
-  "dividend_yield": 0.0167,
+  "market_cap_eok": 192131.0,
+  "per": 22.79,
+  "pbr": 8.32,
+  "dividend_yield": 0.0179,
   "roe": 0.4128,
   "debt_ratio": 1.347,
   "op_margin": 0.24109999999999998,
-  "cns_per": 21.17,
+  "cns_per": 22.21,
   "cns_eps": 24001.0,
   "target": 831158.0,
   "recomm": 4.0
@@ -1075,18 +1075,7 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-09",
-   "time": "15:36",
-   "title": "코스피 하락률 상위 50종목",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%ED%95%98%EB%9D%BD%EB%A5%A0%20%EC%83%81%EC%9C%84%2050%EC%A2%85%EB%AA%A9",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "time": "15:03",
    "title": "외국계 순매수,도 상위종목(코스피) 금액기준",
    "source": "인포스탁",
@@ -1097,54 +1086,63 @@
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-09",
-   "time": "14:20",
-   "title": "1억원 이상 매도체결 상위 20 종목(코스피)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EB%8F%84%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "date": "2026-12-10",
+   "time": "10:19",
+   "title": "'엉덩이 무거워야 돈 번다'…뜻밖의 반등에 벌써부터 들썩 [종목+]",
+   "source": "한국경제",
+   "summary": "HD현대일렉트릭을 비롯한 전력기기 관련 종목들이 강세다. 미국 통화정책을 둘러싼 불확실성이 걷힌 영향이다. 증권가에선 인공지능(AI) 투자 논쟁으로 커진 낙폭이 과도하다는 분석과 신중론이 함께 나온다. 한국거래소에 따르면 10일 오전...",
+   "url": "https://n.news.naver.com/mnews/article/015/0005364126",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
+   "auto": true
   },
   {
-   "date": "2026-12-09",
-   "time": "14:08",
-   "title": "오후장 기술적 분석 특징주 B(코스피)",
-   "source": "인포스탁",
+   "date": "2026-12-10",
+   "time": "09:32",
+   "title": "[특징주] 반도체 반등에 전력설비주도 강세…HD현대일렉트릭 3.94%↑",
+   "source": "이투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%ED%9B%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "12:08",
-   "title": "오전장 기술적 분석 특징주 B(코스피)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EC%A0%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "11:30",
-   "title": "오전 11:30 현재 코스피는 47:53으로 매수우위, 매수강세 업종은 서비스업(1.00%↓)",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EC%A0%84%2011%3A30%20%ED%98%84%EC%9E%AC%20%EC%BD%94%EC%8A%A4%ED%94%BC%EB%8A%94%2047%3A53%EC%9C%BC%EB%A1%9C%20%EB%A7%A4%EC%88%98%EC%9A%B0%EC%9C%84%2C%20%EB%A7%A4%EC%88%98%EA%B0%95%EC%84%B8%20%EC%97%85%EC%A2%85%EC%9D%80%20%EC%84%9C%EB%B9%84%EC%8A%A4%EC%97%85%281.00%25%E2%86%93%29",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%8A%B9%EC%A7%95%EC%A3%BC%5D%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EB%B0%98%EB%93%B1%EC%97%90%20%EC%A0%84%EB%A0%A5%EC%84%A4%EB%B9%84%EC%A3%BC%EB%8F%84%20%EA%B0%95%EC%84%B8%E2%80%A6HD%ED%98%84%EB%8C%80%EC%9D%BC%EB%A0%89%ED%8A%B8%EB%A6%AD%203.94%25%E2%86%91",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "09:05",
+   "title": "가온전선(000500) +5.05%, 산일전기 +4.10%, HD현대일렉트릭 +4.13%, 지엔씨에너지 +3.34%, LS +3.44%",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B0%80%EC%98%A8%EC%A0%84%EC%84%A0%28000500%29%20%2B5.05%25%2C%20%EC%82%B0%EC%9D%BC%EC%A0%84%EA%B8%B0%20%2B4.10%25%2C%20HD%ED%98%84%EB%8C%80%EC%9D%BC%EB%A0%89%ED%8A%B8%EB%A6%AD%20%2B4.13%25%2C%20%EC%A7%80%EC%97%94%EC%94%A8%EC%97%90%EB%84%88%EC%A7%80%20%2B3",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "09:02",
+   "title": "디케이티(290550) +5.89%, 삼화콘덴서 +5.11%, LG전자 +4.16%, HD현대일렉트릭 +4.13%, 에스엠벡셀 +4.11%",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%94%94%EC%BC%80%EC%9D%B4%ED%8B%B0%28290550%29%20%2B5.89%25%2C%20%EC%82%BC%ED%99%94%EC%BD%98%EB%8D%B4%EC%84%9C%20%2B5.11%25%2C%20LG%EC%A0%84%EC%9E%90%20%2B4.16%25%2C%20HD%ED%98%84%EB%8C%80%EC%9D%BC%EB%A0%89%ED%8A%B8%EB%A6%AD%20%2B4.",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "07:02",
+   "title": "인허가 빗장 풀린 美 송전망… ‘K-전력기기’ 수혜 기대감",
+   "source": "주간동아",
+   "summary": "효성중공업·HD현대일렉트릭 수주 확대 전망 미국 송전망 건설의 발목을 붙잡던 인허가 빗장이 풀렸다. 도널드 트럼프 미국 대통령이 12월 3일(이하 현지 시간) 발전소·송전선 등 에너지 인프라의 인허가 기간을 대폭 줄이는 ‘초당적 미국...",
+   "url": "https://n.news.naver.com/mnews/article/037/0000039293",
+   "impact": "긍정",
+   "auto": true
   }
  ],
  "code": "267260",
  "name": "HD현대일렉트릭",
  "market": "KOSPI",
- "as_of": "2026-12-09",
+ "as_of": "2026-12-10",
  "disclosures": [
   {
    "date": "2026-12-07",
@@ -1178,14 +1176,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-11",
-   18561.0,
-   -18611.0,
-   -568.0,
-   412000.0,
-   0.33740000000000003
-  ],
   [
    "2026-11-12",
    65361.0,
@@ -1337,6 +1327,14 @@
    41962.0,
    544000.0,
    0.33759999999999996
+  ],
+  [
+   "2026-12-09",
+   -49286.0,
+   6653.0,
+   42084.0,
+   507000.0,
+   0.336
   ]
  ],
  "tracked": true

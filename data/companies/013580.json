@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-02",
-   19110.0
-  ],
-  [
    "2025-12-03",
    19700.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-09",
-   29450.0
+   29200.0
+  ],
+  [
+   "2026-12-10",
+   29700.0
   ]
  ],
  "price": {
-  "close": 29450.0,
-  "r1m": 0.26124197002141325,
-  "r3m": 0.32359550561797756,
-  "pos52": 0.7735294117647059,
+  "close": 29700.0,
+  "r1m": 0.2048681541582149,
+  "r3m": 0.3170731707317074,
+  "pos52": 0.788235294117647,
   "hi52": 33300.0,
   "lo52": 16300.0,
-  "vol20": 110523.75,
-  "last_date": "2026-12-09"
+  "vol20": 109279.6,
+  "last_date": "2026-12-10"
  },
  "quarters": [
   {
@@ -1059,10 +1059,10 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 2626.0,
-  "per": 2.48,
+  "market_cap_eok": 2649.0,
+  "per": 2.5,
   "pbr": 0.26,
-  "dividend_yield": 0.0229,
+  "dividend_yield": 0.023799999999999998,
   "roe": 0.111,
   "debt_ratio": 2.3416,
   "op_margin": 0.0632,
@@ -1072,6 +1072,38 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-09",
+   "time": null,
+   "title": "투자판단관련주요경영사항",
+   "source": "DART 공시",
+   "summary": "계룡건설산업",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800730",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "18:16",
+   "title": "계룡건설, 960억 규모 건설공사 낙찰자 선정",
+   "source": "뉴시스",
+   "summary": "계룡건설은 960억원 규모의 남양주왕숙 S-8BL 아파트 건설공사 13공구 낙찰자로 선정됐다고 9일 공시했다. 이는 지난해 매출액 대비 3.32%에 해당하는 규모다.",
+   "url": "https://n.news.naver.com/mnews/article/003/0014373772",
+   "impact": "긍정",
+   "auto": true
+  },
+  {
+   "date": "2026-12-09",
+   "time": "17:40",
+   "title": "계룡건설산업(주) 투자판단 관련 주요경영사항",
+   "source": "거래소 공시",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B3%84%EB%A3%A1%EA%B1%B4%EC%84%A4%EC%82%B0%EC%97%85%28%EC%A3%BC%29%20%ED%88%AC%EC%9E%90%ED%8C%90%EB%8B%A8%20%EA%B4%80%EB%A0%A8%20%EC%A3%BC%EC%9A%94%EA%B2%BD%EC%98%81%EC%82%AC%ED%95%AD",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-08",
    "time": "11:02",
@@ -1104,46 +1136,19 @@
    "impact": "중립",
    "auto": true,
    "kind": "공시"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "15:51",
-   "title": "계룡건설산업(주) 기타 경영사항(자율공시)",
-   "source": "거래소 공시",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B3%84%EB%A3%A1%EA%B1%B4%EC%84%A4%EC%82%B0%EC%97%85%28%EC%A3%BC%29%20%EA%B8%B0%ED%83%80%20%EA%B2%BD%EC%98%81%EC%82%AC%ED%95%AD%28%EC%9E%90%EC%9C%A8%EA%B3%B5%EC%8B%9C%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "15:38",
-   "title": "계룡건설산업(주) 주주명부폐쇄기간 또는 기준일 설정",
-   "source": "거래소 공시",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B3%84%EB%A3%A1%EA%B1%B4%EC%84%A4%EC%82%B0%EC%97%85%28%EC%A3%BC%29%20%EC%A3%BC%EC%A3%BC%EB%AA%85%EB%B6%80%ED%8F%90%EC%87%84%EA%B8%B0%EA%B0%84%20%EB%98%90%EB%8A%94%20%EA%B8%B0%EC%A4%80%EC%9D%BC%20%EC%84%A4%EC%A0%95",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "10:05",
-   "title": "코스피 상승률 상위 20종목(직전 30분 기준)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%83%81%EC%8A%B9%EB%A5%A0%20%EC%83%81%EC%9C%84%2020%EC%A2%85%EB%AA%A9%28%EC%A7%81%EC%A0%84%2030%EB%B6%84%20%EA%B8%B0%EC%A4%80%29",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "013580",
  "name": "계룡건설",
  "market": "KOSPI",
- "as_of": "2026-12-09",
+ "as_of": "2026-12-10",
  "disclosures": [
+  {
+   "date": "2026-12-09",
+   "title": "투자판단관련주요경영사항",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800730",
+   "impact": "중립"
+  },
   {
    "date": "2026-12-07",
    "title": "기타경영사항(자율공시)",
@@ -1158,14 +1163,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-11",
-   -2491.0,
-   -7.0,
-   2638.0,
-   24300.0,
-   0.11109999999999999
-  ],
   [
    "2026-11-12",
    -27853.0,
@@ -1317,6 +1314,14 @@
    -61762.0,
    30700.0,
    0.11869999999999999
+  ],
+  [
+   "2026-12-09",
+   -18359.0,
+   -3134.0,
+   21765.0,
+   29200.0,
+   0.1166
   ]
  ],
  "tracked": true

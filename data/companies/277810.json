@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-02",
-   444500.0
-  ],
-  [
    "2025-12-03",
    444500.0
   ],
@@ -999,17 +995,21 @@
   [
    "2026-12-09",
    529000.0
+  ],
+  [
+   "2026-12-10",
+   550000.0
   ]
  ],
  "price": {
-  "close": 529000.0,
-  "r1m": 0.7603993344425957,
-  "r3m": 0.1874298540965207,
-  "pos52": 0.3392070484581498,
+  "close": 550000.0,
+  "r1m": 0.7160686427457099,
+  "r3m": 0.22494432071269488,
+  "pos52": 0.3700440528634361,
   "hi52": 979000.0,
   "lo52": 298000.0,
-  "vol20": 230685.4,
-  "last_date": "2026-12-09"
+  "vol20": 244608.5,
+  "last_date": "2026-12-10"
  },
  "quarters": [
   {
@@ -1059,9 +1059,9 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 102625.0,
+  "market_cap_eok": 106699.0,
   "per": 7904.11,
-  "pbr": 78.43,
+  "pbr": 81.54,
   "roe": -0.0012,
   "debt_ratio": 0.08689999999999999,
   "op_margin": -0.1275,
@@ -1072,18 +1072,29 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-09",
-   "time": "15:03",
-   "title": "외국계 순매수,도 상위종목(코스닥) 금액기준",
-   "source": "인포스탁",
+   "date": "2026-12-10",
+   "time": "15:42",
+   "title": "코스피, 반도체 강세에 1%대 상승…5350선 마감",
+   "source": "한국경제신문",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29%20%EA%B8%88%EC%95%A1%EA%B8%B0%EC%A4%80",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EA%B0%95%EC%84%B8%EC%97%90%201%25%EB%8C%80%20%EC%83%81%EC%8A%B9%E2%80%A65350%EC%84%A0%20%EB%A7%88%EA%B0%90",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-09",
+   "date": "2026-12-10",
+   "time": "14:24",
+   "title": "출렁였다 다시 반등 …코스피 2% 내외 상승세 유지",
+   "source": "아시아 경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%B6%9C%EB%A0%81%EC%98%80%EB%8B%A4%20%EB%8B%A4%EC%8B%9C%20%EB%B0%98%EB%93%B1%20%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%202%25%20%EB%82%B4%EC%99%B8%20%EC%83%81%EC%8A%B9%EC%84%B8%20%EC%9C%A0%EC%A7%80",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-10",
    "time": "14:20",
    "title": "1억원 이상 매수체결 상위 20 종목(코스닥)",
    "source": "인포스탁",
@@ -1094,46 +1105,34 @@
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-09",
-   "time": "11:16",
-   "title": "코스피, 장중 낙폭 축소해 약보합…코스닥은 반등 강보합",
+   "date": "2026-12-10",
+   "time": "11:34",
+   "title": "레인보우틱스 목표가 왜 올랐나 봤더니...“삼성전자와 협력 견고”....",
+   "source": "매경이코노미",
+   "summary": "목표가 65만원→68만원 “삼전 자체 HR, 패싱 아냐” 삼성전자와 견고한 협력 관계를 이유로 레인보우로보틱스 목표주가를 올린 증권사 보고서가 나왔다. 이상수 iM증권 애널리스트는 10일 보고서에서 레인보우로보틱스 목표주가를 65만원에서...",
+   "url": "https://n.news.naver.com/mnews/article/024/0000110212",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-10",
+   "time": "11:17",
+   "title": "코스피, 장중 오름폭 축소해 1%대 상승…코스닥은 강보합",
    "source": "연합뉴스",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%EC%A4%91%20%EB%82%99%ED%8F%AD%20%EC%B6%95%EC%86%8C%ED%95%B4%20%EC%95%BD%EB%B3%B4%ED%95%A9%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%20%EB%B0%98%EB%93%B1%20%EA%B0%95%EB%B3%B4%ED%95%A9",
-   "impact": "중립",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%EC%A4%91%20%EC%98%A4%EB%A6%84%ED%8F%AD%20%EC%B6%95%EC%86%8C%ED%95%B4%201%25%EB%8C%80%20%EC%83%81%EC%8A%B9%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%20%EA%B0%95%EB%B3%B4%ED%95%A9",
+   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-09",
-   "time": "10:48",
-   "title": "현대모비스(012330) +10.51%, 현대오토에버 +5.67%, 알에스오토메이션 +4.32%, 엔젤로보틱스 +4.41%, 레인보우로보틱스 +3.28%",
-   "source": "인포스탁",
+   "date": "2026-12-10",
+   "time": "10:57",
+   "title": "걷는 로봇 넘어 일하는 로봇…K-부품 '손끝 기술' 경쟁",
+   "source": "파이낸셜",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%98%84%EB%8C%80%EB%AA%A8%EB%B9%84%EC%8A%A4%28012330%29%20%2B10.51%25%2C%20%ED%98%84%EB%8C%80%EC%98%A4%ED%86%A0%EC%97%90%EB%B2%84%20%2B5.67%25%2C%20%EC%95%8C%EC%97%90%EC%8A%A4%EC%98%A4%ED%86%A0%EB%A9%94%EC%9D%B4%EC%85%98%20%2B4.32%25%2C%20%EC%97%94%EC%A0%A4%EB%A1%9C%EB%B3%B4%ED%8B%B1",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B1%B7%EB%8A%94%20%EB%A1%9C%EB%B4%87%20%EB%84%98%EC%96%B4%20%EC%9D%BC%ED%95%98%EB%8A%94%20%EB%A1%9C%EB%B4%87%E2%80%A6K-%EB%B6%80%ED%92%88%20%27%EC%86%90%EB%81%9D%20%EA%B8%B0%EC%88%A0%27%20%EA%B2%BD%EC%9F%81",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "09:49",
-   "title": "삼성전자, 미국 AI데이터센터 냉각 기업 ‘모덱서스’ 19조에 인수",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%2C%20%EB%AF%B8%EA%B5%AD%20AI%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0%20%EB%83%89%EA%B0%81%20%EA%B8%B0%EC%97%85%20%E2%80%98%EB%AA%A8%EB%8D%B1%EC%84%9C%EC%8A%A4%E2%80%99%2019%EC%A1%B0%EC%97%90%20%EC%9D%B8%EC%88%98",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "09:35",
-   "title": "외국인·기관 동반 '팔자'에 코스피 5290선…코스닥은 1%대 약세",
-   "source": "아시아 경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EC%9D%B8%C2%B7%EA%B8%B0%EA%B4%80%20%EB%8F%99%EB%B0%98%20%27%ED%8C%94%EC%9E%90%27%EC%97%90%20%EC%BD%94%EC%8A%A4%ED%94%BC%205290%EC%84%A0%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%201%25%EB%8C%80%20%EC%95%BD%EC%84%B8",
-   "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1141,8 +1140,13 @@
  "code": "277810",
  "name": "레인보우로보틱스",
  "market": "KOSDAQ",
- "as_of": "2026-12-09",
+ "as_of": "2026-12-10",
  "disclosures": [
+  {
+   "date": "2026-12-10",
+   "title": "(주)레인보우로보틱스 주식선물 2단계 가격제한폭 확대요건 도달(상승)",
+   "id": 220652854
+  },
   {
    "date": "2026-12-04",
    "title": "(주)레인보우로보틱스 공매도 과열종목 지정(공매도 거래 금지 적용)",
@@ -1167,22 +1171,9 @@
    "date": "2026-11-24",
    "title": "(주)레인보우로보틱스 주식선물 2단계 가격제한폭 확대요건 도달(상승)",
    "id": 199752377
-  },
-  {
-   "date": "2026-11-23",
-   "title": "(주)레인보우로보틱스 공매도 과열종목 지정(공매도 거래 금지 적용)",
-   "id": 199300089
   }
  ],
  "flows": [
-  [
-   "2026-11-11",
-   7247.0,
-   8810.0,
-   -15941.0,
-   349000.0,
-   0.059500000000000004
-  ],
   [
    "2026-11-12",
    -371.0,
@@ -1334,6 +1325,14 @@
    53827.0,
    519000.0,
    0.0512
+  ],
+  [
+   "2026-12-09",
+   10383.0,
+   16384.0,
+   -27668.0,
+   529000.0,
+   0.052000000000000005
   ]
  ],
  "tracked": true
