@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-03",
-   552000.0
-  ],
-  [
    "2025-12-04",
    542000.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-10",
-   1268000.0
+   1253000.0
+  ],
+  [
+   "2026-12-11",
+   1165000.0
   ]
  ],
  "price": {
-  "close": 1268000.0,
-  "r1m": 0.058430717863105164,
-  "r3m": -0.31570426335671886,
-  "pos52": 0.30178716490658003,
+  "close": 1165000.0,
+  "r1m": -0.09759876065065842,
+  "r3m": -0.35706401766004414,
+  "pos52": 0.25995125913891143,
   "hi52": 2987000.0,
   "lo52": 525000.0,
-  "vol20": 3782951.1,
-  "last_date": "2026-12-10"
+  "vol20": 3773026.25,
+  "last_date": "2026-12-11"
  },
  "quarters": [
   {
@@ -1059,16 +1059,16 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 8962212.0,
-  "per": 4.85,
-  "pbr": 2.92,
-  "dividend_yield": 0.0184,
+  "market_cap_eok": 8234209.0,
+  "per": 4.45,
+  "pbr": 2.69,
+  "dividend_yield": 0.0178,
   "roe": 0.9248999999999999,
   "debt_ratio": 0.2676,
   "op_margin": 0.7966,
-  "cns_per": 3.58,
+  "cns_per": 3.29,
   "cns_eps": 354185.0,
-  "target": 2959048.0,
+  "target": 2920952.0,
   "recomm": 4.0
  },
  "source": "네이버 증권",
@@ -1076,72 +1076,72 @@
  "news": [
   {
    "date": "2026-12-11",
-   "time": "08:20",
-   "title": "삼전닉스 반토막에도 '이게' 답? \"결국 전원주같은 행복한 결과…韓1...",
-   "source": "매일신문",
-   "summary": "\"내가 2008년에 만약 삼성전자·하이닉스를 샀다면 재벌됐을 것이다.\" 글로벌 금융위기 당시 3억원이 넘는 투자금 대부분을 잃고 2년간 주식시장을 떠났던 채상욱 히스토리투자자문 대표가 삼성전자와 SK하이닉스 주가 급락으로 손실을 본...",
-   "url": "https://n.news.naver.com/mnews/article/088/0001045319",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-11",
-   "time": "08:19",
-   "title": "[특징주] 엔스케일 쇼크에 'S7' 급락…삼성전기 5%↓",
-   "source": "뉴스핌",
+   "time": "15:46",
+   "title": "뉴욕발 한파에 외국인 엑소더스…코스피 5%대 폭락[fn마감시황]",
+   "source": "파이낸셜",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%8A%B9%EC%A7%95%EC%A3%BC%5D%20%EC%97%94%EC%8A%A4%EC%BC%80%EC%9D%BC%20%EC%87%BC%ED%81%AC%EC%97%90%20%27S7%27%20%EA%B8%89%EB%9D%BD%E2%80%A6%EC%82%BC%EC%84%B1%EC%A0%84%EA%B8%B0%205%25%E2%86%93",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%89%B4%EC%9A%95%EB%B0%9C%20%ED%95%9C%ED%8C%8C%EC%97%90%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%97%91%EC%86%8C%EB%8D%94%EC%8A%A4%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%205%25%EB%8C%80%20%ED%8F%AD%EB%9D%BD%5Bfn%EB%A7%88%EA%B0%90%EC%8B%9C%ED%99%A9%5D",
    "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-11",
-   "time": "08:19",
-   "title": "[증시키워드] 美 AI 자금난·긴축 공포…삼전·SK하닉·삼성전기 프리마켓 약세",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%A6%9D%EC%8B%9C%ED%82%A4%EC%9B%8C%EB%93%9C%5D%20%E7%BE%8E%20AI%20%EC%9E%90%EA%B8%88%EB%82%9C%C2%B7%EA%B8%B4%EC%B6%95%20%EA%B3%B5%ED%8F%AC%E2%80%A6%EC%82%BC%EC%A0%84%C2%B7SK%ED%95%98%EB%8B%89%C2%B7%EC%82%BC%EC%84%B1%EC%A0%84%EA%B8%B0%20%ED%94%84%EB%A6%AC%EB%A7%88%EC%BC%93%20%EC%95%BD%EC%84%B8",
+   "time": "15:43",
+   "title": "코스피, 5%대 급락해 5000선으로 밀려…삼전닉스 동반 폭락",
+   "source": "한국경제",
+   "summary": "코스피지수가 11일 5%대 급락해 5000선으로 밀려났다. 반도체 대장주 삼성전자와 SK하이닉스는 동반 폭락했다. 코스닥지수도 3% 넘게 빠졌다. 이날 코스피지수는 전 거래일보다 286.77포인트(5.36%) 내린 5064.32를 기록했다. 코스피지수 급락에...",
+   "url": "https://n.news.naver.com/mnews/article/015/0005364766",
    "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
+   "auto": true
   },
   {
    "date": "2026-12-11",
-   "time": "08:16",
-   "title": "[전일 주요공시] SK하이닉스ㆍDL케미칼ㆍ한전KPS 등",
-   "source": "이투데이",
+   "time": "15:42",
+   "title": "아시아 증시 '검은 금요일'…韓·日·대만 동반 급락",
+   "source": "연합뉴스",
+   "summary": "美 긴축·AI 자금난 부각…삼전·닉스·TSMC 등 반도체주 낙폭 커 11일 아시아 증시가 동반 급락하며 이른바 '검은 금요일'을 맞았다. 미국의 기준금리 인상에 따른 긴축 우려와 인공지능(AI) 자금난 이슈가 부각됐기 때문이다. 이날 오후 3시...",
+   "url": "https://n.news.naver.com/mnews/article/001/0016494384",
+   "impact": "주의",
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "time": "15:41",
+   "title": "삼전닉스 와르르…'검은 금요일' 코스피 5.3% 폭락",
+   "source": "SBS Biz",
+   "summary": "코스피가 급락하며 결국 5100선을 내줬습니다. 미국의 추가 금리 인상 가능성과 AI 자금난이란 '이중고'에 빠진 영향인데요. 외국인과 기관이 쌍끌이 매도하면서 매도 사이드카도 발동됐습니다. 최윤하 기자, 코스피가 5% 넘게 급락했다고요?...",
+   "url": "https://n.news.naver.com/mnews/article/374/0000548902",
+   "impact": "주의",
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "time": "15:41",
+   "title": "오늘의 인기검색 20종목",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%A0%84%EC%9D%BC%20%EC%A3%BC%EC%9A%94%EA%B3%B5%EC%8B%9C%5D%20SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%E3%86%8DDL%EC%BC%80%EB%AF%B8%EC%B9%BC%E3%86%8D%ED%95%9C%EC%A0%84KPS%20%EB%93%B1",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EB%8A%98%EC%9D%98%20%EC%9D%B8%EA%B8%B0%EA%B2%80%EC%83%89%2020%EC%A2%85%EB%AA%A9",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-11",
-   "time": "08:15",
-   "title": "美 반도체 급락…프리마켓서 삼성전자 3%·SK하이닉스 5% 하락",
-   "source": "뉴스1",
-   "summary": "넥스트레이드 프리마켓에서 삼성전자(005930)와 SK하이닉스(000660)가 동반 약세를 보이고 있다. 간밤 미국 증시에서 AI 데이터센터 자금조달 불안과 미국 연방준비제도의 긴축 우려가 겹치며 반도체주가 급락한 영향으로 풀이된다. 11일...",
-   "url": "https://n.news.naver.com/mnews/article/421/0009339343",
-   "impact": "주의",
-   "auto": true
-  },
-  {
-   "date": "2026-12-11",
-   "time": "08:07",
-   "title": "美 AI 불안에 프리마켓서 삼전 3%↓닉스 5%↓",
-   "source": "뉴시스",
-   "summary": "프리마켓에서 삼성전자와 SK하이닉스가 동반 급락세다. 미국 뉴욕증시에서 인공지능(AI) 관련주가 큰 폭으로 밀려난 영향으로 풀이된다. 11일 오전 8시1분 현재 삼성전자는 전일 대비 7000원(3.75%) 내린 17만9900원에 거래되고 있다. 같은...",
-   "url": "https://n.news.naver.com/mnews/article/003/0014377119",
+   "time": "15:38",
+   "title": "[단독]‘최태원의 질문’ 다음주 출간...AI發 신성장 해법 제시",
+   "source": "서울경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%8B%A8%EB%8F%85%5D%E2%80%98%EC%B5%9C%ED%83%9C%EC%9B%90%EC%9D%98%20%EC%A7%88%EB%AC%B8%E2%80%99%20%EB%8B%A4%EC%9D%8C%EC%A3%BC%20%EC%B6%9C%EA%B0%84...AI%E7%99%BC%20%EC%8B%A0%EC%84%B1%EC%9E%A5%20%ED%95%B4%EB%B2%95%20%EC%A0%9C%EC%8B%9C",
    "impact": "중립",
-   "auto": true
+   "auto": true,
+   "kind": "뉴스"
   }
  ],
  "code": "000660",
  "name": "SK하이닉스",
  "market": "KOSPI",
- "as_of": "2026-12-10",
+ "as_of": "2026-12-11",
  "disclosures": [
   {
    "date": "2026-12-10",
@@ -1169,14 +1169,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-12",
-   -685802.0,
-   393605.0,
-   -51789.0,
-   1241000.0,
-   0.4794
-  ],
   [
    "2026-11-13",
    -370341.0,
@@ -1328,6 +1320,14 @@
    61934.0,
    1232000.0,
    0.49340000000000006
+  ],
+  [
+   "2026-12-10",
+   -410549.0,
+   84115.0,
+   -349415.0,
+   1253000.0,
+   0.4929
   ]
  ],
  "tracked": true

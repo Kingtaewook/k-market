@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-03",
-   93400.0
-  ],
-  [
    "2025-12-04",
    91500.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-10",
-   74700.0
+   74600.0
+  ],
+  [
+   "2026-12-11",
+   70000.0
   ]
  ],
  "price": {
-  "close": 74700.0,
-  "r1m": 0.1404580152671755,
-  "r3m": -0.14039125431530497,
-  "pos52": 0.11443932411674347,
+  "close": 70000.0,
+  "r1m": -0.0463215258855586,
+  "r3m": -0.17061611374407581,
+  "pos52": 0.07834101382488479,
   "hi52": 190000.0,
   "lo52": 59800.0,
-  "vol20": 714123.4,
-  "last_date": "2026-12-10"
+  "vol20": 700571.7,
+  "last_date": "2026-12-11"
  },
  "quarters": [
   {
@@ -1059,9 +1059,9 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 101425.0,
+  "market_cap_eok": 95043.0,
   "per": 70.85,
-  "pbr": 4.62,
+  "pbr": 4.33,
   "dividend_yield": 0.002,
   "roe": -0.0074,
   "debt_ratio": 1.2105,
@@ -1071,67 +1071,66 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-10",
-   "time": "18:35",
-   "title": "10일, 기관 코스닥에서 알테오젠(+0.06%), 지아이이노베이션(-3.02%) 등 순매도",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=10%EC%9D%BC%2C%20%EA%B8%B0%EA%B4%80%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EC%95%8C%ED%85%8C%EC%98%A4%EC%A0%A0%28%2B0.06%25%29%2C%20%EC%A7%80%EC%95%84%EC%9D%B4%EC%9D%B4%EB%85%B8%EB%B2%A0%EC%9D%B4%EC%85%98%28-3.02%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EB%8F%84",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
+   "date": "2026-12-11",
+   "time": "14:03",
+   "title": "에코프로, 제4회 '젊은 과학자상'에 조창신·고동연 교수",
+   "source": "전자신문",
+   "summary": "에코프로가 전도유망한 젊은 과학자를 발굴하고 연구 성과를 장려하기 위한 '에코프로 젊은 과학자상(EYSA)' 시상식을 열었다고 11일 밝혔다. 에코프로는 10일 경북 포항캠퍼스에서 열린 제4회 시상식에서 조창신 포항공과대학교(POSTECH) 배터리공학과...",
+   "url": "https://n.news.naver.com/mnews/article/030/0003496046",
+   "impact": "중립",
+   "auto": true
   },
   {
-   "date": "2026-12-10",
-   "time": "16:33",
-   "title": "코스피, 엔비디아·브로드컴發 훈풍에 5350선 마감…삼전·하이닉스 동반 강세 [투자360]",
-   "source": "헤럴드경제",
+   "date": "2026-12-11",
+   "time": "11:12",
+   "title": "코스피, 장중 4%대 내려 5,100대…삼전\u001a닉스 5",
+   "source": "연합뉴스",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%97%94%EB%B9%84%EB%94%94%EC%95%84%C2%B7%EB%B8%8C%EB%A1%9C%EB%93%9C%EC%BB%B4%E7%99%BC%20%ED%9B%88%ED%92%8D%EC%97%90%205350%EC%84%A0%20%EB%A7%88%EA%B0%90%E2%80%A6%EC%82%BC%EC%A0%84%C2%B7%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%20%EB%8F%99%EB%B0%98%20%EA%B0%95%EC%84%B8%20%5B%ED%88%AC%EC%9E%90360%5D",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "14:00",
-   "title": "‘꼼꼼하게 꼭 살펴야!’ 종목별로 다 다르다…반드시 챙겨야 할 ‘지수 정기변경’ [투자360]",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%98%EA%BC%BC%EA%BC%BC%ED%95%98%EA%B2%8C%20%EA%BC%AD%20%EC%82%B4%ED%8E%B4%EC%95%BC%21%E2%80%99%20%EC%A2%85%EB%AA%A9%EB%B3%84%EB%A1%9C%20%EB%8B%A4%20%EB%8B%A4%EB%A5%B4%EB%8B%A4%E2%80%A6%EB%B0%98%EB%93%9C%EC%8B%9C%20%EC%B1%99%EA%B2%A8%EC%95%BC%20%ED%95%A0%20%E2%80%98%EC%A7%80%EC%88%98%20%EC%A0%95%EA%B8%B0%EB%B3%80%EA%B2%BD%E2%80%99%20%5B%ED%88%AC%EC%9E%90360%5D",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%EC%A4%91%204%25%EB%8C%80%20%EB%82%B4%EB%A0%A4%205%2C100%EB%8C%80%E2%80%A6%EC%82%BC%EC%A0%84%1A%EB%8B%89%EC%8A%A4%205",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-10",
-   "time": "11:36",
-   "title": "삼전 반등해도 사는 고수들…5거래일째 순매수 1위[주식 초고수는 지금]",
+   "date": "2026-12-11",
+   "time": "11:12",
+   "title": "코스피 4% 급락…외인 1.6조 '팔자' vs 개미 1.8조 '사자'",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%204%25%20%EA%B8%89%EB%9D%BD%E2%80%A6%EC%99%B8%EC%9D%B8%201.6%EC%A1%B0%20%27%ED%8C%94%EC%9E%90%27%20vs%20%EA%B0%9C%EB%AF%B8%201.8%EC%A1%B0%20%27%EC%82%AC%EC%9E%90%27",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-11",
+   "time": "10:38",
+   "title": "오전장 기술적 분석 특징주 B(코스닥)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EC%A0%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-11",
+   "time": "10:10",
+   "title": "에코프로, 젊은 과학자상에 조창신?고동연 교수 선정",
    "source": "서울경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%A0%84%20%EB%B0%98%EB%93%B1%ED%95%B4%EB%8F%84%20%EC%82%AC%EB%8A%94%20%EA%B3%A0%EC%88%98%EB%93%A4%E2%80%A65%EA%B1%B0%EB%9E%98%EC%9D%BC%EC%A7%B8%20%EC%88%9C%EB%A7%A4%EC%88%98%201%EC%9C%84%5B%EC%A3%BC%EC%8B%9D%20%EC%B4%88%EA%B3%A0%EC%88%98%EB%8A%94%20%EC%A7%80%EA%B8%88%5D",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%90%EC%BD%94%ED%94%84%EB%A1%9C%2C%20%EC%A0%8A%EC%9D%80%20%EA%B3%BC%ED%95%99%EC%9E%90%EC%83%81%EC%97%90%20%EC%A1%B0%EC%B0%BD%EC%8B%A0%3F%EA%B3%A0%EB%8F%99%EC%97%B0%20%EA%B5%90%EC%88%98%20%EC%84%A0%EC%A0%95",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-10",
-   "time": "11:17",
-   "title": "코스피, 장중 오름폭 축소해 1%대 상승…코스닥은 강보합",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%EC%A4%91%20%EC%98%A4%EB%A6%84%ED%8F%AD%20%EC%B6%95%EC%86%8C%ED%95%B4%201%25%EB%8C%80%20%EC%83%81%EC%8A%B9%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%20%EA%B0%95%EB%B3%B4%ED%95%A9",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "10:08",
-   "title": "매파 연준에도 달리는 코스피…美 반도체주 훈풍에 5400선 회복[투자360]",
+   "date": "2026-12-11",
+   "time": "09:41",
+   "title": "배터리 부산물을 다시 양극재로…에코프로, 미래 이끌 젊은 과학자상 시상",
    "source": "헤럴드경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%A7%A4%ED%8C%8C%20%EC%97%B0%EC%A4%80%EC%97%90%EB%8F%84%20%EB%8B%AC%EB%A6%AC%EB%8A%94%20%EC%BD%94%EC%8A%A4%ED%94%BC%E2%80%A6%E7%BE%8E%20%EB%B0%98%EB%8F%84%EC%B2%B4%EC%A3%BC%20%ED%9B%88%ED%92%8D%EC%97%90%205400%EC%84%A0%20%ED%9A%8C%EB%B3%B5%5B%ED%88%AC%EC%9E%90360%5D",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B0%B0%ED%84%B0%EB%A6%AC%20%EB%B6%80%EC%82%B0%EB%AC%BC%EC%9D%84%20%EB%8B%A4%EC%8B%9C%20%EC%96%91%EA%B7%B9%EC%9E%AC%EB%A1%9C%E2%80%A6%EC%97%90%EC%BD%94%ED%94%84%EB%A1%9C%2C%20%EB%AF%B8%EB%9E%98%20%EC%9D%B4%EB%81%8C%20%EC%A0%8A%EC%9D%80%20%EA%B3%BC%ED%95%99%EC%9E%90%EC%83%81%20%EC%8B%9C%EC%83%81",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
@@ -1140,7 +1139,7 @@
  "code": "086520",
  "name": "에코프로",
  "market": "KOSDAQ GLOBAL",
- "as_of": "2026-12-10",
+ "as_of": "2026-12-11",
  "disclosures": [
   {
    "date": "2026-12-08",
@@ -1150,14 +1149,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-12",
-   -166722.0,
-   10898.0,
-   153102.0,
-   71100.0,
-   0.1761
-  ],
   [
    "2026-11-13",
    -694.0,
@@ -1309,6 +1300,14 @@
    -18901.0,
    73700.0,
    0.17800000000000002
+  ],
+  [
+   "2026-12-10",
+   193925.0,
+   -316443.0,
+   122931.0,
+   74600.0,
+   0.1797
   ]
  ],
  "tracked": true

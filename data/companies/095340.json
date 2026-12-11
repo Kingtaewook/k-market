@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-03",
-   114000.0
-  ],
-  [
    "2025-12-04",
    110300.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-10",
-   114700.0
+   114500.0
+  ],
+  [
+   "2026-12-11",
+   106400.0
   ]
  ],
  "price": {
-  "close": 114700.0,
-  "r1m": -0.13171839515518546,
-  "r3m": -0.3982161594963274,
-  "pos52": 0.09331973482916879,
+  "close": 106400.0,
+  "r1m": -0.28301886792452835,
+  "r3m": -0.44058885383806523,
+  "pos52": 0.05099439061703213,
   "hi52": 292500.0,
   "lo52": 96400.0,
-  "vol20": 169691.05,
-  "last_date": "2026-12-10"
+  "vol20": 180044.85,
+  "last_date": "2026-12-11"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 24313.0,
-  "per": 31.87,
-  "pbr": 4.1,
+  "market_cap_eok": 22554.0,
+  "per": 29.56,
+  "pbr": 3.81,
   "dividend_yield": 0.0074,
   "roe": 0.1381,
   "debt_ratio": 0.1207,
   "op_margin": 0.3043,
-  "cns_per": 29.38,
+  "cns_per": 27.25,
   "cns_eps": 3904.0,
   "target": 208000.0,
   "recomm": 4.0
@@ -1074,6 +1074,39 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-11",
+   "time": "11:45",
+   "title": "DL이앤씨, ‘e편한세상 센텀 리버루체’ 분양",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=DL%EC%9D%B4%EC%95%A4%EC%94%A8%2C%20%E2%80%98e%ED%8E%B8%ED%95%9C%EC%84%B8%EC%83%81%20%EC%84%BC%ED%85%80%20%EB%A6%AC%EB%B2%84%EB%A3%A8%EC%B2%B4%E2%80%99%20%EB%B6%84%EC%96%91",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-11",
+   "time": "09:04",
+   "title": "ISC(095340) -8.54%, 두산 -8.32%, 샘씨엔에스 -7.22%, 씨엠티엑스 -6.98%, 티이엠씨 -6.71%",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=ISC%28095340%29%20-8.54%25%2C%20%EB%91%90%EC%82%B0%20-8.32%25%2C%20%EC%83%98%EC%94%A8%EC%97%94%EC%97%90%EC%8A%A4%20-7.22%25%2C%20%EC%94%A8%EC%97%A0%ED%8B%B0%EC%97%91%EC%8A%A4%20-6.98%25%2C%20%ED%8B%B0",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-11",
+   "time": "09:01",
+   "title": "(주)아이에스시 주식선물 2단계 가격제한폭 확대요건 도달(하락)",
+   "source": "공시",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EC%95%84%EC%9D%B4%EC%97%90%EC%8A%A4%EC%8B%9C%20%EC%A3%BC%EC%8B%9D%EC%84%A0%EB%AC%BC%202%EB%8B%A8%EA%B3%84%20%EA%B0%80%EA%B2%A9%EC%A0%9C%ED%95%9C%ED%8F%AD%20%ED%99%95%EB%8C%80%EC%9A%94%EA%B1%B4%20%EB%8F%84%EB%8B%AC%28%ED%95%98%EB%9D%BD%29",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-10",
    "time": "20:58",
@@ -1106,45 +1139,12 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "09:35",
-   "title": "외국인·기관 동반 '팔자'에 코스피 5290선…코스닥은 1%대 약세",
-   "source": "아시아 경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EC%9D%B8%C2%B7%EA%B8%B0%EA%B4%80%20%EB%8F%99%EB%B0%98%20%27%ED%8C%94%EC%9E%90%27%EC%97%90%20%EC%BD%94%EC%8A%A4%ED%94%BC%205290%EC%84%A0%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%201%25%EB%8C%80%20%EC%95%BD%EC%84%B8",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "09:05",
-   "title": "솔브레인(357780) -4.13%, ISC -4.37%, 마이크로컨텍솔 -3.88%, 에프에스티 -3.83%, 샘씨엔에스 -3.80%",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%86%94%EB%B8%8C%EB%A0%88%EC%9D%B8%28357780%29%20-4.13%25%2C%20ISC%20-4.37%25%2C%20%EB%A7%88%EC%9D%B4%ED%81%AC%EB%A1%9C%EC%BB%A8%ED%85%8D%EC%86%94%20-3.88%25%2C%20%EC%97%90%ED%94%84%EC%97%90%EC%8A%A4%ED%8B%B0%20-3.83",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "20:00",
-   "title": "(주)아이에스시 [투자주의]소수계좌 거래집중 종목",
-   "source": "코스닥 공시",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EC%95%84%EC%9D%B4%EC%97%90%EC%8A%A4%EC%8B%9C%20%5B%ED%88%AC%EC%9E%90%EC%A3%BC%EC%9D%98%5D%EC%86%8C%EC%88%98%EA%B3%84%EC%A2%8C%20%EA%B1%B0%EB%9E%98%EC%A7%91%EC%A4%91%20%EC%A2%85%EB%AA%A9",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "095340",
  "name": "ISC",
  "market": "KOSDAQ",
- "as_of": "2026-12-10",
+ "as_of": "2026-12-11",
  "disclosures": [
   {
    "date": "2026-12-07",
@@ -1160,14 +1160,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-12",
-   -41921.0,
-   29496.0,
-   12471.0,
-   142300.0,
-   0.2612
-  ],
   [
    "2026-11-13",
    -28669.0,
@@ -1319,6 +1311,14 @@
    12674.0,
    114600.0,
    0.2579
+  ],
+  [
+   "2026-12-10",
+   21608.0,
+   -58935.0,
+   38095.0,
+   114500.0,
+   0.2588
   ]
  ],
  "tracked": true

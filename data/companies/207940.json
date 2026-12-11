@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-03",
-   1641268.0
-  ],
-  [
    "2025-12-04",
    1667067.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-10",
-   1460000.0
+   1451000.0
+  ],
+  [
+   "2026-12-11",
+   1447000.0
   ]
  ],
  "price": {
-  "close": 1460000.0,
-  "r1m": -0.009497964721845276,
-  "r3m": 0.03396065000715276,
-  "pos52": 0.37726480581815347,
+  "close": 1447000.0,
+  "r1m": 0.0076601671309193264,
+  "r3m": 0.03054824169383097,
+  "pos52": 0.36144402363868255,
   "hi52": 1971704.0,
   "lo52": 1150000.0,
-  "vol20": 58383.25,
-  "last_date": "2026-12-10"
+  "vol20": 58501.35,
+  "last_date": "2026-12-11"
  },
  "quarters": [
   {
@@ -1059,13 +1059,13 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 708990.0,
-  "per": 39.68,
-  "pbr": 7.83,
+  "market_cap_eok": 702677.0,
+  "per": 39.33,
+  "pbr": 7.76,
   "roe": 0.1726,
   "debt_ratio": 0.4581,
   "op_margin": 0.42950000000000005,
-  "cns_per": 37.28,
+  "cns_per": 36.94,
   "cns_eps": 39168.0,
   "target": 1944444.0,
   "recomm": 4.0
@@ -1075,74 +1075,75 @@
  "news": [
   {
    "date": "2026-12-11",
-   "time": "07:23",
-   "title": "‘빅5’ 제약사 매출 10兆 시대 코앞…“연구개발 투자로 질적 도약해야”",
-   "source": "조선경제i",
+   "time": "11:12",
+   "title": "코스피, 장중 4%대 내려 5,100대…삼전\u001a닉스 5",
+   "source": "연합뉴스",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%98%EB%B9%855%E2%80%99%20%EC%A0%9C%EC%95%BD%EC%82%AC%20%EB%A7%A4%EC%B6%9C%2010%E5%85%86%20%EC%8B%9C%EB%8C%80%20%EC%BD%94%EC%95%9E%E2%80%A6%E2%80%9C%EC%97%B0%EA%B5%AC%EA%B0%9C%EB%B0%9C%20%ED%88%AC%EC%9E%90%EB%A1%9C%20%EC%A7%88%EC%A0%81%20%EB%8F%84%EC%95%BD%ED%95%B4%EC%95%BC%E2%80%9D",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%EC%A4%91%204%25%EB%8C%80%20%EB%82%B4%EB%A0%A4%205%2C100%EB%8C%80%E2%80%A6%EC%82%BC%EC%A0%84%1A%EB%8B%89%EC%8A%A4%205",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-10",
-   "time": "16:33",
-   "title": "코스피, 엔비디아·브로드컴發 훈풍에 5350선 마감…삼전·하이닉스 동반 강세 [투자360]",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%97%94%EB%B9%84%EB%94%94%EC%95%84%C2%B7%EB%B8%8C%EB%A1%9C%EB%93%9C%EC%BB%B4%E7%99%BC%20%ED%9B%88%ED%92%8D%EC%97%90%205350%EC%84%A0%20%EB%A7%88%EA%B0%90%E2%80%A6%EC%82%BC%EC%A0%84%C2%B7%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%20%EB%8F%99%EB%B0%98%20%EA%B0%95%EC%84%B8%20%5B%ED%88%AC%EC%9E%90360%5D",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "16:23",
-   "title": "양시장 1%대 상승 마감…외국인은 여전히 매도",
-   "source": "아시아 경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%96%91%EC%8B%9C%EC%9E%A5%201%25%EB%8C%80%20%EC%83%81%EC%8A%B9%20%EB%A7%88%EA%B0%90%E2%80%A6%EC%99%B8%EA%B5%AD%EC%9D%B8%EC%9D%80%20%EC%97%AC%EC%A0%84%ED%9E%88%20%EB%A7%A4%EB%8F%84",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "16:00",
-   "title": "美 반도체 훈풍에 코스피 강세 전환…코스닥도 동반↑",
+   "date": "2026-12-11",
+   "time": "10:24",
+   "title": "개장 7분 만에 매도 사이드카...'AI 자금난 쇼크' 코스피 5100선 추락",
    "source": "머니투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E7%BE%8E%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%ED%9B%88%ED%92%8D%EC%97%90%20%EC%BD%94%EC%8A%A4%ED%94%BC%20%EA%B0%95%EC%84%B8%20%EC%A0%84%ED%99%98%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EB%8F%84%20%EB%8F%99%EB%B0%98%E2%86%91",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B0%9C%EC%9E%A5%207%EB%B6%84%20%EB%A7%8C%EC%97%90%20%EB%A7%A4%EB%8F%84%20%EC%82%AC%EC%9D%B4%EB%93%9C%EC%B9%B4...%27AI%20%EC%9E%90%EA%B8%88%EB%82%9C%20%EC%87%BC%ED%81%AC%27%20%EC%BD%94%EC%8A%A4%ED%94%BC%205100%EC%84%A0%20%EC%B6%94%EB%9D%BD",
+   "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-10",
-   "time": "15:42",
-   "title": "코스피, 반도체 강세에 1%대 상승…5350선 마감",
-   "source": "한국경제신문",
+   "date": "2026-12-11",
+   "time": "10:04",
+   "title": "코스피, 장 초반 3%대 하락하며 5100선…삼전닉스 약세",
+   "source": "아시아 경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EA%B0%95%EC%84%B8%EC%97%90%201%25%EB%8C%80%20%EC%83%81%EC%8A%B9%E2%80%A65350%EC%84%A0%20%EB%A7%88%EA%B0%90",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%20%EC%B4%88%EB%B0%98%203%25%EB%8C%80%20%ED%95%98%EB%9D%BD%ED%95%98%EB%A9%B0%205100%EC%84%A0%E2%80%A6%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4%20%EC%95%BD%EC%84%B8",
+   "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-10",
-   "time": "14:44",
-   "title": "내년 JP모건 헬스케어 공식 무대, K-바이오 5개사 뜬다",
-   "source": "서울경제",
-   "summary": "삼성바이오로직스(207940), 셀트리온(068270) 등 국내 제약·바이오 기업 5곳이 내년 1월 미국에서 열리는 세계 최대 제약·바이오 투자 행사인 ‘JP모건 헬스케어 콘퍼런스(JPM)’ 공식 발표 무대에 오른다. 내년 JPM에서는 셋째 날 인공지능(AI) 트랙이...",
-   "url": "https://n.news.naver.com/mnews/article/011/0004691518",
-   "impact": "중립",
-   "auto": true
+   "date": "2026-12-11",
+   "time": "09:27",
+   "title": "또 덮친 ‘AI 쇼크’…코스피 장 초반 4% 급락, 매도 사이드카 발동[투자360]",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%98%90%20%EB%8D%AE%EC%B9%9C%20%E2%80%98AI%20%EC%87%BC%ED%81%AC%E2%80%99%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%9E%A5%20%EC%B4%88%EB%B0%98%204%25%20%EA%B8%89%EB%9D%BD%2C%20%EB%A7%A4%EB%8F%84%20%EC%82%AC%EC%9D%B4%EB%93%9C%EC%B9%B4%20%EB%B0%9C%EB%8F%99%5B%ED%88%AC%EC%9E%90360%5D",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-11",
+   "time": "09:23",
+   "title": "코스피, 미국발 '삭풍'에 장초반 4%대 급락…5,100대로 밀려(종합)",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EB%AF%B8%EA%B5%AD%EB%B0%9C%20%27%EC%82%AD%ED%92%8D%27%EC%97%90%20%EC%9E%A5%EC%B4%88%EB%B0%98%204%25%EB%8C%80%20%EA%B8%89%EB%9D%BD%E2%80%A65%2C100%EB%8C%80%EB%A1%9C%20%EB%B0%80%EB%A0%A4%28%EC%A2%85%ED%95%A9%29",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-11",
+   "time": "09:17",
+   "title": "코스피 장초반 4% 대 급락하면서 매도 사이드카",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%9E%A5%EC%B4%88%EB%B0%98%204%25%20%EB%8C%80%20%EA%B8%89%EB%9D%BD%ED%95%98%EB%A9%B4%EC%84%9C%20%EB%A7%A4%EB%8F%84%20%EC%82%AC%EC%9D%B4%EB%93%9C%EC%B9%B4",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
   }
  ],
  "code": "207940",
  "name": "삼성바이오로직스",
  "market": "KOSPI",
- "as_of": "2026-12-10",
+ "as_of": "2026-12-11",
  "disclosures": [
   {
    "date": "2026-12-07",
@@ -1152,14 +1153,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-12",
-   4161.0,
-   -556.0,
-   -3559.0,
-   1447000.0,
-   0.1259
-  ],
   [
    "2026-11-13",
    -1976.0,
@@ -1311,6 +1304,14 @@
    -25126.0,
    1425000.0,
    0.1251
+  ],
+  [
+   "2026-12-10",
+   -1082.0,
+   11525.0,
+   -10989.0,
+   1451000.0,
+   0.1252
   ]
  ],
  "tracked": true

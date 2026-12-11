@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-03",
-   154430.0
-  ],
-  [
    "2025-12-04",
    155414.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-10",
-   99000.0
+   98500.0
+  ],
+  [
+   "2026-12-11",
+   93300.0
   ]
  ],
  "price": {
-  "close": 99000.0,
-  "r1m": 0.21921182266009853,
-  "r3m": -0.16596461668070772,
-  "pos52": 0.13170491458548922,
+  "close": 93300.0,
+  "r1m": 0.01193058568329719,
+  "r3m": -0.15412511332728918,
+  "pos52": 0.10016214092425861,
   "hi52": 255907.0,
   "lo52": 75200.0,
-  "vol20": 391786.4,
-  "last_date": "2026-12-10"
+  "vol20": 389824.8,
+  "last_date": "2026-12-11"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 106654.0,
-  "per": 891.89,
-  "pbr": 6.06,
+  "market_cap_eok": 100513.0,
+  "per": 840.54,
+  "pbr": 5.72,
   "dividend_yield": 0.001,
   "roe": 0.0067,
   "debt_ratio": 1.5709,
   "op_margin": 0.0215,
-  "cns_per": -838.98,
+  "cns_per": -790.68,
   "cns_eps": -118.0,
   "target": 130786.0,
   "recomm": 3.86
@@ -1075,68 +1075,68 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-10",
-   "time": "18:35",
-   "title": "10일, 기관 코스닥에서 알테오젠(+0.06%), 지아이이노베이션(-3.02%) 등 순매도",
-   "source": "한국경제신문",
+   "date": "2026-12-11",
+   "time": "15:10",
+   "title": "코스닥 IR 의무화 추진…개인 투자자도 정보 접근 가능할까",
+   "source": "뉴스핌",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=10%EC%9D%BC%2C%20%EA%B8%B0%EA%B4%80%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EC%95%8C%ED%85%8C%EC%98%A4%EC%A0%A0%28%2B0.06%25%29%2C%20%EC%A7%80%EC%95%84%EC%9D%B4%EC%9D%B4%EB%85%B8%EB%B2%A0%EC%9D%B4%EC%85%98%28-3.02%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EB%8F%84",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "18:35",
-   "title": "10일, 외국인 코스닥에서 알테오젠(+0.06%), 지아이이노베이션(-3.02%) 등 순매수",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=10%EC%9D%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EC%95%8C%ED%85%8C%EC%98%A4%EC%A0%A0%28%2B0.06%25%29%2C%20%EC%A7%80%EC%95%84%EC%9D%B4%EC%9D%B4%EB%85%B8%EB%B2%A0%EC%9D%B4%EC%85%98%28-3.02%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EC%88%98",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "16:33",
-   "title": "코스피, 엔비디아·브로드컴發 훈풍에 5350선 마감…삼전·하이닉스 동반 강세 [투자360]",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%97%94%EB%B9%84%EB%94%94%EC%95%84%C2%B7%EB%B8%8C%EB%A1%9C%EB%93%9C%EC%BB%B4%E7%99%BC%20%ED%9B%88%ED%92%8D%EC%97%90%205350%EC%84%A0%20%EB%A7%88%EA%B0%90%E2%80%A6%EC%82%BC%EC%A0%84%C2%B7%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%20%EB%8F%99%EB%B0%98%20%EA%B0%95%EC%84%B8%20%5B%ED%88%AC%EC%9E%90360%5D",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "16:23",
-   "title": "양시장 1%대 상승 마감…외국인은 여전히 매도",
-   "source": "아시아 경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%96%91%EC%8B%9C%EC%9E%A5%201%25%EB%8C%80%20%EC%83%81%EC%8A%B9%20%EB%A7%88%EA%B0%90%E2%80%A6%EC%99%B8%EA%B5%AD%EC%9D%B8%EC%9D%80%20%EC%97%AC%EC%A0%84%ED%9E%88%20%EB%A7%A4%EB%8F%84",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%EB%8B%A5%20IR%20%EC%9D%98%EB%AC%B4%ED%99%94%20%EC%B6%94%EC%A7%84%E2%80%A6%EA%B0%9C%EC%9D%B8%20%ED%88%AC%EC%9E%90%EC%9E%90%EB%8F%84%20%EC%A0%95%EB%B3%B4%20%EC%A0%91%EA%B7%BC%20%EA%B0%80%EB%8A%A5%ED%95%A0%EA%B9%8C",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-10",
-   "time": "16:04",
-   "title": "코스피, 美반도체 강세에 1.7% 상승 5,351 마감…코스닥 1%대↑(종합)",
-   "source": "연합뉴스",
+   "date": "2026-12-11",
+   "time": "11:30",
+   "title": "[프라임라이브] \"반도체 흔들린 하루, 눌렸던 종목들이 반등을 받아냈다\"",
+   "source": "딜사이트",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%E7%BE%8E%EB%B0%98%EB%8F%84%EC%B2%B4%20%EA%B0%95%EC%84%B8%EC%97%90%201.7%25%20%EC%83%81%EC%8A%B9%205%2C351%20%EB%A7%88%EA%B0%90%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%201%25%EB%8C%80%E2%86%91%28%EC%A2%85%ED%95%A9%29",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%94%84%EB%9D%BC%EC%9E%84%EB%9D%BC%EC%9D%B4%EB%B8%8C%5D%20%22%EB%B0%98%EB%8F%84%EC%B2%B4%20%ED%9D%94%EB%93%A4%EB%A6%B0%20%ED%95%98%EB%A3%A8%2C%20%EB%88%8C%EB%A0%B8%EB%8D%98%20%EC%A2%85%EB%AA%A9%EB%93%A4%EC%9D%B4%20%EB%B0%98%EB%93%B1%EC%9D%84%20%EB%B0%9B%EC%95%84%EB%83%88%EB%8B%A4%22",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-10",
-   "time": "15:51",
-   "title": "코스닥 외국인 순매수,도 상위20종목",
-   "source": "인포스탁",
+   "date": "2026-12-11",
+   "time": "11:12",
+   "title": "코스피, 장중 4%대 내려 5,100대…삼전\u001a닉스 5",
+   "source": "연합뉴스",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%8420%EC%A2%85%EB%AA%A9",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%EC%A4%91%204%25%EB%8C%80%20%EB%82%B4%EB%A0%A4%205%2C100%EB%8C%80%E2%80%A6%EC%82%BC%EC%A0%84%1A%EB%8B%89%EC%8A%A4%205",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-11",
+   "time": "10:04",
+   "title": "코스피, 장 초반 3%대 하락하며 5100선…삼전닉스 약세",
+   "source": "아시아 경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%20%EC%B4%88%EB%B0%98%203%25%EB%8C%80%20%ED%95%98%EB%9D%BD%ED%95%98%EB%A9%B0%205100%EC%84%A0%E2%80%A6%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4%20%EC%95%BD%EC%84%B8",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-11",
+   "time": "09:27",
+   "title": "또 덮친 ‘AI 쇼크’…코스피 장 초반 4% 급락, 매도 사이드카 발동[투자360]",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%98%90%20%EB%8D%AE%EC%B9%9C%20%E2%80%98AI%20%EC%87%BC%ED%81%AC%E2%80%99%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%9E%A5%20%EC%B4%88%EB%B0%98%204%25%20%EA%B8%89%EB%9D%BD%2C%20%EB%A7%A4%EB%8F%84%20%EC%82%AC%EC%9D%B4%EB%93%9C%EC%B9%B4%20%EB%B0%9C%EB%8F%99%5B%ED%88%AC%EC%9E%90360%5D",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-11",
+   "time": "09:23",
+   "title": "코스피, 미국발 '삭풍'에 장초반 4%대 급락…5,100대로 밀려(종합)",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EB%AF%B8%EA%B5%AD%EB%B0%9C%20%27%EC%82%AD%ED%92%8D%27%EC%97%90%20%EC%9E%A5%EC%B4%88%EB%B0%98%204%25%EB%8C%80%20%EA%B8%89%EB%9D%BD%E2%80%A65%2C100%EB%8C%80%EB%A1%9C%20%EB%B0%80%EB%A0%A4%28%EC%A2%85%ED%95%A9%29",
+   "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1144,7 +1144,7 @@
  "code": "247540",
  "name": "에코프로비엠",
  "market": "KOSDAQ GLOBAL",
- "as_of": "2026-12-10",
+ "as_of": "2026-12-11",
  "disclosures": [
   {
    "date": "2026-12-09",
@@ -1154,14 +1154,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-12",
-   -223979.0,
-   161536.0,
-   62153.0,
-   89100.0,
-   0.1352
-  ],
   [
    "2026-11-13",
    32395.0,
@@ -1313,6 +1305,14 @@
    -54816.0,
    96900.0,
    0.1436
+  ],
+  [
+   "2026-12-10",
+   193792.0,
+   -210983.0,
+   16523.0,
+   98500.0,
+   0.1459
   ]
  ],
  "tracked": true

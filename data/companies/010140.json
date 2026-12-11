@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-03",
-   24700.0
-  ],
-  [
    "2025-12-04",
    24650.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-10",
-   15840.0
+   15880.0
+  ],
+  [
+   "2026-12-11",
+   15530.0
   ]
  ],
  "price": {
-  "close": 15840.0,
-  "r1m": -0.026429010448678514,
-  "r3m": -0.2580796252927401,
-  "pos52": 0.10586617781851512,
+  "close": 15530.0,
+  "r1m": -0.05992736077481842,
+  "r3m": -0.2742990654205607,
+  "pos52": 0.09165902841429881,
   "hi52": 35350.0,
   "lo52": 13530.0,
-  "vol20": 3685400.95,
-  "last_date": "2026-12-10"
+  "vol20": 3526477.4,
+  "last_date": "2026-12-11"
  },
  "quarters": [
   {
@@ -1059,13 +1059,13 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 139392.0,
-  "per": 15.59,
-  "pbr": 3.24,
+  "market_cap_eok": 136664.0,
+  "per": 15.29,
+  "pbr": 3.17,
   "roe": 0.2187,
   "debt_ratio": 2.8879,
   "op_margin": 0.1074,
-  "cns_per": 12.71,
+  "cns_per": 12.46,
   "cns_eps": 1246.0,
   "target": 28000.0,
   "recomm": 4.0
@@ -1073,6 +1073,60 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-11",
+   "time": "15:23",
+   "title": "LNG선 수주 ‘잭팟’…K조선 3사 올해 63조 일감 따냈다",
+   "source": "매일경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=LNG%EC%84%A0%20%EC%88%98%EC%A3%BC%20%E2%80%98%EC%9E%AD%ED%8C%9F%E2%80%99%E2%80%A6K%EC%A1%B0%EC%84%A0%203%EC%82%AC%20%EC%98%AC%ED%95%B4%2063%EC%A1%B0%20%EC%9D%BC%EA%B0%90%20%EB%94%B0%EB%83%88%EB%8B%A4",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-11",
+   "time": "15:19",
+   "title": "삼성重·HD현대重, 약 5조원 규모 호주 브라우즈 FPSO 수주 두고 ‘격...",
+   "source": "조선비즈",
+   "summary": "日 MODEC·SOFEC 컨소시엄과 ‘3자 대결’ HD현대중공업과 삼성중공업이 호주 최대 석유개발회사인 우드사이드(Woodside)가 진행하는 호주 브라우즈 가스전 개발 사업에 투입될 부유식 원유 생산·저장·하역 설비(FPSO) 건조 사업 수주를 두고...",
+   "url": "https://n.news.naver.com/mnews/article/366/0001211088",
+   "impact": "긍정",
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "time": "15:03",
+   "title": "외국계 순매수,도 상위종목(코스피) 수량기준",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29%20%EC%88%98%EB%9F%89%EA%B8%B0%EC%A4%80",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-11",
+   "time": "13:52",
+   "title": "울산시, 조선산업 인공지능 전환 가속화한다",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9A%B8%EC%82%B0%EC%8B%9C%2C%20%EC%A1%B0%EC%84%A0%EC%82%B0%EC%97%85%20%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%20%EC%A0%84%ED%99%98%20%EA%B0%80%EC%86%8D%ED%99%94%ED%95%9C%EB%8B%A4",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-11",
+   "time": "09:02",
+   "title": "한화오션(042660) -3.80%, HJ중공업 -3.24%, HD현대중공업 -3.02%, 삼성중공업 -2.53%, 대한조선 -1.94%",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98%28042660%29%20-3.80%25%2C%20HJ%EC%A4%91%EA%B3%B5%EC%97%85%20-3.24%25%2C%20HD%ED%98%84%EB%8C%80%EC%A4%91%EA%B3%B5%EC%97%85%20-3.02%25%2C%20%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85%20-2.",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-11",
    "time": "07:38",
@@ -1083,66 +1137,12 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "18:09",
-   "title": "삼성重, 2년간 실적 뒤흔든 러 선물환 족쇄 풀었다",
-   "source": "서울경제",
-   "summary": "삼성중공업(010140)이 러시아 즈베즈다 프로젝트에 묶여 있던 선물환 계약을 올 3분기 청산했다. 발주처가 일방적으로 계약을 취소한 뒤 2년 가까이 분기마다 실적을 흔들던 환율 변수가 사라진 것이다. 10일 업계에 따르면 삼성중공업의 3분기...",
-   "url": "https://n.news.naver.com/mnews/article/011/0004691667",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-10",
-   "time": "15:52",
-   "title": "한화오션, FSRU 수주..이틀 새 3조7000억 채웠다",
-   "source": "파이낸셜",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98%2C%20FSRU%20%EC%88%98%EC%A3%BC..%EC%9D%B4%ED%8B%80%20%EC%83%88%203%EC%A1%B07000%EC%96%B5%20%EC%B1%84%EC%9B%A0%EB%8B%A4",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "13:27",
-   "title": "한화오션, FSRU 추가수주..이틀 새 3조7000억 채웠다",
-   "source": "파이낸셜",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98%2C%20FSRU%20%EC%B6%94%EA%B0%80%EC%88%98%EC%A3%BC..%EC%9D%B4%ED%8B%80%20%EC%83%88%203%EC%A1%B07000%EC%96%B5%20%EC%B1%84%EC%9B%A0%EB%8B%A4",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "13:00",
-   "title": "‘산재 사각지대’ 지방정부가 찾아낸다…내년 기초지자체까지 확대",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%98%EC%82%B0%EC%9E%AC%20%EC%82%AC%EA%B0%81%EC%A7%80%EB%8C%80%E2%80%99%20%EC%A7%80%EB%B0%A9%EC%A0%95%EB%B6%80%EA%B0%80%20%EC%B0%BE%EC%95%84%EB%82%B8%EB%8B%A4%E2%80%A6%EB%82%B4%EB%85%84%20%EA%B8%B0%EC%B4%88%EC%A7%80%EC%9E%90%EC%B2%B4%EA%B9%8C%EC%A7%80%20%ED%99%95%EB%8C%80",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "11:03",
-   "title": "외국계 순매수,도 상위종목(코스피) 수량기준",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29%20%EC%88%98%EB%9F%89%EA%B8%B0%EC%A4%80",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "010140",
  "name": "삼성중공업",
  "market": "KOSPI",
- "as_of": "2026-12-10",
+ "as_of": "2026-12-11",
  "disclosures": [
   {
    "date": "2026-12-07",
@@ -1152,14 +1152,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-12",
-   1615106.0,
-   -1077442.0,
-   -524162.0,
-   16560.0,
-   0.2852
-  ],
   [
    "2026-11-13",
    1955704.0,
@@ -1311,6 +1303,14 @@
    171641.0,
    15770.0,
    0.2857
+  ],
+  [
+   "2026-12-10",
+   1035169.0,
+   -1044342.0,
+   14341.0,
+   15880.0,
+   0.2869
   ]
  ],
  "tracked": true

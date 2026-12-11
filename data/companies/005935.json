@@ -47,13 +47,13 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1273363.0,
-  "per": 4.99,
-  "cns_per": 3.49,
-  "cns_eps": 45460.0,
-  "pbr": 1.71,
-  "dividend_yield": 0.039,
-  "target": 462857.0,
+  "market_cap_eok": 1185905.0,
+  "per": 4.65,
+  "cns_per": 3.25,
+  "cns_eps": 45451.0,
+  "pbr": 1.59,
+  "dividend_yield": 0.0373,
+  "target": 460952.0,
   "recomm": 4.0,
   "roe": 0.4226,
   "debt_ratio": 0.2894,
@@ -289,10 +289,6 @@
  "tracked": true,
  "as_of": "2026-12-11",
  "history": [
-  [
-   "2025-12-03",
-   78100.0
-  ],
   [
    "2025-12-04",
    79000.0
@@ -1287,29 +1283,25 @@
   ],
   [
    "2026-12-10",
-   158700.0
+   157800.0
+  ],
+  [
+   "2026-12-11",
+   147800.0
   ]
  ],
  "price": {
-  "close": 158700.0,
-  "r1m": 0.005703422053231932,
-  "r3m": -0.21822660098522173,
-  "pos52": 0.48292682926829267,
+  "close": 147800.0,
+  "r1m": -0.11443978430197721,
+  "r3m": -0.23538541127780654,
+  "pos52": 0.4164634146341463,
   "hi52": 243500.0,
   "lo52": 79500.0,
-  "vol20": 4150083.1,
-  "last_date": "2026-12-10"
+  "vol20": 4121218.1,
+  "last_date": "2026-12-11"
  },
  "disclosures": [],
  "flows": [
-  [
-   "2026-11-12",
-   816894.0,
-   106209.0,
-   -842234.0,
-   167300.0,
-   0.7473000000000001
-  ],
   [
    "2026-11-13",
    103537.0,
@@ -1461,71 +1453,78 @@
    331975.0,
    151000.0,
    0.7491
+  ],
+  [
+   "2026-12-10",
+   -281089.0,
+   -124839.0,
+   246213.0,
+   157800.0,
+   0.7487
   ]
  ],
  "news": [
   {
    "date": "2026-12-11",
-   "time": "08:19",
-   "title": "[특징주] 엔스케일 쇼크에 'S7' 급락…삼성전기 5%↓",
-   "source": "뉴스핌",
+   "time": "15:46",
+   "title": "뉴욕발 한파에 외국인 엑소더스…코스피 5%대 폭락[fn마감시황]",
+   "source": "파이낸셜",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%8A%B9%EC%A7%95%EC%A3%BC%5D%20%EC%97%94%EC%8A%A4%EC%BC%80%EC%9D%BC%20%EC%87%BC%ED%81%AC%EC%97%90%20%27S7%27%20%EA%B8%89%EB%9D%BD%E2%80%A6%EC%82%BC%EC%84%B1%EC%A0%84%EA%B8%B0%205%25%E2%86%93",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%89%B4%EC%9A%95%EB%B0%9C%20%ED%95%9C%ED%8C%8C%EC%97%90%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%97%91%EC%86%8C%EB%8D%94%EC%8A%A4%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%205%25%EB%8C%80%20%ED%8F%AD%EB%9D%BD%5Bfn%EB%A7%88%EA%B0%90%EC%8B%9C%ED%99%A9%5D",
    "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-11",
-   "time": "08:19",
-   "title": "[증시키워드] 美 AI 자금난·긴축 공포…삼전·SK하닉·삼성전기 프리마켓 약세",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%A6%9D%EC%8B%9C%ED%82%A4%EC%9B%8C%EB%93%9C%5D%20%E7%BE%8E%20AI%20%EC%9E%90%EA%B8%88%EB%82%9C%C2%B7%EA%B8%B4%EC%B6%95%20%EA%B3%B5%ED%8F%AC%E2%80%A6%EC%82%BC%EC%A0%84%C2%B7SK%ED%95%98%EB%8B%89%C2%B7%EC%82%BC%EC%84%B1%EC%A0%84%EA%B8%B0%20%ED%94%84%EB%A6%AC%EB%A7%88%EC%BC%93%20%EC%95%BD%EC%84%B8",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-11",
-   "time": "08:06",
-   "title": "삼성·젠틀몬스터 AI글래스 출시…41g 무게에 제미나이 탑재",
-   "source": "컨슈머타임스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%C2%B7%EC%A0%A0%ED%8B%80%EB%AA%AC%EC%8A%A4%ED%84%B0%20AI%EA%B8%80%EB%9E%98%EC%8A%A4%20%EC%B6%9C%EC%8B%9C%E2%80%A641g%20%EB%AC%B4%EA%B2%8C%EC%97%90%20%EC%A0%9C%EB%AF%B8%EB%82%98%EC%9D%B4%20%ED%83%91%EC%9E%AC",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-11",
-   "time": "08:04",
-   "title": "삼성家 ‘노블레스 오블리주’…이재용 장남, UAE ‘아크부대’ 파병 자원",
+   "time": "15:45",
+   "title": "삼성 반도체 기술 빼돌려 중국 진출까지 꿈꿨다…로펌 전 대표변호사 구속 기소 [세상&]",
    "source": "헤럴드경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%E5%AE%B6%20%E2%80%98%EB%85%B8%EB%B8%94%EB%A0%88%EC%8A%A4%20%EC%98%A4%EB%B8%94%EB%A6%AC%EC%A3%BC%E2%80%99%E2%80%A6%EC%9D%B4%EC%9E%AC%EC%9A%A9%20%EC%9E%A5%EB%82%A8%2C%20UAE%20%E2%80%98%EC%95%84%ED%81%AC%EB%B6%80%EB%8C%80%E2%80%99%20%ED%8C%8C%EB%B3%91%20%EC%9E%90%EC%9B%90",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EA%B8%B0%EC%88%A0%20%EB%B9%BC%EB%8F%8C%EB%A0%A4%20%EC%A4%91%EA%B5%AD%20%EC%A7%84%EC%B6%9C%EA%B9%8C%EC%A7%80%20%EA%BF%88%EA%BF%A8%EB%8B%A4%E2%80%A6%EB%A1%9C%ED%8E%8C%20%EC%A0%84%20%EB%8C%80%ED%91%9C%EB%B3%80%ED%98%B8%EC%82%AC%20%EA%B5%AC%EC%86%8D%20%EA%B8%B0%EC%86%8C%20%5B%EC%84%B8%EC%83%81%26%5D",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-11",
-   "time": "08:03",
-   "title": "[AI MY 증시전망] 엔스케일發 자금난 쇼크…\"코스피 하락 출발\"",
+   "time": "15:44",
+   "title": "삼성전자·세메스 기술 유출 혐의…대형로펌 前 대표 구속기소",
    "source": "뉴스핌",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5BAI%20MY%20%EC%A6%9D%EC%8B%9C%EC%A0%84%EB%A7%9D%5D%20%EC%97%94%EC%8A%A4%EC%BC%80%EC%9D%BC%E7%99%BC%20%EC%9E%90%EA%B8%88%EB%82%9C%20%EC%87%BC%ED%81%AC%E2%80%A6%22%EC%BD%94%EC%8A%A4%ED%94%BC%20%ED%95%98%EB%9D%BD%20%EC%B6%9C%EB%B0%9C%22",
-   "impact": "주의",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%C2%B7%EC%84%B8%EB%A9%94%EC%8A%A4%20%EA%B8%B0%EC%88%A0%20%EC%9C%A0%EC%B6%9C%20%ED%98%90%EC%9D%98%E2%80%A6%EB%8C%80%ED%98%95%EB%A1%9C%ED%8E%8C%20%E5%89%8D%20%EB%8C%80%ED%91%9C%20%EA%B5%AC%EC%86%8D%EA%B8%B0%EC%86%8C",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-11",
-   "time": "08:00",
-   "title": "[삼성 메모리 조직 해부] SK는 개발통, 삼성은 영업통…미주 수장 '엇갈린 선택'",
-   "source": "딜사이트",
+   "time": "15:41",
+   "title": "오늘의 인기검색 20종목",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%82%BC%EC%84%B1%20%EB%A9%94%EB%AA%A8%EB%A6%AC%20%EC%A1%B0%EC%A7%81%20%ED%95%B4%EB%B6%80%5D%20SK%EB%8A%94%20%EA%B0%9C%EB%B0%9C%ED%86%B5%2C%20%EC%82%BC%EC%84%B1%EC%9D%80%20%EC%98%81%EC%97%85%ED%86%B5%E2%80%A6%EB%AF%B8%EC%A3%BC%20%EC%88%98%EC%9E%A5%20%27%EC%97%87%EA%B0%88%EB%A6%B0%20%EC%84%A0%ED%83%9D%27",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EB%8A%98%EC%9D%98%20%EC%9D%B8%EA%B8%B0%EA%B2%80%EC%83%89%2020%EC%A2%85%EB%AA%A9",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-11",
+   "time": "15:35",
+   "title": "[속보] SK하이닉스 -8%‘ 털썩’…코스피 5%대 급락 마감",
+   "source": "서울신문",
+   "summary": "11일 코스피가 5%대 급락하며 5000선까지 무너졌다. 삼성전자는 5%대, SK하이닉스는 8%대 급락했다. 이날 코스피는 전 거래일 대비 286.77포인트(5.36%) 급락한 5064.32에 거래를 마감했다. 지수는 개장 초반부터 4%대 하락하며 오전 9시 7분...",
+   "url": "https://n.news.naver.com/mnews/article/081/0003708185",
+   "impact": "주의",
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "time": "15:25",
+   "title": "삼성세메스 반도체 이송기술 빼돌린 전직 대형로펌 대표 구속기소",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%84%B8%EB%A9%94%EC%8A%A4%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%9D%B4%EC%86%A1%EA%B8%B0%EC%88%A0%20%EB%B9%BC%EB%8F%8C%EB%A6%B0%20%EC%A0%84%EC%A7%81%20%EB%8C%80%ED%98%95%EB%A1%9C%ED%8E%8C%20%EB%8C%80%ED%91%9C%20%EA%B5%AC%EC%86%8D%EA%B8%B0%EC%86%8C",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"

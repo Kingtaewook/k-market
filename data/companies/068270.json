@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-03",
-   174715.0
-  ],
-  [
    "2025-12-04",
    174048.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-10",
-   220500.0
+   222000.0
+  ],
+  [
+   "2026-12-11",
+   217500.0
   ]
  ],
  "price": {
-  "close": 220500.0,
-  "r1m": 0.0782396088019559,
-  "r3m": 0.21957964601769908,
-  "pos52": 0.7678589121173091,
+  "close": 217500.0,
+  "r1m": 0.0532687651331718,
+  "r3m": 0.2205387205387206,
+  "pos52": 0.7307044486277618,
   "hi52": 239244.0,
   "lo52": 158500.0,
-  "vol20": 483277.35,
-  "last_date": "2026-12-10"
+  "vol20": 481790.4,
+  "last_date": "2026-12-11"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 511845.0,
-  "per": 39.68,
-  "pbr": 2.9,
+  "market_cap_eok": 504881.0,
+  "per": 39.14,
+  "pbr": 2.86,
   "dividend_yield": 0.0032,
   "roe": 0.0776,
   "debt_ratio": 0.3118,
   "op_margin": 0.33340000000000003,
-  "cns_per": 37.17,
+  "cns_per": 36.67,
   "cns_eps": 5932.0,
   "target": 297500.0,
   "recomm": 4.0
@@ -1074,6 +1074,50 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-11",
+   "time": "14:20",
+   "title": "1억원 이상 매수체결 상위 20 종목(코스피)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EC%88%98%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-11",
+   "time": "10:04",
+   "title": "코스피, 장 초반 3%대 하락하며 5100선…삼전닉스 약세",
+   "source": "아시아 경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%20%EC%B4%88%EB%B0%98%203%25%EB%8C%80%20%ED%95%98%EB%9D%BD%ED%95%98%EB%A9%B0%205100%EC%84%A0%E2%80%A6%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4%20%EC%95%BD%EC%84%B8",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-11",
+   "time": "09:23",
+   "title": "코스피, 미국발 '삭풍'에 장초반 4%대 급락…5,100대로 밀려(종합)",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EB%AF%B8%EA%B5%AD%EB%B0%9C%20%27%EC%82%AD%ED%92%8D%27%EC%97%90%20%EC%9E%A5%EC%B4%88%EB%B0%98%204%25%EB%8C%80%20%EA%B8%89%EB%9D%BD%E2%80%A65%2C100%EB%8C%80%EB%A1%9C%20%EB%B0%80%EB%A0%A4%28%EC%A2%85%ED%95%A9%29",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-11",
+   "time": "08:48",
+   "title": "셀트리온 실적 개선 순풍…단기차입 쏠림은 '아킬레스건'",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%85%80%ED%8A%B8%EB%A6%AC%EC%98%A8%20%EC%8B%A4%EC%A0%81%20%EA%B0%9C%EC%84%A0%20%EC%88%9C%ED%92%8D%E2%80%A6%EB%8B%A8%EA%B8%B0%EC%B0%A8%EC%9E%85%20%EC%8F%A0%EB%A6%BC%EC%9D%80%20%27%EC%95%84%ED%82%AC%EB%A0%88%EC%8A%A4%EA%B1%B4%27",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-10",
    "time": "18:47",
@@ -1094,55 +1138,12 @@
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "16:23",
-   "title": "양시장 1%대 상승 마감…외국인은 여전히 매도",
-   "source": "아시아 경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%96%91%EC%8B%9C%EC%9E%A5%201%25%EB%8C%80%20%EC%83%81%EC%8A%B9%20%EB%A7%88%EA%B0%90%E2%80%A6%EC%99%B8%EA%B5%AD%EC%9D%B8%EC%9D%80%20%EC%97%AC%EC%A0%84%ED%9E%88%20%EB%A7%A4%EB%8F%84",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "16:04",
-   "title": "코스피, 美반도체 강세에 1.7% 상승 5,351 마감…코스닥 1%대↑(종합)",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%E7%BE%8E%EB%B0%98%EB%8F%84%EC%B2%B4%20%EA%B0%95%EC%84%B8%EC%97%90%201.7%25%20%EC%83%81%EC%8A%B9%205%2C351%20%EB%A7%88%EA%B0%90%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%201%25%EB%8C%80%E2%86%91%28%EC%A2%85%ED%95%A9%29",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "14:44",
-   "title": "내년 JP모건 헬스케어 공식 무대, K-바이오 5개사 뜬다",
-   "source": "서울경제",
-   "summary": "삼성바이오로직스(207940), 셀트리온(068270) 등 국내 제약·바이오 기업 5곳이 내년 1월 미국에서 열리는 세계 최대 제약·바이오 투자 행사인 ‘JP모건 헬스케어 콘퍼런스(JPM)’ 공식 발표 무대에 오른다. 내년 JPM에서는 셋째 날 인공지능(AI) 트랙이...",
-   "url": "https://n.news.naver.com/mnews/article/011/0004691518",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-10",
-   "time": "14:25",
-   "title": "내년 의약품 수출 130억달러 전망…바이오시밀러·CDMO·톡신이 견인",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%82%B4%EB%85%84%20%EC%9D%98%EC%95%BD%ED%92%88%20%EC%88%98%EC%B6%9C%20130%EC%96%B5%EB%8B%AC%EB%9F%AC%20%EC%A0%84%EB%A7%9D%E2%80%A6%EB%B0%94%EC%9D%B4%EC%98%A4%EC%8B%9C%EB%B0%80%EB%9F%AC%C2%B7CDMO%C2%B7%ED%86%A1%EC%8B%A0%EC%9D%B4%20%EA%B2%AC%EC%9D%B8",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "068270",
  "name": "셀트리온",
  "market": "KOSPI",
- "as_of": "2026-12-10",
+ "as_of": "2026-12-11",
  "disclosures": [
   {
    "date": "2026-11-12",
@@ -1176,14 +1177,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-12",
-   51050.0,
-   -13744.0,
-   -37929.0,
-   210500.0,
-   0.2568
-  ],
   [
    "2026-11-13",
    -9149.0,
@@ -1335,6 +1328,14 @@
    -95144.0,
    222000.0,
    0.26280000000000003
+  ],
+  [
+   "2026-12-10",
+   114878.0,
+   -83877.0,
+   -29344.0,
+   222000.0,
+   0.2633
   ]
  ],
  "tracked": true

@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-03",
-   119400.0
-  ],
-  [
    "2025-12-04",
    118400.0
   ],
@@ -999,17 +995,21 @@
   [
    "2026-12-10",
    79200.0
+  ],
+  [
+   "2026-12-11",
+   76300.0
   ]
  ],
  "price": {
-  "close": 79200.0,
-  "r1m": 0.01278772378516635,
-  "r3m": 0.0038022813688212143,
-  "pos52": 0.2704761904761905,
+  "close": 76300.0,
+  "r1m": -0.03295310519645123,
+  "r3m": -0.03904282115869018,
+  "pos52": 0.21523809523809523,
   "hi52": 117500.0,
   "lo52": 65000.0,
-  "vol20": 235008.1,
-  "last_date": "2026-12-10"
+  "vol20": 238072.5,
+  "last_date": "2026-12-11"
  },
  "quarters": [
   {
@@ -1059,21 +1059,53 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 58304.0,
-  "per": 27.22,
-  "pbr": 2.48,
+  "market_cap_eok": 56169.0,
+  "per": 26.22,
+  "pbr": 2.39,
   "dividend_yield": 0.0076,
   "roe": 0.10220000000000001,
   "debt_ratio": 0.3369,
   "op_margin": 0.055,
-  "cns_per": 39.42,
-  "cns_eps": 2009.0,
-  "target": 118077.0,
+  "cns_per": 38.28,
+  "cns_eps": 1993.0,
+  "target": 117500.0,
   "recomm": 4.0
  },
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-11",
+   "time": "08:43",
+   "title": "원가는 뛰고 약가는 제자리…JW중외제약, 분만 필수약 공급중단 예고",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9B%90%EA%B0%80%EB%8A%94%20%EB%9B%B0%EA%B3%A0%20%EC%95%BD%EA%B0%80%EB%8A%94%20%EC%A0%9C%EC%9E%90%EB%A6%AC%E2%80%A6JW%EC%A4%91%EC%99%B8%EC%A0%9C%EC%95%BD%2C%20%EB%B6%84%EB%A7%8C%20%ED%95%84%EC%88%98%EC%95%BD%20%EA%B3%B5%EA%B8%89%EC%A4%91%EB%8B%A8%20%EC%98%88%EA%B3%A0",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-11",
+   "time": "08:43",
+   "title": "[리포트 브리핑]유한양행, '이익 성장에 더해질 신약 모멘텀' 목표가 110,000원 - 대신증권",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%A6%AC%ED%8F%AC%ED%8A%B8%20%EB%B8%8C%EB%A6%AC%ED%95%91%5D%EC%9C%A0%ED%95%9C%EC%96%91%ED%96%89%2C%20%27%EC%9D%B4%EC%9D%B5%20%EC%84%B1%EC%9E%A5%EC%97%90%20%EB%8D%94%ED%95%B4%EC%A7%88%20%EC%8B%A0%EC%95%BD%20%EB%AA%A8%EB%A9%98%ED%85%80%27%20%EB%AA%A9%ED%91%9C%EA%B0%80%20110%2C000%EC%9B%90%20-%20%EB%8C%80%EC%8B%A0%EC%A6%9D%EA%B6%8C",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-11",
+   "time": "08:34",
+   "title": "유한양행, 원료약 수출·렉라자 로열티 확대…내년 영업익 43% 증가 전...",
+   "source": "서울경제",
+   "summary": "유한양행(000100)이 원료의약품 수출과 폐암 치료제 레이저티닙의 판매 로열티 증가에 힘입어 내년 영업이익이 40% 이상 늘어날 것이라는 전망이 나왔다. 11일 대신증권에 따르면 유한양행의 2027년 연결 매출은 올해보다 7.8% 증가한 2조 5309억 원...",
+   "url": "https://n.news.naver.com/mnews/article/011/0004691787",
+   "impact": "중립",
+   "auto": true
+  },
   {
    "date": "2026-12-11",
    "time": "08:02",
@@ -1106,45 +1138,12 @@
    "impact": "중립",
    "auto": true,
    "kind": "공시"
-  },
-  {
-   "date": "2026-12-10",
-   "time": null,
-   "title": "주주명부폐쇄기간또는기준일설정",
-   "source": "DART 공시",
-   "summary": "유한양행",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800581",
-   "impact": "중립",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "16:11",
-   "title": "유한양행, 주식등의 대량보유자 소유주식수 변동",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9C%A0%ED%95%9C%EC%96%91%ED%96%89%2C%20%EC%A3%BC%EC%8B%9D%EB%93%B1%EC%9D%98%20%EB%8C%80%EB%9F%89%EB%B3%B4%EC%9C%A0%EC%9E%90%20%EC%86%8C%EC%9C%A0%EC%A3%BC%EC%8B%9D%EC%88%98%20%EB%B3%80%EB%8F%99",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "15:44",
-   "title": "(주)유한양행 주주명부폐쇄기간 또는 기준일 설정",
-   "source": "거래소 공시",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EC%9C%A0%ED%95%9C%EC%96%91%ED%96%89%20%EC%A3%BC%EC%A3%BC%EB%AA%85%EB%B6%80%ED%8F%90%EC%87%84%EA%B8%B0%EA%B0%84%20%EB%98%90%EB%8A%94%20%EA%B8%B0%EC%A4%80%EC%9D%BC%20%EC%84%A4%EC%A0%95",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "000100",
  "name": "유한양행",
  "market": "KOSPI",
- "as_of": "2026-12-10",
+ "as_of": "2026-12-11",
  "disclosures": [
   {
    "date": "2026-12-10",
@@ -1160,14 +1159,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-12",
-   -6616.0,
-   26946.0,
-   -20230.0,
-   79700.0,
-   0.2212
-  ],
   [
    "2026-11-13",
    34046.0,
@@ -1319,6 +1310,14 @@
    -43576.0,
    78900.0,
    0.2101
+  ],
+  [
+   "2026-12-10",
+   80905.0,
+   -64087.0,
+   -16632.0,
+   79200.0,
+   0.2113
   ]
  ],
  "tracked": true

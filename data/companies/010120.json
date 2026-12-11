@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-03",
-   95700.0
-  ],
-  [
    "2025-12-04",
    97300.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-10",
-   153500.0
+   153300.0
+  ],
+  [
+   "2026-12-11",
+   142900.0
   ]
  ],
  "price": {
-  "close": 153500.0,
-  "r1m": 0.28237259816207194,
-  "r3m": -0.25485436893203883,
-  "pos52": 0.25918367346938775,
+  "close": 142900.0,
+  "r1m": 0.14963797264682221,
+  "r3m": -0.30122249388753053,
+  "pos52": 0.21591836734693878,
   "hi52": 335000.0,
   "lo52": 90000.0,
-  "vol20": 743672.85,
-  "last_date": "2026-12-10"
+  "vol20": 750953.4,
+  "last_date": "2026-12-11"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 230250.0,
-  "per": 49.66,
-  "pbr": 9.1,
+  "market_cap_eok": 214350.0,
+  "per": 46.23,
+  "pbr": 8.47,
   "dividend_yield": 0.0039000000000000003,
   "roe": 0.20670000000000002,
   "debt_ratio": 1.4561000000000002,
   "op_margin": 0.1244,
-  "cns_per": 41.11,
+  "cns_per": 38.27,
   "cns_eps": 3734.0,
   "target": 253895.0,
   "recomm": 4.0
@@ -1074,6 +1074,61 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-11",
+   "time": null,
+   "title": "주주명부폐쇄기간또는기준일설정",
+   "source": "DART 공시",
+   "summary": "엘에스일렉트릭",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800206",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-11",
+   "time": "11:29",
+   "title": "60조 계약에도 공사 중단…AI 인프라 '자금난' 현실화",
+   "source": "딜사이트",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=60%EC%A1%B0%20%EA%B3%84%EC%95%BD%EC%97%90%EB%8F%84%20%EA%B3%B5%EC%82%AC%20%EC%A4%91%EB%8B%A8%E2%80%A6AI%20%EC%9D%B8%ED%94%84%EB%9D%BC%20%27%EC%9E%90%EA%B8%88%EB%82%9C%27%20%ED%98%84%EC%8B%A4%ED%99%94",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-11",
+   "time": "10:25",
+   "title": "엔비디아, 서버 랙 전력 '800V 직류'로 바꾼다…80여 개사 동참, 2027년 1MW 랙 겨",
+   "source": "이데일리",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%94%EB%B9%84%EB%94%94%EC%95%84%2C%20%EC%84%9C%EB%B2%84%20%EB%9E%99%20%EC%A0%84%EB%A0%A5%20%27800V%20%EC%A7%81%EB%A5%98%27%EB%A1%9C%20%EB%B0%94%EA%BE%BC%EB%8B%A4%E2%80%A680%EC%97%AC%20%EA%B0%9C%EC%82%AC%20%EB%8F%99%EC%B0%B8%2C%202027%EB%85%84%201MW%20%EB%9E%99%20%EA%B2%A8",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-11",
+   "time": "10:19",
+   "title": "엘에스일렉트릭 주식회사 주주명부폐쇄기간 또는 기준일 설정",
+   "source": "거래소 공시",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%98%EC%97%90%EC%8A%A4%EC%9D%BC%EB%A0%89%ED%8A%B8%EB%A6%AD%20%EC%A3%BC%EC%8B%9D%ED%9A%8C%EC%82%AC%20%EC%A3%BC%EC%A3%BC%EB%AA%85%EB%B6%80%ED%8F%90%EC%87%84%EA%B8%B0%EA%B0%84%20%EB%98%90%EB%8A%94%20%EA%B8%B0%EC%A4%80%EC%9D%BC%20%EC%84%A4%EC%A0%95",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-11",
+   "time": "09:05",
+   "title": "산일전기(062040) -8.38%, LS ELECTRIC -7.04%, HD현대일렉트릭 -6.94%, 지엔씨에너지 -5.93%, 효성중공업 -5.86%",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%B0%EC%9D%BC%EC%A0%84%EA%B8%B0%28062040%29%20-8.38%25%2C%20LS%20ELECTRIC%20-7.04%25%2C%20HD%ED%98%84%EB%8C%80%EC%9D%BC%EB%A0%89%ED%8A%B8%EB%A6%AD%20-6.94%25%2C%20%EC%A7%80%EC%97%94",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-10",
    "time": "10:18",
@@ -1084,108 +1139,21 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "09:12",
-   "title": "한솔테크닉스(004710) +3.89%, HD현대에너지솔루션 +4.24%, OCI홀딩스 +3.67%, 나노신소재 +3.85%, LS ELECTRIC +3.40%",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EC%86%94%ED%85%8C%ED%81%AC%EB%8B%89%EC%8A%A4%28004710%29%20%2B3.89%25%2C%20HD%ED%98%84%EB%8C%80%EC%97%90%EB%84%88%EC%A7%80%EC%86%94%EB%A3%A8%EC%85%98%20%2B4.24%25%2C%20OCI%ED%99%80%EB%94%A9%EC%8A%A4%20%2B3.67%25%2C%20%EB%82%98%EB%85%B8%EC%8B%A0",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "18:35",
-   "title": "09일, 기관 거래소에서 삼성전자(-2.46%), SK하이닉스(-3.23%) 등 순매도",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=09%EC%9D%BC%2C%20%EA%B8%B0%EA%B4%80%20%EA%B1%B0%EB%9E%98%EC%86%8C%EC%97%90%EC%84%9C%20%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%28-2.46%25%29%2C%20SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%28-3.23%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EB%8F%84",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "18:35",
-   "title": "09일, 거래소 외국인 순매수상위에 의약품 업종 3종목",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=09%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EC%88%98%EC%83%81%EC%9C%84%EC%97%90%20%EC%9D%98%EC%95%BD%ED%92%88%20%EC%97%85%EC%A2%85%203%EC%A2%85%EB%AA%A9",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "15:51",
-   "title": "코스피 외국인 순매수,도 상위20종목",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%8420%EC%A2%85%EB%AA%A9",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "11:31",
-   "title": "美 버티브, 버스덕트 증설 속도전...韓 전선업계도 가세",
-   "source": "딜사이트",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E7%BE%8E%20%EB%B2%84%ED%8B%B0%EB%B8%8C%2C%20%EB%B2%84%EC%8A%A4%EB%8D%95%ED%8A%B8%20%EC%A6%9D%EC%84%A4%20%EC%86%8D%EB%8F%84%EC%A0%84...%E9%9F%93%20%EC%A0%84%EC%84%A0%EC%97%85%EA%B3%84%EB%8F%84%20%EA%B0%80%EC%84%B8",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "010120",
  "name": "LS ELECTRIC",
  "market": "KOSPI",
- "as_of": "2026-12-10",
+ "as_of": "2026-12-11",
  "disclosures": [
   {
-   "date": "2026-12-04",
-   "title": "엘에스일렉트릭 주식회사 타법인주식및출자증권취득결정",
-   "id": 215559630
-  },
-  {
-   "date": "2026-12-04",
-   "title": "엘에스일렉트릭 주식회사 (정정)단일판매ㆍ공급계약체결",
-   "id": 215532310
-  },
-  {
-   "date": "2026-12-04",
-   "title": "엘에스일렉트릭 주식회사 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(하락)",
-   "id": 215399538
-  },
-  {
-   "date": "2026-12-03",
-   "title": "엘에스일렉트릭 주식회사 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(상승)",
-   "id": 212733214
-  },
-  {
-   "date": "2026-12-02",
-   "title": "엘에스일렉트릭 주식회사 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(상승)",
-   "id": 210552316
-  },
-  {
-   "date": "2026-12-01",
-   "title": "엘에스일렉트릭 주식회사 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(상승)",
-   "id": 209096220
+   "date": "2026-12-11",
+   "title": "주주명부폐쇄기간또는기준일설정",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800206",
+   "impact": "중립"
   }
  ],
  "flows": [
-  [
-   "2026-11-12",
-   91045.0,
-   12633.0,
-   -104816.0,
-   122800.0,
-   0.1887
-  ],
   [
    "2026-11-13",
    18708.0,
@@ -1337,6 +1305,14 @@
    -79230.0,
    152700.0,
    0.18469999999999998
+  ],
+  [
+   "2026-12-10",
+   -114286.0,
+   34142.0,
+   76025.0,
+   153300.0,
+   0.184
   ]
  ],
  "tracked": true

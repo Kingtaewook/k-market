@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-03",
-   76700.0
-  ],
-  [
    "2025-12-04",
    82700.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-10",
-   59100.0
+   59600.0
+  ],
+  [
+   "2026-12-11",
+   58500.0
   ]
  ],
  "price": {
-  "close": 59100.0,
-  "r1m": 0.17261904761904767,
-  "r3m": -0.17802503477051457,
-  "pos52": 0.11066559743384122,
+  "close": 58500.0,
+  "r1m": 0.0893854748603351,
+  "r3m": -0.18181818181818177,
+  "pos52": 0.10585404971932638,
   "hi52": 170000.0,
   "lo52": 45300.0,
-  "vol20": 417273.25,
-  "last_date": "2026-12-10"
+  "vol20": 438548.35,
+  "last_date": "2026-12-11"
  },
  "quarters": [
   {
@@ -1059,19 +1059,41 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 38309.0,
-  "pbr": 12.57,
+  "market_cap_eok": 37920.0,
+  "pbr": 12.44,
   "roe": -0.17010000000000003,
   "debt_ratio": 0.3385,
   "op_margin": -0.8287,
   "target": 65333.0,
   "recomm": 3.67,
-  "cns_per": -74.15,
+  "cns_per": -73.4,
   "cns_eps": -797.0
  },
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-11",
+   "time": "14:00",
+   "title": "외국인 2조원 넘게 팔아치운 코스피…AI 충격에 5100선 위태[fn오후시황]",
+   "source": "파이낸셜",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EC%9D%B8%202%EC%A1%B0%EC%9B%90%20%EB%84%98%EA%B2%8C%20%ED%8C%94%EC%95%84%EC%B9%98%EC%9A%B4%20%EC%BD%94%EC%8A%A4%ED%94%BC%E2%80%A6AI%20%EC%B6%A9%EA%B2%A9%EC%97%90%205100%EC%84%A0%20%EC%9C%84%ED%83%9C%5Bfn%EC%98%A4%ED%9B%84%EC%8B%9C%ED%99%A9%5D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-11",
+   "time": "12:39",
+   "title": "[특징주] 코스피 하락에도 AI\u001a로봇주 강세 지속…CES 기대감?",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%8A%B9%EC%A7%95%EC%A3%BC%5D%20%EC%BD%94%EC%8A%A4%ED%94%BC%20%ED%95%98%EB%9D%BD%EC%97%90%EB%8F%84%20AI%1A%EB%A1%9C%EB%B4%87%EC%A3%BC%20%EA%B0%95%EC%84%B8%20%EC%A7%80%EC%86%8D%E2%80%A6CES%20%EA%B8%B0%EB%8C%80%EA%B0%90%3F",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-09",
    "time": null,
@@ -1115,34 +1137,12 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "17:10",
-   "title": "증시요약(8) - 기술적 분석 특징주 B(코스피)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%8B%9C%EC%9A%94%EC%95%BD%288%29%20-%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-07",
-   "time": "14:08",
-   "title": "오후장 기술적 분석 특징주 B(코스피)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%ED%9B%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "454910",
  "name": "두산로보틱스",
  "market": "KOSPI",
- "as_of": "2026-12-10",
+ "as_of": "2026-12-11",
  "disclosures": [
   {
    "date": "2026-12-09",
@@ -1152,14 +1152,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-12",
-   -41466.0,
-   5861.0,
-   35594.0,
-   51000.0,
-   0.050199999999999995
-  ],
   [
    "2026-11-13",
    24051.0,
@@ -1311,6 +1303,14 @@
    -14434.0,
    58800.0,
    0.0415
+  ],
+  [
+   "2026-12-10",
+   27788.0,
+   -35008.0,
+   5065.0,
+   59600.0,
+   0.04190000000000001
   ]
  ],
  "tracked": true

@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-03",
-   46800.0
-  ],
-  [
    "2025-12-04",
    46150.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-10",
-   67500.0
+   67800.0
+  ],
+  [
+   "2026-12-11",
+   65100.0
   ]
  ],
  "price": {
-  "close": 67500.0,
-  "r1m": 0.26168224299065423,
-  "r3m": -0.06767955801104975,
-  "pos52": 0.16963649322879543,
+  "close": 65100.0,
+  "r1m": 0.15221238938053094,
+  "r3m": -0.08180535966149505,
+  "pos52": 0.1525302922309337,
   "hi52": 184000.0,
   "lo52": 43700.0,
-  "vol20": 584304.65,
-  "last_date": "2026-12-10"
+  "vol20": 577562.9,
+  "last_date": "2026-12-11"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 127521.0,
-  "per": 173.08,
-  "pbr": 3.08,
-  "dividend_yield": 0.0075,
+  "market_cap_eok": 122987.0,
+  "per": 166.92,
+  "pbr": 2.97,
+  "dividend_yield": 0.0074,
   "roe": 0.0166,
   "debt_ratio": 1.4071,
   "op_margin": 0.1192,
-  "cns_per": 113.83,
+  "cns_per": 109.78,
   "cns_eps": 593.0,
   "target": 95250.0,
   "recomm": 3.88
@@ -1074,6 +1074,48 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-11",
+   "time": "15:26",
+   "title": "한화시스템, 지배구조 공시우수법인 선정…준수율 86.7%",
+   "source": "한경비즈니스",
+   "summary": "한화시스템이 기업지배구조 핵심지표 준수율을 1년 새 33.4%포인트 끌어올리며 한국거래소가 선정한 ‘2026년 기업지배구조 보고서 공시우수법인’에 이름을 올렸다. 한화시스템은 한국거래소로부터 ‘2026년 기업지배구조 보고서 공시우수법인’...",
+   "url": "https://n.news.naver.com/mnews/article/050/0000114422",
+   "impact": "긍정",
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "time": "14:52",
+   "title": "대한항공, 20년 걸린 국산 전략 무인기…정부, 양산·수출 길 열어줘야",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%8C%80%ED%95%9C%ED%95%AD%EA%B3%B5%2C%2020%EB%85%84%20%EA%B1%B8%EB%A6%B0%20%EA%B5%AD%EC%82%B0%20%EC%A0%84%EB%9E%B5%20%EB%AC%B4%EC%9D%B8%EA%B8%B0%E2%80%A6%EC%A0%95%EB%B6%80%2C%20%EC%96%91%EC%82%B0%C2%B7%EC%88%98%EC%B6%9C%20%EA%B8%B8%20%EC%97%B4%EC%96%B4%EC%A4%98%EC%95%BC",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-11",
+   "time": "14:00",
+   "title": "한화시스템, 거래소 선정 ‘지배구조 공시 우수법인’",
+   "source": "서울경제",
+   "summary": "한화시스템(272210)이 한국거래소로부터 기업지배구조 공시 우수법인으로 선정됐다. 한화시스템은 한국거래소에서 ‘2026 기업지배구조 보고서 공시 우수법인’으로 선정됐다고 11일 밝혔다. 한국거래소는 2019년부터 기업지배구조 보고서...",
+   "url": "https://n.news.naver.com/mnews/article/011/0004691871",
+   "impact": "긍정",
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "time": "11:30",
+   "title": "한화시스템, 기업지배구조 공시우수법인 선정",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%8B%9C%EC%8A%A4%ED%85%9C%2C%20%EA%B8%B0%EC%97%85%EC%A7%80%EB%B0%B0%EA%B5%AC%EC%A1%B0%20%EA%B3%B5%EC%8B%9C%EC%9A%B0%EC%88%98%EB%B2%95%EC%9D%B8%20%EC%84%A0%EC%A0%95",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-11",
    "time": "06:50",
@@ -1093,55 +1135,12 @@
    "url": "https://n.news.naver.com/mnews/article/014/0005617566",
    "impact": "긍정",
    "auto": true
-  },
-  {
-   "date": "2026-12-10",
-   "time": "17:19",
-   "title": "지배구조 공시 우수기업 살펴보니...사외이사가 이사회 의장",
-   "source": "비즈워치",
-   "summary": "한국거래소가 올해 기업지배구조보고서 공시기업 중 공시 내용이 우수한 기업 5곳을 10일 선정했다. 강원랜드, 콜마홀딩스, 크래프톤, 한화시스템, LG전자다. 한국거래소는 2019년부터 기업지배구조보고서 가이드라인에 따라 지배구조 현황을...",
-   "url": "https://n.news.naver.com/mnews/article/648/0000053439",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-10",
-   "time": "17:09",
-   "title": "증시요약(8) - 기술적 분석 특징주 B(코스피)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%8B%9C%EC%9A%94%EC%95%BD%288%29%20-%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "15:42",
-   "title": "한국거래소, 코스피 5개사 지배구조보고서 우수공시법인 시상",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EA%B5%AD%EA%B1%B0%EB%9E%98%EC%86%8C%2C%20%EC%BD%94%EC%8A%A4%ED%94%BC%205%EA%B0%9C%EC%82%AC%20%EC%A7%80%EB%B0%B0%EA%B5%AC%EC%A1%B0%EB%B3%B4%EA%B3%A0%EC%84%9C%20%EC%9A%B0%EC%88%98%EA%B3%B5%EC%8B%9C%EB%B2%95%EC%9D%B8%20%EC%8B%9C%EC%83%81",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "15:39",
-   "title": "거래소, 강원랜드·LG전자 등 5개사 지배구조보고서 공시우수법인 시상",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B1%B0%EB%9E%98%EC%86%8C%2C%20%EA%B0%95%EC%9B%90%EB%9E%9C%EB%93%9C%C2%B7LG%EC%A0%84%EC%9E%90%20%EB%93%B1%205%EA%B0%9C%EC%82%AC%20%EC%A7%80%EB%B0%B0%EA%B5%AC%EC%A1%B0%EB%B3%B4%EA%B3%A0%EC%84%9C%20%EA%B3%B5%EC%8B%9C%EC%9A%B0%EC%88%98%EB%B2%95%EC%9D%B8%20%EC%8B%9C%EC%83%81",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "272210",
  "name": "한화시스템",
  "market": "KOSPI",
- "as_of": "2026-12-10",
+ "as_of": "2026-12-11",
  "disclosures": [
   {
    "date": "2026-12-07",
@@ -1151,14 +1150,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-12",
-   49356.0,
-   -79126.0,
-   30331.0,
-   54900.0,
-   0.0942
-  ],
   [
    "2026-11-13",
    -39394.0,
@@ -1310,6 +1301,14 @@
    -55047.0,
    67000.0,
    0.09630000000000001
+  ],
+  [
+   "2026-12-10",
+   -12439.0,
+   50692.0,
+   -38224.0,
+   67800.0,
+   0.0962
   ]
  ],
  "tracked": true
