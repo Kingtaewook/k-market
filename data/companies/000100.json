@@ -1075,6 +1075,50 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-14",
+   "time": "06:00",
+   "title": "JW중외 ‘분만 필수약’ 공급중단 위기는 넘겼다...낮은 약가에 생산 부담 여전",
+   "source": "조선경제i",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=JW%EC%A4%91%EC%99%B8%20%E2%80%98%EB%B6%84%EB%A7%8C%20%ED%95%84%EC%88%98%EC%95%BD%E2%80%99%20%EA%B3%B5%EA%B8%89%EC%A4%91%EB%8B%A8%20%EC%9C%84%EA%B8%B0%EB%8A%94%20%EB%84%98%EA%B2%BC%EB%8B%A4...%EB%82%AE%EC%9D%80%20%EC%95%BD%EA%B0%80%EC%97%90%20%EC%83%9D%EC%82%B0%20%EB%B6%80%EB%8B%B4%20%EC%97%AC%EC%A0%84",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-14",
+   "time": "01:30",
+   "title": "'이러다 다 털린다' 난리…주가 16% 치솟은 회사 정체 [한경우의 돈 되는 데이터]",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%27%EC%9D%B4%EB%9F%AC%EB%8B%A4%20%EB%8B%A4%20%ED%84%B8%EB%A6%B0%EB%8B%A4%27%20%EB%82%9C%EB%A6%AC%E2%80%A6%EC%A3%BC%EA%B0%80%2016%25%20%EC%B9%98%EC%86%9F%EC%9D%80%20%ED%9A%8C%EC%82%AC%20%EC%A0%95%EC%B2%B4%20%5B%ED%95%9C%EA%B2%BD%EC%9A%B0%EC%9D%98%20%EB%8F%88%20%EB%90%98%EB%8A%94%20%EB%8D%B0%EC%9D%B4%ED%84%B0%5D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-13",
+   "time": "17:45",
+   "title": "영업맨 대신 연구맨…변화하는 제약사 CEO 공식",
+   "source": "서울경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%81%EC%97%85%EB%A7%A8%20%EB%8C%80%EC%8B%A0%20%EC%97%B0%EA%B5%AC%EB%A7%A8%E2%80%A6%EB%B3%80%ED%99%94%ED%95%98%EB%8A%94%20%EC%A0%9C%EC%95%BD%EC%82%AC%20CEO%20%EA%B3%B5%EC%8B%9D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-13",
+   "time": "14:23",
+   "title": "‘제약사의 꽃’ 영업서 R&D로…달라진 CEO의 조건 [한태희의 바이오픽]",
+   "source": "서울경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%98%EC%A0%9C%EC%95%BD%EC%82%AC%EC%9D%98%20%EA%BD%83%E2%80%99%20%EC%98%81%EC%97%85%EC%84%9C%20R%26D%EB%A1%9C%E2%80%A6%EB%8B%AC%EB%9D%BC%EC%A7%84%20CEO%EC%9D%98%20%EC%A1%B0%EA%B1%B4%20%5B%ED%95%9C%ED%83%9C%ED%9D%AC%EC%9D%98%20%EB%B0%94%EC%9D%B4%EC%98%A4%ED%94%BD%5D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-11",
    "time": "08:43",
    "title": "원가는 뛰고 약가는 제자리…JW중외제약, 분만 필수약 공급중단 예고",
@@ -1095,49 +1139,6 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-11",
-   "time": "08:34",
-   "title": "유한양행, 원료약 수출·렉라자 로열티 확대…내년 영업익 43% 증가 전...",
-   "source": "서울경제",
-   "summary": "유한양행(000100)이 원료의약품 수출과 폐암 치료제 레이저티닙의 판매 로열티 증가에 힘입어 내년 영업이익이 40% 이상 늘어날 것이라는 전망이 나왔다. 11일 대신증권에 따르면 유한양행의 2027년 연결 매출은 올해보다 7.8% 증가한 2조 5309억 원...",
-   "url": "https://n.news.naver.com/mnews/article/011/0004691787",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-11",
-   "time": "08:02",
-   "title": "대신證 \"유한양행, 이익 성장에 신약 모멘텀 가세…목표가 11만원\"",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%8C%80%EC%8B%A0%E8%AD%89%20%22%EC%9C%A0%ED%95%9C%EC%96%91%ED%96%89%2C%20%EC%9D%B4%EC%9D%B5%20%EC%84%B1%EC%9E%A5%EC%97%90%20%EC%8B%A0%EC%95%BD%20%EB%AA%A8%EB%A9%98%ED%85%80%20%EA%B0%80%EC%84%B8%E2%80%A6%EB%AA%A9%ED%91%9C%EA%B0%80%2011%EB%A7%8C%EC%9B%90%22",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-11",
-   "time": "07:23",
-   "title": "‘빅5’ 제약사 매출 10兆 시대 코앞…“연구개발 투자로 질적 도약해야”",
-   "source": "조선경제i",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%98%EB%B9%855%E2%80%99%20%EC%A0%9C%EC%95%BD%EC%82%AC%20%EB%A7%A4%EC%B6%9C%2010%E5%85%86%20%EC%8B%9C%EB%8C%80%20%EC%BD%94%EC%95%9E%E2%80%A6%E2%80%9C%EC%97%B0%EA%B5%AC%EA%B0%9C%EB%B0%9C%20%ED%88%AC%EC%9E%90%EB%A1%9C%20%EC%A7%88%EC%A0%81%20%EB%8F%84%EC%95%BD%ED%95%B4%EC%95%BC%E2%80%9D",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-10",
-   "time": null,
-   "title": "주식등의대량보유상황보고서(약식)",
-   "source": "DART 공시",
-   "summary": "메리츠증권",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000552",
-   "impact": "중립",
-   "auto": true,
-   "kind": "공시"
   }
  ],
  "code": "000100",

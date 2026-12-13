@@ -1074,66 +1074,63 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-11",
-   "time": "15:23",
-   "title": "LNG선 수주 ‘잭팟’…K조선 3사 올해 63조 일감 따냈다",
-   "source": "매일경제",
+   "date": "2026-12-14",
+   "time": "05:29",
+   "title": "\"美 LNG선 발주에 군함 협력까지…K조선, 내년 1분기 '겹호재'\"메리츠證",
+   "source": "파이낸셜",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=LNG%EC%84%A0%20%EC%88%98%EC%A3%BC%20%E2%80%98%EC%9E%AD%ED%8C%9F%E2%80%99%E2%80%A6K%EC%A1%B0%EC%84%A0%203%EC%82%AC%20%EC%98%AC%ED%95%B4%2063%EC%A1%B0%20%EC%9D%BC%EA%B0%90%20%EB%94%B0%EB%83%88%EB%8B%A4",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=%22%E7%BE%8E%20LNG%EC%84%A0%20%EB%B0%9C%EC%A3%BC%EC%97%90%20%EA%B5%B0%ED%95%A8%20%ED%98%91%EB%A0%A5%EA%B9%8C%EC%A7%80%E2%80%A6K%EC%A1%B0%EC%84%A0%2C%20%EB%82%B4%EB%85%84%201%EB%B6%84%EA%B8%B0%20%27%EA%B2%B9%ED%98%B8%EC%9E%AC%27%22%EB%A9%94%EB%A6%AC%EC%B8%A0%E8%AD%89",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-11",
-   "time": "15:19",
-   "title": "삼성重·HD현대重, 약 5조원 규모 호주 브라우즈 FPSO 수주 두고 ‘격...",
-   "source": "조선비즈",
-   "summary": "日 MODEC·SOFEC 컨소시엄과 ‘3자 대결’ HD현대중공업과 삼성중공업이 호주 최대 석유개발회사인 우드사이드(Woodside)가 진행하는 호주 브라우즈 가스전 개발 사업에 투입될 부유식 원유 생산·저장·하역 설비(FPSO) 건조 사업 수주를 두고...",
-   "url": "https://n.news.naver.com/mnews/article/366/0001211088",
-   "impact": "긍정",
+   "date": "2026-12-14",
+   "time": "00:31",
+   "title": "삼성중공업, 거제서 ‘행복나눔 김치데이’",
+   "source": "동아일보",
+   "summary": "12일 경남 거제시 삼성중공업 실내체육관에서 열린 ‘2026 지역사회와 함께하는 행복나눔 김치데이’에서 이왕근 삼성중공업 대표(오른쪽에서 두 번째) 등 관계자들이 김장김치 6500포기를 담가 지역아동센터 등에 보냈다.",
+   "url": "https://n.news.naver.com/mnews/article/020/0003769409",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-13",
+   "time": "16:29",
+   "title": "삼성중공업, 14년간 김치 7만4600포기 나눔…기업들 따뜻한 겨울나기",
+   "source": "세계일보",
+   "summary": "삼성중공업, 14년간 김장김치 7만4600포기 전달 HD현대중공업, 임직원 급여 1% 모아 36년째 지원 CJ, 전국 지역아동센터·복지시설 2300곳에 나눔 연말을 맞아 기업들이 취약계층의 겨울철 먹거리 지원에 나섰다. 임직원과 가족이 직접 김치를 담그는...",
+   "url": "https://n.news.naver.com/mnews/article/022/0004182676",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-12",
+   "time": "12:00",
+   "title": "삼성중공업, 지역사회에 6천500포기 김장 나눔…14년째 지속",
+   "source": "연합뉴스",
+   "summary": "삼성중공업은 12일 경남 거제시 삼성문화관 실내체육관에서 '행복나눔 김치데이' 김장 나눔 행사를 했다. 이왕근 삼성중 대표이사 사장 등 임직원과 가족, 선주, 자원봉사자들, 서일준 국회의원, 변광용 거제시장, 안석봉 거제시의회 의장 등...",
+   "url": "https://n.news.naver.com/mnews/article/001/0016495328",
+   "impact": "중립",
    "auto": true
   },
   {
    "date": "2026-12-11",
-   "time": "15:03",
-   "title": "외국계 순매수,도 상위종목(코스피) 수량기준",
+   "time": "21:57",
+   "title": "울산시·조선 3사, 조선산업 AI 기술 개발 협약",
+   "source": "KBS",
+   "summary": "울산시가 오늘(11일) 한국전자통신연구원과 HD현대중공업, 삼성중공업, HJ중공업 등과 조선산업의 인공지능 전환을 위한 업무협약을 맺었습니다. 참여 기관들은 조선소 작업 데이터와 숙련공의 기술을 표준화해 로봇이 용접과 철판 가공, 도장...",
+   "url": "https://n.news.naver.com/mnews/article/056/0012311853",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "time": "18:05",
+   "title": "주식대차거래 잔고증가 상위종목(코스피)",
    "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29%20%EC%88%98%EB%9F%89%EA%B8%B0%EC%A4%80",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-11",
-   "time": "13:52",
-   "title": "울산시, 조선산업 인공지능 전환 가속화한다",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9A%B8%EC%82%B0%EC%8B%9C%2C%20%EC%A1%B0%EC%84%A0%EC%82%B0%EC%97%85%20%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%20%EC%A0%84%ED%99%98%20%EA%B0%80%EC%86%8D%ED%99%94%ED%95%9C%EB%8B%A4",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-11",
-   "time": "09:02",
-   "title": "한화오션(042660) -3.80%, HJ중공업 -3.24%, HD현대중공업 -3.02%, 삼성중공업 -2.53%, 대한조선 -1.94%",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98%28042660%29%20-3.80%25%2C%20HJ%EC%A4%91%EA%B3%B5%EC%97%85%20-3.24%25%2C%20HD%ED%98%84%EB%8C%80%EC%A4%91%EA%B3%B5%EC%97%85%20-3.02%25%2C%20%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85%20-2.",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-11",
-   "time": "07:38",
-   "title": "조선:NDAA 합의안 분석: 전략 상선 발주 근거 마련",
-   "source": "한국투자증권",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A1%B0%EC%84%A0%3ANDAA%20%ED%95%A9%EC%9D%98%EC%95%88%20%EB%B6%84%EC%84%9D%3A%20%EC%A0%84%EB%9E%B5%20%EC%83%81%EC%84%A0%20%EB%B0%9C%EC%A3%BC%20%EA%B7%BC%EA%B1%B0%20%EB%A7%88%EB%A0%A8",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A3%BC%EC%8B%9D%EB%8C%80%EC%B0%A8%EA%B1%B0%EB%9E%98%20%EC%9E%94%EA%B3%A0%EC%A6%9D%EA%B0%80%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
@@ -1145,10 +1142,34 @@
  "as_of": "2026-12-11",
  "disclosures": [
   {
-   "date": "2026-12-07",
-   "title": "최대주주등소유주식변동신고서",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800522",
-   "impact": "중립"
+   "date": "2026-12-01",
+   "title": "삼성중공업(주) 단일판매ㆍ공급계약체결",
+   "id": 208880602
+  },
+  {
+   "date": "2026-11-30",
+   "title": "삼성중공업(주) 주식 소각 결정",
+   "id": 207706604
+  },
+  {
+   "date": "2026-11-16",
+   "title": "삼성중공업(주) 단일판매ㆍ공급계약체결",
+   "id": 191753715
+  },
+  {
+   "date": "2026-11-02",
+   "title": "삼성중공업(주) 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(상승)",
+   "id": 175963447
+  },
+  {
+   "date": "2026-10-29",
+   "title": "삼성중공업(주) 기타 경영사항(자율공시)",
+   "id": 171552253
+  },
+  {
+   "date": "2026-10-29",
+   "title": "삼성중공업(주) 연결재무제표기준영업(잠정)실적(공정공시)",
+   "id": 171545410
   }
  ],
  "flows": [

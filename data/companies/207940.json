@@ -1074,67 +1074,67 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-11",
-   "time": "11:12",
-   "title": "코스피, 장중 4%대 내려 5,100대…삼전\u001a닉스 5",
-   "source": "연합뉴스",
+   "date": "2026-12-14",
+   "time": "07:00",
+   "title": "K제약?바이오 기업 ‘AX 속도전’…컨트롤타워 세우고 조직 재정비",
+   "source": "서울경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%EC%A4%91%204%25%EB%8C%80%20%EB%82%B4%EB%A0%A4%205%2C100%EB%8C%80%E2%80%A6%EC%82%BC%EC%A0%84%1A%EB%8B%89%EC%8A%A4%205",
+   "url": "https://search.naver.com/search.naver?where=news&query=K%EC%A0%9C%EC%95%BD%3F%EB%B0%94%EC%9D%B4%EC%98%A4%20%EA%B8%B0%EC%97%85%20%E2%80%98AX%20%EC%86%8D%EB%8F%84%EC%A0%84%E2%80%99%E2%80%A6%EC%BB%A8%ED%8A%B8%EB%A1%A4%ED%83%80%EC%9B%8C%20%EC%84%B8%EC%9A%B0%EA%B3%A0%20%EC%A1%B0%EC%A7%81%20%EC%9E%AC%EC%A0%95%EB%B9%84",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-14",
+   "time": "01:30",
+   "title": "'이러다 다 털린다' 난리…주가 16% 치솟은 회사 정체 [한경우의 돈 되는 데이터]",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%27%EC%9D%B4%EB%9F%AC%EB%8B%A4%20%EB%8B%A4%20%ED%84%B8%EB%A6%B0%EB%8B%A4%27%20%EB%82%9C%EB%A6%AC%E2%80%A6%EC%A3%BC%EA%B0%80%2016%25%20%EC%B9%98%EC%86%9F%EC%9D%80%20%ED%9A%8C%EC%82%AC%20%EC%A0%95%EC%B2%B4%20%5B%ED%95%9C%EA%B2%BD%EC%9A%B0%EC%9D%98%20%EB%8F%88%20%EB%90%98%EB%8A%94%20%EB%8D%B0%EC%9D%B4%ED%84%B0%5D",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-11",
-   "time": "10:24",
-   "title": "개장 7분 만에 매도 사이드카...'AI 자금난 쇼크' 코스피 5100선 추락",
+   "time": "19:18",
+   "title": "5% 폭락한 코스피, 외국인 2.7조 ‘팔자’에 5060선 추락 [마켓시그널]",
+   "source": "서울경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=5%25%20%ED%8F%AD%EB%9D%BD%ED%95%9C%20%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%202.7%EC%A1%B0%20%E2%80%98%ED%8C%94%EC%9E%90%E2%80%99%EC%97%90%205060%EC%84%A0%20%EC%B6%94%EB%9D%BD%20%5B%EB%A7%88%EC%BC%93%EC%8B%9C%EA%B7%B8%EB%84%90%5D",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-11",
+   "time": "16:21",
+   "title": "코스피, AI 투자 불안에 5000선 위태…외국인 2.7조 '팔자'",
    "source": "머니투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B0%9C%EC%9E%A5%207%EB%B6%84%20%EB%A7%8C%EC%97%90%20%EB%A7%A4%EB%8F%84%20%EC%82%AC%EC%9D%B4%EB%93%9C%EC%B9%B4...%27AI%20%EC%9E%90%EA%B8%88%EB%82%9C%20%EC%87%BC%ED%81%AC%27%20%EC%BD%94%EC%8A%A4%ED%94%BC%205100%EC%84%A0%20%EC%B6%94%EB%9D%BD",
-   "impact": "주의",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20AI%20%ED%88%AC%EC%9E%90%20%EB%B6%88%EC%95%88%EC%97%90%205000%EC%84%A0%20%EC%9C%84%ED%83%9C%E2%80%A6%EC%99%B8%EA%B5%AD%EC%9D%B8%202.7%EC%A1%B0%20%27%ED%8C%94%EC%9E%90%27",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-11",
-   "time": "10:04",
-   "title": "코스피, 장 초반 3%대 하락하며 5100선…삼전닉스 약세",
-   "source": "아시아 경제",
+   "time": "16:19",
+   "title": "\"이대로 연말까지 버텨야 하나\"…코스피 5% 급락, 다음 주가 고비",
+   "source": "머니투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%20%EC%B4%88%EB%B0%98%203%25%EB%8C%80%20%ED%95%98%EB%9D%BD%ED%95%98%EB%A9%B0%205100%EC%84%A0%E2%80%A6%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4%20%EC%95%BD%EC%84%B8",
+   "url": "https://search.naver.com/search.naver?where=news&query=%22%EC%9D%B4%EB%8C%80%EB%A1%9C%20%EC%97%B0%EB%A7%90%EA%B9%8C%EC%A7%80%20%EB%B2%84%ED%85%A8%EC%95%BC%20%ED%95%98%EB%82%98%22%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%205%25%20%EA%B8%89%EB%9D%BD%2C%20%EB%8B%A4%EC%9D%8C%20%EC%A3%BC%EA%B0%80%20%EA%B3%A0%EB%B9%84",
    "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-11",
-   "time": "09:27",
-   "title": "또 덮친 ‘AI 쇼크’…코스피 장 초반 4% 급락, 매도 사이드카 발동[투자360]",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%98%90%20%EB%8D%AE%EC%B9%9C%20%E2%80%98AI%20%EC%87%BC%ED%81%AC%E2%80%99%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%9E%A5%20%EC%B4%88%EB%B0%98%204%25%20%EA%B8%89%EB%9D%BD%2C%20%EB%A7%A4%EB%8F%84%20%EC%82%AC%EC%9D%B4%EB%93%9C%EC%B9%B4%20%EB%B0%9C%EB%8F%99%5B%ED%88%AC%EC%9E%90360%5D",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-11",
-   "time": "09:23",
-   "title": "코스피, 미국발 '삭풍'에 장초반 4%대 급락…5,100대로 밀려(종합)",
+   "time": "15:59",
+   "title": "'검은 금요일'…코스피, AI 자금 조달 우려에 5.36% 급락 5,064(종합)",
    "source": "연합뉴스",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EB%AF%B8%EA%B5%AD%EB%B0%9C%20%27%EC%82%AD%ED%92%8D%27%EC%97%90%20%EC%9E%A5%EC%B4%88%EB%B0%98%204%25%EB%8C%80%20%EA%B8%89%EB%9D%BD%E2%80%A65%2C100%EB%8C%80%EB%A1%9C%20%EB%B0%80%EB%A0%A4%28%EC%A2%85%ED%95%A9%29",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-11",
-   "time": "09:17",
-   "title": "코스피 장초반 4% 대 급락하면서 매도 사이드카",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%9E%A5%EC%B4%88%EB%B0%98%204%25%20%EB%8C%80%20%EA%B8%89%EB%9D%BD%ED%95%98%EB%A9%B4%EC%84%9C%20%EB%A7%A4%EB%8F%84%20%EC%82%AC%EC%9D%B4%EB%93%9C%EC%B9%B4",
+   "url": "https://search.naver.com/search.naver?where=news&query=%27%EA%B2%80%EC%9D%80%20%EA%B8%88%EC%9A%94%EC%9D%BC%27%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20AI%20%EC%9E%90%EA%B8%88%20%EC%A1%B0%EB%8B%AC%20%EC%9A%B0%EB%A0%A4%EC%97%90%205.36%25%20%EA%B8%89%EB%9D%BD%205%2C064%28%EC%A2%85%ED%95%A9%29",
    "impact": "주의",
    "auto": true,
    "kind": "뉴스"
@@ -1146,10 +1146,34 @@
  "as_of": "2026-12-11",
  "disclosures": [
   {
-   "date": "2026-12-07",
-   "title": "최대주주등소유주식변동신고서",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800519",
-   "impact": "중립"
+   "date": "2026-11-25",
+   "title": "삼성바이오로직스(주) 추가상장(유상증자(주주배정 후 실권주 일반공모))",
+   "id": 201687645
+  },
+  {
+   "date": "2026-11-17",
+   "title": "삼성바이오로직스(주) 유상증자 또는 주식관련사채 등의 발행결과(자율공시)",
+   "id": 192903216
+  },
+  {
+   "date": "2026-11-16",
+   "title": "삼성바이오로직스(주) 유상증자 또는 주식관련사채 등의 청약결과(자율공시)",
+   "id": 191721504
+  },
+  {
+   "date": "2026-11-11",
+   "title": "삼성바이오로직스(주) 유상증자 또는 주식관련사채 등의 청약결과(자율공시)",
+   "id": 185970916
+  },
+  {
+   "date": "2026-11-06",
+   "title": "삼성바이오로직스(주) (정정)타법인 주식 및 출자증권 취득결정(종속회사의 주요경영사항)",
+   "id": 181928294
+  },
+  {
+   "date": "2026-11-06",
+   "title": "삼성바이오로직스(주) (정정)타법인 주식 및 출자증권 양수결정",
+   "id": 181923219
   }
  ],
  "flows": [

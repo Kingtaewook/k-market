@@ -1073,6 +1073,50 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-14",
+   "time": "08:06",
+   "title": "하나證 “코스피 반등 시도·코스닥 격차 축소…메모리 유지, 로봇·소부장 주목”",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%98%EB%82%98%E8%AD%89%20%E2%80%9C%EC%BD%94%EC%8A%A4%ED%94%BC%20%EB%B0%98%EB%93%B1%20%EC%8B%9C%EB%8F%84%C2%B7%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EA%B2%A9%EC%B0%A8%20%EC%B6%95%EC%86%8C%E2%80%A6%EB%A9%94%EB%AA%A8%EB%A6%AC%20%EC%9C%A0%EC%A7%80%2C%20%EB%A1%9C%EB%B4%87%C2%B7%EC%86%8C%EB%B6%80%EC%9E%A5%20%EC%A3%BC%EB%AA%A9%E2%80%9D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-14",
+   "time": "06:00",
+   "title": "코스피 급락에 환산주가 1000만원 ‘황제주’ 반토막…반도체 밀리고 코스맥스 약진",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EA%B8%89%EB%9D%BD%EC%97%90%20%ED%99%98%EC%82%B0%EC%A3%BC%EA%B0%80%201000%EB%A7%8C%EC%9B%90%20%E2%80%98%ED%99%A9%EC%A0%9C%EC%A3%BC%E2%80%99%20%EB%B0%98%ED%86%A0%EB%A7%89%E2%80%A6%EB%B0%98%EB%8F%84%EC%B2%B4%20%EB%B0%80%EB%A6%AC%EA%B3%A0%20%EC%BD%94%EC%8A%A4%EB%A7%A5%EC%8A%A4%20%EC%95%BD%EC%A7%84",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-13",
+   "time": "14:15",
+   "title": "대차거래는 같이 줄었는데...삼성전자-SK하이닉스 공매도 왜 이래?",
+   "source": "파이낸셜",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%8C%80%EC%B0%A8%EA%B1%B0%EB%9E%98%EB%8A%94%20%EA%B0%99%EC%9D%B4%20%EC%A4%84%EC%97%88%EB%8A%94%EB%8D%B0...%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%20%EA%B3%B5%EB%A7%A4%EB%8F%84%20%EC%99%9C%20%EC%9D%B4%EB%9E%98%3F",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-12",
+   "time": "12:00",
+   "title": "‘역대 최장·최대’ 오른 반도체 수출값, 언제 꺾일까…D램·낸드·SSD 따져보니 [머니뭐니]",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%98%EC%97%AD%EB%8C%80%20%EC%B5%9C%EC%9E%A5%C2%B7%EC%B5%9C%EB%8C%80%E2%80%99%20%EC%98%A4%EB%A5%B8%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%88%98%EC%B6%9C%EA%B0%92%2C%20%EC%96%B8%EC%A0%9C%20%EA%BA%BE%EC%9D%BC%EA%B9%8C%E2%80%A6D%EB%9E%A8%C2%B7%EB%82%B8%EB%93%9C%C2%B7SSD%20%EB%94%B0%EC%A0%B8%EB%B3%B4%EB%8B%88%20%5B%EB%A8%B8%EB%8B%88%EB%AD%90%EB%8B%88%5D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-11",
    "time": null,
    "title": "주요사항보고서(자기주식취득신탁계약체결결정)",
@@ -1085,56 +1129,14 @@
   },
   {
    "date": "2026-12-11",
-   "time": "15:38",
-   "title": "장중 주요 종목 공시",
-   "source": "인포스탁",
+   "time": "20:10",
+   "title": "한미반도체(주) 공매도 과열종목 지정(공매도 거래 금지 적용)",
+   "source": "거래소 공시",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9E%A5%EC%A4%91%20%EC%A3%BC%EC%9A%94%20%EC%A2%85%EB%AA%A9%20%EA%B3%B5%EC%8B%9C",
-   "impact": "중립",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EB%AF%B8%EB%B0%98%EB%8F%84%EC%B2%B4%28%EC%A3%BC%29%20%EA%B3%B5%EB%A7%A4%EB%8F%84%20%EA%B3%BC%EC%97%B4%EC%A2%85%EB%AA%A9%20%EC%A7%80%EC%A0%95%28%EA%B3%B5%EB%A7%A4%EB%8F%84%20%EA%B1%B0%EB%9E%98%20%EA%B8%88%EC%A7%80%20%EC%A0%81%EC%9A%A9%29",
+   "impact": "주의",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-11",
-   "time": "15:11",
-   "title": "기업 공시 [12월 11일]",
-   "source": "서울경제",
-   "summary": "▲한미반도체(042700)=200억 원 규모 자사주 취득 신탁계약 체결 ▲에쓰씨엔지니어링(023960)=자회사 셀론텍 지분 100% 510억 원에 매각 결정 ▲다스코(058730)=새만금 스마트그린 국가산단 재생에너지 공급 우협 선정 ▲계룡건설(013580)...",
-   "url": "https://n.news.naver.com/mnews/article/011/0004691910",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-11",
-   "time": "15:03",
-   "title": "외국계 순매수,도 상위종목(코스피) 금액기준",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29%20%EA%B8%88%EC%95%A1%EA%B8%B0%EC%A4%80",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-11",
-   "time": "15:03",
-   "title": "외국계 순매수,도 상위종목(코스피) 수량기준",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29%20%EC%88%98%EB%9F%89%EA%B8%B0%EC%A4%80",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-11",
-   "time": "14:47",
-   "title": "한미반도체, 200억 자사주 취득 결정…\"AI 반도체 성장 자신감\"",
-   "source": "블로터",
-   "summary": "한미반도체가 주가 안정과 주주가치 제고를 위해 200억원 규모의 자기주식 취득 신탁계약을 11일 체결했다. 계약 기간은 이날부터 내년 6월 11일까지 6개월이며, 신탁업자는 삼성증권이다. 이번 결정은 주가를 방어하는 동시에 AI(인공지능) 반도체...",
-   "url": "https://n.news.naver.com/mnews/article/293/0000094635",
-   "impact": "중립",
-   "auto": true
   }
  ],
  "code": "042700",

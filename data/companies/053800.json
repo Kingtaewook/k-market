@@ -283,7 +283,7 @@
  "name": "안랩",
  "market": "KOSDAQ",
  "tracked": true,
- "as_of": "2026-12-11",
+ "as_of": "2026-12-14",
  "history": [
   [
    "2025-12-04",
@@ -1492,6 +1492,16 @@
  ],
  "news": [
   {
+   "date": "2026-12-12",
+   "time": "11:42",
+   "title": "'AI 데이터센터'발 폭락장…삼전닉스에서 안랩으로 향한 시선 [주간 증...",
+   "source": "더스쿠프",
+   "summary": "# 국내 증시가 또다시 검은 금요일을 맞았다. 반등과 하락을 반복하던 코스피지수는 11일 하루 만에 5% 넘게 폭락하며 5100선을 내줬다. 미국 증시를 뒤흔든 인공지능(AI) 데이터센터 자금난 우려가 국내 증시에도 영향을 미쳤다. # AI 투자 우려에...",
+   "url": "https://n.news.naver.com/mnews/article/665/0000008759",
+   "impact": "주의",
+   "auto": true
+  },
+  {
    "date": "2026-12-11",
    "time": "15:03",
    "title": "외국계 순매수,도 상위종목(코스닥) 금액기준",
@@ -1543,17 +1553,6 @@
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%EC%95%88%EB%9E%A9%28053800%29%20%EC%86%8C%ED%8F%AD%20%EC%83%81%EC%8A%B9%EC%84%B8%20%2B4.68%25",
    "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-11",
-   "time": "09:23",
-   "title": "코스피, 미국발 '삭풍'에 장초반 4%대 급락…5,100대로 밀려(종합)",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EB%AF%B8%EA%B5%AD%EB%B0%9C%20%27%EC%82%AD%ED%92%8D%27%EC%97%90%20%EC%9E%A5%EC%B4%88%EB%B0%98%204%25%EB%8C%80%20%EA%B8%89%EB%9D%BD%E2%80%A65%2C100%EB%8C%80%EB%A1%9C%20%EB%B0%80%EB%A0%A4%28%EC%A2%85%ED%95%A9%29",
-   "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   }

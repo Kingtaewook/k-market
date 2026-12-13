@@ -1075,6 +1075,28 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-13",
+   "time": "23:00",
+   "title": "14조 베트남 방산시장에 부는 드론 열풍… 미·러 각축전 치열",
+   "source": "파이낸셜",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=14%EC%A1%B0%20%EB%B2%A0%ED%8A%B8%EB%82%A8%20%EB%B0%A9%EC%82%B0%EC%8B%9C%EC%9E%A5%EC%97%90%20%EB%B6%80%EB%8A%94%20%EB%93%9C%EB%A1%A0%20%EC%97%B4%ED%92%8D%E2%80%A6%20%EB%AF%B8%C2%B7%EB%9F%AC%20%EA%B0%81%EC%B6%95%EC%A0%84%20%EC%B9%98%EC%97%B4",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-13",
+   "time": "12:06",
+   "title": "지키려는 러시아, 뺏으려는 미국...베트남 방산 시장 '총성 없는 전쟁' [르포]",
+   "source": "파이낸셜",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A7%80%ED%82%A4%EB%A0%A4%EB%8A%94%20%EB%9F%AC%EC%8B%9C%EC%95%84%2C%20%EB%BA%8F%EC%9C%BC%EB%A0%A4%EB%8A%94%20%EB%AF%B8%EA%B5%AD...%EB%B2%A0%ED%8A%B8%EB%82%A8%20%EB%B0%A9%EC%82%B0%20%EC%8B%9C%EC%9E%A5%20%27%EC%B4%9D%EC%84%B1%20%EC%97%86%EB%8A%94%20%EC%A0%84%EC%9F%81%27%20%5B%EB%A5%B4%ED%8F%AC%5D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-11",
    "time": "14:52",
    "title": "대한항공, 20년 걸린 국산 전략 무인기…정부, 양산·수출 길 열어줘야",
@@ -1117,28 +1139,6 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-11",
-   "time": "09:10",
-   "title": "야생동물에 안전한 '생명의 길'…LIG D&A, 성남 생태통로 복원 지원",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%95%BC%EC%83%9D%EB%8F%99%EB%AC%BC%EC%97%90%20%EC%95%88%EC%A0%84%ED%95%9C%20%27%EC%83%9D%EB%AA%85%EC%9D%98%20%EA%B8%B8%27%E2%80%A6LIG%20D%26A%2C%20%EC%84%B1%EB%82%A8%20%EC%83%9D%ED%83%9C%ED%86%B5%EB%A1%9C%20%EB%B3%B5%EC%9B%90%20%EC%A7%80%EC%9B%90",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-11",
-   "time": "08:26",
-   "title": "LIG D&A, 성남시 야생동물 생태통로 복원 동참",
-   "source": "아시아 경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=LIG%20D%26A%2C%20%EC%84%B1%EB%82%A8%EC%8B%9C%20%EC%95%BC%EC%83%9D%EB%8F%99%EB%AC%BC%20%EC%83%9D%ED%83%9C%ED%86%B5%EB%A1%9C%20%EB%B3%B5%EC%9B%90%20%EB%8F%99%EC%B0%B8",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "079550",
@@ -1151,18 +1151,6 @@
    "title": "임원ㆍ주요주주특정증권등소유상황보고서",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000198",
    "impact": "중립"
-  },
-  {
-   "date": "2026-12-08",
-   "title": "주식등의대량보유상황보고서(일반)",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000035",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-12-08",
-   "title": "단일판매ㆍ공급계약체결(자율공시)",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800001",
-   "impact": "긍정"
   }
  ],
  "flows": [

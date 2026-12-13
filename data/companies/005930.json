@@ -1075,67 +1075,67 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-11",
-   "time": "15:46",
-   "title": "뉴욕발 한파에 외국인 엑소더스…코스피 5%대 폭락[fn마감시황]",
+   "date": "2026-12-14",
+   "time": "08:19",
+   "title": "삼성전자, 메모리 가격 하락 빨라진다…목표가 29만→27만원 하향",
    "source": "파이낸셜",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%89%B4%EC%9A%95%EB%B0%9C%20%ED%95%9C%ED%8C%8C%EC%97%90%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%97%91%EC%86%8C%EB%8D%94%EC%8A%A4%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%205%25%EB%8C%80%20%ED%8F%AD%EB%9D%BD%5Bfn%EB%A7%88%EA%B0%90%EC%8B%9C%ED%99%A9%5D",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%2C%20%EB%A9%94%EB%AA%A8%EB%A6%AC%20%EA%B0%80%EA%B2%A9%20%ED%95%98%EB%9D%BD%20%EB%B9%A8%EB%9D%BC%EC%A7%84%EB%8B%A4%E2%80%A6%EB%AA%A9%ED%91%9C%EA%B0%80%2029%EB%A7%8C%E2%86%9227%EB%A7%8C%EC%9B%90%20%ED%95%98%ED%96%A5",
    "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-11",
-   "time": "15:45",
-   "title": "삼성 반도체 기술 빼돌려 중국 진출까지 꿈꿨다…로펌 전 대표변호사 구속 기소 [세상&]",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EA%B8%B0%EC%88%A0%20%EB%B9%BC%EB%8F%8C%EB%A0%A4%20%EC%A4%91%EA%B5%AD%20%EC%A7%84%EC%B6%9C%EA%B9%8C%EC%A7%80%20%EA%BF%88%EA%BF%A8%EB%8B%A4%E2%80%A6%EB%A1%9C%ED%8E%8C%20%EC%A0%84%20%EB%8C%80%ED%91%9C%EB%B3%80%ED%98%B8%EC%82%AC%20%EA%B5%AC%EC%86%8D%20%EA%B8%B0%EC%86%8C%20%5B%EC%84%B8%EC%83%81%26%5D",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-11",
-   "time": "15:44",
-   "title": "삼성전자·세메스 기술 유출 혐의…대형로펌 前 대표 구속기소",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%C2%B7%EC%84%B8%EB%A9%94%EC%8A%A4%20%EA%B8%B0%EC%88%A0%20%EC%9C%A0%EC%B6%9C%20%ED%98%90%EC%9D%98%E2%80%A6%EB%8C%80%ED%98%95%EB%A1%9C%ED%8E%8C%20%E5%89%8D%20%EB%8C%80%ED%91%9C%20%EA%B5%AC%EC%86%8D%EA%B8%B0%EC%86%8C",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-11",
-   "time": "15:43",
-   "title": "코스피, 5%대 급락해 5000선으로 밀려…삼전닉스 동반 폭락",
-   "source": "한국경제",
-   "summary": "코스피지수가 11일 5%대 급락해 5000선으로 밀려났다. 반도체 대장주 삼성전자와 SK하이닉스는 동반 폭락했다. 코스닥지수도 3% 넘게 빠졌다. 이날 코스피지수는 전 거래일보다 286.77포인트(5.36%) 내린 5064.32를 기록했다. 코스피지수 급락에...",
-   "url": "https://n.news.naver.com/mnews/article/015/0005364766",
+   "date": "2026-12-14",
+   "time": "08:17",
+   "title": "삼성전자, 범용 메모리 가격 하락 앞당겨질 전망…HBM 주목-키움",
+   "source": "이데일리",
+   "summary": "키움증권은 삼성전자(005930)에 대해 PC와 스마트폰 수요 부진으로 4분기 실적이 기존 전망치를 밑돌고 범용 메모리 가격의 하락 전환 시점도 예상보다 앞당겨질 것으로 전망했다. 고대역폭메모리(HBM)의 실적 기여도 확대는 주가 저점 형성을...",
+   "url": "https://n.news.naver.com/mnews/article/018/0006424712",
    "impact": "주의",
    "auto": true
   },
   {
-   "date": "2026-12-11",
-   "time": "15:42",
-   "title": "아시아 증시 '검은 금요일'…韓·日·대만 동반 급락",
+   "date": "2026-12-14",
+   "time": "08:16",
+   "title": "국제유가 급락에 삼성전자·SK하이닉스 프리마켓서 3% 강세",
+   "source": "뉴스1",
+   "summary": "국제유가 급락에 투심이 개선되며 삼성전자(005930)와 SK하이닉스(000660)가 프리마켓 거래에서 3% 넘게 오르고 있다. 14일 오전 8시 2분 넥스트레이드 프리마켓 거래에서 삼성전자는 전 거래일 대비 3.24% 오른 18만 1600원에 거래 중이다....",
+   "url": "https://n.news.naver.com/mnews/article/421/0009342667",
+   "impact": "주의",
+   "auto": true
+  },
+  {
+   "date": "2026-12-14",
+   "time": "08:14",
+   "title": "LG전자, AI 냉각사업 가치 6조원…목표가 25만원 유지-iM",
+   "source": "이데일리",
+   "summary": "iM증권이 LG전자(066570)에 대해 투자의견 매수와 목표주가 25만원을 유지했다. 삼성전자의 경쟁사 모덱서스 인수를 계기로 AI 데이터센터 냉각솔루션 사업의 성장성이 부각된 가운데 LG전자의 관련 사업 가치가 5조~6조원에 이를 것으로 분석했다....",
+   "url": "https://n.news.naver.com/mnews/article/018/0006424710",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-14",
+   "time": "08:14",
+   "title": "\"삼성전자, 목표가 27만↓…범용메모리 하락 빨라\"-키움",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%22%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%2C%20%EB%AA%A9%ED%91%9C%EA%B0%80%2027%EB%A7%8C%E2%86%93%E2%80%A6%EB%B2%94%EC%9A%A9%EB%A9%94%EB%AA%A8%EB%A6%AC%20%ED%95%98%EB%9D%BD%20%EB%B9%A8%EB%9D%BC%22-%ED%82%A4%EC%9B%80",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-14",
+   "time": "08:14",
+   "title": "[마켓뷰] '5,000선 턱걸이' 코스피, 저가매수 힘입어 반등하나",
    "source": "연합뉴스",
-   "summary": "美 긴축·AI 자금난 부각…삼전·닉스·TSMC 등 반도체주 낙폭 커 11일 아시아 증시가 동반 급락하며 이른바 '검은 금요일'을 맞았다. 미국의 기준금리 인상에 따른 긴축 우려와 인공지능(AI) 자금난 이슈가 부각됐기 때문이다. 이날 오후 3시...",
-   "url": "https://n.news.naver.com/mnews/article/001/0016494384",
-   "impact": "주의",
-   "auto": true
-  },
-  {
-   "date": "2026-12-11",
-   "time": "15:41",
-   "title": "삼전닉스 와르르…'검은 금요일' 코스피 5.3% 폭락",
-   "source": "SBS Biz",
-   "summary": "코스피가 급락하며 결국 5100선을 내줬습니다. 미국의 추가 금리 인상 가능성과 AI 자금난이란 '이중고'에 빠진 영향인데요. 외국인과 기관이 쌍끌이 매도하면서 매도 사이드카도 발동됐습니다. 최윤하 기자, 코스피가 5% 넘게 급락했다고요?...",
-   "url": "https://n.news.naver.com/mnews/article/374/0000548902",
-   "impact": "주의",
-   "auto": true
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%A7%88%EC%BC%93%EB%B7%B0%5D%20%275%2C000%EC%84%A0%20%ED%84%B1%EA%B1%B8%EC%9D%B4%27%20%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%A0%80%EA%B0%80%EB%A7%A4%EC%88%98%20%ED%9E%98%EC%9E%85%EC%96%B4%20%EB%B0%98%EB%93%B1%ED%95%98%EB%82%98",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
   }
  ],
  "code": "005930",
@@ -1165,18 +1165,6 @@
    "date": "2026-12-09",
    "title": "타법인주식및출자증권취득결정(종속회사의주요경영사항)",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800009",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-12-07",
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000446",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-12-07",
-   "title": "조회공시요구(풍문또는보도)에대한답변(미확정)",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800533",
    "impact": "중립"
   }
  ],

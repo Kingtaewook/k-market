@@ -1072,6 +1072,17 @@
   {
    "date": "2026-12-11",
    "time": null,
+   "title": "소송등의제기ㆍ신청(일정금액이상의청구)",
+   "source": "DART 공시",
+   "summary": "HJ중공업",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800959",
+   "impact": "주의",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-11",
+   "time": null,
    "title": "[기재정정]단일판매ㆍ공급계약체결",
    "source": "DART 공시",
    "summary": "HJ중공업",
@@ -1079,6 +1090,27 @@
    "impact": "긍정",
    "auto": true,
    "kind": "공시"
+  },
+  {
+   "date": "2026-12-11",
+   "time": "21:57",
+   "title": "울산시·조선 3사, 조선산업 AI 기술 개발 협약",
+   "source": "KBS",
+   "summary": "울산시가 오늘(11일) 한국전자통신연구원과 HD현대중공업, 삼성중공업, HJ중공업 등과 조선산업의 인공지능 전환을 위한 업무협약을 맺었습니다. 참여 기관들은 조선소 작업 데이터와 숙련공의 기술을 표준화해 로봇이 용접과 철판 가공, 도장...",
+   "url": "https://n.news.naver.com/mnews/article/056/0012311853",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "time": "16:34",
+   "title": "(주)에이치제이중공업 소송등의제기ㆍ신청(일정금액 이상의 청구)",
+   "source": "거래소 공시",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EC%97%90%EC%9D%B4%EC%B9%98%EC%A0%9C%EC%9D%B4%EC%A4%91%EA%B3%B5%EC%97%85%20%EC%86%8C%EC%86%A1%EB%93%B1%EC%9D%98%EC%A0%9C%EA%B8%B0%E3%86%8D%EC%8B%A0%EC%B2%AD%28%EC%9D%BC%EC%A0%95%EA%B8%88%EC%95%A1%20%EC%9D%B4%EC%83%81%EC%9D%98%20%EC%B2%AD%EA%B5%AC%29",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
   },
   {
    "date": "2026-12-11",
@@ -1100,38 +1132,6 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-11",
-   "time": "10:17",
-   "title": "(주)에이치제이중공업 (정정)단일판매ㆍ공급계약체결",
-   "source": "거래소 공시",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EC%97%90%EC%9D%B4%EC%B9%98%EC%A0%9C%EC%9D%B4%EC%A4%91%EA%B3%B5%EC%97%85%20%28%EC%A0%95%EC%A0%95%29%EB%8B%A8%EC%9D%BC%ED%8C%90%EB%A7%A4%E3%86%8D%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD%EC%B2%B4%EA%B2%B0",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-11",
-   "time": "09:08",
-   "title": "울산시, 조선 3사와 물리적 AI 자율작업 기술 개발",
-   "source": "연합뉴스",
-   "summary": "HD현대·삼성·HJ중공업 참여…2030년까지 316억원 투입 울산시가 국내 조선 3사, 한국전자통신연구원(ETRI)과 손잡고 조선산업 인공지능(AI) 전환에 나선다. 시는 11일 울산과학기술원(UNIST) 파이오니어 캠퍼스에서 HD현대중공업, 삼성중공업, HJ중공업...",
-   "url": "https://n.news.naver.com/mnews/article/001/0016493148",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-11",
-   "time": "09:02",
-   "title": "한화오션(042660) -3.80%, HJ중공업 -3.24%, HD현대중공업 -3.02%, 삼성중공업 -2.53%, 대한조선 -1.94%",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98%28042660%29%20-3.80%25%2C%20HJ%EC%A4%91%EA%B3%B5%EC%97%85%20-3.24%25%2C%20HD%ED%98%84%EB%8C%80%EC%A4%91%EA%B3%B5%EC%97%85%20-3.02%25%2C%20%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85%20-2.",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "097230",
@@ -1139,6 +1139,12 @@
  "market": "KOSPI",
  "as_of": "2026-12-11",
  "disclosures": [
+  {
+   "date": "2026-12-11",
+   "title": "소송등의제기ㆍ신청(일정금액이상의청구)",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800959",
+   "impact": "주의"
+  },
   {
    "date": "2026-12-11",
    "title": "[기재정정]단일판매ㆍ공급계약체결",
@@ -1156,18 +1162,6 @@
    "title": "[기재정정]단일판매ㆍ공급계약체결",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800263",
    "impact": "긍정"
-  },
-  {
-   "date": "2026-12-07",
-   "title": "조회공시요구(풍문또는보도)에대한답변(미확정)",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800690",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-12-07",
-   "title": "조회공시요구(풍문또는보도)",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800473",
-   "impact": "중립"
   }
  ],
  "flows": [

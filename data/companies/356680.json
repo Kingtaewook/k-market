@@ -282,7 +282,7 @@
  "name": "엑스게이트",
  "market": "KOSDAQ",
  "tracked": true,
- "as_of": "2026-12-11",
+ "as_of": "2026-12-14",
  "disclosures": [
   {
    "date": "2026-12-04",
@@ -317,6 +317,49 @@
  ],
  "news": [
   {
+   "date": "2026-12-14",
+   "time": "08:19",
+   "title": "엑스게이트, 보안장비 교체 없이 양자내성암호 대응…핵심 특허 2건 출...",
+   "source": "머니투데이",
+   "summary": "네트워크 보안 전문기업 엑스게이트가 SSL 복호화 전용 솔루션 'AXGATE SSL INSIDE'를 앞세워 양자내성암호(PQC) 기반 차세대 네트워크 보안 시장 공략에 나선다고 14일 밝혔다. 양자컴퓨터 발전에 따른 보안 위협에 대비해 양자내성암호로의 전환이 주요...",
+   "url": "https://n.news.naver.com/mnews/article/008/0005454710",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-14",
+   "time": "07:00",
+   "title": "[넥스트 가비아] 데이터센터에 베팅한 가비아…쪼그라든 투자 여력",
+   "source": "딜사이트",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%84%A5%EC%8A%A4%ED%8A%B8%20%EA%B0%80%EB%B9%84%EC%95%84%5D%20%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0%EC%97%90%20%EB%B2%A0%ED%8C%85%ED%95%9C%20%EA%B0%80%EB%B9%84%EC%95%84%E2%80%A6%EC%AA%BC%EA%B7%B8%EB%9D%BC%EB%93%A0%20%ED%88%AC%EC%9E%90%20%EC%97%AC%EB%A0%A5",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-13",
+   "time": "18:40",
+   "title": "“내년 투자가 궁금해?” 다들 주목하는 키워드…‘보안’도 이젠 옥석 가리기가 중요 [투자360]",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%9C%EB%82%B4%EB%85%84%20%ED%88%AC%EC%9E%90%EA%B0%80%20%EA%B6%81%EA%B8%88%ED%95%B4%3F%E2%80%9D%20%EB%8B%A4%EB%93%A4%20%EC%A3%BC%EB%AA%A9%ED%95%98%EB%8A%94%20%ED%82%A4%EC%9B%8C%EB%93%9C%E2%80%A6%E2%80%98%EB%B3%B4%EC%95%88%E2%80%99%EB%8F%84%20%EC%9D%B4%EC%A0%A0%20%EC%98%A5%EC%84%9D%20%EA%B0%80%EB%A6%AC%EA%B8%B0%EA%B0%80%20%EC%A4%91%EC%9A%94%20%5B%ED%88%AC%EC%9E%90360%5D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-13",
+   "time": "18:32",
+   "title": "빅테크 암호체계 전환 급물살…국내 보안주 거래 몰렸다",
+   "source": "파이낸셜",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B9%85%ED%85%8C%ED%81%AC%20%EC%95%94%ED%98%B8%EC%B2%B4%EA%B3%84%20%EC%A0%84%ED%99%98%20%EA%B8%89%EB%AC%BC%EC%82%B4%E2%80%A6%EA%B5%AD%EB%82%B4%20%EB%B3%B4%EC%95%88%EC%A3%BC%20%EA%B1%B0%EB%9E%98%20%EB%AA%B0%EB%A0%B8%EB%8B%A4",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-11",
    "time": "11:30",
    "title": "[프라임라이브] \"반도체 흔들린 하루, 눌렸던 종목들이 반등을 받아냈다\"",
@@ -335,50 +378,6 @@
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%84%A5%EC%8A%A4%ED%8A%B8%20%EA%B0%80%EB%B9%84%EC%95%84%5D%20%EB%B3%B4%EC%95%88%20%27%EC%A0%81%EC%9E%90%27%C2%B7SW%20%27%EC%97%AD%EC%84%B1%EC%9E%A5%27%E2%80%A6%EC%8B%A4%EC%86%8D%20%EC%97%86%EB%8A%94%20%EC%82%AC%EC%97%85%20%EB%8B%A4%EA%B0%81%ED%99%94",
    "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "11:30",
-   "title": "[주식포차] \"반도체가 흔들린 자리, 2차전지와 철강이 받아냈다\"",
-   "source": "딜사이트",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%A3%BC%EC%8B%9D%ED%8F%AC%EC%B0%A8%5D%20%22%EB%B0%98%EB%8F%84%EC%B2%B4%EA%B0%80%20%ED%9D%94%EB%93%A4%EB%A6%B0%20%EC%9E%90%EB%A6%AC%2C%202%EC%B0%A8%EC%A0%84%EC%A7%80%EC%99%80%20%EC%B2%A0%EA%B0%95%EC%9D%B4%20%EB%B0%9B%EC%95%84%EB%83%88%EB%8B%A4%22",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "10:17",
-   "title": "[장중수급포착] 엑스게이트, 외국인/기관 동시 순매수… 주가 +2.81%",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20%EC%97%91%EC%8A%A4%EA%B2%8C%EC%9D%B4%ED%8A%B8%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8/%EA%B8%B0%EA%B4%80%20%EB%8F%99%EC%8B%9C%20%EC%88%9C%EB%A7%A4%EC%88%98%E2%80%A6%20%EC%A3%BC%EA%B0%80%20%2B2.81%25",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "10:10",
-   "title": "딜사이트S, ETF로 준비하는 ‘평생 연금 포트폴리오’… 박재호 전문가 전략 눈길",
-   "source": "딜사이트",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%94%9C%EC%82%AC%EC%9D%B4%ED%8A%B8S%2C%20ETF%EB%A1%9C%20%EC%A4%80%EB%B9%84%ED%95%98%EB%8A%94%20%E2%80%98%ED%8F%89%EC%83%9D%20%EC%97%B0%EA%B8%88%20%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4%E2%80%99%E2%80%A6%20%EB%B0%95%EC%9E%AC%ED%98%B8%20%EC%A0%84%EB%AC%B8%EA%B0%80%20%EC%A0%84%EB%9E%B5%20%EB%88%88%EA%B8%B8",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "09:31",
-   "title": "엑스게이트(356680) 상승폭 확대 +7.38%",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%91%EC%8A%A4%EA%B2%8C%EC%9D%B4%ED%8A%B8%28356680%29%20%EC%83%81%EC%8A%B9%ED%8F%AD%20%ED%99%95%EB%8C%80%20%2B7.38%25",
-   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   }
