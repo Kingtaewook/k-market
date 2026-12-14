@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 8827.0,
+   "op_income": -899.0,
+   "net_income": -688.0,
+   "op_margin": -0.1018,
+   "roe": -0.057,
+   "debt_ratio": 11.7058
+  },
+  {
    "period": "2026.06",
    "revenue": 9493.0,
    "op_income": 355.0,
@@ -35,32 +44,19 @@
    "op_margin": 0.0374,
    "roe": 0.07490000000000001,
    "debt_ratio": 13.9017
-  },
-  {
-   "period": "2025.06",
-   "revenue": 9078.0,
-   "op_income": 193.0,
-   "net_income": 128.0,
-   "op_margin": 0.0213,
-   "roe": 0.1709,
-   "debt_ratio": 13.9185
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 43.8,
+  "market_cap_eok": 43.9,
   "per": 7.95,
-  "pbr": 0.34,
-  "roe": 0.046,
-  "debt_ratio": 9.4056,
-  "op_margin": 0.0374
+  "pbr": 0.43,
+  "roe": -0.057,
+  "debt_ratio": 11.7058,
+  "op_margin": -0.1018
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-28",
-   6940.0
-  ],
   [
    "2025-12-05",
    7270.0
@@ -274,13 +270,17 @@
    5700.0
   ],
   [
-   "2026-12-07",
-   5700.0
+   "2026-12-11",
+   5780.0
+  ],
+  [
+   "2026-12-14",
+   5720.0
   ]
  ],
  "code": "000545",
  "name": "흥국화재우",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-12-07"
+ "as_of": "2026-12-14"
 }

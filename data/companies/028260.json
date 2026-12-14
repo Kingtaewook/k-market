@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-04",
-   240500.0
-  ],
-  [
    "2025-12-05",
    244000.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-11",
-   296500.0
+   303000.0
+  ],
+  [
+   "2026-12-14",
+   293500.0
   ]
  ],
  "price": {
-  "close": 296500.0,
-  "r1m": 0.036713286713286664,
-  "r3m": -0.19209809264305178,
-  "pos52": 0.18882175226586104,
+  "close": 293500.0,
+  "r1m": 0.024432809773123898,
+  "r3m": -0.16855524079320117,
+  "pos52": 0.1797583081570997,
   "hi52": 565000.0,
   "lo52": 234000.0,
-  "vol20": 284814.8,
-  "last_date": "2026-12-11"
+  "vol20": 286859.95,
+  "last_date": "2026-12-14"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 480827.0,
-  "per": 17.79,
-  "pbr": 0.55,
-  "dividend_yield": 0.009000000000000001,
+  "market_cap_eok": 475962.0,
+  "per": 17.61,
+  "pbr": 0.54,
+  "dividend_yield": 0.009399999999999999,
   "roe": 0.043,
   "debt_ratio": 0.45840000000000003,
   "op_margin": 0.09519999999999999,
-  "cns_per": 16.84,
+  "cns_per": 16.67,
   "cns_eps": 17607.0,
   "target": 484286.0,
   "recomm": 4.0
@@ -1076,67 +1076,65 @@
  "news": [
   {
    "date": "2026-12-14",
-   "time": "05:45",
-   "title": "‘빅10’ 건설사 절반 CEO 교체...젊어지고 기술통 떠올라",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%98%EB%B9%8510%E2%80%99%20%EA%B1%B4%EC%84%A4%EC%82%AC%20%EC%A0%88%EB%B0%98%20CEO%20%EA%B5%90%EC%B2%B4...%EC%A0%8A%EC%96%B4%EC%A7%80%EA%B3%A0%20%EA%B8%B0%EC%88%A0%ED%86%B5%20%EB%96%A0%EC%98%AC%EB%9D%BC",
+   "time": "15:09",
+   "title": "삼성물산, 공사비 '2조' 광주 신가동 재개발 품나…올해 목표 달성 청...",
+   "source": "더팩트",
+   "summary": "최고 29층, 공동주택 4718가구 규모 신가동 수주 시 연내 목표 13조원 돌파 삼성물산 건설부문이 올해 도시정비사업 수주 실적을 끌어올리기 위한 마지막 승부수로 광주 신가동 재개발 사업수주에 집중하고 있다. 회사는 광주 최대어로 꼽히는...",
+   "url": "https://n.news.naver.com/mnews/article/629/0000561475",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
+   "auto": true
   },
   {
-   "date": "2026-12-13",
-   "time": "22:21",
-   "title": "5천원 다이소부터 200만원대 명품까지…가격대 가리지 않는 경량 패딩 ‘인기’",
-   "source": "매일경제",
+   "date": "2026-12-14",
+   "time": "15:03",
+   "title": "외국계 순매수,도 상위종목(코스피) 금액기준",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=5%EC%B2%9C%EC%9B%90%20%EB%8B%A4%EC%9D%B4%EC%86%8C%EB%B6%80%ED%84%B0%20200%EB%A7%8C%EC%9B%90%EB%8C%80%20%EB%AA%85%ED%92%88%EA%B9%8C%EC%A7%80%E2%80%A6%EA%B0%80%EA%B2%A9%EB%8C%80%20%EA%B0%80%EB%A6%AC%EC%A7%80%20%EC%95%8A%EB%8A%94%20%EA%B2%BD%EB%9F%89%20%ED%8C%A8%EB%94%A9%20%E2%80%98%EC%9D%B8%EA%B8%B0%E2%80%99",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-13",
-   "time": "20:25",
-   "title": "재무통 지고 기술통 약진…60대서 50대로 세대교체도",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9E%AC%EB%AC%B4%ED%86%B5%20%EC%A7%80%EA%B3%A0%20%EA%B8%B0%EC%88%A0%ED%86%B5%20%EC%95%BD%EC%A7%84%E2%80%A660%EB%8C%80%EC%84%9C%2050%EB%8C%80%EB%A1%9C%20%EC%84%B8%EB%8C%80%EA%B5%90%EC%B2%B4%EB%8F%84",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-13",
-   "time": "18:00",
-   "title": "정책 기대감 업은 지주사…저PBR·주주환원 주목 주주환원 기대에 줄상승",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A0%95%EC%B1%85%20%EA%B8%B0%EB%8C%80%EA%B0%90%20%EC%97%85%EC%9D%80%20%EC%A7%80%EC%A3%BC%EC%82%AC%E2%80%A6%EC%A0%80PBR%C2%B7%EC%A3%BC%EC%A3%BC%ED%99%98%EC%9B%90%20%EC%A3%BC%EB%AA%A9%20%EC%A3%BC%EC%A3%BC%ED%99%98%EC%9B%90%20%EA%B8%B0%EB%8C%80%EC%97%90%20%EC%A4%84%EC%83%81%EC%8A%B9",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29%20%EA%B8%88%EC%95%A1%EA%B8%B0%EC%A4%80",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-12",
-   "time": "13:29",
-   "title": "장남은 UAE 파병 자원, 장녀는 구글 입사…이재용 자녀 이색 행보 눈길",
-   "source": "헤럴드경제",
+   "date": "2026-12-14",
+   "time": "14:34",
+   "title": "엘리엇 ISDS 패소한 정부, 법률비용 이자 58억원 추가 부담",
+   "source": "조선경제i",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9E%A5%EB%82%A8%EC%9D%80%20UAE%20%ED%8C%8C%EB%B3%91%20%EC%9E%90%EC%9B%90%2C%20%EC%9E%A5%EB%85%80%EB%8A%94%20%EA%B5%AC%EA%B8%80%20%EC%9E%85%EC%82%AC%E2%80%A6%EC%9D%B4%EC%9E%AC%EC%9A%A9%20%EC%9E%90%EB%85%80%20%EC%9D%B4%EC%83%89%20%ED%96%89%EB%B3%B4%20%EB%88%88%EA%B8%B8",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%98%EB%A6%AC%EC%97%87%20ISDS%20%ED%8C%A8%EC%86%8C%ED%95%9C%20%EC%A0%95%EB%B6%80%2C%20%EB%B2%95%EB%A5%A0%EB%B9%84%EC%9A%A9%20%EC%9D%B4%EC%9E%90%2058%EC%96%B5%EC%9B%90%20%EC%B6%94%EA%B0%80%20%EB%B6%80%EB%8B%B4",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-11",
-   "time": "18:40",
-   "title": "‘주가 누르기 방지법, 여기에 투자해야!’ 더 오를 종목이 있다…어디가 진짜 수혜? [투자360]",
-   "source": "헤럴드경제",
+   "date": "2026-12-14",
+   "time": "12:08",
+   "title": "오전장 기술적 분석 특징주 B(코스피)",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%98%EC%A3%BC%EA%B0%80%20%EB%88%84%EB%A5%B4%EA%B8%B0%20%EB%B0%A9%EC%A7%80%EB%B2%95%2C%20%EC%97%AC%EA%B8%B0%EC%97%90%20%ED%88%AC%EC%9E%90%ED%95%B4%EC%95%BC%21%E2%80%99%20%EB%8D%94%20%EC%98%A4%EB%A5%BC%20%EC%A2%85%EB%AA%A9%EC%9D%B4%20%EC%9E%88%EB%8B%A4%E2%80%A6%EC%96%B4%EB%94%94%EA%B0%80%20%EC%A7%84%EC%A7%9C%20%EC%88%98%ED%98%9C%3F%20%5B%ED%88%AC%EC%9E%90360%5D",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EC%A0%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-14",
+   "time": "11:56",
+   "title": "에버랜드 ‘홀리데이 위시’",
+   "source": "문화일보",
+   "summary": "삼성물산 리조트부문 에버랜드 모델들이 14일 겨울축제 ‘홀리데이 위시’를 홍보하는 포토존에서 인기 캐릭터 ‘먼작귀’를 소개하고 있다. 삼성물산 리조트부문 제공",
+   "url": "https://n.news.naver.com/mnews/article/021/0002839839",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-14",
+   "time": "09:01",
+   "title": "대우건설(047040) +4.22%, 현대건설 +3.74%, DL이앤씨 +3.85%, GS건설 +3.30%, 삼성물산 +1.35%",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%8C%80%EC%9A%B0%EA%B1%B4%EC%84%A4%28047040%29%20%2B4.22%25%2C%20%ED%98%84%EB%8C%80%EA%B1%B4%EC%84%A4%20%2B3.74%25%2C%20DL%EC%9D%B4%EC%95%A4%EC%94%A8%20%2B3.85%25%2C%20GS%EA%B1%B4%EC%84%A4%20%2B3.30%25%2C",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1144,7 +1142,7 @@
  "code": "028260",
  "name": "삼성물산",
  "market": "KOSPI",
- "as_of": "2026-12-11",
+ "as_of": "2026-12-14",
  "disclosures": [
   {
    "date": "2026-11-27",
@@ -1178,14 +1176,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-13",
-   -9467.0,
-   24358.0,
-   -14216.0,
-   286500.0,
-   0.3036
-  ],
   [
    "2026-11-16",
    -30218.0,
@@ -1337,6 +1327,14 @@
    -14887.0,
    312500.0,
    0.3006
+  ],
+  [
+   "2026-12-11",
+   -20503.0,
+   24413.0,
+   468.0,
+   303000.0,
+   0.3005
   ]
  ],
  "tracked": true

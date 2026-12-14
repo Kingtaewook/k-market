@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-04",
-   39850.0
-  ],
-  [
    "2025-12-05",
    41350.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-11",
-   48050.0
+   48750.0
+  ],
+  [
+   "2026-12-14",
+   48750.0
   ]
  ],
  "price": {
-  "close": 48050.0,
-  "r1m": -0.12952898550724634,
-  "r3m": -0.4399766899766899,
-  "pos52": 0.12936802973977696,
+  "close": 48750.0,
+  "r1m": -0.10550458715596334,
+  "r3m": -0.4175627240143369,
+  "pos52": 0.13977695167286244,
   "hi52": 106600.0,
   "lo52": 39350.0,
-  "vol20": 254874.65,
-  "last_date": "2026-12-11"
+  "vol20": 255254.05,
+  "last_date": "2026-12-14"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 18592.0,
-  "per": 4.4,
+  "market_cap_eok": 18863.0,
+  "per": 4.47,
   "pbr": 0.37,
-  "dividend_yield": 0.0179,
+  "dividend_yield": 0.018500000000000003,
   "roe": 0.0892,
   "debt_ratio": 0.7901,
   "op_margin": 0.0712,
-  "cns_per": 5.6,
+  "cns_per": 5.68,
   "cns_eps": 8587.0,
   "target": 81727.0,
   "recomm": 4.05
@@ -1076,71 +1076,73 @@
  "news": [
   {
    "date": "2026-12-14",
-   "time": "05:45",
-   "title": "‘빅10’ 건설사 절반 CEO 교체...젊어지고 기술통 떠올라",
-   "source": "서울경제",
+   "time": "15:41",
+   "title": "DL이앤씨 노조, '갑질 논란' 회장 직접 사과 요구",
+   "source": "YTN",
+   "summary": "DL이앤씨 노조가 사내 갑질 논란을 촉발한 이해욱 DL그룹 회장의 직접 사과와 노조가 참여하는 진상조사위원회 구성 등 요구 사항을 이행하라는 최후통첩을 보냈습니다. 민주노동 전국건설기업노조 DL이앤씨지부는 지난 11일 이 회장과 박상신...",
+   "url": "https://n.news.naver.com/mnews/article/052/0002446545",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-14",
+   "time": "15:33",
+   "title": "DL이앤씨노조, '갑질 논란' 회장에 \"직접 사과하라\"",
+   "source": "연합뉴스",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%98%EB%B9%8510%E2%80%99%20%EA%B1%B4%EC%84%A4%EC%82%AC%20%EC%A0%88%EB%B0%98%20CEO%20%EA%B5%90%EC%B2%B4...%EC%A0%8A%EC%96%B4%EC%A7%80%EA%B3%A0%20%EA%B8%B0%EC%88%A0%ED%86%B5%20%EB%96%A0%EC%98%AC%EB%9D%BC",
+   "url": "https://search.naver.com/search.naver?where=news&query=DL%EC%9D%B4%EC%95%A4%EC%94%A8%EB%85%B8%EC%A1%B0%2C%20%27%EA%B0%91%EC%A7%88%20%EB%85%BC%EB%9E%80%27%20%ED%9A%8C%EC%9E%A5%EC%97%90%20%22%EC%A7%81%EC%A0%91%20%EC%82%AC%EA%B3%BC%ED%95%98%EB%9D%BC%22",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-14",
-   "time": "00:08",
-   "title": "DL이앤씨 대표 ‘심야 소집’ 사과… 노조 “회장이 직접 나서라”",
-   "source": "국민일보",
-   "summary": "이해욱 DL그룹 회장의 ‘심야 소집’ 사태 2주 만에 박상신 DL이앤씨 대표이사가 공식 사과에 나섰지만 노조는 이 회장이 직접 사과해야 한다고 목소리를 높였다. 노조는 경영진의 폭언과 보복성 인사 등 사내 갑질과 부당처우 제보를 공개하며 피해...",
-   "url": "https://n.news.naver.com/mnews/article/005/0001890975",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-13",
-   "time": "20:25",
-   "title": "재무통 지고 기술통 약진…60대서 50대로 세대교체도",
-   "source": "서울경제",
+   "time": "15:03",
+   "title": "공정위, 대형 건설사 9곳 동시 조사…담합\u001a리베이트 의혹",
+   "source": "연합뉴스",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9E%AC%EB%AC%B4%ED%86%B5%20%EC%A7%80%EA%B3%A0%20%EA%B8%B0%EC%88%A0%ED%86%B5%20%EC%95%BD%EC%A7%84%E2%80%A660%EB%8C%80%EC%84%9C%2050%EB%8C%80%EB%A1%9C%20%EC%84%B8%EB%8C%80%EA%B5%90%EC%B2%B4%EB%8F%84",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B3%B5%EC%A0%95%EC%9C%84%2C%20%EB%8C%80%ED%98%95%20%EA%B1%B4%EC%84%A4%EC%82%AC%209%EA%B3%B3%20%EB%8F%99%EC%8B%9C%20%EC%A1%B0%EC%82%AC%E2%80%A6%EB%8B%B4%ED%95%A9%1A%EB%A6%AC%EB%B2%A0%EC%9D%B4%ED%8A%B8%20%EC%9D%98%ED%98%B9",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-13",
-   "time": "16:23",
-   "title": "DL이앤씨 ‘심야 소집’, 대표가 ‘대리 사과’…노조 “당사자 사과...",
-   "source": "국민일보",
-   "summary": "이해욱 DL그룹 회장의 ‘심야 소집’ 사태 2주 만에 박상신 DL이앤씨 대표이사가 공식 사과에 나섰지만 노조는 이 회장이 직접 사과해야 한다고 목소리를 높였다. 노조는 경영진의 폭언과 보복성 인사 등 사내 갑질과 부당처우 제보를 공개하며 피해...",
-   "url": "https://n.news.naver.com/mnews/article/005/0001890915",
+   "date": "2026-12-14",
+   "time": "14:21",
+   "title": "공정위, '재건축\u001a재개발 담합 등 혐의' 건설사 9곳 현장조사",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B3%B5%EC%A0%95%EC%9C%84%2C%20%27%EC%9E%AC%EA%B1%B4%EC%B6%95%1A%EC%9E%AC%EA%B0%9C%EB%B0%9C%20%EB%8B%B4%ED%95%A9%20%EB%93%B1%20%ED%98%90%EC%9D%98%27%20%EA%B1%B4%EC%84%A4%EC%82%AC%209%EA%B3%B3%20%ED%98%84%EC%9E%A5%EC%A1%B0%EC%82%AC",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-14",
+   "time": "10:26",
+   "title": "'e편한세상 센텀 리버루체' 주말 1만2000명 방문…22일 1순위 청약",
+   "source": "파이낸셜뉴스",
+   "summary": "DL이앤씨가 부산 해운대구에 공급하는 'e편한세상 센텀 리버루체'의 주택전시관을 열고 이달 청약을 받는다. 지난 11일 개관 이후 사흘간 약 1만2000명이 방문했다. 14일 DL이앤씨는 주택전시관에 전용면적 47㎡와 59㎡B형을 마련했다고 밝혔다. 47...",
+   "url": "https://n.news.naver.com/mnews/article/014/0005618652",
    "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-12-13",
-   "time": "15:39",
-   "title": "꿈쩍 않는 DL 회장…“브레이크 고장난 오너경영이 리스크 키워”",
-   "source": "이데일리",
-   "summary": "이해욱 DL그룹 회장의 이른바 ‘심야 소집 갑질’ 논란이 이어지는 가운데 박상신 DL이앤씨 대표이사가 공식 사과하고 재발 방지를 약속했다. 하지만 정작 논란의 당사자인 이 회장은 침묵을 이어가면서 그룹 전반의 조직문화와 지배구조를 살펴야...",
-   "url": "https://n.news.naver.com/mnews/article/018/0006424581",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-13",
-   "time": "09:29",
-   "title": "지하주차장 근무·퇴직 압박까지… DL이앤씨 노조, 직장내 부당행위 ...",
-   "source": "조선비즈",
-   "summary": "“회장 차 사고 직원 명의로 처리” 안전삐삐·휴대전화 열람 의혹도 제기 이해욱 DL그룹 회장의 직원 심야 소집 논란이 불거진 가운데 이 회사 내 불합리한 관행과 개인정보 침해 의혹 등이 담긴 DL이앤씨 직원들의 제보가 공개됐다....",
-   "url": "https://n.news.naver.com/mnews/article/366/0001211254",
-   "impact": "중립",
-   "auto": true
+   "date": "2026-12-14",
+   "time": "09:42",
+   "title": "손실 우려에 심야 소집도…DL이앤씨, 플랜트 사업 어떻길래",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%86%90%EC%8B%A4%20%EC%9A%B0%EB%A0%A4%EC%97%90%20%EC%8B%AC%EC%95%BC%20%EC%86%8C%EC%A7%91%EB%8F%84%E2%80%A6DL%EC%9D%B4%EC%95%A4%EC%94%A8%2C%20%ED%94%8C%EB%9E%9C%ED%8A%B8%20%EC%82%AC%EC%97%85%20%EC%96%B4%EB%96%BB%EA%B8%B8%EB%9E%98",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
   }
  ],
  "code": "375500",
  "name": "DL이앤씨",
  "market": "KOSPI",
- "as_of": "2026-12-11",
+ "as_of": "2026-12-14",
  "disclosures": [
   {
    "date": "2026-12-10",
@@ -1156,14 +1158,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-13",
-   -18218.0,
-   18449.0,
-   -1685.0,
-   54500.0,
-   0.23620000000000002
-  ],
   [
    "2026-11-16",
    -8211.0,
@@ -1315,6 +1309,14 @@
    -27198.0,
    49800.0,
    0.24489999999999998
+  ],
+  [
+   "2026-12-11",
+   1916.0,
+   19848.0,
+   -22401.0,
+   48750.0,
+   0.245
   ]
  ],
  "tracked": true

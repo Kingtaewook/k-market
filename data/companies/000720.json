@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-04",
-   68300.0
-  ],
-  [
    "2025-12-05",
    75100.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-11",
-   77600.0
+   78800.0
+  ],
+  [
+   "2026-12-14",
+   80200.0
   ]
  ],
  "price": {
-  "close": 77600.0,
-  "r1m": -0.09133489461358313,
-  "r3m": -0.424759080800593,
-  "pos52": 0.09783420463032114,
+  "close": 80200.0,
+  "r1m": -0.048635824436536135,
+  "r3m": -0.36095617529880475,
+  "pos52": 0.11725168035847648,
   "hi52": 198400.0,
   "lo52": 64500.0,
-  "vol20": 390544.8,
-  "last_date": "2026-12-11"
+  "vol20": 387592.7,
+  "last_date": "2026-12-14"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 86412.0,
-  "per": 19.7,
-  "pbr": 0.97,
-  "dividend_yield": 0.01,
+  "market_cap_eok": 89307.0,
+  "per": 20.36,
+  "pbr": 1.0,
+  "dividend_yield": 0.0103,
   "roe": 0.0518,
   "debt_ratio": 1.4953,
   "op_margin": 0.0355,
-  "cns_per": 19.85,
+  "cns_per": 20.52,
   "cns_eps": 3909.0,
   "target": 134682.0,
   "recomm": 3.95
@@ -1076,73 +1076,81 @@
  "news": [
   {
    "date": "2026-12-14",
-   "time": "07:00",
-   "title": "유럽도 뚫는 테슬라 FSD…국토부 규제 명분 '흔들'에 현대차 비상",
-   "source": "인베스트조선",
+   "time": null,
+   "title": "기타경영사항(자율공시)",
+   "source": "DART 공시",
+   "summary": "현대건설",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214800624",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-14",
+   "time": "15:37",
+   "title": "현대건설, 1.6조 규모 목동4단지 재건축 시공사 우선협상자 선정",
+   "source": "뉴스1",
+   "summary": "현대건설(000720)은 서울 양천구 목동4단지 재건축사업의 시공사 선정을 위한 우선협상대상자로 선정됐다고 14일 공시했다. 사업비는 약 1조 6389억 원이다. 현대건설은 올해 10월 목동10단지 시공권을 확보했다. 공사비 2조 6100억 원에 달하는...",
+   "url": "https://n.news.naver.com/mnews/article/421/0009344077",
+   "impact": "긍정",
+   "auto": true
+  },
+  {
+   "date": "2026-12-14",
+   "time": "15:13",
+   "title": "현대건설(주) 기타 경영사항(자율공시)",
+   "source": "거래소 공시",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9C%A0%EB%9F%BD%EB%8F%84%20%EB%9A%AB%EB%8A%94%20%ED%85%8C%EC%8A%AC%EB%9D%BC%20FSD%E2%80%A6%EA%B5%AD%ED%86%A0%EB%B6%80%20%EA%B7%9C%EC%A0%9C%20%EB%AA%85%EB%B6%84%20%27%ED%9D%94%EB%93%A4%27%EC%97%90%20%ED%98%84%EB%8C%80%EC%B0%A8%20%EB%B9%84%EC%83%81",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%98%84%EB%8C%80%EA%B1%B4%EC%84%A4%28%EC%A3%BC%29%20%EA%B8%B0%ED%83%80%20%EA%B2%BD%EC%98%81%EC%82%AC%ED%95%AD%28%EC%9E%90%EC%9C%A8%EA%B3%B5%EC%8B%9C%29",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-14",
-   "time": "05:45",
-   "title": "‘빅10’ 건설사 절반 CEO 교체...젊어지고 기술통 떠올라",
-   "source": "서울경제",
+   "time": "15:03",
+   "title": "공정위, 대형 건설사 9곳 동시 조사…담합\u001a리베이트 의혹",
+   "source": "연합뉴스",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%98%EB%B9%8510%E2%80%99%20%EA%B1%B4%EC%84%A4%EC%82%AC%20%EC%A0%88%EB%B0%98%20CEO%20%EA%B5%90%EC%B2%B4...%EC%A0%8A%EC%96%B4%EC%A7%80%EA%B3%A0%20%EA%B8%B0%EC%88%A0%ED%86%B5%20%EB%96%A0%EC%98%AC%EB%9D%BC",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B3%B5%EC%A0%95%EC%9C%84%2C%20%EB%8C%80%ED%98%95%20%EA%B1%B4%EC%84%A4%EC%82%AC%209%EA%B3%B3%20%EB%8F%99%EC%8B%9C%20%EC%A1%B0%EC%82%AC%E2%80%A6%EB%8B%B4%ED%95%A9%1A%EB%A6%AC%EB%B2%A0%EC%9D%B4%ED%8A%B8%20%EC%9D%98%ED%98%B9",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-13",
-   "time": "20:25",
-   "title": "재무통 지고 기술통 약진…60대서 50대로 세대교체도",
-   "source": "서울경제",
+   "date": "2026-12-14",
+   "time": "14:21",
+   "title": "공정위, '재건축\u001a재개발 담합 등 혐의' 건설사 9곳 현장조사",
+   "source": "연합뉴스",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9E%AC%EB%AC%B4%ED%86%B5%20%EC%A7%80%EA%B3%A0%20%EA%B8%B0%EC%88%A0%ED%86%B5%20%EC%95%BD%EC%A7%84%E2%80%A660%EB%8C%80%EC%84%9C%2050%EB%8C%80%EB%A1%9C%20%EC%84%B8%EB%8C%80%EA%B5%90%EC%B2%B4%EB%8F%84",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B3%B5%EC%A0%95%EC%9C%84%2C%20%27%EC%9E%AC%EA%B1%B4%EC%B6%95%1A%EC%9E%AC%EA%B0%9C%EB%B0%9C%20%EB%8B%B4%ED%95%A9%20%EB%93%B1%20%ED%98%90%EC%9D%98%27%20%EA%B1%B4%EC%84%A4%EC%82%AC%209%EA%B3%B3%20%ED%98%84%EC%9E%A5%EC%A1%B0%EC%82%AC",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-13",
-   "time": "18:48",
-   "title": "현대건설 \"20조 불가리아 원전 건설 성공해 유럽 입지 확대\"",
-   "source": "파이낸셜뉴스",
-   "summary": "현대건설이 총사업비 20조원 규모의 불가리아 코즐로두이 대형원전 설계·조달·시공(EPC) 본계약의 마지막 관문에 성큼 다가섰다. 유럽 표준에 맞춘 설계 고도화와 현지 에너지 밸류체인 전반으로 보폭을 넓히며 유럽 원전 시장의 핵심 교두보를...",
-   "url": "https://n.news.naver.com/mnews/article/014/0005618417",
+   "date": "2026-12-14",
+   "time": "11:17",
+   "title": "GS건설-㈜한진, 로봇배송 ‘맞손’",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=GS%EA%B1%B4%EC%84%A4-%E3%88%9C%ED%95%9C%EC%A7%84%2C%20%EB%A1%9C%EB%B4%87%EB%B0%B0%EC%86%A1%20%E2%80%98%EB%A7%9E%EC%86%90%E2%80%99",
    "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-13",
-   "time": "17:59",
-   "title": "현대건설, 불가리아 원전 추가 설계 계약",
-   "source": "한국경제",
-   "summary": "현대건설이 총사업비 20조원 규모의 불가리아 코즐로두이 신규 원전 건설사업에서 추가 설계계약(ESC+)을 맺었다. 본공사 수주를 위한 기반을 다지는 동시에 유럽 원전 시장 진출과 동유럽 후속 사업 확보에 한걸음 다가섰다는 평가다. 현대건설은...",
-   "url": "https://n.news.naver.com/mnews/article/015/0005365144",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-13",
-   "time": "16:58",
-   "title": "현대건설, 불가리아 원전 추가 설계 계약…본공사 수주 기반 강화",
-   "source": "아이뉴스24",
-   "summary": "현대건설이 불가리아 코즐로두이 원자력발전소 7·8호기 추가 설계 계약을 체결하며 본공사 추진을 위한 기술적·사업적 기반 강화에 나섰다. 현대건설은 지난 11일(현지시간) 불가리아 소피아 에너지부 청사에서 불가리아 원자력공사(KNPP-NB)와...",
-   "url": "https://n.news.naver.com/mnews/article/031/0001083537",
-   "impact": "긍정",
-   "auto": true
+   "auto": true,
+   "kind": "뉴스"
   }
  ],
  "code": "000720",
  "name": "현대건설",
  "market": "KOSPI",
- "as_of": "2026-12-11",
+ "as_of": "2026-12-14",
  "disclosures": [
+  {
+   "date": "2026-12-14",
+   "title": "기타경영사항(자율공시)",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214800624",
+   "impact": "중립"
+  },
   {
    "date": "2026-12-10",
    "title": "[기재정정]영업정지(종속회사의주요경영사항)",
@@ -1151,14 +1159,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-13",
-   -66751.0,
-   94674.0,
-   -27671.0,
-   84300.0,
-   0.2633
-  ],
   [
    "2026-11-16",
    9116.0,
@@ -1310,6 +1310,14 @@
    3851.0,
    80300.0,
    0.2663
+  ],
+  [
+   "2026-12-11",
+   -1459.0,
+   6290.0,
+   -6000.0,
+   78800.0,
+   0.2664
   ]
  ],
  "tracked": true

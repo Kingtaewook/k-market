@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-04",
-   430000.0
-  ],
-  [
    "2025-12-05",
    426000.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-11",
-   453500.0
+   457000.0
+  ],
+  [
+   "2026-12-14",
+   474500.0
   ]
  ],
  "price": {
-  "close": 453500.0,
-  "r1m": -0.07637474541751532,
-  "r3m": -0.022629310344827624,
-  "pos52": 0.4391304347826087,
+  "close": 474500.0,
+  "r1m": 0.014973262032085488,
+  "r3m": 0.012806830309498363,
+  "pos52": 0.5,
   "hi52": 647000.0,
   "lo52": 302000.0,
-  "vol20": 93289.95,
-  "last_date": "2026-12-11"
+  "vol20": 93272.0,
+  "last_date": "2026-12-14"
  },
  "quarters": [
   {
@@ -1059,21 +1059,75 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 57711.0,
-  "per": 30.71,
-  "pbr": 4.21,
-  "dividend_yield": 0.0042,
+  "market_cap_eok": 60383.0,
+  "per": 32.14,
+  "pbr": 4.4,
+  "dividend_yield": 0.0044,
   "roe": 0.1482,
   "debt_ratio": 0.42729999999999996,
   "op_margin": 0.1002,
-  "cns_per": 16.92,
-  "cns_eps": 26802.0,
-  "target": 678750.0,
+  "cns_per": 17.57,
+  "cns_eps": 27005.0,
+  "target": 677647.0,
   "recomm": 4.0
  },
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-14",
+   "time": "15:05",
+   "title": "에페, 출시 첫 달 6.5만개 공급…위고비의 79%",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%90%ED%8E%98%2C%20%EC%B6%9C%EC%8B%9C%20%EC%B2%AB%20%EB%8B%AC%206.5%EB%A7%8C%EA%B0%9C%20%EA%B3%B5%EA%B8%89%E2%80%A6%EC%9C%84%EA%B3%A0%EB%B9%84%EC%9D%98%2079%25",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-14",
+   "time": "12:02",
+   "title": "한미약품, 'R&D통' 최인영 물망 속 이르면 이번주 새 대표 결정",
+   "source": "아시아경제",
+   "summary": "대주주 간 경영권 다툼으로 내홍에 휩싸인 한미약품의 새 대표이사로 연구개발(R&D) 전문가인 최인영 미래성장부문장(부사장·사진)이 안팎에서 유력하게 거명된다. 경영권 다툼에서 한 발 떨어져 신약 개발에 매진해 온 그가 대표에 오르면 장기간...",
+   "url": "https://n.news.naver.com/mnews/article/277/0005855979",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-14",
+   "time": "10:57",
+   "title": "K비만약 ‘에페’ 첫달 6.5만개 풀렸다…마운자로 성적표의 30% 수준",
+   "source": "매일경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=K%EB%B9%84%EB%A7%8C%EC%95%BD%20%E2%80%98%EC%97%90%ED%8E%98%E2%80%99%20%EC%B2%AB%EB%8B%AC%206.5%EB%A7%8C%EA%B0%9C%20%ED%92%80%EB%A0%B8%EB%8B%A4%E2%80%A6%EB%A7%88%EC%9A%B4%EC%9E%90%EB%A1%9C%20%EC%84%B1%EC%A0%81%ED%91%9C%EC%9D%98%2030%25%20%EC%88%98%EC%A4%80",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-14",
+   "time": "10:03",
+   "title": "[기로에 선 한미약품-上] 올해만 두 번째 수장 교체…내년 주총 격돌할까",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EA%B8%B0%EB%A1%9C%EC%97%90%20%EC%84%A0%20%ED%95%9C%EB%AF%B8%EC%95%BD%ED%92%88-%E4%B8%8A%5D%20%EC%98%AC%ED%95%B4%EB%A7%8C%20%EB%91%90%20%EB%B2%88%EC%A7%B8%20%EC%88%98%EC%9E%A5%20%EA%B5%90%EC%B2%B4%E2%80%A6%EB%82%B4%EB%85%84%20%EC%A3%BC%EC%B4%9D%20%EA%B2%A9%EB%8F%8C%ED%95%A0%EA%B9%8C",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-14",
+   "time": "10:03",
+   "title": "[기로에 선 한미약품-下] '5조 기술수출' 가린 내부 균열",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EA%B8%B0%EB%A1%9C%EC%97%90%20%EC%84%A0%20%ED%95%9C%EB%AF%B8%EC%95%BD%ED%92%88-%E4%B8%8B%5D%20%275%EC%A1%B0%20%EA%B8%B0%EC%88%A0%EC%88%98%EC%B6%9C%27%20%EA%B0%80%EB%A6%B0%20%EB%82%B4%EB%B6%80%20%EA%B7%A0%EC%97%B4",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-14",
    "time": "06:00",
@@ -1084,66 +1138,12 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-14",
-   "time": "06:00",
-   "title": "[단독] K비만약 ‘에페’ 상륙 첫달…위고비·마운자로 수입·공급량 줄었다",
-   "source": "조선경제i",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%8B%A8%EB%8F%85%5D%20K%EB%B9%84%EB%A7%8C%EC%95%BD%20%E2%80%98%EC%97%90%ED%8E%98%E2%80%99%20%EC%83%81%EB%A5%99%20%EC%B2%AB%EB%8B%AC%E2%80%A6%EC%9C%84%EA%B3%A0%EB%B9%84%C2%B7%EB%A7%88%EC%9A%B4%EC%9E%90%EB%A1%9C%20%EC%88%98%EC%9E%85%C2%B7%EA%B3%B5%EA%B8%89%EB%9F%89%20%EC%A4%84%EC%97%88%EB%8B%A4",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-14",
-   "time": "01:30",
-   "title": "'이러다 다 털린다' 난리…주가 16% 치솟은 회사 정체 [한경우의 돈 되는 데이터]",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%27%EC%9D%B4%EB%9F%AC%EB%8B%A4%20%EB%8B%A4%20%ED%84%B8%EB%A6%B0%EB%8B%A4%27%20%EB%82%9C%EB%A6%AC%E2%80%A6%EC%A3%BC%EA%B0%80%2016%25%20%EC%B9%98%EC%86%9F%EC%9D%80%20%ED%9A%8C%EC%82%AC%20%EC%A0%95%EC%B2%B4%20%5B%ED%95%9C%EA%B2%BD%EC%9A%B0%EC%9D%98%20%EB%8F%88%20%EB%90%98%EB%8A%94%20%EB%8D%B0%EC%9D%B4%ED%84%B0%5D",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-13",
-   "time": "17:45",
-   "title": "영업맨 대신 연구맨…변화하는 제약사 CEO 공식",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%81%EC%97%85%EB%A7%A8%20%EB%8C%80%EC%8B%A0%20%EC%97%B0%EA%B5%AC%EB%A7%A8%E2%80%A6%EB%B3%80%ED%99%94%ED%95%98%EB%8A%94%20%EC%A0%9C%EC%95%BD%EC%82%AC%20CEO%20%EA%B3%B5%EC%8B%9D",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-13",
-   "time": "14:23",
-   "title": "‘제약사의 꽃’ 영업서 R&D로…달라진 CEO의 조건 [한태희의 바이오픽]",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%98%EC%A0%9C%EC%95%BD%EC%82%AC%EC%9D%98%20%EA%BD%83%E2%80%99%20%EC%98%81%EC%97%85%EC%84%9C%20R%26D%EB%A1%9C%E2%80%A6%EB%8B%AC%EB%9D%BC%EC%A7%84%20CEO%EC%9D%98%20%EC%A1%B0%EA%B1%B4%20%5B%ED%95%9C%ED%83%9C%ED%9D%AC%EC%9D%98%20%EB%B0%94%EC%9D%B4%EC%98%A4%ED%94%BD%5D",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-13",
-   "time": "14:18",
-   "title": "한미약품 차기 대표 이번 주 결정되나... 대주주 간 지분 경쟁도 치열",
-   "source": "한국일보",
-   "summary": "황상연 한미약품 대표가 취임 9개월 만에 물러나기로 하면서 한미약품이 이르면 이번 주 이사회를 열어 차기 대표를 선임할 것으로 보인다. 올해에만 두 번째 수장 교체다. 잠잠해지는 듯했던 대주주 간 갈등도 다시 불거지는 모양새다. 13일 제약업계에...",
-   "url": "https://n.news.naver.com/mnews/article/469/0000971090",
-   "impact": "중립",
-   "auto": true
   }
  ],
  "code": "128940",
  "name": "한미약품",
  "market": "KOSPI",
- "as_of": "2026-12-11",
+ "as_of": "2026-12-14",
  "disclosures": [
   {
    "date": "2026-11-25",
@@ -1177,14 +1177,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-13",
-   14249.0,
-   15427.0,
-   -29343.0,
-   467500.0,
-   0.1112
-  ],
   [
    "2026-11-16",
    16874.0,
@@ -1336,6 +1328,14 @@
    -12891.0,
    475000.0,
    0.1082
+  ],
+  [
+   "2026-12-11",
+   3992.0,
+   -12518.0,
+   8569.0,
+   457000.0,
+   0.10830000000000001
   ]
  ],
  "tracked": true

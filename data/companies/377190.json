@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 763.0,
+   "op_income": 719.0,
+   "net_income": 693.0,
+   "op_margin": 0.9412999999999999,
+   "roe": 0.1893,
+   "debt_ratio": 1.2497
+  },
+  {
    "period": "2026.06",
    "revenue": 148.0,
    "op_income": 104.0,
@@ -35,33 +44,20 @@
    "op_margin": 0.5602,
    "roe": 0.0196,
    "debt_ratio": 1.8708
-  },
-  {
-   "period": "2025.06",
-   "revenue": 132.0,
-   "op_income": 76.0,
-   "net_income": 19.0,
-   "op_margin": 0.5795,
-   "roe": 0.0222,
-   "debt_ratio": 1.8737000000000001
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1586.0,
-  "per": 17.42,
-  "pbr": 0.44,
-  "dividend_yield": 0.1827,
-  "roe": 0.0253,
-  "debt_ratio": 2.0075,
-  "op_margin": 0.7068000000000001
+  "market_cap_eok": 1454.0,
+  "per": 2.24,
+  "pbr": 0.38,
+  "dividend_yield": 0.203,
+  "roe": 0.1893,
+  "debt_ratio": 1.2497,
+  "op_margin": 0.9412999999999999
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-28",
-   3620.0
-  ],
   [
    "2025-12-05",
    3750.0
@@ -275,13 +271,17 @@
    1828.0
   ],
   [
-   "2026-12-07",
-   1794.0
+   "2026-12-11",
+   1633.0
+  ],
+  [
+   "2026-12-14",
+   1645.0
   ]
  ],
  "code": "377190",
  "name": "디앤디플랫폼리츠",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-12-07"
+ "as_of": "2026-12-14"
 }

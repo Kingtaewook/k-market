@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-04",
-   1667067.0
-  ],
-  [
    "2025-12-05",
    1628368.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-11",
-   1447000.0
+   1449000.0
+  ],
+  [
+   "2026-12-14",
+   1520000.0
   ]
  ],
  "price": {
-  "close": 1447000.0,
-  "r1m": 0.0076601671309193264,
-  "r3m": 0.03054824169383097,
-  "pos52": 0.36144402363868255,
+  "close": 1520000.0,
+  "r1m": 0.07725017717930549,
+  "r3m": 0.09257644620822059,
+  "pos52": 0.45028380049263483,
   "hi52": 1971704.0,
   "lo52": 1150000.0,
-  "vol20": 58501.35,
-  "last_date": "2026-12-11"
+  "vol20": 59706.75,
+  "last_date": "2026-12-14"
  },
  "quarters": [
   {
@@ -1059,13 +1059,13 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 702677.0,
-  "per": 39.33,
-  "pbr": 7.76,
+  "market_cap_eok": 738126.0,
+  "per": 41.31,
+  "pbr": 8.16,
   "roe": 0.1726,
   "debt_ratio": 0.4581,
   "op_margin": 0.42950000000000005,
-  "cns_per": 36.94,
+  "cns_per": 38.81,
   "cns_eps": 39168.0,
   "target": 1944444.0,
   "recomm": 4.0
@@ -1075,67 +1075,66 @@
  "news": [
   {
    "date": "2026-12-14",
-   "time": "07:00",
-   "title": "K제약?바이오 기업 ‘AX 속도전’…컨트롤타워 세우고 조직 재정비",
-   "source": "서울경제",
+   "time": "15:48",
+   "title": "코스피, 1%대 올라 5100선 회복…외국인은 7거래일째 팔았다",
+   "source": "한국경제신문",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=K%EC%A0%9C%EC%95%BD%3F%EB%B0%94%EC%9D%B4%EC%98%A4%20%EA%B8%B0%EC%97%85%20%E2%80%98AX%20%EC%86%8D%EB%8F%84%EC%A0%84%E2%80%99%E2%80%A6%EC%BB%A8%ED%8A%B8%EB%A1%A4%ED%83%80%EC%9B%8C%20%EC%84%B8%EC%9A%B0%EA%B3%A0%20%EC%A1%B0%EC%A7%81%20%EC%9E%AC%EC%A0%95%EB%B9%84",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%201%25%EB%8C%80%20%EC%98%AC%EB%9D%BC%205100%EC%84%A0%20%ED%9A%8C%EB%B3%B5%E2%80%A6%EC%99%B8%EA%B5%AD%EC%9D%B8%EC%9D%80%207%EA%B1%B0%EB%9E%98%EC%9D%BC%EC%A7%B8%20%ED%8C%94%EC%95%98%EB%8B%A4",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-14",
-   "time": "01:30",
-   "title": "'이러다 다 털린다' 난리…주가 16% 치솟은 회사 정체 [한경우의 돈 되는 데이터]",
-   "source": "한국경제신문",
+   "time": "14:52",
+   "title": "[K-빅바이오 동행]④ 싸토리우스 유치 6년…양사 공급망 재편 가시권",
+   "source": "블로터",
+   "summary": "삼성바이오로직스와 셀트리온이 6년 전 투자 유치에 힘을 보탠 독일 원부자재 기업 싸토리우스의 국내 생산기반 확보를 눈앞에 두고 있다. 양사가 의약품 생산능력을 확충하는 동안 송도 프로젝트의 공사 진행률은 78%를 넘어섰다. 기존 거래기업의...",
+   "url": "https://n.news.naver.com/mnews/article/293/0000094732",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-14",
+   "time": "11:29",
+   "title": "“바이오시밀러·CDMO·톡신 주도 내년 의약품 수출 130억弗 전망”",
+   "source": "헤럴드경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%27%EC%9D%B4%EB%9F%AC%EB%8B%A4%20%EB%8B%A4%20%ED%84%B8%EB%A6%B0%EB%8B%A4%27%20%EB%82%9C%EB%A6%AC%E2%80%A6%EC%A3%BC%EA%B0%80%2016%25%20%EC%B9%98%EC%86%9F%EC%9D%80%20%ED%9A%8C%EC%82%AC%20%EC%A0%95%EC%B2%B4%20%5B%ED%95%9C%EA%B2%BD%EC%9A%B0%EC%9D%98%20%EB%8F%88%20%EB%90%98%EB%8A%94%20%EB%8D%B0%EC%9D%B4%ED%84%B0%5D",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%9C%EB%B0%94%EC%9D%B4%EC%98%A4%EC%8B%9C%EB%B0%80%EB%9F%AC%C2%B7CDMO%C2%B7%ED%86%A1%EC%8B%A0%20%EC%A3%BC%EB%8F%84%20%EB%82%B4%EB%85%84%20%EC%9D%98%EC%95%BD%ED%92%88%20%EC%88%98%EC%B6%9C%20130%EC%96%B5%E5%BC%97%20%EC%A0%84%EB%A7%9D%E2%80%9D",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-11",
-   "time": "19:18",
-   "title": "5% 폭락한 코스피, 외국인 2.7조 ‘팔자’에 5060선 추락 [마켓시그널]",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=5%25%20%ED%8F%AD%EB%9D%BD%ED%95%9C%20%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%202.7%EC%A1%B0%20%E2%80%98%ED%8C%94%EC%9E%90%E2%80%99%EC%97%90%205060%EC%84%A0%20%EC%B6%94%EB%9D%BD%20%5B%EB%A7%88%EC%BC%93%EC%8B%9C%EA%B7%B8%EB%84%90%5D",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-11",
-   "time": "16:21",
-   "title": "코스피, AI 투자 불안에 5000선 위태…외국인 2.7조 '팔자'",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20AI%20%ED%88%AC%EC%9E%90%20%EB%B6%88%EC%95%88%EC%97%90%205000%EC%84%A0%20%EC%9C%84%ED%83%9C%E2%80%A6%EC%99%B8%EA%B5%AD%EC%9D%B8%202.7%EC%A1%B0%20%27%ED%8C%94%EC%9E%90%27",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-11",
-   "time": "16:19",
-   "title": "\"이대로 연말까지 버텨야 하나\"…코스피 5% 급락, 다음 주가 고비",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%22%EC%9D%B4%EB%8C%80%EB%A1%9C%20%EC%97%B0%EB%A7%90%EA%B9%8C%EC%A7%80%20%EB%B2%84%ED%85%A8%EC%95%BC%20%ED%95%98%EB%82%98%22%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%205%25%20%EA%B8%89%EB%9D%BD%2C%20%EB%8B%A4%EC%9D%8C%20%EC%A3%BC%EA%B0%80%20%EA%B3%A0%EB%B9%84",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-11",
-   "time": "15:59",
-   "title": "'검은 금요일'…코스피, AI 자금 조달 우려에 5.36% 급락 5,064(종합)",
+   "date": "2026-12-14",
+   "time": "11:09",
+   "title": "코스피, 1%대 상승하며 5,100선에서 등락…코스닥 3%대↑",
    "source": "연합뉴스",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%27%EA%B2%80%EC%9D%80%20%EA%B8%88%EC%9A%94%EC%9D%BC%27%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20AI%20%EC%9E%90%EA%B8%88%20%EC%A1%B0%EB%8B%AC%20%EC%9A%B0%EB%A0%A4%EC%97%90%205.36%25%20%EA%B8%89%EB%9D%BD%205%2C064%28%EC%A2%85%ED%95%A9%29",
-   "impact": "주의",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%201%25%EB%8C%80%20%EC%83%81%EC%8A%B9%ED%95%98%EB%A9%B0%205%2C100%EC%84%A0%EC%97%90%EC%84%9C%20%EB%93%B1%EB%9D%BD%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%203%25%EB%8C%80%E2%86%91",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-14",
+   "time": "10:18",
+   "title": "개인·외국인 매도에도 코스피 5100선 회복…코스닥도 3%대↑[투자360]",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B0%9C%EC%9D%B8%C2%B7%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EB%A7%A4%EB%8F%84%EC%97%90%EB%8F%84%20%EC%BD%94%EC%8A%A4%ED%94%BC%205100%EC%84%A0%20%ED%9A%8C%EB%B3%B5%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EB%8F%84%203%25%EB%8C%80%E2%86%91%5B%ED%88%AC%EC%9E%90360%5D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-14",
+   "time": "09:32",
+   "title": "코스피, 1%대 반등해 5,100선 회복…코스닥 2~3%대↑(종합)",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%201%25%EB%8C%80%20%EB%B0%98%EB%93%B1%ED%95%B4%205%2C100%EC%84%A0%20%ED%9A%8C%EB%B3%B5%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%202~3%25%EB%8C%80%E2%86%91%28%EC%A2%85%ED%95%A9%29",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1143,7 +1142,7 @@
  "code": "207940",
  "name": "삼성바이오로직스",
  "market": "KOSPI",
- "as_of": "2026-12-11",
+ "as_of": "2026-12-14",
  "disclosures": [
   {
    "date": "2026-11-25",
@@ -1177,14 +1176,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-13",
-   -1976.0,
-   -3895.0,
-   5812.0,
-   1411000.0,
-   0.12539999999999998
-  ],
   [
    "2026-11-16",
    -307.0,
@@ -1335,6 +1326,14 @@
    11525.0,
    -10989.0,
    1451000.0,
+   0.1252
+  ],
+  [
+   "2026-12-11",
+   1338.0,
+   5509.0,
+   -6985.0,
+   1449000.0,
    0.1252
   ]
  ],

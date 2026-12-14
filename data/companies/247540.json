@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-04",
-   155414.0
-  ],
-  [
    "2025-12-05",
    157186.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-11",
-   93300.0
+   95200.0
+  ],
+  [
+   "2026-12-14",
+   98200.0
   ]
  ],
  "price": {
-  "close": 93300.0,
-  "r1m": 0.01193058568329719,
-  "r3m": -0.15412511332728918,
-  "pos52": 0.10016214092425861,
+  "close": 98200.0,
+  "r1m": 0.0708833151581243,
+  "r3m": -0.051207729468599084,
+  "pos52": 0.1272778586330358,
   "hi52": 255907.0,
   "lo52": 75200.0,
-  "vol20": 389824.8,
-  "last_date": "2026-12-11"
+  "vol20": 387100.85,
+  "last_date": "2026-12-14"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 100513.0,
-  "per": 840.54,
-  "pbr": 5.72,
-  "dividend_yield": 0.001,
+  "market_cap_eok": 105792.0,
+  "per": 884.68,
+  "pbr": 6.02,
+  "dividend_yield": 0.0011,
   "roe": 0.0067,
   "debt_ratio": 1.5709,
   "op_margin": 0.0215,
-  "cns_per": -790.68,
+  "cns_per": -832.2,
   "cns_eps": -118.0,
   "target": 130786.0,
   "recomm": 3.86
@@ -1075,67 +1075,67 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-11",
-   "time": "17:54",
-   "title": "\"적자\" \"흑자\" 엇갈린 에코프로비엠 전망치",
-   "source": "한국경제",
-   "summary": "한국경제신문의 투자 전문 유료 플랫폼 '한경 프리미엄9'에 실린 기사입니다. 한경 프리미엄9(www.hankyung.com/premium9)을 구독하시면 더 많은 주식 투자 기사를 찾아볼 수 있습니다. 코스닥시장 시가총액 3위인 에코프로비엠의 올 4분기 실적을 두고...",
-   "url": "https://n.news.naver.com/mnews/article/015/0005364842",
-   "impact": "주의",
+   "date": "2026-12-14",
+   "time": "12:04",
+   "title": "ESS용 전해액 출하 늘고도 회생 신청한 엔켐…이차전지 소재株 재무 부담 여전",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=ESS%EC%9A%A9%20%EC%A0%84%ED%95%B4%EC%95%A1%20%EC%B6%9C%ED%95%98%20%EB%8A%98%EA%B3%A0%EB%8F%84%20%ED%9A%8C%EC%83%9D%20%EC%8B%A0%EC%B2%AD%ED%95%9C%20%EC%97%94%EC%BC%90%E2%80%A6%EC%9D%B4%EC%B0%A8%EC%A0%84%EC%A7%80%20%EC%86%8C%EC%9E%AC%E6%A0%AA%20%EC%9E%AC%EB%AC%B4%20%EB%B6%80%EB%8B%B4%20%EC%97%AC%EC%A0%84",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-14",
+   "time": "11:30",
+   "title": "[프라임라이브] \"반도체 흔들린 하루, 눌렸던 종목들이 반등을 받아냈다\"",
+   "source": "딜사이트",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%94%84%EB%9D%BC%EC%9E%84%EB%9D%BC%EC%9D%B4%EB%B8%8C%5D%20%22%EB%B0%98%EB%8F%84%EC%B2%B4%20%ED%9D%94%EB%93%A4%EB%A6%B0%20%ED%95%98%EB%A3%A8%2C%20%EB%88%8C%EB%A0%B8%EB%8D%98%20%EC%A2%85%EB%AA%A9%EB%93%A4%EC%9D%B4%20%EB%B0%98%EB%93%B1%EC%9D%84%20%EB%B0%9B%EC%95%84%EB%83%88%EB%8B%A4%22",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-14",
+   "time": "11:09",
+   "title": "코스피, 1%대 상승하며 5,100선에서 등락…코스닥 3%대↑",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%201%25%EB%8C%80%20%EC%83%81%EC%8A%B9%ED%95%98%EB%A9%B0%205%2C100%EC%84%A0%EC%97%90%EC%84%9C%20%EB%93%B1%EB%9D%BD%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%203%25%EB%8C%80%E2%86%91",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-14",
+   "time": "10:18",
+   "title": "개인·외국인 매도에도 코스피 5100선 회복…코스닥도 3%대↑[투자360]",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B0%9C%EC%9D%B8%C2%B7%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EB%A7%A4%EB%8F%84%EC%97%90%EB%8F%84%20%EC%BD%94%EC%8A%A4%ED%94%BC%205100%EC%84%A0%20%ED%9A%8C%EB%B3%B5%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EB%8F%84%203%25%EB%8C%80%E2%86%91%5B%ED%88%AC%EC%9E%90360%5D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-14",
+   "time": "09:45",
+   "title": "[서울데이터랩] 코스닥, 장 초반 2% 넘게 반등…에코프로비엠·로봇주...",
+   "source": "서울신문",
+   "summary": "코스닥이 장 초반 2% 넘게 반등하며 지난 거래일 급락분 일부를 만회하고 있다. 14일 오전 9시 15분 기준, 한국거래소에 따르면 코스닥지수는 전 거래일보다 15.84포인트(2.24%) 오른 723.72를 기록했다. 지수는 722.30으로 출발한 뒤 장중...",
+   "url": "https://n.news.naver.com/mnews/article/081/0003708580",
+   "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-12-11",
-   "time": "17:07",
-   "title": "증시요약(2) - 코스닥 마감시황",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%8B%9C%EC%9A%94%EC%95%BD%282%29%20-%20%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EB%A7%88%EA%B0%90%EC%8B%9C%ED%99%A9",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-11",
-   "time": "16:21",
-   "title": "코스피, AI 투자 불안에 5000선 위태…외국인 2.7조 '팔자'",
+   "date": "2026-12-14",
+   "time": "09:35",
+   "title": "'검은 금요일'에 놀란 개미들 한숨 돌리나…코스피 2%대 반등",
    "source": "머니투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20AI%20%ED%88%AC%EC%9E%90%20%EB%B6%88%EC%95%88%EC%97%90%205000%EC%84%A0%20%EC%9C%84%ED%83%9C%E2%80%A6%EC%99%B8%EA%B5%AD%EC%9D%B8%202.7%EC%A1%B0%20%27%ED%8C%94%EC%9E%90%27",
+   "url": "https://search.naver.com/search.naver?where=news&query=%27%EA%B2%80%EC%9D%80%20%EA%B8%88%EC%9A%94%EC%9D%BC%27%EC%97%90%20%EB%86%80%EB%9E%80%20%EA%B0%9C%EB%AF%B8%EB%93%A4%20%ED%95%9C%EC%88%A8%20%EB%8F%8C%EB%A6%AC%EB%82%98%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%202%25%EB%8C%80%20%EB%B0%98%EB%93%B1",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-11",
-   "time": "16:05",
-   "title": "코스피, 5%대 떨어진 5000선 마감…외국인 2.7조 순매도",
-   "source": "아시아 경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%205%25%EB%8C%80%20%EB%96%A8%EC%96%B4%EC%A7%84%205000%EC%84%A0%20%EB%A7%88%EA%B0%90%E2%80%A6%EC%99%B8%EA%B5%AD%EC%9D%B8%202.7%EC%A1%B0%20%EC%88%9C%EB%A7%A4%EB%8F%84",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-11",
-   "time": "15:59",
-   "title": "'검은 금요일'…코스피, AI 자금 조달 우려에 5.36% 급락 5,064(종합)",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%27%EA%B2%80%EC%9D%80%20%EA%B8%88%EC%9A%94%EC%9D%BC%27%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20AI%20%EC%9E%90%EA%B8%88%20%EC%A1%B0%EB%8B%AC%20%EC%9A%B0%EB%A0%A4%EC%97%90%205.36%25%20%EA%B8%89%EB%9D%BD%205%2C064%28%EC%A2%85%ED%95%A9%29",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-11",
-   "time": "15:51",
-   "title": "또 검은 금요일…코스피, 매도 사이드카 이어 5%대 급락 마감",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%98%90%20%EA%B2%80%EC%9D%80%20%EA%B8%88%EC%9A%94%EC%9D%BC%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EB%A7%A4%EB%8F%84%20%EC%82%AC%EC%9D%B4%EB%93%9C%EC%B9%B4%20%EC%9D%B4%EC%96%B4%205%25%EB%8C%80%20%EA%B8%89%EB%9D%BD%20%EB%A7%88%EA%B0%90",
-   "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1143,7 +1143,7 @@
  "code": "247540",
  "name": "에코프로비엠",
  "market": "KOSDAQ GLOBAL",
- "as_of": "2026-12-11",
+ "as_of": "2026-12-14",
  "disclosures": [
   {
    "date": "2026-12-09",
@@ -1153,14 +1153,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-13",
-   32395.0,
-   -2393.0,
-   -30068.0,
-   91700.0,
-   0.134
-  ],
   [
    "2026-11-16",
    -92060.0,
@@ -1312,6 +1304,14 @@
    16523.0,
    98500.0,
    0.1459
+  ],
+  [
+   "2026-12-11",
+   -26180.0,
+   -58703.0,
+   85059.0,
+   95200.0,
+   0.14529999999999998
   ]
  ],
  "tracked": true

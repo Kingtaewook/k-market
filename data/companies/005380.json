@@ -47,12 +47,12 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 552412.0,
-  "per": 9.49,
-  "cns_per": 8.26,
+  "market_cap_eok": 551394.0,
+  "per": 9.47,
+  "cns_per": 8.24,
   "cns_eps": 32883.0,
   "pbr": 0.61,
-  "dividend_yield": 0.036000000000000004,
+  "dividend_yield": 0.0368,
   "target": 481667.0,
   "recomm": 4.0,
   "roe": 0.0661,
@@ -289,10 +289,6 @@
  "tracked": true,
  "as_of": "2026-12-14",
  "history": [
-  [
-   "2025-12-04",
-   283500.0
-  ],
   [
    "2025-12-05",
    315000.0
@@ -1287,18 +1283,22 @@
   ],
   [
    "2026-12-11",
-   271500.0
+   274000.0
+  ],
+  [
+   "2026-12-14",
+   271000.0
   ]
  ],
  "price": {
-  "close": 271500.0,
-  "r1m": -0.012727272727272698,
-  "r3m": -0.2901960784313725,
-  "pos52": 0.05714285714285714,
+  "close": 271000.0,
+  "r1m": 0.001848428835489857,
+  "r3m": -0.26258503401360545,
+  "pos52": 0.05622119815668203,
   "hi52": 783000.0,
   "lo52": 240500.0,
-  "vol20": 469431.8,
-  "last_date": "2026-12-11"
+  "vol20": 468562.8,
+  "last_date": "2026-12-14"
  },
  "disclosures": [
   {
@@ -1309,14 +1309,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-13",
-   81203.0,
-   36389.0,
-   -116429.0,
-   270500.0,
-   0.2401
-  ],
   [
    "2026-11-16",
    -36662.0,
@@ -1468,69 +1460,78 @@
    68652.0,
    276500.0,
    0.23809999999999998
+  ],
+  [
+   "2026-12-11",
+   -208035.0,
+   224975.0,
+   -15263.0,
+   274000.0,
+   0.2371
   ]
  ],
  "news": [
   {
    "date": "2026-12-14",
-   "time": "08:13",
-   "title": "[증시키워드] AI 자금난에 반도체 출렁…삼전·SK하닉 관심도↑",
-   "source": "이투데이",
+   "time": "15:48",
+   "title": "코스피, 1%대 올라 5100선 회복…외국인은 7거래일째 팔았다",
+   "source": "한국경제신문",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%A6%9D%EC%8B%9C%ED%82%A4%EC%9B%8C%EB%93%9C%5D%20AI%20%EC%9E%90%EA%B8%88%EB%82%9C%EC%97%90%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%B6%9C%EB%A0%81%E2%80%A6%EC%82%BC%EC%A0%84%C2%B7SK%ED%95%98%EB%8B%89%20%EA%B4%80%EC%8B%AC%EB%8F%84%E2%86%91",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%201%25%EB%8C%80%20%EC%98%AC%EB%9D%BC%205100%EC%84%A0%20%ED%9A%8C%EB%B3%B5%E2%80%A6%EC%99%B8%EA%B5%AD%EC%9D%B8%EC%9D%80%207%EA%B1%B0%EB%9E%98%EC%9D%BC%EC%A7%B8%20%ED%8C%94%EC%95%98%EB%8B%A4",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-14",
-   "time": "07:06",
-   "title": "[분석] '중국 부품 세탁' 압박…한국 차, 대미 통상 리스크 이중고",
-   "source": "인포스탁",
+   "time": "15:48",
+   "title": "국내서 무인택시 시대 열린다…라이드플럭스, 상암서 첫선",
+   "source": "머니투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%B6%84%EC%84%9D%5D%20%27%EC%A4%91%EA%B5%AD%20%EB%B6%80%ED%92%88%20%EC%84%B8%ED%83%81%27%20%EC%95%95%EB%B0%95%E2%80%A6%ED%95%9C%EA%B5%AD%20%EC%B0%A8%2C%20%EB%8C%80%EB%AF%B8%20%ED%86%B5%EC%83%81%20%EB%A6%AC%EC%8A%A4%ED%81%AC%20%EC%9D%B4%EC%A4%91%EA%B3%A0",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B5%AD%EB%82%B4%EC%84%9C%20%EB%AC%B4%EC%9D%B8%ED%83%9D%EC%8B%9C%20%EC%8B%9C%EB%8C%80%20%EC%97%B4%EB%A6%B0%EB%8B%A4%E2%80%A6%EB%9D%BC%EC%9D%B4%EB%93%9C%ED%94%8C%EB%9F%AD%EC%8A%A4%2C%20%EC%83%81%EC%95%94%EC%84%9C%20%EC%B2%AB%EC%84%A0",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-14",
-   "time": "07:00",
-   "title": "유럽도 뚫는 테슬라 FSD…국토부 규제 명분 '흔들'에 현대차 비상",
-   "source": "인베스트조선",
+   "time": "15:44",
+   "title": "경제계 \"12% 위한 정년연장 바람직한가\"…일본식 재고용 대안 제시",
+   "source": "머니투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9C%A0%EB%9F%BD%EB%8F%84%20%EB%9A%AB%EB%8A%94%20%ED%85%8C%EC%8A%AC%EB%9D%BC%20FSD%E2%80%A6%EA%B5%AD%ED%86%A0%EB%B6%80%20%EA%B7%9C%EC%A0%9C%20%EB%AA%85%EB%B6%84%20%27%ED%9D%94%EB%93%A4%27%EC%97%90%20%ED%98%84%EB%8C%80%EC%B0%A8%20%EB%B9%84%EC%83%81",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B2%BD%EC%A0%9C%EA%B3%84%20%2212%25%20%EC%9C%84%ED%95%9C%20%EC%A0%95%EB%85%84%EC%97%B0%EC%9E%A5%20%EB%B0%94%EB%9E%8C%EC%A7%81%ED%95%9C%EA%B0%80%22%E2%80%A6%EC%9D%BC%EB%B3%B8%EC%8B%9D%20%EC%9E%AC%EA%B3%A0%EC%9A%A9%20%EB%8C%80%EC%95%88%20%EC%A0%9C%EC%8B%9C",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-14",
-   "time": "06:01",
-   "title": "[스타트업 메이커스] 정보통신산업진흥원, 글로벌 한인 기술창업 인재...",
-   "source": "조선비즈",
-   "summary": "K-테크 파이오니어즈 출범…해외 한인 기술창업팀 20곳 선정 반도체·모빌리티·AI 등 12대 국가전략기술 분야 인재 유치 현대차·LG 등 대기업과 기술검증(PoC)·공동 R&D 추진 정보통신산업진흥원(NIPA)이 해외에서 기술력을 인정받은 한인 창업 인재의...",
-   "url": "https://n.news.naver.com/mnews/article/366/0001211348",
+   "time": "15:43",
+   "title": "현대차·기아, 전기차 국내생산세액공제 대응…구매 부담 완화·기술...",
+   "source": "스포츠조선",
+   "summary": "현대자동차·기아가 전기차 국내생산세액공제 도입을 계기로 소비자의 구매 부담을 낮추고 기술 투자를 확대하는 방안을 추진한다. 부품 협력사의 미래차 전환을 지원하는 한편 국내 전기차 생산 기반과 산업 경쟁력 강화에도 나설 계획이다. 현대차...",
+   "url": "https://n.news.naver.com/mnews/article/076/0004475054",
    "impact": "중립",
    "auto": true
   },
   {
    "date": "2026-12-14",
-   "time": "06:00",
-   "title": "[오늘의 주요일정]산업통상부(12월14일월요일)",
-   "source": "뉴시스",
-   "summary": "▲14:30 박동일 산업통상부 차관, 전기차 생태계 경쟁력강화 협약식(현대차그룹 본사)",
-   "url": "https://n.news.naver.com/mnews/article/003/0014380695",
+   "time": "15:33",
+   "title": "관세 넘어 부품까지 겨냥한 美…현대차·기아 공급망 셈법 복잡",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B4%80%EC%84%B8%20%EB%84%98%EC%96%B4%20%EB%B6%80%ED%92%88%EA%B9%8C%EC%A7%80%20%EA%B2%A8%EB%83%A5%ED%95%9C%20%E7%BE%8E%E2%80%A6%ED%98%84%EB%8C%80%EC%B0%A8%C2%B7%EA%B8%B0%EC%95%84%20%EA%B3%B5%EA%B8%89%EB%A7%9D%20%EC%85%88%EB%B2%95%20%EB%B3%B5%EC%9E%A1",
    "impact": "중립",
-   "auto": true
+   "auto": true,
+   "kind": "뉴스"
   },
   {
    "date": "2026-12-14",
-   "time": "05:00",
-   "title": "자동차 넘어 반도체·물류까지…현대차그룹, 로봇 사업 수익화 공략 [휴머노이드 상용화 시동]",
+   "time": "15:32",
+   "title": "“딥시크가 기아車 추천하도록”…현대차그룹, 中 AI 마케팅 강화",
    "source": "이투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9E%90%EB%8F%99%EC%B0%A8%20%EB%84%98%EC%96%B4%20%EB%B0%98%EB%8F%84%EC%B2%B4%C2%B7%EB%AC%BC%EB%A5%98%EA%B9%8C%EC%A7%80%E2%80%A6%ED%98%84%EB%8C%80%EC%B0%A8%EA%B7%B8%EB%A3%B9%2C%20%EB%A1%9C%EB%B4%87%20%EC%82%AC%EC%97%85%20%EC%88%98%EC%9D%B5%ED%99%94%20%EA%B3%B5%EB%9E%B5%20%5B%ED%9C%B4%EB%A8%B8%EB%85%B8%EC%9D%B4%EB%93%9C%20%EC%83%81%EC%9A%A9%ED%99%94%20%EC%8B%9C%EB%8F%99%5D",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%9C%EB%94%A5%EC%8B%9C%ED%81%AC%EA%B0%80%20%EA%B8%B0%EC%95%84%E8%BB%8A%20%EC%B6%94%EC%B2%9C%ED%95%98%EB%8F%84%EB%A1%9D%E2%80%9D%E2%80%A6%ED%98%84%EB%8C%80%EC%B0%A8%EA%B7%B8%EB%A3%B9%2C%20%E4%B8%AD%20AI%20%EB%A7%88%EC%BC%80%ED%8C%85%20%EA%B0%95%ED%99%94",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"

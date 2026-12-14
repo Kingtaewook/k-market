@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 178902.0,
+   "op_income": 9377.0,
+   "net_income": 8239.0,
+   "op_margin": 0.0524,
+   "roe": 0.0377,
+   "debt_ratio": 2.4261
+  },
+  {
    "period": "2026.06",
    "revenue": 187599.0,
    "op_income": 6226.0,
@@ -35,37 +44,24 @@
    "op_margin": 0.08539999999999999,
    "roe": 0.0645,
    "debt_ratio": 7.1934000000000005
-  },
-  {
-   "period": "2025.06",
-   "revenue": 111733.0,
-   "op_income": 9154.0,
-   "net_income": 7936.0,
-   "op_margin": 0.0819,
-   "roe": 0.064,
-   "debt_ratio": 8.4814
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 541000.0,
-  "per": 18.84,
-  "cns_per": 13.25,
+  "market_cap_eok": 514000.0,
+  "per": 17.9,
+  "cns_per": 12.59,
   "cns_eps": 20417.0,
-  "pbr": 0.34,
-  "dividend_yield": 0.0196,
+  "pbr": 0.38,
+  "dividend_yield": 0.0203,
   "target": 353643.0,
   "recomm": 3.93,
-  "roe": 0.0334,
-  "debt_ratio": 2.1323,
-  "op_margin": 0.0332
+  "roe": 0.0377,
+  "debt_ratio": 2.4261,
+  "op_margin": 0.0524
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-11-28",
-   152900.0
-  ],
   [
    "2025-12-05",
    158200.0
@@ -279,13 +275,17 @@
    272000.0
   ],
   [
-   "2026-12-07",
-   270500.0
+   "2026-12-11",
+   267000.0
+  ],
+  [
+   "2026-12-14",
+   257000.0
   ]
  ],
  "code": "032830",
  "name": "삼성생명",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-12-07"
+ "as_of": "2026-12-14"
 }

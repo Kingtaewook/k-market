@@ -47,12 +47,12 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 20464.0,
-  "per": 23.75,
-  "cns_per": 19.33,
+  "market_cap_eok": 19721.0,
+  "per": 22.89,
+  "cns_per": 18.63,
   "cns_eps": 3275.0,
-  "pbr": 1.3,
-  "dividend_yield": 0.0074,
+  "pbr": 1.26,
+  "dividend_yield": 0.0079,
   "target": 93500.0,
   "recomm": 4.0,
   "roe": 0.0594,
@@ -289,10 +289,6 @@
  "tracked": true,
  "as_of": "2026-12-14",
  "history": [
-  [
-   "2025-12-04",
-   33250.0
-  ],
   [
    "2025-12-05",
    32350.0
@@ -1288,17 +1284,21 @@
   [
    "2026-12-11",
    63300.0
+  ],
+  [
+   "2026-12-14",
+   61000.0
   ]
  ],
  "price": {
-  "close": 63300.0,
-  "r1m": -0.21170610211706098,
-  "r3m": 0.12234042553191493,
-  "pos52": 0.5763546798029556,
+  "close": 61000.0,
+  "r1m": -0.08132530120481929,
+  "r3m": 0.10307414104882451,
+  "pos52": 0.5385878489326765,
   "hi52": 89100.0,
   "lo52": 28200.0,
-  "vol20": 277519.05,
-  "last_date": "2026-12-11"
+  "vol20": 273117.8,
+  "last_date": "2026-12-14"
  },
  "disclosures": [
   {
@@ -1333,14 +1333,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-13",
-   79788.0,
-   4759.0,
-   -79549.0,
-   66400.0,
-   0.1437
-  ],
   [
    "2026-11-16",
    18079.0,
@@ -1492,9 +1484,72 @@
    -36375.0,
    68100.0,
    0.1474
+  ],
+  [
+   "2026-12-11",
+   -12202.0,
+   11777.0,
+   -313.0,
+   63300.0,
+   0.1472
   ]
  ],
  "news": [
+  {
+   "date": "2026-12-14",
+   "time": "14:30",
+   "title": "코스피 하락률 상위 50종목",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%ED%95%98%EB%9D%BD%EB%A5%A0%20%EC%83%81%EC%9C%84%2050%EC%A2%85%EB%AA%A9",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-14",
+   "time": "12:05",
+   "title": "코스피 하락률 상위 20종목(직전 30분 기준)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%ED%95%98%EB%9D%BD%EB%A5%A0%20%EC%83%81%EC%9C%84%2020%EC%A2%85%EB%AA%A9%28%EC%A7%81%EC%A0%84%2030%EB%B6%84%20%EA%B8%B0%EC%A4%80%29",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-14",
+   "time": "11:35",
+   "title": "코스피 상승률 상위 20종목(직전 30분 기준)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%83%81%EC%8A%B9%EB%A5%A0%20%EC%83%81%EC%9C%84%2020%EC%A2%85%EB%AA%A9%28%EC%A7%81%EC%A0%84%2030%EB%B6%84%20%EA%B8%B0%EC%A4%80%29",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-14",
+   "time": "11:13",
+   "title": "송경희 개보위원장 “정보 책임 강화” 기업 “세제 지원”",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%86%A1%EA%B2%BD%ED%9D%AC%20%EA%B0%9C%EB%B3%B4%EC%9C%84%EC%9B%90%EC%9E%A5%20%E2%80%9C%EC%A0%95%EB%B3%B4%20%EC%B1%85%EC%9E%84%20%EA%B0%95%ED%99%94%E2%80%9D%20%EA%B8%B0%EC%97%85%20%E2%80%9C%EC%84%B8%EC%A0%9C%20%EC%A7%80%EC%9B%90%E2%80%9D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-14",
+   "time": "10:30",
+   "title": "쿠팡·카카오·네이버 호출한 개보위…송경희 “신뢰할 수 있는 AI 시대로”",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BF%A0%ED%8C%A1%C2%B7%EC%B9%B4%EC%B9%B4%EC%98%A4%C2%B7%EB%84%A4%EC%9D%B4%EB%B2%84%20%ED%98%B8%EC%B6%9C%ED%95%9C%20%EA%B0%9C%EB%B3%B4%EC%9C%84%E2%80%A6%EC%86%A1%EA%B2%BD%ED%9D%AC%20%E2%80%9C%EC%8B%A0%EB%A2%B0%ED%95%A0%20%EC%88%98%20%EC%9E%88%EB%8A%94%20AI%20%EC%8B%9C%EB%8C%80%EB%A1%9C%E2%80%9D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-14",
    "time": "07:46",
@@ -1505,60 +1560,6 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-14",
-   "time": "07:00",
-   "title": "그룹 계열사 줄줄이 뚫렸다…'공통 인프라' 타고 번지는 해킹 피해",
-   "source": "딜사이트",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B7%B8%EB%A3%B9%20%EA%B3%84%EC%97%B4%EC%82%AC%20%EC%A4%84%EC%A4%84%EC%9D%B4%20%EB%9A%AB%EB%A0%B8%EB%8B%A4%E2%80%A6%27%EA%B3%B5%ED%86%B5%20%EC%9D%B8%ED%94%84%EB%9D%BC%27%20%ED%83%80%EA%B3%A0%20%EB%B2%88%EC%A7%80%EB%8A%94%20%ED%95%B4%ED%82%B9%20%ED%94%BC%ED%95%B4",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-11",
-   "time": "18:19",
-   "title": "NHN커머스 운영 '기아샵' 개인정보 유출…차대번호도 샜다",
-   "source": "딜사이트",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=NHN%EC%BB%A4%EB%A8%B8%EC%8A%A4%20%EC%9A%B4%EC%98%81%20%27%EA%B8%B0%EC%95%84%EC%83%B5%27%20%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%E2%80%A6%EC%B0%A8%EB%8C%80%EB%B2%88%ED%98%B8%EB%8F%84%20%EC%83%9C%EB%8B%A4",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-11",
-   "time": "17:41",
-   "title": "기아샵 고객 90만명 개인정보 유출…차대·차량번호까지 털렸다",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B8%B0%EC%95%84%EC%83%B5%20%EA%B3%A0%EA%B0%9D%2090%EB%A7%8C%EB%AA%85%20%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%E2%80%A6%EC%B0%A8%EB%8C%80%C2%B7%EC%B0%A8%EB%9F%89%EB%B2%88%ED%98%B8%EA%B9%8C%EC%A7%80%20%ED%84%B8%EB%A0%B8%EB%8B%A4",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "15:35",
-   "title": "종가 동시호가 특이 종목(코스피/코스닥)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A2%85%EA%B0%80%20%EB%8F%99%EC%8B%9C%ED%98%B8%EA%B0%80%20%ED%8A%B9%EC%9D%B4%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC/%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "15:24",
-   "title": "[NHN 보안의 현주소]㊤ 투자·인력 비중 1위…지표가 못 막은 해킹",
-   "source": "블로터",
-   "summary": "NHN그룹의 정보보호 투자 현황과 계열사 간 보안 관리체계를 짚어보고 침해사고를 통해 드러난 과제를 살펴봅니다. NHN클라우드의 정보보호 투자·인력 비중이 국내 주요 클라우드 4사 가운데 가장 높은 것으로 나타났다. 모회사 NHN도 최근...",
-   "url": "https://n.news.naver.com/mnews/article/293/0000094569",
-   "impact": "중립",
-   "auto": true
   }
  ]
 }
