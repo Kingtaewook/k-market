@@ -1076,6 +1076,17 @@
  "news": [
   {
    "date": "2026-12-14",
+   "time": "18:35",
+   "title": "14일, 기관 거래소에서 SK하이닉스(+2.23%), KODEX 머니마켓액티브(+0.02%) 등 순매도",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=14%EC%9D%BC%2C%20%EA%B8%B0%EA%B4%80%20%EA%B1%B0%EB%9E%98%EC%86%8C%EC%97%90%EC%84%9C%20SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%28%2B2.23%25%29%2C%20KODEX%20%EB%A8%B8%EB%8B%88%EB%A7%88%EC%BC%93%EC%95%A1%ED%8B%B0%EB%B8%8C%28%2B0.02%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EB%8F%84",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-14",
    "time": "09:04",
    "title": "<유>유수홀딩스, 상한가 진입.. +30.00% ↑",
    "source": "서울경제",
@@ -1124,17 +1135,6 @@
    "source": "인포스탁",
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%EC%A3%BC%EC%8B%9D%EB%8C%80%EC%B0%A8%EA%B1%B0%EB%9E%98%20%EC%83%81%ED%99%98%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "07:00",
-   "title": "삼성그룹, 성과급 '대박'에 부장보다 못 받는 임원 속출할까",
-   "source": "인베스트조선",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EA%B7%B8%EB%A3%B9%2C%20%EC%84%B1%EA%B3%BC%EA%B8%89%20%27%EB%8C%80%EB%B0%95%27%EC%97%90%20%EB%B6%80%EC%9E%A5%EB%B3%B4%EB%8B%A4%20%EB%AA%BB%20%EB%B0%9B%EB%8A%94%20%EC%9E%84%EC%9B%90%20%EC%86%8D%EC%B6%9C%ED%95%A0%EA%B9%8C",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"

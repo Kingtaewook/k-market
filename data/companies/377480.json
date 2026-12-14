@@ -281,19 +281,13 @@
  "name": "마음AI",
  "market": "KOSDAQ",
  "tracked": true,
- "as_of": "2026-12-14",
+ "as_of": "2026-12-15",
  "disclosures": [
   {
    "date": "2026-12-11",
    "title": "주주명부폐쇄기간또는기준일설정",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211900730",
    "impact": "중립"
-  },
-  {
-   "date": "2026-12-09",
-   "title": "[기재정정]단일판매ㆍ공급계약체결",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209900747",
-   "impact": "긍정"
   }
  ],
  "news": [
@@ -318,17 +312,6 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-09",
-   "time": null,
-   "title": "[기재정정]단일판매ㆍ공급계약체결",
-   "source": "DART 공시",
-   "summary": "마음AI",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209900747",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "공시"
   },
   {
    "date": "2026-12-09",
@@ -358,6 +341,16 @@
    "source": "머니투데이",
    "summary": "유태준 마음AI 대표가 8일 오후 서울 중구 동대문디자인플라자에서 열린 국민소통포럼 'K-성장엔진, AI 인프라'에서 '피지컬 AI가 만들 산업 변화와 가능성을 중심으로'에 대해 발표하고 있다.",
    "url": "https://n.news.naver.com/mnews/article/008/0005452367",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-08",
+   "time": "11:06",
+   "title": "\"일하는 피지컬 AI 공개\"…마음AI, 'CES 2027'서 6개 산업 사례 소개",
+   "source": "지디넷코리아",
+   "summary": "풀스택 피지컬 AI기업 마음AI(대표 유태준)가 내년 1월 6일부터 9일까지(현지시각) 미국 라스베이거스에서 열리는 ‘CES 2027’에 참가한다. 실제 산업 현장에서 작동하는 피지컬 AI 기술과 적용 사례를 공개한다. 전시부스는 라스베이거스...",
+   "url": "https://n.news.naver.com/mnews/article/092/0002448668",
    "impact": "중립",
    "auto": true
   }

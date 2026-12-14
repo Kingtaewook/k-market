@@ -282,7 +282,7 @@
  "name": "엑스게이트",
  "market": "KOSDAQ",
  "tracked": true,
- "as_of": "2026-12-14",
+ "as_of": "2026-12-15",
  "disclosures": [
   {
    "date": "2026-12-04",
@@ -316,6 +316,27 @@
   }
  ],
  "news": [
+  {
+   "date": "2026-12-14",
+   "time": "18:25",
+   "title": "\"개인정보 유출이 호재라고?\"…한 달 새 138% 뛴 '이 종목'",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%22%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%EC%9D%B4%20%ED%98%B8%EC%9E%AC%EB%9D%BC%EA%B3%A0%3F%22%E2%80%A6%ED%95%9C%20%EB%8B%AC%20%EC%83%88%20138%25%20%EB%9B%B4%20%27%EC%9D%B4%20%EC%A2%85%EB%AA%A9%27",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-14",
+   "time": "16:41",
+   "title": "엑스게이트, 양자내성암호 전환 대응…보안 기술 특허 2건 출원",
+   "source": "매일경제",
+   "summary": "하이브리드 양자내성암호 통신 대응 암호화 데이터 선택적 복호화 통신 중계 방식으로 위협 탐지 지원 네트워크 보안 기업 엑스게이트가 양자내성암호(PQC) 통신 환경에 대응하기 위한 핵심 기술 특허 2건을 출원했다. 기업과 공공기관이 기존 보안...",
+   "url": "https://n.news.naver.com/mnews/article/009/0005777628",
+   "impact": "중립",
+   "auto": true
+  },
   {
    "date": "2026-12-14",
    "time": "13:38",
@@ -359,27 +380,6 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-14",
-   "time": "10:20",
-   "title": "“요즘 같은 장에 무려 ‘65.9%’ 벌었다” 13거래일 연속 상승…이게 ‘보안주’ 랠리",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%9C%EC%9A%94%EC%A6%98%20%EA%B0%99%EC%9D%80%20%EC%9E%A5%EC%97%90%20%EB%AC%B4%EB%A0%A4%20%E2%80%9865.9%25%E2%80%99%20%EB%B2%8C%EC%97%88%EB%8B%A4%E2%80%9D%2013%EA%B1%B0%EB%9E%98%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%83%81%EC%8A%B9%E2%80%A6%EC%9D%B4%EA%B2%8C%20%E2%80%98%EB%B3%B4%EC%95%88%EC%A3%BC%E2%80%99%20%EB%9E%A0%EB%A6%AC",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-14",
-   "time": "09:30",
-   "title": "[테크스냅] 엑스게이트, 양자내성암호 대응 특허 2건 출원",
-   "source": "연합뉴스",
-   "summary": "S2W, 국제학회서 소스코드 저작권 보호 기술 발표 안랩 이명수 팀장, 한국인터넷진흥원장 표창 수상 네트워크 보안 기업 엑스게이트가 기존 보안 장비를 교체하지 않고도 양자내성암호(PQC) 통신 환경에 대응할 수 있는 기술 확보에 나섰다....",
-   "url": "https://n.news.naver.com/mnews/article/001/0016496793",
-   "impact": "중립",
-   "auto": true
   }
  ],
  "history": [

@@ -1075,64 +1075,64 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-14",
-   "time": "15:42",
-   "title": "공정위, 대형 건설사 9곳 현장 조사‥정비사업 담합·리베이트 의혹",
-   "source": "MBC",
-   "summary": "공정거래위원회가 재건축·재개발 사업의 시공사 선정 과정에서 담합과 리베이트를 제공한 혐의를 받고 있는 대형 건설사 9곳에 대한 직권조사에 착수했습니다. 공정위 중점조사기획단은 오늘 현대건설과 아이파크현대산업개발, 현대엔지니어링...",
-   "url": "https://n.news.naver.com/mnews/article/214/0001541994",
+   "date": "2026-12-15",
+   "time": "08:00",
+   "title": "재건축\u001a재개발, 현대건설\u001a삼성물산\u001aGS건설 3강 체제 굳어지나",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9E%AC%EA%B1%B4%EC%B6%95%1A%EC%9E%AC%EA%B0%9C%EB%B0%9C%2C%20%ED%98%84%EB%8C%80%EA%B1%B4%EC%84%A4%1A%EC%82%BC%EC%84%B1%EB%AC%BC%EC%82%B0%1AGS%EA%B1%B4%EC%84%A4%203%EA%B0%95%20%EC%B2%B4%EC%A0%9C%20%EA%B5%B3%EC%96%B4%EC%A7%80%EB%82%98",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "06:38",
+   "title": "공정위, '담합·리베이트 의혹' 대형 건설사 9곳 조사",
+   "source": "연합뉴스TV",
+   "summary": "공정거래위원회가 재건축·재개발 사업 입찰 담합과 리베이트 의혹이 있는 대형 건설사 9곳에 대한 현장 조사에 착수했습니다. 공정위 중점조사기획단은 어제(14일) 현대건설과 아이파크현대산업개발, 현대엔지니어링, GS건설, 롯데건설, 포스코이앤씨...",
+   "url": "https://n.news.naver.com/mnews/article/422/0000936313",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-15",
+   "time": "06:03",
+   "title": "휴머노이드 로봇이 현관 앞까지 택배 배송",
+   "source": "세계일보",
+   "summary": "GS건설·한진, 주거 서비스 협약 기존 배송인력과 로봇 협업 검증 GS건설과 종합물류기업 ㈜한진이 아파트 단지 내 로봇 배송 상용화를 위해 손을 맞잡았다. GS건설은 지난 11일 경기 용인 GS건설 사전검증(PoC)센터에서 한진과 ‘미래 공동주택 로봇...",
+   "url": "https://n.news.naver.com/mnews/article/022/0004183079",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-15",
+   "time": "06:00",
+   "title": "100조 철도시장에 신공항까지?대형 건설사들 수주 채비",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=100%EC%A1%B0%20%EC%B2%A0%EB%8F%84%EC%8B%9C%EC%9E%A5%EC%97%90%20%EC%8B%A0%EA%B3%B5%ED%95%AD%EA%B9%8C%EC%A7%80%3F%EB%8C%80%ED%98%95%20%EA%B1%B4%EC%84%A4%EC%82%AC%EB%93%A4%20%EC%88%98%EC%A3%BC%20%EC%B1%84%EB%B9%84",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "05:05",
+   "title": "가나아트·교보문고·사운드챔버·솔닥 품은 4세대 특화 단지",
+   "source": "서울신문",
+   "summary": "GS건설이 경기 안산시 상록구 성포동 옛 홈플러스 부지에 선보이는 ‘아르뮤제자이’(투시도)를 분양 중이다. 단지는 지하 6층~지상 49층, 6개동, 총 1354가구(아파트 984가구·오피스텔 370실) 규모로 아파트는 안산에서 공급이 드물었던 전용 84·99...",
+   "url": "https://n.news.naver.com/mnews/article/081/0003708898",
    "impact": "중립",
    "auto": true
   },
   {
    "date": "2026-12-14",
-   "time": "15:38",
-   "title": "현관문 앞까지 로봇이 ‘띵동’…GS건설·한진, 미래형 로봇 배송 개발",
-   "source": "매일경제",
-   "summary": "GS건설이 종합물류기업 한진과 손잡고 로봇 배송 기술을 활용한 미래형 주거 서비스 개발에 본격 나선다. GS건설은 지난 11일 경기 용인시 소재 자사 기술검증(PoC) 센터에서 허윤홍 GS건설 대표와 조현민 한진 사장 등 양사 주요 관계자가 참석한 가운데...",
-   "url": "https://n.news.naver.com/mnews/article/009/0005777574",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-14",
-   "time": "15:34",
-   "title": "GS건설·한진, 아파트 로봇 택배 배송 실증",
+   "time": "20:34",
+   "title": "GS건설, 아파트 단지 내 로봇 택배 서비스 실증",
    "source": "경향신문",
-   "summary": "GS건설이 아파트 단지 안에서 로봇으로 택배를 배송하는 서비스 실증에 나선다. GS건설은 지난 11일 경기 용인 GS건설 PoC(사전검증)센터에서 종합물류기업 (주)한진과 공동주택 로봇 물류 업무협약을 맺었다고 14일 밝혔다. 두 회사는 아파트 단지 내...",
-   "url": "https://n.news.naver.com/mnews/article/032/0003488884",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-14",
-   "time": "15:03",
-   "title": "공정위, 대형 건설사 9곳 동시 조사…담합\u001a리베이트 의혹",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B3%B5%EC%A0%95%EC%9C%84%2C%20%EB%8C%80%ED%98%95%20%EA%B1%B4%EC%84%A4%EC%82%AC%209%EA%B3%B3%20%EB%8F%99%EC%8B%9C%20%EC%A1%B0%EC%82%AC%E2%80%A6%EB%8B%B4%ED%95%A9%1A%EB%A6%AC%EB%B2%A0%EC%9D%B4%ED%8A%B8%20%EC%9D%98%ED%98%B9",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-14",
-   "time": "14:21",
-   "title": "공정위, '재건축\u001a재개발 담합 등 혐의' 건설사 9곳 현장조사",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B3%B5%EC%A0%95%EC%9C%84%2C%20%27%EC%9E%AC%EA%B1%B4%EC%B6%95%1A%EC%9E%AC%EA%B0%9C%EB%B0%9C%20%EB%8B%B4%ED%95%A9%20%EB%93%B1%20%ED%98%90%EC%9D%98%27%20%EA%B1%B4%EC%84%A4%EC%82%AC%209%EA%B3%B3%20%ED%98%84%EC%9E%A5%EC%A1%B0%EC%82%AC",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-14",
-   "time": "14:01",
-   "title": "'분담금 6년 뒤에 내세요'…대우건설, 목동에 첫 써밋 깃발",
-   "source": "SBS Biz",
-   "summary": "대우건설이 서울 양천구 목동신시가지8단지 재건축 사업의 시공권을 확보했습니다. 목동신시가지 14개 단지 가운데 대우건설이 시공사로 선정된 것은 이번이 처음입니다. 특히 조합원 분담금 납부를 입주 후 최대 6년까지 유예하고, 착공 전 물가...",
-   "url": "https://n.news.naver.com/mnews/article/374/0000549224",
+   "summary": "GS건설이 아파트 단지 안에서 로봇으로 택배를 배송하는 서비스 실증에 나선다. GS건설은 지난 11일 경기 용인 GS건설 사전검증센터(PoC센터)에서 종합물류기업 (주)한진과 공동주택 로봇 물류 업무협약을 맺었다고 14일 밝혔다. 두 회사는 아파트 단지...",
+   "url": "https://n.news.naver.com/mnews/article/032/0003488981",
    "impact": "중립",
    "auto": true
   }

@@ -283,7 +283,7 @@
  "name": "안랩",
  "market": "KOSDAQ",
  "tracked": true,
- "as_of": "2026-12-14",
+ "as_of": "2026-12-15",
  "history": [
   [
    "2025-12-05",
@@ -1298,6 +1298,11 @@
  },
  "disclosures": [
   {
+   "date": "2026-12-14",
+   "title": "(주)안랩 매매거래정지 예고",
+   "id": 225913849
+  },
+  {
    "date": "2026-12-10",
    "title": "(주)안랩 매매거래정지 예고",
    "id": 221748926
@@ -1321,11 +1326,6 @@
    "date": "2026-10-29",
    "title": "(주)안랩 공매도 과열종목 연장(공매도 거래 금지 연장)",
    "id": 172306751
-  },
-  {
-   "date": "2026-10-28",
-   "title": "(주)안랩 공매도 과열종목 지정(공매도 거래 금지 적용)",
-   "id": 169853989
   }
  ],
  "flows": [
@@ -1493,68 +1493,67 @@
  "news": [
   {
    "date": "2026-12-14",
-   "time": "15:50",
-   "title": "[특징주] AI 해킹 우려에 보안주 강세 마감…일부 상한가(종합)",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%8A%B9%EC%A7%95%EC%A3%BC%5D%20AI%20%ED%95%B4%ED%82%B9%20%EC%9A%B0%EB%A0%A4%EC%97%90%20%EB%B3%B4%EC%95%88%EC%A3%BC%20%EA%B0%95%EC%84%B8%20%EB%A7%88%EA%B0%90%E2%80%A6%EC%9D%BC%EB%B6%80%20%EC%83%81%ED%95%9C%EA%B0%80%28%EC%A2%85%ED%95%A9%29",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-14",
-   "time": "15:41",
-   "title": "오늘의 인기검색 20종목",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EB%8A%98%EC%9D%98%20%EC%9D%B8%EA%B8%B0%EA%B2%80%EC%83%89%2020%EC%A2%85%EB%AA%A9",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-14",
-   "time": "14:20",
-   "title": "1억원 이상 매수체결 상위 20 종목(코스닥)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EC%88%98%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-14",
-   "time": "14:17",
-   "title": "\"국가배후 해킹부터 AI 자율 침투까지\"…안랩, 사이버 위협 대응 공로...",
-   "source": "뉴시스",
-   "summary": "인공지능(AI) 네이티브 보안 플랫폼 기업 안랩이 최근 금융권 연쇄 침해 사고 원인과 프로그래밍 언어 PHP 취약점 분석 정보 등을 발빠르게 제공한 공로를 인정받았다. 안랩은 지난 11일 이명수 안랩 시큐리티 인텔리전스 센터(ASEC) A-FIRST팀장이 서울...",
-   "url": "https://n.news.naver.com/mnews/article/003/0014381840",
+   "time": "21:28",
+   "title": "안랩 이명수 팀장, AI 위협 분석 공로 KISA 원장상 수상",
+   "source": "지디넷코리아",
+   "summary": "AI-네이티브 보안 플랫폼 기업 안랩(대표 강석균)은 이명수 ASEC A-FIRST팀 팀장이 11일 서울 여의도 국회의원회관에서 열린 ‘제17회 시큐어코리아(SecureKorea) 2026 컨퍼런스’에서 ‘한국인터넷진흥원장 표창’을 수상했다고 14일 밝혔다. 이 팀장은...",
+   "url": "https://n.news.naver.com/mnews/article/092/0002449549",
    "impact": "중립",
    "auto": true
   },
   {
    "date": "2026-12-14",
-   "time": "13:38",
-   "title": "[특징주] AI 해킹 우려에 보안주 강세 지속…엔키화이트햇 상한가·안랩 19%↑",
-   "source": "이투데이",
+   "time": "20:00",
+   "title": "(주)안랩 매매거래정지 예고",
+   "source": "코스닥 공시",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%8A%B9%EC%A7%95%EC%A3%BC%5D%20AI%20%ED%95%B4%ED%82%B9%20%EC%9A%B0%EB%A0%A4%EC%97%90%20%EB%B3%B4%EC%95%88%EC%A3%BC%20%EA%B0%95%EC%84%B8%20%EC%A7%80%EC%86%8D%E2%80%A6%EC%97%94%ED%82%A4%ED%99%94%EC%9D%B4%ED%8A%B8%ED%96%87%20%EC%83%81%ED%95%9C%EA%B0%80%C2%B7%EC%95%88%EB%9E%A9%2019%25%E2%86%91",
+   "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EC%95%88%EB%9E%A9%20%EB%A7%A4%EB%A7%A4%EA%B1%B0%EB%9E%98%EC%A0%95%EC%A7%80%20%EC%98%88%EA%B3%A0",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-14",
+   "time": "18:35",
+   "title": "14일, 기관 코스닥에서 피에스케이홀딩스(-0.33%), 엑스게이트(+9.34%) 등 순매도",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=14%EC%9D%BC%2C%20%EA%B8%B0%EA%B4%80%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%ED%94%BC%EC%97%90%EC%8A%A4%EC%BC%80%EC%9D%B4%ED%99%80%EB%94%A9%EC%8A%A4%28-0.33%25%29%2C%20%EC%97%91%EC%8A%A4%EA%B2%8C%EC%9D%B4%ED%8A%B8%28%2B9.34%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EB%8F%84",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-14",
+   "time": "18:35",
+   "title": "14일, 외국인 코스닥에서 알테오젠(+8.42%), 디앤디파마텍(+14.54%) 등 순매수",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=14%EC%9D%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EC%95%8C%ED%85%8C%EC%98%A4%EC%A0%A0%28%2B8.42%25%29%2C%20%EB%94%94%EC%95%A4%EB%94%94%ED%8C%8C%EB%A7%88%ED%85%8D%28%2B14.54%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EC%88%98",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-14",
-   "time": "12:52",
-   "title": "[테마시황] 보안·LCC·퓨리오사AI 동반 강세…정책·유가·AI 투자 재료 부각",
-   "source": "인포스탁",
+   "time": "18:25",
+   "title": "\"개인정보 유출이 호재라고?\"…한 달 새 138% 뛴 '이 종목'",
+   "source": "한국경제신문",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%85%8C%EB%A7%88%EC%8B%9C%ED%99%A9%5D%20%EB%B3%B4%EC%95%88%C2%B7LCC%C2%B7%ED%93%A8%EB%A6%AC%EC%98%A4%EC%82%ACAI%20%EB%8F%99%EB%B0%98%20%EA%B0%95%EC%84%B8%E2%80%A6%EC%A0%95%EC%B1%85%C2%B7%EC%9C%A0%EA%B0%80%C2%B7AI%20%ED%88%AC%EC%9E%90%20%EC%9E%AC%EB%A3%8C%20%EB%B6%80%EA%B0%81",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=%22%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%EC%9D%B4%20%ED%98%B8%EC%9E%AC%EB%9D%BC%EA%B3%A0%3F%22%E2%80%A6%ED%95%9C%20%EB%8B%AC%20%EC%83%88%20138%25%20%EB%9B%B4%20%27%EC%9D%B4%20%EC%A2%85%EB%AA%A9%27",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-14",
+   "time": "17:43",
+   "title": "연일 불 뿜는 보안株",
+   "source": "매일경제",
+   "summary": "새내기 엔키화이트햇 상한가 안랩·샌즈랩도 두자릿수 쑥 11월 말부터 인공지능(AI)을 통한 사이버 공격 우려가 커지고, 국내에서 엔키화이트햇 상장 흥행이 겹치면서 보안주가 질주하고 있다. 기업들의 보안 관련 투자가 늘어날 것이라는...",
+   "url": "https://n.news.naver.com/mnews/article/009/0005777765",
+   "impact": "중립",
+   "auto": true
   }
  ]
 }

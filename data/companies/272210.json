@@ -1075,6 +1075,39 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-15",
+   "time": "08:08",
+   "title": "현대차증권 “방산, 대드론·무인체계 성장 기대…2028년 신규 매출 본격화”",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%98%84%EB%8C%80%EC%B0%A8%EC%A6%9D%EA%B6%8C%20%E2%80%9C%EB%B0%A9%EC%82%B0%2C%20%EB%8C%80%EB%93%9C%EB%A1%A0%C2%B7%EB%AC%B4%EC%9D%B8%EC%B2%B4%EA%B3%84%20%EC%84%B1%EC%9E%A5%20%EA%B8%B0%EB%8C%80%E2%80%A62028%EB%85%84%20%EC%8B%A0%EA%B7%9C%20%EB%A7%A4%EC%B6%9C%20%EB%B3%B8%EA%B2%A9%ED%99%94%E2%80%9D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "06:02",
+   "title": "[K-방산 대전환, 글로벌 4강으로] ② 글로벌 방산, 무기 경쟁서 자본 경쟁으로…K-방산도 체급 키워야",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5BK-%EB%B0%A9%EC%82%B0%20%EB%8C%80%EC%A0%84%ED%99%98%2C%20%EA%B8%80%EB%A1%9C%EB%B2%8C%204%EA%B0%95%EC%9C%BC%EB%A1%9C%5D%20%E2%91%A1%20%EA%B8%80%EB%A1%9C%EB%B2%8C%20%EB%B0%A9%EC%82%B0%2C%20%EB%AC%B4%EA%B8%B0%20%EA%B2%BD%EC%9F%81%EC%84%9C%20%EC%9E%90%EB%B3%B8%20%EA%B2%BD%EC%9F%81%EC%9C%BC%EB%A1%9C%E2%80%A6K-%EB%B0%A9%EC%82%B0%EB%8F%84%20%EC%B2%B4%EA%B8%89%20%ED%82%A4%EC%9B%8C%EC%95%BC",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "05:30",
+   "title": "수백만원 드론 잡는데 수억원 미사일?…K방산, '드론 잡는 무기' 개발 속도",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%88%98%EB%B0%B1%EB%A7%8C%EC%9B%90%20%EB%93%9C%EB%A1%A0%20%EC%9E%A1%EB%8A%94%EB%8D%B0%20%EC%88%98%EC%96%B5%EC%9B%90%20%EB%AF%B8%EC%82%AC%EC%9D%BC%3F%E2%80%A6K%EB%B0%A9%EC%82%B0%2C%20%27%EB%93%9C%EB%A1%A0%20%EC%9E%A1%EB%8A%94%20%EB%AC%B4%EA%B8%B0%27%20%EA%B0%9C%EB%B0%9C%20%EC%86%8D%EB%8F%84",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-14",
    "time": "10:00",
    "title": "코스피 상승전환, 투자금이 중요한 시점 \"연 5.2%부터\" DSR무관, 신규.대환 즉시입금 서비스 운영중!!『씽크풀스탁론』",
@@ -1105,37 +1138,6 @@
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-11",
-   "time": "14:52",
-   "title": "대한항공, 20년 걸린 국산 전략 무인기…정부, 양산·수출 길 열어줘야",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%8C%80%ED%95%9C%ED%95%AD%EA%B3%B5%2C%2020%EB%85%84%20%EA%B1%B8%EB%A6%B0%20%EA%B5%AD%EC%82%B0%20%EC%A0%84%EB%9E%B5%20%EB%AC%B4%EC%9D%B8%EA%B8%B0%E2%80%A6%EC%A0%95%EB%B6%80%2C%20%EC%96%91%EC%82%B0%C2%B7%EC%88%98%EC%B6%9C%20%EA%B8%B8%20%EC%97%B4%EC%96%B4%EC%A4%98%EC%95%BC",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-11",
-   "time": "14:00",
-   "title": "한화시스템, 거래소 선정 ‘지배구조 공시 우수법인’",
-   "source": "서울경제",
-   "summary": "한화시스템(272210)이 한국거래소로부터 기업지배구조 공시 우수법인으로 선정됐다. 한화시스템은 한국거래소에서 ‘2026 기업지배구조 보고서 공시 우수법인’으로 선정됐다고 11일 밝혔다. 한국거래소는 2019년부터 기업지배구조 보고서...",
-   "url": "https://n.news.naver.com/mnews/article/011/0004691871",
-   "impact": "긍정",
-   "auto": true
-  },
-  {
-   "date": "2026-12-11",
-   "time": "06:50",
-   "title": "네이버 손잡은 한화, NC와 뭉친 육해공…방산업계 AI 합종연횡",
-   "source": "비즈워치",
-   "summary": "국내 방산업계가 인공지능(AI) 기술 주도권 확보를 위한 '합종연횡'에 나서고 있다. 한화시스템이 네이버클라우드 등과 손잡고 국방 특화 AI 플랫폼 개발에 나선데 이어 현대로템과 HD현대중공업, 대한항공은 NC AI와 함께 육·해·공 무인체계를 통합...",
-   "url": "https://n.news.naver.com/mnews/article/648/0000053445",
-   "impact": "중립",
-   "auto": true
   }
  ],
  "code": "272210",

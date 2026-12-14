@@ -1075,6 +1075,38 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-15",
+   "time": "08:00",
+   "title": "재건축\u001a재개발, 현대건설\u001a삼성물산\u001aGS건설 3강 체제 굳어지나",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9E%AC%EA%B1%B4%EC%B6%95%1A%EC%9E%AC%EA%B0%9C%EB%B0%9C%2C%20%ED%98%84%EB%8C%80%EA%B1%B4%EC%84%A4%1A%EC%82%BC%EC%84%B1%EB%AC%BC%EC%82%B0%1AGS%EA%B1%B4%EC%84%A4%203%EA%B0%95%20%EC%B2%B4%EC%A0%9C%20%EA%B5%B3%EC%96%B4%EC%A7%80%EB%82%98",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "06:00",
+   "title": "100조 철도시장에 신공항까지?대형 건설사들 수주 채비",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=100%EC%A1%B0%20%EC%B2%A0%EB%8F%84%EC%8B%9C%EC%9E%A5%EC%97%90%20%EC%8B%A0%EA%B3%B5%ED%95%AD%EA%B9%8C%EC%A7%80%3F%EB%8C%80%ED%98%95%20%EA%B1%B4%EC%84%A4%EC%82%AC%EB%93%A4%20%EC%88%98%EC%A3%BC%20%EC%B1%84%EB%B9%84",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "05:05",
+   "title": "분상제 적용… 전 세대 중소형·4Bay 판상형 위주 설계",
+   "source": "서울신문",
+   "summary": "현대건설이 12월 경기도 평택시 고덕국제신도시 A31·34·35블록에 ‘힐스테이트 고덕엘리스트’(조감도)를 분양한다고 밝혔다. 이 단지는 지하~지상 최고 33층, 총 3개 블록, 2122가구 규모로 조성된다. 블록별로는 ▲31블록 전용 84㎡ 690가구...",
+   "url": "https://n.news.naver.com/mnews/article/081/0003708894",
+   "impact": "중립",
+   "auto": true
+  },
+  {
    "date": "2026-12-14",
    "time": null,
    "title": "기타경영사항(자율공시)",
@@ -1087,54 +1119,22 @@
   },
   {
    "date": "2026-12-14",
-   "time": "15:37",
-   "title": "현대건설, 1.6조 규모 목동4단지 재건축 시공사 우선협상자 선정",
-   "source": "뉴스1",
-   "summary": "현대건설(000720)은 서울 양천구 목동4단지 재건축사업의 시공사 선정을 위한 우선협상대상자로 선정됐다고 14일 공시했다. 사업비는 약 1조 6389억 원이다. 현대건설은 올해 10월 목동10단지 시공권을 확보했다. 공사비 2조 6100억 원에 달하는...",
-   "url": "https://n.news.naver.com/mnews/article/421/0009344077",
-   "impact": "긍정",
-   "auto": true
-  },
-  {
-   "date": "2026-12-14",
-   "time": "15:13",
-   "title": "현대건설(주) 기타 경영사항(자율공시)",
-   "source": "거래소 공시",
+   "time": "20:25",
+   "title": "재무통 지고 기술통 약진…60대서 50대로 세대교체도",
+   "source": "서울경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%98%84%EB%8C%80%EA%B1%B4%EC%84%A4%28%EC%A3%BC%29%20%EA%B8%B0%ED%83%80%20%EA%B2%BD%EC%98%81%EC%82%AC%ED%95%AD%28%EC%9E%90%EC%9C%A8%EA%B3%B5%EC%8B%9C%29",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9E%AC%EB%AC%B4%ED%86%B5%20%EC%A7%80%EA%B3%A0%20%EA%B8%B0%EC%88%A0%ED%86%B5%20%EC%95%BD%EC%A7%84%E2%80%A660%EB%8C%80%EC%84%9C%2050%EB%8C%80%EB%A1%9C%20%EC%84%B8%EB%8C%80%EA%B5%90%EC%B2%B4%EB%8F%84",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-14",
-   "time": "15:03",
-   "title": "공정위, 대형 건설사 9곳 동시 조사…담합\u001a리베이트 의혹",
-   "source": "연합뉴스",
+   "time": "20:24",
+   "title": "‘빅10’ 건설사 절반 CEO 교체...젊어지고 기술통 떠올라",
+   "source": "서울경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B3%B5%EC%A0%95%EC%9C%84%2C%20%EB%8C%80%ED%98%95%20%EA%B1%B4%EC%84%A4%EC%82%AC%209%EA%B3%B3%20%EB%8F%99%EC%8B%9C%20%EC%A1%B0%EC%82%AC%E2%80%A6%EB%8B%B4%ED%95%A9%1A%EB%A6%AC%EB%B2%A0%EC%9D%B4%ED%8A%B8%20%EC%9D%98%ED%98%B9",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-14",
-   "time": "14:21",
-   "title": "공정위, '재건축\u001a재개발 담합 등 혐의' 건설사 9곳 현장조사",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B3%B5%EC%A0%95%EC%9C%84%2C%20%27%EC%9E%AC%EA%B1%B4%EC%B6%95%1A%EC%9E%AC%EA%B0%9C%EB%B0%9C%20%EB%8B%B4%ED%95%A9%20%EB%93%B1%20%ED%98%90%EC%9D%98%27%20%EA%B1%B4%EC%84%A4%EC%82%AC%209%EA%B3%B3%20%ED%98%84%EC%9E%A5%EC%A1%B0%EC%82%AC",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-14",
-   "time": "11:17",
-   "title": "GS건설-㈜한진, 로봇배송 ‘맞손’",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=GS%EA%B1%B4%EC%84%A4-%E3%88%9C%ED%95%9C%EC%A7%84%2C%20%EB%A1%9C%EB%B4%87%EB%B0%B0%EC%86%A1%20%E2%80%98%EB%A7%9E%EC%86%90%E2%80%99",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%98%EB%B9%8510%E2%80%99%20%EA%B1%B4%EC%84%A4%EC%82%AC%20%EC%A0%88%EB%B0%98%20CEO%20%EA%B5%90%EC%B2%B4...%EC%A0%8A%EC%96%B4%EC%A7%80%EA%B3%A0%20%EA%B8%B0%EC%88%A0%ED%86%B5%20%EB%96%A0%EC%98%AC%EB%9D%BC",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"

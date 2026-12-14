@@ -1075,6 +1075,39 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-15",
+   "time": "07:58",
+   "title": "HD현대중 이상균·SK 장용호·한화오션 김희철…30대 그룹 최고의 CEO는",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=HD%ED%98%84%EB%8C%80%EC%A4%91%20%EC%9D%B4%EC%83%81%EA%B7%A0%C2%B7SK%20%EC%9E%A5%EC%9A%A9%ED%98%B8%C2%B7%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98%20%EA%B9%80%ED%9D%AC%EC%B2%A0%E2%80%A630%EB%8C%80%20%EA%B7%B8%EB%A3%B9%20%EC%B5%9C%EA%B3%A0%EC%9D%98%20CEO%EB%8A%94",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-14",
+   "time": "18:35",
+   "title": "14일, 거래소 외국인 순매도상위에 전기,전자 업종 5종목",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=14%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EB%8F%84%EC%83%81%EC%9C%84%EC%97%90%20%EC%A0%84%EA%B8%B0%2C%EC%A0%84%EC%9E%90%20%EC%97%85%EC%A2%85%205%EC%A2%85%EB%AA%A9",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-14",
+   "time": "18:35",
+   "title": "14일, 거래소 기관 순매수상위에 전기,전자 업종 3종목",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=14%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EA%B8%B0%EA%B4%80%20%EC%88%9C%EB%A7%A4%EC%88%98%EC%83%81%EC%9C%84%EC%97%90%20%EC%A0%84%EA%B8%B0%2C%EC%A0%84%EC%9E%90%20%EC%97%85%EC%A2%85%203%EC%A2%85%EB%AA%A9",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-14",
    "time": "11:00",
    "title": "[리더십] 43년 조선통 이상균 큰 그림…HD현대重, '수익성·미래' 동시 확보",
@@ -1106,38 +1139,6 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-11",
-   "time": "15:49",
-   "title": "HD현대, 페루에 2조원 규모 국산 잠수함 수출 가시화",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=HD%ED%98%84%EB%8C%80%2C%20%ED%8E%98%EB%A3%A8%EC%97%90%202%EC%A1%B0%EC%9B%90%20%EA%B7%9C%EB%AA%A8%20%EA%B5%AD%EC%82%B0%20%EC%9E%A0%EC%88%98%ED%95%A8%20%EC%88%98%EC%B6%9C%20%EA%B0%80%EC%8B%9C%ED%99%94",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-11",
-   "time": "15:23",
-   "title": "LNG선 수주 ‘잭팟’…K조선 3사 올해 63조 일감 따냈다",
-   "source": "매일경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=LNG%EC%84%A0%20%EC%88%98%EC%A3%BC%20%E2%80%98%EC%9E%AD%ED%8C%9F%E2%80%99%E2%80%A6K%EC%A1%B0%EC%84%A0%203%EC%82%AC%20%EC%98%AC%ED%95%B4%2063%EC%A1%B0%20%EC%9D%BC%EA%B0%90%20%EB%94%B0%EB%83%88%EB%8B%A4",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "10:06",
-   "title": "9일 만 4.7조원 따낸 조선 빅3…내년 수주 둔화 전망 속 '막판 스퍼트...",
-   "source": "더팩트",
-   "summary": "HD한국조선해양 목표 99.2%·삼성중공업 94.2% 달성 한화오션 LNG선 10척 확보…내년 호황기 지속 여부 주목 국내 조선 3사가 이달 들어 4조7000억원대 수주 소식을 전하며 연말 성적표를 끌어올리고 있다. 한화오션이 창사 이래 최대 상선...",
-   "url": "https://n.news.naver.com/mnews/article/629/0000560278",
-   "impact": "긍정",
-   "auto": true
   }
  ],
  "code": "009540",
@@ -1150,18 +1151,6 @@
    "title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정(자회사의 주요경영사항)",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800774",
    "impact": "긍정"
-  },
-  {
-   "date": "2026-12-09",
-   "title": "특수관계인으로부터부동산임차",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000420",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-12-09",
-   "title": "주주명부폐쇄기간또는기준일설정",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800300",
-   "impact": "중립"
   }
  ],
  "flows": [

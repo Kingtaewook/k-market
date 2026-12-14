@@ -1073,6 +1073,39 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-15",
+   "time": "07:38",
+   "title": "하나證 “코스닥, 연말부터 코스피와 수익률 격차 좁힐 것…로봇주 주목”",
+   "source": "조선경제i",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%98%EB%82%98%E8%AD%89%20%E2%80%9C%EC%BD%94%EC%8A%A4%EB%8B%A5%2C%20%EC%97%B0%EB%A7%90%EB%B6%80%ED%84%B0%20%EC%BD%94%EC%8A%A4%ED%94%BC%EC%99%80%20%EC%88%98%EC%9D%B5%EB%A5%A0%20%EA%B2%A9%EC%B0%A8%20%EC%A2%81%ED%9E%90%20%EA%B2%83%E2%80%A6%EB%A1%9C%EB%B4%87%EC%A3%BC%20%EC%A3%BC%EB%AA%A9%E2%80%9D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-14",
+   "time": "18:35",
+   "title": "14일, 외국인 거래소에서 SK하이닉스(+2.23%), 삼성전기(+2.12%) 등 순매수",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=14%EC%9D%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EA%B1%B0%EB%9E%98%EC%86%8C%EC%97%90%EC%84%9C%20SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%28%2B2.23%25%29%2C%20%EC%82%BC%EC%84%B1%EC%A0%84%EA%B8%B0%28%2B2.12%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EC%88%98",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-14",
+   "time": "18:05",
+   "title": "주식대차거래 잔고증가 상위종목(코스피)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A3%BC%EC%8B%9D%EB%8C%80%EC%B0%A8%EA%B1%B0%EB%9E%98%20%EC%9E%94%EA%B3%A0%EC%A6%9D%EA%B0%80%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-14",
    "time": "10:11",
    "title": "공매도 몰린 한미반도체…회사·오너는 잇단 주식 매입",
@@ -1103,39 +1136,6 @@
    "impact": "주의",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-13",
-   "time": "14:15",
-   "title": "대차거래는 같이 줄었는데...삼성전자-SK하이닉스 공매도 왜 이래?",
-   "source": "파이낸셜",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%8C%80%EC%B0%A8%EA%B1%B0%EB%9E%98%EB%8A%94%20%EA%B0%99%EC%9D%B4%20%EC%A4%84%EC%97%88%EB%8A%94%EB%8D%B0...%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%20%EA%B3%B5%EB%A7%A4%EB%8F%84%20%EC%99%9C%20%EC%9D%B4%EB%9E%98%3F",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-12",
-   "time": "12:00",
-   "title": "‘역대 최장·최대’ 오른 반도체 수출값, 언제 꺾일까…D램·낸드·SSD 따져보니 [머니뭐니]",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%98%EC%97%AD%EB%8C%80%20%EC%B5%9C%EC%9E%A5%C2%B7%EC%B5%9C%EB%8C%80%E2%80%99%20%EC%98%A4%EB%A5%B8%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%88%98%EC%B6%9C%EA%B0%92%2C%20%EC%96%B8%EC%A0%9C%20%EA%BA%BE%EC%9D%BC%EA%B9%8C%E2%80%A6D%EB%9E%A8%C2%B7%EB%82%B8%EB%93%9C%C2%B7SSD%20%EB%94%B0%EC%A0%B8%EB%B3%B4%EB%8B%88%20%5B%EB%A8%B8%EB%8B%88%EB%AD%90%EB%8B%88%5D",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-11",
-   "time": null,
-   "title": "주요사항보고서(자기주식취득신탁계약체결결정)",
-   "source": "DART 공시",
-   "summary": "한미반도체",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000130",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "공시"
   }
  ],
  "code": "042700",

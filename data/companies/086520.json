@@ -1072,6 +1072,28 @@
  "news": [
   {
    "date": "2026-12-14",
+   "time": "16:01",
+   "title": "코스피, 외국인 순매도 속 1%대 상승 마감",
+   "source": "아시아 경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EB%8F%84%20%EC%86%8D%201%25%EB%8C%80%20%EC%83%81%EC%8A%B9%20%EB%A7%88%EA%B0%90",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-14",
+   "time": "15:57",
+   "title": "코스피, 외국인 1조원 가까운 순매도에도 저가매수세에 5130선 회복…코스닥 3%대 급등 [투자360]",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%201%EC%A1%B0%EC%9B%90%20%EA%B0%80%EA%B9%8C%EC%9A%B4%20%EC%88%9C%EB%A7%A4%EB%8F%84%EC%97%90%EB%8F%84%20%EC%A0%80%EA%B0%80%EB%A7%A4%EC%88%98%EC%84%B8%EC%97%90%205130%EC%84%A0%20%ED%9A%8C%EB%B3%B5%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%203%25%EB%8C%80%20%EA%B8%89%EB%93%B1%20%5B%ED%88%AC%EC%9E%90360%5D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-14",
    "time": "11:09",
    "title": "코스피, 1%대 상승하며 5,100선에서 등락…코스닥 3%대↑",
    "source": "연합뉴스",
@@ -1094,16 +1116,6 @@
   },
   {
    "date": "2026-12-14",
-   "time": "09:45",
-   "title": "[서울데이터랩] 코스닥, 장 초반 2% 넘게 반등…에코프로비엠·로봇주...",
-   "source": "서울신문",
-   "summary": "코스닥이 장 초반 2% 넘게 반등하며 지난 거래일 급락분 일부를 만회하고 있다. 14일 오전 9시 15분 기준, 한국거래소에 따르면 코스닥지수는 전 거래일보다 15.84포인트(2.24%) 오른 723.72를 기록했다. 지수는 722.30으로 출발한 뒤 장중...",
-   "url": "https://n.news.naver.com/mnews/article/081/0003708580",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-14",
    "time": "09:35",
    "title": "'검은 금요일'에 놀란 개미들 한숨 돌리나…코스피 2%대 반등",
    "source": "머니투데이",
@@ -1121,17 +1133,6 @@
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%201%25%EB%8C%80%20%EB%B0%98%EB%93%B1%ED%95%B4%205%2C100%EC%84%A0%20%ED%9A%8C%EB%B3%B5%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%202~3%25%EB%8C%80%E2%86%91%28%EC%A2%85%ED%95%A9%29",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-14",
-   "time": "09:21",
-   "title": "코스피, 장 초반 2%대 상승세…5100선 회복",
-   "source": "아시아 경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%20%EC%B4%88%EB%B0%98%202%25%EB%8C%80%20%EC%83%81%EC%8A%B9%EC%84%B8%E2%80%A65100%EC%84%A0%20%ED%9A%8C%EB%B3%B5",
-   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   }

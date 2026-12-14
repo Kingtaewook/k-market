@@ -1075,6 +1075,50 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-15",
+   "time": "08:08",
+   "title": "현대차증권 “방산, 대드론·무인체계 성장 기대…2028년 신규 매출 본격화”",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%98%84%EB%8C%80%EC%B0%A8%EC%A6%9D%EA%B6%8C%20%E2%80%9C%EB%B0%A9%EC%82%B0%2C%20%EB%8C%80%EB%93%9C%EB%A1%A0%C2%B7%EB%AC%B4%EC%9D%B8%EC%B2%B4%EA%B3%84%20%EC%84%B1%EC%9E%A5%20%EA%B8%B0%EB%8C%80%E2%80%A62028%EB%85%84%20%EC%8B%A0%EA%B7%9C%20%EB%A7%A4%EC%B6%9C%20%EB%B3%B8%EA%B2%A9%ED%99%94%E2%80%9D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "06:02",
+   "title": "[K-방산 대전환, 글로벌 4강으로] ② 글로벌 방산, 무기 경쟁서 자본 경쟁으로…K-방산도 체급 키워야",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5BK-%EB%B0%A9%EC%82%B0%20%EB%8C%80%EC%A0%84%ED%99%98%2C%20%EA%B8%80%EB%A1%9C%EB%B2%8C%204%EA%B0%95%EC%9C%BC%EB%A1%9C%5D%20%E2%91%A1%20%EA%B8%80%EB%A1%9C%EB%B2%8C%20%EB%B0%A9%EC%82%B0%2C%20%EB%AC%B4%EA%B8%B0%20%EA%B2%BD%EC%9F%81%EC%84%9C%20%EC%9E%90%EB%B3%B8%20%EA%B2%BD%EC%9F%81%EC%9C%BC%EB%A1%9C%E2%80%A6K-%EB%B0%A9%EC%82%B0%EB%8F%84%20%EC%B2%B4%EA%B8%89%20%ED%82%A4%EC%9B%8C%EC%95%BC",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-14",
+   "time": null,
+   "title": "주주명부폐쇄기간또는기준일설정",
+   "source": "DART 공시",
+   "summary": "현대로템",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214800916",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-14",
+   "time": "16:32",
+   "title": "현대로템(주) 주주명부폐쇄기간 또는 기준일 설정",
+   "source": "거래소 공시",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%98%84%EB%8C%80%EB%A1%9C%ED%85%9C%28%EC%A3%BC%29%20%EC%A3%BC%EC%A3%BC%EB%AA%85%EB%B6%80%ED%8F%90%EC%87%84%EA%B8%B0%EA%B0%84%20%EB%98%90%EB%8A%94%20%EA%B8%B0%EC%A4%80%EC%9D%BC%20%EC%84%A4%EC%A0%95",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-14",
    "time": "15:02",
    "title": "현대로템(주) 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(상승)",
@@ -1095,49 +1139,6 @@
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-14",
-   "time": "09:00",
-   "title": "[현대차 아반떼 리스크] '계기판 유료화' 후폭풍…정의선의 칼끝, 상품 지휘 라인 '윤효준·윤성훈' 향하나",
-   "source": "딜사이트",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%98%84%EB%8C%80%EC%B0%A8%20%EC%95%84%EB%B0%98%EB%96%BC%20%EB%A6%AC%EC%8A%A4%ED%81%AC%5D%20%27%EA%B3%84%EA%B8%B0%ED%8C%90%20%EC%9C%A0%EB%A3%8C%ED%99%94%27%20%ED%9B%84%ED%8F%AD%ED%92%8D%E2%80%A6%EC%A0%95%EC%9D%98%EC%84%A0%EC%9D%98%20%EC%B9%BC%EB%81%9D%2C%20%EC%83%81%ED%92%88%20%EC%A7%80%ED%9C%98%20%EB%9D%BC%EC%9D%B8%20%27%EC%9C%A4%ED%9A%A8%EC%A4%80%C2%B7%EC%9C%A4%EC%84%B1%ED%9B%88%27%20%ED%96%A5%ED%95%98%EB%82%98",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-14",
-   "time": "07:52",
-   "title": "방위산업:K-DEX 후기: 수출 성장의 기반은 넓어지는 중",
-   "source": "한국투자증권",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B0%A9%EC%9C%84%EC%82%B0%EC%97%85%3AK-DEX%20%ED%9B%84%EA%B8%B0%3A%20%EC%88%98%EC%B6%9C%20%EC%84%B1%EC%9E%A5%EC%9D%98%20%EA%B8%B0%EB%B0%98%EC%9D%80%20%EB%84%93%EC%96%B4%EC%A7%80%EB%8A%94%20%EC%A4%91",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-14",
-   "time": "00:02",
-   "title": "해외원조 제동 건 정부…취소 1.5조, 승인은 3600억뿐",
-   "source": "중앙일보",
-   "summary": "지난해 2월 현대로템이 2조2000억여원의 모로코 전동차 공급 사업을 따낸 데는 한국의 유상원조가 한몫했다. 정부가 대외경제협력기금(EDCF)을 통해 모로코에 철도망 확충 자금을 연 0.05%의 저금리로 빌려주기로 하면서다. 모로코는 적은...",
-   "url": "https://n.news.naver.com/mnews/article/025/0003572186",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-13",
-   "time": "23:00",
-   "title": "14조 베트남 방산시장에 부는 드론 열풍… 미·러 각축전 치열",
-   "source": "파이낸셜",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=14%EC%A1%B0%20%EB%B2%A0%ED%8A%B8%EB%82%A8%20%EB%B0%A9%EC%82%B0%EC%8B%9C%EC%9E%A5%EC%97%90%20%EB%B6%80%EB%8A%94%20%EB%93%9C%EB%A1%A0%20%EC%97%B4%ED%92%8D%E2%80%A6%20%EB%AF%B8%C2%B7%EB%9F%AC%20%EA%B0%81%EC%B6%95%EC%A0%84%20%EC%B9%98%EC%97%B4",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "064350",
@@ -1146,10 +1147,10 @@
  "as_of": "2026-12-14",
  "disclosures": [
   {
-   "date": "2026-12-09",
-   "title": "[기재정정]단일판매ㆍ공급계약체결",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800562",
-   "impact": "긍정"
+   "date": "2026-12-14",
+   "title": "주주명부폐쇄기간또는기준일설정",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214800916",
+   "impact": "중립"
   }
  ],
  "flows": [

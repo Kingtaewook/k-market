@@ -1076,6 +1076,38 @@
  "news": [
   {
    "date": "2026-12-14",
+   "time": "16:32",
+   "title": "유한양행, 창립 100주년 맞아 퇴직사우회 '유우회' 정기총회 개최",
+   "source": "컨슈머타임스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9C%A0%ED%95%9C%EC%96%91%ED%96%89%2C%20%EC%B0%BD%EB%A6%BD%20100%EC%A3%BC%EB%85%84%20%EB%A7%9E%EC%95%84%20%ED%87%B4%EC%A7%81%EC%82%AC%EC%9A%B0%ED%9A%8C%20%27%EC%9C%A0%EC%9A%B0%ED%9A%8C%27%20%EC%A0%95%EA%B8%B0%EC%B4%9D%ED%9A%8C%20%EA%B0%9C%EC%B5%9C",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-14",
+   "time": "16:13",
+   "title": "유한양행, 전·현직 임직원 한자리에…창립 100주년 경영성과 공유",
+   "source": "동아일보",
+   "summary": "한양행은 지난 11일 복합문화공간 ‘윌로우하우스 뉴스퀘어’에서 퇴직 임직원 모임인 유우회의 2026년 정기총회를 개최했다고 14일 밝혔다. 이번 총회는 유한양행이 창립 100주년을 맞아 기존 사옥을 복합문화공간으로 새롭게 단장한...",
+   "url": "https://n.news.naver.com/mnews/article/020/0003769628",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-14",
+   "time": "15:55",
+   "title": "유한양행, 전·현직 임직원 한자리에…새로운 100년 비전 공유",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9C%A0%ED%95%9C%EC%96%91%ED%96%89%2C%20%EC%A0%84%C2%B7%ED%98%84%EC%A7%81%20%EC%9E%84%EC%A7%81%EC%9B%90%20%ED%95%9C%EC%9E%90%EB%A6%AC%EC%97%90%E2%80%A6%EC%83%88%EB%A1%9C%EC%9A%B4%20100%EB%85%84%20%EB%B9%84%EC%A0%84%20%EA%B3%B5%EC%9C%A0",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-14",
    "time": "12:38",
    "title": "유한양행, 퇴직사우 모임 유우회 2026년 정기총회 개최",
    "source": "스포츠조선",
@@ -1103,39 +1135,6 @@
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%A0%9C%EC%95%BD%2B%5D%20%EC%85%80%ED%8A%B8%EB%A6%AC%EC%98%A8%2C%20%EC%9C%A0%EB%9F%BD%EC%84%9C%20%E2%80%98%ED%97%88%EC%A5%AC%EB%A7%88%E2%80%99%20SC%20%EC%A0%9C%ED%98%95%20%EC%B6%94%EA%B0%80%20%EC%8A%B9%EC%9D%B8%20%EA%B6%8C%EA%B3%A0%20%E5%A4%96",
    "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-14",
-   "time": "09:56",
-   "title": "[바이오스냅] 온코닉, 근육대사 신약 'OCN-501' 전임상 발표",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%B0%94%EC%9D%B4%EC%98%A4%EC%8A%A4%EB%83%85%5D%20%EC%98%A8%EC%BD%94%EB%8B%89%2C%20%EA%B7%BC%EC%9C%A1%EB%8C%80%EC%82%AC%20%EC%8B%A0%EC%95%BD%20%27OCN-501%27%20%EC%A0%84%EC%9E%84%EC%83%81%20%EB%B0%9C%ED%91%9C",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-14",
-   "time": "09:50",
-   "title": "유한양행, 창립 100주년 맞아 유우회 정기총회 개최",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9C%A0%ED%95%9C%EC%96%91%ED%96%89%2C%20%EC%B0%BD%EB%A6%BD%20100%EC%A3%BC%EB%85%84%20%EB%A7%9E%EC%95%84%20%EC%9C%A0%EC%9A%B0%ED%9A%8C%20%EC%A0%95%EA%B8%B0%EC%B4%9D%ED%9A%8C%20%EA%B0%9C%EC%B5%9C",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-14",
-   "time": "09:37",
-   "title": "유한양행, 창립 100주년 맞이 ‘2026 유우회 정기총회’ 개최",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9C%A0%ED%95%9C%EC%96%91%ED%96%89%2C%20%EC%B0%BD%EB%A6%BD%20100%EC%A3%BC%EB%85%84%20%EB%A7%9E%EC%9D%B4%20%E2%80%982026%20%EC%9C%A0%EC%9A%B0%ED%9A%8C%20%EC%A0%95%EA%B8%B0%EC%B4%9D%ED%9A%8C%E2%80%99%20%EA%B0%9C%EC%B5%9C",
-   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   }
