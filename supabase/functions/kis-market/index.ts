@@ -3,6 +3,8 @@
 // - 평일 08:00~20:05(한국시간)만 일함. 09:00 전·15:40 뒤는 넥스트레이드(NX) 가격
 // - 매분: 코스피·코스닥 지수 + 원·달러 환율 + 오늘 1분 흐름(미니 차트용) → live_cache id=2
 // - 5분마다(정각 기준 0·5·10…분): 전 종목 시세 → live_cache id=1
+// - 장중 5분마다(15분 live 와 안 겹치는 :10·:15·:25·:30·:40·:45·:55·:00): ⚡ 황금봉 고속 스캔(golden-fast.yml)
+//   전 종목 대신 🟣 보라봉 500억↑ ∪ 💰 거래대금 상위 50/500억↑ 종목만 돌려 몇 초에 끝남
 // 비밀 값: KIS_APP_KEY, KIS_APP_SECRET (kis-quote 와 같음). 예약 작업 확인용 열쇠는 DB 의 app_secret 표에만 있음
 import { createClient } from "jsr:@supabase/supabase-js@2";
 import webpush from "npm:web-push@3.6.7";
@@ -233,6 +235,8 @@ Deno.serve(async (req) => {
       if (hm === 500) jobs.push(["update-data.yml", { mode: "news" }]);    // 08:20 장 전 뉴스
       if (hm === 560 || hm === 662) jobs.push(["update-data.yml", { mode: "brief" }]);   // 09:20 장 초반 · 11:02 오전 브리핑
       else if (hm >= 545 && hm <= 935 && (hm - 545) % 15 === 0) jobs.push(["update-data.yml", { mode: "live" }]);  // 09:05~15:35 15분마다
+      // ⚡ 황금봉 고속 스캔: 장중 5분마다. 15분 live(:05·:20·:35·:50)와 같은 분을 피해 :10·:15·:25·:30·:40·:45·:55·:00 에
+      if (hm >= 545 && hm <= 935 && hm % 5 === 0 && (hm - 545) % 15 !== 0) jobs.push(["golden-fast.yml", {}]);
       if (hm === 947) jobs.push(["update-data.yml", { mode: "close" }]);   // 15:47 장 마감 전체
       if (hm === 1212) jobs.push(["update-data.yml", { mode: "nxt" }]);    // 20:12 NXT 마감
       if (hm === 965) jobs.push(["screen.yml", { save: "yes" }]);          // 16:05 🟣 보라봉(최근 60거래일) 저장
