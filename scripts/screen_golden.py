@@ -19,6 +19,15 @@
        종목·시간봉마다 '가장 최근 황금봉 한 줄'만 남기고, 그 안에서 몇 번 나왔는지(n)를 함께 남긴다.
 실행: python scripts/screen_golden.py                # 장중에도 돌 수 있음(오늘 봉은 미완성 표시)
       G_MODE=close python scripts/screen_golden.py   # 장 마감 뒤: 일봉 확정
+
+⚡ 고속 모드 (G_FAST=1 또는 --fast) — 장중 5분마다 돌리기 위한 좁힌 스캔
+  전 종목(2,773)을 다 돌리면 오래 걸려서, 신호가 나올 만한 종목만 골라 돌린다.
+    🟣 보라봉  : 최근 20봉 안 보라봉(고가 +15% · 몸통 +9% · 폭 +15%) · 거래대금 500억↑  (member_data 'purple')
+    💰 거래대금 : 오늘(장중이면 지금까지) 거래대금 상위 50종목 또는 500억↑            (data/live.json)
+  보라봉 자료·장중 시세를 못 읽으면 data/market_all.json 거래대금 상위 100종목으로 대신한다.
+  저장은 '고속 풀 종목만' 갱신하고, 풀 밖 종목 줄은 기존 결과(data/golden.json · 회원용 golden) 그대로 둔다.
+  회원용 기존 값을 못 읽으면(열쇠 없음·오류) 덮어써서 회원 화면이 줄어들지 않도록 저장을 건너뛴다.
+  G_FAST_TOP(50) · G_FAST_AMT(500억) · G_FAST_PWIN(20) · G_FAST_PAMT(500억) · G_FAST_FALLBACK(100) 로 조절.
 """
 from __future__ import annotations
 
@@ -48,6 +57,14 @@ MODE = os.environ.get("G_MODE", "intraday")                 # intraday | close
 G_FILE = os.environ.get("G_FILE", "1") == "1"                 # data/golden.json 로 저장 (공개 스냅샷)
 G_MEMBER = os.environ.get("G_MEMBER", "1") == "1"             # Supabase member_data 'golden' = 회원용 실시간 값
 LIMIT = int(os.environ.get("G_LIMIT", "0"))                 # 시험용: 앞에서 몇 종목만
+
+# ---------------------------------------------------------------- ⚡ 고속 모드 (장중 5분마다)
+FAST = os.environ.get("G_FAST", "0") == "1" or "--fast" in sys.argv
+F_PWIN = int(os.environ.get("G_FAST_PWIN", "20"))          # 보라봉: 최근 몇 봉 안
+F_PAMT = float(os.environ.get("G_FAST_PAMT", "500"))       # 보라봉: 거래대금 하한(억)
+F_TOP = int(os.environ.get("G_FAST_TOP", "50"))            # 오늘 거래대금 상위 몇 종목까지
+F_AMT = float(os.environ.get("G_FAST_AMT", "500"))         # 오늘 거래대금 하한(억)
+F_FALLBACK = int(os.environ.get("G_FAST_FALLBACK", "100"))  # 보라봉·장중 시세가 없을 때: 거래대금 상위 몇 종목
 
 
 # ---------------------------------------------------------------- 1분봉 → 5분·60분봉
@@ -141,6 +158,88 @@ def run(row):
     return out
 
 
+# ---------------------------------------------------------------- ⚡ 고속 스캔 종목 풀
+# 장중 5분마다 전 종목을 돌릴 수 없으니, 신호가 나올 만한 종목만 골라 "황금봉 자리"를 확인한다.
+# 화면의 황금봉 '종목 풀' 필터(assets/app.js · purpleSet/amtSet)와 같은 기준을 쓴다.
+P_HI, P_BODY, P_RANGE = 15, 9, 15      # 보라봉 기본 기준 (고가 · 몸통 · 폭, %)
+
+
+def _purple_codes(by):
+    """🟣 보라봉 500억↑·20봉 안 종목 (member_data 'purple'). 열쇠가 없거나 오류면 빈 집합."""
+    try:
+        import member_store
+        p = member_store.get("purple", {}) or {}
+    except Exception as e:  # noqa: BLE001
+        print(f"[고속] 보라봉 자료 못 읽음(건너뜀): {str(e)[:80]}")
+        return set(), 0
+    out = set()
+    for e in p.get("events") or []:
+        ago, amt = e.get("ago"), e.get("amt") or 0
+        if ago is None or ago >= F_PWIN or amt < F_PAMT * 1e8:
+            continue
+        if (e.get("high_pct") or 0) < P_HI or (e.get("body_pct") or 0) < P_BODY or (e.get("range_pct") or 0) < P_RANGE:
+            continue
+        c = str(e.get("code") or "")
+        if c in by:
+            out.add(c)
+    return out, len(p.get("events") or [])
+
+
+def fast_pool(listing):
+    """⚡ 고속 스캔 대상 종목과 고른 근거.
+    🟣 보라봉(20봉 안·500억↑) ∪ 💰 오늘 거래대금 상위 50 / 500억↑
+    둘 다 못 읽으면 data/market_all.json 거래대금 상위 100종목으로 대신한다."""
+    by = {r[1]: r for r in listing}
+    purple, n_purple_all = _purple_codes(by)
+    amt: dict[str, float] = {}
+    live = load(DATA / "live.json", {}) or {}
+    for c, v in (live.get("rows") or {}).items():
+        if isinstance(v, list) and len(v) > 2 and v[2] and str(c) in by:
+            amt[str(c)] = float(v[2])
+    info = {"src": "live.json", "live_date": live.get("date"), "purple_all": n_purple_all}
+    if not amt:                                        # 장중 시세가 없으면 일별 전 종목 시세로 폴백
+        ma = load(DATA / "market_all.json", {}) or {}
+        flds = ma.get("fields") or []
+        ai = flds.index("amount") if "amount" in flds else None
+        if ai is not None:
+            amt = {str(c): float(v[ai]) for c, v in (ma.get("rows") or {}).items()
+                   if isinstance(v, list) and len(v) > ai and v[ai] and str(c) in by}
+        info.update({"src": f"market_all.json 상위 {F_FALLBACK}", "live_date": ma.get("as_of")})
+    ranked = sorted(amt.items(), key=lambda kv: (-kv[1], kv[0]))
+    if info["src"].startswith("market_all"):          # 폴백: 거래대금 상위 100종목
+        picked = {c for c, _ in ranked[:F_FALLBACK]}
+    else:                                             # 상위 50종목 ∪ 거래대금 500억↑
+        picked = {c for c, _ in ranked[:F_TOP]} | {c for c, a in ranked if a >= F_AMT * 1e8}
+    codes = purple | picked
+    info.update({"purple": len(purple), "amt": len(picked), "total": len(codes),
+                 "top": len(ranked), "min": F_AMT})
+    return [by[c] for c in sorted(codes)], info
+
+
+def restate(d):
+    """rows 로부터 줄 수·기준별 개수를 다시 센다 (병합한 결과용)."""
+    rows = d.get("rows") or []
+    d["counts"] = {tf: sum(1 for h in rows if h["tf"] == tf) for tf in ("d", "60", "5")}
+    d["strict"] = {tf: sum(1 for h in rows if h["tf"] == tf and h["vx"] >= DEF[tf]["vx"] and h["rise"] >= DEF[tf]["rise"])
+                   for tf in ("d", "60", "5")}
+    return d
+
+
+def merge_fast(out, base, pool):
+    """고속 스캔 결과를 기존 전 종목 결과에 병합 — 고속 풀 밖 종목 줄은 그대로 둔다."""
+    if not base or not (base.get("rows") is not None):
+        return dict(out)
+    keep = [h for h in (base.get("rows") or []) if h.get("code") not in pool]
+    d = dict(out)
+    d["rows"] = sorted(keep + out["rows"],
+                       key=lambda h: (h["tf"] != "d", h["days"] if h.get("days") is not None else 99,
+                                      h["ago"], -h["vx"]))
+    d["scanned"] = max(int(base.get("scanned") or 0), int(out.get("scanned") or 0))
+    d["full_at"] = base.get("updated_at")          # 마지막 전 종목 스캔 시각
+    d["kept"] = len(keep)
+    return restate(d)
+
+
 # ---------------------------------------------------------------- 화면용 한 줄 요약
 def money(v):
     if v >= 1e8:
@@ -181,6 +280,17 @@ def main():
     t0 = time.time()
     now = dt.datetime.now(KST)
     listing = load(DATA / "stocks.json", [])
+    pool: set[str] = set()
+    pinfo = None
+    full_scanned = len(listing)
+    if FAST:
+        listing, pinfo = fast_pool(listing)
+        pool = {r[1] for r in listing}
+        print(f"[고속] 대상 {len(listing)}종목 · 🟣 보라봉 {pinfo['purple']} · 💰 거래대금 {pinfo['amt']} · "
+              f"근거 {pinfo['src']}{'(' + str(pinfo['live_date']) + ')' if pinfo.get('live_date') else ''}")
+        if not listing:
+            print("[고속] 고른 종목이 없어 마침 (전 종목 스캔은 15분 주기 쪽에서 돌아요)")
+            return
     if LIMIT:
         listing = listing[:LIMIT]
     with ThreadPoolExecutor(int(os.environ.get("G_WORKERS", "8"))) as ex:
@@ -195,7 +305,7 @@ def main():
     rows = [h for r in res for h in flat(r)]
 
     nbars = sorted(r["nbars5"] for r in res if r["nbars5"])
-    print(f"대상 {len(listing)} · 일봉 {sum(1 for r in res if r['last_date'])} · 분봉 {len(nbars)} · 오류 {len(errs)} · "
+    print(f"{'[고속] ' if FAST else ''}대상 {len(listing)} · 일봉 {sum(1 for r in res if r['last_date'])} · 분봉 {len(nbars)} · 오류 {len(errs)} · "
           f"5분봉 개수 중간값 {nbars[len(nbars) // 2] if nbars else 0} · {time.time() - t0:.0f}초")
     last_day = max((r["last_date"] for r in res if r["last_date"]), default=None)
     print(f"마지막 거래일 {last_day} · {'확정' if closed else '장중(오늘 봉 미완성)'} · "
@@ -213,22 +323,45 @@ def main():
 
     out = {"updated_at": now.isoformat(timespec="seconds"), "mode": MODE, "closed": closed,
            "today": f"{today[:4]}-{today[4:6]}-{today[6:]}", "last_day": last_day,
-           "def": DEF, "loose": LOOSE, "window": WINDOW, "scanned": len(listing), "errors": len(errs),
+           "def": DEF, "loose": LOOSE, "window": WINDOW, "scanned": len(listing) if not FAST else full_scanned,
+           "errors": len(errs),
            "counts": {tf: sum(1 for h in rows if h["tf"] == tf) for tf in ("d", "60", "5")},
            "strict": {tf: len(strict[tf]) for tf in ("d", "60", "5")},
            "rows": sorted(rows, key=lambda h: (h["tf"] != "d", h["days"] if h["days"] is not None else 99, h["ago"], -h["vx"]))}
-    blob = json.dumps(out, ensure_ascii=False, separators=(",", ":"))
+    if FAST:
+        out["fast"] = {"pool": len(pool), **(pinfo or {})}
+
+    # 회원용 기존 값 — 고속 모드에서 보라봉/거래대금 풀 밖 종목을 지우지 않으려고 먼저 읽는다
+    save_member, base_member = G_MEMBER, None
+    if FAST and G_MEMBER:
+        try:
+            import member_store
+            base_member = member_store.get("golden", None)
+        except Exception as e:  # noqa: BLE001
+            save_member = False
+            print(f"[고속] 회원용 기존 값 못 읽음 → 회원용 저장 건너뜀: {str(e)[:80]}")
+
+    file_out = out
+    if FAST:
+        file_out = merge_fast(out, load(DATA / "golden.json", None), pool)
+        if file_out.get("kept") is not None:
+            print(f"[고속] 병합 — 고속 {len(out['rows'])}줄 + 그대로 둔 {file_out['kept']}줄 = {len(file_out['rows'])}줄 "
+                  f"(마지막 전 종목 스캔 {file_out.get('full_at')})")
+    blob = json.dumps(file_out, ensure_ascii=False, separators=(",", ":"))
     if G_FILE:
         DATA.mkdir(parents=True, exist_ok=True)
         (DATA / "golden.json").write_text(blob, encoding="utf-8")
-        print(f"\n[저장] data/golden.json {len(rows)}줄 · {len(blob.encode()) / 1024:.0f}KB · {time.time() - t0:.0f}초")
+        print(f"\n[저장] data/golden.json {len(file_out['rows'])}줄 · {len(blob.encode()) / 1024:.0f}KB · {time.time() - t0:.0f}초")
     else:
         print(f"\n[저장] data/golden.json 생략(G_FILE=0) · {len(blob.encode()) / 1024:.0f}KB · {time.time() - t0:.0f}초")
     Path("golden_result.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
-    if G_MEMBER:
+    if save_member:
         try:
             import member_store
-            member_store.put("golden", out)
+            mem_out = merge_fast(out, base_member, pool) if FAST else out
+            if FAST and mem_out.get("kept") is not None:
+                print(f"[회원 전용] 고속 병합 — 고속 {len(out['rows'])}줄 + 그대로 둔 {mem_out['kept']}줄 = {len(mem_out['rows'])}줄")
+            member_store.put("golden", mem_out)
         except Exception as e:  # noqa: BLE001
             print(f"[회원 전용 golden 저장] 실패: {e}")
 
