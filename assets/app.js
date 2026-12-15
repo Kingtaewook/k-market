@@ -300,6 +300,7 @@
     ${briefCard()}
     ${heatmapCard()}
     ${leadersCard()}
+    ${signalHomeCard()}
     <div class="grid g-main section">
       ${rankingCard()}
       <div class="card">
@@ -2048,6 +2049,135 @@
     document.querySelector("[data-preset]")?.addEventListener("click", () => save({ ...PURPLE_DEF }));
   }
 
+  // ------------------------------------------------------------ 🟡🟣 신호 카드 (황금봉 · 보라봉 공통 모양)
+  // 토스증권처럼 한 줄에 [로고 · 종목명 · 신호 배지 · 포착 이유 1줄 · 오른쪽 지금 가격]
+  const SIG_TF = { d: "일봉", 60: "60분", 5: "5분" };
+  const sigBadge = (tf) => (tf === "p" ? `<span class="sbadge purple">🟣 보라봉</span>`
+    : `<span class="sbadge gold">🟡 ${SIG_TF[tf] || ""} 황금봉</span>`);
+  const agoTag = (d) => (d === null || d === undefined ? "" : d === 0 ? "오늘" : d === 1 ? "어제" : `${d}일 전`);
+  function sigRow({ code, name, tf, why, price, chg, tags = [] }) {
+    return `<a class="sig-row" href="#/company/${code}">
+      ${logoMark(code, name)}
+      <div class="sig-b">
+        <div class="sig-t"><b>${esc(name)}</b>${sigBadge(tf)}${tags.filter(Boolean).map((t) => `<span class="sig-tag">${esc(t)}</span>`).join("")}</div>
+        <div class="sig-w">${why}</div>
+      </div>
+      <div class="sig-r" title="신호 봉 종가 대비 지금"><b class="num">${price}</b><span class="num ${chg?.[1] || "muted"}">${chg?.[0] || ""}</span></div>
+    </a>`;
+  }
+
+  // ------------------------------------------------------------ 🟡 황금봉 (키움 수식 · 2026-12-16)
+  // 일봉  V > V(1)×6.0 and C > O×1.05     → 거래량 6배 넘게 터지고 +5% 이상 오른 날
+  // 60분·5분  V > V(1)×3.0 and C > O×1.02  → 거래량 3배 넘게 터지고 +2% 이상 오른 봉
+  // 자료: 로그인 회원은 Supabase member_data 'golden'(장중 15분마다), 아니면 data/golden.json(장 마감 스냅샷)
+  let GOLDEN = null, GOLDEN_PUB = null, GOLDEN_AT = 0;
+  const GOLD_DEF = { d: [6.0, 5.0], 60: [3.0, 2.0], 5: [3.0, 2.0] };
+  const GOLD_OPT = { tf: "all", sort: "recent", min: 0, loose: false };
+  const goldOpt = () => { try { return { ...GOLD_OPT, ...JSON.parse(localStorage.getItem("km-golden") || "{}") }; } catch { return { ...GOLD_OPT }; } };
+  const goldSet = (patch) => { try { localStorage.setItem("km-golden", JSON.stringify({ ...goldOpt(), ...patch })); } catch { /* 이번 화면만 적용 */ } rerender(); };
+
+  async function loadGolden() {
+    const c = window.KM_CONFIG?.supabase;
+    if (c?.url && TOKEN) {
+      try {
+        const r = await fetch(`${c.url}/rest/v1/member_data?id=eq.golden&select=data`, { headers: { apikey: c.anonKey, Authorization: `Bearer ${TOKEN}` }, cache: "no-store" });
+        if (r.ok) {
+          const j = (await r.json())[0]?.data;
+          if (j?.rows) { GOLDEN = j; GOLDEN_AT = Date.now(); return; }
+        }
+      } catch { /* 공개 스냅샷으로 */ }
+    }
+    if (!GOLDEN_PUB) GOLDEN_PUB = await getJSON("golden.json");
+    GOLDEN = GOLDEN_PUB || "none";
+    GOLDEN_AT = Date.now();
+  }
+
+  function goldRows(o) {
+    const lv = GOLDEN?.loose || { vx: 2, rise: 1 };
+    return (GOLDEN?.rows || []).filter((h) => (o.tf === "all" || h.tf === o.tf)
+      && (o.loose ? h.vx >= lv.vx && h.rise >= lv.rise : (GOLD_DEF[h.tf] && h.vx >= GOLD_DEF[h.tf][0] && h.rise >= GOLD_DEF[h.tf][1]))
+      && (!o.min || h.amt >= o.min * 1e8));
+  }
+  const goldWhy = (h) => {
+    const b = h.bar || "", when = h.tf === "d" ? `${+b.slice(5, 7)}/${+b.slice(8, 10)} 일봉` : `${+b.slice(4, 6)}/${+b.slice(6, 8)} ${b.slice(8, 10)}:${b.slice(10, 12)} 봉`;
+    return `${when} · 거래량 <b>${h.vx.toFixed(1)}배</b> · 시가→종가 <b class="up">+${h.rise.toFixed(1)}%</b> · 거래대금 ${bigWon(h.amt)}`;
+  };
+
+  function pageGolden() {
+    if (!CAN_SIGNAL()) return `<div class="card empty" style="padding:28px">🟡 황금봉은 <b>관리자가 열어 준 회원</b>만 볼 수 있어요.</div>`;
+    if (GOLDEN === null) { GOLDEN = false; loadGolden().then(rerender); }
+    const o = goldOpt();
+    const head = `<div class="page-head"><div><h1>🟡 황금봉</h1><p class="lede">거래량이 확 터지면서 봉이 강하게 오른 자리예요. 키움 「황금봉」 수식 그대로 — 일봉은 <b>거래량 6배 · 시가대비 +5%</b>, 60분·5분봉은 <b>3배 · +2%</b>.</p></div>
+      <button class="btn sm" id="gold-refresh">새로고침</button></div>`;
+    if (!GOLDEN) return head + `<div class="card empty">불러오는 중…</div>`;
+    if (GOLDEN === "none" || !GOLDEN.rows) return head + `<div class="card empty">아직 황금봉 자료가 없어요. 장중·장 마감 뒤 자동으로 채워져요.</div>`;
+    const G = GOLDEN;
+    const cnt = { d: goldRows({ ...o, tf: "d" }).length, 60: goldRows({ ...o, tf: "60" }).length, 5: goldRows({ ...o, tf: "5" }).length };
+    const all = goldRows({ ...o, tf: "all" });
+    const fresh = all.filter((h) => h.days === 0).length;
+    const rows = all.slice().sort({ recent: (a, b) => (a.days ?? 99) - (b.days ?? 99) || a.ago - b.ago || b.vx - a.vx, vx: (a, b) => b.vx - a.vx, amt: (a, b) => b.amt - a.amt }[o.sort]);
+    const list = rows.slice(0, 200).map((h) => {
+      const q = ALL[h.code] || {}, now = isNum(q.close) ? q.close : h.c;
+      const vs = isNum(h.vs) ? h.vs : (h.c ? (now / h.c - 1) * 100 : null);
+      return sigRow({ code: h.code, name: h.name, tf: h.tf, why: goldWhy(h), price: won(now),
+        chg: isNum(vs) ? [pct(vs / 100, 1), cls(vs)] : null,
+        tags: [agoTag(h.days), h.n > 1 ? `${h.n}회` : "", h.thin ? "거래 적음" : "", h.tf === "d" && h.date === G.today && !G.closed ? "진행 중" : ""] });
+    }).join("");
+    const pill = (attr, val, label, on) => `<a class="chip ${on ? "on" : ""}" ${attr}="${val}" href="javascript:void 0">${label}</a>`;
+    return head + `
+      <div class="card section sig-sum">
+        <div class="sig-cell"><span>일봉 황금봉</span><b class="num">${cnt.d}</b></div>
+        <div class="sig-cell"><span>60분 황금봉</span><b class="num">${cnt[60]}</b></div>
+        <div class="sig-cell"><span>5분 황금봉</span><b class="num">${cnt[5]}</b></div>
+        <div class="sig-cell"><span>오늘 새로</span><b class="num" style="color:var(--accent)">${fresh}</b></div>
+      </div>
+      <div class="card section">
+        <div class="sig-pills">
+          ${pill("data-gtf", "all", `전체 ${all.length}`, o.tf === "all")}${pill("data-gtf", "d", `일봉 ${cnt.d}`, o.tf === "d")}
+          ${pill("data-gtf", "60", `60분 ${cnt[60]}`, o.tf === "60")}${pill("data-gtf", "5", `5분 ${cnt[5]}`, o.tf === "5")}
+        </div>
+        <div class="sig-pills sm"><span class="sig-lab">기준</span>
+          ${pill("data-gloose", "0", "키움 수식", !o.loose)}${pill("data-gloose", "1", "느슨하게 (2배·+1%)", o.loose)}
+        </div>
+        <div class="sig-pills sm"><span class="sig-lab">봉 거래대금</span>
+          ${[[0, "전체"], [1, "1억↑"], [5, "5억↑"]].map(([v, l]) => pill("data-gmin", v, l, o.min === v)).join("")}
+        </div>
+        <div class="sig-pills sm" style="margin-bottom:0"><span class="sig-lab">정렬</span>
+          ${[["recent", "최근"], ["vx", "거래량 배수"], ["amt", "거래대금"]].map(([k, l]) => pill("data-gsort", k, l, o.sort === k)).join("")}
+        </div>
+      </div>
+      <div class="card section">
+        ${rows.length ? `<div class="sig-list">${list}</div>${rows.length > 200 ? `<p class="muted" style="font-size:12px;margin:10px 2px 0">${rows.length}종목 중 상위 200종목만 보여요 · 조건을 좁혀 보세요</p>` : ""}`
+        : `<div class="empty">지금 기준에 맞는 황금봉이 없어요.</div>`}
+        <p class="muted sig-note">일봉 = 거래량이 전일의 6배를 넘고 종가가 시가보다 5% 이상 오른 날 · 60분·5분봉 = 전 봉의 3배를 넘고 2% 이상 오른 봉 ·
+          분봉은 네이버 1분봉을 묶어 계산하고 봉 시가는 그 봉 첫 1분 가격을 써요(1분 이내 오차). 오른쪽 숫자는 <b>신호 봉 종가 대비 지금</b>이에요.
+          ${esc(String(G.updated_at || "").replace("T", " ").slice(0, 16))} 기준 · ${G.closed ? "장 마감 확정" : "장중(마지막 봉은 아직 움직여요)"} · 15분마다 갱신</p>
+      </div>`;
+  }
+  function wireGolden() {
+    document.querySelectorAll("[data-gtf]").forEach((a) => a.addEventListener("click", () => goldSet({ tf: a.dataset.gtf })));
+    document.querySelectorAll("[data-gloose]").forEach((a) => a.addEventListener("click", () => goldSet({ loose: a.dataset.gloose === "1" })));
+    document.querySelectorAll("[data-gmin]").forEach((a) => a.addEventListener("click", () => goldSet({ min: +a.dataset.gmin })));
+    document.querySelectorAll("[data-gsort]").forEach((a) => a.addEventListener("click", () => goldSet({ sort: a.dataset.gsort })));
+    document.getElementById("gold-refresh")?.addEventListener("click", () => { GOLDEN = null; GOLDEN_PUB = null; rerender(); });
+  }
+
+  // 홈 화면 '오늘의 신호' — 황금봉·보라봉으로 가는 문 (숫자는 이미 불러온 경우에만)
+  function signalHomeCard() {
+    if (!CAN_SIGNAL()) return "";
+    const g = GOLDEN && typeof GOLDEN === "object" ? GOLDEN : null;
+    const tile = (href, tf, n, sub) => `<a class="sig-tile" href="${href}"><span class="sbadge ${tf === "p" ? "purple" : "gold"}">${tf === "p" ? "🟣 보라봉" : `🟡 ${SIG_TF[tf]} 황금봉`}</span>
+      <b class="num">${n ?? ""}</b><span class="muted">${sub}</span></a>`;
+    return `<div class="card section"><div class="card-head"><div><h2>오늘의 신호</h2><div class="muted" style="font-size:12.5px">거래량이 터진 자리만 모았어요 · 키움 「황금봉」 수식 + 보라봉</div></div>
+        <a class="more" href="#/golden">황금봉 →</a></div>
+      <div class="sig-home">
+        ${tile("#/golden", "d", g?.strict?.d, "최근 20거래일")}
+        ${tile("#/golden", "60", g?.strict?.["60"], "최근 14봉")}
+        ${tile("#/golden", "5", g?.strict?.["5"], "최근 40봉")}
+        ${tile("#/purple", "p", null, "20봉 안 선점")}
+      </div></div>`;
+  }
+
   // ------------------------------------------------------------ 🟣 보라봉 (12/10 태욱 전략: 20봉 안 보라봉 종목에서 선점)
   // 보라봉 = 같은 날 ① 고가 ≥ 전일 종가 +15% ② 종가 ≥ 시가 +9% ③ 고가 ≥ 저가 +15% ④ 거래대금 ≥ 1,000억 (증권사 실제 값)
   // 편입 유지: 20봉 안 · 이탈: 21봉째. 매일 16:05 갱신 (최근 60거래일 저장 → 화면에서 기간·기준을 바꿔 봄)
@@ -2063,35 +2193,49 @@
     const ev = (PURPLE.events || []).filter((e) => e.ago !== null && e.ago !== undefined && e.ago < o.win && e.high_pct >= o.high && e.body_pct >= o.body && e.range_pct >= o.range && e.amt >= o.amt * 1e8);
     const by = {};
     for (const e of ev) (by[e.code] ||= []).push(e);
-    let rows = Object.values(by).map((es) => {
+    const rows = Object.values(by).map((es) => {
       const e = es.reduce((a, b) => (b.date > a.date ? b : a)), q = ALL[e.code] || {}, now = isNum(q.close) ? q.close : e.last_close;
-      return { e, n: es.length, now, vsC: now / e.c - 1, toH: e.h / now - 1, vsO: now / e.o - 1, todayAmt: q.amount, chg: q.chg };
+      return { e, n: es.length, now, vsC: now / e.c - 1, toH: e.h / now - 1, todayAmt: q.amount, chg: q.chg };
     });
     const sorters = { recent: (a, b) => a.e.ago - b.e.ago || b.e.amt - a.e.amt, near: (a, b) => Math.abs(a.vsC) - Math.abs(b.vsC), amt: (a, b) => b.e.amt - a.e.amt, count: (a, b) => b.n - a.n || a.e.ago - b.e.ago };
     rows.sort(sorters[o.sort] || sorters.recent);
     const fresh = rows.filter((r) => r.e.ago === 0).length, leaving = rows.filter((r) => r.e.ago >= o.win - 2).length;
     const num = (k, l, w = 56) => `<label class="pp-f">${l}<input data-pk="${k}" type="number" value="${o[k]}" style="width:${w}px"></label>`;
     const custom = o.high !== PP_DEF.high || o.body !== PP_DEF.body || o.range !== PP_DEF.range || o.amt !== PP_DEF.amt;
+    const pill = (attr, val, label, on) => `<a class="chip ${on ? "on" : ""}" ${attr}="${val}" href="javascript:void 0">${label}</a>`;
+    const list = rows.map(({ e, n, now, vsC, toH }) => sigRow({
+      code: e.code, name: e.name, tf: "p",
+      why: `${esc(e.date.slice(5).replace("-", "/"))} · 고가 <b>+${e.high_pct}%</b> · 몸통 <b>+${e.body_pct}%</b> · 거래대금 <b>${won(e.amt / 1e8)}억</b>`,
+      price: won(now), chg: [pct(vsC, 1), cls(vsC)],
+      tags: [e.ago === 0 ? "오늘" : `${e.ago}봉 전`, n > 1 ? `${n}회` : "", toH > 0 ? `고가까지 ${pct(toH, 1)}` : "고가 돌파"],
+    })).join("");
     return head + `
-      <div class="grid-3 section" style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px">
-        <div class="card" style="padding:14px"><div class="muted" style="font-size:12px">편입 종목</div><div class="num" style="font-size:24px;font-weight:800">${rows.length}</div></div>
-        <div class="card" style="padding:14px"><div class="muted" style="font-size:12px">오늘 새로 편입</div><div class="num" style="font-size:24px;font-weight:800;color:#8b5cf6">${fresh}</div></div>
-        <div class="card" style="padding:14px"><div class="muted" style="font-size:12px">곧 이탈 (${o.win - 2}~${o.win - 1}봉)</div><div class="num" style="font-size:24px;font-weight:800">${leaving}</div></div></div>
-      <div class="card section" style="padding:12px 14px;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font-size:12.5px">
-        <span>기간 ${[5, 10, 20, 60].map((w) => `<a class="chip ${o.win === w ? "on" : ""}" data-pwin="${w}" href="javascript:void 0">${w}봉</a>`).join(" ")}</span>
-        <span>정렬 ${[["recent", "최근 발생"], ["near", "보라봉 종가 근처"], ["amt", "거래대금"], ["count", "횟수"]].map(([k, l]) => `<a class="chip ${o.sort === k ? "on" : ""}" data-psort="${k}" href="javascript:void 0">${l}</a>`).join(" ")}</span>
-        <details ${custom ? "open" : ""} style="width:100%"><summary class="muted" style="cursor:pointer">기준 바꾸기${custom ? " (바뀜)" : ""}</summary>
+      <div class="card section sig-sum">
+        <div class="sig-cell"><span>편입 종목</span><b class="num">${rows.length}</b></div>
+        <div class="sig-cell"><span>오늘 새로 편입</span><b class="num" style="color:#8b5cf6">${fresh}</b></div>
+        <div class="sig-cell"><span>곧 이탈 (${o.win - 2}~${o.win - 1}봉)</span><b class="num">${leaving}</b></div>
+        <div class="sig-cell"><span>기간</span><b class="num">${o.win}봉</b></div>
+      </div>
+      <div class="card section">
+        <div class="sig-pills"><span class="sig-lab">기간</span>${[5, 10, 20, 60].map((w) => pill("data-pwin", w, `${w}봉`, o.win === w)).join("")}</div>
+        <div class="sig-pills sm"><span class="sig-lab">정렬</span>${[["recent", "최근 발생"], ["near", "보라봉 종가 근처"], ["amt", "거래대금"], ["count", "횟수"]].map(([k, l]) => pill("data-psort", k, l, o.sort === k)).join("")}</div>
+        <details ${custom ? "open" : ""} style="margin:8px 0 0"><summary class="muted" style="cursor:pointer;font-size:12.5px;font-weight:700">기준 바꾸기${custom ? " (바뀜)" : ""}</summary>
           <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:8px">${num("high", "고가(전일 종가 대비) %")} ${num("body", "시가→종가 %")} ${num("range", "저가→고가 %")} ${num("amt", "거래대금 억", 72)}
-          <a class="chip" data-preset href="javascript:void 0">기본값</a></div></details></div>
-      <div class="card section">${rows.length ? `<div class="table-wrap"><table><thead><tr><th>종목</th><th>보라봉</th><th class="r">횟수</th><th class="r">보라봉 거래대금</th><th class="r">시가</th><th class="r">고가</th><th class="r">저가</th><th class="r">종가</th><th class="r">지금</th><th class="r">보라봉 종가 대비</th><th class="r">고가까지</th><th class="r">오늘 거래대금</th></tr></thead><tbody>
-        ${rows.map(({ e, n, now, vsC, toH, todayAmt, chg }) => `<tr class="link" data-go="#/company/${e.code}"><td>${logoMark(e.code, e.name)}<span class="stock-name">${esc(e.name)}</span>${e.ago === 0 ? ' <span class="badge" style="background:#ede9fe;color:#6d28d9">NEW</span>' : e.ago >= o.win - 2 ? ' <span class="badge">곧 이탈</span>' : ""}</td>
-          <td class="num">${esc(e.date.slice(5).replace("-", "/"))} <span class="muted">${e.ago === 0 ? "오늘" : e.ago + "봉 전"}</span></td><td class="r num">${n}</td>
-          <td class="r num">${won(e.amt / 1e8)}억</td><td class="r num">${won(e.o)}</td><td class="r num up">${won(e.h)}</td><td class="r num">${won(e.l)}</td><td class="r num">${won(e.c)}</td>
-          <td class="r num">${won(now)} <span class="${cls(chg)}" style="font-size:11.5px">${isNum(chg) ? pct(chg, 1) : ""}</span></td><td class="r num ${cls(vsC)}"><b>${pct(vsC, 1)}</b></td>
-          <td class="r num">${toH > 0 ? pct(toH, 1) : '<b class="up">돌파</b>'}</td><td class="r num">${isNum(todayAmt) && todayAmt ? won(todayAmt / 1e8) + "억" : ""}</td></tr>`).join("")}</tbody></table></div>`
-        : `<div class="empty">조건에 맞는 보라봉 종목이 없어요.</div>`}
-      <p class="muted" style="font-size:12px;margin-top:10px">보라봉 = 같은 날 4가지 모두: 고가 ≥ 전일 종가 +${o.high}% · 종가 ≥ 시가 +${o.body}% · 고가 ≥ 저가 +${o.range}% · 거래대금 ≥ ${won(o.amt)}억(증권사 실제 값) · 편입 ${o.win}봉 유지, ${o.win + 1}봉째 이탈 · 종목당 한 줄(가장 최근 보라봉)
-        · ${esc(String(PURPLE.updated_at || "").replace("T", " ").slice(0, 16))} 기준${PURPLE.confirmed === false ? " (마지막 날은 장중 미완성 봉)" : ""} · 매일 16:05 갱신</p></div>`;
+          <a class="chip" data-preset href="javascript:void 0">기본값</a></div></details>
+      </div>
+      <div class="card section">
+        ${rows.length ? `<div class="sig-list">${list}</div>` : `<div class="empty">조건에 맞는 보라봉 종목이 없어요.</div>`}
+        <details class="sig-detail"><summary>숫자로 보기 (시가·고가·저가·종가·오늘 거래대금)</summary>
+          ${rows.length ? `<div class="table-wrap" style="margin-top:10px"><table><thead><tr><th>종목</th><th class="r">보라봉 횟수</th><th class="r">거래대금</th><th class="r">시가</th><th class="r">고가</th><th class="r">저가</th><th class="r">종가</th><th class="r">지금</th><th class="r">고가까지</th><th class="r">오늘 거래대금</th></tr></thead><tbody>
+            ${rows.slice(0, 200).map(({ e, n, now, toH, todayAmt, chg }) => `<tr class="link" data-go="#/company/${e.code}"><td><span class="stock-name">${esc(e.name)}</span></td><td class="r num">${n}</td>
+              <td class="r num">${won(e.amt / 1e8)}억</td><td class="r num">${won(e.o)}</td><td class="r num up">${won(e.h)}</td><td class="r num">${won(e.l)}</td><td class="r num">${won(e.c)}</td>
+              <td class="r num">${won(now)} <span class="${cls(chg)}" style="font-size:11.5px">${isNum(chg) ? pct(chg, 1) : ""}</span></td>
+              <td class="r num">${toH > 0 ? pct(toH, 1) : '<b class="up">돌파</b>'}</td><td class="r num">${isNum(todayAmt) && todayAmt ? won(todayAmt / 1e8) + "억" : ""}</td></tr>`).join("")}</tbody></table></div>`
+            : `<div class="empty">표시할 종목이 없어요.</div>`}
+        </details>
+        <p class="muted sig-note">보라봉 = 같은 날 4가지 모두: 고가 ≥ 전일 종가 +${o.high}% · 종가 ≥ 시가 +${o.body}% · 고가 ≥ 저가 +${o.range}% · 거래대금 ≥ ${won(o.amt)}억(증권사 실제 값) · 편입 ${o.win}봉 유지, ${o.win + 1}봉째 이탈 · 오른쪽 숫자는 <b>보라봉 종가 대비 지금</b>이에요.
+          ${esc(String(PURPLE.updated_at || "").replace("T", " ").slice(0, 16))} 기준${PURPLE.confirmed === false ? " (마지막 날은 장중 미완성 봉)" : ""} · 매일 16:05 갱신</p>
+      </div>`;
   }
   function wirePP() {
     const save = (x) => { try { localStorage.setItem("km-purple2", JSON.stringify(x)); } catch { /* 이번 화면만 적용 */ } rerender(); };
@@ -2101,6 +2245,7 @@
     document.querySelector("[data-preset]")?.addEventListener("click", () => save({ ...PP_DEF, win: ppOpt().win, sort: ppOpt().sort }));
     document.getElementById("pp-refresh")?.addEventListener("click", () => { PURPLE = null; rerender(); });
   }
+
   async function pageSignals(kind, day) {
     if (!CAN_SIGNAL()) return `<div class="card empty" style="padding:28px">🎯 실시간 신호는 <b>관리자가 열어 준 회원</b>만 볼 수 있어요.</div>`;
     await loadSignals();
@@ -2388,6 +2533,7 @@
     else if (page === "news") html = pageNews();
     else if (page === "admin") html = await pageAdmin();
     else if (page === "alerts") html = USER ? pageAlerts() : gateCard("알람");
+    else if (page === "golden") html = USER ? pageGolden() : gateCard("황금봉");
     else if (page === "purple" || page === "signals") html = USER ? pagePurple() : gateCard("보라봉");
     else if (page === "my") html = await pageMy(parts[1]);
     else if (page === "terms") html = pageTerms();
@@ -2399,6 +2545,7 @@
     if (page === "alerts" && USER) wireAlerts();
     document.getElementById("sig-refresh")?.addEventListener("click", async () => { await loadSignals(true); SIGNAL_CAND = null; PURPLE = null; rerender(); });
     if (page === "purple" || page === "signals") wirePP();
+    if (page === "golden") wireGolden();
     if (page === "market") wireMarket();
     if (page === "sectors" && !parts[1]) wireSectors();
     document.getElementById("tstar")?.addEventListener("click", (e) => toggleTheme(e.currentTarget).then(rerender));

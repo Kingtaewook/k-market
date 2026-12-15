@@ -886,7 +886,6 @@ footer b { color: var(--ink-2); }
 footer a { color: var(--accent); }
 .terms h2 { font-size: 16px; margin: 18px 0 8px; } .terms h2:first-child { margin-top: 0; }
 .terms ul { margin: 0; padding-left: 20px; line-height: 1.75; font-size: 14.5px; color: var(--ink-2); }
-=======
 /* ---------- v5: 테마 모니터 ---------- */
 .th-hl .value.sm { font-size: 18px; line-height: 1.35; }
 .th-hl .foot b { font-weight: 800; }
@@ -943,3 +942,53 @@ footer a { color: var(--accent); }
 .brief.has-us .hcol { margin-top: 0; }
 @media (max-width: 900px) { .brief.has-us .hcol { margin-top: 18px; } }
 .lead-badge { font-size: 11px; padding: 1px 7px; margin-left: 4px; vertical-align: 1px; }
+
+/* ---------- v6 (2026-12-16): 신호 카드 — 황금봉·보라봉을 토스증권처럼 한 줄씩 ---------- */
+.sbadge { display: inline-flex; align-items: center; gap: 3px; font-size: 11.5px; font-weight: 800; padding: 3px 9px; border-radius: 999px; white-space: nowrap; letter-spacing: -.01em; }
+.sbadge.gold { background: #fff5db; color: #8a5a00; }
+.sbadge.purple { background: #f2ecff; color: #6532c9; }
+@media (prefers-color-scheme: dark) {
+  .sbadge.gold { background: #3a2c0c; color: #ffd071; }
+  .sbadge.purple { background: #2a2144; color: #c3aaff; }
+}
+.sig-list { display: grid; }
+.sig-row { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 12px; align-items: center; padding: 12px 10px; border-radius: 14px; }
+.sig-row:hover { background: var(--surface-2); }
+.sig-b { min-width: 0; display: grid; gap: 3px; }
+.sig-t { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.sig-t > b { font-size: 15px; font-weight: 800; letter-spacing: -.02em; }
+.sig-tag { font-size: 11.5px; font-weight: 700; color: var(--ink-3); background: var(--surface-2); border-radius: 999px; padding: 2px 8px; white-space: nowrap; }
+.sig-tag:empty { display: none; }
+.sig-w { font-size: 12.5px; color: var(--ink-2); line-height: 1.45; }
+.sig-w b { font-weight: 800; color: var(--ink); }
+.sig-w b.up { color: var(--up); }
+.sig-r { text-align: right; display: grid; gap: 1px; min-width: 74px; }
+.sig-r > b { font-size: 15.5px; font-weight: 800; letter-spacing: -.02em; }
+.sig-r > span { font-size: 12.5px; font-weight: 700; }
+.sig-pills { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; margin-bottom: 8px; }
+.sig-pills.sm .chip, .sig-pills.sm .sbadge { padding: 5px 11px; font-size: 12.5px; }
+.sig-pills .chip { border: 0; background: var(--surface-2); }
+.sig-pills .chip.on { background: var(--ink); color: var(--surface); }
+.sig-lab { font-size: 12px; font-weight: 700; color: var(--ink-3); margin-right: 2px; }
+.sig-sum { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; padding: 10px; }
+.sig-cell { display: grid; gap: 2px; padding: 12px 14px; border-radius: 14px; background: var(--surface-2); }
+.sig-cell span { font-size: 12px; color: var(--ink-3); font-weight: 700; }
+.sig-cell b { font-size: 23px; font-weight: 800; letter-spacing: -.03em; line-height: 1.2; }
+.sig-home { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.sig-tile { display: grid; gap: 5px; padding: 12px 14px; border-radius: 14px; background: var(--surface-2); justify-items: start; }
+.sig-tile:hover { background: var(--line); }
+.sig-tile b { font-size: 20px; font-weight: 800; letter-spacing: -.03em; min-height: 24px; }
+.sig-tile span.muted { font-size: 11.5px; }
+.sig-note { font-size: 11.5px; margin-top: 12px; line-height: 1.65; }
+.sig-detail { margin-top: 14px; padding-top: 10px; border-top: 1px solid var(--line); }
+.sig-detail summary { cursor: pointer; font-size: 13px; font-weight: 700; color: var(--ink-2); }
+.pp-f { display: inline-flex; align-items: center; gap: 6px; font-size: 12.5px; color: var(--ink-2); font-weight: 600; }
+.pp-f input { font: inherit; padding: 6px 8px; border-radius: 9px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); }
+@media (max-width: 560px) {
+  .sig-sum, .sig-home { grid-template-columns: repeat(2, 1fr); }
+  .sig-cell b, .sig-tile b { font-size: 19px; }
+  .sig-t > b { font-size: 14.5px; }
+  .sig-w { font-size: 12px; }
+  .sig-r { min-width: 66px; }
+  .sig-r > b { font-size: 14.5px; }
+}
