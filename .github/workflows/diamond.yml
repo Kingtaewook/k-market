@@ -7,6 +7,8 @@ on:
       day:
         description: "검색할 날 YYYYMMDD (비우면 마지막 거래일)"
         default: ""
+  schedule:
+    - cron: "7,37 0-6 * * 1-5"   # 09:07~15:37 KST 30분마다 (장중 자동 · GitHub 예약은 다소 늦을 수 있어요)
   pull_request:
     paths: ["scripts/screen_diamond.py", ".github/workflows/diamond.yml"]
 

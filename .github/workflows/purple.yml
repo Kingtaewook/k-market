@@ -3,6 +3,8 @@ name: 보라봉 통합검색 (수동)
 # 평일 16:05 저장은 '조건 검색 (눌림목)' 작업 안에서 함께 돌아요. 여기는 수동 확인용(저장 안 함)
 on:
   workflow_dispatch: {}
+  schedule:
+    - cron: "10 7 * * 1-5"   # 16:10 KST 장 마감 뒤 (저장까지 · 화면은 16:05 자동 저장분을 봐요)
   pull_request:
     paths: ["scripts/screen_purple.py", ".github/workflows/purple.yml"]
 
@@ -22,6 +24,7 @@ jobs:
           KIS_APP_KEY: ${{ secrets.KIS_APP_KEY }}
           KIS_APP_SECRET: ${{ secrets.KIS_APP_SECRET }}
           SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
+          SAVE_SIGNAL: ${{ github.event_name == 'schedule' && '1' || '0' }}
           PYTHONUNBUFFERED: "1"
         run: python scripts/screen_purple.py
       - uses: actions/upload-artifact@v4

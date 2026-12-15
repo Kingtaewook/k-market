@@ -50,6 +50,13 @@ jobs:
             nxt)   python scripts/live_update.py --nxt --brief ;;                                                   # NXT 마감
             *)     export RUN_MODE=full; python scripts/update_data.py; python scripts/live_update.py --brief ;;    # 수동 실행 = 전체
           esac
+          # 황금봉(키움 수식) — 장중 15분마다(live), 장 마감 뒤 일봉 확정본(close·full).
+          # 검색기가 실패해도 시세·뉴스 갱신은 계속되도록 || true
+          if [ "$MODE" = "live" ]; then
+            echo "::group::황금봉 검색 (장중)"; G_FILE=0 G_MODE=intraday python scripts/screen_golden.py || echo "황금봉 검색 실패(계속)"; echo "::endgroup::"
+          elif [ "$MODE" = "close" ] || [ "$MODE" = "full" ]; then
+            echo "::group::황금봉 검색 (장 마감)"; G_MODE=close python scripts/screen_golden.py || echo "황금봉 검색 실패(계속)"; echo "::endgroup::"
+          fi
       - name: 변경 사항 커밋
         run: |
           git config user.name "k-market-bot"
