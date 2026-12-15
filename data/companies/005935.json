@@ -47,13 +47,13 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1200347.0,
-  "per": 4.7,
-  "cns_per": 3.29,
-  "cns_eps": 45451.0,
-  "pbr": 1.61,
-  "dividend_yield": 0.04,
-  "target": 460952.0,
+  "market_cap_eok": 1169055.0,
+  "per": 4.58,
+  "cns_per": 3.21,
+  "cns_eps": 45394.0,
+  "pbr": 1.57,
+  "dividend_yield": 0.0395,
+  "target": 460000.0,
   "recomm": 4.0,
   "roe": 0.4226,
   "debt_ratio": 0.2894,
@@ -289,10 +289,6 @@
  "tracked": true,
  "as_of": "2026-12-15",
  "history": [
-  [
-   "2025-12-05",
-   80100.0
-  ],
   [
    "2025-12-08",
    80500.0
@@ -1287,29 +1283,25 @@
   ],
   [
    "2026-12-14",
-   149600.0
+   149100.0
+  ],
+  [
+   "2026-12-15",
+   145700.0
   ]
  ],
  "price": {
-  "close": 149600.0,
-  "r1m": -0.12565751022793692,
-  "r3m": -0.1834061135371179,
-  "pos52": 0.4274390243902439,
+  "close": 145700.0,
+  "r1m": -0.14845119812974872,
+  "r3m": -0.2299154334038055,
+  "pos52": 0.4036585365853659,
   "hi52": 243500.0,
   "lo52": 79500.0,
-  "vol20": 4031472.4,
-  "last_date": "2026-12-14"
+  "vol20": 3921219.3,
+  "last_date": "2026-12-15"
  },
  "disclosures": [],
  "flows": [
-  [
-   "2026-11-16",
-   -651558.0,
-   5964.0,
-   655159.0,
-   160100.0,
-   0.7465999999999999
-  ],
   [
    "2026-11-17",
    -593128.0,
@@ -1461,72 +1453,80 @@
    1428298.0,
    151000.0,
    0.7468
+  ],
+  [
+   "2026-12-14",
+   -186338.0,
+   -38388.0,
+   212863.0,
+   149100.0,
+   0.7465999999999999
   ]
  ],
  "news": [
   {
    "date": "2026-12-15",
-   "time": "08:19",
-   "title": "삼성전자, AI TV 스포츠 모드 8종목으로 확대…야구·골프도 지원",
-   "source": "이데일리",
+   "time": "15:48",
+   "title": "코스피 장중 4900 붕괴 후 반등…2.36% 내린 5010 마감",
+   "source": "머니투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%2C%20AI%20TV%20%EC%8A%A4%ED%8F%AC%EC%B8%A0%20%EB%AA%A8%EB%93%9C%208%EC%A2%85%EB%AA%A9%EC%9C%BC%EB%A1%9C%20%ED%99%95%EB%8C%80%E2%80%A6%EC%95%BC%EA%B5%AC%C2%B7%EA%B3%A8%ED%94%84%EB%8F%84%20%EC%A7%80%EC%9B%90",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%9E%A5%EC%A4%91%204900%20%EB%B6%95%EA%B4%B4%20%ED%9B%84%20%EB%B0%98%EB%93%B1%E2%80%A62.36%25%20%EB%82%B4%EB%A6%B0%205010%20%EB%A7%88%EA%B0%90",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-15",
-   "time": "08:10",
-   "title": "[AI MY 증시전망] 美 기술주 약세에 코스피 하락 출발 전망",
-   "source": "뉴스핌",
+   "time": "15:47",
+   "title": "이찬희 삼성 준감위원장 \"성과급 갈등 준법 위반 여부 지속 검토\"",
+   "source": "머니투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5BAI%20MY%20%EC%A6%9D%EC%8B%9C%EC%A0%84%EB%A7%9D%5D%20%E7%BE%8E%20%EA%B8%B0%EC%88%A0%EC%A3%BC%20%EC%95%BD%EC%84%B8%EC%97%90%20%EC%BD%94%EC%8A%A4%ED%94%BC%20%ED%95%98%EB%9D%BD%20%EC%B6%9C%EB%B0%9C%20%EC%A0%84%EB%A7%9D",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "08:10",
-   "title": "현금 넘치는데 왜 찍어?...회사채 발행시장에서 사라진 '반도체'",
-   "source": "이데일리",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%98%84%EA%B8%88%20%EB%84%98%EC%B9%98%EB%8A%94%EB%8D%B0%20%EC%99%9C%20%EC%B0%8D%EC%96%B4%3F...%ED%9A%8C%EC%82%AC%EC%B1%84%20%EB%B0%9C%ED%96%89%EC%8B%9C%EC%9E%A5%EC%97%90%EC%84%9C%20%EC%82%AC%EB%9D%BC%EC%A7%84%20%27%EB%B0%98%EB%8F%84%EC%B2%B4%27",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EC%B0%AC%ED%9D%AC%20%EC%82%BC%EC%84%B1%20%EC%A4%80%EA%B0%90%EC%9C%84%EC%9B%90%EC%9E%A5%20%22%EC%84%B1%EA%B3%BC%EA%B8%89%20%EA%B0%88%EB%93%B1%20%EC%A4%80%EB%B2%95%20%EC%9C%84%EB%B0%98%20%EC%97%AC%EB%B6%80%20%EC%A7%80%EC%86%8D%20%EA%B2%80%ED%86%A0%22",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-15",
-   "time": "08:02",
-   "title": "[오늘의 투자전략] 코스피, 美 AI주 약세에 상단 제한 전망?비반도체 업종 순환매 주목",
-   "source": "이투데이",
+   "time": "15:47",
+   "title": "이찬희 삼성 준감위원장 \"임기 내 노조와 대화\"",
+   "source": "머니투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%98%A4%EB%8A%98%EC%9D%98%20%ED%88%AC%EC%9E%90%EC%A0%84%EB%9E%B5%5D%20%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%E7%BE%8E%20AI%EC%A3%BC%20%EC%95%BD%EC%84%B8%EC%97%90%20%EC%83%81%EB%8B%A8%20%EC%A0%9C%ED%95%9C%20%EC%A0%84%EB%A7%9D%3F%EB%B9%84%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%97%85%EC%A2%85%20%EC%88%9C%ED%99%98%EB%A7%A4%20%EC%A3%BC%EB%AA%A9",
-   "impact": "주의",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EC%B0%AC%ED%9D%AC%20%EC%82%BC%EC%84%B1%20%EC%A4%80%EA%B0%90%EC%9C%84%EC%9B%90%EC%9E%A5%20%22%EC%9E%84%EA%B8%B0%20%EB%82%B4%20%EB%85%B8%EC%A1%B0%EC%99%80%20%EB%8C%80%ED%99%94%22",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-15",
-   "time": "07:57",
-   "title": "[증시키워드] AI 해킹 우려에 보안주 관심↑…삼전·SK하닉은 엇갈려",
-   "source": "이투데이",
+   "time": "15:43",
+   "title": "삼성 준감위, 박학규 사장과 첫 회동…\"노조와 실질적 대화할 것\"",
+   "source": "이데일리",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%A6%9D%EC%8B%9C%ED%82%A4%EC%9B%8C%EB%93%9C%5D%20AI%20%ED%95%B4%ED%82%B9%20%EC%9A%B0%EB%A0%A4%EC%97%90%20%EB%B3%B4%EC%95%88%EC%A3%BC%20%EA%B4%80%EC%8B%AC%E2%86%91%E2%80%A6%EC%82%BC%EC%A0%84%C2%B7SK%ED%95%98%EB%8B%89%EC%9D%80%20%EC%97%87%EA%B0%88%EB%A0%A4",
-   "impact": "주의",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%20%EC%A4%80%EA%B0%90%EC%9C%84%2C%20%EB%B0%95%ED%95%99%EA%B7%9C%20%EC%82%AC%EC%9E%A5%EA%B3%BC%20%EC%B2%AB%20%ED%9A%8C%EB%8F%99%E2%80%A6%22%EB%85%B8%EC%A1%B0%EC%99%80%20%EC%8B%A4%EC%A7%88%EC%A0%81%20%EB%8C%80%ED%99%94%ED%95%A0%20%EA%B2%83%22",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-15",
-   "time": "07:55",
-   "title": "[전날 애프터마켓] 삼전 낙폭 확대·SK하닉 상승폭 축소…알테오젠 강세",
-   "source": "이투데이",
+   "time": "15:42",
+   "title": "\"AI 버블 조짐 없다\"…반도체 위기론 일축한 오라클 '호실적' [분석+]",
+   "source": "한국경제신문",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%A0%84%EB%82%A0%20%EC%95%A0%ED%94%84%ED%84%B0%EB%A7%88%EC%BC%93%5D%20%EC%82%BC%EC%A0%84%20%EB%82%99%ED%8F%AD%20%ED%99%95%EB%8C%80%C2%B7SK%ED%95%98%EB%8B%89%20%EC%83%81%EC%8A%B9%ED%8F%AD%20%EC%B6%95%EC%86%8C%E2%80%A6%EC%95%8C%ED%85%8C%EC%98%A4%EC%A0%A0%20%EA%B0%95%EC%84%B8",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=%22AI%20%EB%B2%84%EB%B8%94%20%EC%A1%B0%EC%A7%90%20%EC%97%86%EB%8B%A4%22%E2%80%A6%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%9C%84%EA%B8%B0%EB%A1%A0%20%EC%9D%BC%EC%B6%95%ED%95%9C%20%EC%98%A4%EB%9D%BC%ED%81%B4%20%27%ED%98%B8%EC%8B%A4%EC%A0%81%27%20%5B%EB%B6%84%EC%84%9D%2B%5D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "15:41",
+   "title": "\"韓주식 싸다\" 李대통령 자신했는데…외인은 3.2조 팔아치웠다",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%22%E9%9F%93%EC%A3%BC%EC%8B%9D%20%EC%8B%B8%EB%8B%A4%22%20%E6%9D%8E%EB%8C%80%ED%86%B5%EB%A0%B9%20%EC%9E%90%EC%8B%A0%ED%96%88%EB%8A%94%EB%8D%B0%E2%80%A6%EC%99%B8%EC%9D%B8%EC%9D%80%203.2%EC%A1%B0%20%ED%8C%94%EC%95%84%EC%B9%98%EC%9B%A0%EB%8B%A4",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   }

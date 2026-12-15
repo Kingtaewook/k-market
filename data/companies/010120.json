@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-05",
-   103000.0
-  ],
-  [
    "2025-12-08",
    103600.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-14",
-   143900.0
+   142800.0
+  ],
+  [
+   "2026-12-15",
+   145600.0
   ]
  ],
  "price": {
-  "close": 143900.0,
-  "r1m": 0.15212169735788628,
-  "r3m": -0.2713924050632911,
-  "pos52": 0.22,
+  "close": 145600.0,
+  "r1m": 0.165732586068855,
+  "r3m": -0.25978647686832745,
+  "pos52": 0.22693877551020408,
   "hi52": 335000.0,
   "lo52": 90000.0,
-  "vol20": 741394.75,
-  "last_date": "2026-12-14"
+  "vol20": 738772.6,
+  "last_date": "2026-12-15"
  },
  "quarters": [
   {
@@ -1059,21 +1059,43 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 215850.0,
-  "per": 46.55,
-  "pbr": 8.53,
+  "market_cap_eok": 218400.0,
+  "per": 47.1,
+  "pbr": 8.63,
   "dividend_yield": 0.0042,
   "roe": 0.20670000000000002,
   "debt_ratio": 1.4561000000000002,
   "op_margin": 0.1244,
-  "cns_per": 38.54,
-  "cns_eps": 3734.0,
+  "cns_per": 39.05,
+  "cns_eps": 3729.0,
   "target": 253895.0,
   "recomm": 4.0
  },
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-15",
+   "time": "15:43",
+   "title": "코스피, 외인 2.8조 매도세에 5010선 마감…코스닥은 반등",
+   "source": "아시아 경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%99%B8%EC%9D%B8%202.8%EC%A1%B0%20%EB%A7%A4%EB%8F%84%EC%84%B8%EC%97%90%205010%EC%84%A0%20%EB%A7%88%EA%B0%90%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%20%EB%B0%98%EB%93%B1",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "09:53",
+   "title": "높아진 회사채 시장 '문턱'…신규 발행 기업 5년래 최저",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%86%92%EC%95%84%EC%A7%84%20%ED%9A%8C%EC%82%AC%EC%B1%84%20%EC%8B%9C%EC%9E%A5%20%27%EB%AC%B8%ED%84%B1%27%E2%80%A6%EC%8B%A0%EA%B7%9C%20%EB%B0%9C%ED%96%89%20%EA%B8%B0%EC%97%85%205%EB%85%84%EB%9E%98%20%EC%B5%9C%EC%A0%80",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-14",
    "time": "07:52",
@@ -1117,34 +1139,12 @@
    "impact": "주의",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-11",
-   "time": "10:25",
-   "title": "엔비디아, 서버 랙 전력 '800V 직류'로 바꾼다…80여 개사 동참, 2027년 1MW 랙 겨",
-   "source": "이데일리",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%94%EB%B9%84%EB%94%94%EC%95%84%2C%20%EC%84%9C%EB%B2%84%20%EB%9E%99%20%EC%A0%84%EB%A0%A5%20%27800V%20%EC%A7%81%EB%A5%98%27%EB%A1%9C%20%EB%B0%94%EA%BE%BC%EB%8B%A4%E2%80%A680%EC%97%AC%20%EA%B0%9C%EC%82%AC%20%EB%8F%99%EC%B0%B8%2C%202027%EB%85%84%201MW%20%EB%9E%99%20%EA%B2%A8",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-11",
-   "time": "10:19",
-   "title": "엘에스일렉트릭 주식회사 주주명부폐쇄기간 또는 기준일 설정",
-   "source": "거래소 공시",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%98%EC%97%90%EC%8A%A4%EC%9D%BC%EB%A0%89%ED%8A%B8%EB%A6%AD%20%EC%A3%BC%EC%8B%9D%ED%9A%8C%EC%82%AC%20%EC%A3%BC%EC%A3%BC%EB%AA%85%EB%B6%80%ED%8F%90%EC%87%84%EA%B8%B0%EA%B0%84%20%EB%98%90%EB%8A%94%20%EA%B8%B0%EC%A4%80%EC%9D%BC%20%EC%84%A4%EC%A0%95",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "010120",
  "name": "LS ELECTRIC",
  "market": "KOSPI",
- "as_of": "2026-12-14",
+ "as_of": "2026-12-15",
  "disclosures": [
   {
    "date": "2026-12-11",
@@ -1154,14 +1154,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-16",
-   -103241.0,
-   3294.0,
-   98825.0,
-   118100.0,
-   0.187
-  ],
   [
    "2026-11-17",
    9596.0,
@@ -1313,6 +1305,14 @@
    81247.0,
    145900.0,
    0.18420000000000003
+  ],
+  [
+   "2026-12-14",
+   24780.0,
+   -11721.0,
+   -10519.0,
+   142800.0,
+   0.1843
   ]
  ],
  "tracked": true

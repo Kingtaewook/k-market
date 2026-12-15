@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-05",
-   832000.0
-  ],
-  [
    "2025-12-08",
    842000.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-14",
-   511000.0
+   507000.0
+  ],
+  [
+   "2026-12-15",
+   507000.0
   ]
  ],
  "price": {
-  "close": 511000.0,
-  "r1m": 0.20803782505910173,
-  "r3m": -0.30000000000000004,
-  "pos52": 0.1522140221402214,
+  "close": 507000.0,
+  "r1m": 0.198581560283688,
+  "r3m": -0.2849083215796897,
+  "pos52": 0.14852398523985239,
   "hi52": 1430000.0,
   "lo52": 346000.0,
-  "vol20": 214900.85,
-  "last_date": "2026-12-14"
+  "vol20": 216210.2,
+  "last_date": "2026-12-15"
  },
  "quarters": [
   {
@@ -1059,21 +1059,43 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 184201.0,
-  "per": 21.85,
-  "pbr": 7.98,
+  "market_cap_eok": 182759.0,
+  "per": 21.68,
+  "pbr": 7.92,
   "dividend_yield": 0.0178,
   "roe": 0.4128,
   "debt_ratio": 1.347,
   "op_margin": 0.24109999999999998,
-  "cns_per": 21.29,
-  "cns_eps": 24001.0,
+  "cns_per": 21.17,
+  "cns_eps": 23944.0,
   "target": 831158.0,
   "recomm": 4.0
  },
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-15",
+   "time": "14:14",
+   "title": "울산시, 부유식 해상풍력 산업 생태계 조성 본격화",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9A%B8%EC%82%B0%EC%8B%9C%2C%20%EB%B6%80%EC%9C%A0%EC%8B%9D%20%ED%95%B4%EC%83%81%ED%92%8D%EB%A0%A5%20%EC%82%B0%EC%97%85%20%EC%83%9D%ED%83%9C%EA%B3%84%20%EC%A1%B0%EC%84%B1%20%EB%B3%B8%EA%B2%A9%ED%99%94",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "11:03",
+   "title": "김정관, 15일 미국행…추가 관세·대미투자 '과제 산적'",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B9%80%EC%A0%95%EA%B4%80%2C%2015%EC%9D%BC%20%EB%AF%B8%EA%B5%AD%ED%96%89%E2%80%A6%EC%B6%94%EA%B0%80%20%EA%B4%80%EC%84%B8%C2%B7%EB%8C%80%EB%AF%B8%ED%88%AC%EC%9E%90%20%27%EA%B3%BC%EC%A0%9C%20%EC%82%B0%EC%A0%81%27",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-14",
    "time": "11:05",
@@ -1116,34 +1138,12 @@
    "url": "https://n.news.naver.com/mnews/article/293/0000094688",
    "impact": "중립",
    "auto": true
-  },
-  {
-   "date": "2026-12-11",
-   "time": "18:35",
-   "title": "11일, 거래소 외국인 순매도상위에 전기,전자 업종 6종목",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=11%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EB%8F%84%EC%83%81%EC%9C%84%EC%97%90%20%EC%A0%84%EA%B8%B0%2C%EC%A0%84%EC%9E%90%20%EC%97%85%EC%A2%85%206%EC%A2%85%EB%AA%A9",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-11",
-   "time": "18:35",
-   "title": "11일, 거래소 기관 순매수상위에 운수장비 업종 4종목",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=11%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EA%B8%B0%EA%B4%80%20%EC%88%9C%EB%A7%A4%EC%88%98%EC%83%81%EC%9C%84%EC%97%90%20%EC%9A%B4%EC%88%98%EC%9E%A5%EB%B9%84%20%EC%97%85%EC%A2%85%204%EC%A2%85%EB%AA%A9",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "267260",
  "name": "HD현대일렉트릭",
  "market": "KOSPI",
- "as_of": "2026-12-14",
+ "as_of": "2026-12-15",
  "disclosures": [
   {
    "date": "2026-12-07",
@@ -1177,14 +1177,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-16",
-   -17744.0,
-   18479.0,
-   -393.0,
-   400500.0,
-   0.3383
-  ],
   [
    "2026-11-17",
    2503.0,
@@ -1336,6 +1328,14 @@
    -36707.0,
    523000.0,
    0.33149999999999996
+  ],
+  [
+   "2026-12-14",
+   1900.0,
+   -4753.0,
+   3036.0,
+   507000.0,
+   0.33140000000000003
   ]
  ],
  "tracked": true

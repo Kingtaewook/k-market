@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-05",
-   351255.0
-  ],
-  [
    "2025-12-08",
    352409.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-14",
-   182900.0
+   183600.0
+  ],
+  [
+   "2026-12-15",
+   179300.0
   ]
  ],
  "price": {
-  "close": 182900.0,
-  "r1m": 0.03216704288939054,
-  "r3m": -0.29108527131782946,
-  "pos52": 0.11943113066708572,
+  "close": 179300.0,
+  "r1m": 0.011851015801354503,
+  "r3m": -0.31434034416826007,
+  "pos52": 0.10528797045650978,
   "hi52": 407040.0,
   "lo52": 152500.0,
-  "vol20": 476301.7,
-  "last_date": "2026-12-14"
+  "vol20": 482141.25,
+  "last_date": "2026-12-15"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 127427.0,
-  "per": 60.42,
-  "pbr": 23.61,
-  "dividend_yield": 0.0017000000000000001,
+  "market_cap_eok": 124918.0,
+  "per": 59.23,
+  "pbr": 23.15,
+  "dividend_yield": 0.0016,
   "roe": 0.46299999999999997,
   "debt_ratio": 0.35719999999999996,
   "op_margin": 0.6586,
-  "cns_per": 46.48,
+  "cns_per": 45.57,
   "cns_eps": 3935.0,
   "target": 391667.0,
   "recomm": 4.0
@@ -1076,66 +1076,65 @@
  "news": [
   {
    "date": "2026-12-15",
-   "time": "08:01",
-   "title": "사노피, 퇴행성 뇌질환 개발 손 떼…K바이오 기술반환 리스크 부각",
-   "source": "이데일리",
+   "time": "15:48",
+   "title": "코스피 장중 4900 붕괴 후 반등…2.36% 내린 5010 마감",
+   "source": "머니투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%AC%EB%85%B8%ED%94%BC%2C%20%ED%87%B4%ED%96%89%EC%84%B1%20%EB%87%8C%EC%A7%88%ED%99%98%20%EA%B0%9C%EB%B0%9C%20%EC%86%90%20%EB%96%BC%E2%80%A6K%EB%B0%94%EC%9D%B4%EC%98%A4%20%EA%B8%B0%EC%88%A0%EB%B0%98%ED%99%98%20%EB%A6%AC%EC%8A%A4%ED%81%AC%20%EB%B6%80%EA%B0%81",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%9E%A5%EC%A4%91%204900%20%EB%B6%95%EA%B4%B4%20%ED%9B%84%20%EB%B0%98%EB%93%B1%E2%80%A62.36%25%20%EB%82%B4%EB%A6%B0%205010%20%EB%A7%88%EA%B0%90",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-15",
-   "time": "07:55",
-   "title": "[전날 애프터마켓] 삼전 낙폭 확대·SK하닉 상승폭 축소…알테오젠 강세",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%A0%84%EB%82%A0%20%EC%95%A0%ED%94%84%ED%84%B0%EB%A7%88%EC%BC%93%5D%20%EC%82%BC%EC%A0%84%20%EB%82%99%ED%8F%AD%20%ED%99%95%EB%8C%80%C2%B7SK%ED%95%98%EB%8B%89%20%EC%83%81%EC%8A%B9%ED%8F%AD%20%EC%B6%95%EC%86%8C%E2%80%A6%EC%95%8C%ED%85%8C%EC%98%A4%EC%A0%A0%20%EA%B0%95%EC%84%B8",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-14",
-   "time": "18:35",
-   "title": "14일, 기관 코스닥에서 알테오젠(+8.42%), 나노신소재(+15.29%) 등 순매수",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=14%EC%9D%BC%2C%20%EA%B8%B0%EA%B4%80%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EC%95%8C%ED%85%8C%EC%98%A4%EC%A0%A0%28%2B8.42%25%29%2C%20%EB%82%98%EB%85%B8%EC%8B%A0%EC%86%8C%EC%9E%AC%28%2B15.29%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EC%88%98",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-14",
-   "time": "18:35",
-   "title": "14일, 외국인 코스닥에서 알테오젠(+8.42%), 디앤디파마텍(+14.54%) 등 순매수",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=14%EC%9D%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EC%95%8C%ED%85%8C%EC%98%A4%EC%A0%A0%28%2B8.42%25%29%2C%20%EB%94%94%EC%95%A4%EB%94%94%ED%8C%8C%EB%A7%88%ED%85%8D%28%2B14.54%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EC%88%98",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-14",
-   "time": "17:06",
-   "title": "미국 물가·오라클 실적 앞두고 차별화 장세…\"반등탄력 제한\"",
+   "time": "15:12",
+   "title": "AI·공급망 재편·빅파마 혁신 경쟁…K바이오, JP모건서 기회 노린다",
    "source": "머니투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%AF%B8%EA%B5%AD%20%EB%AC%BC%EA%B0%80%C2%B7%EC%98%A4%EB%9D%BC%ED%81%B4%20%EC%8B%A4%EC%A0%81%20%EC%95%9E%EB%91%90%EA%B3%A0%20%EC%B0%A8%EB%B3%84%ED%99%94%20%EC%9E%A5%EC%84%B8%E2%80%A6%22%EB%B0%98%EB%93%B1%ED%83%84%EB%A0%A5%20%EC%A0%9C%ED%95%9C%22",
+   "url": "https://search.naver.com/search.naver?where=news&query=AI%C2%B7%EA%B3%B5%EA%B8%89%EB%A7%9D%20%EC%9E%AC%ED%8E%B8%C2%B7%EB%B9%85%ED%8C%8C%EB%A7%88%20%ED%98%81%EC%8B%A0%20%EA%B2%BD%EC%9F%81%E2%80%A6K%EB%B0%94%EC%9D%B4%EC%98%A4%2C%20JP%EB%AA%A8%EA%B1%B4%EC%84%9C%20%EA%B8%B0%ED%9A%8C%20%EB%85%B8%EB%A6%B0%EB%8B%A4",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-14",
-   "time": "17:04",
-   "title": "증시요약(2) - 코스닥 마감시황",
+   "date": "2026-12-15",
+   "time": "15:03",
+   "title": "외국계 순매수,도 상위종목(코스닥) 금액기준",
    "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%8B%9C%EC%9A%94%EC%95%BD%282%29%20-%20%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EB%A7%88%EA%B0%90%EC%8B%9C%ED%99%A9",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29%20%EA%B8%88%EC%95%A1%EA%B8%B0%EC%A4%80",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "14:55",
+   "title": "키트루다 다음 먹거리인데…알테오젠 '시간표' 꼬인다",
+   "source": "한국경제TV",
+   "summary": "알테오젠의 피하주사(SC) 제형 변경 기술이 적용된 '제르세팍SC'의 유럽 진출에 제동이 걸렸다. 키트루다SC 후속 품목의 출시가 미뤄지면서 알테오젠의 추가 수익원 확보에도 차질이 생길 전망이다. 15일 업계에 따르면 인도 인타스의 계열사 어코드...",
+   "url": "https://n.news.naver.com/mnews/article/215/0001276284",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-15",
+   "time": "14:20",
+   "title": "1억원 이상 매도체결 상위 20 종목(코스닥)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EB%8F%84%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "13:34",
+   "title": "코스피, 장중 4%대로 낙폭 확대…4,900선도 위태(종합)",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%EC%A4%91%204%25%EB%8C%80%EB%A1%9C%20%EB%82%99%ED%8F%AD%20%ED%99%95%EB%8C%80%E2%80%A64%2C900%EC%84%A0%EB%8F%84%20%EC%9C%84%ED%83%9C%28%EC%A2%85%ED%95%A9%29",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
@@ -1144,7 +1143,7 @@
  "code": "196170",
  "name": "알테오젠",
  "market": "KOSDAQ GLOBAL",
- "as_of": "2026-12-14",
+ "as_of": "2026-12-15",
  "disclosures": [
   {
    "date": "2026-12-07",
@@ -1178,14 +1177,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-16",
-   12510.0,
-   -11376.0,
-   -1103.0,
-   171300.0,
-   0.16949999999999998
-  ],
   [
    "2026-11-17",
    18467.0,
@@ -1337,6 +1328,14 @@
    123115.0,
    170300.0,
    0.1686
+  ],
+  [
+   "2026-12-14",
+   101584.0,
+   112388.0,
+   -211323.0,
+   183600.0,
+   0.17079999999999998
   ]
  ],
  "tracked": true

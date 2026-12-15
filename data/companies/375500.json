@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-05",
-   41350.0
-  ],
-  [
    "2025-12-08",
    41050.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-14",
-   48750.0
+   48350.0
+  ],
+  [
+   "2026-12-15",
+   47000.0
   ]
  ],
  "price": {
-  "close": 48750.0,
-  "r1m": -0.10550458715596334,
-  "r3m": -0.4175627240143369,
-  "pos52": 0.13977695167286244,
+  "close": 47000.0,
+  "r1m": -0.13761467889908252,
+  "r3m": -0.4689265536723164,
+  "pos52": 0.1137546468401487,
   "hi52": 106600.0,
   "lo52": 39350.0,
-  "vol20": 255254.05,
-  "last_date": "2026-12-14"
+  "vol20": 257277.8,
+  "last_date": "2026-12-15"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 18863.0,
-  "per": 4.47,
-  "pbr": 0.37,
-  "dividend_yield": 0.018500000000000003,
+  "market_cap_eok": 18186.0,
+  "per": 4.31,
+  "pbr": 0.36,
+  "dividend_yield": 0.0183,
   "roe": 0.0892,
   "debt_ratio": 0.7901,
   "op_margin": 0.0712,
-  "cns_per": 5.68,
+  "cns_per": 5.47,
   "cns_eps": 8587.0,
   "target": 81727.0,
   "recomm": 4.05
@@ -1074,6 +1074,48 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-15",
+   "time": "15:40",
+   "title": "DL이앤씨, '송도 e편한세상 부실시공 의혹' 청문…\"일반적 하자\"",
+   "source": "더팩트",
+   "summary": "서울시, 골조 강도·외벽 철근 절단 등 8건 검토 DL이앤씨, 법규 준수·하자 조치 내역 등 제출 서울시가 DL이앤씨가 시공한 인천 송도 대단지 아파트의 부실시공 의혹과 관련해 청문을 열었다. DL이앤씨 측은 제기된 의혹이 사실과 다르거나 준공 이후...",
+   "url": "https://n.news.naver.com/mnews/article/629/0000561947",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-15",
+   "time": "11:05",
+   "title": "신세계 이명희 한남동 자택 공시가 327억 '12년째 1위'",
+   "source": "아시아 경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%8B%A0%EC%84%B8%EA%B3%84%20%EC%9D%B4%EB%AA%85%ED%9D%AC%20%ED%95%9C%EB%82%A8%EB%8F%99%20%EC%9E%90%ED%83%9D%20%EA%B3%B5%EC%8B%9C%EA%B0%80%20327%EC%96%B5%20%2712%EB%85%84%EC%A7%B8%201%EC%9C%84%27",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "09:31",
+   "title": "DL이앤씨 노조, 투쟁 수위 높인다…이해욱 회장 고발도 검토",
+   "source": "이데일리",
+   "summary": "DL이앤씨(375500) 노조가 회사측에 5대 요구 사항에 대한 답변 시한을 16일로 정한 가운데, 회사 대응에 따라 투쟁 수위를 높이는 방안을 검토하고 있다. 이해욱 DL그룹 회장 개인에 대한 고발·고소도 검토 대상에 올렸다. 전국건설기업노조 DL이앤씨지부...",
+   "url": "https://n.news.naver.com/mnews/article/018/0006425465",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-15",
+   "time": "08:46",
+   "title": "DL그룹, 2000억 세금 추징 불복…오너 리스크 '설상가상'",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=DL%EA%B7%B8%EB%A3%B9%2C%202000%EC%96%B5%20%EC%84%B8%EA%B8%88%20%EC%B6%94%EC%A7%95%20%EB%B6%88%EB%B3%B5%E2%80%A6%EC%98%A4%EB%84%88%20%EB%A6%AC%EC%8A%A4%ED%81%AC%20%27%EC%84%A4%EC%83%81%EA%B0%80%EC%83%81%27",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-15",
    "time": "05:05",
@@ -1094,55 +1136,12 @@
    "impact": "중립",
    "auto": true,
    "kind": "공시"
-  },
-  {
-   "date": "2026-12-14",
-   "time": "21:57",
-   "title": "\"이해욱 회장 직접 사과해야\" DL이앤씨 노조 최후통첩",
-   "source": "YTN",
-   "summary": "'직원 심야 소집' 물의를 일으키고도 보름 넘게 입을 꾹 닫고 있는 이해욱 DL그룹 회장에게 노조가 직접 사죄하라고 재차 요구했습니다. 노조는 오는 16일까지 회사의 책임 있는 답변이 없을 경우 전면 투쟁하겠다는 최후통첩도 날렸습니다. 차 유정...",
-   "url": "https://n.news.naver.com/mnews/article/052/0002446728",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-14",
-   "time": "20:25",
-   "title": "재무통 지고 기술통 약진…60대서 50대로 세대교체도",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9E%AC%EB%AC%B4%ED%86%B5%20%EC%A7%80%EA%B3%A0%20%EA%B8%B0%EC%88%A0%ED%86%B5%20%EC%95%BD%EC%A7%84%E2%80%A660%EB%8C%80%EC%84%9C%2050%EB%8C%80%EB%A1%9C%20%EC%84%B8%EB%8C%80%EA%B5%90%EC%B2%B4%EB%8F%84",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-14",
-   "time": "20:24",
-   "title": "‘빅10’ 건설사 절반 CEO 교체...젊어지고 기술통 떠올라",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%98%EB%B9%8510%E2%80%99%20%EA%B1%B4%EC%84%A4%EC%82%AC%20%EC%A0%88%EB%B0%98%20CEO%20%EA%B5%90%EC%B2%B4...%EC%A0%8A%EC%96%B4%EC%A7%80%EA%B3%A0%20%EA%B8%B0%EC%88%A0%ED%86%B5%20%EB%96%A0%EC%98%AC%EB%9D%BC",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-14",
-   "time": "18:54",
-   "title": "DL이앤씨 노조, ‘갑질 논란’ 이해욱 회장 직접 사과 요구",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=DL%EC%9D%B4%EC%95%A4%EC%94%A8%20%EB%85%B8%EC%A1%B0%2C%20%E2%80%98%EA%B0%91%EC%A7%88%20%EB%85%BC%EB%9E%80%E2%80%99%20%EC%9D%B4%ED%95%B4%EC%9A%B1%20%ED%9A%8C%EC%9E%A5%20%EC%A7%81%EC%A0%91%20%EC%82%AC%EA%B3%BC%20%EC%9A%94%EA%B5%AC",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "375500",
  "name": "DL이앤씨",
  "market": "KOSPI",
- "as_of": "2026-12-14",
+ "as_of": "2026-12-15",
  "disclosures": [
   {
    "date": "2026-12-14",
@@ -1158,14 +1157,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-16",
-   -8211.0,
-   16233.0,
-   -7434.0,
-   51500.0,
-   0.2347
-  ],
   [
    "2026-11-17",
    30377.0,
@@ -1317,6 +1308,14 @@
    -22401.0,
    48750.0,
    0.245
+  ],
+  [
+   "2026-12-14",
+   -17798.0,
+   7575.0,
+   10175.0,
+   48350.0,
+   0.2445
   ]
  ],
  "tracked": true

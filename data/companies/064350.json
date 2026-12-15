@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-05",
-   182000.0
-  ],
-  [
    "2025-12-08",
    192100.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-14",
-   71700.0
+   71500.0
+  ],
+  [
+   "2026-12-15",
+   69000.0
   ]
  ],
  "price": {
-  "close": 71700.0,
-  "r1m": 0.005610098176718203,
-  "r3m": -0.41707317073170735,
-  "pos52": 0.06657789613848203,
+  "close": 69000.0,
+  "r1m": -0.032258064516129004,
+  "r3m": -0.43442622950819676,
+  "pos52": 0.05459387483355526,
   "hi52": 282000.0,
   "lo52": 56700.0,
-  "vol20": 442691.35,
-  "last_date": "2026-12-14"
+  "vol20": 445306.1,
+  "last_date": "2026-12-15"
  },
  "quarters": [
   {
@@ -1059,21 +1059,43 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 78255.0,
-  "per": 9.96,
-  "pbr": 2.19,
-  "dividend_yield": 0.0089,
+  "market_cap_eok": 75308.0,
+  "per": 9.58,
+  "pbr": 2.11,
+  "dividend_yield": 0.0084,
   "roe": 0.243,
   "debt_ratio": 1.4816,
   "op_margin": 0.1525,
-  "cns_per": 9.89,
-  "cns_eps": 7252.0,
-  "target": 153573.0,
+  "cns_per": 9.52,
+  "cns_eps": 7247.0,
+  "target": 150410.0,
   "recomm": 4.0
  },
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-15",
+   "time": "15:43",
+   "title": "정기선, 李대통령과 페루행..잠수함 '잭팟' 기대감",
+   "source": "파이낸셜",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A0%95%EA%B8%B0%EC%84%A0%2C%20%EF%A7%A1%EB%8C%80%ED%86%B5%EB%A0%B9%EA%B3%BC%20%ED%8E%98%EB%A3%A8%ED%96%89..%EC%9E%A0%EC%88%98%ED%95%A8%20%27%EC%9E%AD%ED%8C%9F%27%20%EA%B8%B0%EB%8C%80%EA%B0%90",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "15:40",
+   "title": "정기선, 이 대통령과 페루행…잠수함 수출 '잭팟' 기대감",
+   "source": "파이낸셜",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A0%95%EA%B8%B0%EC%84%A0%2C%20%EC%9D%B4%20%EB%8C%80%ED%86%B5%EB%A0%B9%EA%B3%BC%20%ED%8E%98%EB%A3%A8%ED%96%89%E2%80%A6%EC%9E%A0%EC%88%98%ED%95%A8%20%EC%88%98%EC%B6%9C%20%27%EC%9E%AD%ED%8C%9F%27%20%EA%B8%B0%EB%8C%80%EA%B0%90",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-15",
    "time": "08:08",
@@ -1117,34 +1139,12 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-14",
-   "time": "15:02",
-   "title": "현대로템(주) 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(상승)",
-   "source": "공시",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%98%84%EB%8C%80%EB%A1%9C%ED%85%9C%28%EC%A3%BC%29%20%EC%A3%BC%EC%8B%9D%EC%84%A0%EB%AC%BC%E3%86%8D%EC%A3%BC%EC%8B%9D%EC%98%B5%EC%85%98%202%EB%8B%A8%EA%B3%84%20%EA%B0%80%EA%B2%A9%EC%A0%9C%ED%95%9C%ED%8F%AD%20%ED%99%95%EB%8C%80%EC%9A%94%EA%B1%B4%20%EB%8F%84%EB%8B%AC%28%EC%83%81%EC%8A%B9%29",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-14",
-   "time": "14:58",
-   "title": "페루서 연말 낭보 울리나…HD현대重·현대로템, 내년 대형 수주도 대기",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%8E%98%EB%A3%A8%EC%84%9C%20%EC%97%B0%EB%A7%90%20%EB%82%AD%EB%B3%B4%20%EC%9A%B8%EB%A6%AC%EB%82%98%E2%80%A6HD%ED%98%84%EB%8C%80%E9%87%8D%C2%B7%ED%98%84%EB%8C%80%EB%A1%9C%ED%85%9C%2C%20%EB%82%B4%EB%85%84%20%EB%8C%80%ED%98%95%20%EC%88%98%EC%A3%BC%EB%8F%84%20%EB%8C%80%EA%B8%B0",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "064350",
  "name": "현대로템",
  "market": "KOSPI",
- "as_of": "2026-12-14",
+ "as_of": "2026-12-15",
  "disclosures": [
   {
    "date": "2026-12-14",
@@ -1154,14 +1154,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-16",
-   -10877.0,
-   13788.0,
-   -2963.0,
-   69200.0,
-   0.3914
-  ],
   [
    "2026-11-17",
    19655.0,
@@ -1313,6 +1305,14 @@
    -923.0,
    68200.0,
    0.3874
+  ],
+  [
+   "2026-12-14",
+   28391.0,
+   30373.0,
+   -56945.0,
+   71500.0,
+   0.38770000000000004
   ]
  ],
  "tracked": true

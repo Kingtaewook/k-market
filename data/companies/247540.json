@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-05",
-   157186.0
-  ],
-  [
    "2025-12-08",
    170572.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-14",
-   98200.0
+   98300.0
+  ],
+  [
+   "2026-12-15",
+   95900.0
   ]
  ],
  "price": {
-  "close": 98200.0,
-  "r1m": 0.0708833151581243,
-  "r3m": -0.051207729468599084,
-  "pos52": 0.1272778586330358,
+  "close": 95900.0,
+  "r1m": 0.04580152671755733,
+  "r3m": -0.10373831775700937,
+  "pos52": 0.11455007276973223,
   "hi52": 255907.0,
   "lo52": 75200.0,
-  "vol20": 387100.85,
-  "last_date": "2026-12-14"
+  "vol20": 390397.6,
+  "last_date": "2026-12-15"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 105792.0,
-  "per": 884.68,
-  "pbr": 6.02,
-  "dividend_yield": 0.0011,
+  "market_cap_eok": 103314.0,
+  "per": 863.96,
+  "pbr": 5.87,
+  "dividend_yield": 0.001,
   "roe": 0.0067,
   "debt_ratio": 1.5709,
   "op_margin": 0.0215,
-  "cns_per": -832.2,
+  "cns_per": -812.71,
   "cns_eps": -118.0,
   "target": 130786.0,
   "recomm": 3.86
@@ -1075,68 +1075,68 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-14",
-   "time": "18:35",
-   "title": "14일, 기관 코스닥에서 알테오젠(+8.42%), 나노신소재(+15.29%) 등 순매수",
-   "source": "한국경제신문",
+   "date": "2026-12-15",
+   "time": "15:48",
+   "title": "코스피 장중 4900 붕괴 후 반등…2.36% 내린 5010 마감",
+   "source": "머니투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=14%EC%9D%BC%2C%20%EA%B8%B0%EA%B4%80%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EC%95%8C%ED%85%8C%EC%98%A4%EC%A0%A0%28%2B8.42%25%29%2C%20%EB%82%98%EB%85%B8%EC%8B%A0%EC%86%8C%EC%9E%AC%28%2B15.29%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EC%88%98",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-14",
-   "time": "17:04",
-   "title": "증시요약(2) - 코스닥 마감시황",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%8B%9C%EC%9A%94%EC%95%BD%282%29%20-%20%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EB%A7%88%EA%B0%90%EC%8B%9C%ED%99%A9",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%9E%A5%EC%A4%91%204900%20%EB%B6%95%EA%B4%B4%20%ED%9B%84%20%EB%B0%98%EB%93%B1%E2%80%A62.36%25%20%EB%82%B4%EB%A6%B0%205010%20%EB%A7%88%EA%B0%90",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-14",
-   "time": "16:24",
-   "title": "개인·외국인 '팔자'에 상승폭 줄인 코스피, 1%대 상승 마감",
-   "source": "머니투데이",
+   "date": "2026-12-15",
+   "time": "15:43",
+   "title": "코스피, 외인 2.8조 매도세에 5010선 마감…코스닥은 반등",
+   "source": "아시아 경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B0%9C%EC%9D%B8%C2%B7%EC%99%B8%EA%B5%AD%EC%9D%B8%20%27%ED%8C%94%EC%9E%90%27%EC%97%90%20%EC%83%81%EC%8A%B9%ED%8F%AD%20%EC%A4%84%EC%9D%B8%20%EC%BD%94%EC%8A%A4%ED%94%BC%2C%201%25%EB%8C%80%20%EC%83%81%EC%8A%B9%20%EB%A7%88%EA%B0%90",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%99%B8%EC%9D%B8%202.8%EC%A1%B0%20%EB%A7%A4%EB%8F%84%EC%84%B8%EC%97%90%205010%EC%84%A0%20%EB%A7%88%EA%B0%90%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%20%EB%B0%98%EB%93%B1",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "15:03",
+   "title": "외국계 순매수,도 상위종목(코스닥) 금액기준",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29%20%EA%B8%88%EC%95%A1%EA%B8%B0%EC%A4%80",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-14",
-   "time": "16:09",
-   "title": "코스피, 저가매수에 급락 딛고 1.3% 반등…코스닥 3.7%↑(종합)",
+   "date": "2026-12-15",
+   "time": "13:34",
+   "title": "코스피, 장중 4%대로 낙폭 확대…4,900선도 위태(종합)",
    "source": "연합뉴스",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%A0%80%EA%B0%80%EB%A7%A4%EC%88%98%EC%97%90%20%EA%B8%89%EB%9D%BD%20%EB%94%9B%EA%B3%A0%201.3%25%20%EB%B0%98%EB%93%B1%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%203.7%25%E2%86%91%28%EC%A2%85%ED%95%A9%29",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%EC%A4%91%204%25%EB%8C%80%EB%A1%9C%20%EB%82%99%ED%8F%AD%20%ED%99%95%EB%8C%80%E2%80%A64%2C900%EC%84%A0%EB%8F%84%20%EC%9C%84%ED%83%9C%28%EC%A2%85%ED%95%A9%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "11:55",
+   "title": "외인 순매도에 코스피 5000선 붕괴…코스닥도 1%대 하락",
+   "source": "아시아 경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EB%8F%84%EC%97%90%20%EC%BD%94%EC%8A%A4%ED%94%BC%205000%EC%84%A0%20%EB%B6%95%EA%B4%B4%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EB%8F%84%201%25%EB%8C%80%20%ED%95%98%EB%9D%BD",
    "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-14",
-   "time": "16:01",
-   "title": "코스피, 외국인 순매도 속 1%대 상승 마감",
-   "source": "아시아 경제",
+   "date": "2026-12-15",
+   "time": "10:17",
+   "title": "[속보]코스피, 3%대 급락에 5000선 붕괴…12거래일만",
+   "source": "이데일리",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EB%8F%84%20%EC%86%8D%201%25%EB%8C%80%20%EC%83%81%EC%8A%B9%20%EB%A7%88%EA%B0%90",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-14",
-   "time": "15:57",
-   "title": "코스피, 외국인 1조원 가까운 순매도에도 저가매수세에 5130선 회복…코스닥 3%대 급등 [투자360]",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%201%EC%A1%B0%EC%9B%90%20%EA%B0%80%EA%B9%8C%EC%9A%B4%20%EC%88%9C%EB%A7%A4%EB%8F%84%EC%97%90%EB%8F%84%20%EC%A0%80%EA%B0%80%EB%A7%A4%EC%88%98%EC%84%B8%EC%97%90%205130%EC%84%A0%20%ED%9A%8C%EB%B3%B5%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%203%25%EB%8C%80%20%EA%B8%89%EB%93%B1%20%5B%ED%88%AC%EC%9E%90360%5D",
-   "impact": "중립",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%86%8D%EB%B3%B4%5D%EC%BD%94%EC%8A%A4%ED%94%BC%2C%203%25%EB%8C%80%20%EA%B8%89%EB%9D%BD%EC%97%90%205000%EC%84%A0%20%EB%B6%95%EA%B4%B4%E2%80%A612%EA%B1%B0%EB%9E%98%EC%9D%BC%EB%A7%8C",
+   "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1144,7 +1144,7 @@
  "code": "247540",
  "name": "에코프로비엠",
  "market": "KOSDAQ GLOBAL",
- "as_of": "2026-12-14",
+ "as_of": "2026-12-15",
  "disclosures": [
   {
    "date": "2026-12-08",
@@ -1178,14 +1178,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-16",
-   -92060.0,
-   10732.0,
-   81884.0,
-   86500.0,
-   0.1344
-  ],
   [
    "2026-11-17",
    -47693.0,
@@ -1337,6 +1329,14 @@
    85059.0,
    95200.0,
    0.14529999999999998
+  ],
+  [
+   "2026-12-14",
+   -31721.0,
+   87474.0,
+   -55451.0,
+   98300.0,
+   0.1457
   ]
  ],
  "tracked": true

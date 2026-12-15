@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-05",
-   185500.0
-  ],
-  [
    "2025-12-08",
    183000.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-14",
-   69200.0
+   69700.0
+  ],
+  [
+   "2026-12-15",
+   72400.0
   ]
  ],
  "price": {
-  "close": 69200.0,
-  "r1m": 0.09493670886075956,
-  "r3m": -0.17323775388291518,
-  "pos52": 0.11652962857952935,
+  "close": 72400.0,
+  "r1m": 0.14556962025316467,
+  "r3m": -0.13500597371565115,
+  "pos52": 0.13467536149702297,
   "hi52": 225000.0,
   "lo52": 48650.0,
-  "vol20": 309005.0,
-  "last_date": "2026-12-14"
+  "vol20": 329705.25,
+  "last_date": "2026-12-15"
  },
  "quarters": [
   {
@@ -1059,8 +1059,8 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 25627.0,
-  "pbr": 3.26,
+  "market_cap_eok": 26812.0,
+  "pbr": 3.41,
   "roe": -0.3144,
   "debt_ratio": 0.1963,
   "op_margin": -3.4706,
@@ -1072,65 +1072,66 @@
  "news": [
   {
    "date": "2026-12-15",
-   "time": "08:12",
-   "title": "리가켐바이오 파트너사 익수다, IKS03 임상 결과 발표 ... \"ORR 57%\"",
-   "source": "한국경제",
-   "summary": "리가켐바이오사이언스의 파트너사 익수다 테라퓨틱스가 미국 뉴올리언스에서 열리고 있는 ‘제68회 미국혈액학회 연례회의(ASH 2026)’에서 CD19 표적 항체-약물 결합체(ADC) ‘IKS03’의 임상 1상 결과를 발표했다고 15일 밝혔다. IKS03은 익수다가...",
-   "url": "https://n.news.naver.com/mnews/article/015/0005365732",
+   "time": "15:03",
+   "title": "외국계 순매수,도 상위종목(코스닥) 금액기준",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29%20%EA%B8%88%EC%95%A1%EA%B8%B0%EC%A4%80",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "14:02",
+   "title": "리가켐바이오 파트너사 익수다 “‘IKS03’ 임상 1상서 반응률 57%”",
+   "source": "이데일리",
+   "summary": "리가켐바이오의 영국 파트너사 익수다 테라퓨틱스는 미국 뉴올리언스에서 지난 12일부터 15일(현지시간)까지 열리는 ASH 2026에서 CD19 표적 ADC ‘IKS03’(LCB73)의 임상 1상 중간 결과를 발표했다. (사진=리가켐바이오) 리가켐바이오(141080)는 영국...",
+   "url": "https://n.news.naver.com/mnews/article/018/0006425677",
    "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-12-14",
-   "time": "18:35",
-   "title": "14일, 외국인 코스닥에서 알테오젠(+8.42%), 디앤디파마텍(+14.54%) 등 순매수",
-   "source": "한국경제신문",
+   "date": "2026-12-15",
+   "time": "10:06",
+   "title": "[BioS]리가켐, 'CD19 ADC' 1상 초기 ORR 57% \"ASH 발표\"",
+   "source": "이투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=14%EC%9D%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EC%95%8C%ED%85%8C%EC%98%A4%EC%A0%A0%28%2B8.42%25%29%2C%20%EB%94%94%EC%95%A4%EB%94%94%ED%8C%8C%EB%A7%88%ED%85%8D%28%2B14.54%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EC%88%98",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-14",
-   "time": "17:54",
-   "title": "리가켐바이오, 항체 하나에 항암 약물 하나만 결합⋯백혈병 치료제 전...",
-   "source": "코메디닷컴",
-   "summary": "리가켐바이오사이언스가 항체 한 개당 항암 약물을 하나만 결합하는 차세대 항체·약물접합체(ADC) 후보물질에서 급성골수성백혈병(AML)에 대한 항암 효과와 간 독성 개선 가능성을 전임상에서 확인했다. 리가켐바이오는...",
-   "url": "https://n.news.naver.com/mnews/article/296/0000108580",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5BBioS%5D%EB%A6%AC%EA%B0%80%EC%BC%90%2C%20%27CD19%20ADC%27%201%EC%83%81%20%EC%B4%88%EA%B8%B0%20ORR%2057%25%20%22ASH%20%EB%B0%9C%ED%91%9C%22",
    "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-14",
-   "time": "12:19",
-   "title": "<코>오로라, 상한가 진입.. +29.83% ↑",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%3C%EC%BD%94%3E%EC%98%A4%EB%A1%9C%EB%9D%BC%2C%20%EC%83%81%ED%95%9C%EA%B0%80%20%EC%A7%84%EC%9E%85..%20%2B29.83%25%20%E2%86%91",
-   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-14",
-   "time": "11:30",
-   "title": "[장중수급포착] 리가켐바이오, 외국인/기관 동시 순매수… 주가 +16.01%",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20%EB%A6%AC%EA%B0%80%EC%BC%90%EB%B0%94%EC%9D%B4%EC%98%A4%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8/%EA%B8%B0%EA%B4%80%20%EB%8F%99%EC%8B%9C%20%EC%88%9C%EB%A7%A4%EC%88%98%E2%80%A6%20%EC%A3%BC%EA%B0%80%20%2B16.01%25",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-14",
-   "time": "10:22",
-   "title": "[제약+] 셀트리온, 유럽서 ‘허쥬마’ SC 제형 추가 승인 권고 外",
+   "date": "2026-12-15",
+   "time": "10:04",
+   "title": "[제약+] HK이노엔, 日 후지파마와 ‘케이캡’ 공동개발·기술수출 계약 外",
    "source": "딜사이트",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%A0%9C%EC%95%BD%2B%5D%20%EC%85%80%ED%8A%B8%EB%A6%AC%EC%98%A8%2C%20%EC%9C%A0%EB%9F%BD%EC%84%9C%20%E2%80%98%ED%97%88%EC%A5%AC%EB%A7%88%E2%80%99%20SC%20%EC%A0%9C%ED%98%95%20%EC%B6%94%EA%B0%80%20%EC%8A%B9%EC%9D%B8%20%EA%B6%8C%EA%B3%A0%20%E5%A4%96",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%A0%9C%EC%95%BD%2B%5D%20HK%EC%9D%B4%EB%85%B8%EC%97%94%2C%20%E6%97%A5%20%ED%9B%84%EC%A7%80%ED%8C%8C%EB%A7%88%EC%99%80%20%E2%80%98%EC%BC%80%EC%9D%B4%EC%BA%A1%E2%80%99%20%EA%B3%B5%EB%8F%99%EA%B0%9C%EB%B0%9C%C2%B7%EA%B8%B0%EC%88%A0%EC%88%98%EC%B6%9C%20%EA%B3%84%EC%95%BD%20%E5%A4%96",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "09:43",
+   "title": "외인 순매도에 코스피 1%대 약세…코스닥도 하락 전환",
+   "source": "아시아 경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EB%8F%84%EC%97%90%20%EC%BD%94%EC%8A%A4%ED%94%BC%201%25%EB%8C%80%20%EC%95%BD%EC%84%B8%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EB%8F%84%20%ED%95%98%EB%9D%BD%20%EC%A0%84%ED%99%98",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "09:40",
+   "title": "[바이오스냅] 식약처, 희귀질환치료제 개발 간담회",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%B0%94%EC%9D%B4%EC%98%A4%EC%8A%A4%EB%83%85%5D%20%EC%8B%9D%EC%95%BD%EC%B2%98%2C%20%ED%9D%AC%EA%B7%80%EC%A7%88%ED%99%98%EC%B9%98%EB%A3%8C%EC%A0%9C%20%EA%B0%9C%EB%B0%9C%20%EA%B0%84%EB%8B%B4%ED%9A%8C",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1138,7 +1139,7 @@
  "code": "141080",
  "name": "리가켐바이오",
  "market": "KOSDAQ GLOBAL",
- "as_of": "2026-12-14",
+ "as_of": "2026-12-15",
  "disclosures": [
   {
    "date": "2026-12-11",
@@ -1154,14 +1155,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-16",
-   -22694.0,
-   -92541.0,
-   119943.0,
-   55300.0,
-   0.13570000000000002
-  ],
   [
    "2026-11-17",
    50593.0,
@@ -1313,6 +1306,14 @@
    17171.0,
    61300.0,
    0.1307
+  ],
+  [
+   "2026-12-14",
+   74308.0,
+   73507.0,
+   -146603.0,
+   69700.0,
+   0.13419999999999999
   ]
  ],
  "tracked": true

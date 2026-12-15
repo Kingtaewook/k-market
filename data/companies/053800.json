@@ -47,10 +47,10 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 29652.0,
-  "per": 66.24,
-  "pbr": 6.27,
-  "dividend_yield": 0.006500000000000001,
+  "market_cap_eok": 30598.0,
+  "per": 68.36,
+  "pbr": 6.47,
+  "dividend_yield": 0.0053,
   "roe": 0.11689999999999999,
   "debt_ratio": 0.3397,
   "op_margin": 0.1376
@@ -285,10 +285,6 @@
  "tracked": true,
  "as_of": "2026-12-15",
  "history": [
-  [
-   "2025-12-05",
-   61400.0
-  ],
   [
    "2025-12-08",
    61800.0
@@ -1284,59 +1280,37 @@
   [
    "2026-12-14",
    266500.0
+  ],
+  [
+   "2026-12-15",
+   275000.0
   ]
  ],
  "price": {
-  "close": 266500.0,
-  "r1m": 1.3922800718132855,
-  "r3m": 3.34747145187602,
-  "pos52": 0.9452234881682734,
-  "hi52": 279000.0,
+  "close": 275000.0,
+  "r1m": 1.4685816876122084,
+  "r3m": 3.344391785150079,
+  "pos52": 0.9781849912739965,
+  "hi52": 280000.0,
   "lo52": 50800.0,
-  "vol20": 910644.15,
-  "last_date": "2026-12-14"
+  "vol20": 936061.45,
+  "last_date": "2026-12-15"
  },
  "disclosures": [
   {
-   "date": "2026-12-14",
-   "title": "(주)안랩 매매거래정지 예고",
-   "id": 225913849
+   "date": "2026-12-15",
+   "title": "기타경영사항(자율공시) (정관변경에 따른 배당기준일 안내)",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900543",
+   "impact": "긍정"
   },
   {
-   "date": "2026-12-10",
-   "title": "(주)안랩 매매거래정지 예고",
-   "id": 221748926
-  },
-  {
-   "date": "2026-12-07",
-   "title": "(주)안랩 매매거래정지 예고",
-   "id": 216986831
-  },
-  {
-   "date": "2026-12-01",
-   "title": "(주)안랩 투자경고종목지정",
-   "id": 209538723
-  },
-  {
-   "date": "2026-11-27",
-   "title": "(주)안랩 [투자주의]투자경고종목 지정예고",
-   "id": 206709732
-  },
-  {
-   "date": "2026-10-29",
-   "title": "(주)안랩 공매도 과열종목 연장(공매도 거래 금지 연장)",
-   "id": 172306751
+   "date": "2026-12-15",
+   "title": "주주명부폐쇄기간또는기준일설정",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900527",
+   "impact": "중립"
   }
  ],
  "flows": [
-  [
-   "2026-11-16",
-   3497.0,
-   477.0,
-   -3927.0,
-   105500.0,
-   0.28190000000000004
-  ],
   [
    "2026-11-17",
    -12124.0,
@@ -1488,72 +1462,82 @@
    20831.0,
    215000.0,
    0.2974
+  ],
+  [
+   "2026-12-14",
+   29979.0,
+   -28965.0,
+   14119.0,
+   266500.0,
+   0.2998
   ]
  ],
  "news": [
   {
-   "date": "2026-12-14",
-   "time": "21:28",
-   "title": "안랩 이명수 팀장, AI 위협 분석 공로 KISA 원장상 수상",
-   "source": "지디넷코리아",
-   "summary": "AI-네이티브 보안 플랫폼 기업 안랩(대표 강석균)은 이명수 ASEC A-FIRST팀 팀장이 11일 서울 여의도 국회의원회관에서 열린 ‘제17회 시큐어코리아(SecureKorea) 2026 컨퍼런스’에서 ‘한국인터넷진흥원장 표창’을 수상했다고 14일 밝혔다. 이 팀장은...",
-   "url": "https://n.news.naver.com/mnews/article/092/0002449549",
+   "date": "2026-12-15",
+   "time": null,
+   "title": "기타경영사항(자율공시) (정관변경에 따른 배당기준일 안내)",
+   "source": "DART 공시",
+   "summary": "안랩",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900543",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-15",
+   "time": null,
+   "title": "주주명부폐쇄기간또는기준일설정",
+   "source": "DART 공시",
+   "summary": "안랩",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900527",
    "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-14",
-   "time": "20:00",
-   "title": "(주)안랩 매매거래정지 예고",
-   "source": "코스닥 공시",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EC%95%88%EB%9E%A9%20%EB%A7%A4%EB%A7%A4%EA%B1%B0%EB%9E%98%EC%A0%95%EC%A7%80%20%EC%98%88%EA%B3%A0",
-   "impact": "주의",
    "auto": true,
-   "kind": "뉴스"
+   "kind": "공시"
   },
   {
-   "date": "2026-12-14",
-   "time": "18:35",
-   "title": "14일, 기관 코스닥에서 피에스케이홀딩스(-0.33%), 엑스게이트(+9.34%) 등 순매도",
+   "date": "2026-12-15",
+   "time": "15:37",
+   "title": "'안랩' 52주 신고가 경신, 전일 외국인 대량 순매수",
    "source": "한국경제신문",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=14%EC%9D%BC%2C%20%EA%B8%B0%EA%B4%80%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%ED%94%BC%EC%97%90%EC%8A%A4%EC%BC%80%EC%9D%B4%ED%99%80%EB%94%A9%EC%8A%A4%28-0.33%25%29%2C%20%EC%97%91%EC%8A%A4%EA%B2%8C%EC%9D%B4%ED%8A%B8%28%2B9.34%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EB%8F%84",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-14",
-   "time": "18:35",
-   "title": "14일, 외국인 코스닥에서 알테오젠(+8.42%), 디앤디파마텍(+14.54%) 등 순매수",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=14%EC%9D%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EC%95%8C%ED%85%8C%EC%98%A4%EC%A0%A0%28%2B8.42%25%29%2C%20%EB%94%94%EC%95%A4%EB%94%94%ED%8C%8C%EB%A7%88%ED%85%8D%28%2B14.54%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EC%88%98",
+   "url": "https://search.naver.com/search.naver?where=news&query=%27%EC%95%88%EB%9E%A9%27%2052%EC%A3%BC%20%EC%8B%A0%EA%B3%A0%EA%B0%80%20%EA%B2%BD%EC%8B%A0%2C%20%EC%A0%84%EC%9D%BC%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EB%8C%80%EB%9F%89%20%EC%88%9C%EB%A7%A4%EC%88%98",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-14",
-   "time": "18:25",
-   "title": "\"개인정보 유출이 호재라고?\"…한 달 새 138% 뛴 '이 종목'",
-   "source": "한국경제신문",
+   "date": "2026-12-15",
+   "time": "14:58",
+   "title": "안랩(053800) 소폭 상승세 +4.59%, 4거래일 연속 상승",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%22%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%EC%9D%B4%20%ED%98%B8%EC%9E%AC%EB%9D%BC%EA%B3%A0%3F%22%E2%80%A6%ED%95%9C%20%EB%8B%AC%20%EC%83%88%20138%25%20%EB%9B%B4%20%27%EC%9D%B4%20%EC%A2%85%EB%AA%A9%27",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%95%88%EB%9E%A9%28053800%29%20%EC%86%8C%ED%8F%AD%20%EC%83%81%EC%8A%B9%EC%84%B8%20%2B4.59%25%2C%204%EA%B1%B0%EB%9E%98%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%83%81%EC%8A%B9",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "14:20",
+   "title": "1억원 이상 매도체결 상위 20 종목(코스닥)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EB%8F%84%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-14",
-   "time": "17:43",
-   "title": "연일 불 뿜는 보안株",
-   "source": "매일경제",
-   "summary": "새내기 엔키화이트햇 상한가 안랩·샌즈랩도 두자릿수 쑥 11월 말부터 인공지능(AI)을 통한 사이버 공격 우려가 커지고, 국내에서 엔키화이트햇 상장 흥행이 겹치면서 보안주가 질주하고 있다. 기업들의 보안 관련 투자가 늘어날 것이라는...",
-   "url": "https://n.news.naver.com/mnews/article/009/0005777765",
+   "date": "2026-12-15",
+   "time": "13:46",
+   "title": "(주)안랩 기타 경영사항(자율공시)(정관변경에 따른 배당기준일 안내)",
+   "source": "코스닥 공시",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EC%95%88%EB%9E%A9%20%EA%B8%B0%ED%83%80%20%EA%B2%BD%EC%98%81%EC%82%AC%ED%95%AD%28%EC%9E%90%EC%9C%A8%EA%B3%B5%EC%8B%9C%29%28%EC%A0%95%EA%B4%80%EB%B3%80%EA%B2%BD%EC%97%90%20%EB%94%B0%EB%A5%B8%20%EB%B0%B0%EB%8B%B9%EA%B8%B0%EC%A4%80%EC%9D%BC%20%EC%95%88%EB%82%B4%29",
    "impact": "중립",
-   "auto": true
+   "auto": true,
+   "kind": "뉴스"
   }
  ]
 }

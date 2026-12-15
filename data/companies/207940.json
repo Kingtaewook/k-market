@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-05",
-   1628368.0
-  ],
-  [
    "2025-12-08",
    1616460.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-14",
-   1520000.0
+   1513000.0
+  ],
+  [
+   "2026-12-15",
+   1425000.0
   ]
  ],
  "price": {
-  "close": 1520000.0,
-  "r1m": 0.07725017717930549,
-  "r3m": 0.09257644620822059,
-  "pos52": 0.45028380049263483,
+  "close": 1425000.0,
+  "r1m": 0.009922041105598911,
+  "r3m": 0.01920176118064343,
+  "pos52": 0.3346703922580394,
   "hi52": 1971704.0,
   "lo52": 1150000.0,
-  "vol20": 59706.75,
-  "last_date": "2026-12-14"
+  "vol20": 60806.95,
+  "last_date": "2026-12-15"
  },
  "quarters": [
   {
@@ -1059,13 +1059,13 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 738126.0,
-  "per": 41.31,
-  "pbr": 8.16,
+  "market_cap_eok": 691994.0,
+  "per": 38.73,
+  "pbr": 7.65,
   "roe": 0.1726,
   "debt_ratio": 0.4581,
   "op_margin": 0.42950000000000005,
-  "cns_per": 38.81,
+  "cns_per": 36.38,
   "cns_eps": 39168.0,
   "target": 1944444.0,
   "recomm": 4.0
@@ -1075,75 +1075,73 @@
  "news": [
   {
    "date": "2026-12-15",
-   "time": "08:09",
-   "title": "삼성물산, 내년 영업익 4.5조 전망...바이오 주도 全 사업 개선",
-   "source": "파이낸셜",
+   "time": "15:48",
+   "title": "코스피 장중 4900 붕괴 후 반등…2.36% 내린 5010 마감",
+   "source": "머니투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EB%AC%BC%EC%82%B0%2C%20%EB%82%B4%EB%85%84%20%EC%98%81%EC%97%85%EC%9D%B5%204.5%EC%A1%B0%20%EC%A0%84%EB%A7%9D...%EB%B0%94%EC%9D%B4%EC%98%A4%20%EC%A3%BC%EB%8F%84%20%E5%85%A8%20%EC%82%AC%EC%97%85%20%EA%B0%9C%EC%84%A0",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%9E%A5%EC%A4%91%204900%20%EB%B6%95%EA%B4%B4%20%ED%9B%84%20%EB%B0%98%EB%93%B1%E2%80%A62.36%25%20%EB%82%B4%EB%A6%B0%205010%20%EB%A7%88%EA%B0%90",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-14",
-   "time": "18:35",
-   "title": "14일, 거래소 기관 순매수상위에 전기,전자 업종 3종목",
+   "date": "2026-12-15",
+   "time": "15:43",
+   "title": "코스피, 외인 2.8조 매도세에 5010선 마감…코스닥은 반등",
+   "source": "아시아 경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%99%B8%EC%9D%B8%202.8%EC%A1%B0%20%EB%A7%A4%EB%8F%84%EC%84%B8%EC%97%90%205010%EC%84%A0%20%EB%A7%88%EA%B0%90%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%20%EB%B0%98%EB%93%B1",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "15:41",
+   "title": "\"韓주식 싸다\" 李대통령 자신했는데…외인은 3.2조 팔아치웠다",
    "source": "한국경제신문",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=14%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EA%B8%B0%EA%B4%80%20%EC%88%9C%EB%A7%A4%EC%88%98%EC%83%81%EC%9C%84%EC%97%90%20%EC%A0%84%EA%B8%B0%2C%EC%A0%84%EC%9E%90%20%EC%97%85%EC%A2%85%203%EC%A2%85%EB%AA%A9",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=%22%E9%9F%93%EC%A3%BC%EC%8B%9D%20%EC%8B%B8%EB%8B%A4%22%20%E6%9D%8E%EB%8C%80%ED%86%B5%EB%A0%B9%20%EC%9E%90%EC%8B%A0%ED%96%88%EB%8A%94%EB%8D%B0%E2%80%A6%EC%99%B8%EC%9D%B8%EC%9D%80%203.2%EC%A1%B0%20%ED%8C%94%EC%95%84%EC%B9%98%EC%9B%A0%EB%8B%A4",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-14",
-   "time": "16:09",
-   "title": "코스피, 저가매수에 급락 딛고 1.3% 반등…코스닥 3.7%↑(종합)",
-   "source": "연합뉴스",
+   "date": "2026-12-15",
+   "time": "15:33",
+   "title": "[속보]코스피, 2%대 하락해 5000선 턱걸이…외인 2.8조 '팔자'",
+   "source": "이데일리",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%A0%80%EA%B0%80%EB%A7%A4%EC%88%98%EC%97%90%20%EA%B8%89%EB%9D%BD%20%EB%94%9B%EA%B3%A0%201.3%25%20%EB%B0%98%EB%93%B1%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%203.7%25%E2%86%91%28%EC%A2%85%ED%95%A9%29",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%86%8D%EB%B3%B4%5D%EC%BD%94%EC%8A%A4%ED%94%BC%2C%202%25%EB%8C%80%20%ED%95%98%EB%9D%BD%ED%95%B4%205000%EC%84%A0%20%ED%84%B1%EA%B1%B8%EC%9D%B4%E2%80%A6%EC%99%B8%EC%9D%B8%202.8%EC%A1%B0%20%27%ED%8C%94%EC%9E%90%27",
    "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-14",
-   "time": "16:01",
-   "title": "코스피, 외국인 순매도 속 1%대 상승 마감",
-   "source": "아시아 경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EB%8F%84%20%EC%86%8D%201%25%EB%8C%80%20%EC%83%81%EC%8A%B9%20%EB%A7%88%EA%B0%90",
+   "date": "2026-12-15",
+   "time": "15:12",
+   "title": "AI·공급망 재편·빅파마 혁신 경쟁…K바이오, JP모건서 기회 노린다",
+   "source": "머니투데이",
+   "summary": "삼성바이오로직스와 셀트리온을 필두로 'K바이오'가 내년 초 'JP모건 헬스케어 콘퍼런스'(이하 JPMHC)에서 글로벌 시장 공략을 위한 승부수를 띄운다. 인공지능(AI)의 발전과 글로벌 제약사의 혁신 기술 확보 경쟁, 바이오 공급망 재편이 맞물린...",
+   "url": "https://n.news.naver.com/mnews/article/008/0005455602",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
+   "auto": true
   },
   {
-   "date": "2026-12-14",
-   "time": "15:59",
-   "title": "코스피, 외국인 9600억 매도에도 1%대 반등…코스닥 3.71% 급등",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%209600%EC%96%B5%20%EB%A7%A4%EB%8F%84%EC%97%90%EB%8F%84%201%25%EB%8C%80%20%EB%B0%98%EB%93%B1%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%203.71%25%20%EA%B8%89%EB%93%B1",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-14",
-   "time": "15:48",
-   "title": "코스피, 1%대 올라 5100선 회복…외국인은 7거래일째 팔았다",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%201%25%EB%8C%80%20%EC%98%AC%EB%9D%BC%205100%EC%84%A0%20%ED%9A%8C%EB%B3%B5%E2%80%A6%EC%99%B8%EA%B5%AD%EC%9D%B8%EC%9D%80%207%EA%B1%B0%EB%9E%98%EC%9D%BC%EC%A7%B8%20%ED%8C%94%EC%95%98%EB%8B%A4",
+   "date": "2026-12-15",
+   "time": "14:45",
+   "title": "삼성바이오·셀트리온 인프라에서 바이오 벤처·스타트업 키운다",
+   "source": "머니투데이",
+   "summary": "삼성바이오로직스, 셀트리온 등 국내 주요 바이오 대·중견기업들이 유망 바이오 벤처·스타트업과 손잡고 기술 개발과 투자 협력에 나선다. 정부는 민간투자 유치 등을 지원하며 오픈이노베이션(개방형 혁신 활성화)를 돕는다. 중소벤처기업부는 15일...",
+   "url": "https://n.news.naver.com/mnews/article/008/0005455567",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
+   "auto": true
   }
  ],
  "code": "207940",
  "name": "삼성바이오로직스",
  "market": "KOSPI",
- "as_of": "2026-12-14",
+ "as_of": "2026-12-15",
  "disclosures": [
   {
    "date": "2026-11-25",
@@ -1177,14 +1175,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-16",
-   -307.0,
-   5264.0,
-   -4958.0,
-   1415000.0,
-   0.12539999999999998
-  ],
   [
    "2026-11-17",
    -7440.0,
@@ -1335,6 +1325,14 @@
    5509.0,
    -6985.0,
    1449000.0,
+   0.1252
+  ],
+  [
+   "2026-12-14",
+   4433.0,
+   15591.0,
+   -18907.0,
+   1513000.0,
    0.1252
   ]
  ],

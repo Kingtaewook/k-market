@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-05",
-   244000.0
-  ],
-  [
    "2025-12-08",
    251500.0
   ],
@@ -999,17 +995,21 @@
   [
    "2026-12-14",
    293500.0
+  ],
+  [
+   "2026-12-15",
+   284000.0
   ]
  ],
  "price": {
-  "close": 293500.0,
-  "r1m": 0.024432809773123898,
-  "r3m": -0.16855524079320117,
-  "pos52": 0.1797583081570997,
+  "close": 284000.0,
+  "r1m": -0.008726003490401424,
+  "r3m": -0.18624641833810884,
+  "pos52": 0.1510574018126888,
   "hi52": 565000.0,
   "lo52": 234000.0,
-  "vol20": 286859.95,
-  "last_date": "2026-12-14"
+  "vol20": 286292.55,
+  "last_date": "2026-12-15"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 475962.0,
-  "per": 17.61,
-  "pbr": 0.54,
-  "dividend_yield": 0.009399999999999999,
+  "market_cap_eok": 460556.0,
+  "per": 17.04,
+  "pbr": 0.53,
+  "dividend_yield": 0.0095,
   "roe": 0.043,
   "debt_ratio": 0.45840000000000003,
   "op_margin": 0.09519999999999999,
-  "cns_per": 16.67,
+  "cns_per": 16.13,
   "cns_eps": 17607.0,
   "target": 484286.0,
   "recomm": 4.0
@@ -1076,63 +1076,65 @@
  "news": [
   {
    "date": "2026-12-15",
-   "time": "08:10",
-   "title": "삼성물산, 내년 영업익 4.5조 전망...바이오 주도 全 사업 개선",
-   "source": "파이낸셜뉴스",
-   "summary": "흥국증권은 15일 삼성물산에 대해 내년 연간 연결기준 매출액 48조5000억원, 영업이익 4조5000억원으로 전망했다. 투자의견은 '매수', 목표주가는 42만원을 각각 유지했다. 박종렬 흥국증권 연구원은 \"내년은 바이오가 주도하는 가운데 건설, 상사...",
-   "url": "https://n.news.naver.com/mnews/article/014/0005619181",
-   "impact": "긍정",
-   "auto": true
-  },
-  {
-   "date": "2026-12-15",
-   "time": "08:03",
-   "title": "흥국證 \"삼성물산, 건설·바이오 쌍끌이 호조…목표가 42만원 유지\"",
+   "time": "14:39",
+   "title": "삼성·포스코, 리모델링 수주 잇따라?아파트 정비시장 다각화",
    "source": "이투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%9D%A5%EA%B5%AD%E8%AD%89%20%22%EC%82%BC%EC%84%B1%EB%AC%BC%EC%82%B0%2C%20%EA%B1%B4%EC%84%A4%C2%B7%EB%B0%94%EC%9D%B4%EC%98%A4%20%EC%8C%8D%EB%81%8C%EC%9D%B4%20%ED%98%B8%EC%A1%B0%E2%80%A6%EB%AA%A9%ED%91%9C%EA%B0%80%2042%EB%A7%8C%EC%9B%90%20%EC%9C%A0%EC%A7%80%22",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "08:00",
-   "title": "재건축\u001a재개발, 현대건설\u001a삼성물산\u001aGS건설 3강 체제 굳어지나",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9E%AC%EA%B1%B4%EC%B6%95%1A%EC%9E%AC%EA%B0%9C%EB%B0%9C%2C%20%ED%98%84%EB%8C%80%EA%B1%B4%EC%84%A4%1A%EC%82%BC%EC%84%B1%EB%AC%BC%EC%82%B0%1AGS%EA%B1%B4%EC%84%A4%203%EA%B0%95%20%EC%B2%B4%EC%A0%9C%20%EA%B5%B3%EC%96%B4%EC%A7%80%EB%82%98",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "07:01",
-   "title": "[2026 건설실록①] '시평 13년 왕좌' 삼성물산, 정비수주 건당 1조 넘겼...",
-   "source": "아이뉴스24",
-   "summary": "건설사의 한 해는 흔히 수주액과 시공능력평가 순위로 기록된다. 숫자만으로는 어느 현장에 역량을 모았는지, 어떤 사업을 줄이고 어디에 새로 투자했는지 읽기 어렵다. 현장의 안전을 다시 세우는 일처럼 실적에 앞서 짚어야 할 과제도 있다....",
-   "url": "https://n.news.naver.com/mnews/article/031/0001083945",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%C2%B7%ED%8F%AC%EC%8A%A4%EC%BD%94%2C%20%EB%A6%AC%EB%AA%A8%EB%8D%B8%EB%A7%81%20%EC%88%98%EC%A3%BC%20%EC%9E%87%EB%94%B0%EB%9D%BC%3F%EC%95%84%ED%8C%8C%ED%8A%B8%20%EC%A0%95%EB%B9%84%EC%8B%9C%EC%9E%A5%20%EB%8B%A4%EA%B0%81%ED%99%94",
    "impact": "긍정",
-   "auto": true
+   "auto": true,
+   "kind": "뉴스"
   },
   {
    "date": "2026-12-15",
-   "time": "00:31",
-   "title": "에버랜드 ‘먼작귀’ 겨울축제 19일부터",
-   "source": "동아일보",
-   "summary": "삼성물산 리조트부문 에버랜드는 인기 캐릭터 ‘먼작귀(치이카와)’와 함께하는 겨울축제 ‘홀리데이 위시’를 19일부터 내년 3월 24일까지 개최한다고 14일 밝혔다. 먼작귀가 국내 테마파크와 협업하는 것은 이번이 처음으로, 에버랜드 곳곳에...",
-   "url": "https://n.news.naver.com/mnews/article/020/0003769721",
+   "time": "14:15",
+   "title": "삼성전자보다 올리브영이 낫다고?…1년 만에 확 뒤집혔다",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%EB%B3%B4%EB%8B%A4%20%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81%EC%9D%B4%20%EB%82%AB%EB%8B%A4%EA%B3%A0%3F%E2%80%A61%EB%85%84%20%EB%A7%8C%EC%97%90%20%ED%99%95%20%EB%92%A4%EC%A7%91%ED%98%94%EB%8B%A4",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "14:07",
+   "title": "에버랜드 쌍둥이 판다 '루이·후이바오' 환송식… 곧 중국으로",
+   "source": "한국일보",
+   "summary": "삼성물산 리조트부문이 운영하는 에버랜드의 쌍둥이 자이언트 판다 루이바오와 후이바오가 15일 환송식에서 팬들과 마지막 인사를 나눴다. 이날 오전 경기 용인시 에버랜드의 판다 세컨하우스를 나선 루이바오와 후이바오는 특수 무진동 차량에...",
+   "url": "https://n.news.naver.com/mnews/article/469/0000971498",
    "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-12-14",
-   "time": "20:25",
-   "title": "재무통 지고 기술통 약진…60대서 50대로 세대교체도",
-   "source": "서울경제",
+   "date": "2026-12-15",
+   "time": "11:55",
+   "title": "외인 순매도에 코스피 5000선 붕괴…코스닥도 1%대 하락",
+   "source": "아시아 경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9E%AC%EB%AC%B4%ED%86%B5%20%EC%A7%80%EA%B3%A0%20%EA%B8%B0%EC%88%A0%ED%86%B5%20%EC%95%BD%EC%A7%84%E2%80%A660%EB%8C%80%EC%84%9C%2050%EB%8C%80%EB%A1%9C%20%EC%84%B8%EB%8C%80%EA%B5%90%EC%B2%B4%EB%8F%84",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EB%8F%84%EC%97%90%20%EC%BD%94%EC%8A%A4%ED%94%BC%205000%EC%84%A0%20%EB%B6%95%EA%B4%B4%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EB%8F%84%201%25%EB%8C%80%20%ED%95%98%EB%9D%BD",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "11:05",
+   "title": "신세계 이명희 한남동 자택 공시가 327억 '12년째 1위'",
+   "source": "아시아 경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%8B%A0%EC%84%B8%EA%B3%84%20%EC%9D%B4%EB%AA%85%ED%9D%AC%20%ED%95%9C%EB%82%A8%EB%8F%99%20%EC%9E%90%ED%83%9D%20%EA%B3%B5%EC%8B%9C%EA%B0%80%20327%EC%96%B5%20%2712%EB%85%84%EC%A7%B8%201%EC%9C%84%27",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "11:03",
+   "title": "김정관, 15일 미국행…추가 관세·대미투자 '과제 산적'",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B9%80%EC%A0%95%EA%B4%80%2C%2015%EC%9D%BC%20%EB%AF%B8%EA%B5%AD%ED%96%89%E2%80%A6%EC%B6%94%EA%B0%80%20%EA%B4%80%EC%84%B8%C2%B7%EB%8C%80%EB%AF%B8%ED%88%AC%EC%9E%90%20%27%EA%B3%BC%EC%A0%9C%20%EC%82%B0%EC%A0%81%27",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
@@ -1141,7 +1143,7 @@
  "code": "028260",
  "name": "삼성물산",
  "market": "KOSPI",
- "as_of": "2026-12-14",
+ "as_of": "2026-12-15",
  "disclosures": [
   {
    "date": "2026-11-27",
@@ -1175,14 +1177,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-16",
-   -30218.0,
-   37747.0,
-   -7527.0,
-   276000.0,
-   0.3034
-  ],
   [
    "2026-11-17",
    -23599.0,
@@ -1334,6 +1328,14 @@
    468.0,
    303000.0,
    0.3005
+  ],
+  [
+   "2026-12-14",
+   -64051.0,
+   44505.0,
+   20186.0,
+   293500.0,
+   0.3
   ]
  ],
  "tracked": true

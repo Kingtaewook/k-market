@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-05",
-   2012000.0
-  ],
-  [
    "2025-12-08",
    1987000.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-14",
-   2054000.0
+   2051000.0
+  ],
+  [
+   "2026-12-15",
+   2078000.0
   ]
  ],
  "price": {
-  "close": 2054000.0,
-  "r1m": 0.12795167490389892,
-  "r3m": -0.2640630598351845,
-  "pos52": 0.17368582846603137,
+  "close": 2078000.0,
+  "r1m": 0.14113124656781983,
+  "r3m": -0.23743119266055046,
+  "pos52": 0.18106363356901323,
   "hi52": 4742000.0,
   "lo52": 1489000.0,
-  "vol20": 54782.65,
-  "last_date": "2026-12-14"
+  "vol20": 54583.15,
+  "last_date": "2026-12-15"
  },
  "quarters": [
   {
@@ -1059,21 +1059,54 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 191526.0,
-  "per": 29.27,
-  "pbr": 7.09,
-  "dividend_yield": 0.0036,
+  "market_cap_eok": 193764.0,
+  "per": 29.61,
+  "pbr": 7.17,
+  "dividend_yield": 0.0037,
   "roe": 0.2683,
   "debt_ratio": 2.0894999999999997,
   "op_margin": 0.1399,
-  "cns_per": 25.09,
-  "cns_eps": 81863.0,
+  "cns_per": 25.32,
+  "cns_eps": 82077.0,
   "target": 3416667.0,
   "recomm": 4.0
  },
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-15",
+   "time": "15:43",
+   "title": "코스피, 외인 2.8조 매도세에 5010선 마감…코스닥은 반등",
+   "source": "아시아 경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%99%B8%EC%9D%B8%202.8%EC%A1%B0%20%EB%A7%A4%EB%8F%84%EC%84%B8%EC%97%90%205010%EC%84%A0%20%EB%A7%88%EA%B0%90%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%20%EB%B0%98%EB%93%B1",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "11:03",
+   "title": "김정관, 15일 미국행…추가 관세·대미투자 '과제 산적'",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B9%80%EC%A0%95%EA%B4%80%2C%2015%EC%9D%BC%20%EB%AF%B8%EA%B5%AD%ED%96%89%E2%80%A6%EC%B6%94%EA%B0%80%20%EA%B4%80%EC%84%B8%C2%B7%EB%8C%80%EB%AF%B8%ED%88%AC%EC%9E%90%20%27%EA%B3%BC%EC%A0%9C%20%EC%82%B0%EC%A0%81%27",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "09:43",
+   "title": "외인 순매도에 코스피 1%대 약세…코스닥도 하락 전환",
+   "source": "아시아 경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EB%8F%84%EC%97%90%20%EC%BD%94%EC%8A%A4%ED%94%BC%201%25%EB%8C%80%20%EC%95%BD%EC%84%B8%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EB%8F%84%20%ED%95%98%EB%9D%BD%20%EC%A0%84%ED%99%98",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-15",
    "time": "07:30",
@@ -1105,45 +1138,12 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-11",
-   "time": "18:35",
-   "title": "11일, 기관 거래소에서 SK하이닉스(-8.12%), 삼성전자(-5.89%) 등 순매도",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=11%EC%9D%BC%2C%20%EA%B8%B0%EA%B4%80%20%EA%B1%B0%EB%9E%98%EC%86%8C%EC%97%90%EC%84%9C%20SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%28-8.12%25%29%2C%20%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%28-5.89%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EB%8F%84",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-11",
-   "time": "18:35",
-   "title": "11일, 외국인 거래소에서 KODEX 200선물인버스2X(+11.65%), 한화에어로스페이스(-3.05%) 등 순매수",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=11%EC%9D%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EA%B1%B0%EB%9E%98%EC%86%8C%EC%97%90%EC%84%9C%20KODEX%20200%EC%84%A0%EB%AC%BC%EC%9D%B8%EB%B2%84%EC%8A%A42X%28%2B11.65%25%29%2C%20%ED%95%9C%ED%99%94%EC%97%90%EC%96%B4%EB%A1%9C%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4%28-3.05%25%29%20",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-11",
-   "time": "15:51",
-   "title": "코스피 외국인 순매수,도 상위20종목",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%8420%EC%A2%85%EB%AA%A9",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "298040",
  "name": "효성중공업",
  "market": "KOSPI",
- "as_of": "2026-12-14",
+ "as_of": "2026-12-15",
  "disclosures": [
   {
    "date": "2026-12-04",
@@ -1177,14 +1177,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-16",
-   -2669.0,
-   190.0,
-   2567.0,
-   1730000.0,
-   0.25079999999999997
-  ],
   [
    "2026-11-17",
    -3275.0,
@@ -1336,6 +1328,14 @@
    5269.0,
    2120000.0,
    0.2585
+  ],
+  [
+   "2026-12-14",
+   -6478.0,
+   -345.0,
+   6776.0,
+   2051000.0,
+   0.2577
   ]
  ],
  "tracked": true
