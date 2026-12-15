@@ -1075,6 +1075,39 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-16",
+   "time": "06:20",
+   "title": "포스코 오늘 회추위 가동...장인화, 우선심사제 없는 연임 시험대",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%8F%AC%EC%8A%A4%EC%BD%94%20%EC%98%A4%EB%8A%98%20%ED%9A%8C%EC%B6%94%EC%9C%84%20%EA%B0%80%EB%8F%99...%EC%9E%A5%EC%9D%B8%ED%99%94%2C%20%EC%9A%B0%EC%84%A0%EC%8B%AC%EC%82%AC%EC%A0%9C%20%EC%97%86%EB%8A%94%20%EC%97%B0%EC%9E%84%20%EC%8B%9C%ED%97%98%EB%8C%80",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-15",
+   "time": null,
+   "title": "기타경영사항(자율공시) (배당기준일 변경 안내)",
+   "source": "DART 공시",
+   "summary": "포스코퓨처엠",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801519",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "16:59",
+   "title": "(주)포스코퓨처엠 기타 경영사항(자율공시)(배당기준일 변경 안내)",
+   "source": "거래소 공시",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%ED%8F%AC%EC%8A%A4%EC%BD%94%ED%93%A8%EC%B2%98%EC%97%A0%20%EA%B8%B0%ED%83%80%20%EA%B2%BD%EC%98%81%EC%82%AC%ED%95%AD%28%EC%9E%90%EC%9C%A8%EA%B3%B5%EC%8B%9C%29%28%EB%B0%B0%EB%8B%B9%EA%B8%B0%EC%A4%80%EC%9D%BC%20%EB%B3%80%EA%B2%BD%20%EC%95%88%EB%82%B4%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-15",
    "time": "09:31",
    "title": "코스피, 장초반 1%대 하락 5,100선 하회…코스닥 보합(종합)",
@@ -1106,38 +1139,6 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-14",
-   "time": "12:08",
-   "title": "오전장 기술적 분석 특징주 A(코스피)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EC%A0%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20A%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-14",
-   "time": "11:30",
-   "title": "[단독] 포스코퓨처엠, 中 내화물 합작사 청산…그룹 구조조정 영향",
-   "source": "블로터",
-   "summary": "포스코퓨처엠이 포스코를 따라 중국에 진출했던 내화물 합작사를 21년 만에 청산한다. 그룹 차원에서 진행 중인 철강사업 구조조정의 여파를 피하지 못한 것으로 보인다. 새 주력사업인 배터리 소재에서 고전하는 사이 철강업에 뿌리를 둔...",
-   "url": "https://n.news.naver.com/mnews/article/293/0000094722",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-14",
-   "time": "10:00",
-   "title": "코스피 상승전환, 투자금이 중요한 시점 \"연 5.2%부터\" DSR무관, 신규.대환 즉시입금 서비스 운영중!!『씽크풀스탁론』",
-   "source": "딜사이트",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%83%81%EC%8A%B9%EC%A0%84%ED%99%98%2C%20%ED%88%AC%EC%9E%90%EA%B8%88%EC%9D%B4%20%EC%A4%91%EC%9A%94%ED%95%9C%20%EC%8B%9C%EC%A0%90%20%22%EC%97%B0%205.2%25%EB%B6%80%ED%84%B0%22%20DSR%EB%AC%B4%EA%B4%80%2C%20%EC%8B%A0%EA%B7%9C.%EB%8C%80%ED%99%98%20%EC%A6%89%EC%8B%9C%EC%9E%85%EA%B8%88%20%EC%84%9C%EB%B9%84%EC%8A%A4%20%EC%9A%B4%EC%98%81%EC%A4%91%21%21",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "003670",
@@ -1146,34 +1147,10 @@
  "as_of": "2026-12-15",
  "disclosures": [
   {
-   "date": "2026-11-24",
-   "title": "(주)포스코퓨처엠 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(상승)",
-   "id": 199773658
-  },
-  {
-   "date": "2026-11-13",
-   "title": "(주)포스코퓨처엠 기업설명회(IR) 개최(안내공시)",
-   "id": 190027095
-  },
-  {
-   "date": "2026-11-10",
-   "title": "(주)포스코퓨처엠 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(상승)",
-   "id": 185007830
-  },
-  {
-   "date": "2026-11-06",
-   "title": "(주)포스코퓨처엠 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(하락)",
-   "id": 182105941
-  },
-  {
-   "date": "2026-11-04",
-   "title": "(주)포스코퓨처엠 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(상승)",
-   "id": 178589874
-  },
-  {
-   "date": "2026-11-02",
-   "title": "(주)포스코퓨처엠 연결재무제표기준영업(잠정)실적(공정공시)",
-   "id": 175981439
+   "date": "2026-12-15",
+   "title": "기타경영사항(자율공시) (배당기준일 변경 안내)",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801519",
+   "impact": "긍정"
   }
  ],
  "flows": [

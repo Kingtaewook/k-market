@@ -1074,65 +1074,63 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-16",
+   "time": "07:55",
+   "title": "“한화오션, LNG선 수주 잭팟…실적 개선·가격 협상력 ‘두 토끼’”",
+   "source": "매일경제",
+   "summary": "IBK투자증권은 한화오션에 대해 최근 액화천연가스(LNG) 운반선 대규모 수주로 향후 실적에 대한 우려를 덜어낸 데다 2030년 인도 물량에 대한 수주 협상력도 한층 강화될 것으로 분석했다. IBK투자증권은 16일 한화오션에 대해 목표가를...",
+   "url": "https://n.news.naver.com/mnews/article/009/0005778410",
+   "impact": "긍정",
+   "auto": true
+  },
+  {
    "date": "2026-12-15",
-   "time": "15:40",
-   "title": "링크솔루션, 한화오션과 함정 MRO 기술협력 '맞손'",
-   "source": "이데일리",
-   "summary": "첨단 적층제조(3D프린팅) 전문기업 링크솔루션(474650)이 한화오션과 손잡고 특수선(함정·잠수함) 유지·보수·정비(MRO) 시장 공략에 나선다. 수명이 긴 함정 특성상 빈번히 발생하는 부품 단종과 장기 조달 지연을 3D프린팅 기반 ‘디지털 재고’...",
-   "url": "https://n.news.naver.com/mnews/article/018/0006425779",
+   "time": null,
+   "title": "공정거래자율준수프로그램운영현황(안내공시)",
+   "source": "DART 공시",
+   "summary": "한화오션",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801495",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "22:08",
+   "title": "한화오션·한전기술, ‘바다 위 원전’ 공동 개발",
+   "source": "KBS",
+   "summary": "한화오션이 한국전력기술과 공동으로 FNPP '부유식 원자로 발전선' 공동 개발에 나섭니다. FNPP는 해상 부유체에 원자로와 발전 설비를 탑재해 전력을 생산하는 '해상 원전'으로, 도서, 연안 지역의 전력 공급 대안으로 주목받고 있습니다.",
+   "url": "https://n.news.naver.com/mnews/article/056/0012313982",
    "impact": "중립",
    "auto": true
   },
   {
    "date": "2026-12-15",
-   "time": "15:26",
-   "title": "한화오션 ‘바다 위 원전’ 개발 시동…한전기술과 맞손",
+   "time": "20:24",
+   "title": "한화오션·한전기술 ‘바다 위 원전’ 동맹",
    "source": "경향신문",
-   "summary": "한화오션이 원전설계 기업 한국전력기술과 손잡고 ‘바다 위 원자력 발전소’ 공동개발에 나선다. 한화오션과 한국전력기술은 지난 14일 서울 장교동 한화빌딩에서 해양 소형모듈원자로(SMR) ‘반디’를 적용한 부유식 원자력 발전선(FNPP)...",
-   "url": "https://n.news.naver.com/mnews/article/032/0003489145",
+   "summary": "한화오션이 원전설계 기업 한국전력기술과 손잡고 ‘바다 위 원자력발전소’ 공동개발에 나선다. 한화오션과 한국전력기술은 지난 14일 서울 장교동 한화빌딩에서 해양 소형모듈원자로(SMR) ‘반디’를 적용한 부유식 원자력 발전선(FNPP)...",
+   "url": "https://n.news.naver.com/mnews/article/032/0003489239",
    "impact": "중립",
    "auto": true
   },
   {
    "date": "2026-12-15",
-   "time": "15:17",
-   "title": "삼성중공업도 '미 함정 MRO' 시장 진입, 빅3 경쟁 '본격화'",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85%EB%8F%84%20%27%EB%AF%B8%20%ED%95%A8%EC%A0%95%20MRO%27%20%EC%8B%9C%EC%9E%A5%20%EC%A7%84%EC%9E%85%2C%20%EB%B9%853%20%EA%B2%BD%EC%9F%81%20%27%EB%B3%B8%EA%B2%A9%ED%99%94%27",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
+   "time": "18:36",
+   "title": "K조선 수주액 HD현대·삼성重·한화오션 순… 고부가 선종이 성적 갈랐...",
+   "source": "디지털타임스",
+   "summary": "국내 조선 빅3(HD현대중공업, 한화오션, 삼성중공업)가 호황을 맞아 수주 목표를 채울 것으로 전망하는 가운데, 올해 연말까지 추가 수주가 없다면 삼성중공업의 누적 수주액이 한화오션의 누적 수주액을 앞지를 전망이다. 한화오션은 초대형...",
+   "url": "https://n.news.naver.com/mnews/article/029/0003064681",
+   "impact": "긍정",
+   "auto": true
   },
   {
    "date": "2026-12-15",
-   "time": "14:39",
-   "title": "'AI 시대 전력난' 바다에서 푼다…한화오션 '떠다니는 원전' 시동",
-   "source": "인포스탁",
+   "time": "17:51",
+   "title": "한화오션 ‘바다 위 원전’ 띄운다",
+   "source": "서울경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%27AI%20%EC%8B%9C%EB%8C%80%20%EC%A0%84%EB%A0%A5%EB%82%9C%27%20%EB%B0%94%EB%8B%A4%EC%97%90%EC%84%9C%20%ED%91%BC%EB%8B%A4%E2%80%A6%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98%20%27%EB%96%A0%EB%8B%A4%EB%8B%88%EB%8A%94%20%EC%9B%90%EC%A0%84%27%20%EC%8B%9C%EB%8F%99",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "14:01",
-   "title": "한화오션·한전기술, 해양 SMR '반디' 적용 발전선 개발 협약",
-   "source": "컨슈머타임스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98%C2%B7%ED%95%9C%EC%A0%84%EA%B8%B0%EC%88%A0%2C%20%ED%95%B4%EC%96%91%20SMR%20%27%EB%B0%98%EB%94%94%27%20%EC%A0%81%EC%9A%A9%20%EB%B0%9C%EC%A0%84%EC%84%A0%20%EA%B0%9C%EB%B0%9C%20%ED%98%91%EC%95%BD",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "13:43",
-   "title": "한화오션, '바다 위 원전' 개발 나선다…한전기술과 맞손",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98%2C%20%27%EB%B0%94%EB%8B%A4%20%EC%9C%84%20%EC%9B%90%EC%A0%84%27%20%EA%B0%9C%EB%B0%9C%20%EB%82%98%EC%84%A0%EB%8B%A4%E2%80%A6%ED%95%9C%EC%A0%84%EA%B8%B0%EC%88%A0%EA%B3%BC%20%EB%A7%9E%EC%86%90",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98%20%E2%80%98%EB%B0%94%EB%8B%A4%20%EC%9C%84%20%EC%9B%90%EC%A0%84%E2%80%99%20%EB%9D%84%EC%9A%B4%EB%8B%A4",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
@@ -1144,10 +1142,10 @@
  "as_of": "2026-12-15",
  "disclosures": [
   {
-   "date": "2026-12-10",
-   "title": "단일판매ㆍ공급계약체결",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800145",
-   "impact": "긍정"
+   "date": "2026-12-15",
+   "title": "공정거래자율준수프로그램운영현황(안내공시)",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801495",
+   "impact": "중립"
   }
  ],
  "flows": [

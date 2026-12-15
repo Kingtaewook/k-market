@@ -1076,51 +1076,48 @@
  "news": [
   {
    "date": "2026-12-15",
-   "time": "15:43",
-   "title": "정기선, 李대통령과 페루행..잠수함 '잭팟' 기대감",
-   "source": "파이낸셜",
+   "time": "21:58",
+   "title": "美 함정 추가 일감 확보하나?…공급망 진입 발판 마련",
+   "source": "KBS",
+   "summary": "[앵커] 올해 3척의 미 해군 함정 MRO 즉 유지·보수·정비 사업을 따낸 HD현대중공업이 연말 추가 일감 확보에 나섭니다. 이와는 별도 국재 조선업계 최초로 미국 국방부의 사이버보안 인증을 획득해 미국 함정 건조 공급망 시장의 진입 발판도...",
+   "url": "https://n.news.naver.com/mnews/article/056/0012313944",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-15",
+   "time": "18:36",
+   "title": "K조선 수주액 HD현대·삼성重·한화오션 순… 고부가 선종이 성적 갈랐...",
+   "source": "디지털타임스",
+   "summary": "국내 조선 빅3(HD현대중공업, 한화오션, 삼성중공업)가 호황을 맞아 수주 목표를 채울 것으로 전망하는 가운데, 올해 연말까지 추가 수주가 없다면 삼성중공업의 누적 수주액이 한화오션의 누적 수주액을 앞지를 전망이다. 한화오션은 초대형...",
+   "url": "https://n.news.naver.com/mnews/article/029/0003064681",
+   "impact": "긍정",
+   "auto": true
+  },
+  {
+   "date": "2026-12-15",
+   "time": "16:52",
+   "title": "삼성중공업도 미 해군 함정 정비 자격 확보…조선 3사 MRO 수주전",
+   "source": "한겨레",
+   "summary": "삼성중공업이 미국 해군 전투함 정비 사업에 입찰할 수 있는 자격을 확보했다. 에이치디(HD)현대중공업과 한화오션에 이어 삼성중공업까지 미 해군과 함정정비협약을 체결하면서 한·미 조선 협력 프로젝트 ‘마스가’(MASGA)의 주요 분야인 함정 유지...",
+   "url": "https://n.news.naver.com/mnews/article/028/0002836960",
+   "impact": "긍정",
+   "auto": true
+  },
+  {
+   "date": "2026-12-15",
+   "time": "16:50",
+   "title": "HD현대중공업, 잇따른 사망사고에 특별감독… 798건 법 위반 적발",
+   "source": "뉴스핌",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A0%95%EA%B8%B0%EC%84%A0%2C%20%EF%A7%A1%EB%8C%80%ED%86%B5%EB%A0%B9%EA%B3%BC%20%ED%8E%98%EB%A3%A8%ED%96%89..%EC%9E%A0%EC%88%98%ED%95%A8%20%27%EC%9E%AD%ED%8C%9F%27%20%EA%B8%B0%EB%8C%80%EA%B0%90",
+   "url": "https://search.naver.com/search.naver?where=news&query=HD%ED%98%84%EB%8C%80%EC%A4%91%EA%B3%B5%EC%97%85%2C%20%EC%9E%87%EB%94%B0%EB%A5%B8%20%EC%82%AC%EB%A7%9D%EC%82%AC%EA%B3%A0%EC%97%90%20%ED%8A%B9%EB%B3%84%EA%B0%90%EB%8F%85%E2%80%A6%20798%EA%B1%B4%20%EB%B2%95%20%EC%9C%84%EB%B0%98%20%EC%A0%81%EB%B0%9C",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-15",
-   "time": "15:40",
-   "title": "정기선, 이 대통령과 페루행…잠수함 수출 '잭팟' 기대감",
-   "source": "파이낸셜",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A0%95%EA%B8%B0%EC%84%A0%2C%20%EC%9D%B4%20%EB%8C%80%ED%86%B5%EB%A0%B9%EA%B3%BC%20%ED%8E%98%EB%A3%A8%ED%96%89%E2%80%A6%EC%9E%A0%EC%88%98%ED%95%A8%20%EC%88%98%EC%B6%9C%20%27%EC%9E%AD%ED%8C%9F%27%20%EA%B8%B0%EB%8C%80%EA%B0%90",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "15:17",
-   "title": "삼성중공업도 '미 함정 MRO' 시장 진입, 빅3 경쟁 '본격화'",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85%EB%8F%84%20%27%EB%AF%B8%20%ED%95%A8%EC%A0%95%20MRO%27%20%EC%8B%9C%EC%9E%A5%20%EC%A7%84%EC%9E%85%2C%20%EB%B9%853%20%EA%B2%BD%EC%9F%81%20%27%EB%B3%B8%EA%B2%A9%ED%99%94%27",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "14:14",
-   "title": "울산시, 부유식 해상풍력 산업 생태계 조성 본격화",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9A%B8%EC%82%B0%EC%8B%9C%2C%20%EB%B6%80%EC%9C%A0%EC%8B%9D%20%ED%95%B4%EC%83%81%ED%92%8D%EB%A0%A5%20%EC%82%B0%EC%97%85%20%EC%83%9D%ED%83%9C%EA%B3%84%20%EC%A1%B0%EC%84%B1%20%EB%B3%B8%EA%B2%A9%ED%99%94",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "11:19",
+   "time": "16:34",
    "title": "조선3사 모두 '원자력 기술-美 MRO 자격' 확보했다",
    "source": "파이낸셜",
    "summary": "",
@@ -1131,11 +1128,11 @@
   },
   {
    "date": "2026-12-15",
-   "time": "11:04",
-   "title": "HD현대, 30대 그룹 CEO 경영성적 평가 '1위'",
-   "source": "뉴스핌",
+   "time": "15:43",
+   "title": "정기선, 李대통령과 페루행..잠수함 '잭팟' 기대감",
+   "source": "파이낸셜",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=HD%ED%98%84%EB%8C%80%2C%2030%EB%8C%80%20%EA%B7%B8%EB%A3%B9%20CEO%20%EA%B2%BD%EC%98%81%EC%84%B1%EC%A0%81%20%ED%8F%89%EA%B0%80%20%271%EC%9C%84%27",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A0%95%EA%B8%B0%EC%84%A0%2C%20%EF%A7%A1%EB%8C%80%ED%86%B5%EB%A0%B9%EA%B3%BC%20%ED%8E%98%EB%A3%A8%ED%96%89..%EC%9E%A0%EC%88%98%ED%95%A8%20%27%EC%9E%AD%ED%8C%9F%27%20%EA%B8%B0%EB%8C%80%EA%B0%90",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
@@ -1156,12 +1153,6 @@
    "date": "2026-12-11",
    "title": "주주명부폐쇄기간또는기준일설정",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800330",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-12-10",
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000769",
    "impact": "중립"
   }
  ],

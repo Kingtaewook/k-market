@@ -1075,6 +1075,17 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-16",
+   "time": "06:00",
+   "title": "[K-방산 대전환, 글로벌 4강으로] ③ 6세대 전투기 경쟁 본격화…K-항공방산, 몸집 키워야",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5BK-%EB%B0%A9%EC%82%B0%20%EB%8C%80%EC%A0%84%ED%99%98%2C%20%EA%B8%80%EB%A1%9C%EB%B2%8C%204%EA%B0%95%EC%9C%BC%EB%A1%9C%5D%20%E2%91%A2%206%EC%84%B8%EB%8C%80%20%EC%A0%84%ED%88%AC%EA%B8%B0%20%EA%B2%BD%EC%9F%81%20%EB%B3%B8%EA%B2%A9%ED%99%94%E2%80%A6K-%ED%95%AD%EA%B3%B5%EB%B0%A9%EC%82%B0%2C%20%EB%AA%B8%EC%A7%91%20%ED%82%A4%EC%9B%8C%EC%95%BC",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-15",
    "time": null,
    "title": "단일판매ㆍ공급계약체결",
@@ -1087,53 +1098,42 @@
   },
   {
    "date": "2026-12-15",
-   "time": "15:43",
-   "title": "코스피, 외인 2.8조 매도세에 5010선 마감…코스닥은 반등",
-   "source": "아시아 경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%99%B8%EC%9D%B8%202.8%EC%A1%B0%20%EB%A7%A4%EB%8F%84%EC%84%B8%EC%97%90%205010%EC%84%A0%20%EB%A7%88%EA%B0%90%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%20%EB%B0%98%EB%93%B1",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "14:32",
-   "title": "한화시스템, 1292억 규모 '아리랑 8호' 본체 개발 수주…\"중대형 위성...",
-   "source": "뉴시스",
-   "summary": "한화시스템이 고해상도 지구관측 위성인 '아리랑 8호'의 본체 개발을 맡으면서 소형위성 중심의 개발 사업을 중대형 위성으로 넓힌다. 한화시스템은 한국항공우주연구원(항우연)과 1292억원 규모의 다목적실용위성(아리랑위성) 8호 본체 개발 계약을...",
-   "url": "https://n.news.naver.com/mnews/article/003/0014384510",
-   "impact": "긍정",
-   "auto": true
-  },
-  {
-   "date": "2026-12-15",
-   "time": "14:20",
-   "title": "한화시스템, ‘아리랑 8호’ 본체 개발 수주…1292억원 규모",
+   "time": "17:50",
+   "title": "KAI, 매출 늘어도 현금흐름 5000억 적자…이자 부담은 2배 [재무포커스]",
    "source": "서울경제",
-   "summary": "한화시스템(272210)이 다목적실용위성 ‘아리랑 8호’의 본체 개발을 맡으며 위성 사업 확대에 속도를 낸다. 한화시스템은 한국항공우주연구원과 약 1292억 원 규모의 다목적실용위성(아리랑위성) 8호의 본체 개발 계약을 체결했다고 15일 밝혔다....",
-   "url": "https://n.news.naver.com/mnews/article/011/0004692980",
-   "impact": "긍정",
-   "auto": true
-  },
-  {
-   "date": "2026-12-15",
-   "time": "14:14",
-   "title": "한화시스템, 1천292억원 아리랑위성 8호 본체 개발 수주",
-   "source": "연합뉴스",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%8B%9C%EC%8A%A4%ED%85%9C%2C%201%EC%B2%9C292%EC%96%B5%EC%9B%90%20%EC%95%84%EB%A6%AC%EB%9E%91%EC%9C%84%EC%84%B1%208%ED%98%B8%20%EB%B3%B8%EC%B2%B4%20%EA%B0%9C%EB%B0%9C%20%EC%88%98%EC%A3%BC",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=KAI%2C%20%EB%A7%A4%EC%B6%9C%20%EB%8A%98%EC%96%B4%EB%8F%84%20%ED%98%84%EA%B8%88%ED%9D%90%EB%A6%84%205000%EC%96%B5%20%EC%A0%81%EC%9E%90%E2%80%A6%EC%9D%B4%EC%9E%90%20%EB%B6%80%EB%8B%B4%EC%9D%80%202%EB%B0%B0%20%5B%EC%9E%AC%EB%AC%B4%ED%8F%AC%EC%BB%A4%EC%8A%A4%5D",
+   "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-15",
-   "time": "13:15",
-   "title": "한화시스템, ‘아리랑 8호’ 위성 본체 개발 계약… 1292억원 규모",
-   "source": "조선경제i",
+   "time": "17:34",
+   "title": "[기업] 한화시스템, 천2백억 원 규모 아리랑 8호 본체 개발",
+   "source": "YTN",
+   "summary": "한화시스템이 천2백억 원 규모의 아리랑위성 8호 본체 개발 계약을 맺었다고 밝혔습니다. 한화시스템은 오늘(15일) 공시를 통해 한국항공우주연구원과의 계약 금액이 부가세를 뺀 1,292억 원이고, 계약 기간은 2032년 12월까지라고 설명했습니다....",
+   "url": "https://n.news.naver.com/mnews/article/052/0002447182",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-15",
+   "time": "17:01",
+   "title": "한화시스템, '아리랑 8호' 위성 본체개발 계약⋯1292억원 규모",
+   "source": "아이뉴스24",
+   "summary": "한화시스템은 한국항공우주연구원(항우연)과 다목적실용위성(아리랑위성) 8호 본체 개발 계약을 맺었다고 15일 공시했다. 계약 금액은 1292억4000만원(부가가치세 미포함)으로 최근 매출 대비 3.53% 수준이다. 계약 기간은 2032년 12월까지다....",
+   "url": "https://n.news.naver.com/mnews/article/031/0001084258",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-15",
+   "time": "16:47",
+   "title": "기업 공시 [12월 15일]",
+   "source": "서울경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%8B%9C%EC%8A%A4%ED%85%9C%2C%20%E2%80%98%EC%95%84%EB%A6%AC%EB%9E%91%208%ED%98%B8%E2%80%99%20%EC%9C%84%EC%84%B1%20%EB%B3%B8%EC%B2%B4%20%EA%B0%9C%EB%B0%9C%20%EA%B3%84%EC%95%BD%E2%80%A6%201292%EC%96%B5%EC%9B%90%20%EA%B7%9C%EB%AA%A8",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B8%B0%EC%97%85%20%EA%B3%B5%EC%8B%9C%20%5B12%EC%9B%94%2015%EC%9D%BC%5D",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"

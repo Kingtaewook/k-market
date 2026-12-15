@@ -1075,67 +1075,67 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-16",
+   "time": "06:00",
+   "title": "[K-방산 대전환, 글로벌 4강으로] ③ 6세대 전투기 경쟁 본격화…K-항공방산, 몸집 키워야",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5BK-%EB%B0%A9%EC%82%B0%20%EB%8C%80%EC%A0%84%ED%99%98%2C%20%EA%B8%80%EB%A1%9C%EB%B2%8C%204%EA%B0%95%EC%9C%BC%EB%A1%9C%5D%20%E2%91%A2%206%EC%84%B8%EB%8C%80%20%EC%A0%84%ED%88%AC%EA%B8%B0%20%EA%B2%BD%EC%9F%81%20%EB%B3%B8%EA%B2%A9%ED%99%94%E2%80%A6K-%ED%95%AD%EA%B3%B5%EB%B0%A9%EC%82%B0%2C%20%EB%AA%B8%EC%A7%91%20%ED%82%A4%EC%9B%8C%EC%95%BC",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-15",
-   "time": "14:20",
-   "title": "1억원 이상 매수체결 상위 20 종목(코스피)",
+   "time": null,
+   "title": "기타경영사항(자율공시) (배당기준일 안내)",
+   "source": "DART 공시",
+   "summary": "한화에어로스페이스",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801680",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-15",
+   "time": null,
+   "title": "주주명부폐쇄기간또는기준일설정",
+   "source": "DART 공시",
+   "summary": "한화에어로스페이스",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801456",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "17:50",
+   "title": "KAI, 매출 늘어도 현금흐름 5000억 적자…이자 부담은 2배 [재무포커스]",
+   "source": "서울경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=KAI%2C%20%EB%A7%A4%EC%B6%9C%20%EB%8A%98%EC%96%B4%EB%8F%84%20%ED%98%84%EA%B8%88%ED%9D%90%EB%A6%84%205000%EC%96%B5%20%EC%A0%81%EC%9E%90%E2%80%A6%EC%9D%B4%EC%9E%90%20%EB%B6%80%EB%8B%B4%EC%9D%80%202%EB%B0%B0%20%5B%EC%9E%AC%EB%AC%B4%ED%8F%AC%EC%BB%A4%EC%8A%A4%5D",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "17:22",
+   "title": "한화에어로스페이스(주) 기타 경영사항(자율공시)(배당기준일 안내)",
+   "source": "거래소 공시",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%97%90%EC%96%B4%EB%A1%9C%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4%28%EC%A3%BC%29%20%EA%B8%B0%ED%83%80%20%EA%B2%BD%EC%98%81%EC%82%AC%ED%95%AD%28%EC%9E%90%EC%9C%A8%EA%B3%B5%EC%8B%9C%29%28%EB%B0%B0%EB%8B%B9%EA%B8%B0%EC%A4%80%EC%9D%BC%20%EC%95%88%EB%82%B4%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "17:04",
+   "title": "증시요약(1) - 코스피 마감시황",
    "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EC%88%98%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "14:15",
-   "title": "삼성전자보다 올리브영이 낫다고?…1년 만에 확 뒤집혔다",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%EB%B3%B4%EB%8B%A4%20%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81%EC%9D%B4%20%EB%82%AB%EB%8B%A4%EA%B3%A0%3F%E2%80%A61%EB%85%84%20%EB%A7%8C%EC%97%90%20%ED%99%95%20%EB%92%A4%EC%A7%91%ED%98%94%EB%8B%A4",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "11:55",
-   "title": "외인 순매도에 코스피 5000선 붕괴…코스닥도 1%대 하락",
-   "source": "아시아 경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EB%8F%84%EC%97%90%20%EC%BD%94%EC%8A%A4%ED%94%BC%205000%EC%84%A0%20%EB%B6%95%EA%B4%B4%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EB%8F%84%201%25%EB%8C%80%20%ED%95%98%EB%9D%BD",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "11:02",
-   "title": "정부, 美 견제 속 ‘반도체 클러스터’ 후보지 공모 착수",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A0%95%EB%B6%80%2C%20%E7%BE%8E%20%EA%B2%AC%EC%A0%9C%20%EC%86%8D%20%E2%80%98%EB%B0%98%EB%8F%84%EC%B2%B4%20%ED%81%B4%EB%9F%AC%EC%8A%A4%ED%84%B0%E2%80%99%20%ED%9B%84%EB%B3%B4%EC%A7%80%20%EA%B3%B5%EB%AA%A8%20%EC%B0%A9%EC%88%98",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "11:02",
-   "title": "“한국?대만 최대 피해”...AI 거품 터지면 1.7조 달러 손실",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%9C%ED%95%9C%EA%B5%AD%3F%EB%8C%80%EB%A7%8C%20%EC%B5%9C%EB%8C%80%20%ED%94%BC%ED%95%B4%E2%80%9D...AI%20%EA%B1%B0%ED%92%88%20%ED%84%B0%EC%A7%80%EB%A9%B4%201.7%EC%A1%B0%20%EB%8B%AC%EB%9F%AC%20%EC%86%90%EC%8B%A4",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "11:01",
-   "title": "DB하이텍, 메타 AI글라스 전력칩 공급…5조 시장 정조준",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=DB%ED%95%98%EC%9D%B4%ED%85%8D%2C%20%EB%A9%94%ED%83%80%20AI%EA%B8%80%EB%9D%BC%EC%8A%A4%20%EC%A0%84%EB%A0%A5%EC%B9%A9%20%EA%B3%B5%EA%B8%89%E2%80%A65%EC%A1%B0%20%EC%8B%9C%EC%9E%A5%20%EC%A0%95%EC%A1%B0%EC%A4%80",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%8B%9C%EC%9A%94%EC%95%BD%281%29%20-%20%EC%BD%94%EC%8A%A4%ED%94%BC%20%EB%A7%88%EA%B0%90%EC%8B%9C%ED%99%A9",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
@@ -1147,34 +1147,16 @@
  "as_of": "2026-12-15",
  "disclosures": [
   {
-   "date": "2026-12-09",
-   "title": "한화에어로스페이스(주) 풍문 또는 보도에 대한 해명(미확정)",
-   "id": 219277052
+   "date": "2026-12-15",
+   "title": "기타경영사항(자율공시) (배당기준일 안내)",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801680",
+   "impact": "긍정"
   },
   {
-   "date": "2026-12-04",
-   "title": "한화에어로스페이스(주) (정정)단일판매ㆍ공급계약체결",
-   "id": 214806186
-  },
-  {
-   "date": "2026-12-03",
-   "title": "한화에어로스페이스(주) 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(상승)",
-   "id": 213050801
-  },
-  {
-   "date": "2026-12-01",
-   "title": "한화에어로스페이스(주) (정정)생산중단",
-   "id": 208819184
-  },
-  {
-   "date": "2026-11-27",
-   "title": "한화에어로스페이스(주) (정정)단일판매ㆍ공급계약체결",
-   "id": 206344910
-  },
-  {
-   "date": "2026-11-24",
-   "title": "한화에어로스페이스(주) 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(상승)",
-   "id": 199906537
+   "date": "2026-12-15",
+   "title": "주주명부폐쇄기간또는기준일설정",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801456",
+   "impact": "중립"
   }
  ],
  "flows": [

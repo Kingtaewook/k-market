@@ -287,7 +287,7 @@
  "name": "현대차",
  "market": "KOSPI",
  "tracked": true,
- "as_of": "2026-12-15",
+ "as_of": "2026-12-16",
  "history": [
   [
    "2025-12-08",
@@ -1302,6 +1302,18 @@
  },
  "disclosures": [
   {
+   "date": "2026-12-15",
+   "title": "기타경영사항(자율공시) (배당기준일 변경 안내)",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801234",
+   "impact": "긍정"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "주주명부폐쇄기간또는기준일설정",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801156",
+   "impact": "중립"
+  },
+  {
    "date": "2026-12-11",
    "title": "특수관계인으로부터기타유가증권매수",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000544",
@@ -1472,67 +1484,66 @@
  ],
  "news": [
   {
-   "date": "2026-12-15",
-   "time": "15:48",
-   "title": "코스피 장중 4900 붕괴 후 반등…2.36% 내린 5010 마감",
-   "source": "머니투데이",
+   "date": "2026-12-16",
+   "time": "08:12",
+   "title": "KB證 \"현대차, 로보택시 파운드리 가치 주목…목표가는 50만원↓\"",
+   "source": "이투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%9E%A5%EC%A4%91%204900%20%EB%B6%95%EA%B4%B4%20%ED%9B%84%20%EB%B0%98%EB%93%B1%E2%80%A62.36%25%20%EB%82%B4%EB%A6%B0%205010%20%EB%A7%88%EA%B0%90",
+   "url": "https://search.naver.com/search.naver?where=news&query=KB%E8%AD%89%20%22%ED%98%84%EB%8C%80%EC%B0%A8%2C%20%EB%A1%9C%EB%B3%B4%ED%83%9D%EC%8B%9C%20%ED%8C%8C%EC%9A%B4%EB%93%9C%EB%A6%AC%20%EA%B0%80%EC%B9%98%20%EC%A3%BC%EB%AA%A9%E2%80%A6%EB%AA%A9%ED%91%9C%EA%B0%80%EB%8A%94%2050%EB%A7%8C%EC%9B%90%E2%86%93%22",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-15",
-   "time": "15:41",
-   "title": "\"韓주식 싸다\" 李대통령 자신했는데…외인은 3.2조 팔아치웠다",
-   "source": "한국경제신문",
+   "date": "2026-12-16",
+   "time": "08:08",
+   "title": "[AI MY 증시전망] 코스피, 美 긴축 우려에 하락 출발 전망",
+   "source": "뉴스핌",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%22%E9%9F%93%EC%A3%BC%EC%8B%9D%20%EC%8B%B8%EB%8B%A4%22%20%E6%9D%8E%EB%8C%80%ED%86%B5%EB%A0%B9%20%EC%9E%90%EC%8B%A0%ED%96%88%EB%8A%94%EB%8D%B0%E2%80%A6%EC%99%B8%EC%9D%B8%EC%9D%80%203.2%EC%A1%B0%20%ED%8C%94%EC%95%84%EC%B9%98%EC%9B%A0%EB%8B%A4",
-   "impact": "중립",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5BAI%20MY%20%EC%A6%9D%EC%8B%9C%EC%A0%84%EB%A7%9D%5D%20%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%E7%BE%8E%20%EA%B8%B4%EC%B6%95%20%EC%9A%B0%EB%A0%A4%EC%97%90%20%ED%95%98%EB%9D%BD%20%EC%B6%9C%EB%B0%9C%20%EC%A0%84%EB%A7%9D",
+   "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-15",
-   "time": "15:35",
-   "title": "기아만 40만원 선물에 갈등 심화...현대차 노조 사내 방송국 ‘실력행...",
-   "source": "조선일보",
-   "summary": "현대자동차 노동조합이 15일 사측이 노조 방송에서 정의선 현대차그룹 회장의 사진과 이름을 임의로 삭제했다며 사내 방송국 장비를 훼손했다. 같은 그룹 계열사인 기아 직원들에게만 40만원 상당의 선물을 지급하기로 한 데 반발해 제작한 방송에...",
-   "url": "https://n.news.naver.com/mnews/article/023/0004015499",
+   "date": "2026-12-16",
+   "time": "08:06",
+   "title": "[증시키워드] 반도체 약세…레인보우로보틱스·안랩 등 로봇·보안주 급등",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%A6%9D%EC%8B%9C%ED%82%A4%EC%9B%8C%EB%93%9C%5D%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%95%BD%EC%84%B8%E2%80%A6%EB%A0%88%EC%9D%B8%EB%B3%B4%EC%9A%B0%EB%A1%9C%EB%B3%B4%ED%8B%B1%EC%8A%A4%C2%B7%EC%95%88%EB%9E%A9%20%EB%93%B1%20%EB%A1%9C%EB%B4%87%C2%B7%EB%B3%B4%EC%95%88%EC%A3%BC%20%EA%B8%89%EB%93%B1",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "06:30",
+   "title": "‘국민세단’ 쏘나타, 다시 한번 페이스리프트만…10년 넘게 한 모델...",
+   "source": "서울경제",
+   "summary": "현대차가 ‘국민 세단’ 쏘나타의 완전변경(풀체인지)을 다시 한번 미룬다. 2019년 8세대(DN8) 출시 이후 8년째 새 세대가 나오지 않았는데도, 두 번째 부분변경(페이스리프트)을 추진하는 것이다. 중형 세단 시장이 쪼그라들며 쏘나타 판매가...",
+   "url": "https://n.news.naver.com/mnews/article/011/0004693246",
    "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-12-15",
-   "time": "15:33",
-   "title": "[단독] 8년째 신차 없는 쏘나타, 또 ‘부분변경’으로 버틴다",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%8B%A8%EB%8F%85%5D%208%EB%85%84%EC%A7%B8%20%EC%8B%A0%EC%B0%A8%20%EC%97%86%EB%8A%94%20%EC%8F%98%EB%82%98%ED%83%80%2C%20%EB%98%90%20%E2%80%98%EB%B6%80%EB%B6%84%EB%B3%80%EA%B2%BD%E2%80%99%EC%9C%BC%EB%A1%9C%20%EB%B2%84%ED%8B%B4%EB%8B%A4",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
+   "date": "2026-12-16",
+   "time": "06:00",
+   "title": "[퀄컴 날개 펴다 中] 아두이노로 문턱 낮추고 현대차·TYM과 양산 길 열...",
+   "source": "디지털데일리",
+   "summary": "산업 현장의 로봇 경쟁 무대가 정해진 궤적을 반복하는 단순 자동화에서, 주변 환경을 스스로 인식하고 추론해 움직이는 '피지컬 AI(Physical AI)'로 빠르게 이동하고 있습니다. 전 세계에서 로봇 밀도가 가장 높은 한국 시장 역시 클라우드 의존을...",
+   "url": "https://n.news.naver.com/mnews/article/138/0002252233",
+   "impact": "긍정",
+   "auto": true
   },
   {
-   "date": "2026-12-15",
-   "time": "15:20",
-   "title": "현대차 호세 무뇨스 “美 260억달러 투자 절반 진행…2030년까지 신차 100종 이상”",
-   "source": "이투데이",
+   "date": "2026-12-16",
+   "time": "05:29",
+   "title": "\"EU 전기차 '유럽산' 요건 강화 추진…K배터리에 수주 기회\"흥국證",
+   "source": "파이낸셜",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%98%84%EB%8C%80%EC%B0%A8%20%ED%98%B8%EC%84%B8%20%EB%AC%B4%EB%87%A8%EC%8A%A4%20%E2%80%9C%E7%BE%8E%20260%EC%96%B5%EB%8B%AC%EB%9F%AC%20%ED%88%AC%EC%9E%90%20%EC%A0%88%EB%B0%98%20%EC%A7%84%ED%96%89%E2%80%A62030%EB%85%84%EA%B9%8C%EC%A7%80%20%EC%8B%A0%EC%B0%A8%20100%EC%A2%85%20%EC%9D%B4%EC%83%81%E2%80%9D",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "15:19",
-   "title": "인증 중고차 후발주자 르노코리아, 타 브랜드까지 품고 출발",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B8%EC%A6%9D%20%EC%A4%91%EA%B3%A0%EC%B0%A8%20%ED%9B%84%EB%B0%9C%EC%A3%BC%EC%9E%90%20%EB%A5%B4%EB%85%B8%EC%BD%94%EB%A6%AC%EC%95%84%2C%20%ED%83%80%20%EB%B8%8C%EB%9E%9C%EB%93%9C%EA%B9%8C%EC%A7%80%20%ED%92%88%EA%B3%A0%20%EC%B6%9C%EB%B0%9C",
-   "impact": "중립",
+   "url": "https://search.naver.com/search.naver?where=news&query=%22EU%20%EC%A0%84%EA%B8%B0%EC%B0%A8%20%27%EC%9C%A0%EB%9F%BD%EC%82%B0%27%20%EC%9A%94%EA%B1%B4%20%EA%B0%95%ED%99%94%20%EC%B6%94%EC%A7%84%E2%80%A6K%EB%B0%B0%ED%84%B0%EB%A6%AC%EC%97%90%20%EC%88%98%EC%A3%BC%20%EA%B8%B0%ED%9A%8C%22%ED%9D%A5%EA%B5%AD%E8%AD%89",
+   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   }

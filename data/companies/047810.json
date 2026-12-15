@@ -1075,6 +1075,27 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-16",
+   "time": "06:00",
+   "title": "[K-방산 대전환, 글로벌 4강으로] ③ 6세대 전투기 경쟁 본격화…K-항공방산, 몸집 키워야",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5BK-%EB%B0%A9%EC%82%B0%20%EB%8C%80%EC%A0%84%ED%99%98%2C%20%EA%B8%80%EB%A1%9C%EB%B2%8C%204%EA%B0%95%EC%9C%BC%EB%A1%9C%5D%20%E2%91%A2%206%EC%84%B8%EB%8C%80%20%EC%A0%84%ED%88%AC%EA%B8%B0%20%EA%B2%BD%EC%9F%81%20%EB%B3%B8%EA%B2%A9%ED%99%94%E2%80%A6K-%ED%95%AD%EA%B3%B5%EB%B0%A9%EC%82%B0%2C%20%EB%AA%B8%EC%A7%91%20%ED%82%A4%EC%9B%8C%EC%95%BC",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "16:59",
+   "title": "KAI, 매출 늘어도 현금흐름 5000억 적자…이자 부담은 2배 [재무포커스...",
+   "source": "서울경제",
+   "summary": "한국항공우주(047810)(KAI)가 수주와 매출 확대에도 불구하고 영업현금흐름 적자를 벗어나지 못하고 있다. 방산업계 특성상 수주에서 납품·대금 회수까지 장기간이 소요되고, 이를 감당하기 위해 외부 차입에 의존하면서 이자 지급액은...",
+   "url": "https://n.news.naver.com/mnews/article/011/0004693078",
+   "impact": "주의",
+   "auto": true
+  },
+  {
    "date": "2026-12-15",
    "time": "09:35",
    "title": "한국의 위성용 ‘전자광학 탑재체’ 출원, 글로벌 선도",
@@ -1117,26 +1138,6 @@
    "impact": "긍정",
    "auto": true,
    "kind": "공시"
-  },
-  {
-   "date": "2026-12-14",
-   "time": "18:22",
-   "title": "KAI, 항공전자 경쟁력 입증…국제평가서 '최고등급' 획득",
-   "source": "파이낸셜뉴스",
-   "summary": "한국항공우주산업(KAI)이 항공기 개발 항공전자 부문 국제평가에서 5회 연속 최고등급을 획득했다. 한국형 전투기 KF-21의 대외신인도가 그만큼 제고됐다는 평가가 나온다. KAI는 14일 항공기 개발 항공전자 부문 국제평가 모델 CMMI 레벨 5를...",
-   "url": "https://n.news.naver.com/mnews/article/014/0005619009",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-14",
-   "time": "16:57",
-   "title": "[우주항공 룩업] 하이즈항공, 보잉·KAI 수주 쌓였지만…밸류업 과제",
-   "source": "블로터",
-   "summary": "항공기 기체 제조 기업 하이즈항공이 글로벌 민항기 인도량 회복에 힘입어 올해 1조원대 수주잔고를 쌓았고, 상반기까지 영업흑자 기조를 유지했다. 다만 3분기 들어 원가율 상승과 외환손실이 겹치며 다시 분기 적자로 돌아섰다. 과제는...",
-   "url": "https://n.news.naver.com/mnews/article/293/0000094752",
-   "impact": "긍정",
-   "auto": true
   }
  ],
  "code": "047810",
@@ -1149,12 +1150,6 @@
    "title": "[기재정정]단일판매ㆍ공급계약체결",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214800841",
    "impact": "긍정"
-  },
-  {
-   "date": "2026-12-10",
-   "title": "주식등의대량보유상황보고서(약식)",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000234",
-   "impact": "중립"
   }
  ],
  "flows": [

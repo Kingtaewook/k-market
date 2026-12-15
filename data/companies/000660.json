@@ -1075,68 +1075,67 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-15",
-   "time": "15:48",
-   "title": "코스피 장중 4900 붕괴 후 반등…2.36% 내린 5010 마감",
-   "source": "머니투데이",
+   "date": "2026-12-16",
+   "time": "08:14",
+   "title": "신한證 “코스피 하락, 외국인보다 ‘살 사람’이 없다…반도체는 버텨라”",
+   "source": "이투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%9E%A5%EC%A4%91%204900%20%EB%B6%95%EA%B4%B4%20%ED%9B%84%20%EB%B0%98%EB%93%B1%E2%80%A62.36%25%20%EB%82%B4%EB%A6%B0%205010%20%EB%A7%88%EA%B0%90",
-   "impact": "중립",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%8B%A0%ED%95%9C%E8%AD%89%20%E2%80%9C%EC%BD%94%EC%8A%A4%ED%94%BC%20%ED%95%98%EB%9D%BD%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%EB%B3%B4%EB%8B%A4%20%E2%80%98%EC%82%B4%20%EC%82%AC%EB%9E%8C%E2%80%99%EC%9D%B4%20%EC%97%86%EB%8B%A4%E2%80%A6%EB%B0%98%EB%8F%84%EC%B2%B4%EB%8A%94%20%EB%B2%84%ED%85%A8%EB%9D%BC%E2%80%9D",
+   "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-15",
-   "time": "15:46",
-   "title": "“5000선은 매력적인 진입 시점”…맥쿼리, 내년 코스피 5000~1만 전망",
-   "source": "디지털데일리",
-   "summary": "코스피가 재차 5000선을 내준 가운데 외국계 증권사인 맥쿼리증권이 내년 코스피 상단으로 1만선을 제시했다. 삼성전자와 SK하이닉스의 이익 전망치가 높아지는 사이 주가는 큰 폭으로 하락하면서 저평가 매력이 부각되고 있다는 판단이다....",
-   "url": "https://n.news.naver.com/mnews/article/138/0002252187",
-   "impact": "중립",
+   "date": "2026-12-16",
+   "time": "08:06",
+   "title": "[마켓뷰] 긴축 우려\u001aAI투자 경계감 지속…'5천피' 지켜낼까",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%A7%88%EC%BC%93%EB%B7%B0%5D%20%EA%B8%B4%EC%B6%95%20%EC%9A%B0%EB%A0%A4%1AAI%ED%88%AC%EC%9E%90%20%EA%B2%BD%EA%B3%84%EA%B0%90%20%EC%A7%80%EC%86%8D%E2%80%A6%275%EC%B2%9C%ED%94%BC%27%20%EC%A7%80%EC%BC%9C%EB%82%BC%EA%B9%8C",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "08:05",
+   "title": "美 AI 수익성 우려에 프리마켓서 삼성전자 1%↓·SK하이닉스 2%↓",
+   "source": "뉴시스",
+   "summary": "간밤 미국 뉴욕증시가 인공지능(AI) 투자 수익성과 고금리에 대한 우려로 하락한 가운데 프리마켓에서 삼성전자와 SK하이닉스가 동반 약세다. 16일 오전 8시1분 현재 삼성전자는 전일 대비 2000원(1.16%) 내린 16만9700원에 거래되고 있다....",
+   "url": "https://n.news.naver.com/mnews/article/003/0014385891",
+   "impact": "주의",
    "auto": true
   },
   {
-   "date": "2026-12-15",
-   "time": "15:43",
-   "title": "SK하이닉스가 꺼낸 중장기 AI 메모리 통합 플랫폼 비전은?",
-   "source": "지디넷코리아",
-   "summary": "SK하이닉스가 단일 공통 셀에 용도별 주변회로 웨이퍼를 결합해, 고객·워크로드별로 최적화된 메모리를 만드는 ‘통합 AI 메모리 플랫폼’을 제안했다. 15일 SK하이닉스는 반도체 소자 분야 최고 권위 학회인 IEDM에서 통합 AI 메모리 플랫폼...",
-   "url": "https://n.news.naver.com/mnews/article/092/0002449653",
+   "date": "2026-12-16",
+   "time": "08:02",
+   "title": "[오늘의 투자전략] 엔비디아 악재·긴축 경계…\"코스피 저가 매수 유입 기대\"",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%98%A4%EB%8A%98%EC%9D%98%20%ED%88%AC%EC%9E%90%EC%A0%84%EB%9E%B5%5D%20%EC%97%94%EB%B9%84%EB%94%94%EC%95%84%20%EC%95%85%EC%9E%AC%C2%B7%EA%B8%B4%EC%B6%95%20%EA%B2%BD%EA%B3%84%E2%80%A6%22%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%A0%80%EA%B0%80%20%EB%A7%A4%EC%88%98%20%EC%9C%A0%EC%9E%85%20%EA%B8%B0%EB%8C%80%22",
    "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "08:01",
+   "title": "반도체 호황에 법인세도 '껑충'…삼성·SK하이닉스가 절반↑",
+   "source": "연합뉴스TV",
+   "summary": "인공지능(AI)발 반도체 호황에 힘입어 올해 국내 주요 대기업의 법인세 납부액이 지난해보다 두 배 넘게 늘어난 것으로 나타났습니다. 기업데이터연구소 CEO스코어에 따르면 국내 500대 기업 중 법인세 납부액을 공시한 347곳의 올해 3분기까지...",
+   "url": "https://n.news.naver.com/mnews/article/422/0000936706",
+   "impact": "긍정",
    "auto": true
   },
   {
-   "date": "2026-12-15",
-   "time": "15:43",
-   "title": "코스피, 외인 2.8조 매도세에 5010선 마감…코스닥은 반등",
-   "source": "아시아 경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%99%B8%EC%9D%B8%202.8%EC%A1%B0%20%EB%A7%A4%EB%8F%84%EC%84%B8%EC%97%90%205010%EC%84%A0%20%EB%A7%88%EA%B0%90%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%20%EB%B0%98%EB%93%B1",
+   "date": "2026-12-16",
+   "time": "08:00",
+   "title": "\"반갑다, 반도체 생산 확대\" 크리오스, 반도체용 고순도 가스 운송설...",
+   "source": "한국경제TV",
+   "summary": "크리오스가 삼성전자와 SK하이닉스 반도체 생산 공정라인에 쓰이는 고순도 가스 운송설비를 잇달아 수주했다고 밝혔다. 크리오스는 지난 11월 30일 원익머트리얼즈와 삼성전자 반도체용 고순도 암모니아 ISO 탱크컨테이너 10기 신조공급계약을...",
+   "url": "https://n.news.naver.com/mnews/article/215/0001276369",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "15:42",
-   "title": "\"AI 버블 조짐 없다\"…반도체 위기론 일축한 오라클 '호실적' [분석+]",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%22AI%20%EB%B2%84%EB%B8%94%20%EC%A1%B0%EC%A7%90%20%EC%97%86%EB%8B%A4%22%E2%80%A6%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%9C%84%EA%B8%B0%EB%A1%A0%20%EC%9D%BC%EC%B6%95%ED%95%9C%20%EC%98%A4%EB%9D%BC%ED%81%B4%20%27%ED%98%B8%EC%8B%A4%EC%A0%81%27%20%5B%EB%B6%84%EC%84%9D%2B%5D",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "15:41",
-   "title": "\"韓주식 싸다\" 李대통령 자신했는데…외인은 3.2조 팔아치웠다",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%22%E9%9F%93%EC%A3%BC%EC%8B%9D%20%EC%8B%B8%EB%8B%A4%22%20%E6%9D%8E%EB%8C%80%ED%86%B5%EB%A0%B9%20%EC%9E%90%EC%8B%A0%ED%96%88%EB%8A%94%EB%8D%B0%E2%80%A6%EC%99%B8%EC%9D%B8%EC%9D%80%203.2%EC%A1%B0%20%ED%8C%94%EC%95%84%EC%B9%98%EC%9B%A0%EB%8B%A4",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
+   "auto": true
   }
  ],
  "code": "000660",
@@ -1145,10 +1144,10 @@
  "as_of": "2026-12-15",
  "disclosures": [
   {
-   "date": "2026-12-10",
-   "title": "주요사항보고서(자기주식처분결정)",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000762",
-   "impact": "주의"
+   "date": "2026-12-15",
+   "title": "주주명부폐쇄기간또는기준일설정",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801205",
+   "impact": "중립"
   }
  ],
  "flows": [

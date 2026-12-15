@@ -1075,6 +1075,47 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-16",
+   "time": "07:07",
+   "title": "현대·삼성 이어 GS도 ‘10조 클럽’ 눈 앞…‘압여목성’이 판 키웠다...",
+   "source": "서울경제",
+   "summary": "GS건설(006360)이 연내 도시정비사업 수주액 10조 원을 넘어설 전망이다. 현대건설(000720)과 삼성물산(028260)에 이어 GS건설까지 합류하면서 지난해 현대건설이 업계 최초로 달성한 ‘10조 클럽’은 1년 만에 세 곳으로 확대될 것으로 보인다....",
+   "url": "https://n.news.naver.com/mnews/article/011/0004693261",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-15",
+   "time": "17:43",
+   "title": "압여목성 큰 장 서자…현대·삼성 이어 GS도 ‘10조 클럽’ 눈앞",
+   "source": "서울경제",
+   "summary": "현대건설(000720)과 삼성물산(028260)에 이어 GS건설(006360)까지 연간 도시정비사업 수주액 10조 원 돌파가 유력해졌다. 지난해 현대건설이 업계 최초로 달성한 ‘10조 클럽’은 1년 만에 세 곳으로 늘어날 전망이다. 8년 연속 도시정비 수주...",
+   "url": "https://n.news.naver.com/mnews/article/011/0004693115",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-15",
+   "time": "17:43",
+   "title": "목동?송파?분당서 조 단위 수주전…최대어는 3.5조 잠실 장미",
+   "source": "서울경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%AA%A9%EB%8F%99%3F%EC%86%A1%ED%8C%8C%3F%EB%B6%84%EB%8B%B9%EC%84%9C%20%EC%A1%B0%20%EB%8B%A8%EC%9C%84%20%EC%88%98%EC%A3%BC%EC%A0%84%E2%80%A6%EC%B5%9C%EB%8C%80%EC%96%B4%EB%8A%94%203.5%EC%A1%B0%20%EC%9E%A0%EC%8B%A4%20%EC%9E%A5%EB%AF%B8",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "17:24",
+   "title": "판커진 도시정비 시장…64조원 중 '빅3'가 절반 차지",
+   "source": "한국경제",
+   "summary": "올해 시공능력평가 상위 10대 건설회사의 도시정비사업 누적 수주액이 사상 최대인 64조원을 넘어섰다. 현대건설, 삼성물산, GS건설 등 상위 3개사가 전체 수주액의 절반 이상을 차지한 반면 일부 건설사는 수주 실적이 전무해 양극화가...",
+   "url": "https://n.news.naver.com/mnews/article/015/0005366002",
+   "impact": "중립",
+   "auto": true
+  },
+  {
    "date": "2026-12-15",
    "time": "14:39",
    "title": "삼성·포스코, 리모델링 수주 잇따라?아파트 정비시장 다각화",
@@ -1092,49 +1133,6 @@
    "source": "한국경제신문",
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%EB%B3%B4%EB%8B%A4%20%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81%EC%9D%B4%20%EB%82%AB%EB%8B%A4%EA%B3%A0%3F%E2%80%A61%EB%85%84%20%EB%A7%8C%EC%97%90%20%ED%99%95%20%EB%92%A4%EC%A7%91%ED%98%94%EB%8B%A4",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "14:07",
-   "title": "에버랜드 쌍둥이 판다 '루이·후이바오' 환송식… 곧 중국으로",
-   "source": "한국일보",
-   "summary": "삼성물산 리조트부문이 운영하는 에버랜드의 쌍둥이 자이언트 판다 루이바오와 후이바오가 15일 환송식에서 팬들과 마지막 인사를 나눴다. 이날 오전 경기 용인시 에버랜드의 판다 세컨하우스를 나선 루이바오와 후이바오는 특수 무진동 차량에...",
-   "url": "https://n.news.naver.com/mnews/article/469/0000971498",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-15",
-   "time": "11:55",
-   "title": "외인 순매도에 코스피 5000선 붕괴…코스닥도 1%대 하락",
-   "source": "아시아 경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EB%8F%84%EC%97%90%20%EC%BD%94%EC%8A%A4%ED%94%BC%205000%EC%84%A0%20%EB%B6%95%EA%B4%B4%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EB%8F%84%201%25%EB%8C%80%20%ED%95%98%EB%9D%BD",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "11:05",
-   "title": "신세계 이명희 한남동 자택 공시가 327억 '12년째 1위'",
-   "source": "아시아 경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%8B%A0%EC%84%B8%EA%B3%84%20%EC%9D%B4%EB%AA%85%ED%9D%AC%20%ED%95%9C%EB%82%A8%EB%8F%99%20%EC%9E%90%ED%83%9D%20%EA%B3%B5%EC%8B%9C%EA%B0%80%20327%EC%96%B5%20%2712%EB%85%84%EC%A7%B8%201%EC%9C%84%27",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "11:03",
-   "title": "김정관, 15일 미국행…추가 관세·대미투자 '과제 산적'",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B9%80%EC%A0%95%EA%B4%80%2C%2015%EC%9D%BC%20%EB%AF%B8%EA%B5%AD%ED%96%89%E2%80%A6%EC%B6%94%EA%B0%80%20%EA%B4%80%EC%84%B8%C2%B7%EB%8C%80%EB%AF%B8%ED%88%AC%EC%9E%90%20%27%EA%B3%BC%EC%A0%9C%20%EC%82%B0%EC%A0%81%27",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
