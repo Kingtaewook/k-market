@@ -2072,8 +2072,15 @@
   // 자료: 로그인 회원은 Supabase member_data 'golden'(장중 15분마다), 아니면 data/golden.json(장 마감 스냅샷)
   let GOLDEN = null, GOLDEN_PUB = null, GOLDEN_AT = 0;
   const GOLD_DEF = { d: [6.0, 5.0], 60: [3.0, 2.0], 5: [3.0, 2.0] };
-  const GOLD_OPT = { tf: "all", sort: "recent", min: 0, loose: false };
-  const goldOpt = () => { try { return { ...GOLD_OPT, ...JSON.parse(localStorage.getItem("km-golden") || "{}") }; } catch { return { ...GOLD_OPT }; } };
+  // pool: 종목 풀 — purple(🟣 보라봉 500억↑ 20봉 안) 과 amt(💰 장중 거래대금 상위) 를 각각 켜고 꾸면 교집합, 둘 다 끄면 전체 종목
+  const GOLD_OPT = { tf: "all", sort: "recent", min: 0, loose: false, pool: { purple: true, amt: false } };
+  const goldOpt = () => {
+    try {
+      const o = { ...GOLD_OPT, ...JSON.parse(localStorage.getItem("km-golden") || "{}") };
+      o.pool = { ...GOLD_OPT.pool, ...(o.pool || {}) };
+      return o;
+    } catch { return { ...GOLD_OPT, pool: { ...GOLD_OPT.pool } }; }
+  };
   const goldSet = (patch) => { try { localStorage.setItem("km-golden", JSON.stringify({ ...goldOpt(), ...patch })); } catch { /* 이번 화면만 적용 */ } rerender(); };
 
   async function loadGolden() {
@@ -2092,9 +2099,39 @@
     GOLDEN_AT = Date.now();
   }
 
-  function goldRows(o) {
+  // 🟣 보라봉 500억↑ 편입 종목(20봉 안) 집합 — 황금봉 화면의 '보라봉 안에서만' 필터 기준
+  const PURPLE_LIMIT = { win: 20, high: 15, body: 9, range: 15, amt: 500 };
+  function purpleSet() {
+    const o = PURPLE_LIMIT, set = new Set();
+    for (const e of (PURPLE?.events || [])) {
+      if (e.ago === null || e.ago === undefined) continue;
+      if (e.ago < o.win && e.high_pct >= o.high && e.body_pct >= o.body && e.range_pct >= o.range && e.amt >= o.amt * 1e8) set.add(e.code);
+    }
+    return set;
+  }
+
+  // 💰 장중 거래대금 상위 종목 — 오늘(장중이면 지금까지) 거래대금 상위 50종목 + 거래대금 500억↑ 종목
+  const AMT_POOL = { top: 50, min: 500 };
+  function amtSet() {
+    const arr = Object.entries(ALL).filter(([, v]) => isNum(v.amount)).sort((a, b) => b[1].amount - a[1].amount);
+    const set = new Set(arr.slice(0, AMT_POOL.top).map(([c]) => c));
+    for (const [c, v] of arr) if (v.amount >= AMT_POOL.min * 1e8) set.add(c);
+    return set;
+  }
+
+  // 고른 종목 풀을 하나의 집합으로 (null = 전체 종목)
+  function poolSet(o, ps, as) {
+    const on = o.pool || {};
+    const p = on.purple ? (ps || null) : null;
+    const a = on.amt ? (as || null) : null;
+    if (p && a) return new Set([...p].filter((c) => a.has(c)));
+    return p || a || null;
+  }
+
+  function goldRows(o, pset) {
     const lv = GOLDEN?.loose || { vx: 2, rise: 1 };
     return (GOLDEN?.rows || []).filter((h) => (o.tf === "all" || h.tf === o.tf)
+      && (!pset || pset.has(h.code))
       && (o.loose ? h.vx >= lv.vx && h.rise >= lv.rise : (GOLD_DEF[h.tf] && h.vx >= GOLD_DEF[h.tf][0] && h.rise >= GOLD_DEF[h.tf][1]))
       && (!o.min || h.amt >= o.min * 1e8));
   }
@@ -2107,13 +2144,21 @@
     if (!CAN_SIGNAL()) return `<div class="card empty" style="padding:28px">🟡 황금봉은 <b>관리자가 열어 준 회원</b>만 볼 수 있어요.</div>`;
     if (GOLDEN === null) { GOLDEN = false; loadGolden().then(rerender); }
     const o = goldOpt();
-    const head = `<div class="page-head"><div><h1>🟡 황금봉</h1><p class="lede">거래량이 확 터지면서 봉이 강하게 오른 자리예요. 키움 「황금봉」 수식 그대로 — 일봉은 <b>거래량 6배 · 시가대비 +5%</b>, 60분·5분봉은 <b>3배 · +2%</b>.</p></div>
+    if (o.pool?.purple && PURPLE === null) { PURPLE = false; loadPurple().then(rerender); }
+    const head = `<div class="page-head"><div><h1>🟡 황금봉</h1><p class="lede">거래량이 확 터지면서 봉이 강하게 오른 자리예요. 키움 「황금봉」 수식 그대로 — 일봉은 <b>거래량 6배 · 시가대비 +5%</b>, 60분·5분봉은 <b>3배 · +2%</b>. 종목 풀은 <b>🟣 보라봉 500억↑</b> 안에서 먼저 보여드려요.</p></div>
       <button class="btn sm" id="gold-refresh">새로고침</button></div>`;
     if (!GOLDEN) return head + `<div class="card empty">불러오는 중…</div>`;
     if (GOLDEN === "none" || !GOLDEN.rows) return head + `<div class="card empty">아직 황금봉 자료가 없어요. 장중·장 마감 뒤 자동으로 채워져요.</div>`;
     const G = GOLDEN;
-    const cnt = { d: goldRows({ ...o, tf: "d" }).length, 60: goldRows({ ...o, tf: "60" }).length, 5: goldRows({ ...o, tf: "5" }).length };
-    const all = goldRows({ ...o, tf: "all" });
+    // 종목 풀: 🟣 보라봉(20봉 안·500억↑) · 💰 오늘 거래대금 상위(50위 안 또는 500억↑) — 둘 다 켜면 교집합
+    const pOn = !!o.pool?.purple, aOn = !!o.pool?.amt;
+    const asAll = amtSet();
+    const ps = pOn ? purpleSet() : null, as = aOn ? asAll : null;
+    const pool = poolSet(o, ps, as);
+    const cnt = { d: goldRows({ ...o, tf: "d" }, pool).length, 60: goldRows({ ...o, tf: "60" }, pool).length, 5: goldRows({ ...o, tf: "5" }, pool).length };
+    const all = goldRows(o, pool);
+    const tot = goldRows({ ...o, tf: "all" }, pool).length;
+    const allNoPool = goldRows({ ...o, tf: "all" }, null).length;
     const fresh = all.filter((h) => h.days === 0).length;
     const rows = all.slice().sort({ recent: (a, b) => (a.days ?? 99) - (b.days ?? 99) || a.ago - b.ago || b.vx - a.vx, vx: (a, b) => b.vx - a.vx, amt: (a, b) => b.amt - a.amt }[o.sort]);
     const list = rows.slice(0, 200).map((h) => {
@@ -2124,6 +2169,7 @@
         tags: [agoTag(h.days), h.n > 1 ? `${h.n}회` : "", h.thin ? "거래 적음" : "", h.tf === "d" && h.date === G.today && !G.closed ? "진행 중" : ""] });
     }).join("");
     const pill = (attr, val, label, on) => `<a class="chip ${on ? "on" : ""}" ${attr}="${val}" href="javascript:void 0">${label}</a>`;
+    const poolNote = pOn && !ps ? `<p class="muted" style="font-size:12px;margin:-2px 2px 8px">🟣 보라봉 자료를 불러오는 중이에요. 불러오는 동안은 보라봉 조건 없이 보여드려요.</p>` : "";
     return head + `
       <div class="card section sig-sum">
         <div class="sig-cell"><span>일봉 황금봉</span><b class="num">${cnt.d}</b></div>
@@ -2132,8 +2178,12 @@
         <div class="sig-cell"><span>오늘 새로</span><b class="num" style="color:var(--accent)">${fresh}</b></div>
       </div>
       <div class="card section">
+        <div class="sig-pills"><span class="sig-lab">종목 풀</span>
+          ${pill("data-gpool", "purple", `🟣 보라봉 500억↑${pOn ? ` <b class="num">${ps ? ps.size : "…"}</b>` : ""}`, pOn)}${pill("data-gpool", "amt", `💰 거래대금 상위 <b class="num">${asAll.size}</b>`, aOn)}${pill("data-gpool", "all", `전체 종목 ${allNoPool}`, !pOn && !aOn)}
+        </div>
+        ${poolNote}
         <div class="sig-pills">
-          ${pill("data-gtf", "all", `전체 ${all.length}`, o.tf === "all")}${pill("data-gtf", "d", `일봉 ${cnt.d}`, o.tf === "d")}
+          ${pill("data-gtf", "all", `전체 ${tot}`, o.tf === "all")}${pill("data-gtf", "d", `일봉 ${cnt.d}`, o.tf === "d")}
           ${pill("data-gtf", "60", `60분 ${cnt[60]}`, o.tf === "60")}${pill("data-gtf", "5", `5분 ${cnt[5]}`, o.tf === "5")}
         </div>
         <div class="sig-pills sm"><span class="sig-lab">기준</span>
@@ -2148,13 +2198,19 @@
       </div>
       <div class="card section">
         ${rows.length ? `<div class="sig-list">${list}</div>${rows.length > 200 ? `<p class="muted" style="font-size:12px;margin:10px 2px 0">${rows.length}종목 중 상위 200종목만 보여요 · 조건을 좁혀 보세요</p>` : ""}`
-        : `<div class="empty">지금 기준에 맞는 황금봉이 없어요.</div>`}
+        : `<div class="empty">${pOn || aOn ? "고른 종목 풀 안에는 지금 기준에 맞는 황금봉이 없어요. 종목 풀을 넓혀 보세요." : "지금 기준에 맞는 황금봉이 없어요."}</div>`}
         <p class="muted sig-note">일봉 = 거래량이 전일의 6배를 넘고 종가가 시가보다 5% 이상 오른 날 · 60분·5분봉 = 전 봉의 3배를 넘고 2% 이상 오른 봉 ·
-          분봉은 네이버 1분봉을 묶어 계산하고 봉 시가는 그 봉 첫 1분 가격을 써요(1분 이내 오차). 오른쪽 숫자는 <b>신호 봉 종가 대비 지금</b>이에요.
+          분봉은 네이버 1분봉을 묶어 계산하고 봉 시가는 그 봉 첫 1분 가격을 써요(1분 이내 오차). 오른쪽 숫자는 <b>신호 봉 종가 대비 지금</b>이에요.<br>
+          종목 풀: <b>🟣 보라봉</b> = 최근 20봉 안 보라봉(고가 +15% · 몸통 +9% · 폭 +15% · 거래대금 500억↑) 종목${pOn && PURPLE?.updated_at ? ` (${esc(String(PURPLE.updated_at).replace("T", " ").slice(0, 16))} 기준)` : ""} · <b>💰 거래대금 상위</b> = 오늘 거래대금 50위 안 또는 500억↑. 두 개를 같이 켜면 두 조건을 모두 맞는 종목만 보여요.<br>
           ${esc(String(G.updated_at || "").replace("T", " ").slice(0, 16))} 기준 · ${G.closed ? "장 마감 확정" : "장중(마지막 봉은 아직 움직여요)"} · 15분마다 갱신</p>
       </div>`;
   }
   function wireGolden() {
+    document.querySelectorAll("[data-gpool]").forEach((a) => a.addEventListener("click", () => {
+      const k = a.dataset.gpool, p = { ...(goldOpt().pool || {}) };
+      if (k === "all") { p.purple = false; p.amt = false; } else p[k] = !p[k];
+      goldSet({ pool: p });
+    }));
     document.querySelectorAll("[data-gtf]").forEach((a) => a.addEventListener("click", () => goldSet({ tf: a.dataset.gtf })));
     document.querySelectorAll("[data-gloose]").forEach((a) => a.addEventListener("click", () => goldSet({ loose: a.dataset.gloose === "1" })));
     document.querySelectorAll("[data-gmin]").forEach((a) => a.addEventListener("click", () => goldSet({ min: +a.dataset.gmin })));
@@ -2179,10 +2235,18 @@
   }
 
   // ------------------------------------------------------------ 🟣 보라봉 (12/10 태욱 전략: 20봉 안 보라봉 종목에서 선점)
-  // 보라봉 = 같은 날 ① 고가 ≥ 전일 종가 +15% ② 종가 ≥ 시가 +9% ③ 고가 ≥ 저가 +15% ④ 거래대금 ≥ 1,000억 (증권사 실제 값)
+  // 보라봉 = 같은 날 ① 고가 ≥ 전일 종가 +15% ② 종가 ≥ 시가 +9% ③ 고가 ≥ 저가 +15% ④ 거래대금 ≥ 500억 (증권사 실제 값)
   // 편입 유지: 20봉 안 · 이탈: 21봉째. 매일 16:05 갱신 (최근 60거래일 저장 → 화면에서 기간·기준을 바꿔 봄)
-  const PP_DEF = { win: 20, high: 15, body: 9, range: 15, amt: 1000, sort: "recent" };
-  const ppOpt = () => { try { return { ...PP_DEF, ...JSON.parse(localStorage.getItem("km-purple2") || "{}") }; } catch { return { ...PP_DEF }; } };
+  const PP_DEF = { win: 20, high: 15, body: 9, range: 15, amt: 500, sort: "recent", ver: 2 };
+  // 예전 화면이 저장해 둔 기준(거래대금 1,000억 기본값)은 새 기본값 500억으로 한 번만 옮겨요 — 그 뒤로는 고른 값을 그대로 씀
+  const ppOpt = () => {
+    try {
+      const s = JSON.parse(localStorage.getItem("km-purple2") || "{}");
+      const o = { ...PP_DEF, ...s };
+      if (s.ver !== PP_DEF.ver) { o.amt = PP_DEF.amt; o.ver = PP_DEF.ver; }
+      return o;
+    } catch { return { ...PP_DEF }; }
+  };
   function pagePurple() {
     if (!CAN_SIGNAL()) return `<div class="card empty" style="padding:28px">🟣 보라봉은 <b>관리자가 열어 준 회원</b>만 볼 수 있어요.</div>`;
     if (PURPLE === null) { PURPLE = false; loadPurple().then(rerender); }
@@ -2218,6 +2282,7 @@
       </div>
       <div class="card section">
         <div class="sig-pills"><span class="sig-lab">기간</span>${[5, 10, 20, 60].map((w) => pill("data-pwin", w, `${w}봉`, o.win === w)).join("")}</div>
+        <div class="sig-pills sm"><span class="sig-lab">거래대금</span>${[[500, "500억↑"], [1000, "1,000억↑"], [2000, "2,000억↑"], [3000, "3,000억↑"]].map(([v, l]) => pill("data-pamt", v, l, o.amt === v)).join("")}</div>
         <div class="sig-pills sm"><span class="sig-lab">정렬</span>${[["recent", "최근 발생"], ["near", "보라봉 종가 근처"], ["amt", "거래대금"], ["count", "횟수"]].map(([k, l]) => pill("data-psort", k, l, o.sort === k)).join("")}</div>
         <details ${custom ? "open" : ""} style="margin:8px 0 0"><summary class="muted" style="cursor:pointer;font-size:12.5px;font-weight:700">기준 바꾸기${custom ? " (바뀜)" : ""}</summary>
           <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:8px">${num("high", "고가(전일 종가 대비) %")} ${num("body", "시가→종가 %")} ${num("range", "저가→고가 %")} ${num("amt", "거래대금 억", 72)}
@@ -2240,6 +2305,7 @@
   function wirePP() {
     const save = (x) => { try { localStorage.setItem("km-purple2", JSON.stringify(x)); } catch { /* 이번 화면만 적용 */ } rerender(); };
     document.querySelectorAll("[data-pwin]").forEach((a) => a.addEventListener("click", () => save({ ...ppOpt(), win: +a.dataset.pwin })));
+    document.querySelectorAll("[data-pamt]").forEach((a) => a.addEventListener("click", () => save({ ...ppOpt(), amt: +a.dataset.pamt })));
     document.querySelectorAll("[data-psort]").forEach((a) => a.addEventListener("click", () => save({ ...ppOpt(), sort: a.dataset.psort })));
     document.querySelectorAll("[data-pk]").forEach((i) => i.addEventListener("change", () => save({ ...ppOpt(), [i.dataset.pk]: +i.value || 0 })));
     document.querySelector("[data-preset]")?.addEventListener("click", () => save({ ...PP_DEF, win: ppOpt().win, sort: ppOpt().sort }));
