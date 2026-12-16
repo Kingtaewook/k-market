@@ -282,7 +282,7 @@
  "name": "엑스게이트",
  "market": "KOSDAQ",
  "tracked": true,
- "as_of": "2026-12-16",
+ "as_of": "2026-12-17",
  "disclosures": [
   {
    "date": "2026-12-16",
@@ -292,6 +292,17 @@
   }
  ],
  "news": [
+  {
+   "date": "2026-12-17",
+   "time": "05:00",
+   "title": "상장사 10곳 중 2곳 거래대금 90% 실종…증시 곳곳 '유동성 가뭄' [증시 유동성 경고등②]",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%83%81%EC%9E%A5%EC%82%AC%2010%EA%B3%B3%20%EC%A4%91%202%EA%B3%B3%20%EA%B1%B0%EB%9E%98%EB%8C%80%EA%B8%88%2090%25%20%EC%8B%A4%EC%A2%85%E2%80%A6%EC%A6%9D%EC%8B%9C%20%EA%B3%B3%EA%B3%B3%20%27%EC%9C%A0%EB%8F%99%EC%84%B1%20%EA%B0%80%EB%AD%84%27%20%5B%EC%A6%9D%EC%8B%9C%20%EC%9C%A0%EB%8F%99%EC%84%B1%20%EA%B2%BD%EA%B3%A0%EB%93%B1%E2%91%A1%5D",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-16",
    "time": null,
@@ -343,17 +354,6 @@
    "source": "인포스탁",
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%94%ED%82%A4%ED%99%94%EC%9D%B4%ED%8A%B8%ED%96%87%280091L0%29%20%2B5.56%25%2C%20%EB%9D%BC%EC%98%A8%EC%8B%9C%ED%81%90%EC%96%B4%20%2B5.56%25%2C%20%EC%95%84%ED%86%A4%20%2B3.60%25%2C%20%EC%95%88%EB%9E%A9%20%2B3.64%25%2C%20%EC%97%91",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "11:02",
-   "title": "변동성완화장치(VI) 발동 종목, 발동시간 기준",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B3%80%EB%8F%99%EC%84%B1%EC%99%84%ED%99%94%EC%9E%A5%EC%B9%98%28VI%29%20%EB%B0%9C%EB%8F%99%20%EC%A2%85%EB%AA%A9%2C%20%EB%B0%9C%EB%8F%99%EC%8B%9C%EA%B0%84%20%EA%B8%B0%EC%A4%80",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"

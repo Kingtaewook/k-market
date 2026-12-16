@@ -1075,64 +1075,65 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-16",
-   "time": "15:37",
+   "date": "2026-12-17",
+   "time": "08:18",
+   "title": "[특징주] 美 반도체주 훈풍에 '삼전닉스' 프리마켓서 4~6%대 급등",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%8A%B9%EC%A7%95%EC%A3%BC%5D%20%E7%BE%8E%20%EB%B0%98%EB%8F%84%EC%B2%B4%EC%A3%BC%20%ED%9B%88%ED%92%8D%EC%97%90%20%27%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4%27%20%ED%94%84%EB%A6%AC%EB%A7%88%EC%BC%93%EC%84%9C%204~6%25%EB%8C%80%20%EA%B8%89%EB%93%B1",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "07:46",
    "title": "한국공학한림원 신임 회장에 오세철 삼성물산 고문",
-   "source": "KBS",
-   "summary": "오세철 삼성물산 고문이 한국공학한림원 차기 회장에 선임됐습니다. 공학한림원은 어제(15일) 열린 한국공학한림원 제59차 정기총회에서 회장단 선임안을 승인했다고 밝혔습니다. 아울러 명재민 연세대 교수, 송재혁 삼성전자 고문, 윤병석...",
-   "url": "https://n.news.naver.com/mnews/article/056/0012314442",
+   "source": "아이뉴스24",
+   "summary": "한국공학한림원 신임 회장에 오세철 삼성물산 고문이 선출됐다. 한국공학한림원은 지난 15일 제59차 정기총회를 열고 오 고문을 차기 회장으로 승인했다고 17일 밝혔다. 임기는 내년 1월 1일부터 2년간이다. 오 신임 회장은 서울대 건축학과를 졸업하고...",
+   "url": "https://n.news.naver.com/mnews/article/031/0001084740",
    "impact": "중립",
    "auto": true
   },
   {
    "date": "2026-12-16",
-   "time": "14:58",
-   "title": "삼성이 콕 찍은 그레일…美 FDA 첫 다중암 혈액검사 허가",
-   "source": "조선비즈",
-   "summary": "한 번 채혈로 수십종 암 신호 탐지…50세 이상 대상 삼성전자·삼성물산, 지난 6월 1500억원 투자 국내 독점 유통·아시아 시장 진출 추진 갤럭시 연계 건강관리 서비스도 모색 삼성이 1억1000만달러(약 1500억원)을 투자한 미국 암 진단 기업 그레일...",
-   "url": "https://n.news.naver.com/mnews/article/366/0001212100",
+   "time": null,
+   "title": "주주명부폐쇄기간또는기준일설정",
+   "source": "DART 공시",
+   "summary": "삼성물산",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801863",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "17:58",
+   "title": "한국공학한림원 회장에 오세철 삼성물산 고문",
+   "source": "한국경제",
+   "summary": "한국공학한림원이 오세철 삼성물산 고문(사진)을 신임 회장으로 선출했다고 16일 밝혔다. 임기는 내년 1월부터 2년이다. 오 회장은 서울대 건축학과를 졸업한 뒤 성균관대와 미국 인디애나대에서 경영학석사(MBA) 과정을 마쳤다. 1985년 삼성물산에...",
+   "url": "https://n.news.naver.com/mnews/article/015/0005366565",
    "impact": "중립",
    "auto": true
   },
   {
    "date": "2026-12-16",
-   "time": "14:41",
-   "title": "한국공학한림원 차기 회장에 오세철 삼성물산 고문",
-   "source": "서울경제",
+   "time": "17:24",
+   "title": "삼성물산(주) 주주명부폐쇄기간 또는 기준일 설정",
+   "source": "거래소 공시",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EA%B5%AD%EA%B3%B5%ED%95%99%ED%95%9C%EB%A6%BC%EC%9B%90%20%EC%B0%A8%EA%B8%B0%20%ED%9A%8C%EC%9E%A5%EC%97%90%20%EC%98%A4%EC%84%B8%EC%B2%A0%20%EC%82%BC%EC%84%B1%EB%AC%BC%EC%82%B0%20%EA%B3%A0%EB%AC%B8",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EB%AC%BC%EC%82%B0%28%EC%A3%BC%29%20%EC%A3%BC%EC%A3%BC%EB%AA%85%EB%B6%80%ED%8F%90%EC%87%84%EA%B8%B0%EA%B0%84%20%EB%98%90%EB%8A%94%20%EA%B8%B0%EC%A4%80%EC%9D%BC%20%EC%84%A4%EC%A0%95",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-16",
-   "time": "11:30",
-   "title": "삼성물산, 내년 삼성전자 일감 2배 몰린다…19.4조 전액 수의계약",
-   "source": "블로터",
-   "summary": "삼성물산이 2027년 삼성전자에서 맡을 공사·유지보수 등 일감이 19조4429억원으로 파악됐다. 2026년 계획(9조4452억원)의 2배 규모인 데다 전액 수의계약인 것으로 확인됐다. 2026년 계획에 1797억원 잡혔던 경쟁입찰 공사는 2027년 계획에서...",
-   "url": "https://n.news.naver.com/mnews/article/293/0000094865",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-16",
-   "time": "09:59",
-   "title": "[특징주] 공정위 조사·주택경기 악화에 건설주 약세?현대건설 5%↓",
-   "source": "이투데이",
+   "time": "16:02",
+   "title": "코스피, 간신히 반등해 5,000선 사수…코스닥 1% 하락(종합)",
+   "source": "연합뉴스",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%8A%B9%EC%A7%95%EC%A3%BC%5D%20%EA%B3%B5%EC%A0%95%EC%9C%84%20%EC%A1%B0%EC%82%AC%C2%B7%EC%A3%BC%ED%83%9D%EA%B2%BD%EA%B8%B0%20%EC%95%85%ED%99%94%EC%97%90%20%EA%B1%B4%EC%84%A4%EC%A3%BC%20%EC%95%BD%EC%84%B8%3F%ED%98%84%EB%8C%80%EA%B1%B4%EC%84%A4%205%25%E2%86%93",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "09:31",
-   "title": "코스피 장 초반 2% 하락한 4800선…코스닥은 1% 빠져",
-   "source": "아시아 경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%9E%A5%20%EC%B4%88%EB%B0%98%202%25%20%ED%95%98%EB%9D%BD%ED%95%9C%204800%EC%84%A0%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%201%25%20%EB%B9%A0%EC%A0%B8",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EA%B0%84%EC%8B%A0%ED%9E%88%20%EB%B0%98%EB%93%B1%ED%95%B4%205%2C000%EC%84%A0%20%EC%82%AC%EC%88%98%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%201%25%20%ED%95%98%EB%9D%BD%28%EC%A2%85%ED%95%A9%29",
    "impact": "주의",
    "auto": true,
    "kind": "뉴스"
@@ -1144,34 +1145,10 @@
  "as_of": "2026-12-16",
  "disclosures": [
   {
-   "date": "2026-11-27",
-   "title": "삼성물산(주) (정정)단일판매ㆍ공급계약체결",
-   "id": 206360947
-  },
-  {
-   "date": "2026-11-25",
-   "title": "삼성물산(주) 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(하락)",
-   "id": 201279696
-  },
-  {
-   "date": "2026-11-19",
-   "title": "삼성물산(주) (정정)단일판매ㆍ공급계약체결",
-   "id": 195944752
-  },
-  {
-   "date": "2026-11-09",
-   "title": "삼성물산(주) 투자판단 관련 주요경영사항",
-   "id": 183776286
-  },
-  {
-   "date": "2026-11-06",
-   "title": "삼성물산(주) (정정)타법인 주식 및 출자증권 취득결정(종속회사의 주요경영사항)",
-   "id": 182795588
-  },
-  {
-   "date": "2026-11-06",
-   "title": "삼성물산(주) 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(하락)",
-   "id": 182032361
+   "date": "2026-12-16",
+   "title": "주주명부폐쇄기간또는기준일설정",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801863",
+   "impact": "중립"
   }
  ],
  "flows": [

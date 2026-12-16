@@ -1075,65 +1075,65 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-16",
-   "time": "15:44",
-   "title": "삼성전자·SK하이닉스, AI 우려 딛고 동반 1%대 반등[핫스탁](종합)",
-   "source": "뉴시스",
-   "summary": "삼성전자와 SK하이닉스가 나란히 반등에 성공했다. 간밤 미국 뉴욕증시가 인공지능(AI) 투자 수익성과 고금리에 대한 우려로 하락했지만, 최근 주가가 가팔랐단 판단이 주가 상승으로 이어진 것으로 풀이된다. 16일 한국거래소에 따르면...",
-   "url": "https://n.news.naver.com/mnews/article/003/0014387670",
-   "impact": "주의",
-   "auto": true
-  },
-  {
-   "date": "2026-12-16",
-   "time": "15:42",
-   "title": "[속보] 코스피, 0.59% 오른 5,039선 마감",
-   "source": "YTN",
-   "summary": "코스피, 0.59% 오른 5,039선 마감 삼성전자, 1.34% 오른 17만4천 원 마감 SK하이닉스, 1.82% 오른 117만6천 원 마감 코스닥, 1.08% 내린 732선 마감 원·달러 환율, 5.6원 오른 1,350.0원(15:30 기준) ▷ 자세한 뉴스가 곧 이어집니다.",
-   "url": "https://n.news.naver.com/mnews/article/052/0002447683",
+   "date": "2026-12-17",
+   "time": "08:18",
+   "title": "美 반도체 훈풍…프리마켓서 삼전 3%·하이닉스 5%대↑[마켓시그널]",
+   "source": "서울경제",
+   "summary": "간밤 미국 증시에서 반도체주가 일제히 급등하면서 국내 증시에서도 삼성전자(005930)와 SK하이닉스(000660)가 프리마켓부터 큰 폭으로 오르고 있다. 메모리 반도체 수요 확대 기대감에 더해 최근 인공지능(AI) 투자 위축 우려로 낙폭을 키운...",
+   "url": "https://n.news.naver.com/mnews/article/011/0004693706",
    "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-12-16",
-   "time": "15:41",
-   "title": "코스피 5000선 방어…외국인 8700억 '팔자' vs 기타법인 9300억 '사자'",
+   "date": "2026-12-17",
+   "time": "08:18",
+   "title": "[특징주] 美 반도체주 훈풍에 '삼전닉스' 프리마켓서 4~6%대 급등",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%8A%B9%EC%A7%95%EC%A3%BC%5D%20%E7%BE%8E%20%EB%B0%98%EB%8F%84%EC%B2%B4%EC%A3%BC%20%ED%9B%88%ED%92%8D%EC%97%90%20%27%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4%27%20%ED%94%84%EB%A6%AC%EB%A7%88%EC%BC%93%EC%84%9C%204~6%25%EB%8C%80%20%EA%B8%89%EB%93%B1",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "08:14",
+   "title": "[AI MY 증시전망] 美 반도체주 급등에 코스피 5200선 회복 시도",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5BAI%20MY%20%EC%A6%9D%EC%8B%9C%EC%A0%84%EB%A7%9D%5D%20%E7%BE%8E%20%EB%B0%98%EB%8F%84%EC%B2%B4%EC%A3%BC%20%EA%B8%89%EB%93%B1%EC%97%90%20%EC%BD%94%EC%8A%A4%ED%94%BC%205200%EC%84%A0%20%ED%9A%8C%EB%B3%B5%20%EC%8B%9C%EB%8F%84",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "08:11",
+   "title": "\"외국인들 삼전닉스 왜 이렇게 팔아?\"…9일간 8.7조 매도",
+   "source": "이데일리",
+   "summary": "외국인이 국내 증시에서 9거래일 연속 순매도에 나선 가운데 수급 개선보다 미국 반도체주와 국내 반도체 기업의 이익 전망 안정 여부에 주목해야 한다는 증권가 분석이 나왔다. 외국인의 매도 규모에 비해 코스피 하락 폭이 컸던 만큼 성급하게...",
+   "url": "https://n.news.naver.com/mnews/article/018/0006426722",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-17",
+   "time": "08:10",
+   "title": "삼전닉스 프리마켓서 3~5% 강세…美반도체지수 6% 급등",
+   "source": "뉴스1",
+   "summary": "미국 증시에서 AI반도체주가 강하게 반등하며 삼성전자(005930)와 SK하이닉스(000660)도 프리마켓 거래에서 3~5% 강세다. 17일 오전 8시 1분 넥스트레이드 프리마켓에서 삼성전자는 전일 대비 3.22% 상승한 17만 9600원에 거래 중이다. SK하이닉스도...",
+   "url": "https://n.news.naver.com/mnews/article/421/0009349583",
+   "impact": "긍정",
+   "auto": true
+  },
+  {
+   "date": "2026-12-17",
+   "time": "08:09",
+   "title": "[오늘의 투자전략] 코스피, 美 반도체주 급등에 상승 전망?“5000선 부근 매도보다 보유”",
    "source": "이투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%205000%EC%84%A0%20%EB%B0%A9%EC%96%B4%E2%80%A6%EC%99%B8%EA%B5%AD%EC%9D%B8%208700%EC%96%B5%20%27%ED%8C%94%EC%9E%90%27%20vs%20%EA%B8%B0%ED%83%80%EB%B2%95%EC%9D%B8%209300%EC%96%B5%20%27%EC%82%AC%EC%9E%90%27",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "15:41",
-   "title": "오늘의 인기검색 20종목",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EB%8A%98%EC%9D%98%20%EC%9D%B8%EA%B8%B0%EA%B2%80%EC%83%89%2020%EC%A2%85%EB%AA%A9",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "15:40",
-   "title": "삼전닉스 반등…5천피 붕괴 뒤 회복",
-   "source": "SBS Biz",
-   "summary": "오늘(16일) 하락 출발한 코스피가 오후 들어 상승 전환해 5천선을 회복했습니다. 어제(15일) 급락했던 삼성전자와 SK하이닉스가 반등하면서 지수에 힘을 실었습니다. 최윤하 기자, 코스피가 결국 상승으로 마감했군요? [기자] 코스피는...",
-   "url": "https://n.news.naver.com/mnews/article/374/0000549759",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-16",
-   "time": "15:38",
-   "title": "코스피, AI반도체 저가매수 유입에 5000선 회복 마감",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20AI%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%A0%80%EA%B0%80%EB%A7%A4%EC%88%98%20%EC%9C%A0%EC%9E%85%EC%97%90%205000%EC%84%A0%20%ED%9A%8C%EB%B3%B5%20%EB%A7%88%EA%B0%90",
-   "impact": "중립",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%98%A4%EB%8A%98%EC%9D%98%20%ED%88%AC%EC%9E%90%EC%A0%84%EB%9E%B5%5D%20%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%E7%BE%8E%20%EB%B0%98%EB%8F%84%EC%B2%B4%EC%A3%BC%20%EA%B8%89%EB%93%B1%EC%97%90%20%EC%83%81%EC%8A%B9%20%EC%A0%84%EB%A7%9D%3F%E2%80%9C5000%EC%84%A0%20%EB%B6%80%EA%B7%BC%20%EB%A7%A4%EB%8F%84%EB%B3%B4%EB%8B%A4%20%EB%B3%B4%EC%9C%A0%E2%80%9D",
+   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   }

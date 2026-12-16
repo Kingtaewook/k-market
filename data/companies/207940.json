@@ -1075,65 +1075,65 @@
  "news": [
   {
    "date": "2026-12-16",
-   "time": "15:09",
-   "title": "'이직하며 영업비밀 유출' 前삼바 직원, 2심서 형량 늘어",
-   "source": "연합뉴스",
-   "summary": "징역 2년 6개월에 집행유예 4년 선고… 57건 중 8건 국가핵심기술 인정 삼성바이오로직스에서 롯데바이오로직스로 이직하면서 영업비밀을 유출한 직원이 항소심에서 징역형은 늘었으나 집행유예는 1심과 같은 형량을 선고받았다. 인천지법 형사항소4...",
-   "url": "https://n.news.naver.com/mnews/article/001/0016503096",
+   "time": null,
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "source": "DART 공시",
+   "summary": "삼성바이오로직스",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801930",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-16",
+   "time": null,
+   "title": "주주명부폐쇄기간또는기준일설정",
+   "source": "DART 공시",
+   "summary": "삼성바이오로직스",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801469",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "18:10",
+   "title": "삼성바이오로직스(주) (정정)단일판매ㆍ공급계약체결",
+   "source": "거래소 공시",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EB%B0%94%EC%9D%B4%EC%98%A4%EB%A1%9C%EC%A7%81%EC%8A%A4%28%EC%A3%BC%29%20%28%EC%A0%95%EC%A0%95%29%EB%8B%A8%EC%9D%BC%ED%8C%90%EB%A7%A4%E3%86%8D%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD%EC%B2%B4%EA%B2%B0",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "17:06",
+   "title": "증시요약(8) - 기술적 분석 특징주 B(코스피)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%8B%9C%EC%9A%94%EC%95%BD%288%29%20-%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "16:54",
+   "title": "삼성바이오서 이직하며 기밀 유출한 전 직원, 2심서 형량 늘어…'국가...",
+   "source": "전자신문",
+   "summary": "삼성바이오로직스에서 롯데바이오로직스로 이직한 전 직원이 항소심에서 국가핵심기술 유출 혐의까지 유죄를 선고받았다. 재판부는 이 직원이 퇴사 직전 빼낸 영업비밀 57건 가운데 8건을 국가핵심기술로 인정했다. 인천지법 형사항소4-2부...",
+   "url": "https://n.news.naver.com/mnews/article/030/0003497726",
    "impact": "중립",
    "auto": true
   },
   {
    "date": "2026-12-16",
-   "time": "14:08",
-   "title": "오후장 기술적 분석 특징주 B(코스피)",
-   "source": "인포스탁",
+   "time": "16:19",
+   "title": "삼성바이오로직스(주) 주주명부폐쇄기간 또는 기준일 설정",
+   "source": "거래소 공시",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%ED%9B%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "13:44",
-   "title": "반등한 코스피, 5000선 회복…코스닥지수는 하락",
-   "source": "이데일리",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B0%98%EB%93%B1%ED%95%9C%20%EC%BD%94%EC%8A%A4%ED%94%BC%2C%205000%EC%84%A0%20%ED%9A%8C%EB%B3%B5%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%A7%80%EC%88%98%EB%8A%94%20%ED%95%98%EB%9D%BD",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "13:34",
-   "title": "美 금리인상 우려에 하락했던 코스피, '상승 반전'…5000 회복",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E7%BE%8E%20%EA%B8%88%EB%A6%AC%EC%9D%B8%EC%83%81%20%EC%9A%B0%EB%A0%A4%EC%97%90%20%ED%95%98%EB%9D%BD%ED%96%88%EB%8D%98%20%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%27%EC%83%81%EC%8A%B9%20%EB%B0%98%EC%A0%84%27%E2%80%A65000%20%ED%9A%8C%EB%B3%B5",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "12:08",
-   "title": "오전장 기술적 분석 특징주 B(코스피)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EC%A0%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "12:04",
-   "title": "코스피, 장중 강보합 전환 5,000선 회복…코스닥 1%대↓(종합)",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%EC%A4%91%20%EA%B0%95%EB%B3%B4%ED%95%A9%20%EC%A0%84%ED%99%98%205%2C000%EC%84%A0%20%ED%9A%8C%EB%B3%B5%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%201%25%EB%8C%80%E2%86%93%28%EC%A2%85%ED%95%A9%29",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EB%B0%94%EC%9D%B4%EC%98%A4%EB%A1%9C%EC%A7%81%EC%8A%A4%28%EC%A3%BC%29%20%EC%A3%BC%EC%A3%BC%EB%AA%85%EB%B6%80%ED%8F%90%EC%87%84%EA%B8%B0%EA%B0%84%20%EB%98%90%EB%8A%94%20%EA%B8%B0%EC%A4%80%EC%9D%BC%20%EC%84%A4%EC%A0%95",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
@@ -1145,34 +1145,16 @@
  "as_of": "2026-12-16",
  "disclosures": [
   {
-   "date": "2026-11-25",
-   "title": "삼성바이오로직스(주) 추가상장(유상증자(주주배정 후 실권주 일반공모))",
-   "id": 201687645
+   "date": "2026-12-16",
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801930",
+   "impact": "긍정"
   },
   {
-   "date": "2026-11-17",
-   "title": "삼성바이오로직스(주) 유상증자 또는 주식관련사채 등의 발행결과(자율공시)",
-   "id": 192903216
-  },
-  {
-   "date": "2026-11-16",
-   "title": "삼성바이오로직스(주) 유상증자 또는 주식관련사채 등의 청약결과(자율공시)",
-   "id": 191721504
-  },
-  {
-   "date": "2026-11-11",
-   "title": "삼성바이오로직스(주) 유상증자 또는 주식관련사채 등의 청약결과(자율공시)",
-   "id": 185970916
-  },
-  {
-   "date": "2026-11-06",
-   "title": "삼성바이오로직스(주) (정정)타법인 주식 및 출자증권 취득결정(종속회사의 주요경영사항)",
-   "id": 181928294
-  },
-  {
-   "date": "2026-11-06",
-   "title": "삼성바이오로직스(주) (정정)타법인 주식 및 출자증권 양수결정",
-   "id": 181923219
+   "date": "2026-12-16",
+   "title": "주주명부폐쇄기간또는기준일설정",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801469",
+   "impact": "중립"
   }
  ],
  "flows": [

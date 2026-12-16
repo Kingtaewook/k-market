@@ -1075,6 +1075,17 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-17",
+   "time": "08:17",
+   "title": "美 반도체 훈풍…프리마켓서 삼전 3%?하이닉스 5%대↑[마켓시그널]",
+   "source": "서울경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E7%BE%8E%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%ED%9B%88%ED%92%8D%E2%80%A6%ED%94%84%EB%A6%AC%EB%A7%88%EC%BC%93%EC%84%9C%20%EC%82%BC%EC%A0%84%203%25%3F%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%205%25%EB%8C%80%E2%86%91%5B%EB%A7%88%EC%BC%93%EC%8B%9C%EA%B7%B8%EB%84%90%5D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-16",
    "time": null,
    "title": "주주명부폐쇄기간또는기준일설정",
@@ -1087,56 +1098,45 @@
   },
   {
    "date": "2026-12-16",
+   "time": "17:04",
+   "title": "증시요약(2) - 코스닥 마감시황",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%8B%9C%EC%9A%94%EC%95%BD%282%29%20-%20%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EB%A7%88%EA%B0%90%EC%8B%9C%ED%99%A9",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "16:04",
+   "title": "코스피, 장 초반 4900선 붕괴 딛고 5030선 마감…삼전·하이닉스 반등 [투자360]",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%20%EC%B4%88%EB%B0%98%204900%EC%84%A0%20%EB%B6%95%EA%B4%B4%20%EB%94%9B%EA%B3%A0%205030%EC%84%A0%20%EB%A7%88%EA%B0%90%E2%80%A6%EC%82%BC%EC%A0%84%C2%B7%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%20%EB%B0%98%EB%93%B1%20%5B%ED%88%AC%EC%9E%90360%5D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "16:02",
+   "title": "코스피, 간신히 반등해 5,000선 사수…코스닥 1% 하락(종합)",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EA%B0%84%EC%8B%A0%ED%9E%88%20%EB%B0%98%EB%93%B1%ED%95%B4%205%2C000%EC%84%A0%20%EC%82%AC%EC%88%98%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%201%25%20%ED%95%98%EB%9D%BD%28%EC%A2%85%ED%95%A9%29",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-16",
    "time": "13:01",
    "title": "(주)에코프로비엠 주주명부폐쇄기간 또는 기준일 설정",
    "source": "코스닥 공시",
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EC%97%90%EC%BD%94%ED%94%84%EB%A1%9C%EB%B9%84%EC%97%A0%20%EC%A3%BC%EC%A3%BC%EB%AA%85%EB%B6%80%ED%8F%90%EC%87%84%EA%B8%B0%EA%B0%84%20%EB%98%90%EB%8A%94%20%EA%B8%B0%EC%A4%80%EC%9D%BC%20%EC%84%A4%EC%A0%95",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "12:04",
-   "title": "코스피, 장중 강보합 전환 5,000선 회복…코스닥 1%대↓(종합)",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%EC%A4%91%20%EA%B0%95%EB%B3%B4%ED%95%A9%20%EC%A0%84%ED%99%98%205%2C000%EC%84%A0%20%ED%9A%8C%EB%B3%B5%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%201%25%EB%8C%80%E2%86%93%28%EC%A2%85%ED%95%A9%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "11:11",
-   "title": "코스피, 장중 1% 이내로 낙폭 축소해 4,900대…코스닥 1%대↓",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%EC%A4%91%201%25%20%EC%9D%B4%EB%82%B4%EB%A1%9C%20%EB%82%99%ED%8F%AD%20%EC%B6%95%EC%86%8C%ED%95%B4%204%2C900%EB%8C%80%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%201%25%EB%8C%80%E2%86%93",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "09:29",
-   "title": "코스피, 美 추가 긴축 우려에 4900선 붕괴…SK하이닉스 4%대 급락 [투자360]",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%E7%BE%8E%20%EC%B6%94%EA%B0%80%20%EA%B8%B4%EC%B6%95%20%EC%9A%B0%EB%A0%A4%EC%97%90%204900%EC%84%A0%20%EB%B6%95%EA%B4%B4%E2%80%A6SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%204%25%EB%8C%80%20%EA%B8%89%EB%9D%BD%20%5B%ED%88%AC%EC%9E%90360%5D",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "09:28",
-   "title": "코스피 2%대 하락, 장중 또 5천피 아래로…코스닥 1%대↓(종합)",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%202%25%EB%8C%80%20%ED%95%98%EB%9D%BD%2C%20%EC%9E%A5%EC%A4%91%20%EB%98%90%205%EC%B2%9C%ED%94%BC%20%EC%95%84%EB%9E%98%EB%A1%9C%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%201%25%EB%8C%80%E2%86%93%28%EC%A2%85%ED%95%A9%29",
-   "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   }

@@ -283,7 +283,7 @@
  "name": "안랩",
  "market": "KOSDAQ",
  "tracked": true,
- "as_of": "2026-12-16",
+ "as_of": "2026-12-17",
  "history": [
   [
    "2025-12-09",
@@ -1474,68 +1474,70 @@
  ],
  "news": [
   {
-   "date": "2026-12-16",
-   "time": "15:47",
-   "title": "하락 출발한 코스피, 강보합 마감하며 '오천피' 간신히 사수",
-   "source": "아시아 경제",
+   "date": "2026-12-17",
+   "time": "08:03",
+   "title": "[증시키워드] 반도체 반등에 한국피아이엠 급등…안랩·레인보우로보틱스 급락",
+   "source": "이투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%98%EB%9D%BD%20%EC%B6%9C%EB%B0%9C%ED%95%9C%20%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EA%B0%95%EB%B3%B4%ED%95%A9%20%EB%A7%88%EA%B0%90%ED%95%98%EB%A9%B0%20%27%EC%98%A4%EC%B2%9C%ED%94%BC%27%20%EA%B0%84%EC%8B%A0%ED%9E%88%20%EC%82%AC%EC%88%98",
-   "impact": "주의",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%A6%9D%EC%8B%9C%ED%82%A4%EC%9B%8C%EB%93%9C%5D%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EB%B0%98%EB%93%B1%EC%97%90%20%ED%95%9C%EA%B5%AD%ED%94%BC%EC%95%84%EC%9D%B4%EC%97%A0%20%EA%B8%89%EB%93%B1%E2%80%A6%EC%95%88%EB%9E%A9%C2%B7%EB%A0%88%EC%9D%B8%EB%B3%B4%EC%9A%B0%EB%A1%9C%EB%B3%B4%ED%8B%B1%EC%8A%A4%20%EA%B8%89%EB%9D%BD",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-16",
-   "time": "15:41",
-   "title": "엔비디아 주가 반토막 여파…AI 성장주 연말까지 조정 불가피",
+   "date": "2026-12-17",
+   "time": "05:01",
+   "title": "내년 116조원 규모로 성장 '사이버 보안' 새 먹거리로",
    "source": "이데일리",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%94%EB%B9%84%EB%94%94%EC%95%84%20%EC%A3%BC%EA%B0%80%20%EB%B0%98%ED%86%A0%EB%A7%89%20%EC%97%AC%ED%8C%8C%E2%80%A6AI%20%EC%84%B1%EC%9E%A5%EC%A3%BC%20%EC%97%B0%EB%A7%90%EA%B9%8C%EC%A7%80%20%EC%A1%B0%EC%A0%95%20%EB%B6%88%EA%B0%80%ED%94%BC",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%82%B4%EB%85%84%20116%EC%A1%B0%EC%9B%90%20%EA%B7%9C%EB%AA%A8%EB%A1%9C%20%EC%84%B1%EC%9E%A5%20%27%EC%82%AC%EC%9D%B4%EB%B2%84%20%EB%B3%B4%EC%95%88%27%20%EC%83%88%20%EB%A8%B9%EA%B1%B0%EB%A6%AC%EB%A1%9C",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-16",
-   "time": "15:05",
-   "title": "코스닥 하락률 상위 20종목(직전 30분 기준)",
-   "source": "인포스탁",
+   "time": "20:00",
+   "title": "(주)안랩 [투자주의]투자경고종목 지정해제 및 재지정 예고",
+   "source": "코스닥 공시",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%EB%8B%A5%20%ED%95%98%EB%9D%BD%EB%A5%A0%20%EC%83%81%EC%9C%84%2020%EC%A2%85%EB%AA%A9%28%EC%A7%81%EC%A0%84%2030%EB%B6%84%20%EA%B8%B0%EC%A4%80%29",
+   "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EC%95%88%EB%9E%A9%20%5B%ED%88%AC%EC%9E%90%EC%A3%BC%EC%9D%98%5D%ED%88%AC%EC%9E%90%EA%B2%BD%EA%B3%A0%EC%A2%85%EB%AA%A9%20%EC%A7%80%EC%A0%95%ED%95%B4%EC%A0%9C%20%EB%B0%8F%20%EC%9E%AC%EC%A7%80%EC%A0%95%20%EC%98%88%EA%B3%A0",
    "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-16",
-   "time": "14:53",
-   "title": "안랩 주가 ‘불기둥’…안철수 1년 새 4000억원 벌었다",
-   "source": "매경이코노미",
-   "summary": "보유 주식 평가액 5329억원 추정 안랩 주가, 해킹 우려 커지자 5배↑ 증권가 “내년 영업익 38% 증가” 안철수 국민의힘 의원이 보유한 안랩 주식 평가액이 1년 새 4000억원 넘게 불어났다. 잇따른 해킹 사고로 보안 수요가 늘면서 안랩 실적은 더...",
-   "url": "https://n.news.naver.com/mnews/article/024/0000110357",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-16",
-   "time": "14:20",
-   "title": "1억원 이상 매도체결 상위 20 종목(코스닥)",
-   "source": "인포스탁",
+   "time": "18:35",
+   "title": "16일, 기관 코스닥에서 레인보우로보틱스(-8.05%), 로보티즈(-6.06%) 등 순매도",
+   "source": "한국경제신문",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EB%8F%84%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
-   "impact": "중립",
+   "url": "https://search.naver.com/search.naver?where=news&query=16%EC%9D%BC%2C%20%EA%B8%B0%EA%B4%80%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EB%A0%88%EC%9D%B8%EB%B3%B4%EC%9A%B0%EB%A1%9C%EB%B3%B4%ED%8B%B1%EC%8A%A4%28-8.05%25%29%2C%20%EB%A1%9C%EB%B3%B4%ED%8B%B0%EC%A6%88%28-6.06%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EB%8F%84",
+   "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-16",
-   "time": "12:44",
-   "title": "1년 새 안철수 재산 '4000억' 불었다…안랩 주가 급등 '대박'",
-   "source": "한국경제",
-   "summary": "인공지능(AI)을 악용한 사이버 공격 우려가 커지면서 정보보안업체 안랩 주가가 고공행진하고 있다. 최근 3개월간 주가 상승률이 346%에 달하는 가운데 투자경고종목 지정 이후에도 오름세가 꺾이지 않고 있다. 16일 한국거래소에 따르면 이날...",
-   "url": "https://n.news.naver.com/mnews/article/015/0005366354",
-   "impact": "긍정",
-   "auto": true
+   "time": "18:35",
+   "title": "16일, 외국인 코스닥에서 레인보우로보틱스(-8.05%), 안랩(-10.91%) 등 순매도",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=16%EC%9D%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EB%A0%88%EC%9D%B8%EB%B3%B4%EC%9A%B0%EB%A1%9C%EB%B3%B4%ED%8B%B1%EC%8A%A4%28-8.05%25%29%2C%20%EC%95%88%EB%9E%A9%28-10.91%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EB%8F%84",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "18:00",
+   "title": "엇갈린 코스피·코스닥…하반기엔 코스닥만 오른 날 더 많았다",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%87%EA%B0%88%EB%A6%B0%20%EC%BD%94%EC%8A%A4%ED%94%BC%C2%B7%EC%BD%94%EC%8A%A4%EB%8B%A5%E2%80%A6%ED%95%98%EB%B0%98%EA%B8%B0%EC%97%94%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EB%A7%8C%20%EC%98%A4%EB%A5%B8%20%EB%82%A0%20%EB%8D%94%20%EB%A7%8E%EC%95%98%EB%8B%A4",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
   }
  ]
 }

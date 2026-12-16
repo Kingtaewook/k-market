@@ -1077,6 +1077,28 @@
   {
    "date": "2026-12-16",
    "time": null,
+   "title": "영업(잠정)실적(공정공시)",
+   "source": "DART 공시",
+   "summary": "HD한국조선해양",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801247",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-16",
+   "time": null,
+   "title": "영업(잠정)실적(공정공시)(자회사의 주요경영사항)",
+   "source": "DART 공시",
+   "summary": "HD한국조선해양",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801231",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-16",
+   "time": null,
    "title": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
    "source": "DART 공시",
    "summary": "HD한국조선해양",
@@ -1087,58 +1109,35 @@
   },
   {
    "date": "2026-12-16",
-   "time": "15:48",
-   "title": "HD한국조선해양, 11월 수주액 19.09억달러, 전년동월대비 152.84%",
-   "source": "인포스탁",
+   "time": "18:41",
+   "title": "HD현대 모시기 나선 印 정부, 금융지원 문턱 낮췄다",
+   "source": "파이낸셜",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=HD%ED%95%9C%EA%B5%AD%EC%A1%B0%EC%84%A0%ED%95%B4%EC%96%91%2C%2011%EC%9B%94%20%EC%88%98%EC%A3%BC%EC%95%A1%2019.09%EC%96%B5%EB%8B%AC%EB%9F%AC%2C%20%EC%A0%84%EB%85%84%EB%8F%99%EC%9B%94%EB%8C%80%EB%B9%84%20152.84%25",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "15:48",
-   "title": "에이치디한국조선해양(주) 영업(잠정)실적(공정공시)",
-   "source": "거래소 공시",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%90%EC%9D%B4%EC%B9%98%EB%94%94%ED%95%9C%EA%B5%AD%EC%A1%B0%EC%84%A0%ED%95%B4%EC%96%91%28%EC%A3%BC%29%20%EC%98%81%EC%97%85%28%EC%9E%A0%EC%A0%95%29%EC%8B%A4%EC%A0%81%28%EA%B3%B5%EC%A0%95%EA%B3%B5%EC%8B%9C%29",
+   "url": "https://search.naver.com/search.naver?where=news&query=HD%ED%98%84%EB%8C%80%20%EB%AA%A8%EC%8B%9C%EA%B8%B0%20%EB%82%98%EC%84%A0%20%E5%8D%B0%20%EC%A0%95%EB%B6%80%2C%20%EA%B8%88%EC%9C%B5%EC%A7%80%EC%9B%90%20%EB%AC%B8%ED%84%B1%20%EB%82%AE%EC%B7%84%EB%8B%A4",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-16",
-   "time": "11:28",
-   "title": "에이치디한국조선해양(주) (정정)단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
-   "source": "거래소 공시",
+   "time": "18:38",
+   "title": "HD현대 모시기 나선 印 정부, 금융지원 문턱 확 낮췄다",
+   "source": "파이낸셜",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%90%EC%9D%B4%EC%B9%98%EB%94%94%ED%95%9C%EA%B5%AD%EC%A1%B0%EC%84%A0%ED%95%B4%EC%96%91%28%EC%A3%BC%29%20%28%EC%A0%95%EC%A0%95%29%EB%8B%A8%EC%9D%BC%ED%8C%90%EB%A7%A4%E3%86%8D%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD%EC%B2%B4%EA%B2%B0%28%EC%9E%90%ED%9A%8C%EC%82%AC%EC%9D%98%20%EC%A3%BC%EC%9A%94%EA%B2%BD%EC%98%81%EC%82%AC%ED%95%AD%29",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "09:25",
-   "title": "[특징주] 조선株, 일제히 약세…HD현대 4%·한화오션 3%대↓",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%8A%B9%EC%A7%95%EC%A3%BC%5D%20%EC%A1%B0%EC%84%A0%E6%A0%AA%2C%20%EC%9D%BC%EC%A0%9C%ED%9E%88%20%EC%95%BD%EC%84%B8%E2%80%A6HD%ED%98%84%EB%8C%80%204%25%C2%B7%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98%203%25%EB%8C%80%E2%86%93",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "09:07",
-   "title": "한화오션(042660) -3.53%, 삼성중공업 -3.54%, HD현대중공업 -3.38%, HD한국조선해양 -3.10%, HJ중공업 -2.23%",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98%28042660%29%20-3.53%25%2C%20%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85%20-3.54%25%2C%20HD%ED%98%84%EB%8C%80%EC%A4%91%EA%B3%B5%EC%97%85%20-3.38%25%2C%20HD%ED%95%9C%EA%B5%AD%EC%A1%B0%EC%84%A0%ED%95%B4%EC%96%91%20",
+   "url": "https://search.naver.com/search.naver?where=news&query=HD%ED%98%84%EB%8C%80%20%EB%AA%A8%EC%8B%9C%EA%B8%B0%20%EB%82%98%EC%84%A0%20%E5%8D%B0%20%EC%A0%95%EB%B6%80%2C%20%EA%B8%88%EC%9C%B5%EC%A7%80%EC%9B%90%20%EB%AC%B8%ED%84%B1%20%ED%99%95%20%EB%82%AE%EC%B7%84%EB%8B%A4",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "17:04",
+   "title": "HD한국조선해양, 지난달 누적 수주 19억달러…연간 목표 140% 달성",
+   "source": "조세일보",
+   "summary": "HD한국조선해양이 올해 11월까지 연간 수주 목표의 140%를 달성했다. 선박과 선박용 기자재 수주가 함께 늘면서 누적 수주액이 전년 동기 대비 152.8% 증가했다. HD한국조선해양은 지난달 말 기준 누적 수주액이 19억900만달러로 잠정...",
+   "url": "https://n.news.naver.com/mnews/article/123/0002396323",
+   "impact": "긍정",
+   "auto": true
   }
  ],
  "code": "009540",
@@ -1148,14 +1147,20 @@
  "disclosures": [
   {
    "date": "2026-12-16",
-   "title": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800469",
-   "impact": "긍정"
+   "title": "영업(잠정)실적(공정공시)",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801247",
+   "impact": "중립"
   },
   {
-   "date": "2026-12-11",
-   "title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정(자회사의 주요경영사항)",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800774",
+   "date": "2026-12-16",
+   "title": "영업(잠정)실적(공정공시)(자회사의 주요경영사항)",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801231",
+   "impact": "중립"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800469",
    "impact": "긍정"
   }
  ],

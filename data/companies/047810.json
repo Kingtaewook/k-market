@@ -1075,6 +1075,61 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-17",
+   "time": "06:00",
+   "title": "조원태 회장, 통합 대한항공 첫 메시지…\"글로벌 항공시장 선도할 것\"",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A1%B0%EC%9B%90%ED%83%9C%20%ED%9A%8C%EC%9E%A5%2C%20%ED%86%B5%ED%95%A9%20%EB%8C%80%ED%95%9C%ED%95%AD%EA%B3%B5%20%EC%B2%AB%20%EB%A9%94%EC%8B%9C%EC%A7%80%E2%80%A6%22%EA%B8%80%EB%A1%9C%EB%B2%8C%20%ED%95%AD%EA%B3%B5%EC%8B%9C%EC%9E%A5%20%EC%84%A0%EB%8F%84%ED%95%A0%20%EA%B2%83%22",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-16",
+   "time": null,
+   "title": "기타경영사항(자율공시) (배당기준일 안내)",
+   "source": "DART 공시",
+   "summary": "한국항공우주",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801329",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-16",
+   "time": null,
+   "title": "주주명부폐쇄기간또는기준일설정",
+   "source": "DART 공시",
+   "summary": "한국항공우주",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801319",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "15:59",
+   "title": "한국항공우주산업(주) 기타 경영사항(자율공시)(배당기준일 안내)",
+   "source": "거래소 공시",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EA%B5%AD%ED%95%AD%EA%B3%B5%EC%9A%B0%EC%A3%BC%EC%82%B0%EC%97%85%28%EC%A3%BC%29%20%EA%B8%B0%ED%83%80%20%EA%B2%BD%EC%98%81%EC%82%AC%ED%95%AD%28%EC%9E%90%EC%9C%A8%EA%B3%B5%EC%8B%9C%29%28%EB%B0%B0%EB%8B%B9%EA%B8%B0%EC%A4%80%EC%9D%BC%20%EC%95%88%EB%82%B4%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "15:58",
+   "title": "한국항공우주산업(주) 주주명부폐쇄기간 또는 기준일 설정",
+   "source": "거래소 공시",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EA%B5%AD%ED%95%AD%EA%B3%B5%EC%9A%B0%EC%A3%BC%EC%82%B0%EC%97%85%28%EC%A3%BC%29%20%EC%A3%BC%EC%A3%BC%EB%AA%85%EB%B6%80%ED%8F%90%EC%87%84%EA%B8%B0%EA%B0%84%20%EB%98%90%EB%8A%94%20%EA%B8%B0%EC%A4%80%EC%9D%BC%20%EC%84%A4%EC%A0%95",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-16",
    "time": "06:00",
    "title": "[K-방산 대전환, 글로벌 4강으로] ③6세대 전투기 경쟁 본격화…K-항공방산, 몸집 키워야",
@@ -1084,60 +1139,6 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "16:59",
-   "title": "KAI, 매출 늘어도 현금흐름 5000억 적자…이자 부담은 2배 [재무포커스...",
-   "source": "서울경제",
-   "summary": "한국항공우주(047810)(KAI)가 수주와 매출 확대에도 불구하고 영업현금흐름 적자를 벗어나지 못하고 있다. 방산업계 특성상 수주에서 납품·대금 회수까지 장기간이 소요되고, 이를 감당하기 위해 외부 차입에 의존하면서 이자 지급액은...",
-   "url": "https://n.news.naver.com/mnews/article/011/0004693078",
-   "impact": "주의",
-   "auto": true
-  },
-  {
-   "date": "2026-12-15",
-   "time": "09:35",
-   "title": "한국의 위성용 ‘전자광학 탑재체’ 출원, 글로벌 선도",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EA%B5%AD%EC%9D%98%20%EC%9C%84%EC%84%B1%EC%9A%A9%20%E2%80%98%EC%A0%84%EC%9E%90%EA%B4%91%ED%95%99%20%ED%83%91%EC%9E%AC%EC%B2%B4%E2%80%99%20%EC%B6%9C%EC%9B%90%2C%20%EA%B8%80%EB%A1%9C%EB%B2%8C%20%EC%84%A0%EB%8F%84",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "08:08",
-   "title": "현대차증권 “방산, 대드론·무인체계 성장 기대…2028년 신규 매출 본격화”",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%98%84%EB%8C%80%EC%B0%A8%EC%A6%9D%EA%B6%8C%20%E2%80%9C%EB%B0%A9%EC%82%B0%2C%20%EB%8C%80%EB%93%9C%EB%A1%A0%C2%B7%EB%AC%B4%EC%9D%B8%EC%B2%B4%EA%B3%84%20%EC%84%B1%EC%9E%A5%20%EA%B8%B0%EB%8C%80%E2%80%A62028%EB%85%84%20%EC%8B%A0%EA%B7%9C%20%EB%A7%A4%EC%B6%9C%20%EB%B3%B8%EA%B2%A9%ED%99%94%E2%80%9D",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "06:02",
-   "title": "[K-방산 대전환, 글로벌 4강으로] ②글로벌 방산, 무기 경쟁서 자본 경쟁으로…K-방산도 체급 키워야",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5BK-%EB%B0%A9%EC%82%B0%20%EB%8C%80%EC%A0%84%ED%99%98%2C%20%EA%B8%80%EB%A1%9C%EB%B2%8C%204%EA%B0%95%EC%9C%BC%EB%A1%9C%5D%20%E2%91%A1%EA%B8%80%EB%A1%9C%EB%B2%8C%20%EB%B0%A9%EC%82%B0%2C%20%EB%AC%B4%EA%B8%B0%20%EA%B2%BD%EC%9F%81%EC%84%9C%20%EC%9E%90%EB%B3%B8%20%EA%B2%BD%EC%9F%81%EC%9C%BC%EB%A1%9C%E2%80%A6K-%EB%B0%A9%EC%82%B0%EB%8F%84%20%EC%B2%B4%EA%B8%89%20%ED%82%A4%EC%9B%8C%EC%95%BC",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-14",
-   "time": null,
-   "title": "[기재정정]단일판매ㆍ공급계약체결",
-   "source": "DART 공시",
-   "summary": "한국항공우주",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214800841",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "공시"
   }
  ],
  "code": "047810",
@@ -1145,6 +1146,18 @@
  "market": "KOSPI",
  "as_of": "2026-12-16",
  "disclosures": [
+  {
+   "date": "2026-12-16",
+   "title": "기타경영사항(자율공시) (배당기준일 안내)",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801329",
+   "impact": "긍정"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "주주명부폐쇄기간또는기준일설정",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801319",
+   "impact": "중립"
+  },
   {
    "date": "2026-12-14",
    "title": "[기재정정]단일판매ㆍ공급계약체결",

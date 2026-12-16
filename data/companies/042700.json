@@ -1074,6 +1074,28 @@
  "news": [
   {
    "date": "2026-12-16",
+   "time": "18:35",
+   "title": "16일, 거래소 기관 순매수상위에 전기,전자 업종 5종목",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=16%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EA%B8%B0%EA%B4%80%20%EC%88%9C%EB%A7%A4%EC%88%98%EC%83%81%EC%9C%84%EC%97%90%20%EC%A0%84%EA%B8%B0%2C%EC%A0%84%EC%9E%90%20%EC%97%85%EC%A2%85%205%EC%A2%85%EB%AA%A9",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "18:35",
+   "title": "16일, 거래소 외국인 순매수상위에 전기,전자 업종 6종목",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=16%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EC%88%98%EC%83%81%EC%9C%84%EC%97%90%20%EC%A0%84%EA%B8%B0%2C%EC%A0%84%EC%9E%90%20%EC%97%85%EC%A2%85%206%EC%A2%85%EB%AA%A9",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-16",
    "time": "15:38",
    "title": "코스피, AI반도체 저가매수 유입에 5000선 회복 마감",
    "source": "한국경제신문",
@@ -1114,28 +1136,6 @@
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-15",
-   "time": null,
-   "title": "주주명부폐쇄기간또는기준일설정",
-   "source": "DART 공시",
-   "summary": "한미반도체",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215800156",
-   "impact": "중립",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "10:11",
-   "title": "한미반도체(주) 주주명부폐쇄기간 또는 기준일 설정",
-   "source": "거래소 공시",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EB%AF%B8%EB%B0%98%EB%8F%84%EC%B2%B4%28%EC%A3%BC%29%20%EC%A3%BC%EC%A3%BC%EB%AA%85%EB%B6%80%ED%8F%90%EC%87%84%EA%B8%B0%EA%B0%84%20%EB%98%90%EB%8A%94%20%EA%B8%B0%EC%A4%80%EC%9D%BC%20%EC%84%A4%EC%A0%95",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "042700",
@@ -1148,12 +1148,6 @@
    "title": "주주명부폐쇄기간또는기준일설정",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215800156",
    "impact": "중립"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "주요사항보고서(자기주식취득신탁계약체결결정)",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000130",
-   "impact": "긍정"
   }
  ],
  "flows": [

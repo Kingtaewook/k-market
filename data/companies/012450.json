@@ -1076,6 +1076,39 @@
  "news": [
   {
    "date": "2026-12-16",
+   "time": "17:35",
+   "title": "약세장 버티는 고배당주…삼전, 올 배당금 11배 늘리나",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%95%BD%EC%84%B8%EC%9E%A5%20%EB%B2%84%ED%8B%B0%EB%8A%94%20%EA%B3%A0%EB%B0%B0%EB%8B%B9%EC%A3%BC%E2%80%A6%EC%82%BC%EC%A0%84%2C%20%EC%98%AC%20%EB%B0%B0%EB%8B%B9%EA%B8%88%2011%EB%B0%B0%20%EB%8A%98%EB%A6%AC%EB%82%98",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "16:17",
+   "title": "\"쌀 때 사자\" 지켜낸 5000피, 안심은 이르다...3가지 변수",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%22%EC%8C%80%20%EB%95%8C%20%EC%82%AC%EC%9E%90%22%20%EC%A7%80%EC%BC%9C%EB%82%B8%205000%ED%94%BC%2C%20%EC%95%88%EC%8B%AC%EC%9D%80%20%EC%9D%B4%EB%A5%B4%EB%8B%A4...3%EA%B0%80%EC%A7%80%20%EB%B3%80%EC%88%98",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "15:53",
+   "title": "코스피, 저가매수에 5000선 지켰다…변동성 장세는 지속",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%A0%80%EA%B0%80%EB%A7%A4%EC%88%98%EC%97%90%205000%EC%84%A0%20%EC%A7%80%EC%BC%B0%EB%8B%A4%E2%80%A6%EB%B3%80%EB%8F%99%EC%84%B1%20%EC%9E%A5%EC%84%B8%EB%8A%94%20%EC%A7%80%EC%86%8D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-16",
    "time": "15:47",
    "title": "하락 출발한 코스피, 강보합 마감하며 '오천피' 간신히 사수",
    "source": "아시아 경제",
@@ -1103,39 +1136,6 @@
    "source": "헤럴드경제",
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%EC%A0%95%EC%98%81%EC%8B%9D%20%EB%B2%94%ED%95%9C%EA%B7%B8%EB%A3%B9%20%ED%9A%8C%EC%9E%A5%2C%20%EC%A0%9C6%EB%8C%80%20%EC%B0%BD%EC%9B%90%EC%83%81%EC%9D%98%20%ED%9A%8C%EC%9E%A5%20%EC%84%A0%EC%B6%9C",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "10:16",
-   "title": "외인 8거래일 새 10.5조 매도 폭탄…코스피 ‘수급 공백’ 비명",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EC%9D%B8%208%EA%B1%B0%EB%9E%98%EC%9D%BC%20%EC%83%88%2010.5%EC%A1%B0%20%EB%A7%A4%EB%8F%84%20%ED%8F%AD%ED%83%84%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%20%E2%80%98%EC%88%98%EA%B8%89%20%EA%B3%B5%EB%B0%B1%E2%80%99%20%EB%B9%84%EB%AA%85",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "10:15",
-   "title": "LG이노텍, 반도체 기판에 3조 베팅…AI 가속기 시장 진출",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=LG%EC%9D%B4%EB%85%B8%ED%85%8D%2C%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EA%B8%B0%ED%8C%90%EC%97%90%203%EC%A1%B0%20%EB%B2%A0%ED%8C%85%E2%80%A6AI%20%EA%B0%80%EC%86%8D%EA%B8%B0%20%EC%8B%9C%EC%9E%A5%20%EC%A7%84%EC%B6%9C",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "10:09",
-   "title": "경남 창원, 피지컬 AI 제조 혁신 허브 개소",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B2%BD%EB%82%A8%20%EC%B0%BD%EC%9B%90%2C%20%ED%94%BC%EC%A7%80%EC%BB%AC%20AI%20%EC%A0%9C%EC%A1%B0%20%ED%98%81%EC%8B%A0%20%ED%97%88%EB%B8%8C%20%EA%B0%9C%EC%86%8C",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"

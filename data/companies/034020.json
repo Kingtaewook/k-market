@@ -1075,64 +1075,66 @@
  "news": [
   {
    "date": "2026-12-16",
-   "time": "10:57",
-   "title": "실트론 인수 나선 두산, 에너빌리티 지분 절반 묶인다…주가 급락 탓 물량 불어",
-   "source": "인베스트조선",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%8B%A4%ED%8A%B8%EB%A1%A0%20%EC%9D%B8%EC%88%98%20%EB%82%98%EC%84%A0%20%EB%91%90%EC%82%B0%2C%20%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0%20%EC%A7%80%EB%B6%84%20%EC%A0%88%EB%B0%98%20%EB%AC%B6%EC%9D%B8%EB%8B%A4%E2%80%A6%EC%A3%BC%EA%B0%80%20%EA%B8%89%EB%9D%BD%20%ED%83%93%20%EB%AC%BC%EB%9F%89%20%EB%B6%88%EC%96%B4",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "10:55",
-   "title": "정영식 범한그룹 회장, 제6대 창원상의 회장 선출",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A0%95%EC%98%81%EC%8B%9D%20%EB%B2%94%ED%95%9C%EA%B7%B8%EB%A3%B9%20%ED%9A%8C%EC%9E%A5%2C%20%EC%A0%9C6%EB%8C%80%20%EC%B0%BD%EC%9B%90%EC%83%81%EC%9D%98%20%ED%9A%8C%EC%9E%A5%20%EC%84%A0%EC%B6%9C",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "09:20",
-   "title": "부산대 소재 데이터, 두산에너빌리티 고온 소재 개발에 활용",
-   "source": "연합뉴스",
-   "summary": "두산에너빌리티의 차세대 고온 소재 공정 개발에 부산대학교가 주관한 국가 연구개발 사업으로 구축한 소재 데이터가 활용됐다. 부산대학교 산학협력단은 두산에너빌리티 기술혁신연구원과 차세대 고온 소재 및 공정 기술 개발을 위한 비밀유지협약...",
-   "url": "https://n.news.naver.com/mnews/article/001/0016501727",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-16",
-   "time": "05:15",
-   "title": "두산에너빌리티, 5300억원 규모 오만 두큼 가스복합발전소 본격 착공...",
-   "source": "뉴시스",
-   "summary": "두산에너빌리티가 설계·조달·시공(EPC)을 맡은 오만 두큼 가스복합발전소가 금융조달을 마치고 본격 착공에 들어가면서 중동 발전 사업이 본궤도에 올랐다. 16일 업계에 따르면 두큼 가스복합발전 사업은 이달 초 오만 수도 무스카트에서...",
-   "url": "https://n.news.naver.com/mnews/article/003/0014385703",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-15",
    "time": null,
-   "title": "주식등의대량보유상황보고서(일반)",
+   "title": "주주명부폐쇄기간또는기준일설정",
    "source": "DART 공시",
-   "summary": "두산",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000419",
+   "summary": "두산에너빌리티",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801488",
    "impact": "중립",
    "auto": true,
    "kind": "공시"
   },
   {
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "time": "18:05",
-   "title": "주식대차거래 잔고증가 상위종목(코스피)",
+   "title": "주식대차거래 상환 상위종목(코스피)",
    "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A3%BC%EC%8B%9D%EB%8C%80%EC%B0%A8%EA%B1%B0%EB%9E%98%20%EC%9E%94%EA%B3%A0%EC%A6%9D%EA%B0%80%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A3%BC%EC%8B%9D%EB%8C%80%EC%B0%A8%EA%B1%B0%EB%9E%98%20%EC%83%81%ED%99%98%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "18:05",
+   "title": "주식대차거래 체결 상위종목(코스피)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A3%BC%EC%8B%9D%EB%8C%80%EC%B0%A8%EA%B1%B0%EB%9E%98%20%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "17:04",
+   "title": "증시요약(1) - 코스피 마감시황",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%8B%9C%EC%9A%94%EC%95%BD%281%29%20-%20%EC%BD%94%EC%8A%A4%ED%94%BC%20%EB%A7%88%EA%B0%90%EC%8B%9C%ED%99%A9",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "16:55",
+   "title": "두산, SK실트론 인수 자금 1조원 조달 확정…반도체 사업 영토 확장",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%91%90%EC%82%B0%2C%20SK%EC%8B%A4%ED%8A%B8%EB%A1%A0%20%EC%9D%B8%EC%88%98%20%EC%9E%90%EA%B8%88%201%EC%A1%B0%EC%9B%90%20%EC%A1%B0%EB%8B%AC%20%ED%99%95%EC%A0%95%E2%80%A6%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%82%AC%EC%97%85%20%EC%98%81%ED%86%A0%20%ED%99%95%EC%9E%A5",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "16:29",
+   "title": "두산에너빌리티(주) 주주명부폐쇄기간 또는 기준일 설정",
+   "source": "거래소 공시",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0%28%EC%A3%BC%29%20%EC%A3%BC%EC%A3%BC%EB%AA%85%EB%B6%80%ED%8F%90%EC%87%84%EA%B8%B0%EA%B0%84%20%EB%98%90%EB%8A%94%20%EA%B8%B0%EC%A4%80%EC%9D%BC%20%EC%84%A4%EC%A0%95",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
@@ -1143,6 +1145,12 @@
  "market": "KOSPI",
  "as_of": "2026-12-16",
  "disclosures": [
+  {
+   "date": "2026-12-16",
+   "title": "주주명부폐쇄기간또는기준일설정",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801488",
+   "impact": "중립"
+  },
   {
    "date": "2026-12-15",
    "title": "주식등의대량보유상황보고서(일반)",
