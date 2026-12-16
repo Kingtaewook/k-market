@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-08",
-   21850.0
-  ],
-  [
    "2025-12-09",
    22700.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-15",
-   11640.0
+   11780.0
+  ],
+  [
+   "2026-12-16",
+   11860.0
   ]
  ],
  "price": {
-  "close": 11640.0,
-  "r1m": -0.025125628140703515,
-  "r3m": -0.23821989528795806,
-  "pos52": 0.07628178407669862,
+  "close": 11860.0,
+  "r1m": 0.05328596802841923,
+  "r3m": -0.2088058705803869,
+  "pos52": 0.0854522717799083,
   "hi52": 33800.0,
   "lo52": 9810.0,
-  "vol20": 197331.3,
-  "last_date": "2026-12-15"
+  "vol20": 203447.6,
+  "last_date": "2026-12-16"
  },
  "quarters": [
   {
@@ -1059,9 +1059,9 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 10510.0,
-  "per": 5.87,
-  "pbr": 1.32,
+  "market_cap_eok": 10709.0,
+  "per": 5.98,
+  "pbr": 1.34,
   "roe": 0.3127,
   "debt_ratio": 2.3275,
   "op_margin": 0.09
@@ -1070,73 +1070,81 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-15",
-   "time": "19:18",
-   "title": "HJ重, 국산 고속정 건조 기술력 입증",
-   "source": "파이낸셜뉴스",
-   "summary": "HJ중공업이 해군의 신형 고속정 사업인 '검독수리-B Batch-II' 18척을 전량 수주했다. 선행 사업인 Batch-I 16척에 이어 후속 사업까지 발주 물량을 모두 확보하면서 국산 고속정 건조 기술력을 다시 한번 입증했다. HJ중공업은 방위사업청이...",
-   "url": "https://n.news.naver.com/mnews/article/014/0005619761",
+   "date": "2026-12-16",
+   "time": null,
+   "title": "주주명부폐쇄기간또는기준일설정",
+   "source": "DART 공시",
+   "summary": "HJ중공업",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800095",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "15:32",
+   "title": "공공 건설현장 안전평가 개선…LH·서울시·HJ중공업 '최하위'",
+   "source": "아이뉴스24",
+   "summary": "올해 공공 건설공사 참여자의 안전관리 수준이 지난해보다 개선된 것으로 나타났다. 특히 안전관리가 미흡하다는 평가를 받은 시공사 비중은 절반 이하로 줄었다. 다만 한국토지주택공사(LH)와 서울시 등 주요 발주기관은 최하위 등급을 받았다....",
+   "url": "https://n.news.naver.com/mnews/article/031/0001084590",
+   "impact": "긍정",
+   "auto": true
+  },
+  {
+   "date": "2026-12-16",
+   "time": "14:49",
+   "title": "‘영등 해모로 에클라임’ 18일 견본주택 개관",
+   "source": "조선비즈",
+   "summary": "익산 영등주공1단지 재건축…607가구 중 393가구 일반분양 21일 특별공급·22일 1순위 청약…30일 당첨자 발표 HJ중공업이 시공하는 ‘영등 해모로 에클라임’이 오는 18일 견본주택을 열고 분양에 나설 예정이다. 익산에서 처음 선보이는 HJ중공업의...",
+   "url": "https://n.news.naver.com/mnews/article/366/0001212095",
    "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-12-15",
-   "time": "17:16",
-   "title": "HJ중공업, 해군 신형 고속정 2척 1,707억 원에 추가 수주",
-   "source": "뉴스핌",
+   "date": "2026-12-16",
+   "time": "11:00",
+   "title": "LH·서울시·HJ중공업, 공공건설 안전관리 '매우 미흡'… 최하위",
+   "source": "머니투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=HJ%EC%A4%91%EA%B3%B5%EC%97%85%2C%20%ED%95%B4%EA%B5%B0%20%EC%8B%A0%ED%98%95%20%EA%B3%A0%EC%86%8D%EC%A0%95%202%EC%B2%99%201%2C707%EC%96%B5%20%EC%9B%90%EC%97%90%20%EC%B6%94%EA%B0%80%20%EC%88%98%EC%A3%BC",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=LH%C2%B7%EC%84%9C%EC%9A%B8%EC%8B%9C%C2%B7HJ%EC%A4%91%EA%B3%B5%EC%97%85%2C%20%EA%B3%B5%EA%B3%B5%EA%B1%B4%EC%84%A4%20%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%20%27%EB%A7%A4%EC%9A%B0%20%EB%AF%B8%ED%9D%A1%27%E2%80%A6%20%EC%B5%9C%ED%95%98%EC%9C%84",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-15",
-   "time": "16:50",
-   "title": "HD현대중공업, 잇따른 사망사고에 특별감독… 798건 법 위반 적발",
-   "source": "뉴스핌",
+   "date": "2026-12-16",
+   "time": "11:00",
+   "title": "LH·서울시, 공공공사 안전평가 최하위…건설사 최고등급은 호반산업뿐",
+   "source": "아시아 경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=HD%ED%98%84%EB%8C%80%EC%A4%91%EA%B3%B5%EC%97%85%2C%20%EC%9E%87%EB%94%B0%EB%A5%B8%20%EC%82%AC%EB%A7%9D%EC%82%AC%EA%B3%A0%EC%97%90%20%ED%8A%B9%EB%B3%84%EA%B0%90%EB%8F%85%E2%80%A6%20798%EA%B1%B4%20%EB%B2%95%20%EC%9C%84%EB%B0%98%20%EC%A0%81%EB%B0%9C",
+   "url": "https://search.naver.com/search.naver?where=news&query=LH%C2%B7%EC%84%9C%EC%9A%B8%EC%8B%9C%2C%20%EA%B3%B5%EA%B3%B5%EA%B3%B5%EC%82%AC%20%EC%95%88%EC%A0%84%ED%8F%89%EA%B0%80%20%EC%B5%9C%ED%95%98%EC%9C%84%E2%80%A6%EA%B1%B4%EC%84%A4%EC%82%AC%20%EC%B5%9C%EA%B3%A0%EB%93%B1%EA%B8%89%EC%9D%80%20%ED%98%B8%EB%B0%98%EC%82%B0%EC%97%85%EB%BF%90",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-15",
-   "time": "16:46",
-   "title": "HJ중공업, 우리 해군 신형 고속정 사업 싹쓸이…‘검독수리-B’ 2척 추...",
-   "source": "동아일보",
-   "summary": "HJ중공업이 우리 해군 신형 고속정 2척을 추가로 수주해 지금까지 해군이 발주한 검독수리-B Batch-Ⅱ(배치-Ⅱ) 사업 관련 18척 전량을 수주하는 성과를 거뒀다. HJ중공업은 방위사업청이 발주한 해군 신형 고속정 17~18번함 2척의 건조 입찰에서...",
-   "url": "https://n.news.naver.com/mnews/article/020/0003769978",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-15",
-   "time": "13:14",
-   "title": "HJ중공업, 해군 고속정 2척 1707억원에 수주…34척 '싹쓸이'",
-   "source": "파이낸셜뉴스",
-   "summary": "HJ중공업이 해군의 신형 고속정 2척을 추가 수주하며 검독수리-B 선행 사업에 이어 후속 사업까지 현재 발주된 34척의 물량을 모두 확보했다. HJ중공업은 방위사업청과 1707억원 규모의 해군 신형 고속정(검독수리-B Batch-II) 17~18번함 건조계약을...",
-   "url": "https://n.news.naver.com/mnews/article/014/0005619407",
+   "date": "2026-12-16",
+   "time": "10:35",
+   "title": "코스피 상승률 상위 20종목(직전 30분 기준)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%83%81%EC%8A%B9%EB%A5%A0%20%EC%83%81%EC%9C%84%2020%EC%A2%85%EB%AA%A9%28%EC%A7%81%EC%A0%84%2030%EB%B6%84%20%EA%B8%B0%EC%A4%80%29",
    "impact": "긍정",
-   "auto": true
-  },
-  {
-   "date": "2026-12-15",
-   "time": "12:52",
-   "title": "HJ중공업, 해군 신형 고속정 2척 추가 수주",
-   "source": "시대신문",
-   "summary": "HJ중공업이 1707억원 규모의 해군 신형 고속정 2척을 추가 수주했다. 이로써 해군이 지금까지 발주한 검독수리-B Batch-II 사업의 고속정 18척을 모두 수주하게 됐다. 앞서 건조한 Batch-I 16척까지 합하면 총 34척이다. HJ중공업은 방위사업청과 해군...",
-   "url": "https://n.news.naver.com/mnews/article/417/0001167961",
-   "impact": "긍정",
-   "auto": true
+   "auto": true,
+   "kind": "뉴스"
   }
  ],
  "code": "097230",
  "name": "HJ중공업",
  "market": "KOSPI",
- "as_of": "2026-12-15",
+ "as_of": "2026-12-16",
  "disclosures": [
+  {
+   "date": "2026-12-16",
+   "title": "주주명부폐쇄기간또는기준일설정",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800095",
+   "impact": "중립"
+  },
   {
    "date": "2026-12-14",
    "title": "단일판매ㆍ공급계약체결",
@@ -1157,14 +1165,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-17",
-   1707.0,
-   7749.0,
-   -9649.0,
-   10850.0,
-   0.0633
-  ],
   [
    "2026-11-18",
    -6982.0,
@@ -1316,6 +1316,14 @@
    -25453.0,
    11510.0,
    0.0666
+  ],
+  [
+   "2026-12-15",
+   -32064.0,
+   53098.0,
+   -21034.0,
+   11780.0,
+   0.0661
   ]
  ],
  "tracked": true

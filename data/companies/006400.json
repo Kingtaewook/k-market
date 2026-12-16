@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-08",
-   314000.0
-  ],
-  [
    "2025-12-09",
    310000.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-15",
-   477000.0
+   475500.0
+  ],
+  [
+   "2026-12-16",
+   485500.0
   ]
  ],
  "price": {
-  "close": 477000.0,
-  "r1m": -0.006249999999999978,
-  "r3m": -0.1343012704174229,
-  "pos52": 0.4698275862068966,
+  "close": 485500.0,
+  "r1m": 0.04746494066882412,
+  "r3m": -0.11080586080586086,
+  "pos52": 0.48814655172413796,
   "hi52": 723000.0,
   "lo52": 259000.0,
-  "vol20": 542216.5,
-  "last_date": "2026-12-15"
+  "vol20": 537230.2,
+  "last_date": "2026-12-16"
  },
  "quarters": [
   {
@@ -1059,13 +1059,13 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 384393.0,
-  "per": 66.43,
-  "pbr": 1.64,
+  "market_cap_eok": 391243.0,
+  "per": 67.62,
+  "pbr": 1.67,
   "roe": 0.026600000000000002,
   "debt_ratio": 0.6653,
   "op_margin": 0.087,
-  "cns_per": 45.75,
+  "cns_per": 46.57,
   "cns_eps": 10426.0,
   "target": 768429.0,
   "recomm": 3.95
@@ -1073,6 +1073,49 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-16",
+   "time": "15:51",
+   "title": "코스피 외국인 순매수,도 상위20종목",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%8420%EC%A2%85%EB%AA%A9",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "15:38",
+   "title": "코스피, AI반도체 저가매수 유입에 5000선 회복 마감",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20AI%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%A0%80%EA%B0%80%EB%A7%A4%EC%88%98%20%EC%9C%A0%EC%9E%85%EC%97%90%205000%EC%84%A0%20%ED%9A%8C%EB%B3%B5%20%EB%A7%88%EA%B0%90",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "14:20",
+   "title": "1억원 이상 매수체결 상위 20 종목(코스피)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EC%88%98%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "13:36",
+   "title": "오늘의 메모[12월 17일]",
+   "source": "서울경제",
+   "summary": "▲주권변경상장=삼성SDI·시프트업·제일기획(주식소각) ▲공모주청약=피지티(주관사 한국) ▲보통주추가상장=파인엠텍(441270)·이노스페이스(462350)(우선주의 보통주전환) 라메디텍(462510)·큐리언트(115180)(유상) 엔알비(475230)...",
+   "url": "https://n.news.naver.com/mnews/article/011/0004693412",
+   "impact": "중립",
+   "auto": true
+  },
   {
    "date": "2026-12-16",
    "time": "08:06",
@@ -1094,56 +1137,12 @@
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "18:35",
-   "title": "15일, 외국인 거래소에서 SK하이닉스(-3.02%), 삼성전자(-2.17%) 등 순매도",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=15%EC%9D%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EA%B1%B0%EB%9E%98%EC%86%8C%EC%97%90%EC%84%9C%20SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%28-3.02%25%29%2C%20%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%28-2.17%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EB%8F%84",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "17:50",
-   "title": "외국인 12조 매도보다 더 무섭다…증시서 포착된 '위험 신호'",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EC%9D%B8%2012%EC%A1%B0%20%EB%A7%A4%EB%8F%84%EB%B3%B4%EB%8B%A4%20%EB%8D%94%20%EB%AC%B4%EC%84%AD%EB%8B%A4%E2%80%A6%EC%A6%9D%EC%8B%9C%EC%84%9C%20%ED%8F%AC%EC%B0%A9%EB%90%9C%20%27%EC%9C%84%ED%97%98%20%EC%8B%A0%ED%98%B8%27",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "17:19",
-   "title": "삼성, 전기·중공업 등 6곳에 특별격려금…월 기본급 최대 300%",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%2C%20%EC%A0%84%EA%B8%B0%C2%B7%EC%A4%91%EA%B3%B5%EC%97%85%20%EB%93%B1%206%EA%B3%B3%EC%97%90%20%ED%8A%B9%EB%B3%84%EA%B2%A9%EB%A0%A4%EA%B8%88%E2%80%A6%EC%9B%94%20%EA%B8%B0%EB%B3%B8%EA%B8%89%20%EC%B5%9C%EB%8C%80%20300%25",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "16:46",
-   "title": "삼성, 계열사 6곳에 최대 300% 특별격려급…PSU도 확대",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%2C%20%EA%B3%84%EC%97%B4%EC%82%AC%206%EA%B3%B3%EC%97%90%20%EC%B5%9C%EB%8C%80%20300%25%20%ED%8A%B9%EB%B3%84%EA%B2%A9%EB%A0%A4%EA%B8%89%E2%80%A6PSU%EB%8F%84%20%ED%99%95%EB%8C%80",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "006400",
  "name": "삼성SDI",
  "market": "KOSPI",
- "as_of": "2026-12-15",
+ "as_of": "2026-12-16",
  "disclosures": [
   {
    "date": "2026-12-14",
@@ -1177,14 +1176,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-17",
-   -60879.0,
-   -39418.0,
-   100649.0,
-   441000.0,
-   0.24309999999999998
-  ],
   [
    "2026-11-18",
    -77027.0,
@@ -1336,6 +1327,14 @@
    -152423.0,
    483000.0,
    0.2515
+  ],
+  [
+   "2026-12-15",
+   -143508.0,
+   5040.0,
+   136007.0,
+   475500.0,
+   0.2492
   ]
  ],
  "tracked": true

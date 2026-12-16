@@ -47,10 +47,10 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 30598.0,
-  "per": 68.36,
-  "pbr": 6.47,
-  "dividend_yield": 0.0053,
+  "market_cap_eok": 27260.0,
+  "per": 60.9,
+  "pbr": 5.77,
+  "dividend_yield": 0.0051,
   "roe": 0.11689999999999999,
   "debt_ratio": 0.3397,
   "op_margin": 0.1376
@@ -285,10 +285,6 @@
  "tracked": true,
  "as_of": "2026-12-16",
  "history": [
-  [
-   "2025-12-08",
-   61800.0
-  ],
   [
    "2025-12-09",
    61000.0
@@ -1284,17 +1280,21 @@
   [
    "2026-12-15",
    275000.0
+  ],
+  [
+   "2026-12-16",
+   245000.0
   ]
  ],
  "price": {
-  "close": 275000.0,
-  "r1m": 1.4685816876122084,
-  "r3m": 3.344391785150079,
-  "pos52": 0.9781849912739965,
-  "hi52": 280000.0,
+  "close": 245000.0,
+  "r1m": 1.322274881516588,
+  "r3m": 2.828125,
+  "pos52": 0.7887896019496344,
+  "hi52": 297000.0,
   "lo52": 50800.0,
-  "vol20": 936061.45,
-  "last_date": "2026-12-15"
+  "vol20": 959258.6,
+  "last_date": "2026-12-16"
  },
  "disclosures": [
   {
@@ -1311,14 +1311,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-17",
-   -12124.0,
-   26360.0,
-   -14107.0,
-   101800.0,
-   0.2804
-  ],
   [
    "2026-11-18",
    22081.0,
@@ -1470,72 +1462,80 @@
    14119.0,
    266500.0,
    0.2998
+  ],
+  [
+   "2026-12-15",
+   -61201.0,
+   23761.0,
+   37463.0,
+   275000.0,
+   0.2929
   ]
  ],
  "news": [
   {
    "date": "2026-12-16",
-   "time": "08:06",
-   "title": "[증시키워드] 반도체 약세…레인보우로보틱스·안랩 등 로봇·보안주 급등",
-   "source": "이투데이",
+   "time": "15:47",
+   "title": "하락 출발한 코스피, 강보합 마감하며 '오천피' 간신히 사수",
+   "source": "아시아 경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%A6%9D%EC%8B%9C%ED%82%A4%EC%9B%8C%EB%93%9C%5D%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%95%BD%EC%84%B8%E2%80%A6%EB%A0%88%EC%9D%B8%EB%B3%B4%EC%9A%B0%EB%A1%9C%EB%B3%B4%ED%8B%B1%EC%8A%A4%C2%B7%EC%95%88%EB%9E%A9%20%EB%93%B1%20%EB%A1%9C%EB%B4%87%C2%B7%EB%B3%B4%EC%95%88%EC%A3%BC%20%EA%B8%89%EB%93%B1",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%98%EB%9D%BD%20%EC%B6%9C%EB%B0%9C%ED%95%9C%20%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EA%B0%95%EB%B3%B4%ED%95%A9%20%EB%A7%88%EA%B0%90%ED%95%98%EB%A9%B0%20%27%EC%98%A4%EC%B2%9C%ED%94%BC%27%20%EA%B0%84%EC%8B%A0%ED%9E%88%20%EC%82%AC%EC%88%98",
+   "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-16",
-   "time": "07:43",
-   "title": "\"재산 1257억→5165억\"...안철수, 1년새 4000억 벌었다",
-   "source": "파이낸셜뉴스",
-   "summary": "안철수 국민의힘 의원이 보유한 안랩 주식의 평가액이 1년여 만에 4000억원 넘게 증가해 5165억원으로 불어난 것으로 전해졌다. 15일 금융투자업계에 따르면 안 의원은 안랩 주식 193만8000주를 보유하고 있으며 지분율은 17.42%다. 전날인 14일...",
-   "url": "https://n.news.naver.com/mnews/article/014/0005619830",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-15",
-   "time": null,
-   "title": "기타경영사항(자율공시) (정관변경에 따른 배당기준일 안내)",
-   "source": "DART 공시",
-   "summary": "안랩",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900543",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-12-15",
-   "time": null,
-   "title": "주주명부폐쇄기간또는기준일설정",
-   "source": "DART 공시",
-   "summary": "안랩",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900527",
-   "impact": "중립",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "21:51",
-   "title": "작년 1257억서 올해 5166억으로 폭등…안철수, 안랩 주가 뛰자 재산도...",
-   "source": "매일경제",
-   "summary": "안랩, AI 활용한 사이버 공격 우려에 7월말 5만원대 주가 현재 27.5만원 안철수, 지분 평가액 1년새 4048억↑ 안철수 국민의힘 의원이 보유한 안랩 주식의 평가액이 5000억원을 넘어섰다. 올해 하반기 들어 안랩 주가가 5배 이상 급등하면서...",
-   "url": "https://n.news.naver.com/mnews/article/009/0005778381",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-15",
-   "time": "18:35",
-   "title": "15일, 외국인 코스닥에서 에이비엘바이오(-1.14%), 안랩(+3.19%) 등 순매도",
-   "source": "한국경제신문",
+   "time": "15:41",
+   "title": "엔비디아 주가 반토막 여파…AI 성장주 연말까지 조정 불가피",
+   "source": "이데일리",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=15%EC%9D%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EC%97%90%EC%9D%B4%EB%B9%84%EC%97%98%EB%B0%94%EC%9D%B4%EC%98%A4%28-1.14%25%29%2C%20%EC%95%88%EB%9E%A9%28%2B3.19%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EB%8F%84",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%94%EB%B9%84%EB%94%94%EC%95%84%20%EC%A3%BC%EA%B0%80%20%EB%B0%98%ED%86%A0%EB%A7%89%20%EC%97%AC%ED%8C%8C%E2%80%A6AI%20%EC%84%B1%EC%9E%A5%EC%A3%BC%20%EC%97%B0%EB%A7%90%EA%B9%8C%EC%A7%80%20%EC%A1%B0%EC%A0%95%20%EB%B6%88%EA%B0%80%ED%94%BC",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "15:05",
+   "title": "코스닥 하락률 상위 20종목(직전 30분 기준)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%EB%8B%A5%20%ED%95%98%EB%9D%BD%EB%A5%A0%20%EC%83%81%EC%9C%84%2020%EC%A2%85%EB%AA%A9%28%EC%A7%81%EC%A0%84%2030%EB%B6%84%20%EA%B8%B0%EC%A4%80%29",
    "impact": "주의",
    "auto": true,
    "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "14:53",
+   "title": "안랩 주가 ‘불기둥’…안철수 1년 새 4000억원 벌었다",
+   "source": "매경이코노미",
+   "summary": "보유 주식 평가액 5329억원 추정 안랩 주가, 해킹 우려 커지자 5배↑ 증권가 “내년 영업익 38% 증가” 안철수 국민의힘 의원이 보유한 안랩 주식 평가액이 1년 새 4000억원 넘게 불어났다. 잇따른 해킹 사고로 보안 수요가 늘면서 안랩 실적은 더...",
+   "url": "https://n.news.naver.com/mnews/article/024/0000110357",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-16",
+   "time": "14:20",
+   "title": "1억원 이상 매도체결 상위 20 종목(코스닥)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EB%8F%84%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "12:44",
+   "title": "1년 새 안철수 재산 '4000억' 불었다…안랩 주가 급등 '대박'",
+   "source": "한국경제",
+   "summary": "인공지능(AI)을 악용한 사이버 공격 우려가 커지면서 정보보안업체 안랩 주가가 고공행진하고 있다. 최근 3개월간 주가 상승률이 346%에 달하는 가운데 투자경고종목 지정 이후에도 오름세가 꺾이지 않고 있다. 16일 한국거래소에 따르면 이날...",
+   "url": "https://n.news.naver.com/mnews/article/015/0005366354",
+   "impact": "긍정",
+   "auto": true
   }
  ]
 }

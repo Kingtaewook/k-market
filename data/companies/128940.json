@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-08",
-   421500.0
-  ],
-  [
    "2025-12-09",
    428000.0
   ],
@@ -999,17 +995,21 @@
   [
    "2026-12-15",
    451500.0
+  ],
+  [
+   "2026-12-16",
+   450000.0
   ]
  ],
  "price": {
-  "close": 451500.0,
-  "r1m": -0.03422459893048124,
-  "r3m": -0.08879919273461145,
-  "pos52": 0.43333333333333335,
+  "close": 450000.0,
+  "r1m": 0.014656144306651742,
+  "r3m": -0.10179640718562877,
+  "pos52": 0.4289855072463768,
   "hi52": 647000.0,
   "lo52": 302000.0,
-  "vol20": 93270.75,
-  "last_date": "2026-12-15"
+  "vol20": 91768.0,
+  "last_date": "2026-12-16"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 57456.0,
-  "per": 30.58,
-  "pbr": 4.19,
-  "dividend_yield": 0.0042,
+  "market_cap_eok": 57266.0,
+  "per": 30.48,
+  "pbr": 4.17,
+  "dividend_yield": 0.0044,
   "roe": 0.1482,
   "debt_ratio": 0.42729999999999996,
   "op_margin": 0.1002,
-  "cns_per": 16.72,
+  "cns_per": 16.66,
   "cns_eps": 27005.0,
   "target": 677647.0,
   "recomm": 4.0
@@ -1076,64 +1076,63 @@
  "news": [
   {
    "date": "2026-12-16",
-   "time": "08:01",
-   "title": "지노믹트리 급여 도전…넥스아이·ABL바이오 기술수출 기대감[바이오맥짚기]",
-   "source": "이데일리",
+   "time": "15:19",
+   "title": "故 임성기 조카, 한미 경영진 겨눴다…주주대표소송 예고",
+   "source": "더팩트",
+   "summary": "임종호, 한미사이언스·한미약품에 손실 회복 촉구 장부·이사회 의사록 열람 거절에 법적 대응 예고 한미약품 창업주 고(故) 임성기 회장의 조카 임종호씨가 한미 경영진을 상대로 주주대표소송을 예고했다. 회사가 각종 불법·부정행위 의혹을...",
+   "url": "https://n.news.naver.com/mnews/article/629/0000562329",
+   "impact": "주의",
+   "auto": true
+  },
+  {
+   "date": "2026-12-16",
+   "time": "14:35",
+   "title": "한미약품, 급성골수성백혈병 임상서 반응률 82.4% 기록",
+   "source": "컨슈머타임스",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A7%80%EB%85%B8%EB%AF%B9%ED%8A%B8%EB%A6%AC%20%EA%B8%89%EC%97%AC%20%EB%8F%84%EC%A0%84%E2%80%A6%EB%84%A5%EC%8A%A4%EC%95%84%EC%9D%B4%C2%B7ABL%EB%B0%94%EC%9D%B4%EC%98%A4%20%EA%B8%B0%EC%88%A0%EC%88%98%EC%B6%9C%20%EA%B8%B0%EB%8C%80%EA%B0%90%5B%EB%B0%94%EC%9D%B4%EC%98%A4%EB%A7%A5%EC%A7%9A%EA%B8%B0%5D",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EB%AF%B8%EC%95%BD%ED%92%88%2C%20%EA%B8%89%EC%84%B1%EA%B3%A8%EC%88%98%EC%84%B1%EB%B0%B1%ED%98%88%EB%B3%91%20%EC%9E%84%EC%83%81%EC%84%9C%20%EB%B0%98%EC%9D%91%EB%A5%A0%2082.4%25%20%EA%B8%B0%EB%A1%9D",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-16",
-   "time": "07:00",
-   "title": "한미?대웅 뚫리고 의약품 출하 차질까지…제약업계 해킹 비상",
-   "source": "서울경제",
+   "time": "14:24",
+   "title": "온라인팜, RFID로 병원 의료기기 재고관리 전산화…조사 시간 6분의 1로",
+   "source": "조선경제i",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EB%AF%B8%3F%EB%8C%80%EC%9B%85%20%EB%9A%AB%EB%A6%AC%EA%B3%A0%20%EC%9D%98%EC%95%BD%ED%92%88%20%EC%B6%9C%ED%95%98%20%EC%B0%A8%EC%A7%88%EA%B9%8C%EC%A7%80%E2%80%A6%EC%A0%9C%EC%95%BD%EC%97%85%EA%B3%84%20%ED%95%B4%ED%82%B9%20%EB%B9%84%EC%83%81",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A8%EB%9D%BC%EC%9D%B8%ED%8C%9C%2C%20RFID%EB%A1%9C%20%EB%B3%91%EC%9B%90%20%EC%9D%98%EB%A3%8C%EA%B8%B0%EA%B8%B0%20%EC%9E%AC%EA%B3%A0%EA%B4%80%EB%A6%AC%20%EC%A0%84%EC%82%B0%ED%99%94%E2%80%A6%EC%A1%B0%EC%82%AC%20%EC%8B%9C%EA%B0%84%206%EB%B6%84%EC%9D%98%201%EB%A1%9C",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-16",
-   "time": "06:00",
-   "title": "한미약품 이번주 '수장 교체' 이사회 …내부 출신 무게 실린다",
-   "source": "뉴스1",
-   "summary": "한미약품(128940)이 차기 대표 인선에 속도를 내고 있다. 내부 출신 인사의 발탁 가능성이 커지는 가운데 올해 대규모 기술수출 성과를 이끈 최인영 미래성장부문장(부사장)에게 무게가 실린다. 오너 일가인 임종훈 한미정밀화학 대표의 공동대표 선임...",
-   "url": "https://n.news.naver.com/mnews/article/421/0009347182",
+   "time": "13:56",
+   "title": "한미약품, 백혈병 신약 '투스페티닙' 초기 임상서 성과",
+   "source": "아이뉴스24",
+   "summary": "한미약품이 개발 중인 급성골수성백혈병(AML) 신약 후보물질 '투스페티닙(TUS)'이 병용요법 초기 임상에서 긍정적인 결과를 얻었다. 한미약품은 지난 12일(현지시간) 미국혈액학회(ASH 2026)에서 투스페티닙과 베네토클락스(VEN), 아자시티딘...",
+   "url": "https://n.news.naver.com/mnews/article/031/0001084508",
    "impact": "중립",
    "auto": true
   },
   {
    "date": "2026-12-16",
-   "time": "05:00",
-   "title": "한미약품, 경영 혼란 속 비만·항암 파이프라인 성과 거둘까",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EB%AF%B8%EC%95%BD%ED%92%88%2C%20%EA%B2%BD%EC%98%81%20%ED%98%BC%EB%9E%80%20%EC%86%8D%20%EB%B9%84%EB%A7%8C%C2%B7%ED%95%AD%EC%95%94%20%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8%20%EC%84%B1%EA%B3%BC%20%EA%B1%B0%EB%91%98%EA%B9%8C",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "17:52",
-   "title": "한미약품, 평택·팔탄제조센터 재생에너지 공급 개시",
-   "source": "이코노미스트",
-   "summary": "한미사이언스 핵심 사업회사 한미약품은 지난달 2일 평택제조센터에 이어 24일 팔탄제조센터까지 재생에너지를 도입했다고 15일 밝혔다. 재생에너지 공급 개시 규모는 팔탄제조센터 일평균 6MWh, 평택제조센터 일평균 17MWh다....",
-   "url": "https://n.news.naver.com/mnews/article/243/0000107229",
+   "time": "12:09",
+   "title": "백혈병 치료제 2종에 한미약품 신약 후보 추가했더니⋯복합완전관해...",
+   "source": "코메디닷컴",
+   "summary": "고령이거나 건강 상태가 좋지 않아 강도 높은 항암치료를 받기 어려운 급성골수성백혈병 환자를 위한 새로운 병용요법이 개발되고 있다. 기존 치료제 두 가지에 한미약품의 신약 후보 투스페티닙을 추가한 임상시험에서 환자 34명 중 27명(79.4%)이...",
+   "url": "https://n.news.naver.com/mnews/article/296/0000108664",
    "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-12-15",
-   "time": "17:32",
-   "title": "임성기재단, 피부근염 새 치료기전 찾는다…조은정 성균관대 교수에 6억 지원",
-   "source": "이데일리",
+   "date": "2026-12-16",
+   "time": "11:35",
+   "title": "한미약품 '투스페티닙', 고위험 백혈병 환자서도 치료 반응 확인",
+   "source": "뉴스핌",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9E%84%EC%84%B1%EA%B8%B0%EC%9E%AC%EB%8B%A8%2C%20%ED%94%BC%EB%B6%80%EA%B7%BC%EC%97%BC%20%EC%83%88%20%EC%B9%98%EB%A3%8C%EA%B8%B0%EC%A0%84%20%EC%B0%BE%EB%8A%94%EB%8B%A4%E2%80%A6%EC%A1%B0%EC%9D%80%EC%A0%95%20%EC%84%B1%EA%B7%A0%EA%B4%80%EB%8C%80%20%EA%B5%90%EC%88%98%EC%97%90%206%EC%96%B5%20%EC%A7%80%EC%9B%90",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EB%AF%B8%EC%95%BD%ED%92%88%20%27%ED%88%AC%EC%8A%A4%ED%8E%98%ED%8B%B0%EB%8B%99%27%2C%20%EA%B3%A0%EC%9C%84%ED%97%98%20%EB%B0%B1%ED%98%88%EB%B3%91%20%ED%99%98%EC%9E%90%EC%84%9C%EB%8F%84%20%EC%B9%98%EB%A3%8C%20%EB%B0%98%EC%9D%91%20%ED%99%95%EC%9D%B8",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
@@ -1142,7 +1141,7 @@
  "code": "128940",
  "name": "한미약품",
  "market": "KOSPI",
- "as_of": "2026-12-15",
+ "as_of": "2026-12-16",
  "disclosures": [
   {
    "date": "2026-11-25",
@@ -1176,14 +1175,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-17",
-   -7179.0,
-   19516.0,
-   -12495.0,
-   448500.0,
-   0.115
-  ],
   [
    "2026-11-18",
    -18899.0,
@@ -1335,6 +1326,14 @@
    -8846.0,
    472000.0,
    0.10859999999999999
+  ],
+  [
+   "2026-12-15",
+   -4101.0,
+   -16456.0,
+   22075.0,
+   451500.0,
+   0.10779999999999999
   ]
  ],
  "tracked": true

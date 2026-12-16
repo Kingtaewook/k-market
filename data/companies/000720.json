@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-08",
-   74100.0
-  ],
-  [
    "2025-12-09",
    72900.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-15",
-   77400.0
+   77300.0
+  ],
+  [
+   "2026-12-16",
+   75400.0
   ]
  ],
  "price": {
-  "close": 77400.0,
-  "r1m": -0.08185053380782914,
-  "r3m": -0.3990683229813664,
-  "pos52": 0.09634055265123226,
+  "close": 75400.0,
+  "r1m": -0.07028360049321825,
+  "r3m": -0.39193548387096777,
+  "pos52": 0.08140403286034353,
   "hi52": 198400.0,
   "lo52": 64500.0,
-  "vol20": 388664.95,
-  "last_date": "2026-12-15"
+  "vol20": 391482.45,
+  "last_date": "2026-12-16"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 86189.0,
-  "per": 19.64,
-  "pbr": 0.96,
-  "dividend_yield": 0.01,
+  "market_cap_eok": 83962.0,
+  "per": 19.14,
+  "pbr": 0.94,
+  "dividend_yield": 0.0103,
   "roe": 0.0518,
   "debt_ratio": 1.4953,
   "op_margin": 0.0355,
-  "cns_per": 19.8,
+  "cns_per": 19.29,
   "cns_eps": 3909.0,
   "target": 134682.0,
   "recomm": 3.95
@@ -1076,72 +1076,75 @@
  "news": [
   {
    "date": "2026-12-16",
-   "time": "07:07",
-   "title": "현대·삼성 이어 GS도 ‘10조 클럽’ 눈 앞…‘압여목성’이 판 키웠다...",
+   "time": "11:35",
+   "title": "영광군수 몽니에 5조 해상풍력 사업 표류…상경 투쟁 나선 군민들",
    "source": "서울경제",
-   "summary": "GS건설(006360)이 연내 도시정비사업 수주액 10조 원을 넘어설 전망이다. 현대건설(000720)과 삼성물산(028260)에 이어 GS건설까지 합류하면서 지난해 현대건설이 업계 최초로 달성한 ‘10조 클럽’은 1년 만에 세 곳으로 확대될 것으로 보인다....",
-   "url": "https://n.news.naver.com/mnews/article/011/0004693261",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%81%EA%B4%91%EA%B5%B0%EC%88%98%20%EB%AA%BD%EB%8B%88%EC%97%90%205%EC%A1%B0%20%ED%95%B4%EC%83%81%ED%92%8D%EB%A0%A5%20%EC%82%AC%EC%97%85%20%ED%91%9C%EB%A5%98%E2%80%A6%EC%83%81%EA%B2%BD%20%ED%88%AC%EC%9F%81%20%EB%82%98%EC%84%A0%20%EA%B5%B0%EB%AF%BC%EB%93%A4",
    "impact": "중립",
-   "auto": true
+   "auto": true,
+   "kind": "뉴스"
   },
   {
    "date": "2026-12-16",
-   "time": "07:00",
-   "title": "[2026 건설실록②] 압구정에 승부 건 현대건설…강남 재건축 강자 입증",
-   "source": "아이뉴스24",
-   "summary": "건설사의 한 해는 흔히 수주액과 시공능력평가 순위로 기록된다. 숫자만으로는 어느 현장에 역량을 모았는지, 어떤 사업을 줄이고 어디에 새로 투자했는지 읽기 어렵다. 현장의 안전을 다시 세우는 일처럼 실적에 앞서 짚어야 할 과제도 있다. 연말...",
-   "url": "https://n.news.naver.com/mnews/article/031/0001084352",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-15",
-   "time": null,
-   "title": "기타경영사항(자율공시) (배당기준일 변경 안내)",
-   "source": "DART 공시",
-   "summary": "현대건설",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215800840",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-12-15",
-   "time": null,
-   "title": "주주명부폐쇄기간또는기준일설정",
-   "source": "DART 공시",
-   "summary": "현대건설",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215800794",
+   "time": "11:08",
+   "title": "오전장★테마동향",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EC%A0%84%EC%9E%A5%E2%98%85%ED%85%8C%EB%A7%88%EB%8F%99%ED%96%A5",
    "impact": "중립",
    "auto": true,
-   "kind": "공시"
+   "kind": "뉴스"
   },
   {
-   "date": "2026-12-15",
-   "time": null,
-   "title": "주식등의대량보유상황보고서(약식)",
-   "source": "DART 공시",
-   "summary": "국민연금공단",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000025",
+   "date": "2026-12-16",
+   "time": "11:00",
+   "title": "LH·서울시, 공공공사 안전평가 최하위…건설사 최고등급은 호반산업뿐",
+   "source": "아시아 경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=LH%C2%B7%EC%84%9C%EC%9A%B8%EC%8B%9C%2C%20%EA%B3%B5%EA%B3%B5%EA%B3%B5%EC%82%AC%20%EC%95%88%EC%A0%84%ED%8F%89%EA%B0%80%20%EC%B5%9C%ED%95%98%EC%9C%84%E2%80%A6%EA%B1%B4%EC%84%A4%EC%82%AC%20%EC%B5%9C%EA%B3%A0%EB%93%B1%EA%B8%89%EC%9D%80%20%ED%98%B8%EB%B0%98%EC%82%B0%EC%97%85%EB%BF%90",
    "impact": "중립",
    "auto": true,
-   "kind": "공시"
+   "kind": "뉴스"
   },
   {
-   "date": "2026-12-15",
-   "time": "18:54",
-   "title": "현대건설, 디에이치 입주민에 자산관리 서비스",
-   "source": "파이낸셜뉴스",
-   "summary": "현대건설이 하이엔드 브랜드 '디에이치' 입주민을 위한 주거 서비스에 자산관리를 더한다. 15일 현대건설에 따르면 H 컬처클럽은 회사의 미래 주거 솔루션 '네오 리빙(NEO LIVING)'을 구현하는 서비스다. 분야별 전문기업의 콘텐츠를 단지 커뮤니티...",
-   "url": "https://n.news.naver.com/mnews/article/014/0005619735",
-   "impact": "중립",
-   "auto": true
+   "date": "2026-12-16",
+   "time": "09:59",
+   "title": "[특징주] 공정위 조사·주택경기 악화에 건설주 약세?현대건설 5%↓",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%8A%B9%EC%A7%95%EC%A3%BC%5D%20%EA%B3%B5%EC%A0%95%EC%9C%84%20%EC%A1%B0%EC%82%AC%C2%B7%EC%A3%BC%ED%83%9D%EA%B2%BD%EA%B8%B0%20%EC%95%85%ED%99%94%EC%97%90%20%EA%B1%B4%EC%84%A4%EC%A3%BC%20%EC%95%BD%EC%84%B8%3F%ED%98%84%EB%8C%80%EA%B1%B4%EC%84%A4%205%25%E2%86%93",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "09:48",
+   "title": "[특징주] 건설주, 공정위 담합\u001a리베이트 의혹 조사에 약세",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%8A%B9%EC%A7%95%EC%A3%BC%5D%20%EA%B1%B4%EC%84%A4%EC%A3%BC%2C%20%EA%B3%B5%EC%A0%95%EC%9C%84%20%EB%8B%B4%ED%95%A9%1A%EB%A6%AC%EB%B2%A0%EC%9D%B4%ED%8A%B8%20%EC%9D%98%ED%98%B9%20%EC%A1%B0%EC%82%AC%EC%97%90%20%EC%95%BD%EC%84%B8",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "09:30",
+   "title": "코스피 하락률 상위 50종목",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%ED%95%98%EB%9D%BD%EB%A5%A0%20%EC%83%81%EC%9C%84%2050%EC%A2%85%EB%AA%A9",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
   }
  ],
  "code": "000720",
  "name": "현대건설",
  "market": "KOSPI",
- "as_of": "2026-12-15",
+ "as_of": "2026-12-16",
  "disclosures": [
   {
    "date": "2026-12-15",
@@ -1169,14 +1172,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-17",
-   -8687.0,
-   -45205.0,
-   52439.0,
-   76600.0,
-   0.26280000000000003
-  ],
   [
    "2026-11-18",
    48233.0,
@@ -1328,6 +1323,14 @@
    -13782.0,
    80100.0,
    0.2661
+  ],
+  [
+   "2026-12-15",
+   -42628.0,
+   6263.0,
+   102608.0,
+   77300.0,
+   0.2652
   ]
  ],
  "tracked": true

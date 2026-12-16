@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-08",
-   352409.0
-  ],
-  [
    "2025-12-09",
    351639.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-15",
-   179300.0
+   178700.0
+  ],
+  [
+   "2026-12-16",
+   177000.0
   ]
  ],
  "price": {
-  "close": 179300.0,
-  "r1m": 0.011851015801354503,
-  "r3m": -0.31434034416826007,
-  "pos52": 0.10528797045650978,
+  "close": 177000.0,
+  "r1m": 0.03327495621716281,
+  "r3m": -0.3099415204678363,
+  "pos52": 0.09625206254419738,
   "hi52": 407040.0,
   "lo52": 152500.0,
-  "vol20": 482141.25,
-  "last_date": "2026-12-15"
+  "vol20": 480044.2,
+  "last_date": "2026-12-16"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 124918.0,
-  "per": 59.23,
-  "pbr": 23.15,
+  "market_cap_eok": 123316.0,
+  "per": 58.47,
+  "pbr": 22.85,
   "dividend_yield": 0.0016,
   "roe": 0.46299999999999997,
   "debt_ratio": 0.35719999999999996,
   "op_margin": 0.6586,
-  "cns_per": 45.57,
+  "cns_per": 44.98,
   "cns_eps": 3935.0,
   "target": 391667.0,
   "recomm": 4.0
@@ -1074,6 +1074,61 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-16",
+   "time": null,
+   "title": "[기재정정]증권신고서(합병)",
+   "source": "DART 공시",
+   "summary": "알테오젠",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000271",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "11:11",
+   "title": "코스피, 장중 1% 이내로 낙폭 축소해 4,900대…코스닥 1%대↓",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%EC%A4%91%201%25%20%EC%9D%B4%EB%82%B4%EB%A1%9C%20%EB%82%99%ED%8F%AD%20%EC%B6%95%EC%86%8C%ED%95%B4%204%2C900%EB%8C%80%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%201%25%EB%8C%80%E2%86%93",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "09:29",
+   "title": "코스피, 美 추가 긴축 우려에 4900선 붕괴…SK하이닉스 4%대 급락 [투자360]",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%E7%BE%8E%20%EC%B6%94%EA%B0%80%20%EA%B8%B4%EC%B6%95%20%EC%9A%B0%EB%A0%A4%EC%97%90%204900%EC%84%A0%20%EB%B6%95%EA%B4%B4%E2%80%A6SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%204%25%EB%8C%80%20%EA%B8%89%EB%9D%BD%20%5B%ED%88%AC%EC%9E%90360%5D",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "09:28",
+   "title": "코스피 2%대 하락, 장중 또 5천피 아래로…코스닥 1%대↓(종합)",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%202%25%EB%8C%80%20%ED%95%98%EB%9D%BD%2C%20%EC%9E%A5%EC%A4%91%20%EB%98%90%205%EC%B2%9C%ED%94%BC%20%EC%95%84%EB%9E%98%EB%A1%9C%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%201%25%EB%8C%80%E2%86%93%28%EC%A2%85%ED%95%A9%29",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "09:21",
+   "title": "미국 기준금리 눈치에 발 빼는 외국인...4800피 '미끌'",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%AF%B8%EA%B5%AD%20%EA%B8%B0%EC%A4%80%EA%B8%88%EB%A6%AC%20%EB%88%88%EC%B9%98%EC%97%90%20%EB%B0%9C%20%EB%B9%BC%EB%8A%94%20%EC%99%B8%EA%B5%AD%EC%9D%B8...4800%ED%94%BC%20%27%EB%AF%B8%EB%81%8C%27",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-16",
    "time": "08:16",
@@ -1084,108 +1139,21 @@
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "18:35",
-   "title": "15일, 기관 코스닥에서 심텍(-0.51%), 엔키화이트햇(+1.37%) 등 순매도",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=15%EC%9D%BC%2C%20%EA%B8%B0%EA%B4%80%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EC%8B%AC%ED%85%8D%28-0.51%25%29%2C%20%EC%97%94%ED%82%A4%ED%99%94%EC%9D%B4%ED%8A%B8%ED%96%87%28%2B1.37%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EB%8F%84",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "18:35",
-   "title": "15일, 외국인 코스닥에서 에이비엘바이오(-1.14%), 안랩(+3.19%) 등 순매도",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=15%EC%9D%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EC%97%90%EC%9D%B4%EB%B9%84%EC%97%98%EB%B0%94%EC%9D%B4%EC%98%A4%28-1.14%25%29%2C%20%EC%95%88%EB%9E%A9%28%2B3.19%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EB%8F%84",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "16:18",
-   "title": "외국인 8일간 10.5조 ‘팔자’…코스피 2.36% 급락, 5000선 턱걸이 [투자360]",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EC%9D%B8%208%EC%9D%BC%EA%B0%84%2010.5%EC%A1%B0%20%E2%80%98%ED%8C%94%EC%9E%90%E2%80%99%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%202.36%25%20%EA%B8%89%EB%9D%BD%2C%205000%EC%84%A0%20%ED%84%B1%EA%B1%B8%EC%9D%B4%20%5B%ED%88%AC%EC%9E%90360%5D",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "15:48",
-   "title": "코스피 장중 4900 붕괴 후 반등…2.36% 내린 5010 마감",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%9E%A5%EC%A4%91%204900%20%EB%B6%95%EA%B4%B4%20%ED%9B%84%20%EB%B0%98%EB%93%B1%E2%80%A62.36%25%20%EB%82%B4%EB%A6%B0%205010%20%EB%A7%88%EA%B0%90",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "15:32",
-   "title": "[마켓뷰] AI 투자 불안에 경기 침체 우려까지… 코스피 5000선 턱걸이",
-   "source": "조선경제i",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%A7%88%EC%BC%93%EB%B7%B0%5D%20AI%20%ED%88%AC%EC%9E%90%20%EB%B6%88%EC%95%88%EC%97%90%20%EA%B2%BD%EA%B8%B0%20%EC%B9%A8%EC%B2%B4%20%EC%9A%B0%EB%A0%A4%EA%B9%8C%EC%A7%80%E2%80%A6%20%EC%BD%94%EC%8A%A4%ED%94%BC%205000%EC%84%A0%20%ED%84%B1%EA%B1%B8%EC%9D%B4",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "196170",
  "name": "알테오젠",
  "market": "KOSDAQ GLOBAL",
- "as_of": "2026-12-15",
+ "as_of": "2026-12-16",
  "disclosures": [
   {
-   "date": "2026-12-07",
-   "title": "(주)알테오젠 (정정)회사합병 결정(소규모합병)",
-   "id": 216846553
-  },
-  {
-   "date": "2026-11-27",
-   "title": "(주)알테오젠 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(상승)",
-   "id": 206007503
-  },
-  {
-   "date": "2026-11-26",
-   "title": "(주)알테오젠 투자판단 관련 주요경영사항(ALTB4 라이선스 계약 파트너사 MSD로부터 판매 마일스톤 수령 예정)",
-   "id": 203257828
-  },
-  {
-   "date": "2026-11-20",
-   "title": "(주)알테오젠 (정정)전환주식의 전환가액 조정",
-   "id": 197674029
-  },
-  {
-   "date": "2026-11-20",
-   "title": "(주)알테오젠 전환주식의 전환가액 조정",
-   "id": 197332527
-  },
-  {
-   "date": "2026-11-19",
-   "title": "(주)알테오젠 추가상장(주식매수선택권행사)",
-   "id": 195859913
+   "date": "2026-12-16",
+   "title": "[기재정정]증권신고서(합병)",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000271",
+   "impact": "중립"
   }
  ],
  "flows": [
-  [
-   "2026-11-17",
-   18467.0,
-   44353.0,
-   -62459.0,
-   172800.0,
-   0.1699
-  ],
   [
    "2026-11-18",
    -6889.0,
@@ -1337,6 +1305,14 @@
    -211323.0,
    183600.0,
    0.17079999999999998
+  ],
+  [
+   "2026-12-15",
+   -47807.0,
+   -29729.0,
+   76933.0,
+   178700.0,
+   0.1697
   ]
  ],
  "tracked": true

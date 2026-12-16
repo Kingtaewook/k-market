@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-08",
-   1616460.0
-  ],
-  [
    "2025-12-09",
    1647221.0
   ],
@@ -999,17 +995,21 @@
   [
    "2026-12-15",
    1425000.0
+  ],
+  [
+   "2026-12-16",
+   1400000.0
   ]
  ],
  "price": {
-  "close": 1425000.0,
-  "r1m": 0.009922041105598911,
-  "r3m": 0.01920176118064343,
-  "pos52": 0.3346703922580394,
+  "close": 1400000.0,
+  "r1m": -0.010600706713780883,
+  "r3m": 0.004172336056313952,
+  "pos52": 0.30424581114367216,
   "hi52": 1971704.0,
   "lo52": 1150000.0,
-  "vol20": 60806.95,
-  "last_date": "2026-12-15"
+  "vol20": 61463.0,
+  "last_date": "2026-12-16"
  },
  "quarters": [
   {
@@ -1059,13 +1059,13 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 691994.0,
-  "per": 38.73,
-  "pbr": 7.65,
+  "market_cap_eok": 679853.0,
+  "per": 38.05,
+  "pbr": 7.51,
   "roe": 0.1726,
   "debt_ratio": 0.4581,
   "op_margin": 0.42950000000000005,
-  "cns_per": 36.38,
+  "cns_per": 35.74,
   "cns_eps": 39168.0,
   "target": 1944444.0,
   "recomm": 4.0
@@ -1075,63 +1075,65 @@
  "news": [
   {
    "date": "2026-12-16",
-   "time": "07:00",
-   "title": "[2026 바이오 10대 뉴스] 글로벌 기술수출 가속…CDMO 영토 확장·신약 경쟁 본격화",
+   "time": "15:09",
+   "title": "'이직하며 영업비밀 유출' 前삼바 직원, 2심서 형량 늘어",
+   "source": "연합뉴스",
+   "summary": "징역 2년 6개월에 집행유예 4년 선고… 57건 중 8건 국가핵심기술 인정 삼성바이오로직스에서 롯데바이오로직스로 이직하면서 영업비밀을 유출한 직원이 항소심에서 징역형은 늘었으나 집행유예는 1심과 같은 형량을 선고받았다. 인천지법 형사항소4...",
+   "url": "https://n.news.naver.com/mnews/article/001/0016503096",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-16",
+   "time": "14:08",
+   "title": "오후장 기술적 분석 특징주 B(코스피)",
    "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B2026%20%EB%B0%94%EC%9D%B4%EC%98%A4%2010%EB%8C%80%20%EB%89%B4%EC%8A%A4%5D%20%EA%B8%80%EB%A1%9C%EB%B2%8C%20%EA%B8%B0%EC%88%A0%EC%88%98%EC%B6%9C%20%EA%B0%80%EC%86%8D%E2%80%A6CDMO%20%EC%98%81%ED%86%A0%20%ED%99%95%EC%9E%A5%C2%B7%EC%8B%A0%EC%95%BD%20%EA%B2%BD%EC%9F%81%20%EB%B3%B8%EA%B2%A9%ED%99%94",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%ED%9B%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-15",
-   "time": "19:58",
-   "title": "[K-빅바이오 동행]⑤ 삼성·셀트리온, 국산기술에 후속 사업화 기회",
-   "source": "블로터",
-   "summary": "삼성바이오로직스와 셀트리온이 국내 기술기업에 후속 사업화 기회를 제공한다. 양사에 각각 실험 자동화 장비와 의약품 운송장비를 공급한 스타트업이 상대 기업에서도 기술검증 기회를 확보했다. 양사는 제품개발 단계부터 사업현장에 필요한...",
-   "url": "https://n.news.naver.com/mnews/article/293/0000094835",
-   "impact": "중립",
-   "auto": true
+   "date": "2026-12-16",
+   "time": "13:44",
+   "title": "반등한 코스피, 5000선 회복…코스닥지수는 하락",
+   "source": "이데일리",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B0%98%EB%93%B1%ED%95%9C%20%EC%BD%94%EC%8A%A4%ED%94%BC%2C%205000%EC%84%A0%20%ED%9A%8C%EB%B3%B5%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%A7%80%EC%88%98%EB%8A%94%20%ED%95%98%EB%9D%BD",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
   },
   {
-   "date": "2026-12-15",
-   "time": "19:04",
-   "title": "중기부·K바이오 앵커기업, 스타트업 투자 유치까지 돕는다",
-   "source": "파이낸셜",
+   "date": "2026-12-16",
+   "time": "13:34",
+   "title": "美 금리인상 우려에 하락했던 코스피, '상승 반전'…5000 회복",
+   "source": "머니투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A4%91%EA%B8%B0%EB%B6%80%C2%B7K%EB%B0%94%EC%9D%B4%EC%98%A4%20%EC%95%B5%EC%BB%A4%EA%B8%B0%EC%97%85%2C%20%EC%8A%A4%ED%83%80%ED%8A%B8%EC%97%85%20%ED%88%AC%EC%9E%90%20%EC%9C%A0%EC%B9%98%EA%B9%8C%EC%A7%80%20%EB%8F%95%EB%8A%94%EB%8B%A4",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E7%BE%8E%20%EA%B8%88%EB%A6%AC%EC%9D%B8%EC%83%81%20%EC%9A%B0%EB%A0%A4%EC%97%90%20%ED%95%98%EB%9D%BD%ED%96%88%EB%8D%98%20%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%27%EC%83%81%EC%8A%B9%20%EB%B0%98%EC%A0%84%27%E2%80%A65000%20%ED%9A%8C%EB%B3%B5",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "12:08",
+   "title": "오전장 기술적 분석 특징주 B(코스피)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EC%A0%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-15",
-   "time": "17:45",
-   "title": "K바이오 ‘원팀’…삼성바이오·셀트리온, 스타트업과 맞손",
-   "source": "국민일보",
-   "summary": "삼성바이오로직스와 셀트리온 등 국내 주요 바이오 기업들이 벤처·스타트업과 손잡고 기술을 검증하고 공동 연구개발을 추진한다. 대·중견기업이 필요한 기술을 제시하면 이를 가진 스타트업을 찾아 연결하고, 연구 장비 공동 활용과 투자 유치도...",
-   "url": "https://n.news.naver.com/mnews/article/005/0001891425",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-15",
-   "time": "17:29",
-   "title": "공장인수 넘어 현지 생산 … K바이오 美인력 확보전",
-   "source": "매일경제",
-   "summary": "삼성바이오·셀트리온·롯바 생산시설 40여건 채용 공고 미국 바이오의약품 생산시설을 잇달아 사들인 국내 바이오 기업들이 현지 전문인력 확보에 나서고 있다. 그동안 미국 공장 인수가 관세 리스크 대응과 현지 생산거점 선점에 초점이 맞춰져...",
-   "url": "https://n.news.naver.com/mnews/article/009/0005778267",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-15",
-   "time": "17:04",
-   "title": "증시요약(1) - 코스피 마감시황",
-   "source": "인포스탁",
+   "date": "2026-12-16",
+   "time": "12:04",
+   "title": "코스피, 장중 강보합 전환 5,000선 회복…코스닥 1%대↓(종합)",
+   "source": "연합뉴스",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%8B%9C%EC%9A%94%EC%95%BD%281%29%20-%20%EC%BD%94%EC%8A%A4%ED%94%BC%20%EB%A7%88%EA%B0%90%EC%8B%9C%ED%99%A9",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%EC%A4%91%20%EA%B0%95%EB%B3%B4%ED%95%A9%20%EC%A0%84%ED%99%98%205%2C000%EC%84%A0%20%ED%9A%8C%EB%B3%B5%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%201%25%EB%8C%80%E2%86%93%28%EC%A2%85%ED%95%A9%29",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
@@ -1140,7 +1142,7 @@
  "code": "207940",
  "name": "삼성바이오로직스",
  "market": "KOSPI",
- "as_of": "2026-12-15",
+ "as_of": "2026-12-16",
  "disclosures": [
   {
    "date": "2026-11-25",
@@ -1174,14 +1176,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-17",
-   -7440.0,
-   11967.0,
-   -4511.0,
-   1400000.0,
-   0.1253
-  ],
   [
    "2026-11-18",
    -4225.0,
@@ -1333,6 +1327,14 @@
    -18907.0,
    1513000.0,
    0.1252
+  ],
+  [
+   "2026-12-15",
+   -21745.0,
+   6491.0,
+   14397.0,
+   1425000.0,
+   0.1245
   ]
  ],
  "tracked": true

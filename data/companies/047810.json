@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-08",
-   110000.0
-  ],
-  [
    "2025-12-09",
    109000.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-15",
-   99600.0
+   99300.0
+  ],
+  [
+   "2026-12-16",
+   98000.0
   ]
  ],
  "price": {
-  "close": 99600.0,
-  "r1m": -0.04688995215311009,
-  "r3m": -0.22969837587006958,
-  "pos52": 0.05310457516339869,
+  "close": 98000.0,
+  "r1m": -0.08496732026143794,
+  "r3m": -0.2222222222222222,
+  "pos52": 0.04003267973856209,
   "hi52": 215500.0,
   "lo52": 93100.0,
-  "vol20": 220629.0,
-  "last_date": "2026-12-15"
+  "vol20": 221977.85,
+  "last_date": "2026-12-16"
  },
  "quarters": [
   {
@@ -1059,16 +1059,16 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 97085.0,
-  "per": 61.1,
-  "pbr": 5.07,
-  "dividend_yield": 0.0049,
+  "market_cap_eok": 95526.0,
+  "per": 60.12,
+  "pbr": 4.99,
+  "dividend_yield": 0.005,
   "roe": 0.086,
   "debt_ratio": 4.5624,
   "op_margin": 0.0746,
-  "cns_per": 47.84,
-  "cns_eps": 2082.0,
-  "target": 158500.0,
+  "cns_per": 47.37,
+  "cns_eps": 2069.0,
+  "target": 157000.0,
   "recomm": 4.0
  },
  "source": "네이버 증권",
@@ -1077,10 +1077,10 @@
   {
    "date": "2026-12-16",
    "time": "06:00",
-   "title": "[K-방산 대전환, 글로벌 4강으로] ③ 6세대 전투기 경쟁 본격화…K-항공방산, 몸집 키워야",
+   "title": "[K-방산 대전환, 글로벌 4강으로] ③6세대 전투기 경쟁 본격화…K-항공방산, 몸집 키워야",
    "source": "뉴스핌",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5BK-%EB%B0%A9%EC%82%B0%20%EB%8C%80%EC%A0%84%ED%99%98%2C%20%EA%B8%80%EB%A1%9C%EB%B2%8C%204%EA%B0%95%EC%9C%BC%EB%A1%9C%5D%20%E2%91%A2%206%EC%84%B8%EB%8C%80%20%EC%A0%84%ED%88%AC%EA%B8%B0%20%EA%B2%BD%EC%9F%81%20%EB%B3%B8%EA%B2%A9%ED%99%94%E2%80%A6K-%ED%95%AD%EA%B3%B5%EB%B0%A9%EC%82%B0%2C%20%EB%AA%B8%EC%A7%91%20%ED%82%A4%EC%9B%8C%EC%95%BC",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5BK-%EB%B0%A9%EC%82%B0%20%EB%8C%80%EC%A0%84%ED%99%98%2C%20%EA%B8%80%EB%A1%9C%EB%B2%8C%204%EA%B0%95%EC%9C%BC%EB%A1%9C%5D%20%E2%91%A26%EC%84%B8%EB%8C%80%20%EC%A0%84%ED%88%AC%EA%B8%B0%20%EA%B2%BD%EC%9F%81%20%EB%B3%B8%EA%B2%A9%ED%99%94%E2%80%A6K-%ED%95%AD%EA%B3%B5%EB%B0%A9%EC%82%B0%2C%20%EB%AA%B8%EC%A7%91%20%ED%82%A4%EC%9B%8C%EC%95%BC",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
@@ -1120,10 +1120,10 @@
   {
    "date": "2026-12-15",
    "time": "06:02",
-   "title": "[K-방산 대전환, 글로벌 4강으로] ② 글로벌 방산, 무기 경쟁서 자본 경쟁으로…K-방산도 체급 키워야",
+   "title": "[K-방산 대전환, 글로벌 4강으로] ②글로벌 방산, 무기 경쟁서 자본 경쟁으로…K-방산도 체급 키워야",
    "source": "뉴스핌",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5BK-%EB%B0%A9%EC%82%B0%20%EB%8C%80%EC%A0%84%ED%99%98%2C%20%EA%B8%80%EB%A1%9C%EB%B2%8C%204%EA%B0%95%EC%9C%BC%EB%A1%9C%5D%20%E2%91%A1%20%EA%B8%80%EB%A1%9C%EB%B2%8C%20%EB%B0%A9%EC%82%B0%2C%20%EB%AC%B4%EA%B8%B0%20%EA%B2%BD%EC%9F%81%EC%84%9C%20%EC%9E%90%EB%B3%B8%20%EA%B2%BD%EC%9F%81%EC%9C%BC%EB%A1%9C%E2%80%A6K-%EB%B0%A9%EC%82%B0%EB%8F%84%20%EC%B2%B4%EA%B8%89%20%ED%82%A4%EC%9B%8C%EC%95%BC",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5BK-%EB%B0%A9%EC%82%B0%20%EB%8C%80%EC%A0%84%ED%99%98%2C%20%EA%B8%80%EB%A1%9C%EB%B2%8C%204%EA%B0%95%EC%9C%BC%EB%A1%9C%5D%20%E2%91%A1%EA%B8%80%EB%A1%9C%EB%B2%8C%20%EB%B0%A9%EC%82%B0%2C%20%EB%AC%B4%EA%B8%B0%20%EA%B2%BD%EC%9F%81%EC%84%9C%20%EC%9E%90%EB%B3%B8%20%EA%B2%BD%EC%9F%81%EC%9C%BC%EB%A1%9C%E2%80%A6K-%EB%B0%A9%EC%82%B0%EB%8F%84%20%EC%B2%B4%EA%B8%89%20%ED%82%A4%EC%9B%8C%EC%95%BC",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
@@ -1143,7 +1143,7 @@
  "code": "047810",
  "name": "한국항공우주",
  "market": "KOSPI",
- "as_of": "2026-12-15",
+ "as_of": "2026-12-16",
  "disclosures": [
   {
    "date": "2026-12-14",
@@ -1153,14 +1153,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-17",
-   -41588.0,
-   29164.0,
-   10534.0,
-   102000.0,
-   0.23829999999999998
-  ],
   [
    "2026-11-18",
    -30973.0,
@@ -1312,6 +1304,14 @@
    13215.0,
    101700.0,
    0.23620000000000002
+  ],
+  [
+   "2026-12-15",
+   -56852.0,
+   24826.0,
+   31731.0,
+   99300.0,
+   0.2351
   ]
  ],
  "tracked": true

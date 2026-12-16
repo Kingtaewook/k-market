@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-08",
-   1987000.0
-  ],
-  [
    "2025-12-09",
    1948000.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-15",
-   2078000.0
+   2074000.0
+  ],
+  [
+   "2026-12-16",
+   2127000.0
   ]
  ],
  "price": {
-  "close": 2078000.0,
-  "r1m": 0.14113124656781983,
-  "r3m": -0.23743119266055046,
-  "pos52": 0.18106363356901323,
+  "close": 2127000.0,
+  "r1m": 0.2294797687861272,
+  "r3m": -0.23954236682159458,
+  "pos52": 0.1961266523209345,
   "hi52": 4742000.0,
   "lo52": 1489000.0,
-  "vol20": 54583.15,
-  "last_date": "2026-12-15"
+  "vol20": 55081.2,
+  "last_date": "2026-12-16"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 193764.0,
-  "per": 29.61,
-  "pbr": 7.17,
-  "dividend_yield": 0.0037,
+  "market_cap_eok": 198333.0,
+  "per": 30.31,
+  "pbr": 7.34,
+  "dividend_yield": 0.0036,
   "roe": 0.2683,
   "debt_ratio": 2.0894999999999997,
   "op_margin": 0.1399,
-  "cns_per": 25.32,
+  "cns_per": 25.91,
   "cns_eps": 82077.0,
   "target": 3416667.0,
   "recomm": 4.0
@@ -1074,6 +1074,28 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-16",
+   "time": "15:38",
+   "title": "코스피, AI반도체 저가매수 유입에 5000선 회복 마감",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20AI%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%A0%80%EA%B0%80%EB%A7%A4%EC%88%98%20%EC%9C%A0%EC%9E%85%EC%97%90%205000%EC%84%A0%20%ED%9A%8C%EB%B3%B5%20%EB%A7%88%EA%B0%90",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "09:11",
+   "title": "KB운용 'RISE AI전력인프라', 연초 이후 27% 상승…전력 ETF 1위",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=KB%EC%9A%B4%EC%9A%A9%20%27RISE%20AI%EC%A0%84%EB%A0%A5%EC%9D%B8%ED%94%84%EB%9D%BC%27%2C%20%EC%97%B0%EC%B4%88%20%EC%9D%B4%ED%9B%84%2027%25%20%EC%83%81%EC%8A%B9%E2%80%A6%EC%A0%84%EB%A0%A5%20ETF%201%EC%9C%84",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-15",
    "time": "18:35",
@@ -1117,34 +1139,12 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "11:03",
-   "title": "김정관, 15일 미국행…추가 관세·대미투자 '과제 산적'",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B9%80%EC%A0%95%EA%B4%80%2C%2015%EC%9D%BC%20%EB%AF%B8%EA%B5%AD%ED%96%89%E2%80%A6%EC%B6%94%EA%B0%80%20%EA%B4%80%EC%84%B8%C2%B7%EB%8C%80%EB%AF%B8%ED%88%AC%EC%9E%90%20%27%EA%B3%BC%EC%A0%9C%20%EC%82%B0%EC%A0%81%27",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "09:43",
-   "title": "외인 순매도에 코스피 1%대 약세…코스닥도 하락 전환",
-   "source": "아시아 경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EB%8F%84%EC%97%90%20%EC%BD%94%EC%8A%A4%ED%94%BC%201%25%EB%8C%80%20%EC%95%BD%EC%84%B8%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EB%8F%84%20%ED%95%98%EB%9D%BD%20%EC%A0%84%ED%99%98",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "298040",
  "name": "효성중공업",
  "market": "KOSPI",
- "as_of": "2026-12-15",
+ "as_of": "2026-12-16",
  "disclosures": [
   {
    "date": "2026-12-04",
@@ -1178,14 +1178,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-17",
-   -3275.0,
-   -3692.0,
-   6995.0,
-   1630000.0,
-   0.25079999999999997
-  ],
   [
    "2026-11-18",
    1635.0,
@@ -1337,6 +1329,14 @@
    6776.0,
    2051000.0,
    0.2577
+  ],
+  [
+   "2026-12-15",
+   4447.0,
+   -2035.0,
+   -1650.0,
+   2074000.0,
+   0.2585
   ]
  ],
  "tracked": true

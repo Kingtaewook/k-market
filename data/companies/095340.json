@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-08",
-   110100.0
-  ],
-  [
    "2025-12-09",
    109700.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-15",
-   112000.0
+   111800.0
+  ],
+  [
+   "2026-12-16",
+   114300.0
   ]
  ],
  "price": {
-  "close": 112000.0,
-  "r1m": -0.27178153446033815,
-  "r3m": -0.3903102885138813,
-  "pos52": 0.07955124936257012,
+  "close": 114300.0,
+  "r1m": -0.16569343065693432,
+  "r3m": -0.3984210526315789,
+  "pos52": 0.0912799592044875,
   "hi52": 292500.0,
   "lo52": 96400.0,
-  "vol20": 177050.4,
-  "last_date": "2026-12-15"
+  "vol20": 178380.8,
+  "last_date": "2026-12-16"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 23741.0,
-  "per": 31.12,
-  "pbr": 4.01,
+  "market_cap_eok": 24228.0,
+  "per": 31.76,
+  "pbr": 4.09,
   "dividend_yield": 0.0076,
   "roe": 0.1381,
   "debt_ratio": 0.1207,
   "op_margin": 0.3043,
-  "cns_per": 29.31,
+  "cns_per": 29.91,
   "cns_eps": 3821.0,
   "target": 208000.0,
   "recomm": 4.0
@@ -1074,6 +1074,50 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-16",
+   "time": "12:36",
+   "title": "ISC(095340) 소폭 상승세 +3.03%, 3거래일 연속 상승",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=ISC%28095340%29%20%EC%86%8C%ED%8F%AD%20%EC%83%81%EC%8A%B9%EC%84%B8%20%2B3.03%25%2C%203%EA%B1%B0%EB%9E%98%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%83%81%EC%8A%B9",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "08:56",
+   "title": "[모닝 리포트] 유안타證 \"ISC, CPU·ASIC 수요 폭증…목표가 14만7000원\"",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%AA%A8%EB%8B%9D%20%EB%A6%AC%ED%8F%AC%ED%8A%B8%5D%20%EC%9C%A0%EC%95%88%ED%83%80%E8%AD%89%20%22ISC%2C%20CPU%C2%B7ASIC%20%EC%88%98%EC%9A%94%20%ED%8F%AD%EC%A6%9D%E2%80%A6%EB%AA%A9%ED%91%9C%EA%B0%80%2014%EB%A7%8C7000%EC%9B%90%22",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "08:49",
+   "title": "[리포트 브리핑]ISC, 'CPU·ASIC 비중 40%+, 테스트 시장의 구조적 수혜주' 목표가 147,000원 - 유안타증권",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%A6%AC%ED%8F%AC%ED%8A%B8%20%EB%B8%8C%EB%A6%AC%ED%95%91%5DISC%2C%20%27CPU%C2%B7ASIC%20%EB%B9%84%EC%A4%91%2040%25%2B%2C%20%ED%85%8C%EC%8A%A4%ED%8A%B8%20%EC%8B%9C%EC%9E%A5%EC%9D%98%20%EA%B5%AC%EC%A1%B0%EC%A0%81%20%EC%88%98%ED%98%9C%EC%A3%BC%27%20%EB%AA%A9%ED%91%9C%EA%B0%80%20147%2C00",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "08:48",
+   "title": "\"ISC, 목표가 14.7만…칩 테스트 구조적 수혜\"-유안타",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%22ISC%2C%20%EB%AA%A9%ED%91%9C%EA%B0%80%2014.7%EB%A7%8C%E2%80%A6%EC%B9%A9%20%ED%85%8C%EC%8A%A4%ED%8A%B8%20%EA%B5%AC%EC%A1%B0%EC%A0%81%20%EC%88%98%ED%98%9C%22-%EC%9C%A0%EC%95%88%ED%83%80",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-15",
    "time": null,
@@ -1095,56 +1139,12 @@
    "impact": "주의",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "18:35",
-   "title": "15일, 외국인 코스닥에서 레인보우로보틱스(+7.98%), 루닛(+10.23%) 등 순매수",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=15%EC%9D%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EB%A0%88%EC%9D%B8%EB%B3%B4%EC%9A%B0%EB%A1%9C%EB%B3%B4%ED%8B%B1%EC%8A%A4%28%2B7.98%25%29%2C%20%EB%A3%A8%EB%8B%9B%28%2B10.23%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EC%88%98",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "16:26",
-   "title": "DL이앤씨, ‘e편한세상 센텀 리버루체‘ 분양 중",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=DL%EC%9D%B4%EC%95%A4%EC%94%A8%2C%20%E2%80%98e%ED%8E%B8%ED%95%9C%EC%84%B8%EC%83%81%20%EC%84%BC%ED%85%80%20%EB%A6%AC%EB%B2%84%EB%A3%A8%EC%B2%B4%E2%80%98%20%EB%B6%84%EC%96%91%20%EC%A4%91",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "09:11",
-   "title": "(주)아이에스시 주주명부폐쇄기간 또는 기준일 설정",
-   "source": "코스닥 공시",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EC%95%84%EC%9D%B4%EC%97%90%EC%8A%A4%EC%8B%9C%20%EC%A3%BC%EC%A3%BC%EB%AA%85%EB%B6%80%ED%8F%90%EC%87%84%EA%B8%B0%EA%B0%84%20%EB%98%90%EB%8A%94%20%EA%B8%B0%EC%A4%80%EC%9D%BC%20%EC%84%A4%EC%A0%95",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-11",
-   "time": "18:35",
-   "title": "11일, 외국인 코스닥에서 하나마이크론(-8.74%), 유진테크(-6.61%) 등 순매수",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=11%EC%9D%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%ED%95%98%EB%82%98%EB%A7%88%EC%9D%B4%ED%81%AC%EB%A1%A0%28-8.74%25%29%2C%20%EC%9C%A0%EC%A7%84%ED%85%8C%ED%81%AC%28-6.61%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EC%88%98",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "095340",
  "name": "ISC",
  "market": "KOSDAQ",
- "as_of": "2026-12-15",
+ "as_of": "2026-12-16",
  "disclosures": [
   {
    "date": "2026-12-15",
@@ -1154,14 +1154,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-17",
-   1058.0,
-   -8199.0,
-   7071.0,
-   132000.0,
-   0.25920000000000004
-  ],
   [
    "2026-11-18",
    -6853.0,
@@ -1313,6 +1305,14 @@
    -28032.0,
    110300.0,
    0.26239999999999997
+  ],
+  [
+   "2026-12-15",
+   37449.0,
+   -43914.0,
+   6872.0,
+   111800.0,
+   0.2635
   ]
  ],
  "tracked": true

@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-08",
-   543000.0
-  ],
-  [
    "2025-12-09",
    577000.0
   ],
@@ -999,17 +995,21 @@
   [
    "2026-12-15",
    266000.0
+  ],
+  [
+   "2026-12-16",
+   264000.0
   ]
  ],
  "price": {
-  "close": 266000.0,
-  "r1m": -0.022058823529411797,
-  "r3m": -0.4121546961325967,
-  "pos52": 0.05760151085930123,
+  "close": 264000.0,
+  "r1m": -0.018587360594795488,
+  "r3m": -0.40338983050847455,
+  "pos52": 0.053824362606232294,
   "hi52": 765000.0,
   "lo52": 235500.0,
-  "vol20": 197725.0,
-  "last_date": "2026-12-15"
+  "vol20": 197519.55,
+  "last_date": "2026-12-16"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 279197.0,
-  "per": 11.15,
-  "pbr": 2.73,
-  "dividend_yield": 0.0377,
+  "market_cap_eok": 277098.0,
+  "per": 11.07,
+  "pbr": 2.71,
+  "dividend_yield": 0.0379,
   "roe": 0.2925,
   "debt_ratio": 1.7353999999999998,
   "op_margin": 0.1563,
-  "cns_per": 10.03,
+  "cns_per": 9.95,
   "cns_eps": 26531.0,
   "target": 562522.0,
   "recomm": 4.0
@@ -1075,65 +1075,67 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-15",
-   "time": "21:58",
-   "title": "美 함정 추가 일감 확보하나?…공급망 진입 발판 마련",
-   "source": "KBS",
-   "summary": "[앵커] 올해 3척의 미 해군 함정 MRO 즉 유지·보수·정비 사업을 따낸 HD현대중공업이 연말 추가 일감 확보에 나섭니다. 이와는 별도 국재 조선업계 최초로 미국 국방부의 사이버보안 인증을 획득해 미국 함정 건조 공급망 시장의 진입 발판도...",
-   "url": "https://n.news.naver.com/mnews/article/056/0012313944",
+   "date": "2026-12-16",
+   "time": null,
+   "title": "영업(잠정)실적(공정공시)",
+   "source": "DART 공시",
+   "summary": "HD현대중공업",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801175",
    "impact": "중립",
-   "auto": true
+   "auto": true,
+   "kind": "공시"
   },
   {
-   "date": "2026-12-15",
-   "time": "18:36",
-   "title": "K조선 수주액 HD현대·삼성重·한화오션 순… 고부가 선종이 성적 갈랐...",
-   "source": "디지털타임스",
-   "summary": "국내 조선 빅3(HD현대중공업, 한화오션, 삼성중공업)가 호황을 맞아 수주 목표를 채울 것으로 전망하는 가운데, 올해 연말까지 추가 수주가 없다면 삼성중공업의 누적 수주액이 한화오션의 누적 수주액을 앞지를 전망이다. 한화오션은 초대형...",
-   "url": "https://n.news.naver.com/mnews/article/029/0003064681",
+   "date": "2026-12-16",
+   "time": null,
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "source": "DART 공시",
+   "summary": "HD현대중공업",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800451",
    "impact": "긍정",
-   "auto": true
+   "auto": true,
+   "kind": "공시"
   },
   {
-   "date": "2026-12-15",
-   "time": "16:52",
-   "title": "삼성중공업도 미 해군 함정 정비 자격 확보…조선 3사 MRO 수주전",
-   "source": "한겨레",
-   "summary": "삼성중공업이 미국 해군 전투함 정비 사업에 입찰할 수 있는 자격을 확보했다. 에이치디(HD)현대중공업과 한화오션에 이어 삼성중공업까지 미 해군과 함정정비협약을 체결하면서 한·미 조선 협력 프로젝트 ‘마스가’(MASGA)의 주요 분야인 함정 유지...",
-   "url": "https://n.news.naver.com/mnews/article/028/0002836960",
-   "impact": "긍정",
-   "auto": true
+   "date": "2026-12-16",
+   "time": "15:41",
+   "title": "에이치디현대중공업(주) 영업(잠정)실적(공정공시)",
+   "source": "거래소 공시",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%90%EC%9D%B4%EC%B9%98%EB%94%94%ED%98%84%EB%8C%80%EC%A4%91%EA%B3%B5%EC%97%85%28%EC%A3%BC%29%20%EC%98%81%EC%97%85%28%EC%9E%A0%EC%A0%95%29%EC%8B%A4%EC%A0%81%28%EA%B3%B5%EC%A0%95%EA%B3%B5%EC%8B%9C%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
   },
   {
-   "date": "2026-12-15",
-   "time": "16:50",
-   "title": "HD현대중공업, 잇따른 사망사고에 특별감독… 798건 법 위반 적발",
+   "date": "2026-12-16",
+   "time": "15:25",
+   "title": "국내 항만 하역장비 57%가 중국산…\"공급망·보안도 따져야\"",
    "source": "뉴스핌",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=HD%ED%98%84%EB%8C%80%EC%A4%91%EA%B3%B5%EC%97%85%2C%20%EC%9E%87%EB%94%B0%EB%A5%B8%20%EC%82%AC%EB%A7%9D%EC%82%AC%EA%B3%A0%EC%97%90%20%ED%8A%B9%EB%B3%84%EA%B0%90%EB%8F%85%E2%80%A6%20798%EA%B1%B4%20%EB%B2%95%20%EC%9C%84%EB%B0%98%20%EC%A0%81%EB%B0%9C",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B5%AD%EB%82%B4%20%ED%95%AD%EB%A7%8C%20%ED%95%98%EC%97%AD%EC%9E%A5%EB%B9%84%2057%25%EA%B0%80%20%EC%A4%91%EA%B5%AD%EC%82%B0%E2%80%A6%22%EA%B3%B5%EA%B8%89%EB%A7%9D%C2%B7%EB%B3%B4%EC%95%88%EB%8F%84%20%EB%94%B0%EC%A0%B8%EC%95%BC%22",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-15",
-   "time": "16:34",
-   "title": "조선3사 모두 '원자력 기술-美 MRO 자격' 확보했다",
-   "source": "파이낸셜",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A1%B0%EC%84%A03%EC%82%AC%20%EB%AA%A8%EB%91%90%20%27%EC%9B%90%EC%9E%90%EB%A0%A5%20%EA%B8%B0%EC%88%A0-%E7%BE%8E%20MRO%20%EC%9E%90%EA%B2%A9%27%20%ED%99%95%EB%B3%B4%ED%96%88%EB%8B%A4",
+   "date": "2026-12-16",
+   "time": "11:48",
+   "title": "HD현대, 30대 그룹 CEO 경영평가 1위",
+   "source": "헤럴드경제",
+   "summary": "국내 대기업 최고경영자(CEO)의 경영 성적을 평가한 결과 HD현대가 그룹별 평균 점수 1위를 차지했다. HD현대 조선 계열사인 HD현대중공업의 이상균 대표이사 부회장은 CEO 중에서 최고 점수를 받았다. 16일 기업분석연구소 리더스인덱스에...",
+   "url": "https://n.news.naver.com/mnews/article/016/0002737789",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
+   "auto": true
   },
   {
-   "date": "2026-12-15",
-   "time": "15:43",
-   "title": "정기선, 李대통령과 페루행..잠수함 '잭팟' 기대감",
-   "source": "파이낸셜",
+   "date": "2026-12-16",
+   "time": "11:20",
+   "title": "에이치디현대중공업(주) (정정)단일판매ㆍ공급계약체결",
+   "source": "거래소 공시",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A0%95%EA%B8%B0%EC%84%A0%2C%20%EF%A7%A1%EB%8C%80%ED%86%B5%EB%A0%B9%EA%B3%BC%20%ED%8E%98%EB%A3%A8%ED%96%89..%EC%9E%A0%EC%88%98%ED%95%A8%20%27%EC%9E%AD%ED%8C%9F%27%20%EA%B8%B0%EB%8C%80%EA%B0%90",
-   "impact": "중립",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%90%EC%9D%B4%EC%B9%98%EB%94%94%ED%98%84%EB%8C%80%EC%A4%91%EA%B3%B5%EC%97%85%28%EC%A3%BC%29%20%28%EC%A0%95%EC%A0%95%29%EB%8B%A8%EC%9D%BC%ED%8C%90%EB%A7%A4%E3%86%8D%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD%EC%B2%B4%EA%B2%B0",
+   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1141,8 +1143,20 @@
  "code": "329180",
  "name": "HD현대중공업",
  "market": "KOSPI",
- "as_of": "2026-12-15",
+ "as_of": "2026-12-16",
  "disclosures": [
+  {
+   "date": "2026-12-16",
+   "title": "영업(잠정)실적(공정공시)",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801175",
+   "impact": "중립"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800451",
+   "impact": "긍정"
+  },
   {
    "date": "2026-12-11",
    "title": "동일인등출자계열회사와의상품ㆍ용역거래",
@@ -1157,14 +1171,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-17",
-   5165.0,
-   -4237.0,
-   -1342.0,
-   254500.0,
-   0.1393
-  ],
   [
    "2026-11-18",
    17455.0,
@@ -1316,6 +1322,14 @@
    -9038.0,
    267000.0,
    0.13369999999999999
+  ],
+  [
+   "2026-12-15",
+   -21938.0,
+   17244.0,
+   5334.0,
+   266000.0,
+   0.1334
   ]
  ],
  "tracked": true

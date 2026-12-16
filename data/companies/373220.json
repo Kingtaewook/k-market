@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-08",
-   451500.0
-  ],
-  [
    "2025-12-09",
    443500.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-15",
-   348500.0
+   346500.0
+  ],
+  [
+   "2026-12-16",
+   359500.0
   ]
  ],
  "price": {
-  "close": 348500.0,
-  "r1m": 0.07395993836671799,
-  "r3m": -0.04126547455295737,
-  "pos52": 0.29550827423167847,
+  "close": 359500.0,
+  "r1m": 0.13050314465408808,
+  "r3m": -0.019099590723055893,
+  "pos52": 0.3475177304964539,
   "hi52": 497500.0,
   "lo52": 286000.0,
-  "vol20": 685088.45,
-  "last_date": "2026-12-15"
+  "vol20": 687067.5,
+  "last_date": "2026-12-16"
  },
  "quarters": [
   {
@@ -1059,12 +1059,12 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 815490.0,
-  "pbr": 4.33,
+  "market_cap_eok": 841230.0,
+  "pbr": 4.46,
   "roe": -0.1225,
   "debt_ratio": 1.7077,
   "op_margin": 0.08460000000000001,
-  "cns_per": -70.62,
+  "cns_per": -72.85,
   "cns_eps": -4935.0,
   "target": 507571.0,
   "recomm": 3.95
@@ -1074,66 +1074,66 @@
  "news": [
   {
    "date": "2026-12-16",
-   "time": "08:00",
-   "title": "\"연 5.2%부터\" DSR무관하게 대출가능한 『씽크풀스탁론』",
-   "source": "딜사이트",
+   "time": null,
+   "title": "주주명부폐쇄기간또는기준일설정",
+   "source": "DART 공시",
+   "summary": "LG에너지솔루션",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800232",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "15:47",
+   "title": "하락 출발한 코스피, 강보합 마감하며 '오천피' 간신히 사수",
+   "source": "아시아 경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%22%EC%97%B0%205.2%25%EB%B6%80%ED%84%B0%22%20DSR%EB%AC%B4%EA%B4%80%ED%95%98%EA%B2%8C%20%EB%8C%80%EC%B6%9C%EA%B0%80%EB%8A%A5%ED%95%9C%20%E3%80%8E%EC%94%BD%ED%81%AC%ED%92%80%EC%8A%A4%ED%83%81%EB%A1%A0%E3%80%8F",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%98%EB%9D%BD%20%EC%B6%9C%EB%B0%9C%ED%95%9C%20%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EA%B0%95%EB%B3%B4%ED%95%A9%20%EB%A7%88%EA%B0%90%ED%95%98%EB%A9%B0%20%27%EC%98%A4%EC%B2%9C%ED%94%BC%27%20%EA%B0%84%EC%8B%A0%ED%9E%88%20%EC%82%AC%EC%88%98",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "15:15",
+   "title": "사이버 공격에 공장도 멈추는데…대구기업 10곳 중 7곳 보안 전담인력...",
+   "source": "매일신문",
+   "summary": "최근 LG에너지솔루션이 사이버 공격 여파로 전 세계 배터리 생산시설 가동을 일시 중단하는 등 산업계 전반에 정보보안에 대한 경각심이 높아지는 가운데 대구지역 기업 10곳 중 7곳은 보안 전담인력조차 갖추지 못한 것으로 나타났다. 16일...",
+   "url": "https://n.news.naver.com/mnews/article/088/0001046249",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-16",
+   "time": "13:44",
+   "title": "반등한 코스피, 5000선 회복…코스닥지수는 하락",
+   "source": "이데일리",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B0%98%EB%93%B1%ED%95%9C%20%EC%BD%94%EC%8A%A4%ED%94%BC%2C%205000%EC%84%A0%20%ED%9A%8C%EB%B3%B5%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%A7%80%EC%88%98%EB%8A%94%20%ED%95%98%EB%9D%BD",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "12:04",
+   "title": "코스피, 장중 강보합 전환 5,000선 회복…코스닥 1%대↓(종합)",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%EC%A4%91%20%EA%B0%95%EB%B3%B4%ED%95%A9%20%EC%A0%84%ED%99%98%205%2C000%EC%84%A0%20%ED%9A%8C%EB%B3%B5%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%201%25%EB%8C%80%E2%86%93%28%EC%A2%85%ED%95%A9%29",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-16",
-   "time": "05:29",
-   "title": "\"EU 전기차 '유럽산' 요건 강화 추진…K배터리에 수주 기회\"흥국證",
-   "source": "파이낸셜",
+   "time": "11:13",
+   "title": "美 AI 냉각 시장 공급 부족…LG전자 진입 기회 커진다",
+   "source": "뉴스핌",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%22EU%20%EC%A0%84%EA%B8%B0%EC%B0%A8%20%27%EC%9C%A0%EB%9F%BD%EC%82%B0%27%20%EC%9A%94%EA%B1%B4%20%EA%B0%95%ED%99%94%20%EC%B6%94%EC%A7%84%E2%80%A6K%EB%B0%B0%ED%84%B0%EB%A6%AC%EC%97%90%20%EC%88%98%EC%A3%BC%20%EA%B8%B0%ED%9A%8C%22%ED%9D%A5%EA%B5%AD%E8%AD%89",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "20:03",
-   "title": "[단독] '셧다운' 전 공격, 이미 두 차례나…'또 당한' LG 엔솔",
-   "source": "JTBC",
-   "summary": "지난주 사이버 공격을 당해 전 세계 공장이 멈춘 LG에너지솔루션이 생산을 재개했습니다. 하지만 그룹 전체가 쓰는 사내 업무망은 여전히 먹통입니다. 그런데 이 사이버 공격 직전에도 두 차례 공격이 더 있었고 이 때문에 정보가 유출됐던 것으로...",
-   "url": "https://n.news.naver.com/mnews/article/437/0000525725",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E7%BE%8E%20AI%20%EB%83%89%EA%B0%81%20%EC%8B%9C%EC%9E%A5%20%EA%B3%B5%EA%B8%89%20%EB%B6%80%EC%A1%B1%E2%80%A6LG%EC%A0%84%EC%9E%90%20%EC%A7%84%EC%9E%85%20%EA%B8%B0%ED%9A%8C%20%EC%BB%A4%EC%A7%84%EB%8B%A4",
    "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-15",
-   "time": "17:50",
-   "title": "외국인 12조 매도보다 더 무섭다…증시서 포착된 '위험 신호'",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EC%9D%B8%2012%EC%A1%B0%20%EB%A7%A4%EB%8F%84%EB%B3%B4%EB%8B%A4%20%EB%8D%94%20%EB%AC%B4%EC%84%AD%EB%8B%A4%E2%80%A6%EC%A6%9D%EC%8B%9C%EC%84%9C%20%ED%8F%AC%EC%B0%A9%EB%90%9C%20%27%EC%9C%84%ED%97%98%20%EC%8B%A0%ED%98%B8%27",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "17:06",
-   "title": "[1215마감체크] 코스피, 외국인 2.8조 매도에 2% 급락...5000선 턱걸이",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B1215%EB%A7%88%EA%B0%90%EC%B2%B4%ED%81%AC%5D%20%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%202.8%EC%A1%B0%20%EB%A7%A4%EB%8F%84%EC%97%90%202%25%20%EA%B8%89%EB%9D%BD...5000%EC%84%A0%20%ED%84%B1%EA%B1%B8%EC%9D%B4",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "16:18",
-   "title": "외국인 8일간 10.5조 ‘팔자’…코스피 2.36% 급락, 5000선 턱걸이 [투자360]",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EC%9D%B8%208%EC%9D%BC%EA%B0%84%2010.5%EC%A1%B0%20%E2%80%98%ED%8C%94%EC%9E%90%E2%80%99%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%202.36%25%20%EA%B8%89%EB%9D%BD%2C%205000%EC%84%A0%20%ED%84%B1%EA%B1%B8%EC%9D%B4%20%5B%ED%88%AC%EC%9E%90360%5D",
-   "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1141,48 +1141,16 @@
  "code": "373220",
  "name": "LG에너지솔루션",
  "market": "KOSPI",
- "as_of": "2026-12-15",
+ "as_of": "2026-12-16",
  "disclosures": [
   {
-   "date": "2026-12-08",
-   "title": "(주)엘지에너지솔루션 (정정)생산중단",
-   "id": 217617773
-  },
-  {
-   "date": "2026-12-07",
-   "title": "(주)엘지에너지솔루션 생산중단",
-   "id": 216532942
-  },
-  {
-   "date": "2026-12-01",
-   "title": "(주)엘지에너지솔루션 (정정)유상증자결정(종속회사의 주요경영사항)",
-   "id": 209154119
-  },
-  {
-   "date": "2026-12-01",
-   "title": "(주)엘지에너지솔루션 (정정)타법인주식및출자증권취득결정",
-   "id": 209135070
-  },
-  {
-   "date": "2026-11-19",
-   "title": "(주)엘지에너지솔루션 기업가치 제고 계획 예고(안내공시)",
-   "id": 195831219
-  },
-  {
-   "date": "2026-11-03",
-   "title": "(주)엘지에너지솔루션 (정정)장래사업ㆍ경영 계획(공정공시)",
-   "id": 177162025
+   "date": "2026-12-16",
+   "title": "주주명부폐쇄기간또는기준일설정",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800232",
+   "impact": "중립"
   }
  ],
  "flows": [
-  [
-   "2026-11-17",
-   252.0,
-   -28301.0,
-   27102.0,
-   304500.0,
-   0.0541
-  ],
   [
    "2026-11-18",
    43647.0,
@@ -1333,6 +1301,14 @@
    79610.0,
    -37903.0,
    343000.0,
+   0.0553
+  ],
+  [
+   "2026-12-15",
+   -17723.0,
+   31280.0,
+   -13498.0,
+   346500.0,
    0.0553
   ]
  ],

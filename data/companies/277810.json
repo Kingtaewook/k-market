@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-08",
-   445500.0
-  ],
-  [
    "2025-12-09",
    459000.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-15",
-   609000.0
+   610000.0
+  ],
+  [
+   "2026-12-16",
+   560000.0
   ]
  ],
  "price": {
-  "close": 609000.0,
-  "r1m": 0.6089828269484809,
-  "r3m": 0.3904109589041096,
-  "pos52": 0.4566813509544787,
+  "close": 560000.0,
+  "r1m": 0.5620641562064157,
+  "r3m": 0.3114754098360655,
+  "pos52": 0.38472834067547723,
   "hi52": 979000.0,
   "lo52": 298000.0,
-  "vol20": 261146.65,
-  "last_date": "2026-12-15"
+  "vol20": 266989.5,
+  "last_date": "2026-12-16"
  },
  "quarters": [
   {
@@ -1059,9 +1059,9 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 118145.0,
+  "market_cap_eok": 108639.0,
   "per": 7904.11,
-  "pbr": 90.29,
+  "pbr": 83.02,
   "roe": -0.0012,
   "debt_ratio": 0.08689999999999999,
   "op_margin": -0.1275,
@@ -1073,66 +1073,66 @@
  "news": [
   {
    "date": "2026-12-16",
-   "time": "08:06",
-   "title": "[증시키워드] 반도체 약세…레인보우로보틱스·안랩 등 로봇·보안주 급등",
-   "source": "이투데이",
+   "time": null,
+   "title": "주주명부폐쇄기간또는기준일설정",
+   "source": "DART 공시",
+   "summary": "레인보우로보틱스",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216901102",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "15:47",
+   "title": "하락 출발한 코스피, 강보합 마감하며 '오천피' 간신히 사수",
+   "source": "아시아 경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%A6%9D%EC%8B%9C%ED%82%A4%EC%9B%8C%EB%93%9C%5D%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%95%BD%EC%84%B8%E2%80%A6%EB%A0%88%EC%9D%B8%EB%B3%B4%EC%9A%B0%EB%A1%9C%EB%B3%B4%ED%8B%B1%EC%8A%A4%C2%B7%EC%95%88%EB%9E%A9%20%EB%93%B1%20%EB%A1%9C%EB%B4%87%C2%B7%EB%B3%B4%EC%95%88%EC%A3%BC%20%EA%B8%89%EB%93%B1",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%98%EB%9D%BD%20%EC%B6%9C%EB%B0%9C%ED%95%9C%20%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EA%B0%95%EB%B3%B4%ED%95%A9%20%EB%A7%88%EA%B0%90%ED%95%98%EB%A9%B0%20%27%EC%98%A4%EC%B2%9C%ED%94%BC%27%20%EA%B0%84%EC%8B%A0%ED%9E%88%20%EC%82%AC%EC%88%98",
+   "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-15",
-   "time": "18:35",
-   "title": "15일, 기관 코스닥에서 올릭스(+4.68%), 레인보우로보틱스(+7.98%) 등 순매수",
+   "date": "2026-12-16",
+   "time": "15:38",
+   "title": "코스피, AI반도체 저가매수 유입에 5000선 회복 마감",
    "source": "한국경제신문",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=15%EC%9D%BC%2C%20%EA%B8%B0%EA%B4%80%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EC%98%AC%EB%A6%AD%EC%8A%A4%28%2B4.68%25%29%2C%20%EB%A0%88%EC%9D%B8%EB%B3%B4%EC%9A%B0%EB%A1%9C%EB%B3%B4%ED%8B%B1%EC%8A%A4%28%2B7.98%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EC%88%98",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "18:35",
-   "title": "15일, 외국인 코스닥에서 레인보우로보틱스(+7.98%), 루닛(+10.23%) 등 순매수",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=15%EC%9D%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EB%A0%88%EC%9D%B8%EB%B3%B4%EC%9A%B0%EB%A1%9C%EB%B3%B4%ED%8B%B1%EC%8A%A4%28%2B7.98%25%29%2C%20%EB%A3%A8%EB%8B%9B%28%2B10.23%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EC%88%98",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "17:05",
-   "title": "증시요약(3) - 특징 테마",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%8B%9C%EC%9A%94%EC%95%BD%283%29%20-%20%ED%8A%B9%EC%A7%95%20%ED%85%8C%EB%A7%88",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20AI%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%A0%80%EA%B0%80%EB%A7%A4%EC%88%98%20%EC%9C%A0%EC%9E%85%EC%97%90%205000%EC%84%A0%20%ED%9A%8C%EB%B3%B5%20%EB%A7%88%EA%B0%90",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-15",
-   "time": "17:05",
-   "title": "증시요약(2) - 코스닥 마감시황",
-   "source": "인포스탁",
+   "date": "2026-12-16",
+   "time": "15:24",
+   "title": "(주)레인보우로보틱스 주주명부폐쇄기간 또는 기준일 설정",
+   "source": "코스닥 공시",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%8B%9C%EC%9A%94%EC%95%BD%282%29%20-%20%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EB%A7%88%EA%B0%90%EC%8B%9C%ED%99%A9",
+   "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EB%A0%88%EC%9D%B8%EB%B3%B4%EC%9A%B0%EB%A1%9C%EB%B3%B4%ED%8B%B1%EC%8A%A4%20%EC%A3%BC%EC%A3%BC%EB%AA%85%EB%B6%80%ED%8F%90%EC%87%84%EA%B8%B0%EA%B0%84%20%EB%98%90%EB%8A%94%20%EA%B8%B0%EC%A4%80%EC%9D%BC%20%EC%84%A4%EC%A0%95",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-15",
-   "time": "16:18",
-   "title": "외국인 8일간 10.5조 ‘팔자’…코스피 2.36% 급락, 5000선 턱걸이 [투자360]",
-   "source": "헤럴드경제",
+   "date": "2026-12-16",
+   "time": "14:20",
+   "title": "1억원 이상 매도체결 상위 20 종목(코스닥)",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EC%9D%B8%208%EC%9D%BC%EA%B0%84%2010.5%EC%A1%B0%20%E2%80%98%ED%8C%94%EC%9E%90%E2%80%99%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%202.36%25%20%EA%B8%89%EB%9D%BD%2C%205000%EC%84%A0%20%ED%84%B1%EA%B1%B8%EC%9D%B4%20%5B%ED%88%AC%EC%9E%90360%5D",
+   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EB%8F%84%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "13:34",
+   "title": "美 금리인상 우려에 하락했던 코스피, '상승 반전'…5000 회복",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E7%BE%8E%20%EA%B8%88%EB%A6%AC%EC%9D%B8%EC%83%81%20%EC%9A%B0%EB%A0%A4%EC%97%90%20%ED%95%98%EB%9D%BD%ED%96%88%EB%8D%98%20%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%27%EC%83%81%EC%8A%B9%20%EB%B0%98%EC%A0%84%27%E2%80%A65000%20%ED%9A%8C%EB%B3%B5",
    "impact": "주의",
    "auto": true,
    "kind": "뉴스"
@@ -1141,48 +1141,16 @@
  "code": "277810",
  "name": "레인보우로보틱스",
  "market": "KOSDAQ",
- "as_of": "2026-12-15",
+ "as_of": "2026-12-16",
  "disclosures": [
   {
-   "date": "2026-12-10",
-   "title": "(주)레인보우로보틱스 주식선물 2단계 가격제한폭 확대요건 도달(상승)",
-   "id": 220652854
-  },
-  {
-   "date": "2026-12-04",
-   "title": "(주)레인보우로보틱스 공매도 과열종목 지정(공매도 거래 금지 적용)",
-   "id": 215890175
-  },
-  {
-   "date": "2026-12-04",
-   "title": "(주)레인보우로보틱스 주식선물 2단계 가격제한폭 확대요건 도달(하락)",
-   "id": 214970476
-  },
-  {
-   "date": "2026-11-30",
-   "title": "(주)레인보우로보틱스 주식선물 2단계 가격제한폭 확대요건 도달(상승)",
-   "id": 207722056
-  },
-  {
-   "date": "2026-11-27",
-   "title": "(주)레인보우로보틱스 주식선물 2단계 가격제한폭 확대요건 도달(상승)",
-   "id": 205462591
-  },
-  {
-   "date": "2026-11-24",
-   "title": "(주)레인보우로보틱스 주식선물 2단계 가격제한폭 확대요건 도달(상승)",
-   "id": 199752377
+   "date": "2026-12-16",
+   "title": "주주명부폐쇄기간또는기준일설정",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216901102",
+   "impact": "중립"
   }
  ],
  "flows": [
-  [
-   "2026-11-17",
-   -13024.0,
-   4323.0,
-   8727.0,
-   340500.0,
-   0.056600000000000004
-  ],
   [
    "2026-11-18",
    8149.0,
@@ -1334,6 +1302,14 @@
    -4354.0,
    564000.0,
    0.055
+  ],
+  [
+   "2026-12-15",
+   71879.0,
+   21872.0,
+   -92398.0,
+   610000.0,
+   0.0593
   ]
  ],
  "tracked": true
