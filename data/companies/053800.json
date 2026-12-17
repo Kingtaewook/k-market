@@ -47,10 +47,10 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 27260.0,
-  "per": 60.9,
-  "pbr": 5.77,
-  "dividend_yield": 0.0051,
+  "market_cap_eok": 34270.0,
+  "per": 76.56,
+  "pbr": 7.25,
+  "dividend_yield": 0.005699999999999999,
   "roe": 0.11689999999999999,
   "debt_ratio": 0.3397,
   "op_margin": 0.1376
@@ -285,10 +285,6 @@
  "tracked": true,
  "as_of": "2026-12-17",
  "history": [
-  [
-   "2025-12-09",
-   61000.0
-  ],
   [
    "2025-12-10",
    61300.0
@@ -1284,17 +1280,21 @@
   [
    "2026-12-16",
    245000.0
+  ],
+  [
+   "2026-12-17",
+   308000.0
   ]
  ],
  "price": {
-  "close": 245000.0,
-  "r1m": 1.322274881516588,
-  "r3m": 2.828125,
-  "pos52": 0.7887896019496344,
-  "hi52": 297000.0,
+  "close": 308000.0,
+  "r1m": 2.025540275049116,
+  "r3m": 3.7022900763358777,
+  "pos52": 0.9942017781213761,
+  "hi52": 309500.0,
   "lo52": 50800.0,
-  "vol20": 959258.6,
-  "last_date": "2026-12-16"
+  "vol20": 979403.55,
+  "last_date": "2026-12-17"
  },
  "disclosures": [
   {
@@ -1311,14 +1311,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-18",
-   22081.0,
-   -16749.0,
-   -5452.0,
-   104200.0,
-   0.2858
-  ],
   [
    "2026-11-19",
    -34859.0,
@@ -1470,71 +1462,78 @@
    37463.0,
    275000.0,
    0.2929
+  ],
+  [
+   "2026-12-16",
+   -64641.0,
+   -48709.0,
+   113975.0,
+   245000.0,
+   0.2871
   ]
  ],
  "news": [
   {
    "date": "2026-12-17",
-   "time": "08:03",
-   "title": "[증시키워드] 반도체 반등에 한국피아이엠 급등…안랩·레인보우로보틱스 급락",
-   "source": "이투데이",
+   "time": "15:51",
+   "title": "코스닥 외국인 순매수,도 상위20종목",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%A6%9D%EC%8B%9C%ED%82%A4%EC%9B%8C%EB%93%9C%5D%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EB%B0%98%EB%93%B1%EC%97%90%20%ED%95%9C%EA%B5%AD%ED%94%BC%EC%95%84%EC%9D%B4%EC%97%A0%20%EA%B8%89%EB%93%B1%E2%80%A6%EC%95%88%EB%9E%A9%C2%B7%EB%A0%88%EC%9D%B8%EB%B3%B4%EC%9A%B0%EB%A1%9C%EB%B3%B4%ED%8B%B1%EC%8A%A4%20%EA%B8%89%EB%9D%BD",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%8420%EC%A2%85%EB%AA%A9",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "15:36",
+   "title": "코스닥 상승률 상위 50종목",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EC%83%81%EC%8A%B9%EB%A5%A0%20%EC%83%81%EC%9C%84%2050%EC%A2%85%EB%AA%A9",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "14:38",
+   "title": "[ET특징주]안랩, 해킹 사고에 따른 보안 수요 확대 기대감에 상승세",
+   "source": "전자신문",
+   "summary": "안랩이 기업들의 잇따른 해킹 피해에 따른 정보보호 투자 확대 기대감에 상승세다. 안랩(053800)은 12월 17일 오후 2시 33분 기준 전 거래일보다 22.24% 상승한 299,500원에 거래되고 있다. 최근 LG 계열사와 NHN클라우드 등에서 잇따라 사이버 침해...",
+   "url": "https://n.news.naver.com/mnews/article/030/0003498074",
+   "impact": "긍정",
+   "auto": true
+  },
+  {
+   "date": "2026-12-17",
+   "time": "14:20",
+   "title": "1억원 이상 매수체결 상위 20 종목(코스닥)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EC%88%98%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-17",
-   "time": "05:01",
-   "title": "내년 116조원 규모로 성장 '사이버 보안' 새 먹거리로",
-   "source": "이데일리",
+   "time": "14:08",
+   "title": "오후장 기술적 분석 특징주 A(코스닥)",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%82%B4%EB%85%84%20116%EC%A1%B0%EC%9B%90%20%EA%B7%9C%EB%AA%A8%EB%A1%9C%20%EC%84%B1%EC%9E%A5%20%27%EC%82%AC%EC%9D%B4%EB%B2%84%20%EB%B3%B4%EC%95%88%27%20%EC%83%88%20%EB%A8%B9%EA%B1%B0%EB%A6%AC%EB%A1%9C",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%ED%9B%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20A%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-16",
-   "time": "20:00",
-   "title": "(주)안랩 [투자주의]투자경고종목 지정해제 및 재지정 예고",
-   "source": "코스닥 공시",
+   "date": "2026-12-17",
+   "time": "14:02",
+   "title": "인기검색 20종목",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EC%95%88%EB%9E%A9%20%5B%ED%88%AC%EC%9E%90%EC%A3%BC%EC%9D%98%5D%ED%88%AC%EC%9E%90%EA%B2%BD%EA%B3%A0%EC%A2%85%EB%AA%A9%20%EC%A7%80%EC%A0%95%ED%95%B4%EC%A0%9C%20%EB%B0%8F%20%EC%9E%AC%EC%A7%80%EC%A0%95%20%EC%98%88%EA%B3%A0",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "18:35",
-   "title": "16일, 기관 코스닥에서 레인보우로보틱스(-8.05%), 로보티즈(-6.06%) 등 순매도",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=16%EC%9D%BC%2C%20%EA%B8%B0%EA%B4%80%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EB%A0%88%EC%9D%B8%EB%B3%B4%EC%9A%B0%EB%A1%9C%EB%B3%B4%ED%8B%B1%EC%8A%A4%28-8.05%25%29%2C%20%EB%A1%9C%EB%B3%B4%ED%8B%B0%EC%A6%88%28-6.06%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EB%8F%84",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "18:35",
-   "title": "16일, 외국인 코스닥에서 레인보우로보틱스(-8.05%), 안랩(-10.91%) 등 순매도",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=16%EC%9D%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EB%A0%88%EC%9D%B8%EB%B3%B4%EC%9A%B0%EB%A1%9C%EB%B3%B4%ED%8B%B1%EC%8A%A4%28-8.05%25%29%2C%20%EC%95%88%EB%9E%A9%28-10.91%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EB%8F%84",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "18:00",
-   "title": "엇갈린 코스피·코스닥…하반기엔 코스닥만 오른 날 더 많았다",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%87%EA%B0%88%EB%A6%B0%20%EC%BD%94%EC%8A%A4%ED%94%BC%C2%B7%EC%BD%94%EC%8A%A4%EB%8B%A5%E2%80%A6%ED%95%98%EB%B0%98%EA%B8%B0%EC%97%94%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EB%A7%8C%20%EC%98%A4%EB%A5%B8%20%EB%82%A0%20%EB%8D%94%20%EB%A7%8E%EC%95%98%EB%8B%A4",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B8%EA%B8%B0%EA%B2%80%EC%83%89%2020%EC%A2%85%EB%AA%A9",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"

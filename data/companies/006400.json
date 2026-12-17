@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-09",
-   310000.0
-  ],
-  [
    "2025-12-10",
    317500.0
   ],
@@ -999,17 +995,21 @@
   [
    "2026-12-16",
    485500.0
+  ],
+  [
+   "2026-12-17",
+   474500.0
   ]
  ],
  "price": {
-  "close": 485500.0,
-  "r1m": 0.04746494066882412,
-  "r3m": -0.11080586080586086,
-  "pos52": 0.48814655172413796,
+  "close": 474500.0,
+  "r1m": 0.07596371882086173,
+  "r3m": -0.1293577981651376,
+  "pos52": 0.4644396551724138,
   "hi52": 723000.0,
   "lo52": 259000.0,
-  "vol20": 537230.2,
-  "last_date": "2026-12-16"
+  "vol20": 523233.7,
+  "last_date": "2026-12-17"
  },
  "quarters": [
   {
@@ -1059,13 +1059,13 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 391243.0,
-  "per": 67.62,
-  "pbr": 1.67,
+  "market_cap_eok": 366571.0,
+  "per": 66.09,
+  "pbr": 1.63,
   "roe": 0.026600000000000002,
   "debt_ratio": 0.6653,
   "op_margin": 0.087,
-  "cns_per": 46.57,
+  "cns_per": 45.51,
   "cns_eps": 10426.0,
   "target": 768429.0,
   "recomm": 3.95
@@ -1073,6 +1073,61 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-17",
+   "time": "14:20",
+   "title": "1억원 이상 매도체결 상위 20 종목(코스피)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EB%8F%84%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "11:17",
+   "title": "코스피, 장중 2% 안팎 상승해 5,100대 등락…코스닥 1%대↑",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%EC%A4%91%202%25%20%EC%95%88%ED%8C%8E%20%EC%83%81%EC%8A%B9%ED%95%B4%205%2C100%EB%8C%80%20%EB%93%B1%EB%9D%BD%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%201%25%EB%8C%80%E2%86%91",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "10:12",
+   "title": "에코프로, 5대 중점기술 선정…내년 사업화 속도",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%90%EC%BD%94%ED%94%84%EB%A1%9C%2C%205%EB%8C%80%20%EC%A4%91%EC%A0%90%EA%B8%B0%EC%88%A0%20%EC%84%A0%EC%A0%95%E2%80%A6%EB%82%B4%EB%85%84%20%EC%82%AC%EC%97%85%ED%99%94%20%EC%86%8D%EB%8F%84",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "09:29",
+   "title": "에코프로, 내년 사업화 나설 5대 중점기술 선정…그룹 TF 구성",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%90%EC%BD%94%ED%94%84%EB%A1%9C%2C%20%EB%82%B4%EB%85%84%20%EC%82%AC%EC%97%85%ED%99%94%20%EB%82%98%EC%84%A4%205%EB%8C%80%20%EC%A4%91%EC%A0%90%EA%B8%B0%EC%88%A0%20%EC%84%A0%EC%A0%95%E2%80%A6%EA%B7%B8%EB%A3%B9%20TF%20%EA%B5%AC%EC%84%B1",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "09:15",
+   "title": "에코프로, 미래 먹거리 5대 기술 선정…내년 사업화 본격 추진",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%90%EC%BD%94%ED%94%84%EB%A1%9C%2C%20%EB%AF%B8%EB%9E%98%20%EB%A8%B9%EA%B1%B0%EB%A6%AC%205%EB%8C%80%20%EA%B8%B0%EC%88%A0%20%EC%84%A0%EC%A0%95%E2%80%A6%EB%82%B4%EB%85%84%20%EC%82%AC%EC%97%85%ED%99%94%20%EB%B3%B8%EA%B2%A9%20%EC%B6%94%EC%A7%84",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-16",
    "time": "18:35",
@@ -1083,66 +1138,12 @@
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "18:05",
-   "title": "[단독] 삼성SDI, 미국서 전기차 LFP 배터리 만든다",
-   "source": "한국경제TV",
-   "summary": "중국 기업에 전기차 배터리 물량을 내준 삼성SDI가 미국에서 반격을 준비하고 있습니다. 미 현지 공장에서 전기차 리튬인산철 LFP 배터리까지 생산을 검토하고 있는 것으로 확인됐습니다. 에너지저장장치(ESS)로 실적을 끌어올리는 동시에 중저가...",
-   "url": "https://n.news.naver.com/mnews/article/215/0001276473",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-16",
-   "time": "16:02",
-   "title": "코스피, 간신히 반등해 5,000선 사수…코스닥 1% 하락(종합)",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EA%B0%84%EC%8B%A0%ED%9E%88%20%EB%B0%98%EB%93%B1%ED%95%B4%205%2C000%EC%84%A0%20%EC%82%AC%EC%88%98%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%201%25%20%ED%95%98%EB%9D%BD%28%EC%A2%85%ED%95%A9%29",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "15:51",
-   "title": "코스피 외국인 순매수,도 상위20종목",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%8420%EC%A2%85%EB%AA%A9",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "15:38",
-   "title": "코스피, AI반도체 저가매수 유입에 5000선 회복 마감",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20AI%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%A0%80%EA%B0%80%EB%A7%A4%EC%88%98%20%EC%9C%A0%EC%9E%85%EC%97%90%205000%EC%84%A0%20%ED%9A%8C%EB%B3%B5%20%EB%A7%88%EA%B0%90",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "14:20",
-   "title": "1억원 이상 매수체결 상위 20 종목(코스피)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EC%88%98%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "006400",
  "name": "삼성SDI",
  "market": "KOSPI",
- "as_of": "2026-12-16",
+ "as_of": "2026-12-17",
  "disclosures": [
   {
    "date": "2026-12-14",
@@ -1176,14 +1177,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-18",
-   -77027.0,
-   -45747.0,
-   123349.0,
-   440500.0,
-   0.24230000000000002
-  ],
   [
    "2026-11-19",
    -32527.0,
@@ -1335,6 +1328,14 @@
    136007.0,
    475500.0,
    0.2492
+  ],
+  [
+   "2026-12-16",
+   44113.0,
+   -10672.0,
+   -35166.0,
+   485500.0,
+   0.24850000000000003
   ]
  ],
  "tracked": true

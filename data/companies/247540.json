@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-09",
-   179233.0
-  ],
-  [
    "2025-12-10",
    176674.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-16",
-   97800.0
+   98100.0
+  ],
+  [
+   "2026-12-17",
+   99000.0
   ]
  ],
  "price": {
-  "close": 97800.0,
-  "r1m": 0.130635838150289,
-  "r3m": -0.06590257879656158,
-  "pos52": 0.12506433065680908,
+  "close": 99000.0,
+  "r1m": 0.16883116883116878,
+  "r3m": -0.04716073147256983,
+  "pos52": 0.13170491458548922,
   "hi52": 255907.0,
   "lo52": 75200.0,
-  "vol20": 389170.2,
-  "last_date": "2026-12-16"
+  "vol20": 387184.55,
+  "last_date": "2026-12-17"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 105361.0,
-  "per": 881.08,
-  "pbr": 5.99,
+  "market_cap_eok": 106654.0,
+  "per": 891.89,
+  "pbr": 6.06,
   "dividend_yield": 0.001,
   "roe": 0.0067,
   "debt_ratio": 1.5709,
   "op_margin": 0.0215,
-  "cns_per": -828.81,
+  "cns_per": -838.98,
   "cns_eps": -118.0,
   "target": 130786.0,
   "recomm": 3.86
@@ -1076,67 +1076,66 @@
  "news": [
   {
    "date": "2026-12-17",
-   "time": "08:17",
-   "title": "美 반도체 훈풍…프리마켓서 삼전 3%?하이닉스 5%대↑[마켓시그널]",
-   "source": "서울경제",
+   "time": "15:41",
+   "title": "기관 매수·반도체 강세에 코스피 2.26%↑…5150선 마감",
+   "source": "한국경제신문",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E7%BE%8E%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%ED%9B%88%ED%92%8D%E2%80%A6%ED%94%84%EB%A6%AC%EB%A7%88%EC%BC%93%EC%84%9C%20%EC%82%BC%EC%A0%84%203%25%3F%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%205%25%EB%8C%80%E2%86%91%5B%EB%A7%88%EC%BC%93%EC%8B%9C%EA%B7%B8%EB%84%90%5D",
-   "impact": "중립",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B8%B0%EA%B4%80%20%EB%A7%A4%EC%88%98%C2%B7%EB%B0%98%EB%8F%84%EC%B2%B4%20%EA%B0%95%EC%84%B8%EC%97%90%20%EC%BD%94%EC%8A%A4%ED%94%BC%202.26%25%E2%86%91%E2%80%A65150%EC%84%A0%20%EB%A7%88%EA%B0%90",
+   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-16",
-   "time": null,
-   "title": "주주명부폐쇄기간또는기준일설정",
-   "source": "DART 공시",
-   "summary": "에코프로비엠",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900604",
-   "impact": "중립",
-   "auto": true,
-   "kind": "공시"
+   "date": "2026-12-17",
+   "time": "15:11",
+   "title": "에코프로, 차세대 양극재·전고체 배터리 소재 등 5대 중점기술 선정",
+   "source": "디지털타임스",
+   "summary": "에코프로가 내년 사업화에 본격 나설 5대 중점기술을 선정했다. 그간 개발해 온 차세대 소재를 수주로 연결해 신규 고객을 확보하고 연구개발(R&D) 성과를 실적으로 잇겠다는 구상이다. 에코프로는 올해 신설한 ‘R&D 보고 및 토론회’를 최근...",
+   "url": "https://n.news.naver.com/mnews/article/029/0003065066",
+   "impact": "긍정",
+   "auto": true
   },
   {
-   "date": "2026-12-16",
-   "time": "17:04",
-   "title": "증시요약(2) - 코스닥 마감시황",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%8B%9C%EC%9A%94%EC%95%BD%282%29%20-%20%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EB%A7%88%EA%B0%90%EC%8B%9C%ED%99%A9",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "16:04",
-   "title": "코스피, 장 초반 4900선 붕괴 딛고 5030선 마감…삼전·하이닉스 반등 [투자360]",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%20%EC%B4%88%EB%B0%98%204900%EC%84%A0%20%EB%B6%95%EA%B4%B4%20%EB%94%9B%EA%B3%A0%205030%EC%84%A0%20%EB%A7%88%EA%B0%90%E2%80%A6%EC%82%BC%EC%A0%84%C2%B7%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%20%EB%B0%98%EB%93%B1%20%5B%ED%88%AC%EC%9E%90360%5D",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "16:02",
-   "title": "코스피, 간신히 반등해 5,000선 사수…코스닥 1% 하락(종합)",
+   "date": "2026-12-17",
+   "time": "11:17",
+   "title": "코스피, 장중 2% 안팎 상승해 5,100대 등락…코스닥 1%대↑",
    "source": "연합뉴스",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EA%B0%84%EC%8B%A0%ED%9E%88%20%EB%B0%98%EB%93%B1%ED%95%B4%205%2C000%EC%84%A0%20%EC%82%AC%EC%88%98%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%201%25%20%ED%95%98%EB%9D%BD%28%EC%A2%85%ED%95%A9%29",
-   "impact": "주의",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%EC%A4%91%202%25%20%EC%95%88%ED%8C%8E%20%EC%83%81%EC%8A%B9%ED%95%B4%205%2C100%EB%8C%80%20%EB%93%B1%EB%9D%BD%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%201%25%EB%8C%80%E2%86%91",
+   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-16",
-   "time": "13:01",
-   "title": "(주)에코프로비엠 주주명부폐쇄기간 또는 기준일 설정",
-   "source": "코스닥 공시",
+   "date": "2026-12-17",
+   "time": "09:33",
+   "title": "미국서 온 좋은 소식에 \"삼전닉스 좋겠네\"…코스피 5100선 회복",
+   "source": "머니투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EC%97%90%EC%BD%94%ED%94%84%EB%A1%9C%EB%B9%84%EC%97%A0%20%EC%A3%BC%EC%A3%BC%EB%AA%85%EB%B6%80%ED%8F%90%EC%87%84%EA%B8%B0%EA%B0%84%20%EB%98%90%EB%8A%94%20%EA%B8%B0%EC%A4%80%EC%9D%BC%20%EC%84%A4%EC%A0%95",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%AF%B8%EA%B5%AD%EC%84%9C%20%EC%98%A8%20%EC%A2%8B%EC%9D%80%20%EC%86%8C%EC%8B%9D%EC%97%90%20%22%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4%20%EC%A2%8B%EA%B2%A0%EB%84%A4%22%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%205100%EC%84%A0%20%ED%9A%8C%EB%B3%B5",
    "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "09:29",
+   "title": "에코프로, 내년 사업화 나설 5대 중점기술 선정…그룹 TF 구성",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%90%EC%BD%94%ED%94%84%EB%A1%9C%2C%20%EB%82%B4%EB%85%84%20%EC%82%AC%EC%97%85%ED%99%94%20%EB%82%98%EC%84%A4%205%EB%8C%80%20%EC%A4%91%EC%A0%90%EA%B8%B0%EC%88%A0%20%EC%84%A0%EC%A0%95%E2%80%A6%EA%B7%B8%EB%A3%B9%20TF%20%EA%B5%AC%EC%84%B1",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "09:26",
+   "title": "코스피, 장초반 1%대 상승 5,100대 회복…코스닥 0.7%↑(종합)",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%EC%B4%88%EB%B0%98%201%25%EB%8C%80%20%EC%83%81%EC%8A%B9%205%2C100%EB%8C%80%20%ED%9A%8C%EB%B3%B5%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%200.7%25%E2%86%91%28%EC%A2%85%ED%95%A9%29",
+   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1144,7 +1143,7 @@
  "code": "247540",
  "name": "에코프로비엠",
  "market": "KOSDAQ GLOBAL",
- "as_of": "2026-12-16",
+ "as_of": "2026-12-17",
  "disclosures": [
   {
    "date": "2026-12-16",
@@ -1154,14 +1153,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-18",
-   -64906.0,
-   52073.0,
-   12761.0,
-   86600.0,
-   0.1332
-  ],
   [
    "2026-11-19",
    -16432.0,
@@ -1313,6 +1304,14 @@
    128486.0,
    95800.0,
    0.1444
+  ],
+  [
+   "2026-12-16",
+   11540.0,
+   10967.0,
+   -21647.0,
+   98100.0,
+   0.1424
   ]
  ],
  "tracked": true

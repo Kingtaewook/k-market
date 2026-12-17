@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-09",
-   351639.0
-  ],
-  [
    "2025-12-10",
    351255.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-16",
-   177000.0
+   176900.0
+  ],
+  [
+   "2026-12-17",
+   177800.0
   ]
  ],
  "price": {
-  "close": 177000.0,
-  "r1m": 0.03327495621716281,
-  "r3m": -0.3099415204678363,
-  "pos52": 0.09625206254419738,
+  "close": 177800.0,
+  "r1m": 0.02893518518518512,
+  "r3m": -0.30137524557956774,
+  "pos52": 0.09939498703543648,
   "hi52": 407040.0,
   "lo52": 152500.0,
-  "vol20": 480044.2,
-  "last_date": "2026-12-16"
+  "vol20": 470982.65,
+  "last_date": "2026-12-17"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 123316.0,
-  "per": 58.47,
-  "pbr": 22.85,
+  "market_cap_eok": 123873.0,
+  "per": 58.74,
+  "pbr": 22.95,
   "dividend_yield": 0.0016,
   "roe": 0.46299999999999997,
   "debt_ratio": 0.35719999999999996,
   "op_margin": 0.6586,
-  "cns_per": 44.98,
+  "cns_per": 45.18,
   "cns_eps": 3935.0,
   "target": 391667.0,
   "recomm": 4.0
@@ -1075,68 +1075,67 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-16",
-   "time": null,
-   "title": "[기재정정]증권신고서(합병)",
-   "source": "DART 공시",
-   "summary": "알테오젠",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000271",
-   "impact": "중립",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "18:35",
-   "title": "16일, 기관 코스닥에서 레인보우로보틱스(-8.05%), 로보티즈(-6.06%) 등 순매도",
+   "date": "2026-12-17",
+   "time": "15:41",
+   "title": "기관 매수·반도체 강세에 코스피 2.26%↑…5150선 마감",
    "source": "한국경제신문",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=16%EC%9D%BC%2C%20%EA%B8%B0%EA%B4%80%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EB%A0%88%EC%9D%B8%EB%B3%B4%EC%9A%B0%EB%A1%9C%EB%B3%B4%ED%8B%B1%EC%8A%A4%28-8.05%25%29%2C%20%EB%A1%9C%EB%B3%B4%ED%8B%B0%EC%A6%88%28-6.06%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EB%8F%84",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "18:35",
-   "title": "16일, 외국인 코스닥에서 심텍(+7.61%), 아톤(-11.51%) 등 순매수",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=16%EC%9D%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EC%8B%AC%ED%85%8D%28%2B7.61%25%29%2C%20%EC%95%84%ED%86%A4%28-11.51%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EC%88%98",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B8%B0%EA%B4%80%20%EB%A7%A4%EC%88%98%C2%B7%EB%B0%98%EB%8F%84%EC%B2%B4%20%EA%B0%95%EC%84%B8%EC%97%90%20%EC%BD%94%EC%8A%A4%ED%94%BC%202.26%25%E2%86%91%E2%80%A65150%EC%84%A0%20%EB%A7%88%EA%B0%90",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-16",
-   "time": "16:04",
-   "title": "코스피, 장 초반 4900선 붕괴 딛고 5030선 마감…삼전·하이닉스 반등 [투자360]",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%20%EC%B4%88%EB%B0%98%204900%EC%84%A0%20%EB%B6%95%EA%B4%B4%20%EB%94%9B%EA%B3%A0%205030%EC%84%A0%20%EB%A7%88%EA%B0%90%E2%80%A6%EC%82%BC%EC%A0%84%C2%B7%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%20%EB%B0%98%EB%93%B1%20%5B%ED%88%AC%EC%9E%90360%5D",
+   "date": "2026-12-17",
+   "time": "14:09",
+   "title": "누리호 4차 발사·알테오젠 제형 기술·KIST 웨어러블 센서…2026년 국...",
+   "source": "전자신문",
+   "summary": "우주항공청의 누리호 4차 발사 성공, 알테오젠의 피하주사 전환 기술, 한국과학기술연구원(KIST)의 피부 호흡 웨어러블 센서 등이 지난해 최우수 정부 연구개발(R&D) 성과로 선정됐다. 과학기술정보통신부는 17일 '2026년 국가연구개발 우수성과 100선...",
+   "url": "https://n.news.naver.com/mnews/article/030/0003498036",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
+   "auto": true
   },
   {
-   "date": "2026-12-16",
-   "time": "16:02",
-   "title": "코스피, 간신히 반등해 5,000선 사수…코스닥 1% 하락(종합)",
+   "date": "2026-12-17",
+   "time": "12:00",
+   "title": "'누리호 4차 발사 성공' 등 국가 연구성과 100선 발표",
    "source": "연합뉴스",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EA%B0%84%EC%8B%A0%ED%9E%88%20%EB%B0%98%EB%93%B1%ED%95%B4%205%2C000%EC%84%A0%20%EC%82%AC%EC%88%98%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%201%25%20%ED%95%98%EB%9D%BD%28%EC%A2%85%ED%95%A9%29",
-   "impact": "주의",
+   "url": "https://search.naver.com/search.naver?where=news&query=%27%EB%88%84%EB%A6%AC%ED%98%B8%204%EC%B0%A8%20%EB%B0%9C%EC%82%AC%20%EC%84%B1%EA%B3%B5%27%20%EB%93%B1%20%EA%B5%AD%EA%B0%80%20%EC%97%B0%EA%B5%AC%EC%84%B1%EA%B3%BC%20100%EC%84%A0%20%EB%B0%9C%ED%91%9C",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-16",
-   "time": "15:51",
-   "title": "코스닥 외국인 순매수,도 상위20종목",
-   "source": "인포스탁",
+   "date": "2026-12-17",
+   "time": "11:17",
+   "title": "코스피, 장중 2% 안팎 상승해 5,100대 등락…코스닥 1%대↑",
+   "source": "연합뉴스",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%8420%EC%A2%85%EB%AA%A9",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%EC%A4%91%202%25%20%EC%95%88%ED%8C%8E%20%EC%83%81%EC%8A%B9%ED%95%B4%205%2C100%EB%8C%80%20%EB%93%B1%EB%9D%BD%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%201%25%EB%8C%80%E2%86%91",
    "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "10:15",
+   "title": "美 반도체 훈풍에 코스피 5100선 회복…삼전 2%·하이닉스 4%↑[fn오전시황]",
+   "source": "파이낸셜",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E7%BE%8E%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%ED%9B%88%ED%92%8D%EC%97%90%20%EC%BD%94%EC%8A%A4%ED%94%BC%205100%EC%84%A0%20%ED%9A%8C%EB%B3%B5%E2%80%A6%EC%82%BC%EC%A0%84%202%25%C2%B7%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%204%25%E2%86%91%5Bfn%EC%98%A4%EC%A0%84%EC%8B%9C%ED%99%A9%5D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "09:33",
+   "title": "미국서 온 좋은 소식에 \"삼전닉스 좋겠네\"…코스피 5100선 회복",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%AF%B8%EA%B5%AD%EC%84%9C%20%EC%98%A8%20%EC%A2%8B%EC%9D%80%20%EC%86%8C%EC%8B%9D%EC%97%90%20%22%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4%20%EC%A2%8B%EA%B2%A0%EB%84%A4%22%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%205100%EC%84%A0%20%ED%9A%8C%EB%B3%B5",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1144,7 +1143,7 @@
  "code": "196170",
  "name": "알테오젠",
  "market": "KOSDAQ GLOBAL",
- "as_of": "2026-12-16",
+ "as_of": "2026-12-17",
  "disclosures": [
   {
    "date": "2026-12-16",
@@ -1154,14 +1153,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-18",
-   -6889.0,
-   19704.0,
-   -12024.0,
-   171800.0,
-   0.17079999999999998
-  ],
   [
    "2026-11-19",
    -6322.0,
@@ -1313,6 +1304,14 @@
    76933.0,
    178700.0,
    0.1697
+  ],
+  [
+   "2026-12-16",
+   33150.0,
+   -33953.0,
+   -464.0,
+   176900.0,
+   0.1702
   ]
  ],
  "tracked": true

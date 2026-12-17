@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-09",
-   577000.0
-  ],
-  [
    "2025-12-10",
    571000.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-16",
-   264000.0
+   266500.0
+  ],
+  [
+   "2026-12-17",
+   259000.0
   ]
  ],
  "price": {
-  "close": 264000.0,
-  "r1m": -0.018587360594795488,
-  "r3m": -0.40338983050847455,
-  "pos52": 0.053824362606232294,
+  "close": 259000.0,
+  "r1m": 0.017681728880157177,
+  "r3m": -0.448936170212766,
+  "pos52": 0.044381491973559964,
   "hi52": 765000.0,
   "lo52": 235500.0,
-  "vol20": 197519.55,
-  "last_date": "2026-12-16"
+  "vol20": 197792.3,
+  "last_date": "2026-12-17"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 277098.0,
-  "per": 11.07,
-  "pbr": 2.71,
-  "dividend_yield": 0.0379,
+  "market_cap_eok": 271850.0,
+  "per": 10.86,
+  "pbr": 2.66,
+  "dividend_yield": 0.0382,
   "roe": 0.2925,
   "debt_ratio": 1.7353999999999998,
   "op_margin": 0.1563,
-  "cns_per": 9.95,
+  "cns_per": 9.76,
   "cns_eps": 26531.0,
   "target": 562522.0,
   "recomm": 4.0
@@ -1076,66 +1076,65 @@
  "news": [
   {
    "date": "2026-12-17",
-   "time": "07:54",
-   "title": "[1217개장체크] 美·中 반도체 협력 기대감 속 AI·반도체주 강세",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B1217%EA%B0%9C%EC%9E%A5%EC%B2%B4%ED%81%AC%5D%20%E7%BE%8E%C2%B7%E4%B8%AD%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%ED%98%91%EB%A0%A5%20%EA%B8%B0%EB%8C%80%EA%B0%90%20%EC%86%8D%20AI%C2%B7%EB%B0%98%EB%8F%84%EC%B2%B4%EC%A3%BC%20%EA%B0%95%EC%84%B8",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-16",
    "time": null,
-   "title": "영업(잠정)실적(공정공시)",
+   "title": "조회공시요구(풍문또는보도)에대한답변(미확정)",
    "source": "DART 공시",
    "summary": "HD현대중공업",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801175",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800315",
    "impact": "중립",
    "auto": true,
    "kind": "공시"
   },
   {
-   "date": "2026-12-16",
-   "time": null,
-   "title": "[기재정정]단일판매ㆍ공급계약체결",
-   "source": "DART 공시",
-   "summary": "HD현대중공업",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800451",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "18:41",
-   "title": "HD현대 모시기 나선 印 정부, 금융지원 문턱 낮췄다",
-   "source": "파이낸셜",
+   "date": "2026-12-17",
+   "time": "15:03",
+   "title": "HD현대, 필리핀 조선소 첫 결실…2030년 연 10척 건조 목표",
+   "source": "머니투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=HD%ED%98%84%EB%8C%80%20%EB%AA%A8%EC%8B%9C%EA%B8%B0%20%EB%82%98%EC%84%A0%20%E5%8D%B0%20%EC%A0%95%EB%B6%80%2C%20%EA%B8%88%EC%9C%B5%EC%A7%80%EC%9B%90%20%EB%AC%B8%ED%84%B1%20%EB%82%AE%EC%B7%84%EB%8B%A4",
+   "url": "https://search.naver.com/search.naver?where=news&query=HD%ED%98%84%EB%8C%80%2C%20%ED%95%84%EB%A6%AC%ED%95%80%20%EC%A1%B0%EC%84%A0%EC%86%8C%20%EC%B2%AB%20%EA%B2%B0%EC%8B%A4%E2%80%A62030%EB%85%84%20%EC%97%B0%2010%EC%B2%99%20%EA%B1%B4%EC%A1%B0%20%EB%AA%A9%ED%91%9C",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-16",
-   "time": "18:38",
-   "title": "HD현대 모시기 나선 印 정부, 금융지원 문턱 확 낮췄다",
+   "date": "2026-12-17",
+   "time": "14:49",
+   "title": "금속노조, HD현대중공업에 외국인 노동자 단체교섭 요구",
+   "source": "연합뉴스",
+   "summary": "전국금속노동조합이 HD현대중공업에 직접고용 외국인 노동자 고용 보장과 노동조건 개선을 위한 특별단체교섭을 요구했다. 17일 금속노조 현대중공업지부 사내하청지회(HD현대중공업 하청노조)에 따르면 금속노조는 지난 15일 HD현대중공업에 이런...",
+   "url": "https://n.news.naver.com/mnews/article/001/0016505608",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-17",
+   "time": "14:40",
+   "title": "HD현대, 필리핀서 첫 선박 건조 완료..해외 생산기지 순항",
    "source": "파이낸셜",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=HD%ED%98%84%EB%8C%80%20%EB%AA%A8%EC%8B%9C%EA%B8%B0%20%EB%82%98%EC%84%A0%20%E5%8D%B0%20%EC%A0%95%EB%B6%80%2C%20%EA%B8%88%EC%9C%B5%EC%A7%80%EC%9B%90%20%EB%AC%B8%ED%84%B1%20%ED%99%95%20%EB%82%AE%EC%B7%84%EB%8B%A4",
+   "url": "https://search.naver.com/search.naver?where=news&query=HD%ED%98%84%EB%8C%80%2C%20%ED%95%84%EB%A6%AC%ED%95%80%EC%84%9C%20%EC%B2%AB%20%EC%84%A0%EB%B0%95%20%EA%B1%B4%EC%A1%B0%20%EC%99%84%EB%A3%8C..%ED%95%B4%EC%99%B8%20%EC%83%9D%EC%82%B0%EA%B8%B0%EC%A7%80%20%EC%88%9C%ED%95%AD",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-16",
-   "time": "16:13",
-   "title": "한화오션, 22년만에 MGC 시장 재진입...2척 따냈다",
-   "source": "서울경제",
+   "date": "2026-12-17",
+   "time": "14:36",
+   "title": "HD현대, 필리핀서 ‘첫 건조 선박’ 명명식 개최",
+   "source": "헤럴드경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98%2C%2022%EB%85%84%EB%A7%8C%EC%97%90%20MGC%20%EC%8B%9C%EC%9E%A5%20%EC%9E%AC%EC%A7%84%EC%9E%85...2%EC%B2%99%20%EB%94%B0%EB%83%88%EB%8B%A4",
+   "url": "https://search.naver.com/search.naver?where=news&query=HD%ED%98%84%EB%8C%80%2C%20%ED%95%84%EB%A6%AC%ED%95%80%EC%84%9C%20%E2%80%98%EC%B2%AB%20%EA%B1%B4%EC%A1%B0%20%EC%84%A0%EB%B0%95%E2%80%99%20%EB%AA%85%EB%AA%85%EC%8B%9D%20%EA%B0%9C%EC%B5%9C",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "14:17",
+   "title": "에이치디현대중공업(주) 조회공시 요구(풍문 또는 보도)에 대한 답변(미확정)",
+   "source": "거래소 공시",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%90%EC%9D%B4%EC%B9%98%EB%94%94%ED%98%84%EB%8C%80%EC%A4%91%EA%B3%B5%EC%97%85%28%EC%A3%BC%29%20%EC%A1%B0%ED%9A%8C%EA%B3%B5%EC%8B%9C%20%EC%9A%94%EA%B5%AC%28%ED%92%8D%EB%AC%B8%20%EB%98%90%EB%8A%94%20%EB%B3%B4%EB%8F%84%29%EC%97%90%20%EB%8C%80%ED%95%9C%20%EB%8B%B5%EB%B3%80%28%EB%AF%B8%ED%99%95%EC%A0%95%29",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
@@ -1144,8 +1143,14 @@
  "code": "329180",
  "name": "HD현대중공업",
  "market": "KOSPI",
- "as_of": "2026-12-16",
+ "as_of": "2026-12-17",
  "disclosures": [
+  {
+   "date": "2026-12-17",
+   "title": "조회공시요구(풍문또는보도)에대한답변(미확정)",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800315",
+   "impact": "중립"
+  },
   {
    "date": "2026-12-16",
    "title": "영업(잠정)실적(공정공시)",
@@ -1160,14 +1165,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-18",
-   17455.0,
-   -13053.0,
-   -4695.0,
-   258000.0,
-   0.1391
-  ],
   [
    "2026-11-19",
    -137.0,
@@ -1319,6 +1316,14 @@
    5334.0,
    266000.0,
    0.1334
+  ],
+  [
+   "2026-12-16",
+   -31216.0,
+   13164.0,
+   17240.0,
+   266500.0,
+   0.1335
   ]
  ],
  "tracked": true

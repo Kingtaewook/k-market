@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-09",
-   283500.0
-  ],
-  [
    "2025-12-10",
    284000.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-16",
-   271500.0
+   272500.0
+  ],
+  [
+   "2026-12-17",
+   272500.0
   ]
  ],
  "price": {
-  "close": 271500.0,
-  "r1m": 0.18558951965065495,
-  "r3m": -0.12560386473429952,
-  "pos52": 0.37702265372168287,
+  "close": 272500.0,
+  "r1m": 0.29453681710213786,
+  "r3m": -0.1266025641025641,
+  "pos52": 0.3802588996763754,
   "hi52": 464000.0,
   "lo52": 155000.0,
-  "vol20": 362479.85,
-  "last_date": "2026-12-16"
+  "vol20": 355032.3,
+  "last_date": "2026-12-17"
  },
  "quarters": [
   {
@@ -1059,12 +1059,12 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 39832.0,
-  "pbr": 11.35,
+  "market_cap_eok": 39979.0,
+  "pbr": 11.39,
   "roe": -0.028999999999999998,
   "debt_ratio": 0.0547,
   "op_margin": -0.19390000000000002,
-  "cns_per": -864.65,
+  "cns_per": -867.83,
   "cns_eps": -314.0,
   "target": 353000.0,
   "recomm": 4.0
@@ -1072,6 +1072,50 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-17",
+   "time": "14:20",
+   "title": "1억원 이상 매도체결 상위 20 종목(코스닥)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EB%8F%84%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "09:33",
+   "title": "미국서 온 좋은 소식에 \"삼전닉스 좋겠네\"…코스피 5100선 회복",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%AF%B8%EA%B5%AD%EC%84%9C%20%EC%98%A8%20%EC%A2%8B%EC%9D%80%20%EC%86%8C%EC%8B%9D%EC%97%90%20%22%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4%20%EC%A2%8B%EA%B2%A0%EB%84%A4%22%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%205100%EC%84%A0%20%ED%9A%8C%EB%B3%B5",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "09:26",
+   "title": "코스피, 장초반 1%대 상승 5,100대 회복…코스닥 0.7%↑(종합)",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%EC%B4%88%EB%B0%98%201%25%EB%8C%80%20%EC%83%81%EC%8A%B9%205%2C100%EB%8C%80%20%ED%9A%8C%EB%B3%B5%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%200.7%25%E2%86%91%28%EC%A2%85%ED%95%A9%29",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "09:03",
+   "title": "삼전닉스 살아났다…美 반도체주 급등에 코스피 2%대 상승",
+   "source": "이데일리",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4%20%EC%82%B4%EC%95%84%EB%82%AC%EB%8B%A4%E2%80%A6%E7%BE%8E%20%EB%B0%98%EB%8F%84%EC%B2%B4%EC%A3%BC%20%EA%B8%89%EB%93%B1%EC%97%90%20%EC%BD%94%EC%8A%A4%ED%94%BC%202%25%EB%8C%80%20%EC%83%81%EC%8A%B9",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-16",
    "time": null,
@@ -1093,56 +1137,12 @@
    "impact": "주의",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "18:35",
-   "title": "16일, 외국인 코스닥에서 레인보우로보틱스(-8.05%), 안랩(-10.91%) 등 순매도",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=16%EC%9D%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EB%A0%88%EC%9D%B8%EB%B3%B4%EC%9A%B0%EB%A1%9C%EB%B3%B4%ED%8B%B1%EC%8A%A4%28-8.05%25%29%2C%20%EC%95%88%EB%9E%A9%28-10.91%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EB%8F%84",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "18:00",
-   "title": "엇갈린 코스피·코스닥…하반기엔 코스닥만 오른 날 더 많았다",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%87%EA%B0%88%EB%A6%B0%20%EC%BD%94%EC%8A%A4%ED%94%BC%C2%B7%EC%BD%94%EC%8A%A4%EB%8B%A5%E2%80%A6%ED%95%98%EB%B0%98%EA%B8%B0%EC%97%94%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EB%A7%8C%20%EC%98%A4%EB%A5%B8%20%EB%82%A0%20%EB%8D%94%20%EB%A7%8E%EC%95%98%EB%8B%A4",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "17:57",
-   "title": "제조강국 한국, 피지컬AI 산업 새 판 짜야",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A0%9C%EC%A1%B0%EA%B0%95%EA%B5%AD%20%ED%95%9C%EA%B5%AD%2C%20%ED%94%BC%EC%A7%80%EC%BB%ACAI%20%EC%82%B0%EC%97%85%20%EC%83%88%20%ED%8C%90%20%EC%A7%9C%EC%95%BC",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "16:17",
-   "title": "\"쌀 때 사자\" 지켜낸 5000피, 안심은 이르다...3가지 변수",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%22%EC%8C%80%20%EB%95%8C%20%EC%82%AC%EC%9E%90%22%20%EC%A7%80%EC%BC%9C%EB%82%B8%205000%ED%94%BC%2C%20%EC%95%88%EC%8B%AC%EC%9D%80%20%EC%9D%B4%EB%A5%B4%EB%8B%A4...3%EA%B0%80%EC%A7%80%20%EB%B3%80%EC%88%98",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "108490",
  "name": "로보티즈",
  "market": "KOSDAQ",
- "as_of": "2026-12-16",
+ "as_of": "2026-12-17",
  "disclosures": [
   {
    "date": "2026-12-16",
@@ -1152,14 +1152,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-18",
-   51210.0,
-   65494.0,
-   -115016.0,
-   242000.0,
-   0.0732
-  ],
   [
    "2026-11-19",
    -17351.0,
@@ -1311,6 +1303,14 @@
    31686.0,
    289000.0,
    0.07
+  ],
+  [
+   "2026-12-16",
+   -32811.0,
+   -83945.0,
+   118218.0,
+   272500.0,
+   0.0647
   ]
  ],
  "tracked": true

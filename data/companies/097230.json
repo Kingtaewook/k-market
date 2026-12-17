@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-09",
-   22700.0
-  ],
-  [
    "2025-12-10",
    22450.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-16",
-   11860.0
+   12020.0
+  ],
+  [
+   "2026-12-17",
+   11940.0
   ]
  ],
  "price": {
-  "close": 11860.0,
-  "r1m": 0.05328596802841923,
-  "r3m": -0.2088058705803869,
-  "pos52": 0.0854522717799083,
+  "close": 11940.0,
+  "r1m": 0.10046082949308754,
+  "r3m": -0.2390057361376673,
+  "pos52": 0.08878699458107545,
   "hi52": 33800.0,
   "lo52": 9810.0,
-  "vol20": 203447.6,
-  "last_date": "2026-12-16"
+  "vol20": 200266.95,
+  "last_date": "2026-12-17"
  },
  "quarters": [
   {
@@ -1059,9 +1059,9 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 10709.0,
-  "per": 5.98,
-  "pbr": 1.34,
+  "market_cap_eok": 10781.0,
+  "per": 6.02,
+  "pbr": 1.35,
   "roe": 0.3127,
   "debt_ratio": 2.3275,
   "op_margin": 0.09
@@ -1071,12 +1071,44 @@
  "news": [
   {
    "date": "2026-12-17",
+   "time": null,
+   "title": "투자판단관련주요경영사항",
+   "source": "DART 공시",
+   "summary": "HJ중공업",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800232",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "15:27",
+   "title": "HJ중공업, 부산 ‘의세권’ 단지 ‘대신 해모로 클래시움’ 258가구 일...",
+   "source": "동아일보",
+   "summary": "HJ중공업이 오는 18일 부산 서구 서대신동3가 일원에 들어서는 ‘대신 해모로 클래시움’의 견본주택을 열고 분양을 시작한다. 서대신4구역 주택재개발정비사업을 통해 조성되는 단지로, 지하 3층~지상 최고 27층, 7개 동, 전용면적 39~101㎡, 총...",
+   "url": "https://n.news.naver.com/mnews/article/020/0003770540",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-17",
+   "time": "12:47",
+   "title": "(주)에이치제이중공업 투자판단 관련 주요경영사항",
+   "source": "거래소 공시",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EC%97%90%EC%9D%B4%EC%B9%98%EC%A0%9C%EC%9D%B4%EC%A4%91%EA%B3%B5%EC%97%85%20%ED%88%AC%EC%9E%90%ED%8C%90%EB%8B%A8%20%EA%B4%80%EB%A0%A8%20%EC%A3%BC%EC%9A%94%EA%B2%BD%EC%98%81%EC%82%AC%ED%95%AD",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-17",
    "time": "06:00",
-   "title": "실적 지지부진 HJ중공업, 공공공사·지방 정비사업 확대로 돌파구 모색",
+   "title": "수주 다변화 나선 HJ중공업, 공공공사·지방 정비사업 성과 주목",
    "source": "뉴스핌",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%8B%A4%EC%A0%81%20%EC%A7%80%EC%A7%80%EB%B6%80%EC%A7%84%20HJ%EC%A4%91%EA%B3%B5%EC%97%85%2C%20%EA%B3%B5%EA%B3%B5%EA%B3%B5%EC%82%AC%C2%B7%EC%A7%80%EB%B0%A9%20%EC%A0%95%EB%B9%84%EC%82%AC%EC%97%85%20%ED%99%95%EB%8C%80%EB%A1%9C%20%EB%8F%8C%ED%8C%8C%EA%B5%AC%20%EB%AA%A8%EC%83%89",
-   "impact": "중립",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%88%98%EC%A3%BC%20%EB%8B%A4%EB%B3%80%ED%99%94%20%EB%82%98%EC%84%A0%20HJ%EC%A4%91%EA%B3%B5%EC%97%85%2C%20%EA%B3%B5%EA%B3%B5%EA%B3%B5%EC%82%AC%C2%B7%EC%A7%80%EB%B0%A9%20%EC%A0%95%EB%B9%84%EC%82%AC%EC%97%85%20%EC%84%B1%EA%B3%BC%20%EC%A3%BC%EB%AA%A9",
+   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
@@ -1093,16 +1125,6 @@
   },
   {
    "date": "2026-12-16",
-   "time": "15:32",
-   "title": "공공 건설현장 안전평가 개선…LH·서울시·HJ중공업 '최하위'",
-   "source": "아이뉴스24",
-   "summary": "올해 공공 건설공사 참여자의 안전관리 수준이 지난해보다 개선된 것으로 나타났다. 특히 안전관리가 미흡하다는 평가를 받은 시공사 비중은 절반 이하로 줄었다. 다만 한국토지주택공사(LH)와 서울시 등 주요 발주기관은 최하위 등급을 받았다....",
-   "url": "https://n.news.naver.com/mnews/article/031/0001084590",
-   "impact": "긍정",
-   "auto": true
-  },
-  {
-   "date": "2026-12-16",
    "time": "14:49",
    "title": "‘영등 해모로 에클라임’ 18일 견본주택 개관",
    "source": "조선비즈",
@@ -1110,35 +1132,19 @@
    "url": "https://n.news.naver.com/mnews/article/366/0001212095",
    "impact": "중립",
    "auto": true
-  },
-  {
-   "date": "2026-12-16",
-   "time": "11:00",
-   "title": "LH·서울시·HJ중공업, 공공건설 안전관리 '매우 미흡'… 최하위",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=LH%C2%B7%EC%84%9C%EC%9A%B8%EC%8B%9C%C2%B7HJ%EC%A4%91%EA%B3%B5%EC%97%85%2C%20%EA%B3%B5%EA%B3%B5%EA%B1%B4%EC%84%A4%20%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%20%27%EB%A7%A4%EC%9A%B0%20%EB%AF%B8%ED%9D%A1%27%E2%80%A6%20%EC%B5%9C%ED%95%98%EC%9C%84",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "11:00",
-   "title": "LH·서울시, 공공공사 안전평가 최하위…건설사 최고등급은 호반산업뿐",
-   "source": "아시아 경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=LH%C2%B7%EC%84%9C%EC%9A%B8%EC%8B%9C%2C%20%EA%B3%B5%EA%B3%B5%EA%B3%B5%EC%82%AC%20%EC%95%88%EC%A0%84%ED%8F%89%EA%B0%80%20%EC%B5%9C%ED%95%98%EC%9C%84%E2%80%A6%EA%B1%B4%EC%84%A4%EC%82%AC%20%EC%B5%9C%EA%B3%A0%EB%93%B1%EA%B8%89%EC%9D%80%20%ED%98%B8%EB%B0%98%EC%82%B0%EC%97%85%EB%BF%90",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "097230",
  "name": "HJ중공업",
  "market": "KOSPI",
- "as_of": "2026-12-16",
+ "as_of": "2026-12-17",
  "disclosures": [
+  {
+   "date": "2026-12-17",
+   "title": "투자판단관련주요경영사항",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800232",
+   "impact": "중립"
+  },
   {
    "date": "2026-12-16",
    "title": "주주명부폐쇄기간또는기준일설정",
@@ -1153,14 +1159,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-18",
-   -6982.0,
-   16000.0,
-   -8838.0,
-   10890.0,
-   0.0636
-  ],
   [
    "2026-11-19",
    17392.0,
@@ -1312,6 +1310,14 @@
    -21034.0,
    11780.0,
    0.0661
+  ],
+  [
+   "2026-12-16",
+   -44833.0,
+   93315.0,
+   -55892.0,
+   12020.0,
+   0.06570000000000001
   ]
  ],
  "tracked": true

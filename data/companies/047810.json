@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-09",
-   109000.0
-  ],
-  [
    "2025-12-10",
    109100.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-16",
-   98000.0
+   98400.0
+  ],
+  [
+   "2026-12-17",
+   97000.0
   ]
  ],
  "price": {
-  "close": 98000.0,
-  "r1m": -0.08496732026143794,
-  "r3m": -0.2222222222222222,
-  "pos52": 0.04003267973856209,
+  "close": 97000.0,
+  "r1m": -0.0490196078431373,
+  "r3m": -0.2589763177998472,
+  "pos52": 0.031862745098039214,
   "hi52": 215500.0,
   "lo52": 93100.0,
-  "vol20": 221977.85,
-  "last_date": "2026-12-16"
+  "vol20": 221509.4,
+  "last_date": "2026-12-17"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 95526.0,
-  "per": 60.12,
-  "pbr": 4.99,
-  "dividend_yield": 0.005,
+  "market_cap_eok": 94551.0,
+  "per": 59.51,
+  "pbr": 4.94,
+  "dividend_yield": 0.0051,
   "roe": 0.086,
   "debt_ratio": 4.5624,
   "op_margin": 0.0746,
-  "cns_per": 47.37,
+  "cns_per": 46.88,
   "cns_eps": 2069.0,
   "target": 157000.0,
   "recomm": 4.0
@@ -1076,66 +1076,64 @@
  "news": [
   {
    "date": "2026-12-17",
-   "time": "06:00",
-   "title": "조원태 회장, 통합 대한항공 첫 메시지…\"글로벌 항공시장 선도할 것\"",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A1%B0%EC%9B%90%ED%83%9C%20%ED%9A%8C%EC%9E%A5%2C%20%ED%86%B5%ED%95%A9%20%EB%8C%80%ED%95%9C%ED%95%AD%EA%B3%B5%20%EC%B2%AB%20%EB%A9%94%EC%8B%9C%EC%A7%80%E2%80%A6%22%EA%B8%80%EB%A1%9C%EB%B2%8C%20%ED%95%AD%EA%B3%B5%EC%8B%9C%EC%9E%A5%20%EC%84%A0%EB%8F%84%ED%95%A0%20%EA%B2%83%22",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-16",
    "time": null,
-   "title": "기타경영사항(자율공시) (배당기준일 안내)",
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
    "source": "DART 공시",
    "summary": "한국항공우주",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801329",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800333",
    "impact": "긍정",
    "auto": true,
    "kind": "공시"
   },
   {
-   "date": "2026-12-16",
-   "time": null,
-   "title": "주주명부폐쇄기간또는기준일설정",
-   "source": "DART 공시",
-   "summary": "한국항공우주",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801319",
+   "date": "2026-12-17",
+   "time": "15:46",
+   "title": "KAI, 장거리 저가 소모성 무인기 기술검증 착수…내년 1월 초도비행",
+   "source": "뉴스1",
+   "summary": "한국항공우주산업(047810·KAI)은 장거리 저가 소모성 무인기(KAI-LUCAS) 개발을 위한 기술검증에 착수했다고 17일 밝혔다. 내년 1월 시제기 초도비행이 목표다. KAI-LUCAS는 개전 초기 적 방공망에 대응하기 위한 장거리 타격 플랫폼이다. 회수를 전제로...",
+   "url": "https://n.news.naver.com/mnews/article/421/0009351348",
    "impact": "중립",
-   "auto": true,
-   "kind": "공시"
+   "auto": true
   },
   {
-   "date": "2026-12-16",
-   "time": "15:59",
-   "title": "한국항공우주산업(주) 기타 경영사항(자율공시)(배당기준일 안내)",
-   "source": "거래소 공시",
+   "date": "2026-12-17",
+   "time": "15:40",
+   "title": "10년 6개월 개발비 정산 마쳤다…KAI, KF-21 체계개발 마무리",
+   "source": "이투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EA%B5%AD%ED%95%AD%EA%B3%B5%EC%9A%B0%EC%A3%BC%EC%82%B0%EC%97%85%28%EC%A3%BC%29%20%EA%B8%B0%ED%83%80%20%EA%B2%BD%EC%98%81%EC%82%AC%ED%95%AD%28%EC%9E%90%EC%9C%A8%EA%B3%B5%EC%8B%9C%29%28%EB%B0%B0%EB%8B%B9%EA%B8%B0%EC%A4%80%EC%9D%BC%20%EC%95%88%EB%82%B4%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "15:58",
-   "title": "한국항공우주산업(주) 주주명부폐쇄기간 또는 기준일 설정",
-   "source": "거래소 공시",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EA%B5%AD%ED%95%AD%EA%B3%B5%EC%9A%B0%EC%A3%BC%EC%82%B0%EC%97%85%28%EC%A3%BC%29%20%EC%A3%BC%EC%A3%BC%EB%AA%85%EB%B6%80%ED%8F%90%EC%87%84%EA%B8%B0%EA%B0%84%20%EB%98%90%EB%8A%94%20%EA%B8%B0%EC%A4%80%EC%9D%BC%20%EC%84%A4%EC%A0%95",
+   "url": "https://search.naver.com/search.naver?where=news&query=10%EB%85%84%206%EA%B0%9C%EC%9B%94%20%EA%B0%9C%EB%B0%9C%EB%B9%84%20%EC%A0%95%EC%82%B0%20%EB%A7%88%EC%B3%A4%EB%8B%A4%E2%80%A6KAI%2C%20KF-21%20%EC%B2%B4%EA%B3%84%EA%B0%9C%EB%B0%9C%20%EB%A7%88%EB%AC%B4%EB%A6%AC",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-16",
-   "time": "06:00",
-   "title": "[K-방산 대전환, 글로벌 4강으로] ③6세대 전투기 경쟁 본격화…K-항공방산, 몸집 키워야",
-   "source": "뉴스핌",
+   "date": "2026-12-17",
+   "time": "15:25",
+   "title": "KAI·방사청, KF-21 개발비 6.7조원 최종 확정",
+   "source": "시대신문",
+   "summary": "한국항공우주산업(KAI)이 한국형 전투기 KF-21 체계개발사업의 원가정산을 마쳤다. 2015년 12월부터 약 10년6개월간 투입된 개발 비용을 검증하고 최종 금액을 확정했다. KAI는 17일 KF-21 체계개발사업의 원가정산을 완료했다고 밝혔다. 지난 7월29일...",
+   "url": "https://n.news.naver.com/mnews/article/417/0001168315",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-17",
+   "time": "15:18",
+   "title": "KAI, 장거리 저가 소모성 무인기 개발 착수",
+   "source": "머니투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5BK-%EB%B0%A9%EC%82%B0%20%EB%8C%80%EC%A0%84%ED%99%98%2C%20%EA%B8%80%EB%A1%9C%EB%B2%8C%204%EA%B0%95%EC%9C%BC%EB%A1%9C%5D%20%E2%91%A26%EC%84%B8%EB%8C%80%20%EC%A0%84%ED%88%AC%EA%B8%B0%20%EA%B2%BD%EC%9F%81%20%EB%B3%B8%EA%B2%A9%ED%99%94%E2%80%A6K-%ED%95%AD%EA%B3%B5%EB%B0%A9%EC%82%B0%2C%20%EB%AA%B8%EC%A7%91%20%ED%82%A4%EC%9B%8C%EC%95%BC",
+   "url": "https://search.naver.com/search.naver?where=news&query=KAI%2C%20%EC%9E%A5%EA%B1%B0%EB%A6%AC%20%EC%A0%80%EA%B0%80%20%EC%86%8C%EB%AA%A8%EC%84%B1%20%EB%AC%B4%EC%9D%B8%EA%B8%B0%20%EA%B0%9C%EB%B0%9C%20%EC%B0%A9%EC%88%98",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "15:07",
+   "title": "KAI, KF-21 개발비 최종 확정…10년 6개월 투입 비용 검증",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=KAI%2C%20KF-21%20%EA%B0%9C%EB%B0%9C%EB%B9%84%20%EC%B5%9C%EC%A2%85%20%ED%99%95%EC%A0%95%E2%80%A610%EB%85%84%206%EA%B0%9C%EC%9B%94%20%ED%88%AC%EC%9E%85%20%EB%B9%84%EC%9A%A9%20%EA%B2%80%EC%A6%9D",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
@@ -1144,8 +1142,14 @@
  "code": "047810",
  "name": "한국항공우주",
  "market": "KOSPI",
- "as_of": "2026-12-16",
+ "as_of": "2026-12-17",
  "disclosures": [
+  {
+   "date": "2026-12-17",
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800333",
+   "impact": "긍정"
+  },
   {
    "date": "2026-12-16",
    "title": "기타경영사항(자율공시) (배당기준일 안내)",
@@ -1166,14 +1170,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-18",
-   -30973.0,
-   37476.0,
-   -7066.0,
-   102800.0,
-   0.23920000000000002
-  ],
   [
    "2026-11-19",
    -25203.0,
@@ -1325,6 +1321,14 @@
    31731.0,
    99300.0,
    0.2351
+  ],
+  [
+   "2026-12-16",
+   17853.0,
+   -12450.0,
+   -5935.0,
+   98400.0,
+   0.23440000000000003
   ]
  ],
  "tracked": true

@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-09",
-   76700.0
-  ],
-  [
    "2025-12-10",
    76800.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-16",
-   48300.0
+   48650.0
+  ],
+  [
+   "2026-12-17",
+   48800.0
   ]
  ],
  "price": {
-  "close": 48300.0,
-  "r1m": 0.08906426155580616,
-  "r3m": -0.42568370986920334,
-  "pos52": 0.09821428571428571,
+  "close": 48800.0,
+  "r1m": 0.1577698695136418,
+  "r3m": -0.43518518518518523,
+  "pos52": 0.10317460317460317,
   "hi52": 139200.0,
   "lo52": 38400.0,
-  "vol20": 2378980.6,
-  "last_date": "2026-12-16"
+  "vol20": 2335820.65,
+  "last_date": "2026-12-17"
  },
  "quarters": [
   {
@@ -1059,13 +1059,13 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 309391.0,
-  "per": 142.48,
-  "pbr": 4.15,
+  "market_cap_eok": 312594.0,
+  "per": 143.95,
+  "pbr": 4.19,
   "roe": 0.0287,
   "debt_ratio": 1.456,
   "op_margin": 0.0587,
-  "cns_per": 112.59,
+  "cns_per": 113.75,
   "cns_eps": 429.0,
   "target": 99643.0,
   "recomm": 4.0
@@ -1073,6 +1073,28 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-17",
+   "time": "13:46",
+   "title": "한국투자증권, ELW 236종목 신규 상장",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EA%B5%AD%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C%2C%20ELW%20236%EC%A2%85%EB%AA%A9%20%EC%8B%A0%EA%B7%9C%20%EC%83%81%EC%9E%A5",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "11:27",
+   "title": "한투증권, ELW 236종목 신규상장",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%88%AC%EC%A6%9D%EA%B6%8C%2C%20ELW%20236%EC%A2%85%EB%AA%A9%20%EC%8B%A0%EA%B7%9C%EC%83%81%EC%9E%A5",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-16",
    "time": null,
@@ -1116,34 +1138,12 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "16:55",
-   "title": "두산, SK실트론 인수 자금 1조원 조달 확정…반도체 사업 영토 확장",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%91%90%EC%82%B0%2C%20SK%EC%8B%A4%ED%8A%B8%EB%A1%A0%20%EC%9D%B8%EC%88%98%20%EC%9E%90%EA%B8%88%201%EC%A1%B0%EC%9B%90%20%EC%A1%B0%EB%8B%AC%20%ED%99%95%EC%A0%95%E2%80%A6%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%82%AC%EC%97%85%20%EC%98%81%ED%86%A0%20%ED%99%95%EC%9E%A5",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "16:29",
-   "title": "두산에너빌리티(주) 주주명부폐쇄기간 또는 기준일 설정",
-   "source": "거래소 공시",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0%28%EC%A3%BC%29%20%EC%A3%BC%EC%A3%BC%EB%AA%85%EB%B6%80%ED%8F%90%EC%87%84%EA%B8%B0%EA%B0%84%20%EB%98%90%EB%8A%94%20%EA%B8%B0%EC%A4%80%EC%9D%BC%20%EC%84%A4%EC%A0%95",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "034020",
  "name": "두산에너빌리티",
  "market": "KOSPI",
- "as_of": "2026-12-16",
+ "as_of": "2026-12-17",
  "disclosures": [
   {
    "date": "2026-12-16",
@@ -1159,14 +1159,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-18",
-   58366.0,
-   -185887.0,
-   127993.0,
-   43400.0,
-   0.2223
-  ],
   [
    "2026-11-19",
    122905.0,
@@ -1318,6 +1310,14 @@
    301635.0,
    47600.0,
    0.21960000000000002
+  ],
+  [
+   "2026-12-16",
+   68644.0,
+   100471.0,
+   -148638.0,
+   48650.0,
+   0.218
   ]
  ],
  "tracked": true
