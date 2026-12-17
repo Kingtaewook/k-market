@@ -1075,6 +1075,27 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-18",
+   "time": "06:00",
+   "title": "10조원 이익 바라보는 K-조선…다음 먹거리는 AI·MRO",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=10%EC%A1%B0%EC%9B%90%20%EC%9D%B4%EC%9D%B5%20%EB%B0%94%EB%9D%BC%EB%B3%B4%EB%8A%94%20K-%EC%A1%B0%EC%84%A0%E2%80%A6%EB%8B%A4%EC%9D%8C%20%EB%A8%B9%EA%B1%B0%EB%A6%AC%EB%8A%94%20AI%C2%B7MRO",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "17:01",
+   "title": "HD현대중공업, 연말 성과급 잔치…'700%' 기대감",
+   "source": "전자신문",
+   "summary": "HD한국조선해양의 자회사 HD현대중공업이 임직원에게 상여금과 성과급을 다음주부터 잇달아 지급한다. 조선업 호황에 힘입어 실적 개선세가 이어지면서 사내에서는 지난해를 웃도는 성과급을 받을 수 있을 것이라는 기대감이 커지고 있다. 17일...",
+   "url": "https://n.news.naver.com/mnews/article/030/0003498208",
+   "impact": "중립",
+   "auto": true
+  },
+  {
    "date": "2026-12-17",
    "time": "10:14",
    "title": "HD한국조선해양, 242억달러 수주로 연간 수주 목표 초과 달성",
@@ -1116,28 +1137,6 @@
    "impact": "중립",
    "auto": true,
    "kind": "공시"
-  },
-  {
-   "date": "2026-12-16",
-   "time": null,
-   "title": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
-   "source": "DART 공시",
-   "summary": "HD한국조선해양",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800469",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "18:41",
-   "title": "HD현대 모시기 나선 印 정부, 금융지원 문턱 낮췄다",
-   "source": "파이낸셜",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=HD%ED%98%84%EB%8C%80%20%EB%AA%A8%EC%8B%9C%EA%B8%B0%20%EB%82%98%EC%84%A0%20%E5%8D%B0%20%EC%A0%95%EB%B6%80%2C%20%EA%B8%88%EC%9C%B5%EC%A7%80%EC%9B%90%20%EB%AC%B8%ED%84%B1%20%EB%82%AE%EC%B7%84%EB%8B%A4",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "009540",

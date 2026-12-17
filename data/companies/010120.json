@@ -1075,6 +1075,16 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-18",
+   "time": "07:58",
+   "title": "LS일렉트릭, ‘반도체 변압기’ 美 특허…DC 시장 공략 속도",
+   "source": "아시아경제",
+   "summary": "LS일렉트릭(LS ELECTRIC)이 인공지능(AI) 데이터센터 전력망의 핵심으로 꼽히는 '반도체 변압기(SST)'의 미국 특허를 확보하며 차세대 직류(DC) 배전 시장 선점에 속도를 낸다. LS일렉트릭은 최근 미국 특허청(USPTO)으로부터 SST 핵심 기술 특허를...",
+   "url": "https://n.news.naver.com/mnews/article/277/0005858086",
+   "impact": "중립",
+   "auto": true
+  },
+  {
    "date": "2026-12-16",
    "time": "09:11",
    "title": "KB운용 'RISE AI전력인프라', 연초 이후 27% 상승…전력 ETF 1위",
@@ -1126,17 +1136,6 @@
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=AI%EC%A3%BC%20%ED%9C%98%EC%B2%AD%EC%9D%BC%20%EB%95%8C%2020%25%20%EB%9B%B0%EC%97%88%EB%8B%A4...%EB%82%B4%EB%8B%AC%EB%A6%B0%20%EC%A7%80%EC%A3%BC%EC%82%AC%2C%20%EC%99%9C%3F%20%5B%EA%B9%80%EA%B7%BC%ED%9D%AC%EC%9D%98%20%EC%A6%9D%EC%8B%9C%EB%9E%A9%EC%97%85%5D",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-11",
-   "time": "11:29",
-   "title": "60조 계약에도 공사 중단…AI 인프라 '자금난' 현실화",
-   "source": "딜사이트",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=60%EC%A1%B0%20%EA%B3%84%EC%95%BD%EC%97%90%EB%8F%84%20%EA%B3%B5%EC%82%AC%20%EC%A4%91%EB%8B%A8%E2%80%A6AI%20%EC%9D%B8%ED%94%84%EB%9D%BC%20%27%EC%9E%90%EA%B8%88%EB%82%9C%27%20%ED%98%84%EC%8B%A4%ED%99%94",
-   "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   }

@@ -1074,6 +1074,17 @@
  "news": [
   {
    "date": "2026-12-17",
+   "time": "18:35",
+   "title": "17일, 거래소 외국인 순매수상위에 전기,전자 업종 6종목",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=17%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EC%88%98%EC%83%81%EC%9C%84%EC%97%90%20%EC%A0%84%EA%B8%B0%2C%EC%A0%84%EC%9E%90%20%EC%97%85%EC%A2%85%206%EC%A2%85%EB%AA%A9",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-17",
    "time": "11:03",
    "title": "외국계 순매수,도 상위종목(코스피) 금액기준",
    "source": "인포스탁",
@@ -1123,17 +1134,6 @@
    "source": "한국경제신문",
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20AI%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%A0%80%EA%B0%80%EB%A7%A4%EC%88%98%20%EC%9C%A0%EC%9E%85%EC%97%90%205000%EC%84%A0%20%ED%9A%8C%EB%B3%B5%20%EB%A7%88%EA%B0%90",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "14:08",
-   "title": "오후장 기술적 분석 특징주 A(코스피)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%ED%9B%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20A%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"

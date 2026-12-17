@@ -1076,6 +1076,38 @@
  "news": [
   {
    "date": "2026-12-17",
+   "time": "18:35",
+   "title": "17일, 외국인 코스닥에서 안랩(+25.71%), 엑시콘(+11.95%) 등 순매수",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=17%EC%9D%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EC%95%88%EB%9E%A9%28%2B25.71%25%29%2C%20%EC%97%91%EC%8B%9C%EC%BD%98%28%2B11.95%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EC%88%98",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "16:21",
+   "title": "‘외인 10일 순매도’ 뚫고 코스피 5100선 회복…기관 ‘사자’ 주도 [투자360]",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%98%EC%99%B8%EC%9D%B8%2010%EC%9D%BC%20%EC%88%9C%EB%A7%A4%EB%8F%84%E2%80%99%20%EB%9A%AB%EA%B3%A0%20%EC%BD%94%EC%8A%A4%ED%94%BC%205100%EC%84%A0%20%ED%9A%8C%EB%B3%B5%E2%80%A6%EA%B8%B0%EA%B4%80%20%E2%80%98%EC%82%AC%EC%9E%90%E2%80%99%20%EC%A3%BC%EB%8F%84%20%5B%ED%88%AC%EC%9E%90360%5D",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "16:11",
+   "title": "에코프로, 전기차 넘어 반도체까지…5대 중점기술 선정",
+   "source": "한국경제TV",
+   "summary": "에코프로가 내년 사업화를 본격 추진할 5대 중점기술을 선정했다. 주력인 양극재 사업을 포함해 반도체 소재까지 사업 영역을 넓힌다는 구상이다. 에코프로는 17일 올해 신설한 'R&D 보고 및 토론회'를 마무리하고 내년 연구개발과 사업화 방향을...",
+   "url": "https://n.news.naver.com/mnews/article/215/0001276585",
+   "impact": "긍정",
+   "auto": true
+  },
+  {
+   "date": "2026-12-17",
    "time": "15:41",
    "title": "기관 매수·반도체 강세에 코스피 2.26%↑…5150선 마감",
    "source": "한국경제신문",
@@ -1087,12 +1119,12 @@
   },
   {
    "date": "2026-12-17",
-   "time": "15:11",
-   "title": "에코프로, 차세대 양극재·전고체 배터리 소재 등 5대 중점기술 선정",
-   "source": "디지털타임스",
-   "summary": "에코프로가 내년 사업화에 본격 나설 5대 중점기술을 선정했다. 그간 개발해 온 차세대 소재를 수주로 연결해 신규 고객을 확보하고 연구개발(R&D) 성과를 실적으로 잇겠다는 구상이다. 에코프로는 올해 신설한 ‘R&D 보고 및 토론회’를 최근...",
-   "url": "https://n.news.naver.com/mnews/article/029/0003065066",
-   "impact": "긍정",
+   "time": "14:55",
+   "title": "에코프로, 내년 반도체 소재 사업화 채비…기술 확보 위한 M&A도 검토",
+   "source": "블로터",
+   "summary": "에코프로가 내년을 반도체 소재 사업화 원년으로 삼았다. 이를 위해 그룹사 간 공동 개발은 물론 M&A(인수합병) 가능성까지 열어두고 시장 조기 안착에 힘을 쏟는다. 에코프로는 기존 주력사업인 양극재도 로봇과 ESS(에너지저장장치) 시장에서 새...",
+   "url": "https://n.news.naver.com/mnews/article/293/0000094964",
+   "impact": "중립",
    "auto": true
   },
   {
@@ -1102,39 +1134,6 @@
    "source": "연합뉴스",
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%EC%A4%91%202%25%20%EC%95%88%ED%8C%8E%20%EC%83%81%EC%8A%B9%ED%95%B4%205%2C100%EB%8C%80%20%EB%93%B1%EB%9D%BD%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%201%25%EB%8C%80%E2%86%91",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-17",
-   "time": "09:33",
-   "title": "미국서 온 좋은 소식에 \"삼전닉스 좋겠네\"…코스피 5100선 회복",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%AF%B8%EA%B5%AD%EC%84%9C%20%EC%98%A8%20%EC%A2%8B%EC%9D%80%20%EC%86%8C%EC%8B%9D%EC%97%90%20%22%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4%20%EC%A2%8B%EA%B2%A0%EB%84%A4%22%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%205100%EC%84%A0%20%ED%9A%8C%EB%B3%B5",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-17",
-   "time": "09:29",
-   "title": "에코프로, 내년 사업화 나설 5대 중점기술 선정…그룹 TF 구성",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%90%EC%BD%94%ED%94%84%EB%A1%9C%2C%20%EB%82%B4%EB%85%84%20%EC%82%AC%EC%97%85%ED%99%94%20%EB%82%98%EC%84%A4%205%EB%8C%80%20%EC%A4%91%EC%A0%90%EA%B8%B0%EC%88%A0%20%EC%84%A0%EC%A0%95%E2%80%A6%EA%B7%B8%EB%A3%B9%20TF%20%EA%B5%AC%EC%84%B1",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-17",
-   "time": "09:26",
-   "title": "코스피, 장초반 1%대 상승 5,100대 회복…코스닥 0.7%↑(종합)",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%EC%B4%88%EB%B0%98%201%25%EB%8C%80%20%EC%83%81%EC%8A%B9%205%2C100%EB%8C%80%20%ED%9A%8C%EB%B3%B5%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%200.7%25%E2%86%91%28%EC%A2%85%ED%95%A9%29",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"

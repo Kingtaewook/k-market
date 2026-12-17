@@ -1074,6 +1074,28 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-18",
+   "time": "06:00",
+   "title": "10조원 이익 바라보는 K-조선…다음 먹거리는 AI·MRO",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=10%EC%A1%B0%EC%9B%90%20%EC%9D%B4%EC%9D%B5%20%EB%B0%94%EB%9D%BC%EB%B3%B4%EB%8A%94%20K-%EC%A1%B0%EC%84%A0%E2%80%A6%EB%8B%A4%EC%9D%8C%20%EB%A8%B9%EA%B1%B0%EB%A6%AC%EB%8A%94%20AI%C2%B7MRO",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "19:08",
+   "title": "AI 훈련 위한 공동 ‘가상 조선소’ 생긴다",
+   "source": "서울경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=AI%20%ED%9B%88%EB%A0%A8%20%EC%9C%84%ED%95%9C%20%EA%B3%B5%EB%8F%99%20%E2%80%98%EA%B0%80%EC%83%81%20%EC%A1%B0%EC%84%A0%EC%86%8C%E2%80%99%20%EC%83%9D%EA%B8%B4%EB%8B%A4",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-17",
    "time": "12:56",
    "title": "한화오션 3조 규모 LNG운반선 10척 수주에 ‘취소 옵션’ 붙은 이유는",
@@ -1113,26 +1135,6 @@
    "summary": "국내 증시가 조정 국면에 진입한 가운데, 조선주가 차별화된 주가 흐름을 나타내고 있다. 한화오션의 대규모 액화천연가스(LNG) 운반선 수주 소식에 더해 미국 국방수권법(NDAA) 협상안을 계기로 한미 조선업 협력 기대감이 되살아나면서다....",
    "url": "https://n.news.naver.com/mnews/article/088/0001046385",
    "impact": "긍정",
-   "auto": true
-  },
-  {
-   "date": "2026-12-17",
-   "time": "10:17",
-   "title": "한화오션, 중형 가스운반선 시장 22년 만에 재진입",
-   "source": "KBS",
-   "summary": "한화오션이 아시아 지역 선주로부터 4만 5천㎥ 급 중형 가스운반선 두 척을 수주했습니다. 한화오션이 중형 가스 운반선을 수주한 건 2004년 이후 22년 만으로, 한화는 수주 선종을 다변화하고 건조 효율을 높일 계획이라고 밝혔습니다.",
-   "url": "https://n.news.naver.com/mnews/article/056/0012315291",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-17",
-   "time": "09:15",
-   "title": "하정우, 삼성중공업·한화오션 찾아 피지컬AI 점검",
-   "source": "KBS",
-   "summary": "하정우 국가인공지능전략위원회 상근 부위원장이 어제(16일)까지 이틀 동안 삼성중공업과 한화오션을 찾아 인공지능·로봇 기술 활용 방안을 논의했습니다. 이번 방문은 정부가 지난 8월 '3대 메가프로젝트'와 연계해 동남권을 '초격차 제조 인공지능...",
-   "url": "https://n.news.naver.com/mnews/article/056/0012315040",
-   "impact": "중립",
    "auto": true
   }
  ],

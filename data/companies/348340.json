@@ -1069,6 +1069,17 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-18",
+   "time": "06:30",
+   "title": "CES 활약 기대로 질주한 '로봇주'…과거 성적표 보니 [이수의 ETF줌인]",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=CES%20%ED%99%9C%EC%95%BD%20%EA%B8%B0%EB%8C%80%EB%A1%9C%20%EC%A7%88%EC%A3%BC%ED%95%9C%20%27%EB%A1%9C%EB%B4%87%EC%A3%BC%27%E2%80%A6%EA%B3%BC%EA%B1%B0%20%EC%84%B1%EC%A0%81%ED%91%9C%20%EB%B3%B4%EB%8B%88%20%5B%EC%9D%B4%EC%88%98%EC%9D%98%20ETF%EC%A4%8C%EC%9D%B8%5D",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-16",
    "time": "17:57",
    "title": "제조강국 한국, 피지컬AI 산업 새 판 짜야",
@@ -1120,17 +1131,6 @@
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%EC%A3%BC%EC%8B%9D%ED%9A%8C%EC%82%AC%20%EB%89%B4%EB%A1%9C%EB%A9%94%EC%B9%B4%20%28%EC%A0%95%EC%A0%95%29%EB%8B%A8%EC%9D%BC%ED%8C%90%EB%A7%A4%E3%86%8D%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD%EC%B2%B4%EA%B2%B0",
    "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-14",
-   "time": "14:00",
-   "title": "로봇 도입부터 고장 복구까지…폴리텍·KAIST, ‘피지컬 AI’ 인재 키운다",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%A1%9C%EB%B4%87%20%EB%8F%84%EC%9E%85%EB%B6%80%ED%84%B0%20%EA%B3%A0%EC%9E%A5%20%EB%B3%B5%EA%B5%AC%EA%B9%8C%EC%A7%80%E2%80%A6%ED%8F%B4%EB%A6%AC%ED%85%8D%C2%B7KAIST%2C%20%E2%80%98%ED%94%BC%EC%A7%80%EC%BB%AC%20AI%E2%80%99%20%EC%9D%B8%EC%9E%AC%20%ED%82%A4%EC%9A%B4%EB%8B%A4",
-   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   }

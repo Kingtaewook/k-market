@@ -1076,6 +1076,38 @@
  "news": [
   {
    "date": "2026-12-17",
+   "time": "19:14",
+   "title": "HD현대일렉트릭·협력사協, 3년째 지역 어르신 후원",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=HD%ED%98%84%EB%8C%80%EC%9D%BC%EB%A0%89%ED%8A%B8%EB%A6%AD%C2%B7%ED%98%91%EB%A0%A5%EC%82%AC%E5%8D%94%2C%203%EB%85%84%EC%A7%B8%20%EC%A7%80%EC%97%AD%20%EC%96%B4%EB%A5%B4%EC%8B%A0%20%ED%9B%84%EC%9B%90",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "18:35",
+   "title": "17일, 거래소 외국인 순매도상위에 전기,전자 업종 4종목",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=17%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EB%8F%84%EC%83%81%EC%9C%84%EC%97%90%20%EC%A0%84%EA%B8%B0%2C%EC%A0%84%EC%9E%90%20%EC%97%85%EC%A2%85%204%EC%A2%85%EB%AA%A9",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "17:02",
+   "title": "HD현대일렉 투자 뜯어보니…무차입 자신감",
+   "source": "비즈워치",
+   "summary": "HD현대일렉트릭이 송전과 발전, 배전을 아우르는 한·미 생산 거점 확장에 5919억원을 투자할 수 있는 배경에는 급성장하는 전력망 시장과 함께 탄탄한 재무구조가 자리잡고 있는 것으로 분석된다. 특히 전력변압기는 신설 공장을 가동한 지 한...",
+   "url": "https://n.news.naver.com/mnews/article/648/0000053615",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-17",
    "time": "15:31",
    "title": "HD현대일렉트릭·협력회사, 3750만원 후원금 마련…3년째 나눔",
    "source": "컨슈머타임스",
@@ -1104,38 +1136,6 @@
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29%20%EA%B8%88%EC%95%A1%EA%B8%B0%EC%A4%80",
    "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-17",
-   "time": "14:21",
-   "title": "HD현대일렉트릭, 울산 노인에 3천750만원 쌀·상품권 기부",
-   "source": "연합뉴스",
-   "summary": "HD현대일렉트릭은 울산 동구지역 노인 250명에게 3천750만원 상당 쌀과 온누리상품권을 후원했다고 17일 밝혔다. HD현대일렉트릭이 2천500만원, 협력회사 협의회 회원사들이 1천250만원을 각각 출연해 후원금을 마련했다. 노인 1인당 쌀 10kg과...",
-   "url": "https://n.news.naver.com/mnews/article/001/0016505482",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-17",
-   "time": "14:20",
-   "title": "1억원 이상 매수체결 상위 20 종목(코스피)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EC%88%98%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-17",
-   "time": "14:05",
-   "title": "HD현대일렉트릭, 협력사와 울산 어르신 겨울나기 지원",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=HD%ED%98%84%EB%8C%80%EC%9D%BC%EB%A0%89%ED%8A%B8%EB%A6%AD%2C%20%ED%98%91%EB%A0%A5%EC%82%AC%EC%99%80%20%EC%9A%B8%EC%82%B0%20%EC%96%B4%EB%A5%B4%EC%8B%A0%20%EA%B2%A8%EC%9A%B8%EB%82%98%EA%B8%B0%20%EC%A7%80%EC%9B%90",
-   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   }

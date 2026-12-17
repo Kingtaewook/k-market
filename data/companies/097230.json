@@ -1070,6 +1070,28 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-18",
+   "time": "07:58",
+   "title": "[1218개장체크] 美 증시, AI 투자 낙관론 재점화 속 투자심리 개선",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B1218%EA%B0%9C%EC%9E%A5%EC%B2%B4%ED%81%AC%5D%20%E7%BE%8E%20%EC%A6%9D%EC%8B%9C%2C%20AI%20%ED%88%AC%EC%9E%90%20%EB%82%99%EA%B4%80%EB%A1%A0%20%EC%9E%AC%EC%A0%90%ED%99%94%20%EC%86%8D%20%ED%88%AC%EC%9E%90%EC%8B%AC%EB%A6%AC%20%EA%B0%9C%EC%84%A0",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-17",
+   "time": null,
+   "title": "단일판매ㆍ공급계약체결",
+   "source": "DART 공시",
+   "summary": "HJ중공업",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800454",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
    "date": "2026-12-17",
    "time": null,
    "title": "투자판단관련주요경영사항",
@@ -1082,54 +1104,32 @@
   },
   {
    "date": "2026-12-17",
-   "time": "15:27",
-   "title": "HJ중공업, 부산 ‘의세권’ 단지 ‘대신 해모로 클래시움’ 258가구 일...",
-   "source": "동아일보",
-   "summary": "HJ중공업이 오는 18일 부산 서구 서대신동3가 일원에 들어서는 ‘대신 해모로 클래시움’의 견본주택을 열고 분양을 시작한다. 서대신4구역 주택재개발정비사업을 통해 조성되는 단지로, 지하 3층~지상 최고 27층, 7개 동, 전용면적 39~101㎡, 총...",
-   "url": "https://n.news.naver.com/mnews/article/020/0003770540",
+   "time": "19:08",
+   "title": "AI 훈련 위한 공동 ‘가상 조선소’ 생긴다",
+   "source": "서울경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=AI%20%ED%9B%88%EB%A0%A8%20%EC%9C%84%ED%95%9C%20%EA%B3%B5%EB%8F%99%20%E2%80%98%EA%B0%80%EC%83%81%20%EC%A1%B0%EC%84%A0%EC%86%8C%E2%80%99%20%EC%83%9D%EA%B8%B4%EB%8B%A4",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "16:59",
+   "title": "부산 대신동에 해모로 타운…'대신 클래시움' 542가구 공급",
+   "source": "뉴시스",
+   "summary": "강세훈 기자, 이소현 인턴기자 = HJ중공업은 오는 18일 부산 서구 '대신 해모로 클래시움'의 견본주택을 열고 분양에 나선다고 17일 밝혔다. 대신 해모로 클래시움은 부산 서구 서대신동3가 662번지 일원 서대신4구역 주택재개발정비사업을 통해...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014390744",
    "impact": "중립",
    "auto": true
   },
   {
    "date": "2026-12-17",
-   "time": "12:47",
-   "title": "(주)에이치제이중공업 투자판단 관련 주요경영사항",
-   "source": "거래소 공시",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EC%97%90%EC%9D%B4%EC%B9%98%EC%A0%9C%EC%9D%B4%EC%A4%91%EA%B3%B5%EC%97%85%20%ED%88%AC%EC%9E%90%ED%8C%90%EB%8B%A8%20%EA%B4%80%EB%A0%A8%20%EC%A3%BC%EC%9A%94%EA%B2%BD%EC%98%81%EC%82%AC%ED%95%AD",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-17",
-   "time": "06:00",
-   "title": "수주 다변화 나선 HJ중공업, 공공공사·지방 정비사업 성과 주목",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%88%98%EC%A3%BC%20%EB%8B%A4%EB%B3%80%ED%99%94%20%EB%82%98%EC%84%A0%20HJ%EC%A4%91%EA%B3%B5%EC%97%85%2C%20%EA%B3%B5%EA%B3%B5%EA%B3%B5%EC%82%AC%C2%B7%EC%A7%80%EB%B0%A9%20%EC%A0%95%EB%B9%84%EC%82%AC%EC%97%85%20%EC%84%B1%EA%B3%BC%20%EC%A3%BC%EB%AA%A9",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-16",
-   "time": null,
-   "title": "주주명부폐쇄기간또는기준일설정",
-   "source": "DART 공시",
-   "summary": "HJ중공업",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800095",
-   "impact": "중립",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "14:49",
-   "title": "‘영등 해모로 에클라임’ 18일 견본주택 개관",
-   "source": "조선비즈",
-   "summary": "익산 영등주공1단지 재건축…607가구 중 393가구 일반분양 21일 특별공급·22일 1순위 청약…30일 당첨자 발표 HJ중공업이 시공하는 ‘영등 해모로 에클라임’이 오는 18일 견본주택을 열고 분양에 나설 예정이다. 익산에서 처음 선보이는 HJ중공업의...",
-   "url": "https://n.news.naver.com/mnews/article/366/0001212095",
+   "time": "16:16",
+   "title": "HJ중공업, 익산 ‘영등 해모로 에클라임’ 12월 분양…초·중·고교·학...",
+   "source": "동아일보",
+   "summary": "HJ중공업이 12월 전북특별자치도 익산시 영등동 일원에서 ‘영등 해모로 에클라임’을 분양할 예정이다. 총 607가구 중 393가구가 일반분양 물량이며, 견본주택은 이달 중 문을 열 계획이다. 영등주공1단지를 재건축하는 이 단지는 지하 2층~지상...",
+   "url": "https://n.news.naver.com/mnews/article/020/0003770557",
    "impact": "중립",
    "auto": true
   }
@@ -1139,6 +1139,12 @@
  "market": "KOSPI",
  "as_of": "2026-12-17",
  "disclosures": [
+  {
+   "date": "2026-12-17",
+   "title": "단일판매ㆍ공급계약체결",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800454",
+   "impact": "긍정"
+  },
   {
    "date": "2026-12-17",
    "title": "투자판단관련주요경영사항",

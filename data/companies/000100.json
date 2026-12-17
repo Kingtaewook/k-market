@@ -1075,6 +1075,17 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-17",
+   "time": "18:05",
+   "title": "주식대차거래 잔고감소 상위종목(코스피)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A3%BC%EC%8B%9D%EB%8C%80%EC%B0%A8%EA%B1%B0%EB%9E%98%20%EC%9E%94%EA%B3%A0%EA%B0%90%EC%86%8C%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-16",
    "time": "15:16",
    "title": "유한양행 창업 100주년 ‘유일한 박사’ 재조명 학술 강연회 성료",
@@ -1127,16 +1138,6 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-14",
-   "time": "12:38",
-   "title": "유한양행, 퇴직사우 모임 유우회 2026년 정기총회 개최",
-   "source": "스포츠조선",
-   "summary": "유한양행은 2026 유우회 정기총회를 진행했다고 14일 밝혔다. 유우회는 유한양행의 퇴직 사우 모임이다. 유한양행에 따르면 지난 11일 진행된 유우회 정기총회는 '윌로우하우스 뉴스퀘어'에서 열렸다. 윌로우하우스 뉴스퀘어는 유한양행이 창립...",
-   "url": "https://n.news.naver.com/mnews/article/076/0004475016",
-   "impact": "중립",
-   "auto": true
   }
  ],
  "code": "000100",

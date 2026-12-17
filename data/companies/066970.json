@@ -1074,6 +1074,16 @@
  "news": [
   {
    "date": "2026-12-17",
+   "time": "16:05",
+   "title": "배터리 염폐수를 자원으로…부강테크·엘앤에프, 재활용 기술 실증",
+   "source": "서울경제",
+   "summary": "배터리 소재 생산 과정에서 발생하는 고농도 염폐수를 처리하고 폐수 속 자원을 생산 공정에 재이용하는 기술이 실제 산업 현장에서 검증됐다. 배터리 소재 생산 과정에서 발생하는 환경 부담을 줄이는 동시에 자원순환을 통한 제조 경쟁력 강화에도...",
+   "url": "https://n.news.naver.com/mnews/article/011/0004693955",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-17",
    "time": "13:42",
    "title": "오늘의 메모[12월 18일]",
    "source": "서울경제",
@@ -1123,17 +1133,6 @@
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EC%97%98%EC%95%A4%EC%97%90%ED%94%84%20%EC%A3%BC%EC%A3%BC%EB%AA%85%EB%B6%80%ED%8F%90%EC%87%84%EA%B8%B0%EA%B0%84%20%EB%98%90%EB%8A%94%20%EA%B8%B0%EC%A4%80%EC%9D%BC%20%EC%84%A4%EC%A0%95",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "09:59",
-   "title": "(주)엘앤에프 유상증자 또는 주식관련사채 등의 발행결과(자율공시)",
-   "source": "거래소 공시",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EC%97%98%EC%95%A4%EC%97%90%ED%94%84%20%EC%9C%A0%EC%83%81%EC%A6%9D%EC%9E%90%20%EB%98%90%EB%8A%94%20%EC%A3%BC%EC%8B%9D%EA%B4%80%EB%A0%A8%EC%82%AC%EC%B1%84%20%EB%93%B1%EC%9D%98%20%EB%B0%9C%ED%96%89%EA%B2%B0%EA%B3%BC%28%EC%9E%90%EC%9C%A8%EA%B3%B5%EC%8B%9C%29",
-   "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   }

@@ -1075,6 +1075,60 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-18",
+   "time": "07:30",
+   "title": "한경협, IASB 위원장과 주요 그룹 CFO 회동…회계기준 개선 논의",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EA%B2%BD%ED%98%91%2C%20IASB%20%EC%9C%84%EC%9B%90%EC%9E%A5%EA%B3%BC%20%EC%A3%BC%EC%9A%94%20%EA%B7%B8%EB%A3%B9%20CFO%20%ED%9A%8C%EB%8F%99%E2%80%A6%ED%9A%8C%EA%B3%84%EA%B8%B0%EC%A4%80%20%EA%B0%9C%EC%84%A0%20%EB%85%BC%EC%9D%98",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "06:35",
+   "title": "잠수함 공동생산 의향서 유효기간 연장 합의서 체결",
+   "source": "뉴시스",
+   "summary": "주원호 HD현대중공업 사장과 루이스 실바 해군조선소(SIMA) 사장이 17일(현지 시간) 페루 카야오 해군기지에서 열린 협약식에서 이재명 대통령과 게이코 후지모리 페루 대통령이 임석한 가운데 잠수함 공동생산 의향서 유효기간 연장...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014391513",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-18",
+   "time": "03:59",
+   "title": "[속보] 한-페루 정상회담 계기 MOU 등 15건 체결…방산·조선 앞세워 중남미 시장 공략",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%86%8D%EB%B3%B4%5D%20%ED%95%9C-%ED%8E%98%EB%A3%A8%20%EC%A0%95%EC%83%81%ED%9A%8C%EB%8B%B4%20%EA%B3%84%EA%B8%B0%20MOU%20%EB%93%B1%2015%EA%B1%B4%20%EC%B2%B4%EA%B2%B0%E2%80%A6%EB%B0%A9%EC%82%B0%C2%B7%EC%A1%B0%EC%84%A0%20%EC%95%9E%EC%84%B8%EC%9B%8C%20%EC%A4%91%EB%82%A8%EB%AF%B8%20%EC%8B%9C%EC%9E%A5%20%EA%B3%B5%EB%9E%B5",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "03:39",
+   "title": "李대통령, 페루에 잠수함 공동건조 지원 요청…K-방산 넘어 인프라 등 협력 확대",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E6%9D%8E%EB%8C%80%ED%86%B5%EB%A0%B9%2C%20%ED%8E%98%EB%A3%A8%EC%97%90%20%EC%9E%A0%EC%88%98%ED%95%A8%20%EA%B3%B5%EB%8F%99%EA%B1%B4%EC%A1%B0%20%EC%A7%80%EC%9B%90%20%EC%9A%94%EC%B2%AD%E2%80%A6K-%EB%B0%A9%EC%82%B0%20%EB%84%98%EC%96%B4%20%EC%9D%B8%ED%94%84%EB%9D%BC%20%EB%93%B1%20%ED%98%91%EB%A0%A5%20%ED%99%95%EB%8C%80",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "02:33",
+   "title": "李대통령 “K-방산, 페루 안보·방위산업 발전에 기여하길 기대”",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E6%9D%8E%EB%8C%80%ED%86%B5%EB%A0%B9%20%E2%80%9CK-%EB%B0%A9%EC%82%B0%2C%20%ED%8E%98%EB%A3%A8%20%EC%95%88%EB%B3%B4%C2%B7%EB%B0%A9%EC%9C%84%EC%82%B0%EC%97%85%20%EB%B0%9C%EC%A0%84%EC%97%90%20%EA%B8%B0%EC%97%AC%ED%95%98%EA%B8%B8%20%EA%B8%B0%EB%8C%80%E2%80%9D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-17",
    "time": null,
    "title": "조회공시요구(풍문또는보도)에대한답변(미확정)",
@@ -1084,60 +1138,6 @@
    "impact": "중립",
    "auto": true,
    "kind": "공시"
-  },
-  {
-   "date": "2026-12-17",
-   "time": "15:03",
-   "title": "HD현대, 필리핀 조선소 첫 결실…2030년 연 10척 건조 목표",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=HD%ED%98%84%EB%8C%80%2C%20%ED%95%84%EB%A6%AC%ED%95%80%20%EC%A1%B0%EC%84%A0%EC%86%8C%20%EC%B2%AB%20%EA%B2%B0%EC%8B%A4%E2%80%A62030%EB%85%84%20%EC%97%B0%2010%EC%B2%99%20%EA%B1%B4%EC%A1%B0%20%EB%AA%A9%ED%91%9C",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-17",
-   "time": "14:49",
-   "title": "금속노조, HD현대중공업에 외국인 노동자 단체교섭 요구",
-   "source": "연합뉴스",
-   "summary": "전국금속노동조합이 HD현대중공업에 직접고용 외국인 노동자 고용 보장과 노동조건 개선을 위한 특별단체교섭을 요구했다. 17일 금속노조 현대중공업지부 사내하청지회(HD현대중공업 하청노조)에 따르면 금속노조는 지난 15일 HD현대중공업에 이런...",
-   "url": "https://n.news.naver.com/mnews/article/001/0016505608",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-17",
-   "time": "14:40",
-   "title": "HD현대, 필리핀서 첫 선박 건조 완료..해외 생산기지 순항",
-   "source": "파이낸셜",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=HD%ED%98%84%EB%8C%80%2C%20%ED%95%84%EB%A6%AC%ED%95%80%EC%84%9C%20%EC%B2%AB%20%EC%84%A0%EB%B0%95%20%EA%B1%B4%EC%A1%B0%20%EC%99%84%EB%A3%8C..%ED%95%B4%EC%99%B8%20%EC%83%9D%EC%82%B0%EA%B8%B0%EC%A7%80%20%EC%88%9C%ED%95%AD",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-17",
-   "time": "14:36",
-   "title": "HD현대, 필리핀서 ‘첫 건조 선박’ 명명식 개최",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=HD%ED%98%84%EB%8C%80%2C%20%ED%95%84%EB%A6%AC%ED%95%80%EC%84%9C%20%E2%80%98%EC%B2%AB%20%EA%B1%B4%EC%A1%B0%20%EC%84%A0%EB%B0%95%E2%80%99%20%EB%AA%85%EB%AA%85%EC%8B%9D%20%EA%B0%9C%EC%B5%9C",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-17",
-   "time": "14:17",
-   "title": "에이치디현대중공업(주) 조회공시 요구(풍문 또는 보도)에 대한 답변(미확정)",
-   "source": "거래소 공시",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%90%EC%9D%B4%EC%B9%98%EB%94%94%ED%98%84%EB%8C%80%EC%A4%91%EA%B3%B5%EC%97%85%28%EC%A3%BC%29%20%EC%A1%B0%ED%9A%8C%EA%B3%B5%EC%8B%9C%20%EC%9A%94%EA%B5%AC%28%ED%92%8D%EB%AC%B8%20%EB%98%90%EB%8A%94%20%EB%B3%B4%EB%8F%84%29%EC%97%90%20%EB%8C%80%ED%95%9C%20%EB%8B%B5%EB%B3%80%28%EB%AF%B8%ED%99%95%EC%A0%95%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "329180",

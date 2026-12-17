@@ -1075,6 +1075,17 @@
  "news": [
   {
    "date": "2026-12-17",
+   "time": "18:01",
+   "title": "‘풍력터빈 국대’ 유니슨의 반격…국산 기술로 유럽산 독주 깬다",
+   "source": "서울경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%98%ED%92%8D%EB%A0%A5%ED%84%B0%EB%B9%88%20%EA%B5%AD%EB%8C%80%E2%80%99%20%EC%9C%A0%EB%8B%88%EC%8A%A8%EC%9D%98%20%EB%B0%98%EA%B2%A9%E2%80%A6%EA%B5%AD%EC%82%B0%20%EA%B8%B0%EC%88%A0%EB%A1%9C%20%EC%9C%A0%EB%9F%BD%EC%82%B0%20%EB%8F%85%EC%A3%BC%20%EA%B9%AC%EB%8B%A4",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-17",
    "time": "13:46",
    "title": "한국투자증권, ELW 236종목 신규 상장",
    "source": "이투데이",
@@ -1124,17 +1135,6 @@
    "source": "인포스탁",
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%EC%A3%BC%EC%8B%9D%EB%8C%80%EC%B0%A8%EA%B1%B0%EB%9E%98%20%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "17:04",
-   "title": "증시요약(1) - 코스피 마감시황",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%8B%9C%EC%9A%94%EC%95%BD%281%29%20-%20%EC%BD%94%EC%8A%A4%ED%94%BC%20%EB%A7%88%EA%B0%90%EC%8B%9C%ED%99%A9",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
