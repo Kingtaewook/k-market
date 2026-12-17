@@ -12,7 +12,7 @@ on:
       save:
         description: "yes = data/golden.json 까지 커밋 (평소엔 no — 회원용 값만 갱신)"
         required: false
-        default: "no"
+        default: "yes"
         type: choice
         options: ["no", "yes"]
 
