@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-10",
-   22450.0
-  ],
-  [
    "2025-12-11",
    22050.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-17",
-   11940.0
+   11980.0
+  ],
+  [
+   "2026-12-18",
+   11930.0
   ]
  ],
  "price": {
-  "close": 11940.0,
-  "r1m": 0.10046082949308754,
-  "r3m": -0.2390057361376673,
-  "pos52": 0.08878699458107545,
+  "close": 11930.0,
+  "r1m": 0.0955004591368227,
+  "r3m": -0.23427471116816434,
+  "pos52": 0.08837015423092956,
   "hi52": 33800.0,
   "lo52": 9810.0,
-  "vol20": 200266.95,
-  "last_date": "2026-12-17"
+  "vol20": 203112.3,
+  "last_date": "2026-12-18"
  },
  "quarters": [
   {
@@ -1059,8 +1059,8 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 10781.0,
-  "per": 6.02,
+  "market_cap_eok": 10772.0,
+  "per": 6.01,
   "pbr": 1.35,
   "roe": 0.3127,
   "debt_ratio": 2.3275,
@@ -1071,74 +1071,82 @@
  "news": [
   {
    "date": "2026-12-18",
-   "time": "07:58",
-   "title": "[1218개장체크] 美 증시, AI 투자 낙관론 재점화 속 투자심리 개선",
+   "time": null,
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "source": "DART 공시",
+   "summary": "HJ중공업",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800212",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "13:45",
+   "title": "수주 순풍에 닻 올려…급락했던 조선주 반등",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%88%98%EC%A3%BC%20%EC%88%9C%ED%92%8D%EC%97%90%20%EB%8B%BB%20%EC%98%AC%EB%A0%A4%E2%80%A6%EA%B8%89%EB%9D%BD%ED%96%88%EB%8D%98%20%EC%A1%B0%EC%84%A0%EC%A3%BC%20%EB%B0%98%EB%93%B1",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "10:39",
+   "title": "(주)에이치제이중공업 (정정)단일판매ㆍ공급계약체결",
+   "source": "거래소 공시",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EC%97%90%EC%9D%B4%EC%B9%98%EC%A0%9C%EC%9D%B4%EC%A4%91%EA%B3%B5%EC%97%85%20%28%EC%A0%95%EC%A0%95%29%EB%8B%A8%EC%9D%BC%ED%8C%90%EB%A7%A4%E3%86%8D%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD%EC%B2%B4%EA%B2%B0",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "10:09",
+   "title": "HD현대중공업(329180) +8.11%, HD한국조선해양 +7.25%, 삼성중공업 +5.79%, 한화오션 +4.65%, HJ중공업 +4.36%, 대한조선 +3.17%",
    "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B1218%EA%B0%9C%EC%9E%A5%EC%B2%B4%ED%81%AC%5D%20%E7%BE%8E%20%EC%A6%9D%EC%8B%9C%2C%20AI%20%ED%88%AC%EC%9E%90%20%EB%82%99%EA%B4%80%EB%A1%A0%20%EC%9E%AC%EC%A0%90%ED%99%94%20%EC%86%8D%20%ED%88%AC%EC%9E%90%EC%8B%AC%EB%A6%AC%20%EA%B0%9C%EC%84%A0",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=HD%ED%98%84%EB%8C%80%EC%A4%91%EA%B3%B5%EC%97%85%28329180%29%20%2B8.11%25%2C%20HD%ED%95%9C%EA%B5%AD%EC%A1%B0%EC%84%A0%ED%95%B4%EC%96%91%20%2B7.25%25%2C%20%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85%20%2B5.79%25%2C%20%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98%20",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-17",
-   "time": null,
-   "title": "단일판매ㆍ공급계약체결",
-   "source": "DART 공시",
-   "summary": "HJ중공업",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800454",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-12-17",
-   "time": null,
-   "title": "투자판단관련주요경영사항",
-   "source": "DART 공시",
-   "summary": "HJ중공업",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800232",
-   "impact": "중립",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-12-17",
-   "time": "19:08",
-   "title": "AI 훈련 위한 공동 ‘가상 조선소’ 생긴다",
+   "date": "2026-12-18",
+   "time": "09:56",
+   "title": "피지컬 인텔리전스, 로봇 AI 기술력에 2조 투자 유치",
    "source": "서울경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=AI%20%ED%9B%88%EB%A0%A8%20%EC%9C%84%ED%95%9C%20%EA%B3%B5%EB%8F%99%20%E2%80%98%EA%B0%80%EC%83%81%20%EC%A1%B0%EC%84%A0%EC%86%8C%E2%80%99%20%EC%83%9D%EA%B8%B4%EB%8B%A4",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%94%BC%EC%A7%80%EC%BB%AC%20%EC%9D%B8%ED%85%94%EB%A6%AC%EC%A0%84%EC%8A%A4%2C%20%EB%A1%9C%EB%B4%87%20AI%20%EA%B8%B0%EC%88%A0%EB%A0%A5%EC%97%90%202%EC%A1%B0%20%ED%88%AC%EC%9E%90%20%EC%9C%A0%EC%B9%98",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-17",
-   "time": "16:59",
-   "title": "부산 대신동에 해모로 타운…'대신 클래시움' 542가구 공급",
-   "source": "뉴시스",
-   "summary": "강세훈 기자, 이소현 인턴기자 = HJ중공업은 오는 18일 부산 서구 '대신 해모로 클래시움'의 견본주택을 열고 분양에 나선다고 17일 밝혔다. 대신 해모로 클래시움은 부산 서구 서대신동3가 662번지 일원 서대신4구역 주택재개발정비사업을 통해...",
-   "url": "https://n.news.naver.com/mnews/article/003/0014390744",
+   "date": "2026-12-18",
+   "time": "09:55",
+   "title": "삼성전자, 美 테일러 투자 최대 181조로 확대…첨단 팹 3기 신설",
+   "source": "서울경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%2C%20%E7%BE%8E%20%ED%85%8C%EC%9D%BC%EB%9F%AC%20%ED%88%AC%EC%9E%90%20%EC%B5%9C%EB%8C%80%20181%EC%A1%B0%EB%A1%9C%20%ED%99%95%EB%8C%80%E2%80%A6%EC%B2%A8%EB%8B%A8%20%ED%8C%B9%203%EA%B8%B0%20%EC%8B%A0%EC%84%A4",
    "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-17",
-   "time": "16:16",
-   "title": "HJ중공업, 익산 ‘영등 해모로 에클라임’ 12월 분양…초·중·고교·학...",
-   "source": "동아일보",
-   "summary": "HJ중공업이 12월 전북특별자치도 익산시 영등동 일원에서 ‘영등 해모로 에클라임’을 분양할 예정이다. 총 607가구 중 393가구가 일반분양 물량이며, 견본주택은 이달 중 문을 열 계획이다. 영등주공1단지를 재건축하는 이 단지는 지하 2층~지상...",
-   "url": "https://n.news.naver.com/mnews/article/020/0003770557",
-   "impact": "중립",
-   "auto": true
+   "auto": true,
+   "kind": "뉴스"
   }
  ],
  "code": "097230",
  "name": "HJ중공업",
  "market": "KOSPI",
- "as_of": "2026-12-17",
+ "as_of": "2026-12-18",
  "disclosures": [
+  {
+   "date": "2026-12-18",
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800212",
+   "impact": "긍정"
+  },
   {
    "date": "2026-12-17",
    "title": "단일판매ㆍ공급계약체결",
@@ -1165,14 +1173,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-19",
-   17392.0,
-   23684.0,
-   -43059.0,
-   10990.0,
-   0.0638
-  ],
   [
    "2026-11-20",
    -17843.0,
@@ -1323,6 +1323,14 @@
    93315.0,
    -55892.0,
    12020.0,
+   0.06570000000000001
+  ],
+  [
+   "2026-12-17",
+   -1829.0,
+   7528.0,
+   -1039.0,
+   11980.0,
    0.06570000000000001
   ]
  ],

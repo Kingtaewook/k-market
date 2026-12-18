@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-10",
-   121100.0
-  ],
-  [
    "2025-12-11",
    121000.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-17",
-   179600.0
+   180500.0
+  ],
+  [
+   "2026-12-18",
+   177800.0
   ]
  ],
  "price": {
-  "close": 179600.0,
-  "r1m": 0.09245742092457432,
-  "r3m": -0.21228070175438596,
-  "pos52": 0.20848056537102475,
+  "close": 177800.0,
+  "r1m": 0.04711425206124842,
+  "r3m": -0.2434042553191489,
+  "pos52": 0.2026983617089624,
   "hi52": 426000.0,
   "lo52": 114700.0,
-  "vol20": 699265.2,
-  "last_date": "2026-12-17"
+  "vol20": 685423.2,
+  "last_date": "2026-12-18"
  },
  "quarters": [
   {
@@ -1059,10 +1059,10 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 171181.0,
-  "per": 89.49,
-  "pbr": 21.8,
-  "dividend_yield": 0.004699999999999999,
+  "market_cap_eok": 169465.0,
+  "per": 88.59,
+  "pbr": 21.58,
+  "dividend_yield": 0.0045000000000000005,
   "roe": 0.266,
   "debt_ratio": 0.1591,
   "op_margin": 0.5015999999999999,
@@ -1073,67 +1073,66 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-17",
-   "time": "18:35",
-   "title": "17일, 거래소 외국인 순매수상위에 전기,전자 업종 6종목",
-   "source": "한국경제신문",
+   "date": "2026-12-18",
+   "time": "14:14",
+   "title": "한미반도체, 광복회·적십자사 등에 1억3000만원 기부",
+   "source": "매일경제",
+   "summary": "한미반도체가 2026년 연말연시를 맞아 국내외 12개 사회공헌 단체에 약 1억3000만원의 장학금과 기부금을 전달했다고 18일 밝혔다. 한미반도체는 2019년부터 광복회, 프로젝트 솔져, 대한적십자사, 월드비전, 굿네이버스, 홀트아동복지회, 한국심장재단...",
+   "url": "https://n.news.naver.com/mnews/article/009/0005779781",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-18",
+   "time": "14:09",
+   "title": "SK하이닉스, 기획예산처와 기후테크 기업 육성 맞손",
+   "source": "뉴스핌",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=17%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EC%88%98%EC%83%81%EC%9C%84%EC%97%90%20%EC%A0%84%EA%B8%B0%2C%EC%A0%84%EC%9E%90%20%EC%97%85%EC%A2%85%206%EC%A2%85%EB%AA%A9",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%2C%20%EA%B8%B0%ED%9A%8D%EC%98%88%EC%82%B0%EC%B2%98%EC%99%80%20%EA%B8%B0%ED%9B%84%ED%85%8C%ED%81%AC%20%EA%B8%B0%EC%97%85%20%EC%9C%A1%EC%84%B1%20%EB%A7%9E%EC%86%90",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-17",
-   "time": "11:03",
-   "title": "외국계 순매수,도 상위종목(코스피) 금액기준",
-   "source": "인포스탁",
+   "date": "2026-12-18",
+   "time": "11:17",
+   "title": "한미반도체, 연말 맞아 국내외 12개 단체에 1억3000만원 기부",
+   "source": "뉴스핌",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29%20%EA%B8%88%EC%95%A1%EA%B8%B0%EC%A4%80",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EB%AF%B8%EB%B0%98%EB%8F%84%EC%B2%B4%2C%20%EC%97%B0%EB%A7%90%20%EB%A7%9E%EC%95%84%20%EA%B5%AD%EB%82%B4%EC%99%B8%2012%EA%B0%9C%20%EB%8B%A8%EC%B2%B4%EC%97%90%201%EC%96%B53000%EB%A7%8C%EC%9B%90%20%EA%B8%B0%EB%B6%80",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-17",
-   "time": "09:22",
-   "title": "삼성·하이닉스만 있는 게 아니다…7% 급등한 '이 종목'",
-   "source": "한국경제신문",
+   "date": "2026-12-18",
+   "time": "11:02",
+   "title": "한미반도체, 연말연시 1억3000만원 기부…8년간 7억5700만원",
+   "source": "헤럴드경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%C2%B7%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%EB%A7%8C%20%EC%9E%88%EB%8A%94%20%EA%B2%8C%20%EC%95%84%EB%8B%88%EB%8B%A4%E2%80%A67%25%20%EA%B8%89%EB%93%B1%ED%95%9C%20%27%EC%9D%B4%20%EC%A2%85%EB%AA%A9%27",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EB%AF%B8%EB%B0%98%EB%8F%84%EC%B2%B4%2C%20%EC%97%B0%EB%A7%90%EC%97%B0%EC%8B%9C%201%EC%96%B53000%EB%A7%8C%EC%9B%90%20%EA%B8%B0%EB%B6%80%E2%80%A68%EB%85%84%EA%B0%84%207%EC%96%B55700%EB%A7%8C%EC%9B%90",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-16",
-   "time": "18:35",
-   "title": "16일, 거래소 기관 순매수상위에 전기,전자 업종 5종목",
-   "source": "한국경제신문",
+   "date": "2026-12-18",
+   "time": "10:22",
+   "title": "한미반도체, 국내외 사회공헌 단체 12곳에 1억3000만원 기부",
+   "source": "머니투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=16%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EA%B8%B0%EA%B4%80%20%EC%88%9C%EB%A7%A4%EC%88%98%EC%83%81%EC%9C%84%EC%97%90%20%EC%A0%84%EA%B8%B0%2C%EC%A0%84%EC%9E%90%20%EC%97%85%EC%A2%85%205%EC%A2%85%EB%AA%A9",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EB%AF%B8%EB%B0%98%EB%8F%84%EC%B2%B4%2C%20%EA%B5%AD%EB%82%B4%EC%99%B8%20%EC%82%AC%ED%9A%8C%EA%B3%B5%ED%97%8C%20%EB%8B%A8%EC%B2%B4%2012%EA%B3%B3%EC%97%90%201%EC%96%B53000%EB%A7%8C%EC%9B%90%20%EA%B8%B0%EB%B6%80",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-16",
-   "time": "18:35",
-   "title": "16일, 거래소 외국인 순매수상위에 전기,전자 업종 6종목",
-   "source": "한국경제신문",
+   "date": "2026-12-18",
+   "time": "10:06",
+   "title": "\"AI 거품론 속 수익화 시작…투자비 회수 가능성 높아져\" - iM증권",
+   "source": "뉴스핌",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=16%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EC%88%98%EC%83%81%EC%9C%84%EC%97%90%20%EC%A0%84%EA%B8%B0%2C%EC%A0%84%EC%9E%90%20%EC%97%85%EC%A2%85%206%EC%A2%85%EB%AA%A9",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "15:38",
-   "title": "코스피, AI반도체 저가매수 유입에 5000선 회복 마감",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20AI%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%A0%80%EA%B0%80%EB%A7%A4%EC%88%98%20%EC%9C%A0%EC%9E%85%EC%97%90%205000%EC%84%A0%20%ED%9A%8C%EB%B3%B5%20%EB%A7%88%EA%B0%90",
+   "url": "https://search.naver.com/search.naver?where=news&query=%22AI%20%EA%B1%B0%ED%92%88%EB%A1%A0%20%EC%86%8D%20%EC%88%98%EC%9D%B5%ED%99%94%20%EC%8B%9C%EC%9E%91%E2%80%A6%ED%88%AC%EC%9E%90%EB%B9%84%20%ED%9A%8C%EC%88%98%20%EA%B0%80%EB%8A%A5%EC%84%B1%20%EB%86%92%EC%95%84%EC%A0%B8%22%20-%20iM%EC%A6%9D%EA%B6%8C",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
@@ -1142,7 +1141,7 @@
  "code": "042700",
  "name": "한미반도체",
  "market": "KOSPI",
- "as_of": "2026-12-17",
+ "as_of": "2026-12-18",
  "disclosures": [
   {
    "date": "2026-12-15",
@@ -1152,14 +1151,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-19",
-   -61402.0,
-   27680.0,
-   33724.0,
-   171900.0,
-   0.07780000000000001
-  ],
   [
    "2026-11-20",
    10606.0,
@@ -1311,6 +1302,14 @@
    -262868.0,
    171900.0,
    0.0766
+  ],
+  [
+   "2026-12-17",
+   61538.0,
+   69976.0,
+   -130567.0,
+   180500.0,
+   0.077
   ]
  ],
  "tracked": true

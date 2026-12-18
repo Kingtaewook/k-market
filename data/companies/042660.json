@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-10",
-   112500.0
-  ],
-  [
    "2025-12-11",
    113100.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-17",
-   51600.0
+   52000.0
+  ],
+  [
+   "2026-12-18",
+   53000.0
   ]
  ],
  "price": {
-  "close": 51600.0,
-  "r1m": 0.15955056179775284,
-  "r3m": -0.3879003558718861,
-  "pos52": 0.1049436253252385,
+  "close": 53000.0,
+  "r1m": 0.17647058823529416,
+  "r3m": -0.3652694610778443,
+  "pos52": 0.1170858629661752,
   "hi52": 154800.0,
   "lo52": 39500.0,
-  "vol20": 845055.1,
-  "last_date": "2026-12-17"
+  "vol20": 865927.4,
+  "last_date": "2026-12-18"
  },
  "quarters": [
   {
@@ -1059,13 +1059,13 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 158109.0,
-  "per": 8.11,
-  "pbr": 2.13,
+  "market_cap_eok": 162399.0,
+  "per": 8.33,
+  "pbr": 2.19,
   "roe": 0.3023,
   "debt_ratio": 1.7412,
   "op_margin": 0.1423,
-  "cns_per": 9.32,
+  "cns_per": 9.57,
   "cns_eps": 5539.0,
   "target": 93864.0,
   "recomm": 4.0
@@ -1075,73 +1075,75 @@
  "news": [
   {
    "date": "2026-12-18",
-   "time": "06:00",
-   "title": "10조원 이익 바라보는 K-조선…다음 먹거리는 AI·MRO",
+   "time": "15:28",
+   "title": "KOTRA, 페루와 조선 협력 확대…K-조선 중남미 진출 속도",
    "source": "뉴스핌",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=10%EC%A1%B0%EC%9B%90%20%EC%9D%B4%EC%9D%B5%20%EB%B0%94%EB%9D%BC%EB%B3%B4%EB%8A%94%20K-%EC%A1%B0%EC%84%A0%E2%80%A6%EB%8B%A4%EC%9D%8C%20%EB%A8%B9%EA%B1%B0%EB%A6%AC%EB%8A%94%20AI%C2%B7MRO",
+   "url": "https://search.naver.com/search.naver?where=news&query=KOTRA%2C%20%ED%8E%98%EB%A3%A8%EC%99%80%20%EC%A1%B0%EC%84%A0%20%ED%98%91%EB%A0%A5%20%ED%99%95%EB%8C%80%E2%80%A6K-%EC%A1%B0%EC%84%A0%20%EC%A4%91%EB%82%A8%EB%AF%B8%20%EC%A7%84%EC%B6%9C%20%EC%86%8D%EB%8F%84",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-17",
-   "time": "19:08",
-   "title": "AI 훈련 위한 공동 ‘가상 조선소’ 생긴다",
-   "source": "서울경제",
+   "date": "2026-12-18",
+   "time": "13:45",
+   "title": "수주 순풍에 닻 올려…급락했던 조선주 반등",
+   "source": "머니투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=AI%20%ED%9B%88%EB%A0%A8%20%EC%9C%84%ED%95%9C%20%EA%B3%B5%EB%8F%99%20%E2%80%98%EA%B0%80%EC%83%81%20%EC%A1%B0%EC%84%A0%EC%86%8C%E2%80%99%20%EC%83%9D%EA%B8%B4%EB%8B%A4",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%88%98%EC%A3%BC%20%EC%88%9C%ED%92%8D%EC%97%90%20%EB%8B%BB%20%EC%98%AC%EB%A0%A4%E2%80%A6%EA%B8%89%EB%9D%BD%ED%96%88%EB%8D%98%20%EC%A1%B0%EC%84%A0%EC%A3%BC%20%EB%B0%98%EB%93%B1",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-17",
-   "time": "12:56",
-   "title": "한화오션 3조 규모 LNG운반선 10척 수주에 ‘취소 옵션’ 붙은 이유는",
-   "source": "조선비즈",
-   "summary": "선박 건조 계약 때 추가 발주 옵션 부여는 통상적 이번엔 10척 발주 후 ‘일부 취소 가능’ 옵션 한화오션 “선주가 슬롯 선제적으로 확보하기 위한 것” 한화오션이 최근 액화천연가스(LNG) 운반선 10척을 수주했다. 전신인 대우조선해양 시절을...",
-   "url": "https://n.news.naver.com/mnews/article/366/0001212312",
+   "date": "2026-12-18",
+   "time": "12:49",
+   "title": "코스피, 3주 만에 '검은 금요일' 탈출하나…외국인은 11거래일째 '팔자'",
+   "source": "파이낸셜",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%203%EC%A3%BC%20%EB%A7%8C%EC%97%90%20%27%EA%B2%80%EC%9D%80%20%EA%B8%88%EC%9A%94%EC%9D%BC%27%20%ED%83%88%EC%B6%9C%ED%95%98%EB%82%98%E2%80%A6%EC%99%B8%EA%B5%AD%EC%9D%B8%EC%9D%80%2011%EA%B1%B0%EB%9E%98%EC%9D%BC%EC%A7%B8%20%27%ED%8C%94%EC%9E%90%27",
    "impact": "중립",
-   "auto": true
+   "auto": true,
+   "kind": "뉴스"
   },
   {
-   "date": "2026-12-17",
-   "time": "11:50",
-   "title": "美 방산주 목표가 19%↓ 유럽 7%↑…K방산 돌파구는 중동",
-   "source": "딜사이트",
+   "date": "2026-12-18",
+   "time": "11:39",
+   "title": "[글로벌 이슈K] 필리핀 군 현대화 재원 확보…HD현대重·한화오션 수주 경쟁 주목",
+   "source": "뉴스핌",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E7%BE%8E%20%EB%B0%A9%EC%82%B0%EC%A3%BC%20%EB%AA%A9%ED%91%9C%EA%B0%80%2019%25%E2%86%93%20%EC%9C%A0%EB%9F%BD%207%25%E2%86%91%E2%80%A6K%EB%B0%A9%EC%82%B0%20%EB%8F%8C%ED%8C%8C%EA%B5%AC%EB%8A%94%20%EC%A4%91%EB%8F%99",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EA%B8%80%EB%A1%9C%EB%B2%8C%20%EC%9D%B4%EC%8A%88K%5D%20%ED%95%84%EB%A6%AC%ED%95%80%20%EA%B5%B0%20%ED%98%84%EB%8C%80%ED%99%94%20%EC%9E%AC%EC%9B%90%20%ED%99%95%EB%B3%B4%E2%80%A6HD%ED%98%84%EB%8C%80%E9%87%8D%C2%B7%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98%20%EC%88%98%EC%A3%BC%20%EA%B2%BD%EC%9F%81%20%EC%A3%BC%EB%AA%A9",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-17",
-   "time": "11:30",
-   "title": "[리더십] '방산 고점론' 흔드는 김동관의 뚝심…한화, 초격차 2막 시동",
+   "date": "2026-12-18",
+   "time": "11:09",
+   "title": "코스피 장중 강보합 5,100대…코스닥 1% 안팎 상승",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%9E%A5%EC%A4%91%20%EA%B0%95%EB%B3%B4%ED%95%A9%205%2C100%EB%8C%80%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%201%25%20%EC%95%88%ED%8C%8E%20%EC%83%81%EC%8A%B9",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "10:09",
+   "title": "HD현대중공업(329180) +8.11%, HD한국조선해양 +7.25%, 삼성중공업 +5.79%, 한화오션 +4.65%, HJ중공업 +4.36%, 대한조선 +3.17%",
    "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%A6%AC%EB%8D%94%EC%8B%AD%5D%20%27%EB%B0%A9%EC%82%B0%20%EA%B3%A0%EC%A0%90%EB%A1%A0%27%20%ED%9D%94%EB%93%9C%EB%8A%94%20%EA%B9%80%EB%8F%99%EA%B4%80%EC%9D%98%20%EB%9A%9D%EC%8B%AC%E2%80%A6%ED%95%9C%ED%99%94%2C%20%EC%B4%88%EA%B2%A9%EC%B0%A8%202%EB%A7%89%20%EC%8B%9C%EB%8F%99",
+   "url": "https://search.naver.com/search.naver?where=news&query=HD%ED%98%84%EB%8C%80%EC%A4%91%EA%B3%B5%EC%97%85%28329180%29%20%2B8.11%25%2C%20HD%ED%95%9C%EA%B5%AD%EC%A1%B0%EC%84%A0%ED%95%B4%EC%96%91%20%2B7.25%25%2C%20%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85%20%2B5.79%25%2C%20%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98%20",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-17",
-   "time": "11:08",
-   "title": "LNG선 '잭팟'에 美 함정 수주 기대까지…조선株, 증시 역풍에도 순항",
-   "source": "매일신문",
-   "summary": "국내 증시가 조정 국면에 진입한 가운데, 조선주가 차별화된 주가 흐름을 나타내고 있다. 한화오션의 대규모 액화천연가스(LNG) 운반선 수주 소식에 더해 미국 국방수권법(NDAA) 협상안을 계기로 한미 조선업 협력 기대감이 되살아나면서다....",
-   "url": "https://n.news.naver.com/mnews/article/088/0001046385",
-   "impact": "긍정",
-   "auto": true
   }
  ],
  "code": "042660",
  "name": "한화오션",
  "market": "KOSPI",
- "as_of": "2026-12-17",
+ "as_of": "2026-12-18",
  "disclosures": [
   {
    "date": "2026-12-16",
@@ -1157,14 +1159,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-19",
-   50218.0,
-   -42123.0,
-   -8112.0,
-   45100.0,
-   0.1011
-  ],
   [
    "2026-11-20",
    21435.0,
@@ -1316,6 +1310,14 @@
    -6965.0,
    52600.0,
    0.0968
+  ],
+  [
+   "2026-12-17",
+   -158476.0,
+   -7511.0,
+   163405.0,
+   52000.0,
+   0.09609999999999999
   ]
  ],
  "tracked": true

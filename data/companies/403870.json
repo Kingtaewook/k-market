@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-10",
-   29650.0
-  ],
-  [
    "2025-12-11",
    29450.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-17",
-   43600.0
+   44300.0
+  ],
+  [
+   "2026-12-18",
+   43100.0
   ]
  ],
  "price": {
-  "close": 43600.0,
-  "r1m": 0.22300140252454415,
-  "r3m": -0.19408502772643255,
-  "pos52": 0.2501936483346243,
+  "close": 43100.0,
+  "r1m": 0.11369509043927639,
+  "r3m": -0.1973929236499069,
+  "pos52": 0.24244771494965142,
   "hi52": 92000.0,
   "lo52": 27450.0,
-  "vol20": 1772981.2,
-  "last_date": "2026-12-17"
+  "vol20": 1739587.55,
+  "last_date": "2026-12-18"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 35883.0,
-  "per": 40.75,
-  "pbr": 10.78,
-  "dividend_yield": 0.012,
+  "market_cap_eok": 35471.0,
+  "per": 40.28,
+  "pbr": 10.66,
+  "dividend_yield": 0.0115,
   "roe": 0.2893,
   "debt_ratio": 0.3925,
   "op_margin": 0.5396,
-  "cns_per": 31.23,
+  "cns_per": 30.87,
   "cns_eps": 1396.0,
   "target": 72800.0,
   "recomm": 4.0
@@ -1074,6 +1074,28 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-18",
+   "time": "09:35",
+   "title": "외국계 순매수,도 상위종목(코스닥) 금액기준",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29%20%EA%B8%88%EC%95%A1%EA%B8%B0%EC%A4%80",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "09:28",
+   "title": "\"삼전닉스 드디어 날아가나\" 기대했는데...미국발 반도체 훈풍 '미미'",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%22%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4%20%EB%93%9C%EB%94%94%EC%96%B4%20%EB%82%A0%EC%95%84%EA%B0%80%EB%82%98%22%20%EA%B8%B0%EB%8C%80%ED%96%88%EB%8A%94%EB%8D%B0...%EB%AF%B8%EA%B5%AD%EB%B0%9C%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%ED%9B%88%ED%92%8D%20%27%EB%AF%B8%EB%AF%B8%27",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-17",
    "time": "18:35",
@@ -1109,17 +1131,6 @@
   },
   {
    "date": "2026-12-17",
-   "time": "15:03",
-   "title": "외국계 순매수,도 상위종목(코스닥) 금액기준",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29%20%EA%B8%88%EC%95%A1%EA%B8%B0%EC%A4%80",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-17",
    "time": "14:20",
    "title": "1억원 이상 매도체결 상위 20 종목(코스닥)",
    "source": "인포스탁",
@@ -1128,23 +1139,12 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-17",
-   "time": "09:22",
-   "title": "삼성·하이닉스만 있는 게 아니다…7% 급등한 '이 종목'",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%C2%B7%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%EB%A7%8C%20%EC%9E%88%EB%8A%94%20%EA%B2%8C%20%EC%95%84%EB%8B%88%EB%8B%A4%E2%80%A67%25%20%EA%B8%89%EB%93%B1%ED%95%9C%20%27%EC%9D%B4%20%EC%A2%85%EB%AA%A9%27",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "403870",
  "name": "HPSP",
  "market": "KOSDAQ GLOBAL",
- "as_of": "2026-12-17",
+ "as_of": "2026-12-18",
  "disclosures": [
   {
    "date": "2026-11-27",
@@ -1178,14 +1178,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-19",
-   -525442.0,
-   465800.0,
-   32010.0,
-   42400.0,
-   0.3147
-  ],
   [
    "2026-11-20",
    -448718.0,
@@ -1337,6 +1329,14 @@
    -38436.0,
    42100.0,
    0.3
+  ],
+  [
+   "2026-12-17",
+   -186076.0,
+   239443.0,
+   -202888.0,
+   44300.0,
+   0.2978
   ]
  ],
  "tracked": true

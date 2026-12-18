@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-10",
-   188900.0
-  ],
-  [
    "2025-12-11",
    187300.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-17",
-   66700.0
+   67000.0
+  ],
+  [
+   "2026-12-18",
+   67300.0
   ]
  ],
  "price": {
-  "close": 66700.0,
-  "r1m": 0.24906367041198507,
-  "r3m": -0.19444444444444442,
-  "pos52": 0.10235327473773745,
+  "close": 67300.0,
+  "r1m": 0.23260073260073266,
+  "r3m": -0.1782661782661783,
+  "pos52": 0.10575559965976751,
   "hi52": 225000.0,
   "lo52": 48650.0,
-  "vol20": 343199.65,
-  "last_date": "2026-12-17"
+  "vol20": 357064.25,
+  "last_date": "2026-12-18"
  },
  "quarters": [
   {
@@ -1059,17 +1059,41 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 24701.0,
-  "pbr": 3.14,
+  "market_cap_eok": 24924.0,
+  "pbr": 3.17,
   "roe": -0.3144,
   "debt_ratio": 0.1963,
   "op_margin": -3.4706,
-  "target": 160000.0,
-  "recomm": 4.0
+  "target": 166667.0,
+  "recomm": 4.0,
+  "cns_per": -12.66,
+  "cns_eps": -5317.0
  },
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-18",
+   "time": "11:30",
+   "title": "[장중수급포착] 리가켐바이오, 외국인/기관 동시 순매수… 주가 +5.55%",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20%EB%A6%AC%EA%B0%80%EC%BC%90%EB%B0%94%EC%9D%B4%EC%98%A4%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8/%EA%B8%B0%EA%B4%80%20%EB%8F%99%EC%8B%9C%20%EC%88%9C%EB%A7%A4%EC%88%98%E2%80%A6%20%EC%A3%BC%EA%B0%80%20%2B5.55%25",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "09:26",
+   "title": "기술수출 뒤 수년째 개발 진척 없는 K-바이오 후보물질 수두룩",
+   "source": "아시아 경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B8%B0%EC%88%A0%EC%88%98%EC%B6%9C%20%EB%92%A4%20%EC%88%98%EB%85%84%EC%A7%B8%20%EA%B0%9C%EB%B0%9C%20%EC%A7%84%EC%B2%99%20%EC%97%86%EB%8A%94%20K-%EB%B0%94%EC%9D%B4%EC%98%A4%20%ED%9B%84%EB%B3%B4%EB%AC%BC%EC%A7%88%20%EC%88%98%EB%91%90%EB%A3%A9",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-17",
    "time": null,
@@ -1113,34 +1137,12 @@
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "15:03",
-   "title": "외국계 순매수,도 상위종목(코스닥) 수량기준",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29%20%EC%88%98%EB%9F%89%EA%B8%B0%EC%A4%80",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "14:08",
-   "title": "오후장 기술적 분석 특징주 B(코스닥)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%ED%9B%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "141080",
  "name": "리가켐바이오",
  "market": "KOSDAQ GLOBAL",
- "as_of": "2026-12-17",
+ "as_of": "2026-12-18",
  "disclosures": [
   {
    "date": "2026-12-17",
@@ -1150,14 +1152,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-19",
-   40967.0,
-   -18892.0,
-   -20409.0,
-   55900.0,
-   0.14029999999999998
-  ],
   [
    "2026-11-20",
    52986.0,
@@ -1309,6 +1303,14 @@
    191643.0,
    67000.0,
    0.1217
+  ],
+  [
+   "2026-12-17",
+   -32435.0,
+   3919.0,
+   27567.0,
+   67000.0,
+   0.1208
   ]
  ],
  "tracked": true

@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-10",
-   317500.0
-  ],
-  [
    "2025-12-11",
    308000.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-17",
-   474500.0
+   481500.0
+  ],
+  [
+   "2026-12-18",
+   470000.0
   ]
  ],
  "price": {
-  "close": 474500.0,
-  "r1m": 0.07596371882086173,
-  "r3m": -0.1293577981651376,
-  "pos52": 0.4644396551724138,
+  "close": 470000.0,
+  "r1m": 0.0669693530079456,
+  "r3m": -0.1328413284132841,
+  "pos52": 0.4547413793103448,
   "hi52": 723000.0,
   "lo52": 259000.0,
-  "vol20": 523233.7,
-  "last_date": "2026-12-17"
+  "vol20": 518229.85,
+  "last_date": "2026-12-18"
  },
  "quarters": [
   {
@@ -1059,13 +1059,13 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 366571.0,
-  "per": 66.09,
-  "pbr": 1.63,
+  "market_cap_eok": 363094.0,
+  "per": 65.46,
+  "pbr": 1.61,
   "roe": 0.026600000000000002,
   "debt_ratio": 0.6653,
   "op_margin": 0.087,
-  "cns_per": 45.51,
+  "cns_per": 45.08,
   "cns_eps": 10426.0,
   "target": 768429.0,
   "recomm": 3.95
@@ -1075,50 +1075,16 @@
  "news": [
   {
    "date": "2026-12-18",
-   "time": "06:20",
-   "title": "2만3000대 판 BYD, 하반기 주춤...'자체 보조금' 내년에도 이어갈까",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=2%EB%A7%8C3000%EB%8C%80%20%ED%8C%90%20BYD%2C%20%ED%95%98%EB%B0%98%EA%B8%B0%20%EC%A3%BC%EC%B6%A4...%27%EC%9E%90%EC%B2%B4%20%EB%B3%B4%EC%A1%B0%EA%B8%88%27%20%EB%82%B4%EB%85%84%EC%97%90%EB%8F%84%20%EC%9D%B4%EC%96%B4%EA%B0%88%EA%B9%8C",
+   "time": "14:54",
+   "title": "볼보 이어 타타대우까지…삼성SDI, 국내 전기 상용차 시장 공략",
+   "source": "데일리안",
+   "summary": "삼성SDI가 고성능 원통형 배터리를 앞세워 국내 전기 상용차 시장 공략에 본격 나선다. 전기차 보조금 차등 지급과 내년 국내생산세액공제 도입 등 우호적인 정책 환경에 맞춰 국내 상용차 시장으로 공급처를 넓히는 모습이다. 삼성SDI는...",
+   "url": "https://n.news.naver.com/mnews/article/119/0003168100",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
+   "auto": true
   },
   {
-   "date": "2026-12-17",
-   "time": "18:35",
-   "title": "17일, 거래소 기관 순매도상위에 전기,전자 업종 4종목",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=17%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EA%B8%B0%EA%B4%80%20%EC%88%9C%EB%A7%A4%EB%8F%84%EC%83%81%EC%9C%84%EC%97%90%20%EC%A0%84%EA%B8%B0%2C%EC%A0%84%EC%9E%90%20%EC%97%85%EC%A2%85%204%EC%A2%85%EB%AA%A9",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-17",
-   "time": "18:35",
-   "title": "17일, 거래소 외국인 순매도상위에 전기,전자 업종 4종목",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=17%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EB%8F%84%EC%83%81%EC%9C%84%EC%97%90%20%EC%A0%84%EA%B8%B0%2C%EC%A0%84%EC%9E%90%20%EC%97%85%EC%A2%85%204%EC%A2%85%EB%AA%A9",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-17",
-   "time": "17:00",
-   "title": "코스피 12조 던진 외국인, 삼성화재는 9일 내리 담았다…삼전ㆍSK하닉은 8.7조 ‘팔자’",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2012%EC%A1%B0%20%EB%8D%98%EC%A7%84%20%EC%99%B8%EA%B5%AD%EC%9D%B8%2C%20%EC%82%BC%EC%84%B1%ED%99%94%EC%9E%AC%EB%8A%94%209%EC%9D%BC%20%EB%82%B4%EB%A6%AC%20%EB%8B%B4%EC%95%98%EB%8B%A4%E2%80%A6%EC%82%BC%EC%A0%84%E3%86%8DSK%ED%95%98%EB%8B%89%EC%9D%80%208.7%EC%A1%B0%20%E2%80%98%ED%8C%94%EC%9E%90%E2%80%99",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "time": "14:20",
    "title": "1억원 이상 매도체결 상위 20 종목(코스피)",
    "source": "인포스탁",
@@ -1129,13 +1095,46 @@
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-17",
-   "time": "11:17",
-   "title": "코스피, 장중 2% 안팎 상승해 5,100대 등락…코스닥 1%대↑",
-   "source": "연합뉴스",
+   "date": "2026-12-18",
+   "time": "14:15",
+   "title": "삼성SDI, 타타대우 중형 전기트럭 ‘기쎈’에 원통형 배터리 공급",
+   "source": "헤럴드경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%EC%A4%91%202%25%20%EC%95%88%ED%8C%8E%20%EC%83%81%EC%8A%B9%ED%95%B4%205%2C100%EB%8C%80%20%EB%93%B1%EB%9D%BD%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%201%25%EB%8C%80%E2%86%91",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1SDI%2C%20%ED%83%80%ED%83%80%EB%8C%80%EC%9A%B0%20%EC%A4%91%ED%98%95%20%EC%A0%84%EA%B8%B0%ED%8A%B8%EB%9F%AD%20%E2%80%98%EA%B8%B0%EC%8E%88%E2%80%99%EC%97%90%20%EC%9B%90%ED%86%B5%ED%98%95%20%EB%B0%B0%ED%84%B0%EB%A6%AC%20%EA%B3%B5%EA%B8%89",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "13:36",
+   "title": "삼성SDI, 볼보 이어 타타대우 뚫었다…상용차 시장 공략 속도",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1SDI%2C%20%EB%B3%BC%EB%B3%B4%20%EC%9D%B4%EC%96%B4%20%ED%83%80%ED%83%80%EB%8C%80%EC%9A%B0%20%EB%9A%AB%EC%97%88%EB%8B%A4%E2%80%A6%EC%83%81%EC%9A%A9%EC%B0%A8%20%EC%8B%9C%EC%9E%A5%20%EA%B3%B5%EB%9E%B5%20%EC%86%8D%EB%8F%84",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "12:58",
+   "title": "3년 침체 2차전지?“전고체 아닌 LFP가 핵심” [찐코노미]",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=3%EB%85%84%20%EC%B9%A8%EC%B2%B4%202%EC%B0%A8%EC%A0%84%EC%A7%80%3F%E2%80%9C%EC%A0%84%EA%B3%A0%EC%B2%B4%20%EC%95%84%EB%8B%8C%20LFP%EA%B0%80%20%ED%95%B5%EC%8B%AC%E2%80%9D%20%5B%EC%B0%90%EC%BD%94%EB%85%B8%EB%AF%B8%5D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "09:52",
+   "title": "[단독] 지에프아이, 삼성 휴머노이드 로봇 생태계 '본격 합류'…이중 안전망 '핵심 솔루션' 탑재한다",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%8B%A8%EB%8F%85%5D%20%EC%A7%80%EC%97%90%ED%94%84%EC%95%84%EC%9D%B4%2C%20%EC%82%BC%EC%84%B1%20%ED%9C%B4%EB%A8%B8%EB%85%B8%EC%9D%B4%EB%93%9C%20%EB%A1%9C%EB%B4%87%20%EC%83%9D%ED%83%9C%EA%B3%84%20%27%EB%B3%B8%EA%B2%A9%20%ED%95%A9%EB%A5%98%27%E2%80%A6%EC%9D%B4%EC%A4%91%20%EC%95%88%EC%A0%84%EB%A7%9D%20%27%ED%95%B5%EC%8B%AC%20%EC%86%94%EB%A3%A8%EC%85%98%27%20%ED%83%91%EC%9E%AC%ED%95%9C%EB%8B%A4",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1143,7 +1142,7 @@
  "code": "006400",
  "name": "삼성SDI",
  "market": "KOSPI",
- "as_of": "2026-12-17",
+ "as_of": "2026-12-18",
  "disclosures": [
   {
    "date": "2026-12-14",
@@ -1177,14 +1176,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-19",
-   -32527.0,
-   -46095.0,
-   78813.0,
-   430000.0,
-   0.2422
-  ],
   [
    "2026-11-20",
    4667.0,
@@ -1336,6 +1327,14 @@
    -35166.0,
    485500.0,
    0.24850000000000003
+  ],
+  [
+   "2026-12-17",
+   -25094.0,
+   -67856.0,
+   88324.0,
+   481500.0,
+   0.2587
   ]
  ],
  "tracked": true

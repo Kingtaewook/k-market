@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-10",
-   471500.0
-  ],
-  [
    "2025-12-11",
    470000.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-17",
-   552000.0
+   556000.0
+  ],
+  [
+   "2026-12-18",
+   527000.0
   ]
  ],
  "price": {
-  "close": 552000.0,
-  "r1m": 0.6211453744493391,
-  "r3m": 0.28521536670547154,
-  "pos52": 0.37298091042584436,
+  "close": 527000.0,
+  "r1m": 0.29166666666666674,
+  "r3m": 0.2128883774453394,
+  "pos52": 0.33627019089574156,
   "hi52": 979000.0,
   "lo52": 298000.0,
-  "vol20": 266215.2,
-  "last_date": "2026-12-17"
+  "vol20": 273244.75,
+  "last_date": "2026-12-18"
  },
  "quarters": [
   {
@@ -1059,9 +1059,9 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 107087.0,
+  "market_cap_eok": 102237.0,
   "per": 7904.11,
-  "pbr": 81.84,
+  "pbr": 78.13,
   "roe": -0.0012,
   "debt_ratio": 0.08689999999999999,
   "op_margin": -0.1275,
@@ -1071,6 +1071,50 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-18",
+   "time": "14:20",
+   "title": "1억원 이상 매도체결 상위 20 종목(코스닥)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EB%8F%84%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "09:38",
+   "title": "코스피, 약보합 출발 후 상승 전환…5100선",
+   "source": "아시아 경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%95%BD%EB%B3%B4%ED%95%A9%20%EC%B6%9C%EB%B0%9C%20%ED%9B%84%20%EC%83%81%EC%8A%B9%20%EC%A0%84%ED%99%98%E2%80%A65100%EC%84%A0",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "09:37",
+   "title": "코스피, 보합권 등락하며 방향성 탐색…코스닥 1% 안팎 상승(종합)",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EB%B3%B4%ED%95%A9%EA%B6%8C%20%EB%93%B1%EB%9D%BD%ED%95%98%EB%A9%B0%20%EB%B0%A9%ED%96%A5%EC%84%B1%20%ED%83%90%EC%83%89%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%201%25%20%EC%95%88%ED%8C%8E%20%EC%83%81%EC%8A%B9%28%EC%A2%85%ED%95%A9%29",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "09:28",
+   "title": "\"삼전닉스 드디어 날아가나\" 기대했는데...미국발 반도체 훈풍 '미미'",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%22%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4%20%EB%93%9C%EB%94%94%EC%96%B4%20%EB%82%A0%EC%95%84%EA%B0%80%EB%82%98%22%20%EA%B8%B0%EB%8C%80%ED%96%88%EB%8A%94%EB%8D%B0...%EB%AF%B8%EA%B5%AD%EB%B0%9C%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%ED%9B%88%ED%92%8D%20%27%EB%AF%B8%EB%AF%B8%27",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-18",
    "time": "06:30",
@@ -1092,55 +1136,12 @@
    "impact": "주의",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-17",
-   "time": "18:35",
-   "title": "17일, 외국인 코스닥에서 레인보우로보틱스(-1.43%), 코미코(+6.41%) 등 순매도",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=17%EC%9D%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EB%A0%88%EC%9D%B8%EB%B3%B4%EC%9A%B0%EB%A1%9C%EB%B3%B4%ED%8B%B1%EC%8A%A4%28-1.43%25%29%2C%20%EC%BD%94%EB%AF%B8%EC%BD%94%28%2B6.41%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EB%8F%84",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-17",
-   "time": "17:09",
-   "title": "코스피 5150선 회복…이제 눈은 마이크론 실적으로",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%205150%EC%84%A0%20%ED%9A%8C%EB%B3%B5%E2%80%A6%EC%9D%B4%EC%A0%9C%20%EB%88%88%EC%9D%80%20%EB%A7%88%EC%9D%B4%ED%81%AC%EB%A1%A0%20%EC%8B%A4%EC%A0%81%EC%9C%BC%EB%A1%9C",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-17",
-   "time": "16:24",
-   "title": "삼성전자·레인보우로보틱스 임직원 등 12명, '미공개 정보 이용 혐의...",
-   "source": "전자신문",
-   "summary": "삼성전자가 레인보우로보틱스를 인수하는 과정에서 미공개 정보를 이용해 합계 약 24억원의 부당이득을 챙긴 혐의를 받는 양사 전·현직 임직원과 가족·지인 등이 기소됐다. 서울남부지방공소청 중대범죄기소1부(신동환 부장검사)는 자본시장법...",
-   "url": "https://n.news.naver.com/mnews/article/030/0003498181",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-17",
-   "time": "16:21",
-   "title": "‘외인 10일 순매도’ 뚫고 코스피 5100선 회복…기관 ‘사자’ 주도 [투자360]",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%98%EC%99%B8%EC%9D%B8%2010%EC%9D%BC%20%EC%88%9C%EB%A7%A4%EB%8F%84%E2%80%99%20%EB%9A%AB%EA%B3%A0%20%EC%BD%94%EC%8A%A4%ED%94%BC%205100%EC%84%A0%20%ED%9A%8C%EB%B3%B5%E2%80%A6%EA%B8%B0%EA%B4%80%20%E2%80%98%EC%82%AC%EC%9E%90%E2%80%99%20%EC%A3%BC%EB%8F%84%20%5B%ED%88%AC%EC%9E%90360%5D",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "277810",
  "name": "레인보우로보틱스",
  "market": "KOSDAQ",
- "as_of": "2026-12-17",
+ "as_of": "2026-12-18",
  "disclosures": [
   {
    "date": "2026-12-16",
@@ -1150,14 +1151,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-19",
-   -43538.0,
-   60103.0,
-   -15320.0,
-   422500.0,
-   0.056600000000000004
-  ],
   [
    "2026-11-20",
    -35322.0,
@@ -1309,6 +1302,14 @@
    123091.0,
    561000.0,
    0.0546
+  ],
+  [
+   "2026-12-17",
+   -22781.0,
+   -43531.0,
+   64823.0,
+   556000.0,
+   0.053399999999999996
   ]
  ],
  "tracked": true

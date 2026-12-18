@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-10",
-   433500.0
-  ],
-  [
    "2025-12-11",
    450000.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-17",
-   462500.0
+   462000.0
+  ],
+  [
+   "2026-12-18",
+   461000.0
   ]
  ],
  "price": {
-  "close": 462500.0,
-  "r1m": 0.031215161649944312,
-  "r3m": -0.10194174757281549,
-  "pos52": 0.4652173913043478,
+  "close": 461000.0,
+  "r1m": 0.04891922639362911,
+  "r3m": -0.0871287128712871,
+  "pos52": 0.4608695652173913,
   "hi52": 647000.0,
   "lo52": 302000.0,
-  "vol20": 91216.3,
-  "last_date": "2026-12-17"
+  "vol20": 83120.8,
+  "last_date": "2026-12-18"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 58856.0,
-  "per": 31.32,
-  "pbr": 4.29,
-  "dividend_yield": 0.0044,
+  "market_cap_eok": 58665.0,
+  "per": 31.22,
+  "pbr": 4.28,
+  "dividend_yield": 0.0043,
   "roe": 0.1482,
   "debt_ratio": 0.42729999999999996,
   "op_margin": 0.1002,
-  "cns_per": 17.13,
+  "cns_per": 17.07,
   "cns_eps": 27005.0,
   "target": 677647.0,
   "recomm": 4.0
@@ -1076,72 +1076,73 @@
  "news": [
   {
    "date": "2026-12-18",
-   "time": "07:31",
-   "title": "한미약품 황상연 전 대표, 자진 사임 대신 이사회에 해임 요청",
-   "source": "서울경제",
-   "summary": "황상연 한미약품 전 대표가 당초 예정했던 자진 사임 대신 이사회에 자신의 대표이사 해임을 요청했다. 17일 업계에 따르면 황 전 대표는 이날 열린 이사회에서 자신의 대표이사 해임 안건 상정을 요청했다. 이사회는 표결을 거쳐 황 전 대표를 해임하고...",
-   "url": "https://n.news.naver.com/mnews/article/011/0004694161",
+   "time": "15:45",
+   "title": "한미약품, 경영권 분쟁 속 본업으로 정면돌파…‘정통 R&D’ 최인영 대...",
+   "source": "동아일보",
+   "summary": "한미약품은 17일 임시 이사회를 열고 한미의 신약 개발 업무를 총괄해 온 최인영 미래성장부문장 부사장을 신임 대표이사로 선임했다. 이사회에서는 황상연 전 대표 해임 안건도 가결됐다. 이날 기타비상무이사로 이사회에 참석한 신동국 한양정밀...",
+   "url": "https://n.news.naver.com/mnews/article/020/0003770839",
+   "impact": "긍정",
+   "auto": true
+  },
+  {
+   "date": "2026-12-18",
+   "time": "14:36",
+   "title": "한미약품 새 수장 \"조직 내 불신,반목, 지향할 모습 아냐\"",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EB%AF%B8%EC%95%BD%ED%92%88%20%EC%83%88%20%EC%88%98%EC%9E%A5%20%22%EC%A1%B0%EC%A7%81%20%EB%82%B4%20%EB%B6%88%EC%8B%A0%2C%EB%B0%98%EB%AA%A9%2C%20%EC%A7%80%ED%96%A5%ED%95%A0%20%EB%AA%A8%EC%8A%B5%20%EC%95%84%EB%83%90%22",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "14:31",
+   "title": "최인영 한미약품 대표 “이해관계 아닌 가치로 하나 돼야…의무 피하지 않겠다”",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%B5%9C%EC%9D%B8%EC%98%81%20%ED%95%9C%EB%AF%B8%EC%95%BD%ED%92%88%20%EB%8C%80%ED%91%9C%20%E2%80%9C%EC%9D%B4%ED%95%B4%EA%B4%80%EA%B3%84%20%EC%95%84%EB%8B%8C%20%EA%B0%80%EC%B9%98%EB%A1%9C%20%ED%95%98%EB%82%98%20%EB%8F%BC%EC%95%BC%E2%80%A6%EC%9D%98%EB%AC%B4%20%ED%94%BC%ED%95%98%EC%A7%80%20%EC%95%8A%EA%B2%A0%EB%8B%A4%E2%80%9D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "14:08",
+   "title": "오후장 기술적 분석 특징주 A(코스피)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%ED%9B%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20A%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "14:00",
+   "title": "한미약품 최인영 대표, 취임 첫 메시지…\"실력과 성과로 증명하자\"",
+   "source": "조세일보",
+   "summary": "최인영 한미약품 신임 대표이사가 취임 하루 만인 18일 전 임직원에게 조직 화합과 성과 중심의 경영을 강조하는 메시지를 전달했다. 최 대표는 이날 '우리가 지켜야 할 한미의 가치, 함께 만들어갈 미래'라는 제목의 글을 전 임직원에게 공유했다. 그는...",
+   "url": "https://n.news.naver.com/mnews/article/123/0002396501",
    "impact": "중립",
    "auto": true
   },
   {
    "date": "2026-12-18",
-   "time": "06:54",
-   "title": "한미약품, 최인영 신임 대표이사 선임",
-   "source": "문화일보",
-   "summary": "한미약품은 혼란스러운 내부 상황을 정리하고 한미의 미래를 준비하는 데 더욱 박차를 가하기 위해 최인영 부사장을 신임 대표이사로 선임했다고 17일 밝혔다. 최 신임 대표는 지난 30년간 한미약품의 R&D 분야에서 두각을 나타내 온 인물로, 올해...",
-   "url": "https://n.news.naver.com/mnews/article/021/0002840905",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-18",
-   "time": "06:00",
-   "title": "한미그룹 양사 이사회 의장 동반 사임…내년 주총 촉각",
+   "time": "13:40",
+   "title": "최인영 한미약품 신임 대표 “조직 혼란 수습하고 성과로 증명”",
    "source": "조선경제i",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EB%AF%B8%EA%B7%B8%EB%A3%B9%20%EC%96%91%EC%82%AC%20%EC%9D%B4%EC%82%AC%ED%9A%8C%20%EC%9D%98%EC%9E%A5%20%EB%8F%99%EB%B0%98%20%EC%82%AC%EC%9E%84%E2%80%A6%EB%82%B4%EB%85%84%20%EC%A3%BC%EC%B4%9D%20%EC%B4%89%EA%B0%81",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%B5%9C%EC%9D%B8%EC%98%81%20%ED%95%9C%EB%AF%B8%EC%95%BD%ED%92%88%20%EC%8B%A0%EC%9E%84%20%EB%8C%80%ED%91%9C%20%E2%80%9C%EC%A1%B0%EC%A7%81%20%ED%98%BC%EB%9E%80%20%EC%88%98%EC%8A%B5%ED%95%98%EA%B3%A0%20%EC%84%B1%EA%B3%BC%EB%A1%9C%20%EC%A6%9D%EB%AA%85%E2%80%9D",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "05:01",
-   "title": "[AI, 신약개발 판 바꾼다]②빅테크·빅파마 연합군 사이…K바이오, AI로 개발 문턱",
-   "source": "이데일리",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5BAI%2C%20%EC%8B%A0%EC%95%BD%EA%B0%9C%EB%B0%9C%20%ED%8C%90%20%EB%B0%94%EA%BE%BC%EB%8B%A4%5D%E2%91%A1%EB%B9%85%ED%85%8C%ED%81%AC%C2%B7%EB%B9%85%ED%8C%8C%EB%A7%88%20%EC%97%B0%ED%95%A9%EA%B5%B0%20%EC%82%AC%EC%9D%B4%E2%80%A6K%EB%B0%94%EC%9D%B4%EC%98%A4%2C%20AI%EB%A1%9C%20%EA%B0%9C%EB%B0%9C%20%EB%AC%B8%ED%84%B1",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-17",
-   "time": null,
-   "title": "대표이사(대표집행임원)변경(안내공시)",
-   "source": "DART 공시",
-   "summary": "한미약품",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800351",
-   "impact": "중립",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-12-17",
-   "time": "19:12",
-   "title": "최인영 한미약품 대표 “누구 편도 들어선 안 돼”…경영권 분쟁에 선...",
-   "source": "이데일리",
-   "summary": "최인영 한미약품(128940) 신임 대표이사가 대주주 간 경영권 분쟁과 관련해 특정 주주의 이해관계에 치우치지 않고 독립적인 의사결정을 내리겠다는 뜻을 밝혔다. 최근 감사에서 이해상충 요소가 확인된 중국 자회사 북경한미약품의 매출채권 문제도...",
-   "url": "https://n.news.naver.com/mnews/article/018/0006427248",
-   "impact": "중립",
-   "auto": true
   }
  ],
  "code": "128940",
  "name": "한미약품",
  "market": "KOSPI",
- "as_of": "2026-12-17",
+ "as_of": "2026-12-18",
  "disclosures": [
   {
    "date": "2026-12-17",
@@ -1163,14 +1164,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-19",
-   1914.0,
-   -1413.0,
-   -95.0,
-   424500.0,
-   0.1128
-  ],
   [
    "2026-11-20",
    -53371.0,
@@ -1322,6 +1315,14 @@
    621.0,
    451500.0,
    0.1067
+  ],
+  [
+   "2026-12-17",
+   8549.0,
+   -1663.0,
+   -6883.0,
+   462000.0,
+   0.1076
   ]
  ],
  "tracked": true

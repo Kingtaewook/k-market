@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-10",
-   108000.0
-  ],
-  [
    "2025-12-11",
    107300.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-17",
-   179000.0
+   180800.0
+  ],
+  [
+   "2026-12-18",
+   178100.0
   ]
  ],
  "price": {
-  "close": 179000.0,
-  "r1m": -0.05690200210748153,
-  "r3m": -0.30078125,
-  "pos52": 0.2726934523809524,
+  "close": 178100.0,
+  "r1m": -0.09317718940936859,
+  "r3m": -0.31499999999999995,
+  "pos52": 0.26798360044726055,
   "hi52": 374500.0,
-  "lo52": 105700.0,
-  "vol20": 17738889.0,
-  "last_date": "2026-12-17"
+  "lo52": 106200.0,
+  "vol20": 17753550.5,
+  "last_date": "2026-12-18"
  },
  "quarters": [
   {
@@ -1059,15 +1059,15 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 10464839.0,
-  "per": 5.63,
-  "pbr": 1.93,
-  "dividend_yield": 0.034,
+  "market_cap_eok": 10412222.0,
+  "per": 5.6,
+  "pbr": 1.92,
+  "dividend_yield": 0.033,
   "roe": 0.4226,
   "debt_ratio": 0.2894,
   "op_margin": 0.5503,
-  "cns_per": 3.94,
-  "cns_eps": 45394.0,
+  "cns_per": 3.93,
+  "cns_eps": 45308.0,
   "target": 460000.0,
   "recomm": 4.0
  },
@@ -1076,64 +1076,63 @@
  "news": [
   {
    "date": "2026-12-18",
-   "time": "08:18",
-   "title": "마이크론, 안방에 첫 HBM 공장 세운다...뉴욕서 웨이퍼부터 패키징까지 한번에",
-   "source": "서울경제",
+   "time": "15:51",
+   "title": "2028년 메모리 공급 과잉?…KB證 “시기상조” [오늘, 이 종목]",
+   "source": "매일경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%A7%88%EC%9D%B4%ED%81%AC%EB%A1%A0%2C%20%EC%95%88%EB%B0%A9%EC%97%90%20%EC%B2%AB%20HBM%20%EA%B3%B5%EC%9E%A5%20%EC%84%B8%EC%9A%B4%EB%8B%A4...%EB%89%B4%EC%9A%95%EC%84%9C%20%EC%9B%A8%EC%9D%B4%ED%8D%BC%EB%B6%80%ED%84%B0%20%ED%8C%A8%ED%82%A4%EC%A7%95%EA%B9%8C%EC%A7%80%20%ED%95%9C%EB%B2%88%EC%97%90",
+   "url": "https://search.naver.com/search.naver?where=news&query=2028%EB%85%84%20%EB%A9%94%EB%AA%A8%EB%A6%AC%20%EA%B3%B5%EA%B8%89%20%EA%B3%BC%EC%9E%89%3F%E2%80%A6KB%E8%AD%89%20%E2%80%9C%EC%8B%9C%EA%B8%B0%EC%83%81%EC%A1%B0%E2%80%9D%20%5B%EC%98%A4%EB%8A%98%2C%20%EC%9D%B4%20%EC%A2%85%EB%AA%A9%5D",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-18",
-   "time": "08:17",
-   "title": "'금요일 급락 징크스' 깰까…삼전·SK하닉, 프리마켓서 1%대↑",
-   "source": "뉴시스",
-   "summary": "국내 반도체 '투톱' 삼성전자와 SK하이닉스가 18일 프리마켓에서 나란히 1%대 강세다. 이날 오전 8시7분 기준 넥스트레이드에서 삼성전자는 전 거래일 대비 1.06% 오른 18만900원에, SK하이닉스는 1.14% 상승한 123만8000원에 거래됐다. 간밤...",
-   "url": "https://n.news.naver.com/mnews/article/003/0014391627",
+   "time": "15:51",
+   "title": "마이크론發 악재에…'롤러코스터' 탄 코스피 약보합 마감",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%A7%88%EC%9D%B4%ED%81%AC%EB%A1%A0%E7%99%BC%20%EC%95%85%EC%9E%AC%EC%97%90%E2%80%A6%27%EB%A1%A4%EB%9F%AC%EC%BD%94%EC%8A%A4%ED%84%B0%27%20%ED%83%84%20%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%95%BD%EB%B3%B4%ED%95%A9%20%EB%A7%88%EA%B0%90",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "15:50",
+   "title": "마이크론도 예고한 HBM發 메모리 공급난…삼전닉스 실적 '청신호'",
+   "source": "머니투데이",
+   "summary": "마이크론이 메모리 반도체(이하 메모리) 공급난의 장기화를 예고하면서 삼성전자와 SK하이닉스의 실적 성장세에도 탄력이 붙을 전망이다. 내년 HBM(고대역폭메모리) 시장 규모가 올해의 3배 수준으로 껑충 뛰면서 범용 D램 공급 제약이 지속될...",
+   "url": "https://n.news.naver.com/mnews/article/008/0005457414",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-18",
+   "time": "15:47",
+   "title": "외국인, 변동성 피해 보험·금융株로… 개인은 여전히 대형주 베팅",
+   "source": "조선비즈",
+   "summary": "외국인, SK하이닉스·삼성전자 7조원 순매도 삼성화재·DB손보 등 보험주 매수…KB금융·하나 등 금융주도 외국인 투자 자금이 이달 국내 증시에서 반도체 대형주를 대거 팔고 상대적으로 안정적인 보험·금융 등 방어주로 이동한 것으로 나타났다....",
+   "url": "https://n.news.naver.com/mnews/article/366/0001212632",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-18",
+   "time": "15:46",
+   "title": "삼전닉스 '주춤'…코스피 사흘 만에 하락",
+   "source": "SBS Biz",
+   "summary": "증시 상황 보겠습니다. 간밤 뉴욕증시에서 불어온 기술주 훈풍을 코스피가 받아들이지 못했습니다. 오전의 상승장을 이어가지 못하고 결국 약보합으로 마감했는데, 취재기자 연결해 보겠습니다. 이광호 기자, 증시 마감 상황 전해주시죠. [기자]...",
+   "url": "https://n.news.naver.com/mnews/article/374/0000550224",
    "impact": "주의",
    "auto": true
   },
   {
    "date": "2026-12-18",
-   "time": "08:11",
-   "title": "\"잠잘 때 차고 잤더니\"…갤럭시 워치, 수면무호흡증 94% 감지",
-   "source": "이데일리",
-   "summary": "갤럭시 워치 울트라2 (사진=삼성전자) 삼성전자 갤럭시 워치의 수면 무호흡 감지 기능이 일상생활에서도 수면 무호흡증 위험을 조기에 발견하는 데 효과적인 것으로 나타났다. 병원 표준검사에서 중등도 이상 수면 무호흡증으로 확진된 환자의 94...",
-   "url": "https://n.news.naver.com/mnews/article/018/0006427402",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-18",
-   "time": "08:11",
-   "title": "[AI MY 증시전망] 美 반도체주 급등에 코스피 상승 출발 전망",
-   "source": "뉴스핌",
+   "time": "15:41",
+   "title": "오늘의 인기검색 20종목",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5BAI%20MY%20%EC%A6%9D%EC%8B%9C%EC%A0%84%EB%A7%9D%5D%20%E7%BE%8E%20%EB%B0%98%EB%8F%84%EC%B2%B4%EC%A3%BC%20%EA%B8%89%EB%93%B1%EC%97%90%20%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%83%81%EC%8A%B9%20%EC%B6%9C%EB%B0%9C%20%EC%A0%84%EB%A7%9D",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "08:11",
-   "title": "[마켓뷰] 美 AI주 급등…'이틀 연속 상승' 코스피, 반등세 이어가나",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%A7%88%EC%BC%93%EB%B7%B0%5D%20%E7%BE%8E%20AI%EC%A3%BC%20%EA%B8%89%EB%93%B1%E2%80%A6%27%EC%9D%B4%ED%8B%80%20%EC%97%B0%EC%86%8D%20%EC%83%81%EC%8A%B9%27%20%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EB%B0%98%EB%93%B1%EC%84%B8%20%EC%9D%B4%EC%96%B4%EA%B0%80%EB%82%98",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "08:00",
-   "title": "[新회계제도 시대 개막] 조단위 환손익도 영업익으로…삼성·SK, 환율에 더 흔들려",
-   "source": "딜사이트",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%E6%96%B0%ED%9A%8C%EA%B3%84%EC%A0%9C%EB%8F%84%20%EC%8B%9C%EB%8C%80%20%EA%B0%9C%EB%A7%89%5D%20%EC%A1%B0%EB%8B%A8%EC%9C%84%20%ED%99%98%EC%86%90%EC%9D%B5%EB%8F%84%20%EC%98%81%EC%97%85%EC%9D%B5%EC%9C%BC%EB%A1%9C%E2%80%A6%EC%82%BC%EC%84%B1%C2%B7SK%2C%20%ED%99%98%EC%9C%A8%EC%97%90%20%EB%8D%94%20%ED%9D%94%EB%93%A4%EB%A0%A4",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EB%8A%98%EC%9D%98%20%EC%9D%B8%EA%B8%B0%EA%B2%80%EC%83%89%2020%EC%A2%85%EB%AA%A9",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
@@ -1142,7 +1141,7 @@
  "code": "005930",
  "name": "삼성전자",
  "market": "KOSPI",
- "as_of": "2026-12-17",
+ "as_of": "2026-12-18",
  "disclosures": [
   {
    "date": "2026-12-15",
@@ -1152,14 +1151,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-19",
-   -561332.0,
-   -186318.0,
-   735721.0,
-   197400.0,
-   0.45899999999999996
-  ],
   [
    "2026-11-20",
    -2299994.0,
@@ -1311,6 +1302,14 @@
    548740.0,
    174800.0,
    0.45640000000000003
+  ],
+  [
+   "2026-12-17",
+   -2197073.0,
+   1899607.0,
+   338497.0,
+   180800.0,
+   0.4561
   ]
  ],
  "tracked": true

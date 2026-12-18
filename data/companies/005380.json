@@ -47,12 +47,12 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 539186.0,
-  "per": 9.26,
-  "cns_per": 8.07,
+  "market_cap_eok": 554446.0,
+  "per": 9.52,
+  "cns_per": 8.29,
   "cns_eps": 32853.0,
-  "pbr": 0.6,
-  "dividend_yield": 0.037599999999999995,
+  "pbr": 0.61,
+  "dividend_yield": 0.0377,
   "target": 473333.0,
   "recomm": 4.0,
   "roe": 0.0661,
@@ -289,10 +289,6 @@
  "tracked": true,
  "as_of": "2026-12-18",
  "history": [
-  [
-   "2025-12-10",
-   302500.0
-  ],
   [
    "2025-12-11",
    295500.0
@@ -1287,18 +1283,22 @@
   ],
   [
    "2026-12-17",
-   265000.0
+   266500.0
+  ],
+  [
+   "2026-12-18",
+   272500.0
   ]
  ],
  "price": {
-  "close": 265000.0,
-  "r1m": 0.03112840466926059,
-  "r3m": -0.27297668038408784,
-  "pos52": 0.04516129032258064,
+  "close": 272500.0,
+  "r1m": 0.01679104477611948,
+  "r3m": -0.25648021828103684,
+  "pos52": 0.05898617511520737,
   "hi52": 783000.0,
   "lo52": 240500.0,
-  "vol20": 469319.4,
-  "last_date": "2026-12-17"
+  "vol20": 485497.5,
+  "last_date": "2026-12-18"
  },
  "disclosures": [
   {
@@ -1315,14 +1315,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-19",
-   64563.0,
-   -52718.0,
-   -12008.0,
-   267500.0,
-   0.2404
-  ],
   [
    "2026-11-20",
    1948.0,
@@ -1474,72 +1466,78 @@
    29789.0,
    265500.0,
    0.2359
+  ],
+  [
+   "2026-12-17",
+   8687.0,
+   -67827.0,
+   59918.0,
+   266500.0,
+   0.2359
   ]
  ],
  "news": [
   {
    "date": "2026-12-18",
-   "time": "08:11",
-   "title": "[AI MY 증시전망] 美 반도체주 급등에 코스피 상승 출발 전망",
-   "source": "뉴스핌",
+   "time": "15:51",
+   "title": "마이크론發 악재에…'롤러코스터' 탄 코스피 약보합 마감",
+   "source": "한국경제신문",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5BAI%20MY%20%EC%A6%9D%EC%8B%9C%EC%A0%84%EB%A7%9D%5D%20%E7%BE%8E%20%EB%B0%98%EB%8F%84%EC%B2%B4%EC%A3%BC%20%EA%B8%89%EB%93%B1%EC%97%90%20%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%83%81%EC%8A%B9%20%EC%B6%9C%EB%B0%9C%20%EC%A0%84%EB%A7%9D",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%A7%88%EC%9D%B4%ED%81%AC%EB%A1%A0%E7%99%BC%20%EC%95%85%EC%9E%AC%EC%97%90%E2%80%A6%27%EB%A1%A4%EB%9F%AC%EC%BD%94%EC%8A%A4%ED%84%B0%27%20%ED%83%84%20%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%95%BD%EB%B3%B4%ED%95%A9%20%EB%A7%88%EA%B0%90",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-18",
-   "time": "07:57",
-   "title": "현대차그룹, 제조·안전·품질 조직 합친다…정준철 사장이 총괄",
-   "source": "헤럴드경제",
-   "summary": "현대자동차그룹이 기존에 별도로 운영해 온 제조부문과 글로벌 안전·품질 조직을 통합한다. 기존 제조부문장인 정준철 사장이 통합 조직을 이끌며 현대차·기아·제네시스의 제조부터 차량 안전·품질 관리까지 총괄하게 된다. 18일 업계에 따르면...",
-   "url": "https://n.news.naver.com/mnews/article/016/0002738691",
+   "time": "15:49",
+   "title": "‘지방투자 1호’ 새만금 사업 첫발… 현대차그룹 AI 데이터센터·태...",
+   "source": "조선비즈",
+   "summary": "국토교통부는 김이탁 제1차관이 18일 오전 정부세종청사에서 열린 현대차그룹의 새만금 인공지능(AI) 데이터센터와 태양광 발전사업에 대한 투자협약식에 참석했다고 밝혔다. 이번 협약은 지난 2월 맺은 약 9조원 규모의 투자양해각서(MOU)를...",
+   "url": "https://n.news.naver.com/mnews/article/366/0001212634",
    "impact": "중립",
    "auto": true
   },
   {
    "date": "2026-12-18",
-   "time": "07:30",
-   "title": "한경협, IASB 위원장과 주요 그룹 CFO 회동…회계기준 개선 논의",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EA%B2%BD%ED%98%91%2C%20IASB%20%EC%9C%84%EC%9B%90%EC%9E%A5%EA%B3%BC%20%EC%A3%BC%EC%9A%94%20%EA%B7%B8%EB%A3%B9%20CFO%20%ED%9A%8C%EB%8F%99%E2%80%A6%ED%9A%8C%EA%B3%84%EA%B8%B0%EC%A4%80%20%EA%B0%9C%EC%84%A0%20%EB%85%BC%EC%9D%98",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "07:17",
-   "title": "[증시키워드] 반도체 강세 속 안랩 '上'…LG·삼성전기 동반 상승",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%A6%9D%EC%8B%9C%ED%82%A4%EC%9B%8C%EB%93%9C%5D%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EA%B0%95%EC%84%B8%20%EC%86%8D%20%EC%95%88%EB%9E%A9%20%27%E4%B8%8A%27%E2%80%A6LG%C2%B7%EC%82%BC%EC%84%B1%EC%A0%84%EA%B8%B0%20%EB%8F%99%EB%B0%98%20%EC%83%81%EC%8A%B9",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "06:30",
-   "title": "EU·인도 車 관세 장벽 허문다…현대차·기아, 득일까 실일까",
-   "source": "뉴스1",
-   "summary": "유럽연합(EU)과 인도가 자유무역협정(FTA)에 정식 서명하면서 인도에 연간 140만 대가 넘는 생산능력을 갖춘 현대자동차그룹에 미칠 영향에 관심이 쏠린다. 유럽 완성차 업체들의 인도 시장 진입 장벽이 낮아지면서 현지 경쟁이 한층 치열해질 수...",
-   "url": "https://n.news.naver.com/mnews/article/421/0009352155",
+   "time": "15:38",
+   "title": "샘 우즈 IASB 위원장, 삼성전자·SK·현대차 재무 임원과 회동",
+   "source": "서울경제",
+   "summary": "샘 우즈 국제회계기준위원회(IASB) 위원장이 국내 주요기업의 재무 책임자들과 함께 국제 회계 현안에 관한 의견을 나눴다. 기업들은 새 회계기준 도입에 따른 현장의 부담과 개선 방향에 관한 의견을 전한 것으로 알려졌다. 한국경제인협회...",
+   "url": "https://n.news.naver.com/mnews/article/011/0004694365",
    "impact": "중립",
    "auto": true
   },
   {
    "date": "2026-12-18",
-   "time": "06:20",
-   "title": "2만3000대 판 BYD, 하반기 주춤...'자체 보조금' 내년에도 이어갈까",
-   "source": "뉴스핌",
+   "time": "15:38",
+   "title": "美 반도체 지수 급등에도 '갈팔질팡' 코스피, 혼조세 속 5150선 마감",
+   "source": "이투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=2%EB%A7%8C3000%EB%8C%80%20%ED%8C%90%20BYD%2C%20%ED%95%98%EB%B0%98%EA%B8%B0%20%EC%A3%BC%EC%B6%A4...%27%EC%9E%90%EC%B2%B4%20%EB%B3%B4%EC%A1%B0%EA%B8%88%27%20%EB%82%B4%EB%85%84%EC%97%90%EB%8F%84%20%EC%9D%B4%EC%96%B4%EA%B0%88%EA%B9%8C",
-   "impact": "중립",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E7%BE%8E%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%A7%80%EC%88%98%20%EA%B8%89%EB%93%B1%EC%97%90%EB%8F%84%20%27%EA%B0%88%ED%8C%94%EC%A7%88%ED%8C%A1%27%20%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%ED%98%BC%EC%A1%B0%EC%84%B8%20%EC%86%8D%205150%EC%84%A0%20%EB%A7%88%EA%B0%90",
+   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "15:33",
+   "title": "현대차 새만금 AI 데이터센터 사업비 5.8조서 10조원으로",
+   "source": "조선일보",
+   "summary": "현대자동차그룹이 전북 새만금에 건립하는 인공지능(AI) 데이터센터의 사업비를 당초 5조8000억원에서 10조원으로 확대한다. 정부의 금융 지원에 이어 글로벌 투자 유치가 확정되면서 사업 규모가 72% 커졌다. 데이터센터 가동 시점도 지난 10월...",
+   "url": "https://n.news.naver.com/mnews/article/023/0004016206",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-18",
+   "time": "14:59",
+   "title": "현대차그룹, 새만금 AI 데이터센터 투자 10조로 확대…내년 3월 첫삽",
+   "source": "MBN",
+   "summary": "현대차그룹이 새만금에 조성하는 AI 데이터센터와 태양광 발전 사업에 본격 착수했습니다. 현대차그룹은 오늘(18일) 정부세종청사에서 새만금개발청, 전북특별자치도, 군산시, 한국농어촌공사 등 관계 기관과 투자협약을 체결했습니다. 협약식에는...",
+   "url": "https://n.news.naver.com/mnews/article/057/0001983268",
+   "impact": "중립",
+   "auto": true
   }
  ]
 }

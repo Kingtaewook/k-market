@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-10",
-   923000.0
-  ],
-  [
    "2025-12-11",
    904000.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-17",
-   634000.0
+   639000.0
+  ],
+  [
+   "2026-12-18",
+   627000.0
   ]
  ],
  "price": {
-  "close": 634000.0,
-  "r1m": 0.025889967637540368,
-  "r3m": -0.42258652094717664,
-  "pos52": 0.06158088235294118,
+  "close": 627000.0,
+  "r1m": -0.009478672985781977,
+  "r3m": -0.42582417582417587,
+  "pos52": 0.05514705882352941,
   "hi52": 1655000.0,
   "lo52": 567000.0,
-  "vol20": 133348.8,
-  "last_date": "2026-12-17"
+  "vol20": 138901.5,
+  "last_date": "2026-12-18"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 326912.0,
-  "per": 22.35,
-  "pbr": 2.93,
-  "dividend_yield": 0.010700000000000001,
+  "market_cap_eok": 323303.0,
+  "per": 22.11,
+  "pbr": 2.9,
+  "dividend_yield": 0.011000000000000001,
   "roe": 0.1452,
   "debt_ratio": 2.0522,
   "op_margin": 0.0747,
-  "cns_per": 20.54,
+  "cns_per": 20.31,
   "cns_eps": 30866.0,
   "target": 1189000.0,
   "recomm": 4.0
@@ -1074,6 +1074,50 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-18",
+   "time": "14:08",
+   "title": "오후장 기술적 분석 특징주 B(코스피)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%ED%9B%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "12:08",
+   "title": "오전장 기술적 분석 특징주 B(코스피)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EC%A0%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "08:55",
+   "title": "[카드] 한화에어로, 공정거래 자율준수 평가 'AA 등급'",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%B9%B4%EB%93%9C%5D%20%ED%95%9C%ED%99%94%EC%97%90%EC%96%B4%EB%A1%9C%2C%20%EA%B3%B5%EC%A0%95%EA%B1%B0%EB%9E%98%20%EC%9E%90%EC%9C%A8%EC%A4%80%EC%88%98%20%ED%8F%89%EA%B0%80%20%27AA%20%EB%93%B1%EA%B8%89%27",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "08:47",
+   "title": "인포스탁 모닝 브리핑 - TIGER 200(102110, 2026.12.18)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B8%ED%8F%AC%EC%8A%A4%ED%83%81%20%EB%AA%A8%EB%8B%9D%20%EB%B8%8C%EB%A6%AC%ED%95%91%20-%20TIGER%20200%28102110%2C%202026.12.18%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-18",
    "time": "06:10",
@@ -1094,54 +1138,12 @@
    "url": "https://n.news.naver.com/mnews/article/092/0002450092",
    "impact": "중립",
    "auto": true
-  },
-  {
-   "date": "2026-12-17",
-   "time": "21:23",
-   "title": "[분석] 한화에어로 CP 'AA등급' 연속 획득…방산 컴플라이언스 표준 구축",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%B6%84%EC%84%9D%5D%20%ED%95%9C%ED%99%94%EC%97%90%EC%96%B4%EB%A1%9C%20CP%20%27AA%EB%93%B1%EA%B8%89%27%20%EC%97%B0%EC%86%8D%20%ED%9A%8D%EB%93%9D%E2%80%A6%EB%B0%A9%EC%82%B0%20%EC%BB%B4%ED%94%8C%EB%9D%BC%EC%9D%B4%EC%96%B8%EC%8A%A4%20%ED%91%9C%EC%A4%80%20%EA%B5%AC%EC%B6%95",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-17",
-   "time": "18:44",
-   "title": "한화에어로, 공정거래 자율준수 우수 'AA등급' 연속 획득",
-   "source": "아시아경제",
-   "summary": "한화에어로스페이스가 17일 공정거래위원회의 '2026 공정거래 자율준수 프로그램(CP)' 평가에서 2024년에 이어 연속으로 우수 등급인 'AA등급'을 획득했다고 밝혔다. 공정위는 공정거래 관련 법규 준수를 위해 기업 자체적으로 구축·운영하는...",
-   "url": "https://n.news.naver.com/mnews/article/277/0005858015",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-17",
-   "time": "18:35",
-   "title": "17일, 거래소 기관 순매도상위에 전기,전자 업종 4종목",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=17%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EA%B8%B0%EA%B4%80%20%EC%88%9C%EB%A7%A4%EB%8F%84%EC%83%81%EC%9C%84%EC%97%90%20%EC%A0%84%EA%B8%B0%2C%EC%A0%84%EC%9E%90%20%EC%97%85%EC%A2%85%204%EC%A2%85%EB%AA%A9",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-17",
-   "time": "18:30",
-   "title": "한화에어로, 공정위 CP 평가 2회 연속 AA등급 획득",
-   "source": "디지털데일리",
-   "summary": "한화에어로스페이스가 공정거래 자율준수 프로그램 평가에서 우수 등급을 획득하며 준법경영 성과를 인정받았다. 한화에어로스페이스는 공정거래위원회의 '2026 공정거래 자율준수 프로그램(CP)' 평가에서 2024년에 이어 연속으로 AA등급을...",
-   "url": "https://n.news.naver.com/mnews/article/138/0002252530",
-   "impact": "중립",
-   "auto": true
   }
  ],
  "code": "012450",
  "name": "한화에어로스페이스",
  "market": "KOSPI",
- "as_of": "2026-12-17",
+ "as_of": "2026-12-18",
  "disclosures": [
   {
    "date": "2026-12-15",
@@ -1157,14 +1159,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-19",
-   3515.0,
-   -7311.0,
-   3658.0,
-   630000.0,
-   0.4493
-  ],
   [
    "2026-11-20",
    -33462.0,
@@ -1316,6 +1310,14 @@
    5773.0,
    658000.0,
    0.45049999999999996
+  ],
+  [
+   "2026-12-17",
+   4101.0,
+   -31786.0,
+   27386.0,
+   639000.0,
+   0.45039999999999997
   ]
  ],
  "tracked": true
