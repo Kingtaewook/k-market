@@ -1075,6 +1075,28 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-21",
+   "time": "08:08",
+   "title": "“삼전닉스, 이익 60~70% 감소까지 선반영…반등 가능”",
+   "source": "이데일리",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%9C%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4%2C%20%EC%9D%B4%EC%9D%B5%2060~70%25%20%EA%B0%90%EC%86%8C%EA%B9%8C%EC%A7%80%20%EC%84%A0%EB%B0%98%EC%98%81%E2%80%A6%EB%B0%98%EB%93%B1%20%EA%B0%80%EB%8A%A5%E2%80%9D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "06:00",
+   "title": "코스피 주춤한 사이 한 달 새 16% 껑충…기계장비, 전 업종 1위 '독주'",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%A3%BC%EC%B6%A4%ED%95%9C%20%EC%82%AC%EC%9D%B4%20%ED%95%9C%20%EB%8B%AC%20%EC%83%88%2016%25%20%EA%BB%91%EC%B6%A9%E2%80%A6%EA%B8%B0%EA%B3%84%EC%9E%A5%EB%B9%84%2C%20%EC%A0%84%20%EC%97%85%EC%A2%85%201%EC%9C%84%20%27%EB%8F%85%EC%A3%BC%27",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-18",
    "time": null,
    "title": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
@@ -1087,56 +1109,34 @@
   },
   {
    "date": "2026-12-18",
+   "time": "16:20",
+   "title": "고개드는 조선株…전문가 \"밸류 매력적\"",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B3%A0%EA%B0%9C%EB%93%9C%EB%8A%94%20%EC%A1%B0%EC%84%A0%E6%A0%AA%E2%80%A6%EC%A0%84%EB%AC%B8%EA%B0%80%20%22%EB%B0%B8%EB%A5%98%20%EB%A7%A4%EB%A0%A5%EC%A0%81%22",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "16:09",
+   "title": "코스피, 보합권 등락하다 0.06%↓…사흘만에 하락 마감(종합)",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EB%B3%B4%ED%95%A9%EA%B6%8C%20%EB%93%B1%EB%9D%BD%ED%95%98%EB%8B%A4%200.06%25%E2%86%93%E2%80%A6%EC%82%AC%ED%9D%98%EB%A7%8C%EC%97%90%20%ED%95%98%EB%9D%BD%20%EB%A7%88%EA%B0%90%28%EC%A2%85%ED%95%A9%29",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-18",
    "time": "15:46",
    "title": "[특징주] 페루 잠수함 건조\u001a한미정상회담 기대…조선주, 강세 마감(종합)",
    "source": "연합뉴스",
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%8A%B9%EC%A7%95%EC%A3%BC%5D%20%ED%8E%98%EB%A3%A8%20%EC%9E%A0%EC%88%98%ED%95%A8%20%EA%B1%B4%EC%A1%B0%1A%ED%95%9C%EB%AF%B8%EC%A0%95%EC%83%81%ED%9A%8C%EB%8B%B4%20%EA%B8%B0%EB%8C%80%E2%80%A6%EC%A1%B0%EC%84%A0%EC%A3%BC%2C%20%EA%B0%95%EC%84%B8%20%EB%A7%88%EA%B0%90%28%EC%A2%85%ED%95%A9%29",
    "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "13:47",
-   "title": "에이치디한국조선해양(주) (정정)단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
-   "source": "거래소 공시",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%90%EC%9D%B4%EC%B9%98%EB%94%94%ED%95%9C%EA%B5%AD%EC%A1%B0%EC%84%A0%ED%95%B4%EC%96%91%28%EC%A3%BC%29%20%28%EC%A0%95%EC%A0%95%29%EB%8B%A8%EC%9D%BC%ED%8C%90%EB%A7%A4%E3%86%8D%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD%EC%B2%B4%EA%B2%B0%28%EC%9E%90%ED%9A%8C%EC%82%AC%EC%9D%98%20%EC%A3%BC%EC%9A%94%EA%B2%BD%EC%98%81%EC%82%AC%ED%95%AD%29",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "13:45",
-   "title": "수주 순풍에 닻 올려…급락했던 조선주 반등",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%88%98%EC%A3%BC%20%EC%88%9C%ED%92%8D%EC%97%90%20%EB%8B%BB%20%EC%98%AC%EB%A0%A4%E2%80%A6%EA%B8%89%EB%9D%BD%ED%96%88%EB%8D%98%20%EC%A1%B0%EC%84%A0%EC%A3%BC%20%EB%B0%98%EB%93%B1",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "13:15",
-   "title": "[리더십] 기술통 주원호의 방산 초격차…HD현대重 '특수선 10조' 영토 확장",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%A6%AC%EB%8D%94%EC%8B%AD%5D%20%EA%B8%B0%EC%88%A0%ED%86%B5%20%EC%A3%BC%EC%9B%90%ED%98%B8%EC%9D%98%20%EB%B0%A9%EC%82%B0%20%EC%B4%88%EA%B2%A9%EC%B0%A8%E2%80%A6HD%ED%98%84%EB%8C%80%E9%87%8D%20%27%ED%8A%B9%EC%88%98%EC%84%A0%2010%EC%A1%B0%27%20%EC%98%81%ED%86%A0%20%ED%99%95%EC%9E%A5",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "11:10",
-   "title": "오전장★테마동향",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EC%A0%84%EC%9E%A5%E2%98%85%ED%85%8C%EB%A7%88%EB%8F%99%ED%96%A5",
-   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   }

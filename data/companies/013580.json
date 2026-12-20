@@ -1073,6 +1073,37 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-20",
+   "time": "09:01",
+   "title": "[인사] 계룡건설",
+   "source": "서울경제",
+   "summary": "◇계룡건설 <상무 승진> △커뮤니케이션실 강별 △관리본부 김용남 <상무보 승진> △글로벌사업본부 임재균 △건축본부 오재혁 △토목본부 우철주",
+   "url": "https://n.news.naver.com/mnews/article/011/0004694635",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-19",
+   "time": "07:02",
+   "title": "이수스페셜티케미컬·계룡건설·디앤디파마텍[하나證 주간추천주]",
+   "source": "이데일리",
+   "summary": "△이수스페셜티케미컬 -2027년 CES 앞두고 전고체 배터리 사용화 기대 부각되는 시기 -휴머노이드 로봇용 전고체 배터리 수요 확대 기대감으로, 전고체 핵심 소재 제조사 부각 △계룡건설 -정부 SOC 예산 확대와 공공공사 수주 경쟁력을 바탕으로...",
+   "url": "https://n.news.naver.com/mnews/article/018/0006427885",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-18",
+   "time": null,
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "source": "DART 공시",
+   "summary": "계룡건설산업",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800900",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
    "date": "2026-12-18",
    "time": null,
    "title": "단일판매ㆍ공급계약체결",
@@ -1085,56 +1116,23 @@
   },
   {
    "date": "2026-12-18",
+   "time": "17:21",
+   "title": "계룡건설산업(주) (정정)단일판매ㆍ공급계약체결",
+   "source": "거래소 공시",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B3%84%EB%A3%A1%EA%B1%B4%EC%84%A4%EC%82%B0%EC%97%85%28%EC%A3%BC%29%20%28%EC%A0%95%EC%A0%95%29%EB%8B%A8%EC%9D%BC%ED%8C%90%EB%A7%A4%E3%86%8D%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD%EC%B2%B4%EA%B2%B0",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-18",
    "time": "14:15",
    "title": "계룡건설 수주공시 - 남양주왕숙 S-8BL 아파트 건설공사 13공구 959.7억원 (매출액대비 3.32 %)",
    "source": "한국경제신문",
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%EA%B3%84%EB%A3%A1%EA%B1%B4%EC%84%A4%20%EC%88%98%EC%A3%BC%EA%B3%B5%EC%8B%9C%20-%20%EB%82%A8%EC%96%91%EC%A3%BC%EC%99%95%EC%88%99%20S-8BL%20%EC%95%84%ED%8C%8C%ED%8A%B8%20%EA%B1%B4%EC%84%A4%EA%B3%B5%EC%82%AC%2013%EA%B3%B5%EA%B5%AC%20959.7%EC%96%B5%EC%9B%90%20%28%EB%A7%A4%EC%B6%9C%EC%95%A1%EB%8C%80%EB%B9%84%203.32%20%25%29",
    "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "14:09",
-   "title": "계룡건설산업, 959.70억원 규모 공급계약(남양주왕숙 S-8BL 아파트 건설공사 13공구) 체결",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B3%84%EB%A3%A1%EA%B1%B4%EC%84%A4%EC%82%B0%EC%97%85%2C%20959.70%EC%96%B5%EC%9B%90%20%EA%B7%9C%EB%AA%A8%20%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD%28%EB%82%A8%EC%96%91%EC%A3%BC%EC%99%95%EC%88%99%20S-8BL%20%EC%95%84%ED%8C%8C%ED%8A%B8%20%EA%B1%B4%EC%84%A4%EA%B3%B5%EC%82%AC%2013%EA%B3%B5%EA%B5%AC%29%20%EC%B2%B4%EA%B2%B0",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "14:08",
-   "title": "계룡건설산업(주) 단일판매ㆍ공급계약체결",
-   "source": "거래소 공시",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B3%84%EB%A3%A1%EA%B1%B4%EC%84%A4%EC%82%B0%EC%97%85%28%EC%A3%BC%29%20%EB%8B%A8%EC%9D%BC%ED%8C%90%EB%A7%A4%E3%86%8D%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD%EC%B2%B4%EA%B2%B0",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-16",
-   "time": null,
-   "title": "유상증자결정(종속회사의주요경영사항)",
-   "source": "DART 공시",
-   "summary": "계룡건설산업",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801712",
-   "impact": "주의",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "16:53",
-   "title": "계룡건설산업, 종속회사 케이알디앤디㈜, 353.42억원 규모 주주배정 유상증자 결정",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B3%84%EB%A3%A1%EA%B1%B4%EC%84%A4%EC%82%B0%EC%97%85%2C%20%EC%A2%85%EC%86%8D%ED%9A%8C%EC%82%AC%20%EC%BC%80%EC%9D%B4%EC%95%8C%EB%94%94%EC%95%A4%EB%94%94%E3%88%9C%2C%20353.42%EC%96%B5%EC%9B%90%20%EA%B7%9C%EB%AA%A8%20%EC%A3%BC%EC%A3%BC%EB%B0%B0%EC%A0%95%20%EC%9C%A0%EC%83%81%EC%A6%9D%EC%9E%90%20%EA%B2%B0%EC%A0%95",
-   "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1144,6 +1142,12 @@
  "market": "KOSPI",
  "as_of": "2026-12-18",
  "disclosures": [
+  {
+   "date": "2026-12-18",
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800900",
+   "impact": "긍정"
+  },
   {
    "date": "2026-12-18",
    "title": "단일판매ㆍ공급계약체결",
@@ -1160,24 +1164,6 @@
    "date": "2026-12-16",
    "title": "단일판매ㆍ공급계약체결",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800915",
-   "impact": "긍정"
-  },
-  {
-   "date": "2026-12-15",
-   "title": "타법인주식및출자증권취득결정(자율공시)",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801706",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-12-15",
-   "title": "[기재정정]단일판매ㆍ공급계약체결",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801611",
-   "impact": "긍정"
-  },
-  {
-   "date": "2026-12-15",
-   "title": "[기재정정]단일판매ㆍ공급계약체결",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215800880",
    "impact": "긍정"
   }
  ],

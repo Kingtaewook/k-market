@@ -1075,6 +1075,39 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-21",
+   "time": "06:00",
+   "title": "코스피 주춤한 사이 한 달 새 16% 껑충…기계장비, 전 업종 1위 '독주'",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%A3%BC%EC%B6%A4%ED%95%9C%20%EC%82%AC%EC%9D%B4%20%ED%95%9C%20%EB%8B%AC%20%EC%83%88%2016%25%20%EA%BB%91%EC%B6%A9%E2%80%A6%EA%B8%B0%EA%B3%84%EC%9E%A5%EB%B9%84%2C%20%EC%A0%84%20%EC%97%85%EC%A2%85%201%EC%9C%84%20%27%EB%8F%85%EC%A3%BC%27",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "06:00",
+   "title": "[주간증시전망] 외국인 7.9조 매도에도 5000선 지킨 코스피…美 PCE 물가·의회 휴회 주목",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%A3%BC%EA%B0%84%EC%A6%9D%EC%8B%9C%EC%A0%84%EB%A7%9D%5D%20%EC%99%B8%EA%B5%AD%EC%9D%B8%207.9%EC%A1%B0%20%EB%A7%A4%EB%8F%84%EC%97%90%EB%8F%84%205000%EC%84%A0%20%EC%A7%80%ED%82%A8%20%EC%BD%94%EC%8A%A4%ED%94%BC%E2%80%A6%E7%BE%8E%20PCE%20%EB%AC%BC%EA%B0%80%C2%B7%EC%9D%98%ED%9A%8C%20%ED%9C%B4%ED%9A%8C%20%EC%A3%BC%EB%AA%A9",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "17:30",
+   "title": "'반토막 난 삼전닉스 살까?' 개미들 노리는데…'뜻밖의 조언'",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%27%EB%B0%98%ED%86%A0%EB%A7%89%20%EB%82%9C%20%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4%20%EC%82%B4%EA%B9%8C%3F%27%20%EA%B0%9C%EB%AF%B8%EB%93%A4%20%EB%85%B8%EB%A6%AC%EB%8A%94%EB%8D%B0%E2%80%A6%27%EB%9C%BB%EB%B0%96%EC%9D%98%20%EC%A1%B0%EC%96%B8%27",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-18",
    "time": "12:28",
    "title": "삼성전자우로 몰린 주식 초고수…하이닉스는 이틀째 매도[주식 초고수는 지금]",
@@ -1106,38 +1139,6 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-17",
-   "time": "18:35",
-   "title": "17일, 거래소 외국인 순매도상위에 전기,전자 업종 4종목",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=17%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EB%8F%84%EC%83%81%EC%9C%84%EC%97%90%20%EC%A0%84%EA%B8%B0%2C%EC%A0%84%EC%9E%90%20%EC%97%85%EC%A2%85%204%EC%A2%85%EB%AA%A9",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-17",
-   "time": "17:02",
-   "title": "HD현대일렉 투자 뜯어보니…무차입 자신감",
-   "source": "비즈워치",
-   "summary": "HD현대일렉트릭이 송전과 발전, 배전을 아우르는 한·미 생산 거점 확장에 5919억원을 투자할 수 있는 배경에는 급성장하는 전력망 시장과 함께 탄탄한 재무구조가 자리잡고 있는 것으로 분석된다. 특히 전력변압기는 신설 공장을 가동한 지 한...",
-   "url": "https://n.news.naver.com/mnews/article/648/0000053615",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-17",
-   "time": "15:31",
-   "title": "HD현대일렉트릭·협력회사, 3750만원 후원금 마련…3년째 나눔",
-   "source": "컨슈머타임스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=HD%ED%98%84%EB%8C%80%EC%9D%BC%EB%A0%89%ED%8A%B8%EB%A6%AD%C2%B7%ED%98%91%EB%A0%A5%ED%9A%8C%EC%82%AC%2C%203750%EB%A7%8C%EC%9B%90%20%ED%9B%84%EC%9B%90%EA%B8%88%20%EB%A7%88%EB%A0%A8%E2%80%A63%EB%85%84%EC%A7%B8%20%EB%82%98%EB%88%94",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "267260",
@@ -1147,27 +1148,33 @@
  "disclosures": [
   {
    "date": "2026-12-15",
-   "title": "신규시설투자등",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801543",
-   "impact": "긍정"
+   "title": "에이치디현대일렉트릭(주) 신규시설투자등",
+   "id": 227283132
   },
   {
    "date": "2026-12-15",
-   "title": "신규시설투자등",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801540",
-   "impact": "긍정"
+   "title": "에이치디현대일렉트릭(주) 신규시설투자등",
+   "id": 227281325
   },
   {
    "date": "2026-12-15",
-   "title": "주주명부폐쇄기간또는기준일설정",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801498",
-   "impact": "중립"
+   "title": "에이치디현대일렉트릭(주) 주주명부폐쇄기간 또는 기준일 설정",
+   "id": 227259922
   },
   {
-   "date": "2026-12-15",
-   "title": "동일인등출자계열회사와의상품ㆍ용역거래",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000394",
-   "impact": "중립"
+   "date": "2026-12-07",
+   "title": "에이치디현대일렉트릭(주) 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(상승)",
+   "id": 216582734
+  },
+  {
+   "date": "2026-12-04",
+   "title": "에이치디현대일렉트릭(주) 공매도 과열종목 지정(공매도 거래 금지 적용)",
+   "id": 215886843
+  },
+  {
+   "date": "2026-12-04",
+   "title": "에이치디현대일렉트릭(주) 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(하락)",
+   "id": 215366423
   }
  ],
  "flows": [

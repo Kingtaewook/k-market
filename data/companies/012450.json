@@ -1075,69 +1075,70 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-19",
+   "time": "10:12",
+   "title": "日 금리 1.5%에도 엔캐리 청산 없었다…미일 금리차 여전",
+   "source": "서울경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E6%97%A5%20%EA%B8%88%EB%A6%AC%201.5%25%EC%97%90%EB%8F%84%20%EC%97%94%EC%BA%90%EB%A6%AC%20%EC%B2%AD%EC%82%B0%20%EC%97%86%EC%97%88%EB%8B%A4%E2%80%A6%EB%AF%B8%EC%9D%BC%20%EA%B8%88%EB%A6%AC%EC%B0%A8%20%EC%97%AC%EC%A0%84",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "10:12",
+   "title": "삼성전자, D램 왕좌 탈환…점유율 38%로 하이닉스 제쳐",
+   "source": "서울경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%2C%20D%EB%9E%A8%20%EC%99%95%EC%A2%8C%20%ED%83%88%ED%99%98%E2%80%A6%EC%A0%90%EC%9C%A0%EC%9C%A8%2038%25%EB%A1%9C%20%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%20%EC%A0%9C%EC%B3%90",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "10:11",
+   "title": "K뷰티 M&A 규모 지난해 3.6조원 역대 최대",
+   "source": "서울경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=K%EB%B7%B0%ED%8B%B0%20M%26A%20%EA%B7%9C%EB%AA%A8%20%EC%A7%80%EB%82%9C%ED%95%B4%203.6%EC%A1%B0%EC%9B%90%20%EC%97%AD%EB%8C%80%20%EC%B5%9C%EB%8C%80",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "10:11",
+   "title": "반도체에 달린 성장률 3.7%…“내년 금리 최소 1번 더 인상”",
+   "source": "서울경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B0%98%EB%8F%84%EC%B2%B4%EC%97%90%20%EB%8B%AC%EB%A6%B0%20%EC%84%B1%EC%9E%A5%EB%A5%A0%203.7%25%E2%80%A6%E2%80%9C%EB%82%B4%EB%85%84%20%EA%B8%88%EB%A6%AC%20%EC%B5%9C%EC%86%8C%201%EB%B2%88%20%EB%8D%94%20%EC%9D%B8%EC%83%81%E2%80%9D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "05:30",
+   "title": "일주일새 100% 뛴 주식이…반도체주도 웃었다 [김근희의 증시 랩업]",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%BC%EC%A3%BC%EC%9D%BC%EC%83%88%20100%25%20%EB%9B%B4%20%EC%A3%BC%EC%8B%9D%EC%9D%B4%E2%80%A6%EB%B0%98%EB%8F%84%EC%B2%B4%EC%A3%BC%EB%8F%84%20%EC%9B%83%EC%97%88%EB%8B%A4%20%5B%EA%B9%80%EA%B7%BC%ED%9D%AC%EC%9D%98%20%EC%A6%9D%EC%8B%9C%20%EB%9E%A9%EC%97%85%5D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-18",
-   "time": "14:08",
-   "title": "오후장 기술적 분석 특징주 B(코스피)",
+   "time": "17:17",
+   "title": "증시요약(8) - 기술적 분석 특징주 B(코스피)",
    "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%ED%9B%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%8B%9C%EC%9A%94%EC%95%BD%288%29%20-%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "12:08",
-   "title": "오전장 기술적 분석 특징주 B(코스피)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EC%A0%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "08:55",
-   "title": "[카드] 한화에어로, 공정거래 자율준수 평가 'AA 등급'",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%B9%B4%EB%93%9C%5D%20%ED%95%9C%ED%99%94%EC%97%90%EC%96%B4%EB%A1%9C%2C%20%EA%B3%B5%EC%A0%95%EA%B1%B0%EB%9E%98%20%EC%9E%90%EC%9C%A8%EC%A4%80%EC%88%98%20%ED%8F%89%EA%B0%80%20%27AA%20%EB%93%B1%EA%B8%89%27",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "08:47",
-   "title": "인포스탁 모닝 브리핑 - TIGER 200(102110, 2026.12.18)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B8%ED%8F%AC%EC%8A%A4%ED%83%81%20%EB%AA%A8%EB%8B%9D%20%EB%B8%8C%EB%A6%AC%ED%95%91%20-%20TIGER%20200%28102110%2C%202026.12.18%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "06:10",
-   "title": "[K-방산 대전환, 글로벌 4강으로] (完) 가격·납기 넘어 기술·자본 경쟁…K-방산 4강의 조건",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5BK-%EB%B0%A9%EC%82%B0%20%EB%8C%80%EC%A0%84%ED%99%98%2C%20%EA%B8%80%EB%A1%9C%EB%B2%8C%204%EA%B0%95%EC%9C%BC%EB%A1%9C%5D%20%28%E5%AE%8C%29%20%EA%B0%80%EA%B2%A9%C2%B7%EB%82%A9%EA%B8%B0%20%EB%84%98%EC%96%B4%20%EA%B8%B0%EC%88%A0%C2%B7%EC%9E%90%EB%B3%B8%20%EA%B2%BD%EC%9F%81%E2%80%A6K-%EB%B0%A9%EC%82%B0%204%EA%B0%95%EC%9D%98%20%EC%A1%B0%EA%B1%B4",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-17",
-   "time": "21:25",
-   "title": "한화, 자체 개발중인 발사체 HLV-1 2031년까지 29기 쏘나",
-   "source": "지디넷코리아",
-   "summary": "한화에어로스페이스가 오는 2031년까지 자체 개발 중인 발사체 HLV-1을 총 31기(비행모델 2기 포함) 발사할 계획인 것으로 파악돼 비상한 관심을 끌었다. 오승호 한화에어로스페이스 발사체연구센터장은 17일 대전 유성구 대전컨벤션센터에서...",
-   "url": "https://n.news.naver.com/mnews/article/092/0002450092",
-   "impact": "중립",
-   "auto": true
   }
  ],
  "code": "012450",
@@ -1147,15 +1148,33 @@
  "disclosures": [
   {
    "date": "2026-12-15",
-   "title": "기타경영사항(자율공시) (배당기준일 안내)",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801680",
-   "impact": "긍정"
+   "title": "한화에어로스페이스(주) 기타 경영사항(자율공시)(배당기준일 안내)",
+   "id": 227312374
   },
   {
    "date": "2026-12-15",
-   "title": "주주명부폐쇄기간또는기준일설정",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801456",
-   "impact": "중립"
+   "title": "한화에어로스페이스(주) 주주명부폐쇄기간 또는 기준일 설정",
+   "id": 227247667
+  },
+  {
+   "date": "2026-12-09",
+   "title": "한화에어로스페이스(주) 풍문 또는 보도에 대한 해명(미확정)",
+   "id": 219277052
+  },
+  {
+   "date": "2026-12-04",
+   "title": "한화에어로스페이스(주) (정정)단일판매ㆍ공급계약체결",
+   "id": 214806186
+  },
+  {
+   "date": "2026-12-03",
+   "title": "한화에어로스페이스(주) 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(상승)",
+   "id": 213050801
+  },
+  {
+   "date": "2026-12-01",
+   "title": "한화에어로스페이스(주) (정정)생산중단",
+   "id": 208819184
   }
  ],
  "flows": [

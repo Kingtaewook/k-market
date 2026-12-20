@@ -1074,67 +1074,65 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-18",
-   "time": "15:51",
-   "title": "마이크론發 악재에…'롤러코스터' 탄 코스피 약보합 마감",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%A7%88%EC%9D%B4%ED%81%AC%EB%A1%A0%E7%99%BC%20%EC%95%85%EC%9E%AC%EC%97%90%E2%80%A6%27%EB%A1%A4%EB%9F%AC%EC%BD%94%EC%8A%A4%ED%84%B0%27%20%ED%83%84%20%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%95%BD%EB%B3%B4%ED%95%A9%20%EB%A7%88%EA%B0%90",
+   "date": "2026-12-20",
+   "time": "07:00",
+   "title": "빅파마가 따지는 ‘탄소 성적표’…삼바는 무엇이 다른가 [왜 '삼바'인...",
+   "source": "이코노미스트",
+   "summary": "글로벌 위탁개발생산(CDMO) 시장에서 입지를 굳힌 삼성바이오로직스가 이제는 ‘탄소 성적표’로 격차 벌리기에 나섰다. 글로벌 대형 제약사(빅파마)들이 협력사 선정과 계약 유지의 핵심 잣대로 ‘공장 밖 탄소배출(스코프 3)’ 관리 역량을 본격...",
+   "url": "https://n.news.naver.com/mnews/article/243/0000107385",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
+   "auto": true
   },
   {
-   "date": "2026-12-18",
-   "time": "15:03",
-   "title": "외국계 순매수,도 상위종목(코스피) 금액기준",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29%20%EA%B8%88%EC%95%A1%EA%B8%B0%EC%A4%80",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "12:30",
-   "title": "에임드바이오 ‘삼성·SK 협업’ ADC 항암제 美 임상 1상 승인",
-   "source": "이데일리",
-   "summary": "에임드바이오(0009K0)가 SK플라즈마와 공동개발 중인 항체약물접합체(ADC) 항암 신약후보물질의 글로벌 임상 1상에 나선다. 삼성바이오로직스(207940)와 공동개발한 페이로드(약물)를 처음 적용한 후보물질이자 SK플라즈마의 첫 ADC 항암제 개발...",
-   "url": "https://n.news.naver.com/mnews/article/018/0006427600",
-   "impact": "긍정",
+   "date": "2026-12-20",
+   "time": "06:01",
+   "title": "중국 떠나는 빅파마…삼바로 향하는 이유 '셋' [왜 ‘삼바’인가]①",
+   "source": "이코노미스트",
+   "summary": "삼성바이오로직스가 순수 위탁개발생산(CDMO) 전환 1년 만에 글로벌 바이오 공급망 재편의 핵심 축으로 부상했다. 바이오시밀러 사업 분리로 이해상충 우려를 낮추고, 존 림 대표가 추진해 온 생산능력 확대와 해외 거점 확보에 속도를 내면서다....",
+   "url": "https://n.news.naver.com/mnews/article/243/0000107384",
+   "impact": "중립",
    "auto": true
   },
   {
    "date": "2026-12-18",
-   "time": "11:09",
-   "title": "코스피 장중 강보합 5,100대…코스닥 1% 안팎 상승",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%9E%A5%EC%A4%91%20%EA%B0%95%EB%B3%B4%ED%95%A9%205%2C100%EB%8C%80%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%201%25%20%EC%95%88%ED%8C%8E%20%EC%83%81%EC%8A%B9",
-   "impact": "긍정",
+   "time": null,
+   "title": "특수관계인과의보험거래",
+   "source": "DART 공시",
+   "summary": "삼성바이오로직스",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000375",
+   "impact": "중립",
    "auto": true,
-   "kind": "뉴스"
+   "kind": "공시"
   },
   {
    "date": "2026-12-18",
-   "time": "11:03",
-   "title": "금요일만 되면 불안했던 개미들…코스피 '급락 징크스' 깨나",
+   "time": "18:35",
+   "title": "18일, 거래소 기관 순매도상위에 전기,전자 업종 3종목",
    "source": "한국경제신문",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B8%88%EC%9A%94%EC%9D%BC%EB%A7%8C%20%EB%90%98%EB%A9%B4%20%EB%B6%88%EC%95%88%ED%96%88%EB%8D%98%20%EA%B0%9C%EB%AF%B8%EB%93%A4%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%20%27%EA%B8%89%EB%9D%BD%20%EC%A7%95%ED%81%AC%EC%8A%A4%27%20%EA%B9%A8%EB%82%98",
+   "url": "https://search.naver.com/search.naver?where=news&query=18%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EA%B8%B0%EA%B4%80%20%EC%88%9C%EB%A7%A4%EB%8F%84%EC%83%81%EC%9C%84%EC%97%90%20%EC%A0%84%EA%B8%B0%2C%EC%A0%84%EC%9E%90%20%EC%97%85%EC%A2%85%203%EC%A2%85%EB%AA%A9",
    "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-18",
-   "time": "09:38",
-   "title": "코스피, 약보합 출발 후 상승 전환…5100선",
-   "source": "아시아 경제",
+   "time": "16:23",
+   "title": "[단독] 삼성바이오, 폴리펩타이드 EU 간이심사 착수…인수 시점 변수",
+   "source": "블로터",
+   "summary": "삼성바이오로직스가 스위스 폴리펩타이드그룹 인수를 위한 유럽연합(EU)의 기업결합심사에 들어갔다. 경쟁 제한 우려가 적은 거래를 대상으로 하는 간이 절차가 적용됐다. 통상적인 심사 일정으로는 내년 초 거래 종결에 무게가 실린다. 기존 주력...",
+   "url": "https://n.news.naver.com/mnews/article/293/0000095061",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-18",
+   "time": "16:09",
+   "title": "코스피, 보합권 등락하다 0.06%↓…사흘만에 하락 마감(종합)",
+   "source": "연합뉴스",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%95%BD%EB%B3%B4%ED%95%A9%20%EC%B6%9C%EB%B0%9C%20%ED%9B%84%20%EC%83%81%EC%8A%B9%20%EC%A0%84%ED%99%98%E2%80%A65100%EC%84%A0",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EB%B3%B4%ED%95%A9%EA%B6%8C%20%EB%93%B1%EB%9D%BD%ED%95%98%EB%8B%A4%200.06%25%E2%86%93%E2%80%A6%EC%82%AC%ED%9D%98%EB%A7%8C%EC%97%90%20%ED%95%98%EB%9D%BD%20%EB%A7%88%EA%B0%90%28%EC%A2%85%ED%95%A9%29",
+   "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1144,6 +1142,24 @@
  "market": "KOSPI",
  "as_of": "2026-12-18",
  "disclosures": [
+  {
+   "date": "2026-12-18",
+   "title": "특수관계인과의보험거래",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000375",
+   "impact": "중립"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "특수관계인과의보험거래",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000373",
+   "impact": "중립"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "특수관계인과의보험거래",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000371",
+   "impact": "중립"
+  },
   {
    "date": "2026-12-16",
    "title": "[기재정정]단일판매ㆍ공급계약체결",

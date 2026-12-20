@@ -1092,28 +1092,6 @@
   },
   {
    "date": "2026-12-15",
-   "time": null,
-   "title": "주주명부폐쇄기간또는기준일설정",
-   "source": "DART 공시",
-   "summary": "뉴로메카",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901556",
-   "impact": "중립",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-12-15",
-   "time": null,
-   "title": "[기재정정]단일판매ㆍ공급계약체결",
-   "source": "DART 공시",
-   "summary": "뉴로메카",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901432",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-12-15",
    "time": "16:58",
    "title": "주식회사 뉴로메카 주주명부폐쇄기간 또는 기준일 설정",
    "source": "코스닥 공시",
@@ -1133,6 +1111,28 @@
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-14",
+   "time": "14:00",
+   "title": "로봇 도입부터 고장 복구까지…폴리텍·KAIST, ‘피지컬 AI’ 인재 키운다",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%A1%9C%EB%B4%87%20%EB%8F%84%EC%9E%85%EB%B6%80%ED%84%B0%20%EA%B3%A0%EC%9E%A5%20%EB%B3%B5%EA%B5%AC%EA%B9%8C%EC%A7%80%E2%80%A6%ED%8F%B4%EB%A6%AC%ED%85%8D%C2%B7KAIST%2C%20%E2%80%98%ED%94%BC%EC%A7%80%EC%BB%AC%20AI%E2%80%99%20%EC%9D%B8%EC%9E%AC%20%ED%82%A4%EC%9A%B4%EB%8B%A4",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-11",
+   "time": "09:30",
+   "title": "코스닥 상승률 상위 50종목",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EC%83%81%EC%8A%B9%EB%A5%A0%20%EC%83%81%EC%9C%84%2050%EC%A2%85%EB%AA%A9",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
   }
  ],
  "code": "348340",
@@ -1142,15 +1142,33 @@
  "disclosures": [
   {
    "date": "2026-12-15",
-   "title": "주주명부폐쇄기간또는기준일설정",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901556",
-   "impact": "중립"
+   "title": "주식회사 뉴로메카 주주명부폐쇄기간 또는 기준일 설정",
+   "id": 227268776
   },
   {
    "date": "2026-12-15",
-   "title": "[기재정정]단일판매ㆍ공급계약체결",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901432",
-   "impact": "긍정"
+   "title": "주식회사 뉴로메카 (정정)단일판매ㆍ공급계약체결",
+   "id": 227235533
+  },
+  {
+   "date": "2026-12-03",
+   "title": "주식회사 뉴로메카 전환사채(해외전환사채포함)발행후만기전사채취득",
+   "id": 213273257
+  },
+  {
+   "date": "2026-11-05",
+   "title": "주식회사 뉴로메카 본점소재지변경",
+   "id": 180510814
+  },
+  {
+   "date": "2026-10-01",
+   "title": "주식회사 뉴로메카 단일판매ㆍ공급계약체결",
+   "id": 145558397
+  },
+  {
+   "date": "2026-08-25",
+   "title": "주식회사 뉴로메카 추가상장(무상증자)",
+   "id": 112811289
   }
  ],
  "flows": [

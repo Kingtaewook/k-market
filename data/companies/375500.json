@@ -1075,6 +1075,17 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-20",
+   "time": "11:00",
+   "title": "도심복합사업 첫 착공…‘인천 제물포역’에 3497호 들어선다",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%8F%84%EC%8B%AC%EB%B3%B5%ED%95%A9%EC%82%AC%EC%97%85%20%EC%B2%AB%20%EC%B0%A9%EA%B3%B5%E2%80%A6%E2%80%98%EC%9D%B8%EC%B2%9C%20%EC%A0%9C%EB%AC%BC%ED%8F%AC%EC%97%AD%E2%80%99%EC%97%90%203497%ED%98%B8%20%EB%93%A4%EC%96%B4%EC%84%A0%EB%8B%A4",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-18",
    "time": null,
    "title": "투자판단관련주요경영사항",
@@ -1084,6 +1095,26 @@
    "impact": "중립",
    "auto": true,
    "kind": "공시"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "17:01",
+   "title": "DL이앤씨 '중동역서측 도심복합' 수주",
+   "source": "한국경제",
+   "summary": "DL이앤씨가 공사비 7595억원 규모의 경기 부천시 ‘중동역 서측 도심공공주택복합사업’을 수주했다. 올해 도시정비사업 누적 수주액은 5조원에 육박하며 창사 이후 최대치를 기록했다. DL이앤씨는 중동역 서측 도심공공주택복합사업의 시공사로...",
+   "url": "https://n.news.naver.com/mnews/article/015/0005367409",
+   "impact": "긍정",
+   "auto": true
+  },
+  {
+   "date": "2026-12-18",
+   "time": "16:38",
+   "title": "DL이앤씨, 7595억원 '중동역서측 도심복합사업' 우선협상대상자 선정",
+   "source": "파이낸셜뉴스",
+   "summary": "DL이앤씨가 경기 부천시 중동역서측 도심공공주택복합사업의 우선협상대상자로 선정됐다. 아파트 1906가구와 부대복리시설을 조성하는 이 사업의 공사비는 약 7595억원이다. DL이앤씨는 18일 한국토지주택공사(LH)로부터 우선협상대상자 지정...",
+   "url": "https://n.news.naver.com/mnews/article/014/0005621529",
+   "impact": "긍정",
+   "auto": true
   },
   {
    "date": "2026-12-18",
@@ -1105,37 +1136,6 @@
    "url": "https://n.news.naver.com/mnews/article/366/0001212626",
    "impact": "긍정",
    "auto": true
-  },
-  {
-   "date": "2026-12-18",
-   "time": "14:32",
-   "title": "'도시정비 5조 시대 눈앞' DL이앤씨, 역대 최대 수주 실적",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%27%EB%8F%84%EC%8B%9C%EC%A0%95%EB%B9%84%205%EC%A1%B0%20%EC%8B%9C%EB%8C%80%20%EB%88%88%EC%95%9E%27%20DL%EC%9D%B4%EC%95%A4%EC%94%A8%2C%20%EC%97%AD%EB%8C%80%20%EC%B5%9C%EB%8C%80%20%EC%88%98%EC%A3%BC%20%EC%8B%A4%EC%A0%81",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "14:25",
-   "title": "DL이앤씨 노조, 본사 앞 시위 확대…24일까지 이어간다",
-   "source": "뉴시스",
-   "summary": "강세훈 기자, 한희승 인턴기자 = 이해욱 DL그룹 회장의 직원 심야 소집 논란과 관련해 DL이앤씨 노동조합이 본사 앞 피켓 시위 규모를 확대했다. 노조는 오는 24일까지 점심시간을 이용한 피켓 시위를 이어갈 계획이다. 18일 DL이앤씨 노조는 본사 A동...",
-   "url": "https://n.news.naver.com/mnews/article/003/0014392669",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-18",
-   "time": "13:21",
-   "title": "DL이앤씨, ‘중동역 서측 공공복합개발’ 시공사 선정…7595억 규모",
-   "source": "헤럴드경제",
-   "summary": "DL이앤씨는 경기도 부천시 ‘중동역서측 도심공공주택복합사업’의 시공사로 최종 선정됐다고 18일 밝혔다. 단지명으로는 ‘e편한세상 중동역’을 제안했다. DL이앤씨는 지난 11일 열린 주민전체회의 의결을 거쳐 이날 한국토지주택공사(LH)로부터...",
-   "url": "https://n.news.naver.com/mnews/article/016/0002738947",
-   "impact": "긍정",
-   "auto": true
   }
  ],
  "code": "375500",
@@ -1147,12 +1147,6 @@
    "date": "2026-12-18",
    "title": "투자판단관련주요경영사항",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800151",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-12-14",
-   "title": "주주명부폐쇄기간또는기준일설정",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214800919",
    "impact": "중립"
   }
  ],

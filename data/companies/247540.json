@@ -1076,6 +1076,39 @@
  "news": [
   {
    "date": "2026-12-18",
+   "time": "18:35",
+   "title": "18일, 기관 코스닥에서 알테오젠(+2.59%), 에이비엘바이오(+8.68%) 등 순매수",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=18%EC%9D%BC%2C%20%EA%B8%B0%EA%B4%80%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EC%95%8C%ED%85%8C%EC%98%A4%EC%A0%A0%28%2B2.59%25%29%2C%20%EC%97%90%EC%9D%B4%EB%B9%84%EC%97%98%EB%B0%94%EC%9D%B4%EC%98%A4%28%2B8.68%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EC%88%98",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "16:09",
+   "title": "코스피, 보합권 등락하다 0.06%↓…사흘만에 하락 마감(종합)",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EB%B3%B4%ED%95%A9%EA%B6%8C%20%EB%93%B1%EB%9D%BD%ED%95%98%EB%8B%A4%200.06%25%E2%86%93%E2%80%A6%EC%82%AC%ED%9D%98%EB%A7%8C%EC%97%90%20%ED%95%98%EB%9D%BD%20%EB%A7%88%EA%B0%90%28%EC%A2%85%ED%95%A9%29",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "15:54",
+   "title": "코스피, 상승폭 반납하고 약보합 마감…코스닥은↑",
+   "source": "아시아 경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%83%81%EC%8A%B9%ED%8F%AD%20%EB%B0%98%EB%82%A9%ED%95%98%EA%B3%A0%20%EC%95%BD%EB%B3%B4%ED%95%A9%20%EB%A7%88%EA%B0%90%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%E2%86%91",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-18",
    "time": "13:23",
    "title": "에코프로, 내년 사업화에 나설 5대 중점기술 선정…'R&D 보고 및 토론...",
    "source": "매일신문",
@@ -1103,39 +1136,6 @@
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%95%BD%EB%B3%B4%ED%95%A9%20%EC%B6%9C%EB%B0%9C%20%ED%9B%84%20%EC%83%81%EC%8A%B9%20%EC%A0%84%ED%99%98%E2%80%A65100%EC%84%A0",
    "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "09:37",
-   "title": "코스피, 보합권 등락하며 방향성 탐색…코스닥 1% 안팎 상승(종합)",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EB%B3%B4%ED%95%A9%EA%B6%8C%20%EB%93%B1%EB%9D%BD%ED%95%98%EB%A9%B0%20%EB%B0%A9%ED%96%A5%EC%84%B1%20%ED%83%90%EC%83%89%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%201%25%20%EC%95%88%ED%8C%8E%20%EC%83%81%EC%8A%B9%28%EC%A2%85%ED%95%A9%29",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-17",
-   "time": "18:35",
-   "title": "17일, 외국인 코스닥에서 안랩(+25.71%), 엑시콘(+11.95%) 등 순매수",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=17%EC%9D%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EC%95%88%EB%9E%A9%28%2B25.71%25%29%2C%20%EC%97%91%EC%8B%9C%EC%BD%98%28%2B11.95%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EC%88%98",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-17",
-   "time": "16:21",
-   "title": "‘외인 10일 순매도’ 뚫고 코스피 5100선 회복…기관 ‘사자’ 주도 [투자360]",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%98%EC%99%B8%EC%9D%B8%2010%EC%9D%BC%20%EC%88%9C%EB%A7%A4%EB%8F%84%E2%80%99%20%EB%9A%AB%EA%B3%A0%20%EC%BD%94%EC%8A%A4%ED%94%BC%205100%EC%84%A0%20%ED%9A%8C%EB%B3%B5%E2%80%A6%EA%B8%B0%EA%B4%80%20%E2%80%98%EC%82%AC%EC%9E%90%E2%80%99%20%EC%A3%BC%EB%8F%84%20%5B%ED%88%AC%EC%9E%90360%5D",
-   "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   }

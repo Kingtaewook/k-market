@@ -1073,6 +1073,38 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-20",
+   "time": "05:00",
+   "title": "\"K-바이오 절망적 상황\" 기술수출 뼈아픈 '역성장'...돈줄도 막혔다",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%22K-%EB%B0%94%EC%9D%B4%EC%98%A4%20%EC%A0%88%EB%A7%9D%EC%A0%81%20%EC%83%81%ED%99%A9%22%20%EA%B8%B0%EC%88%A0%EC%88%98%EC%B6%9C%20%EB%BC%88%EC%95%84%ED%94%88%20%27%EC%97%AD%EC%84%B1%EC%9E%A5%27...%EB%8F%88%EC%A4%84%EB%8F%84%20%EB%A7%89%ED%98%94%EB%8B%A4",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "08:32",
+   "title": "익수다, 자본잠식 1000억 돌파…리가켐바이오, 재기술이전 절실한 이...",
+   "source": "이데일리",
+   "summary": "이 기사는 2026년12월14일 08시30분에 팜이데일리 프리미엄 콘텐츠로 선공개 되었습니다. 리가켐바이오(141080) 영국 자회사 익수다 테라퓨틱스(이하 익수다)가 항체약물접합체(ADC) 신약 후보물질의 임상 성과를 잇따라 공개하면서 재기술이전...",
+   "url": "https://n.news.naver.com/mnews/article/018/0006427910",
+   "impact": "긍정",
+   "auto": true
+  },
+  {
+   "date": "2026-12-19",
+   "time": "08:20",
+   "title": "\"요새 누가 바이오에 투자해요?\"…IPO도 막혔다, 이러다 다 죽을 판",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%22%EC%9A%94%EC%83%88%20%EB%88%84%EA%B0%80%20%EB%B0%94%EC%9D%B4%EC%98%A4%EC%97%90%20%ED%88%AC%EC%9E%90%ED%95%B4%EC%9A%94%3F%22%E2%80%A6IPO%EB%8F%84%20%EB%A7%89%ED%98%94%EB%8B%A4%2C%20%EC%9D%B4%EB%9F%AC%EB%8B%A4%20%EB%8B%A4%20%EC%A3%BD%EC%9D%84%20%ED%8C%90",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-18",
    "time": "11:30",
    "title": "[장중수급포착] 리가켐바이오, 외국인/기관 동시 순매수… 주가 +5.55%",
@@ -1104,39 +1136,6 @@
    "impact": "중립",
    "auto": true,
    "kind": "공시"
-  },
-  {
-   "date": "2026-12-17",
-   "time": "17:13",
-   "title": "리가켐바이오, 임원ㆍ주요주주 특정증권등 소유주식수 변동",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%A6%AC%EA%B0%80%EC%BC%90%EB%B0%94%EC%9D%B4%EC%98%A4%2C%20%EC%9E%84%EC%9B%90%E3%86%8D%EC%A3%BC%EC%9A%94%EC%A3%BC%EC%A3%BC%20%ED%8A%B9%EC%A0%95%EC%A6%9D%EA%B6%8C%EB%93%B1%20%EC%86%8C%EC%9C%A0%EC%A3%BC%EC%8B%9D%EC%88%98%20%EB%B3%80%EB%8F%99",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-17",
-   "time": "09:55",
-   "title": "[리포트 브리핑]리가켐바이오, '기다림에도 근거가 있다' 목표가 180,000원 - 다올투자증권",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%A6%AC%ED%8F%AC%ED%8A%B8%20%EB%B8%8C%EB%A6%AC%ED%95%91%5D%EB%A6%AC%EA%B0%80%EC%BC%90%EB%B0%94%EC%9D%B4%EC%98%A4%2C%20%27%EA%B8%B0%EB%8B%A4%EB%A6%BC%EC%97%90%EB%8F%84%20%EA%B7%BC%EA%B1%B0%EA%B0%80%20%EC%9E%88%EB%8B%A4%27%20%EB%AA%A9%ED%91%9C%EA%B0%80%20180%2C000%EC%9B%90%20-%20%EB%8B%A4%EC%98%AC%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "15:03",
-   "title": "외국계 순매수,도 상위종목(코스닥) 금액기준",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29%20%EA%B8%88%EC%95%A1%EA%B8%B0%EC%A4%80",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "141080",

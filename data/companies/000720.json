@@ -1075,70 +1075,65 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-18",
-   "time": null,
-   "title": "단일판매ㆍ공급계약체결",
-   "source": "DART 공시",
-   "summary": "현대건설",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800520",
+   "date": "2026-12-21",
+   "time": "08:13",
+   "title": "현대건설, 파푸아뉴기니 초대형 LNG 생산시설 수주…연간 600만톤 규모",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%98%84%EB%8C%80%EA%B1%B4%EC%84%A4%2C%20%ED%8C%8C%ED%91%B8%EC%95%84%EB%89%B4%EA%B8%B0%EB%8B%88%20%EC%B4%88%EB%8C%80%ED%98%95%20LNG%20%EC%83%9D%EC%82%B0%EC%8B%9C%EC%84%A4%20%EC%88%98%EC%A3%BC%E2%80%A6%EC%97%B0%EA%B0%84%20600%EB%A7%8C%ED%86%A4%20%EA%B7%9C%EB%AA%A8",
    "impact": "긍정",
    "auto": true,
-   "kind": "공시"
+   "kind": "뉴스"
   },
   {
-   "date": "2026-12-18",
-   "time": null,
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "source": "DART 공시",
-   "summary": "이형석",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000087",
+   "date": "2026-12-21",
+   "time": "00:38",
+   "title": "삼성전자 출퇴근 편리… 분양가 상한제 적용",
+   "source": "조선일보",
+   "summary": "평택 ‘힐스테이트 고덕엘리스트’ 현대건설이 경기 평택시 고덕국제신도시에서 이달 ‘힐스테이트 고덕엘리스트(A31·34·35블록)’ 분양을 시작했다. 한국토지주택공사(LH)와 현대건설 컨소시엄이 함께 시행하는 민간 참여 공공 주택으로...",
+   "url": "https://n.news.naver.com/mnews/article/023/0004016501",
    "impact": "중립",
-   "auto": true,
-   "kind": "공시"
+   "auto": true
   },
   {
-   "date": "2026-12-18",
-   "time": "15:51",
-   "title": "마이크론發 악재에…'롤러코스터' 탄 코스피 약보합 마감",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%A7%88%EC%9D%B4%ED%81%AC%EB%A1%A0%E7%99%BC%20%EC%95%85%EC%9E%AC%EC%97%90%E2%80%A6%27%EB%A1%A4%EB%9F%AC%EC%BD%94%EC%8A%A4%ED%84%B0%27%20%ED%83%84%20%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%95%BD%EB%B3%B4%ED%95%A9%20%EB%A7%88%EA%B0%90",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "15:30",
-   "title": "현대건설 수주공시 - Papua LNG Downstream Project 1.08조 (매출액대비 3.47 %)",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%98%84%EB%8C%80%EA%B1%B4%EC%84%A4%20%EC%88%98%EC%A3%BC%EA%B3%B5%EC%8B%9C%20-%20Papua%20LNG%20Downstream%20Project%201.08%EC%A1%B0%20%28%EB%A7%A4%EC%B6%9C%EC%95%A1%EB%8C%80%EB%B9%84%203.47%20%25",
+   "date": "2026-12-20",
+   "time": "21:06",
+   "title": "현대건설, 파푸아뉴기니서 2조원 규모 ‘LNG 플랜트’ 수주",
+   "source": "경향신문",
+   "summary": "현대건설이 남태평양의 파푸아뉴기니에서 2조원 규모 액화천연가스(LNG) 생산시설 건립 공사를 수주했다. ‘파푸아 LNG 다운스트림 프로젝트’는 파푸아뉴기니 엘크·앤털로프 가스전에서 추출된 천연가스를 활용해 연간 LNG 약 600만t을 공급하는...",
+   "url": "https://n.news.naver.com/mnews/article/032/0003490123",
    "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
+   "auto": true
   },
   {
-   "date": "2026-12-18",
-   "time": "15:25",
-   "title": "현대건설, 1.07조원 규모 공급계약(Papua LNG Downstream Project) 체결",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%98%84%EB%8C%80%EA%B1%B4%EC%84%A4%2C%201.07%EC%A1%B0%EC%9B%90%20%EA%B7%9C%EB%AA%A8%20%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD%28Papua%20LNG%20Downstream%20Project%29%20%EC%B2%B4%EA%B2%B0",
+   "date": "2026-12-20",
+   "time": "18:38",
+   "title": "현대·대우건설, 파푸아 LNG 플랜트 수주",
+   "source": "파이낸셜뉴스",
+   "summary": "현대건설과 대우건설이 남태평양 파푸아뉴기니에서 5조원 규모의 액화천연가스(LNG) 플랜트 건설 공사를 나란히 수주했다. 이들 건설사들이 같은 LNG 프로젝트에서 천연가스 정제부터 액화에 이르는 핵심 공정을 맡게 된 것이다. 20얼 업계에...",
+   "url": "https://n.news.naver.com/mnews/article/014/0005621937",
    "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
+   "auto": true
   },
   {
-   "date": "2026-12-18",
-   "time": "15:25",
-   "title": "현대건설(주) 단일판매ㆍ공급계약체결",
-   "source": "거래소 공시",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%98%84%EB%8C%80%EA%B1%B4%EC%84%A4%28%EC%A3%BC%29%20%EB%8B%A8%EC%9D%BC%ED%8C%90%EB%A7%A4%E3%86%8D%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD%EC%B2%B4%EA%B2%B0",
+   "date": "2026-12-20",
+   "time": "18:10",
+   "title": "현대건설·대우건설, 파푸아뉴기니서 5.4조원 규모 LNG 사업 수주",
+   "source": "머니투데이",
+   "summary": "현대건설과 대우건설이 남태평양 파푸아뉴기니에서 대규모 액화천연가스(LNG) 플랜트 건설공사를 수주했다. 현대건설은 천연가스 액화시설을 건설하는 다운스트림 사업을, 대우건설은 천연가스 생산·정제시설을 건설하는 업스트림 사업을...",
+   "url": "https://n.news.naver.com/mnews/article/008/0005457862",
    "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
+   "auto": true
+  },
+  {
+   "date": "2026-12-20",
+   "time": "17:40",
+   "title": "현대건설, 파푸아뉴기니 LNG 생산시설 수주…연 600만 톤 규모",
+   "source": "TV조선",
+   "summary": "현대건설이 일본 건설·엔지니어링 기업 JGC와 함께 파푸아뉴기니에서 연간 600만 톤 규모의 액화천연가스(LNG) 생산시설을 건설한다. 현대건설은 지난 18일 JGC와 공동으로 '파푸아 LNG 다운스트림 프로젝트' 계약을 체결했다고 20일 밝혔다. 이번...",
+   "url": "https://n.news.naver.com/mnews/article/448/0000658576",
+   "impact": "긍정",
+   "auto": true
   }
  ],
  "code": "000720",
@@ -1163,24 +1158,6 @@
    "title": "[기재정정]단일판매ㆍ공급계약체결",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800822",
    "impact": "긍정"
-  },
-  {
-   "date": "2026-12-15",
-   "title": "기타경영사항(자율공시) (배당기준일 변경 안내)",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215800840",
-   "impact": "긍정"
-  },
-  {
-   "date": "2026-12-15",
-   "title": "주주명부폐쇄기간또는기준일설정",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215800794",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-12-15",
-   "title": "주식등의대량보유상황보고서(약식)",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000025",
-   "impact": "중립"
   }
  ],
  "flows": [

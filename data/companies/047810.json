@@ -1075,68 +1075,66 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-18",
-   "time": "14:15",
-   "title": "경남도, 전국 최초 AAV 실증센터 개소",
+   "date": "2026-12-21",
+   "time": "06:58",
+   "title": "군함 함께 만든 페루서 상선까지…K조선·방산, 현지 접점 넓힌다",
+   "source": "파이낸셜",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B5%B0%ED%95%A8%20%ED%95%A8%EA%BB%98%20%EB%A7%8C%EB%93%A0%20%ED%8E%98%EB%A3%A8%EC%84%9C%20%EC%83%81%EC%84%A0%EA%B9%8C%EC%A7%80%E2%80%A6K%EC%A1%B0%EC%84%A0%C2%B7%EB%B0%A9%EC%82%B0%2C%20%ED%98%84%EC%A7%80%20%EC%A0%91%EC%A0%90%20%EB%84%93%ED%9E%8C%EB%8B%A4",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-20",
+   "time": "17:39",
+   "title": "K방산 남미 최대 파트너 ‘페루’…잠수함·K2 본계약 ‘엘니뇨’에 묶였다",
    "source": "헤럴드경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B2%BD%EB%82%A8%EB%8F%84%2C%20%EC%A0%84%EA%B5%AD%20%EC%B5%9C%EC%B4%88%20AAV%20%EC%8B%A4%EC%A6%9D%EC%84%BC%ED%84%B0%20%EA%B0%9C%EC%86%8C",
+   "url": "https://search.naver.com/search.naver?where=news&query=K%EB%B0%A9%EC%82%B0%20%EB%82%A8%EB%AF%B8%20%EC%B5%9C%EB%8C%80%20%ED%8C%8C%ED%8A%B8%EB%84%88%20%E2%80%98%ED%8E%98%EB%A3%A8%E2%80%99%E2%80%A6%EC%9E%A0%EC%88%98%ED%95%A8%C2%B7K2%20%EB%B3%B8%EA%B3%84%EC%95%BD%20%E2%80%98%EC%97%98%EB%8B%88%EB%87%A8%E2%80%99%EC%97%90%20%EB%AC%B6%EC%98%80%EB%8B%A4",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-18",
-   "time": "06:10",
-   "title": "[K-방산 대전환, 글로벌 4강으로] (完) 가격·납기 넘어 기술·자본 경쟁…K-방산 4강의 조건",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5BK-%EB%B0%A9%EC%82%B0%20%EB%8C%80%EC%A0%84%ED%99%98%2C%20%EA%B8%80%EB%A1%9C%EB%B2%8C%204%EA%B0%95%EC%9C%BC%EB%A1%9C%5D%20%28%E5%AE%8C%29%20%EA%B0%80%EA%B2%A9%C2%B7%EB%82%A9%EA%B8%B0%20%EB%84%98%EC%96%B4%20%EA%B8%B0%EC%88%A0%C2%B7%EC%9E%90%EB%B3%B8%20%EA%B2%BD%EC%9F%81%E2%80%A6K-%EB%B0%A9%EC%82%B0%204%EA%B0%95%EC%9D%98%20%EC%A1%B0%EA%B1%B4",
+   "date": "2026-12-20",
+   "time": "16:00",
+   "title": "전투기 개발은 20년, 사장 임기는 3년…장기 전략 가로막는 지배구조...",
+   "source": "뉴시스",
+   "summary": "전투기 하나를 만드는 데 20년, 이를 책임지는 사장의 임기는 3년. 시간의 불일치 속에 한국항공우주산업(KAI)의 장기 전략이 흔들리고 있다. 국책은행 중심의 '주인 없는 지배구조'가 성장 정체와 미래 사업의 걸림돌이 되고 있다는 지적이다. 20일...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014395022",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
+   "auto": true
   },
   {
-   "date": "2026-12-17",
-   "time": null,
-   "title": "[기재정정]단일판매ㆍ공급계약체결",
-   "source": "DART 공시",
-   "summary": "한국항공우주",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800333",
+   "date": "2026-12-20",
+   "time": "15:00",
+   "title": "최대주주 수은 10년 역할 '도마 위'…KAI 독자 개발 기반 '흔들' [K항공...",
+   "source": "뉴시스",
+   "summary": "한국형 전투기 KF-21 보라매 개발을 마친 한국항공우주산업(KAI)이 자금 압박과 수주 부진, 인력 이탈이라는 삼중고에 빠지면서 최대주주인 한국수출입은행(수은)의 역할이 시험대에 올랐다. 지난 10년간 수은 체제에서 설비투자와 차세대 사업...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014394959",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-20",
+   "time": "14:00",
+   "title": "美·中은 6세대 전투기·무인기 질주…투자·전략 한계 마주한 한국 [...",
+   "source": "뉴시스",
+   "summary": "한국항공우주산업(KAI)이 KF-21 양산 1호기 인도로 한국형 전투기 개발의 결실을 거뒀지만 6세대 전투기와 무인전투기, 우주 전장으로 재편되는 미래 항공우주 산업에 대응할 준비는 여전히 부족하다는 지적이 나온다. 미국과 중국이 차세대...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014394880",
    "impact": "긍정",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-12-17",
-   "time": "18:15",
-   "title": "KAI, KF-21 체계개발사업 원가정산 완료…6조6785억원 확정",
-   "source": "디지털데일리",
-   "summary": "한국항공우주산업(KAI)이 한국형 전투기 KF-21 체계개발사업의 원가정산을 마무리했다. 최종 계약금액은 기존보다 약 1조2425억원 감소한 6조6785억원으로 확정됐다. KAI는 지난 7월29일 종결 기념식을 통해 공식적으로 개발 성공을 알린 KF-21...",
-   "url": "https://n.news.naver.com/mnews/article/138/0002252527",
-   "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-12-17",
-   "time": "18:05",
-   "title": "KAI, 장거리 저가 소모성 무인기 기술검증 착수…내년 1월 초도비행 목...",
-   "source": "디지털데일리",
-   "summary": "한국항공우주산업(KAI)이 장거리 저가 소모성 무인기(KAI-LUCAS) 개발에 속도를 낸다. KAI는 KAI-LUCAS 개발을 위해 제어검증기를 활용한 기술검증에 착수했다고 17일 밝혔다. KAI는 이번 제어검증기 시험비행을 통해 기본 비행제어 성능과 비행 중...",
-   "url": "https://n.news.naver.com/mnews/article/138/0002252525",
+   "date": "2026-12-20",
+   "time": "10:00",
+   "title": "KAI, KF-21 개발비 1.2조 감액 확정…매출은 '그대로'",
+   "source": "블로터",
+   "summary": "한국항공우주산업(KAI)이 개발을 맡은 한국형 전투기 KF-21의 체계개발비가 6조7000억원 수준에서 최종 확정됐다. 당초 계약보다 1조2000억원가량 줄었다. 실제 투입 원가가 계획보다 적었던 것으로, KAI가 그동안 인식해 온 매출에는 영향이 없는...",
+   "url": "https://n.news.naver.com/mnews/article/293/0000095102",
    "impact": "중립",
    "auto": true
-  },
-  {
-   "date": "2026-12-17",
-   "time": "16:28",
-   "title": "KF-21 개발 금액 6조 6785억원 확정",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=KF-21%20%EA%B0%9C%EB%B0%9C%20%EA%B8%88%EC%95%A1%206%EC%A1%B0%206785%EC%96%B5%EC%9B%90%20%ED%99%95%EC%A0%95",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "047810",
@@ -1144,6 +1142,12 @@
  "market": "KOSPI",
  "as_of": "2026-12-18",
  "disclosures": [
+  {
+   "date": "2026-12-18",
+   "title": "단일판매ㆍ공급계약체결",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800717",
+   "impact": "긍정"
+  },
   {
    "date": "2026-12-17",
    "title": "[기재정정]단일판매ㆍ공급계약체결",
@@ -1161,12 +1165,6 @@
    "title": "주주명부폐쇄기간또는기준일설정",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801319",
    "impact": "중립"
-  },
-  {
-   "date": "2026-12-14",
-   "title": "[기재정정]단일판매ㆍ공급계약체결",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214800841",
-   "impact": "긍정"
   }
  ],
  "flows": [

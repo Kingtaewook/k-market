@@ -1075,65 +1075,66 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-18",
-   "time": "15:51",
-   "title": "2028년 메모리 공급 과잉?…KB證 “시기상조” [오늘, 이 종목]",
-   "source": "매일경제",
+   "date": "2026-12-21",
+   "time": "08:16",
+   "title": "[마켓뷰] 美 반도체 수출통제법 통과…코스피 불확실성 지속",
+   "source": "연합뉴스",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=2028%EB%85%84%20%EB%A9%94%EB%AA%A8%EB%A6%AC%20%EA%B3%B5%EA%B8%89%20%EA%B3%BC%EC%9E%89%3F%E2%80%A6KB%E8%AD%89%20%E2%80%9C%EC%8B%9C%EA%B8%B0%EC%83%81%EC%A1%B0%E2%80%9D%20%5B%EC%98%A4%EB%8A%98%2C%20%EC%9D%B4%20%EC%A2%85%EB%AA%A9%5D",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%A7%88%EC%BC%93%EB%B7%B0%5D%20%E7%BE%8E%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%88%98%EC%B6%9C%ED%86%B5%EC%A0%9C%EB%B2%95%20%ED%86%B5%EA%B3%BC%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%20%EB%B6%88%ED%99%95%EC%8B%A4%EC%84%B1%20%EC%A7%80%EC%86%8D",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-18",
-   "time": "15:51",
-   "title": "마이크론發 악재에…'롤러코스터' 탄 코스피 약보합 마감",
-   "source": "한국경제신문",
+   "date": "2026-12-21",
+   "time": "08:11",
+   "title": "[굿모닝 증시]코스피 산타랠리 시험대…11일째 떠난 외국인 돌아올까",
+   "source": "아시아 경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%A7%88%EC%9D%B4%ED%81%AC%EB%A1%A0%E7%99%BC%20%EC%95%85%EC%9E%AC%EC%97%90%E2%80%A6%27%EB%A1%A4%EB%9F%AC%EC%BD%94%EC%8A%A4%ED%84%B0%27%20%ED%83%84%20%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%95%BD%EB%B3%B4%ED%95%A9%20%EB%A7%88%EA%B0%90",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EA%B5%BF%EB%AA%A8%EB%8B%9D%20%EC%A6%9D%EC%8B%9C%5D%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%82%B0%ED%83%80%EB%9E%A0%EB%A6%AC%20%EC%8B%9C%ED%97%98%EB%8C%80%E2%80%A611%EC%9D%BC%EC%A7%B8%20%EB%96%A0%EB%82%9C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EB%8F%8C%EC%95%84%EC%98%AC%EA%B9%8C",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-18",
-   "time": "15:50",
-   "title": "마이크론도 예고한 HBM發 메모리 공급난…삼전닉스 실적 '청신호'",
-   "source": "머니투데이",
-   "summary": "마이크론이 메모리 반도체(이하 메모리) 공급난의 장기화를 예고하면서 삼성전자와 SK하이닉스의 실적 성장세에도 탄력이 붙을 전망이다. 내년 HBM(고대역폭메모리) 시장 규모가 올해의 3배 수준으로 껑충 뛰면서 범용 D램 공급 제약이 지속될...",
-   "url": "https://n.news.naver.com/mnews/article/008/0005457414",
+   "date": "2026-12-21",
+   "time": "08:10",
+   "title": "“삼전닉스, 이익 60~70% 감소까지 선반영…반등 가능”",
+   "source": "이데일리",
+   "summary": "삼성전자(005930)와 SK하이닉스(000660)의 주가가 시장 예상치 대비 60~70%의 이익 감소 가능성까지 반영하고 있다는 분석이 나왔다. 향후 실적 추정치가 하향 조정되더라도 그 폭이 주가에 반영된 수준보다 작다면 오히려 반등의 계기가 될 수...",
+   "url": "https://n.news.naver.com/mnews/article/018/0006428428",
    "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-12-18",
-   "time": "15:47",
-   "title": "외국인, 변동성 피해 보험·금융株로… 개인은 여전히 대형주 베팅",
-   "source": "조선비즈",
-   "summary": "외국인, SK하이닉스·삼성전자 7조원 순매도 삼성화재·DB손보 등 보험주 매수…KB금융·하나 등 금융주도 외국인 투자 자금이 이달 국내 증시에서 반도체 대형주를 대거 팔고 상대적으로 안정적인 보험·금융 등 방어주로 이동한 것으로 나타났다....",
-   "url": "https://n.news.naver.com/mnews/article/366/0001212632",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-18",
-   "time": "15:46",
-   "title": "삼전닉스 '주춤'…코스피 사흘 만에 하락",
-   "source": "SBS Biz",
-   "summary": "증시 상황 보겠습니다. 간밤 뉴욕증시에서 불어온 기술주 훈풍을 코스피가 받아들이지 못했습니다. 오전의 상승장을 이어가지 못하고 결국 약보합으로 마감했는데, 취재기자 연결해 보겠습니다. 이광호 기자, 증시 마감 상황 전해주시죠. [기자]...",
-   "url": "https://n.news.naver.com/mnews/article/374/0000550224",
-   "impact": "주의",
-   "auto": true
-  },
-  {
-   "date": "2026-12-18",
-   "time": "15:41",
-   "title": "오늘의 인기검색 20종목",
-   "source": "인포스탁",
+   "date": "2026-12-21",
+   "time": "08:07",
+   "title": "[모닝 리포트] \"코스피, 연말 관망세 속 회복세 지속\"",
+   "source": "뉴스핌",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EB%8A%98%EC%9D%98%20%EC%9D%B8%EA%B8%B0%EA%B2%80%EC%83%89%2020%EC%A2%85%EB%AA%A9",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%AA%A8%EB%8B%9D%20%EB%A6%AC%ED%8F%AC%ED%8A%B8%5D%20%22%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%97%B0%EB%A7%90%20%EA%B4%80%EB%A7%9D%EC%84%B8%20%EC%86%8D%20%ED%9A%8C%EB%B3%B5%EC%84%B8%20%EC%A7%80%EC%86%8D%22",
    "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "08:06",
+   "title": "美 반도체 강세에 프리마켓서 삼전·닉스 소폭 상승",
+   "source": "뉴시스",
+   "summary": "프리마켓에서 삼성전자와 SK하이닉스가 소폭 상승하고 있다. 지난 주말 뉴욕증시에서 인공지능(AI) 산업에 대한 투자심리가 회복되며 반도체주가 반등한 영향으로 풀이된다. 21일 오전 8시1분께 삼성전자는 전 거래일 대비 800원(0.45%) 오른...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014395412",
+   "impact": "긍정",
+   "auto": true
+  },
+  {
+   "date": "2026-12-21",
+   "time": "08:06",
+   "title": "[AI MY 증시전망] 코스피, 美 기술주 강세에 반등 전망…외국인 수급 주목",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5BAI%20MY%20%EC%A6%9D%EC%8B%9C%EC%A0%84%EB%A7%9D%5D%20%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%E7%BE%8E%20%EA%B8%B0%EC%88%A0%EC%A3%BC%20%EA%B0%95%EC%84%B8%EC%97%90%20%EB%B0%98%EB%93%B1%20%EC%A0%84%EB%A7%9D%E2%80%A6%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%98%EA%B8%89%20%EC%A3%BC%EB%AA%A9",
+   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1165,12 +1166,6 @@
    "date": "2026-12-17",
    "title": "조회공시요구(풍문또는보도)에대한답변(미확정)",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800724",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-12-15",
-   "title": "주주명부폐쇄기간또는기준일설정",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801205",
    "impact": "중립"
   }
  ],
