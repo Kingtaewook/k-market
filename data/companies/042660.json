@@ -1076,6 +1076,28 @@
   {
    "date": "2026-12-21",
    "time": null,
+   "title": "특수관계인에대한출자",
+   "source": "DART 공시",
+   "summary": "한화오션",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000227",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-21",
+   "time": null,
+   "title": "주요사항보고서(자기주식처분결정)",
+   "source": "DART 공시",
+   "summary": "한화오션",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000219",
+   "impact": "주의",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-21",
+   "time": null,
    "title": "동일인등출자계열회사와의상품ㆍ용역거래",
    "source": "DART 공시",
    "summary": "한화오션",
@@ -1097,43 +1119,22 @@
   },
   {
    "date": "2026-12-21",
-   "time": null,
-   "title": "특수관계인과의보험거래",
-   "source": "DART 공시",
-   "summary": "한화오션",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000204",
-   "impact": "중립",
+   "time": "18:35",
+   "title": "21일, 기관 거래소에서 KODEX 200선물인버스2X(-6.36%), KODEX 200(+2.92%) 등 순매도",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=21%EC%9D%BC%2C%20%EA%B8%B0%EA%B4%80%20%EA%B1%B0%EB%9E%98%EC%86%8C%EC%97%90%EC%84%9C%20KODEX%20200%EC%84%A0%EB%AC%BC%EC%9D%B8%EB%B2%84%EC%8A%A42X%28-6.36%25%29%2C%20KODEX%20200%28%2B2.92%25%29%20%EB%93%B1%20",
+   "impact": "주의",
    "auto": true,
-   "kind": "공시"
+   "kind": "뉴스"
   },
   {
    "date": "2026-12-21",
-   "time": null,
-   "title": "특수관계인과의내부거래",
-   "source": "DART 공시",
-   "summary": "한화오션",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000184",
-   "impact": "중립",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-12-21",
-   "time": "14:38",
-   "title": "다쏘시스템-한화오션, 조선 특화 AI 공동 개발 추진",
-   "source": "지디넷코리아",
-   "summary": "다쏘시스템과 한화오션이 선박 설계부터 생산까지 축적된 데이터를 활용해 조선 산업에 특화된 인공지능(AI)을 공동 개발한다. 양사는 부산 동구 다쏘시스템 부산 테크노센터에서 조선 산업의 AI 전환(AX)을 위한 전략적 업무협약(MOU)을 체결했다고...",
-   "url": "https://n.news.naver.com/mnews/article/092/0002450419",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-21",
-   "time": "14:20",
-   "title": "1억원 이상 매도체결 상위 20 종목(코스피)",
+   "time": "17:08",
+   "title": "증시요약(8) - 기술적 분석 특징주 B(코스피)",
    "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EB%8F%84%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%8B%9C%EC%9A%94%EC%95%BD%288%29%20-%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
@@ -1146,6 +1147,18 @@
  "disclosures": [
   {
    "date": "2026-12-21",
+   "title": "특수관계인에대한출자",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000227",
+   "impact": "중립"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "주요사항보고서(자기주식처분결정)",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000219",
+   "impact": "주의"
+  },
+  {
+   "date": "2026-12-21",
    "title": "동일인등출자계열회사와의상품ㆍ용역거래",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000213",
    "impact": "중립"
@@ -1166,12 +1179,6 @@
    "date": "2026-12-21",
    "title": "특수관계인과의내부거래",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000184",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-12-16",
-   "title": "주주명부폐쇄기간또는기준일설정",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800082",
    "impact": "중립"
   }
  ],

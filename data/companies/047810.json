@@ -1076,65 +1076,64 @@
  "news": [
   {
    "date": "2026-12-21",
-   "time": "15:07",
-   "title": "한화에어로, 8612억원 규모 '천호' 3차 양산…대드론 방공망 강화",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%97%90%EC%96%B4%EB%A1%9C%2C%208612%EC%96%B5%EC%9B%90%20%EA%B7%9C%EB%AA%A8%20%27%EC%B2%9C%ED%98%B8%27%203%EC%B0%A8%20%EC%96%91%EC%82%B0%E2%80%A6%EB%8C%80%EB%93%9C%EB%A1%A0%20%EB%B0%A9%EA%B3%B5%EB%A7%9D%20%EA%B0%95%ED%99%94",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-21",
-   "time": "13:56",
-   "title": "한미정상회담 수혜주…K방산 한화에어로 10%대 급등 [줍줍리포트]",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EB%AF%B8%EC%A0%95%EC%83%81%ED%9A%8C%EB%8B%B4%20%EC%88%98%ED%98%9C%EC%A3%BC%E2%80%A6K%EB%B0%A9%EC%82%B0%20%ED%95%9C%ED%99%94%EC%97%90%EC%96%B4%EB%A1%9C%2010%25%EB%8C%80%20%EA%B8%89%EB%93%B1%20%5B%EC%A4%8D%EC%A4%8D%EB%A6%AC%ED%8F%AC%ED%8A%B8%5D",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-21",
-   "time": "12:36",
-   "title": "에이스테크놀로지, KF-21 전자전 안테나 공동개발 참여…방산 영역 확...",
-   "source": "매일경제",
-   "summary": "방산 안테나 전문기업 에이스테크놀로지가 한국항공우주산업(KAI)이 주관하는 ‘2026년 무기체계 개조개발 지원사업’의 ‘수출형 KF-21 정보융합 및 전자전 개조개발’ 과제에 공동개발기업으로 참여하며 전자전 안테나 분야에 새롭게 진출한다....",
-   "url": "https://n.news.naver.com/mnews/article/009/0005780603",
+   "time": "20:27",
+   "title": "KAI, FA-50·AAP 유무인 복합비행 성공…AI 자율비행도 검증",
+   "source": "디지털데일리",
+   "summary": "한국항공우주산업(KAI)이 유인기와 무인기 간 비행 중 정보 공유와 인공지능(AI) 기반 자율비행 기술 검증에 성공하며 미래 유무인 복합전투체계(MUM-T) 개발에 속도를 낸다. KAI는 지난 18일 전남 고흥 상공에서 FA-50과 다목적 무인기 AAP-150(APP)...",
+   "url": "https://n.news.naver.com/mnews/article/138/0002252914",
    "impact": "중립",
    "auto": true
   },
   {
    "date": "2026-12-21",
-   "time": "10:00",
-   "title": "美 헬기 양강 '록히드·벨', 블랙호크 후속 사업 두고 KAI에 러브콜",
-   "source": "딜사이트",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E7%BE%8E%20%ED%97%AC%EA%B8%B0%20%EC%96%91%EA%B0%95%20%27%EB%A1%9D%ED%9E%88%EB%93%9C%C2%B7%EB%B2%A8%27%2C%20%EB%B8%94%EB%9E%99%ED%98%B8%ED%81%AC%20%ED%9B%84%EC%86%8D%20%EC%82%AC%EC%97%85%20%EB%91%90%EA%B3%A0%20KAI%EC%97%90%20%EB%9F%AC%EB%B8%8C%EC%BD%9C",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
+   "time": "18:23",
+   "title": "KAI, FA-50과 AAP 유·무인 복합비행시험 성공…데이터 링크와 자율비...",
+   "source": "강원도민일보",
+   "summary": "한국항공우주산업(이하 KAI)가 FA-50과 다목적 무인기 AAP-150(이하 AAP)의 유·무인 복합비행시험에 성공했다. KAI는 지난 10월 8일 국내 최초로 유·무인기 편대비행에 성공한 지 두 달여 만에 후속 시험으로 기술 검증 범위를 넓혀 성공적으로...",
+   "url": "https://n.news.naver.com/mnews/article/654/0000218345",
+   "impact": "중립",
+   "auto": true
   },
   {
    "date": "2026-12-21",
-   "time": "06:58",
-   "title": "군함 함께 만든 페루서 상선까지…K조선·방산, 현지 접점 넓힌다",
-   "source": "파이낸셜",
+   "time": "17:30",
+   "title": "KAI, FA-50\u001a다목적 무인기 복합비행시험 성공",
+   "source": "연합뉴스",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B5%B0%ED%95%A8%20%ED%95%A8%EA%BB%98%20%EB%A7%8C%EB%93%A0%20%ED%8E%98%EB%A3%A8%EC%84%9C%20%EC%83%81%EC%84%A0%EA%B9%8C%EC%A7%80%E2%80%A6K%EC%A1%B0%EC%84%A0%C2%B7%EB%B0%A9%EC%82%B0%2C%20%ED%98%84%EC%A7%80%20%EC%A0%91%EC%A0%90%20%EB%84%93%ED%9E%8C%EB%8B%A4",
+   "url": "https://search.naver.com/search.naver?where=news&query=KAI%2C%20FA-50%1A%EB%8B%A4%EB%AA%A9%EC%A0%81%20%EB%AC%B4%EC%9D%B8%EA%B8%B0%20%EB%B3%B5%ED%95%A9%EB%B9%84%ED%96%89%EC%8B%9C%ED%97%98%20%EC%84%B1%EA%B3%B5",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-20",
-   "time": "17:39",
-   "title": "K방산 남미 최대 파트너 ‘페루’…잠수함·K2 본계약 ‘엘니뇨’에 묶였다",
-   "source": "헤럴드경제",
+   "date": "2026-12-21",
+   "time": "17:30",
+   "title": "KAI, FA-50·다목적 무인기 복합비행 성공…자율비행 기술 검증",
+   "source": "뉴스핌",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=K%EB%B0%A9%EC%82%B0%20%EB%82%A8%EB%AF%B8%20%EC%B5%9C%EB%8C%80%20%ED%8C%8C%ED%8A%B8%EB%84%88%20%E2%80%98%ED%8E%98%EB%A3%A8%E2%80%99%E2%80%A6%EC%9E%A0%EC%88%98%ED%95%A8%C2%B7K2%20%EB%B3%B8%EA%B3%84%EC%95%BD%20%E2%80%98%EC%97%98%EB%8B%88%EB%87%A8%E2%80%99%EC%97%90%20%EB%AC%B6%EC%98%80%EB%8B%A4",
+   "url": "https://search.naver.com/search.naver?where=news&query=KAI%2C%20FA-50%C2%B7%EB%8B%A4%EB%AA%A9%EC%A0%81%20%EB%AC%B4%EC%9D%B8%EA%B8%B0%20%EB%B3%B5%ED%95%A9%EB%B9%84%ED%96%89%20%EC%84%B1%EA%B3%B5%E2%80%A6%EC%9E%90%EC%9C%A8%EB%B9%84%ED%96%89%20%EA%B8%B0%EC%88%A0%20%EA%B2%80%EC%A6%9D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "17:26",
+   "title": "KAI, 유·무인기 복합비행 성공…데이터 연동도 해냈다",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=KAI%2C%20%EC%9C%A0%C2%B7%EB%AC%B4%EC%9D%B8%EA%B8%B0%20%EB%B3%B5%ED%95%A9%EB%B9%84%ED%96%89%20%EC%84%B1%EA%B3%B5%E2%80%A6%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EC%97%B0%EB%8F%99%EB%8F%84%20%ED%95%B4%EB%83%88%EB%8B%A4",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "17:11",
+   "title": "KAI, 유무인 복합비행?AI 파일럿 탑재 비행 동반 성공",
+   "source": "서울경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=KAI%2C%20%EC%9C%A0%EB%AC%B4%EC%9D%B8%20%EB%B3%B5%ED%95%A9%EB%B9%84%ED%96%89%3FAI%20%ED%8C%8C%EC%9D%BC%EB%9F%BF%20%ED%83%91%EC%9E%AC%20%EB%B9%84%ED%96%89%20%EB%8F%99%EB%B0%98%20%EC%84%B1%EA%B3%B5",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
@@ -1156,18 +1155,6 @@
    "title": "[기재정정]단일판매ㆍ공급계약체결",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800333",
    "impact": "긍정"
-  },
-  {
-   "date": "2026-12-16",
-   "title": "기타경영사항(자율공시) (배당기준일 안내)",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801329",
-   "impact": "긍정"
-  },
-  {
-   "date": "2026-12-16",
-   "title": "주주명부폐쇄기간또는기준일설정",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801319",
-   "impact": "중립"
   }
  ],
  "flows": [

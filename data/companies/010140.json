@@ -1075,6 +1075,16 @@
  "news": [
   {
    "date": "2026-12-21",
+   "time": "17:49",
+   "title": "[단독] ‘해상 로켓공항’ 설계…삼성重, 우주수송산업 도전장",
+   "source": "서울경제",
+   "summary": "삼성중공업(010140)이 해상 우주수송 인프라를 미래 먹거리로 점찍고 발사체의 해상 발사·회수 기술 확보에 나섰다. 정부가 2033년 차세대발사체의 첫 회수 실증을 해상 귀환 방식으로 추진하겠다고 밝힌 가운데, 삼성중공업이 축적한 선행 기술이...",
+   "url": "https://n.news.naver.com/mnews/article/011/0004695155",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-21",
    "time": "15:03",
    "title": "외국계 순매수,도 상위종목(코스피) 수량기준",
    "source": "인포스탁",
@@ -1123,17 +1133,6 @@
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=18%EC%9D%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EA%B1%B0%EB%9E%98%EC%86%8C%EC%97%90%EC%84%9C%20SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%28%2B0.08%25%29%2C%20KODEX%20%EB%A0%88%EB%B2%84%EB%A6%AC%EC%A7%80%28-0.40%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EC%88%98",
    "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "17:19",
-   "title": "삼성중공업, 공정위 자율준수 평가 'AA' 등급 획득",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85%2C%20%EA%B3%B5%EC%A0%95%EC%9C%84%20%EC%9E%90%EC%9C%A8%EC%A4%80%EC%88%98%20%ED%8F%89%EA%B0%80%20%27AA%27%20%EB%93%B1%EA%B8%89%20%ED%9A%8D%EB%93%9D",
-   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   }

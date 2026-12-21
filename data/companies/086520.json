@@ -1072,6 +1072,39 @@
  "news": [
   {
    "date": "2026-12-21",
+   "time": "18:35",
+   "title": "21일, 외국인 코스닥에서 안랩(+1.54%), 라온시큐어(-7.91%) 등 순매도",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=21%EC%9D%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EC%95%88%EB%9E%A9%28%2B1.54%25%29%2C%20%EB%9D%BC%EC%98%A8%EC%8B%9C%ED%81%90%EC%96%B4%28-7.91%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EB%8F%84",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "16:45",
+   "title": "반도체 수출 호조에 코스피 2.7%↑…5300선 문턱",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%88%98%EC%B6%9C%20%ED%98%B8%EC%A1%B0%EC%97%90%20%EC%BD%94%EC%8A%A4%ED%94%BC%202.7%25%E2%86%91%E2%80%A65300%EC%84%A0%20%EB%AC%B8%ED%84%B1",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "16:02",
+   "title": "코스피 2.72% 상승…외국인은 12일째 '팔자'",
+   "source": "아시아 경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%202.72%25%20%EC%83%81%EC%8A%B9%E2%80%A6%EC%99%B8%EA%B5%AD%EC%9D%B8%EC%9D%80%2012%EC%9D%BC%EC%A7%B8%20%27%ED%8C%94%EC%9E%90%27",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-21",
    "time": "15:50",
    "title": "코스피, 장중 5300선 찍고 5290 마감…삼성전자 4%대 급등",
    "source": "이투데이",
@@ -1102,39 +1135,6 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-21",
-   "time": "09:40",
-   "title": "양 시장 상승 출발… 외국인 매수세 귀환은 아직",
-   "source": "아시아 경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%96%91%20%EC%8B%9C%EC%9E%A5%20%EC%83%81%EC%8A%B9%20%EC%B6%9C%EB%B0%9C%E2%80%A6%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EB%A7%A4%EC%88%98%EC%84%B8%20%EA%B7%80%ED%99%98%EC%9D%80%20%EC%95%84%EC%A7%81",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-21",
-   "time": "09:24",
-   "title": "[개장시황] 코스피, 개인·기관 동반 '사자'에 1% 상승…5200선 회복",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EA%B0%9C%EC%9E%A5%EC%8B%9C%ED%99%A9%5D%20%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EA%B0%9C%EC%9D%B8%C2%B7%EA%B8%B0%EA%B4%80%20%EB%8F%99%EB%B0%98%20%27%EC%82%AC%EC%9E%90%27%EC%97%90%201%25%20%EC%83%81%EC%8A%B9%E2%80%A65200%EC%84%A0%20%ED%9A%8C%EB%B3%B5",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-21",
-   "time": "09:23",
-   "title": "코스피 5200·코스닥 760 공방…美 훈풍에 상승출발",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%205200%C2%B7%EC%BD%94%EC%8A%A4%EB%8B%A5%20760%20%EA%B3%B5%EB%B0%A9%E2%80%A6%E7%BE%8E%20%ED%9B%88%ED%92%8D%EC%97%90%20%EC%83%81%EC%8A%B9%EC%B6%9C%EB%B0%9C",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "086520",
@@ -1144,9 +1144,33 @@
  "disclosures": [
   {
    "date": "2026-12-16",
-   "title": "주주명부폐쇄기간또는기준일설정",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900225",
-   "impact": "중립"
+   "title": "(주)에코프로 주주명부폐쇄기간 또는 기준일 설정",
+   "id": 229321911
+  },
+  {
+   "date": "2026-11-27",
+   "title": "(주)에코프로 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(상승)",
+   "id": 205617382
+  },
+  {
+   "date": "2026-11-24",
+   "title": "(주)에코프로 유상증자결정(종속회사의 주요경영사항)",
+   "id": 200129434
+  },
+  {
+   "date": "2026-11-24",
+   "title": "(주)에코프로 (정정)유상증자결정(종속회사의 주요경영사항)",
+   "id": 200124697
+  },
+  {
+   "date": "2026-11-24",
+   "title": "(주)에코프로 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(상승)",
+   "id": 199783740
+  },
+  {
+   "date": "2026-11-11",
+   "title": "(주)에코프로 유상증자결정(종속회사의 주요경영사항)",
+   "id": 186304031
   }
  ],
  "flows": [

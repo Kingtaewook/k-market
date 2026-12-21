@@ -1075,6 +1075,60 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-22",
+   "time": "07:00",
+   "title": "4년 만에 4배 성장…K바이오, 기술수출 22조 ‘사상 최대’",
+   "source": "서울경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=4%EB%85%84%20%EB%A7%8C%EC%97%90%204%EB%B0%B0%20%EC%84%B1%EC%9E%A5%E2%80%A6K%EB%B0%94%EC%9D%B4%EC%98%A4%2C%20%EA%B8%B0%EC%88%A0%EC%88%98%EC%B6%9C%2022%EC%A1%B0%20%E2%80%98%EC%82%AC%EC%83%81%20%EC%B5%9C%EB%8C%80%E2%80%99",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "06:01",
+   "title": "올해 제약바이오 기술수출 23조원…건수·규모 작년보다 줄어",
+   "source": "연합뉴스",
+   "summary": "알테오젠·한미약품 쌍끌이…\"후속 임상·상용화로 이어져야\" 올해 국내 제약·바이오 기업의 기술수출 규모가 23조원을 넘어섰지만, 건수와 금액 모두 지난해에는 미치지 못한 것으로 나타났다. 22일 한국제약바이오협회 집계에 따르면 올해 국내...",
+   "url": "https://n.news.naver.com/mnews/article/001/0016512743",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-21",
+   "time": "16:45",
+   "title": "반도체 수출 호조에 코스피 2.7%↑…5300선 문턱",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%88%98%EC%B6%9C%20%ED%98%B8%EC%A1%B0%EC%97%90%20%EC%BD%94%EC%8A%A4%ED%94%BC%202.7%25%E2%86%91%E2%80%A65300%EC%84%A0%20%EB%AC%B8%ED%84%B1",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "16:07",
+   "title": "외국인 매도 폭탄도 이겨냈다…코스피, 2.7% 급등한 5290 마감[투자360]",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EB%A7%A4%EB%8F%84%20%ED%8F%AD%ED%83%84%EB%8F%84%20%EC%9D%B4%EA%B2%A8%EB%83%88%EB%8B%A4%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%2C%202.7%25%20%EA%B8%89%EB%93%B1%ED%95%9C%205290%20%EB%A7%88%EA%B0%90%5B%ED%88%AC%EC%9E%90360%5D",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "16:02",
+   "title": "코스피 2.72% 상승…외국인은 12일째 '팔자'",
+   "source": "아시아 경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%202.72%25%20%EC%83%81%EC%8A%B9%E2%80%A6%EC%99%B8%EA%B5%AD%EC%9D%B8%EC%9D%80%2012%EC%9D%BC%EC%A7%B8%20%27%ED%8C%94%EC%9E%90%27",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-21",
    "time": "14:48",
    "title": "K-바이오 첫 적대적 M&A '기로'…산업 재편 신호탄 되나",
@@ -1082,61 +1136,6 @@
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=K-%EB%B0%94%EC%9D%B4%EC%98%A4%20%EC%B2%AB%20%EC%A0%81%EB%8C%80%EC%A0%81%20M%26A%20%27%EA%B8%B0%EB%A1%9C%27%E2%80%A6%EC%82%B0%EC%97%85%20%EC%9E%AC%ED%8E%B8%20%EC%8B%A0%ED%98%B8%ED%83%84%20%EB%90%98%EB%82%98",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-21",
-   "time": "13:50",
-   "title": "기관 1.4조 매수에 코스피 5240 돌파·코스닥 1.4%대 상승",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B8%B0%EA%B4%80%201.4%EC%A1%B0%20%EB%A7%A4%EC%88%98%EC%97%90%20%EC%BD%94%EC%8A%A4%ED%94%BC%205240%20%EB%8F%8C%ED%8C%8C%C2%B7%EC%BD%94%EC%8A%A4%EB%8B%A5%201.4%25%EB%8C%80%20%EC%83%81%EC%8A%B9",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-21",
-   "time": "12:22",
-   "title": "'20번 중 17번' 코스피 꺾은 코스닥, 산타랠리 골든타임 돌입…승부처는 '美 연기금'",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%2720%EB%B2%88%20%EC%A4%91%2017%EB%B2%88%27%20%EC%BD%94%EC%8A%A4%ED%94%BC%20%EA%BA%BE%EC%9D%80%20%EC%BD%94%EC%8A%A4%EB%8B%A5%2C%20%EC%82%B0%ED%83%80%EB%9E%A0%EB%A6%AC%20%EA%B3%A8%EB%93%A0%ED%83%80%EC%9E%84%20%EB%8F%8C%EC%9E%85%E2%80%A6%EC%8A%B9%EB%B6%80%EC%B2%98%EB%8A%94%20%27%E7%BE%8E%20%EC%97%B0%EA%B8%B0%EA%B8%88%27",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-21",
-   "time": "09:51",
-   "title": "코스피, 1% 안팎 상승세…상승폭은 소폭 둔화(종합)",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%201%25%20%EC%95%88%ED%8C%8E%20%EC%83%81%EC%8A%B9%EC%84%B8%E2%80%A6%EC%83%81%EC%8A%B9%ED%8F%AD%EC%9D%80%20%EC%86%8C%ED%8F%AD%20%EB%91%94%ED%99%94%28%EC%A2%85%ED%95%A9%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-21",
-   "time": "09:40",
-   "title": "양 시장 상승 출발… 외국인 매수세 귀환은 아직",
-   "source": "아시아 경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%96%91%20%EC%8B%9C%EC%9E%A5%20%EC%83%81%EC%8A%B9%20%EC%B6%9C%EB%B0%9C%E2%80%A6%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EB%A7%A4%EC%88%98%EC%84%B8%20%EA%B7%80%ED%99%98%EC%9D%80%20%EC%95%84%EC%A7%81",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-21",
-   "time": "09:24",
-   "title": "[개장시황] 코스피, 개인·기관 동반 '사자'에 1% 상승…5200선 회복",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EA%B0%9C%EC%9E%A5%EC%8B%9C%ED%99%A9%5D%20%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EA%B0%9C%EC%9D%B8%C2%B7%EA%B8%B0%EA%B4%80%20%EB%8F%99%EB%B0%98%20%27%EC%82%AC%EC%9E%90%27%EC%97%90%201%25%20%EC%83%81%EC%8A%B9%E2%80%A65200%EC%84%A0%20%ED%9A%8C%EB%B3%B5",
-   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1147,10 +1146,34 @@
  "as_of": "2026-12-21",
  "disclosures": [
   {
-   "date": "2026-12-16",
-   "title": "[기재정정]증권신고서(합병)",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000271",
-   "impact": "중립"
+   "date": "2026-12-07",
+   "title": "(주)알테오젠 (정정)회사합병 결정(소규모합병)",
+   "id": 216846553
+  },
+  {
+   "date": "2026-11-27",
+   "title": "(주)알테오젠 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(상승)",
+   "id": 206007503
+  },
+  {
+   "date": "2026-11-26",
+   "title": "(주)알테오젠 투자판단 관련 주요경영사항(ALTB4 라이선스 계약 파트너사 MSD로부터 판매 마일스톤 수령 예정)",
+   "id": 203257828
+  },
+  {
+   "date": "2026-11-20",
+   "title": "(주)알테오젠 (정정)전환주식의 전환가액 조정",
+   "id": 197674029
+  },
+  {
+   "date": "2026-11-20",
+   "title": "(주)알테오젠 전환주식의 전환가액 조정",
+   "id": 197332527
+  },
+  {
+   "date": "2026-11-19",
+   "title": "(주)알테오젠 추가상장(주식매수선택권행사)",
+   "id": 195859913
   }
  ],
  "flows": [

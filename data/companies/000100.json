@@ -1075,6 +1075,37 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-22",
+   "time": "04:00",
+   "title": "제약사 연말인사… '장수 CEO' 명맥 잇나",
+   "source": "머니투데이",
+   "summary": "유한양행과 한미약품의 수장교체가 연말 제약업계 인사의 화두로 떠오른 가운데 종근당과 대웅제약은 기존 대표의 장기 경영체제 지속여부에 관심이 쏠린다. 내년 3월 임기가 만료되는 김영주 종근당 대표와 이창재 대웅제약 대표 모두 연임에...",
+   "url": "https://n.news.naver.com/mnews/article/008/0005458482",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-21",
+   "time": "18:05",
+   "title": "주식대차거래 잔고감소 상위종목(코스피)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A3%BC%EC%8B%9D%EB%8C%80%EC%B0%A8%EA%B1%B0%EB%9E%98%20%EC%9E%94%EA%B3%A0%EA%B0%90%EC%86%8C%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "15:58",
+   "title": "유한·한미 수장 교체 속 종근당·대웅 '최장수 CEO' 탄생 여부 눈길",
+   "source": "머니투데이",
+   "summary": "유한양행과 한미약품의 수장 교체가 연말 제약업계 인사 화두로 떠오른 가운데 종근당과 대웅제약은 기존 대표의 장기 경영체제 지속 여부에 관심이 쏠린다. 내년 3월 임기가 만료되는 김영주 종근당 대표와 이창재 대웅제약 대표 모두 연임에...",
+   "url": "https://n.news.naver.com/mnews/article/008/0005458291",
+   "impact": "중립",
+   "auto": true
+  },
+  {
    "date": "2026-12-21",
    "time": "15:32",
    "title": "수의계 성지된 유한양행…전국 수의사 모이는 학술 교류의 장 주목",
@@ -1096,45 +1127,12 @@
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-17",
-   "time": "18:05",
-   "title": "주식대차거래 잔고감소 상위종목(코스피)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A3%BC%EC%8B%9D%EB%8C%80%EC%B0%A8%EA%B1%B0%EB%9E%98%20%EC%9E%94%EA%B3%A0%EA%B0%90%EC%86%8C%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
    "date": "2026-12-16",
    "time": "15:16",
    "title": "유한양행 창업 100주년 ‘유일한 박사’ 재조명 학술 강연회 성료",
    "source": "헤럴드경제",
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%EC%9C%A0%ED%95%9C%EC%96%91%ED%96%89%20%EC%B0%BD%EC%97%85%20100%EC%A3%BC%EB%85%84%20%E2%80%98%EC%9C%A0%EC%9D%BC%ED%95%9C%20%EB%B0%95%EC%82%AC%E2%80%99%20%EC%9E%AC%EC%A1%B0%EB%AA%85%20%ED%95%99%EC%88%A0%20%EA%B0%95%EC%97%B0%ED%9A%8C%20%EC%84%B1%EB%A3%8C",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "22:21",
-   "title": "유한양행 창립 100주년…예천서 유일한 박사 뿌리 재조명",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9C%A0%ED%95%9C%EC%96%91%ED%96%89%20%EC%B0%BD%EB%A6%BD%20100%EC%A3%BC%EB%85%84%E2%80%A6%EC%98%88%EC%B2%9C%EC%84%9C%20%EC%9C%A0%EC%9D%BC%ED%95%9C%20%EB%B0%95%EC%82%AC%20%EB%BF%8C%EB%A6%AC%20%EC%9E%AC%EC%A1%B0%EB%AA%85",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-14",
-   "time": "16:32",
-   "title": "유한양행, 창립 100주년 맞아 퇴직사우회 '유우회' 정기총회 개최",
-   "source": "컨슈머타임스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9C%A0%ED%95%9C%EC%96%91%ED%96%89%2C%20%EC%B0%BD%EB%A6%BD%20100%EC%A3%BC%EB%85%84%20%EB%A7%9E%EC%95%84%20%ED%87%B4%EC%A7%81%EC%82%AC%EC%9A%B0%ED%9A%8C%20%27%EC%9C%A0%EC%9A%B0%ED%9A%8C%27%20%EC%A0%95%EA%B8%B0%EC%B4%9D%ED%9A%8C%20%EA%B0%9C%EC%B5%9C",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"

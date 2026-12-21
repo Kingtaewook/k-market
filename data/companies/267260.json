@@ -1075,6 +1075,16 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-22",
+   "time": "07:53",
+   "title": "\"HD현대일렉트릭, 초고압 변압기 증설 효과 기대\"-NH",
+   "source": "한국경제",
+   "summary": "NH투자증권은 22일 HD현대일렉트릭에 대해 \"초고압 변압기 증설 효과가 기대된다\"며 투자의견 '매수'와 목표주가 101만원을 유지했다. 이민재 NH투자증권 연구원은 \"초고압 변압기의 수급 불균형으로 공급자 우위 시장 구조가 지속되고 있다\"며...",
+   "url": "https://n.news.naver.com/mnews/article/015/0005368334",
+   "impact": "중립",
+   "auto": true
+  },
+  {
    "date": "2026-12-21",
    "time": "09:09",
    "title": "LS마린솔루션(060370) +3.62%, 에이루트 +3.59%, 한국전력 +2.87%, 보성파워텍 +2.81%, HD현대일렉트릭 +2.55%",
@@ -1125,17 +1135,6 @@
    "source": "한국경제신문",
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%27%EB%B0%98%ED%86%A0%EB%A7%89%20%EB%82%9C%20%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4%20%EC%82%B4%EA%B9%8C%3F%27%20%EA%B0%9C%EB%AF%B8%EB%93%A4%20%EB%85%B8%EB%A6%AC%EB%8A%94%EB%8D%B0%E2%80%A6%27%EB%9C%BB%EB%B0%96%EC%9D%98%20%EC%A1%B0%EC%96%B8%27",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "12:28",
-   "title": "삼성전자우로 몰린 주식 초고수…하이닉스는 이틀째 매도[주식 초고수는 지금]",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%EC%9A%B0%EB%A1%9C%20%EB%AA%B0%EB%A6%B0%20%EC%A3%BC%EC%8B%9D%20%EC%B4%88%EA%B3%A0%EC%88%98%E2%80%A6%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%EB%8A%94%20%EC%9D%B4%ED%8B%80%EC%A7%B8%20%EB%A7%A4%EB%8F%84%5B%EC%A3%BC%EC%8B%9D%20%EC%B4%88%EA%B3%A0%EC%88%98%EB%8A%94%20%EC%A7%80%EA%B8%88%5D",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"

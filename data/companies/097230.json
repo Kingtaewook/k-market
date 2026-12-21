@@ -1070,6 +1070,17 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-22",
+   "time": "07:45",
+   "title": "유현조, 골프 꿈나무 육성 위해 디딤돌재단에 2000만 원 기부",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9C%A0%ED%98%84%EC%A1%B0%2C%20%EA%B3%A8%ED%94%84%20%EA%BF%88%EB%82%98%EB%AC%B4%20%EC%9C%A1%EC%84%B1%20%EC%9C%84%ED%95%B4%20%EB%94%94%EB%94%A4%EB%8F%8C%EC%9E%AC%EB%8B%A8%EC%97%90%202000%EB%A7%8C%20%EC%9B%90%20%EA%B8%B0%EB%B6%80",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-21",
    "time": null,
    "title": "[기재정정]단일판매ㆍ공급계약체결",
@@ -1122,17 +1133,6 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "10:09",
-   "title": "HD현대중공업(329180) +8.11%, HD한국조선해양 +7.25%, 삼성중공업 +5.79%, 한화오션 +4.65%, HJ중공업 +4.36%, 대한조선 +3.17%",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=HD%ED%98%84%EB%8C%80%EC%A4%91%EA%B3%B5%EC%97%85%28329180%29%20%2B8.11%25%2C%20HD%ED%95%9C%EA%B5%AD%EC%A1%B0%EC%84%A0%ED%95%B4%EC%96%91%20%2B7.25%25%2C%20%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85%20%2B5.79%25%2C%20%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98%20",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "097230",
@@ -1162,12 +1162,6 @@
    "date": "2026-12-17",
    "title": "투자판단관련주요경영사항",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800232",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-12-16",
-   "title": "주주명부폐쇄기간또는기준일설정",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800095",
    "impact": "중립"
   }
  ],

@@ -1074,6 +1074,28 @@
  "news": [
   {
    "date": "2026-12-21",
+   "time": null,
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "source": "DART 공시",
+   "summary": "계룡건설산업",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800801",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "17:37",
+   "title": "계룡건설산업(주) (정정)단일판매ㆍ공급계약체결",
+   "source": "거래소 공시",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B3%84%EB%A3%A1%EA%B1%B4%EC%84%A4%EC%82%B0%EC%97%85%28%EC%A3%BC%29%20%28%EC%A0%95%EC%A0%95%29%EB%8B%A8%EC%9D%BC%ED%8C%90%EB%A7%A4%E3%86%8D%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD%EC%B2%B4%EA%B2%B0",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-21",
    "time": "09:26",
    "title": "계룡건설(013580) 소폭 상승세 +3.42%",
    "source": "인포스탁",
@@ -1113,28 +1135,6 @@
    "url": "https://n.news.naver.com/mnews/article/018/0006427885",
    "impact": "중립",
    "auto": true
-  },
-  {
-   "date": "2026-12-18",
-   "time": null,
-   "title": "[기재정정]단일판매ㆍ공급계약체결",
-   "source": "DART 공시",
-   "summary": "계룡건설산업",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800900",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-12-18",
-   "time": null,
-   "title": "단일판매ㆍ공급계약체결",
-   "source": "DART 공시",
-   "summary": "계룡건설산업",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800393",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "공시"
   }
  ],
  "code": "013580",
@@ -1143,6 +1143,18 @@
  "as_of": "2026-12-21",
  "disclosures": [
   {
+   "date": "2026-12-21",
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800801",
+   "impact": "긍정"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800794",
+   "impact": "긍정"
+  },
+  {
    "date": "2026-12-18",
    "title": "[기재정정]단일판매ㆍ공급계약체결",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800900",
@@ -1152,18 +1164,6 @@
    "date": "2026-12-18",
    "title": "단일판매ㆍ공급계약체결",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800393",
-   "impact": "긍정"
-  },
-  {
-   "date": "2026-12-16",
-   "title": "유상증자결정(종속회사의주요경영사항)",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801712",
-   "impact": "주의"
-  },
-  {
-   "date": "2026-12-16",
-   "title": "단일판매ㆍ공급계약체결",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800915",
    "impact": "긍정"
   }
  ],

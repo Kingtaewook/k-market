@@ -1076,6 +1076,17 @@
  "news": [
   {
    "date": "2026-12-21",
+   "time": "18:33",
+   "title": "[단독] ‘해상 로켓공항’ 설계…삼성重, 우주수송산업 도전장",
+   "source": "서울경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%8B%A8%EB%8F%85%5D%20%E2%80%98%ED%95%B4%EC%83%81%20%EB%A1%9C%EC%BC%93%EA%B3%B5%ED%95%AD%E2%80%99%20%EC%84%A4%EA%B3%84%E2%80%A6%EC%82%BC%EC%84%B1%E9%87%8D%2C%20%EC%9A%B0%EC%A3%BC%EC%88%98%EC%86%A1%EC%82%B0%EC%97%85%20%EB%8F%84%EC%A0%84%EC%9E%A5",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-21",
    "time": "14:20",
    "title": "1억원 이상 매도체결 상위 20 종목(코스피)",
    "source": "인포스탁",
@@ -1126,16 +1137,6 @@
    "url": "https://n.news.naver.com/mnews/article/056/0012316990",
    "impact": "중립",
    "auto": true
-  },
-  {
-   "date": "2026-12-21",
-   "time": "06:59",
-   "title": "군함 함께 만든 페루서 상선까지…K조선·방산, 현지 접점 넓힌다",
-   "source": "파이낸셜뉴스",
-   "summary": "한·페루 정상회담을 계기로 국내 조선·방산업계의 페루 사업이 현지 생산과 공급망 협력으로 확대되고 있다. HD현대중공업은 군함을 함께 만든 페루 국영 조선소와 민간 상선 건조에 협력하기로 했다. 한국항공우주산업(KAI)은 페루 공군 정비창을...",
-   "url": "https://n.news.naver.com/mnews/article/014/0005622036",
-   "impact": "중립",
-   "auto": true
   }
  ],
  "code": "329180",
@@ -1154,18 +1155,6 @@
    "title": "조회공시요구(풍문또는보도)에대한답변(미확정)",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800315",
    "impact": "중립"
-  },
-  {
-   "date": "2026-12-16",
-   "title": "영업(잠정)실적(공정공시)",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801175",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-12-16",
-   "title": "[기재정정]단일판매ㆍ공급계약체결",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800451",
-   "impact": "긍정"
   }
  ],
  "flows": [

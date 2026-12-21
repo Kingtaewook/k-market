@@ -1075,66 +1075,66 @@
  "news": [
   {
    "date": "2026-12-21",
-   "time": "15:35",
-   "title": "두산에너빌리티, 확고한 美 투자 의지…원전·가스터빈에 실린 무게",
-   "source": "블로터",
-   "summary": "두산에너빌리티가 한미 전략투자 프로젝트를 계기로 미국 발전설비 시장에서 추가 일감을 확보할 것이라는 전망이다. 대미 전략투자 1호 사업인 텍사스 가스복합화력발전소 건설에 필요한 기자재 구매 자금이 투입되는 데다 대형 원전...",
-   "url": "https://n.news.naver.com/mnews/article/293/0000095160",
+   "time": null,
+   "title": "동일인등출자계열회사와의상품ㆍ용역거래",
+   "source": "DART 공시",
+   "summary": "두산에너빌리티",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000372",
    "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-21",
+   "time": null,
+   "title": "특수관계인과의내부거래",
+   "source": "DART 공시",
+   "summary": "두산에너빌리티",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000371",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "18:35",
+   "title": "21일, 거래소 기관 순매수상위에 전기,전자 업종 5종목",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=21%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EA%B8%B0%EA%B4%80%20%EC%88%9C%EB%A7%A4%EC%88%98%EC%83%81%EC%9C%84%EC%97%90%20%EC%A0%84%EA%B8%B0%2C%EC%A0%84%EC%9E%90%20%EC%97%85%EC%A2%85%205%EC%A2%85%EB%AA%A9",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "18:05",
+   "title": "주식대차거래 체결 상위종목(코스피)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A3%BC%EC%8B%9D%EB%8C%80%EC%B0%A8%EA%B1%B0%EB%9E%98%20%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "17:48",
+   "title": "두산에너빌리티 들썩…美 텍사스 발전소 수혜 기대감",
+   "source": "한국경제",
+   "summary": "미국 텍사스에 가스복합화력발전소를 짓는 대미투자 1호 프로젝트가 본격화하면서 두산에너빌리티 주가가 들썩이고 있다. 두산에너빌리티는 발전소 핵심 설비인 가스터빈과 증기터빈을 생산한다. 두산에너빌리티는 21일 2.98% 상승한...",
+   "url": "https://n.news.naver.com/mnews/article/015/0005368169",
+   "impact": "긍정",
    "auto": true
   },
   {
    "date": "2026-12-21",
-   "time": "14:20",
-   "title": "1억원 이상 매도체결 상위 20 종목(코스피)",
+   "time": "17:05",
+   "title": "증시요약(1) - 코스피 마감시황",
    "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EB%8F%84%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%8B%9C%EC%9A%94%EC%95%BD%281%29%20-%20%EC%BD%94%EC%8A%A4%ED%94%BC%20%EB%A7%88%EA%B0%90%EC%8B%9C%ED%99%A9",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-21",
-   "time": "13:30",
-   "title": "외국계 순매수,도 상위종목(코스피) 수량기준",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29%20%EC%88%98%EB%9F%89%EA%B8%B0%EC%A4%80",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-21",
-   "time": "11:07",
-   "title": "오전장★테마동향",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EC%A0%84%EC%9E%A5%E2%98%85%ED%85%8C%EB%A7%88%EB%8F%99%ED%96%A5",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-21",
-   "time": "10:16",
-   "title": "[장중수급포착] 두산에너빌리티, 기관 6일 연속 순매수행진... 주가 +3.08%",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0%2C%20%EA%B8%B0%EA%B4%80%206%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%88%9C%EB%A7%A4%EC%88%98%ED%96%89%EC%A7%84...%20%EC%A3%BC%EA%B0%80%20%2B3.08%25",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-21",
-   "time": "10:00",
-   "title": "[리포트 브리핑]두산에너빌리티, 'Project Star/Power 등 발주 가시화 ⇒ 수주 모멘텀 가속화' Not Rated - iM증권",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%A6%AC%ED%8F%AC%ED%8A%B8%20%EB%B8%8C%EB%A6%AC%ED%95%91%5D%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0%2C%20%27Project%20Star/Power%20%EB%93%B1%20%EB%B0%9C%EC%A3%BC%20%EA%B0%80%EC%8B%9C%ED%99%94%20%E2%87%92%20%EC%88%98%EC%A3%BC%20%EB%AA%A8%EB%A9%98%ED%85%80%20%EA%B0%80%EC%86%8D%ED%99%94%27",
-   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1145,9 +1145,15 @@
  "as_of": "2026-12-21",
  "disclosures": [
   {
-   "date": "2026-12-16",
-   "title": "주주명부폐쇄기간또는기준일설정",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801488",
+   "date": "2026-12-21",
+   "title": "동일인등출자계열회사와의상품ㆍ용역거래",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000372",
+   "impact": "중립"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "특수관계인과의내부거래",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000371",
    "impact": "중립"
   }
  ],

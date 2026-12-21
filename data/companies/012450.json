@@ -1075,6 +1075,38 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-22",
+   "time": null,
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "source": "DART 공시",
+   "summary": "한화에어로스페이스",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800003",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "07:38",
+   "title": "한화에어로스페이스(주) (정정)단일판매ㆍ공급계약체결",
+   "source": "거래소 공시",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%97%90%EC%96%B4%EB%A1%9C%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4%28%EC%A3%BC%29%20%28%EC%A0%95%EC%A0%95%29%EB%8B%A8%EC%9D%BC%ED%8C%90%EB%A7%A4%E3%86%8D%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD%EC%B2%B4%EA%B2%B0",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "05:06",
+   "title": "한화에어로, 드론 잡는 대공포 ‘천호’ 3차 양산",
+   "source": "서울신문",
+   "summary": "한화에어로스페이스(한화에어로)가 국산 30㎜ 차륜형 대공포 ‘천호’의 3차 양산으로 한국군의 대드론 등 방공 대응 능력을 강화한다. 한화에어로는 방위사업청과 8612억원 규모로 30㎜ 차륜형 대공포 3차 양산 계약을 체결했다고 21일 공시했다....",
+   "url": "https://n.news.naver.com/mnews/article/081/0003711086",
+   "impact": "중립",
+   "auto": true
+  },
+  {
    "date": "2026-12-21",
    "time": null,
    "title": "단일판매ㆍ공급계약체결",
@@ -1087,57 +1119,24 @@
   },
   {
    "date": "2026-12-21",
-   "time": "15:40",
-   "title": "한화에어로, 차륜형 대공포 ‘천호’ 3차 양산계약… 8612억 규모",
-   "source": "서울경제",
-   "summary": "한화에어로스페이스(012450)가 국산 30㎜ 차륜형 대공포 ‘천호’ 3차 양산에 들어간다. 한화에어로스페이스는 21일 방위사업청과 8612억 원 규모의 30㎜ 차륜형 대공포 3차 양산계약을 체결했다고 공시했다. 계약 기간은 이번 달부터 2032년...",
-   "url": "https://n.news.naver.com/mnews/article/011/0004695084",
+   "time": "18:35",
+   "title": "21일, 외국인 거래소에서 현대차(+15.23%), KODEX 200(+2.92%) 등 순매수",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=21%EC%9D%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EA%B1%B0%EB%9E%98%EC%86%8C%EC%97%90%EC%84%9C%20%ED%98%84%EB%8C%80%EC%B0%A8%28%2B15.23%25%29%2C%20KODEX%20200%28%2B2.92%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EC%88%98",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "18:34",
+   "title": "美서 무인 체계 개발 인재 찾는 한화… 방산 현지화 속도",
+   "source": "디지털타임스",
+   "summary": "한화에어로스페이스가 미국에서 차세대 무인 체계 개발을 위한 전문 인력 확보에 나섰다. 국내에서 개발한 무기 체계를 수출하는 것을 넘어 미국 현지에서 연구개발(R&D) 역량까지 확보하려는 움직임이다. 세계 최대 방산 시장인 미국이 자국 중심의...",
+   "url": "https://n.news.naver.com/mnews/article/029/0003065649",
    "impact": "중립",
    "auto": true
-  },
-  {
-   "date": "2026-12-21",
-   "time": "15:40",
-   "title": "LIG D&A, 내부 감사조직 감사위원회 직속으로 개편",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=LIG%20D%26A%2C%20%EB%82%B4%EB%B6%80%20%EA%B0%90%EC%82%AC%EC%A1%B0%EC%A7%81%20%EA%B0%90%EC%82%AC%EC%9C%84%EC%9B%90%ED%9A%8C%20%EC%A7%81%EC%86%8D%EC%9C%BC%EB%A1%9C%20%EA%B0%9C%ED%8E%B8",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-21",
-   "time": "15:32",
-   "title": "한화에어로, 8612억 차륜형 대공포 '천호' 양산계약",
-   "source": "파이낸셜",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%97%90%EC%96%B4%EB%A1%9C%2C%208612%EC%96%B5%20%EC%B0%A8%EB%A5%9C%ED%98%95%20%EB%8C%80%EA%B3%B5%ED%8F%AC%20%27%EC%B2%9C%ED%98%B8%27%20%EC%96%91%EC%82%B0%EA%B3%84%EC%95%BD",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-21",
-   "time": "15:07",
-   "title": "한화에어로, 8612억원 규모 '천호' 3차 양산…대드론 방공망 강화",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%97%90%EC%96%B4%EB%A1%9C%2C%208612%EC%96%B5%EC%9B%90%20%EA%B7%9C%EB%AA%A8%20%27%EC%B2%9C%ED%98%B8%27%203%EC%B0%A8%20%EC%96%91%EC%82%B0%E2%80%A6%EB%8C%80%EB%93%9C%EB%A1%A0%20%EB%B0%A9%EA%B3%B5%EB%A7%9D%20%EA%B0%95%ED%99%94",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-21",
-   "time": "14:57",
-   "title": "한화에어로스페이스, 8천612억원 규모 대공포 '천호' 3차 양산",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%97%90%EC%96%B4%EB%A1%9C%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4%2C%208%EC%B2%9C612%EC%96%B5%EC%9B%90%20%EA%B7%9C%EB%AA%A8%20%EB%8C%80%EA%B3%B5%ED%8F%AC%20%27%EC%B2%9C%ED%98%B8%27%203%EC%B0%A8%20%EC%96%91%EC%82%B0",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "012450",
@@ -1145,6 +1144,18 @@
  "market": "KOSPI",
  "as_of": "2026-12-21",
  "disclosures": [
+  {
+   "date": "2026-12-22",
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800003",
+   "impact": "긍정"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800002",
+   "impact": "긍정"
+  },
   {
    "date": "2026-12-21",
    "title": "단일판매ㆍ공급계약체결",

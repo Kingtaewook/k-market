@@ -1116,25 +1116,25 @@
   },
   {
    "date": "2026-12-16",
-   "time": null,
-   "title": "주주명부폐쇄기간또는기준일설정",
-   "source": "DART 공시",
-   "summary": "엘앤에프",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800170",
+   "time": "15:34",
+   "title": "기업 공시 [12월 16일]",
+   "source": "서울경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B8%B0%EC%97%85%20%EA%B3%B5%EC%8B%9C%20%5B12%EC%9B%94%2016%EC%9D%BC%5D",
    "impact": "중립",
    "auto": true,
-   "kind": "공시"
+   "kind": "뉴스"
   },
   {
    "date": "2026-12-16",
-   "time": null,
-   "title": "유상증자또는주식관련사채등의발행결과(자율공시)",
-   "source": "DART 공시",
-   "summary": "엘앤에프",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800161",
-   "impact": "주의",
+   "time": "10:02",
+   "title": "(주)엘앤에프 주주명부폐쇄기간 또는 기준일 설정",
+   "source": "거래소 공시",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EC%97%98%EC%95%A4%EC%97%90%ED%94%84%20%EC%A3%BC%EC%A3%BC%EB%AA%85%EB%B6%80%ED%8F%90%EC%87%84%EA%B8%B0%EA%B0%84%20%EB%98%90%EB%8A%94%20%EA%B8%B0%EC%A4%80%EC%9D%BC%20%EC%84%A4%EC%A0%95",
+   "impact": "중립",
    "auto": true,
-   "kind": "공시"
+   "kind": "뉴스"
   }
  ],
  "code": "066970",
@@ -1147,18 +1147,6 @@
    "title": "주식등의대량보유상황보고서(일반)",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000164",
    "impact": "중립"
-  },
-  {
-   "date": "2026-12-16",
-   "title": "주주명부폐쇄기간또는기준일설정",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800170",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-12-16",
-   "title": "유상증자또는주식관련사채등의발행결과(자율공시)",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800161",
-   "impact": "주의"
   }
  ],
  "flows": [

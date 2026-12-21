@@ -1087,6 +1087,17 @@
   },
   {
    "date": "2026-12-21",
+   "time": "18:35",
+   "title": "21일, 거래소 외국인 순매도상위에 전기,전자 업종 6종목",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=21%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EB%8F%84%EC%83%81%EC%9C%84%EC%97%90%20%EC%A0%84%EA%B8%B0%2C%EC%A0%84%EC%9E%90%20%EC%97%85%EC%A2%85%206%EC%A2%85%EB%AA%A9",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-21",
    "time": "14:14",
    "title": "에이치디한국조선해양(주) (정정)단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
    "source": "거래소 공시",
@@ -1128,17 +1139,6 @@
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "16:20",
-   "title": "고개드는 조선株…전문가 \"밸류 매력적\"",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B3%A0%EA%B0%9C%EB%93%9C%EB%8A%94%20%EC%A1%B0%EC%84%A0%E6%A0%AA%E2%80%A6%EC%A0%84%EB%AC%B8%EA%B0%80%20%22%EB%B0%B8%EB%A5%98%20%EB%A7%A4%EB%A0%A5%EC%A0%81%22",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "009540",
@@ -1156,24 +1156,6 @@
    "date": "2026-12-18",
    "title": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800383",
-   "impact": "긍정"
-  },
-  {
-   "date": "2026-12-16",
-   "title": "영업(잠정)실적(공정공시)",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801247",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-12-16",
-   "title": "영업(잠정)실적(공정공시)(자회사의 주요경영사항)",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801231",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-12-16",
-   "title": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800469",
    "impact": "긍정"
   }
  ],
