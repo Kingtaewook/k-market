@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-11",
-   22050.0
-  ],
-  [
    "2025-12-12",
    24200.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-18",
-   11930.0
+   12230.0
+  ],
+  [
+   "2026-12-21",
+   12290.0
   ]
  ],
  "price": {
-  "close": 11930.0,
-  "r1m": 0.0955004591368227,
-  "r3m": -0.23427471116816434,
-  "pos52": 0.08837015423092956,
+  "close": 12290.0,
+  "r1m": 0.20372184133202742,
+  "r3m": -0.19515389652914206,
+  "pos52": 0.10337640683618174,
   "hi52": 33800.0,
   "lo52": 9810.0,
-  "vol20": 203112.3,
-  "last_date": "2026-12-18"
+  "vol20": 205121.3,
+  "last_date": "2026-12-21"
  },
  "quarters": [
   {
@@ -1059,9 +1059,9 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 10772.0,
-  "per": 6.01,
-  "pbr": 1.35,
+  "market_cap_eok": 11097.0,
+  "per": 6.19,
+  "pbr": 1.39,
   "roe": 0.3127,
   "debt_ratio": 2.3275,
   "op_margin": 0.09
@@ -1070,15 +1070,47 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-18",
+   "date": "2026-12-21",
    "time": null,
    "title": "[기재정정]단일판매ㆍ공급계약체결",
    "source": "DART 공시",
    "summary": "HJ중공업",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800212",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800237",
    "impact": "긍정",
    "auto": true,
    "kind": "공시"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "15:01",
+   "title": "영등 해모로 에클라임, 견본주택 오픈 첫 주말 3일간 5천여 명 방문",
+   "source": "전자신문",
+   "summary": "HJ중공업이 시공하는 '영등 해모로 에클라임'이 합리적인 분양가와 한층 높아진 주거 상품성을 앞세워 실수요자들의 관심을 모으고 있다. 지난 18일 개관한 견본주택에는 첫 주말인 20일까지 3일간 약 5천여 명이 방문했다. 견본주택을 찾은...",
+   "url": "https://n.news.naver.com/mnews/article/030/0003499205",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-21",
+   "time": "12:49",
+   "title": "(주)에이치제이중공업 (정정)단일판매ㆍ공급계약체결",
+   "source": "거래소 공시",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EC%97%90%EC%9D%B4%EC%B9%98%EC%A0%9C%EC%9D%B4%EC%A4%91%EA%B3%B5%EC%97%85%20%28%EC%A0%95%EC%A0%95%29%EB%8B%A8%EC%9D%BC%ED%8C%90%EB%A7%A4%E3%86%8D%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD%EC%B2%B4%EA%B2%B0",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "11:44",
+   "title": "HJ중공업(097230) 소폭 상승세 +3.01%",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=HJ%EC%A4%91%EA%B3%B5%EC%97%85%28097230%29%20%EC%86%8C%ED%8F%AD%20%EC%83%81%EC%8A%B9%EC%84%B8%20%2B3.01%25",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
   },
   {
    "date": "2026-12-18",
@@ -1093,17 +1125,6 @@
   },
   {
    "date": "2026-12-18",
-   "time": "10:39",
-   "title": "(주)에이치제이중공업 (정정)단일판매ㆍ공급계약체결",
-   "source": "거래소 공시",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EC%97%90%EC%9D%B4%EC%B9%98%EC%A0%9C%EC%9D%B4%EC%A4%91%EA%B3%B5%EC%97%85%20%28%EC%A0%95%EC%A0%95%29%EB%8B%A8%EC%9D%BC%ED%8C%90%EB%A7%A4%E3%86%8D%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD%EC%B2%B4%EA%B2%B0",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-18",
    "time": "10:09",
    "title": "HD현대중공업(329180) +8.11%, HD한국조선해양 +7.25%, 삼성중공업 +5.79%, 한화오션 +4.65%, HJ중공업 +4.36%, 대한조선 +3.17%",
    "source": "인포스탁",
@@ -1112,35 +1133,19 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "09:56",
-   "title": "피지컬 인텔리전스, 로봇 AI 기술력에 2조 투자 유치",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%94%BC%EC%A7%80%EC%BB%AC%20%EC%9D%B8%ED%85%94%EB%A6%AC%EC%A0%84%EC%8A%A4%2C%20%EB%A1%9C%EB%B4%87%20AI%20%EA%B8%B0%EC%88%A0%EB%A0%A5%EC%97%90%202%EC%A1%B0%20%ED%88%AC%EC%9E%90%20%EC%9C%A0%EC%B9%98",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "09:55",
-   "title": "삼성전자, 美 테일러 투자 최대 181조로 확대…첨단 팹 3기 신설",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%2C%20%E7%BE%8E%20%ED%85%8C%EC%9D%BC%EB%9F%AC%20%ED%88%AC%EC%9E%90%20%EC%B5%9C%EB%8C%80%20181%EC%A1%B0%EB%A1%9C%20%ED%99%95%EB%8C%80%E2%80%A6%EC%B2%A8%EB%8B%A8%20%ED%8C%B9%203%EA%B8%B0%20%EC%8B%A0%EC%84%A4",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "097230",
  "name": "HJ중공업",
  "market": "KOSPI",
- "as_of": "2026-12-18",
+ "as_of": "2026-12-21",
  "disclosures": [
+  {
+   "date": "2026-12-21",
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800237",
+   "impact": "긍정"
+  },
   {
    "date": "2026-12-18",
    "title": "[기재정정]단일판매ㆍ공급계약체결",
@@ -1167,14 +1172,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-20",
-   -17843.0,
-   -1809.0,
-   19942.0,
-   10210.0,
-   0.0636
-  ],
   [
    "2026-11-23",
    2613.0,
@@ -1326,6 +1323,14 @@
    -1039.0,
    11980.0,
    0.06570000000000001
+  ],
+  [
+   "2026-12-18",
+   49739.0,
+   -14493.0,
+   -38146.0,
+   12230.0,
+   0.0662
   ]
  ],
  "tracked": true

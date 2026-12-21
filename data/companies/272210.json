@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-11",
-   48050.0
-  ],
-  [
    "2025-12-12",
    53100.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-18",
-   67000.0
+   67200.0
+  ],
+  [
+   "2026-12-21",
+   71500.0
   ]
  ],
  "price": {
-  "close": 67000.0,
-  "r1m": 0.35080645161290325,
-  "r3m": -0.1614518147684606,
-  "pos52": 0.1660727013542409,
+  "close": 71500.0,
+  "r1m": 0.5476190476190477,
+  "r3m": -0.07383419689119175,
+  "pos52": 0.19814682822523164,
   "hi52": 184000.0,
   "lo52": 43700.0,
-  "vol20": 552869.75,
-  "last_date": "2026-12-18"
+  "vol20": 568671.95,
+  "last_date": "2026-12-21"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 126576.0,
-  "per": 171.79,
-  "pbr": 3.06,
-  "dividend_yield": 0.0076,
+  "market_cap_eok": 135077.0,
+  "per": 183.33,
+  "pbr": 3.26,
+  "dividend_yield": 0.0075,
   "roe": 0.0166,
   "debt_ratio": 1.4071,
   "op_margin": 0.1192,
-  "cns_per": 116.12,
+  "cns_per": 123.92,
   "cns_eps": 577.0,
   "target": 95600.0,
   "recomm": 3.88
@@ -1074,6 +1074,39 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-21",
+   "time": "14:08",
+   "title": "오후장 기술적 분석 특징주 A(코스피)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%ED%9B%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20A%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "13:56",
+   "title": "한미정상회담 수혜주…K방산 한화에어로 10%대 급등 [줍줍리포트]",
+   "source": "서울경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EB%AF%B8%EC%A0%95%EC%83%81%ED%9A%8C%EB%8B%B4%20%EC%88%98%ED%98%9C%EC%A3%BC%E2%80%A6K%EB%B0%A9%EC%82%B0%20%ED%95%9C%ED%99%94%EC%97%90%EC%96%B4%EB%A1%9C%2010%25%EB%8C%80%20%EA%B8%89%EB%93%B1%20%5B%EC%A4%8D%EC%A4%8D%EB%A6%AC%ED%8F%AC%ED%8A%B8%5D",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "09:36",
+   "title": "조준경 속 적 위치, 팀원 지도에 바로…‘개인전장가시화체계’ 양산",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A1%B0%EC%A4%80%EA%B2%BD%20%EC%86%8D%20%EC%A0%81%20%EC%9C%84%EC%B9%98%2C%20%ED%8C%80%EC%9B%90%20%EC%A7%80%EB%8F%84%EC%97%90%20%EB%B0%94%EB%A1%9C%E2%80%A6%E2%80%98%EA%B0%9C%EC%9D%B8%EC%A0%84%EC%9E%A5%EA%B0%80%EC%8B%9C%ED%99%94%EC%B2%B4%EA%B3%84%E2%80%99%20%EC%96%91%EC%82%B0",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-18",
    "time": "13:05",
@@ -1105,45 +1138,12 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-17",
-   "time": "10:10",
-   "title": "[K-방산 대전환, 글로벌 4강으로] ④KAI 성장…미래사업엔 막대한 자본, 경영엔 정치 변수",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5BK-%EB%B0%A9%EC%82%B0%20%EB%8C%80%EC%A0%84%ED%99%98%2C%20%EA%B8%80%EB%A1%9C%EB%B2%8C%204%EA%B0%95%EC%9C%BC%EB%A1%9C%5D%20%E2%91%A3KAI%20%EC%84%B1%EC%9E%A5%E2%80%A6%EB%AF%B8%EB%9E%98%EC%82%AC%EC%97%85%EC%97%94%20%EB%A7%89%EB%8C%80%ED%95%9C%20%EC%9E%90%EB%B3%B8%2C%20%EA%B2%BD%EC%98%81%EC%97%94%20%EC%A0%95%EC%B9%98%20%EB%B3%80%EC%88%98",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-16",
-   "time": null,
-   "title": "주주명부폐쇄기간또는기준일설정",
-   "source": "DART 공시",
-   "summary": "한화시스템",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801584",
-   "impact": "중립",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "16:44",
-   "title": "한화시스템(주) 주주명부폐쇄기간 또는 기준일 설정",
-   "source": "거래소 공시",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%8B%9C%EC%8A%A4%ED%85%9C%28%EC%A3%BC%29%20%EC%A3%BC%EC%A3%BC%EB%AA%85%EB%B6%80%ED%8F%90%EC%87%84%EA%B8%B0%EA%B0%84%20%EB%98%90%EB%8A%94%20%EA%B8%B0%EC%A4%80%EC%9D%BC%20%EC%84%A4%EC%A0%95",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "272210",
  "name": "한화시스템",
  "market": "KOSPI",
- "as_of": "2026-12-18",
+ "as_of": "2026-12-21",
  "disclosures": [
   {
    "date": "2026-12-16",
@@ -1153,14 +1153,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-20",
-   85010.0,
-   -95945.0,
-   11063.0,
-   46200.0,
-   0.0964
-  ],
   [
    "2026-11-23",
    89726.0,
@@ -1312,6 +1304,14 @@
    110617.0,
    66000.0,
    0.0934
+  ],
+  [
+   "2026-12-18",
+   80031.0,
+   37790.0,
+   -116583.0,
+   67200.0,
+   0.0941
   ]
  ],
  "tracked": true

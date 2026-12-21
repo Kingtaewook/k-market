@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-11",
-   445500.0
-  ],
-  [
    "2025-12-12",
    449500.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-18",
-   252500.0
+   254500.0
+  ],
+  [
+   "2026-12-21",
+   261500.0
   ]
  ],
  "price": {
-  "close": 252500.0,
-  "r1m": 0.09307359307359309,
-  "r3m": -0.25735294117647056,
-  "pos52": 0.14673913043478262,
+  "close": 261500.0,
+  "r1m": 0.1805869074492099,
+  "r3m": -0.22747415066469723,
+  "pos52": 0.1793478260869565,
   "hi52": 488000.0,
   "lo52": 212000.0,
-  "vol20": 181692.5,
-  "last_date": "2026-12-18"
+  "vol20": 182798.5,
+  "last_date": "2026-12-21"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 178702.0,
-  "per": 5.2,
-  "pbr": 1.2,
-  "dividend_yield": 0.0646,
+  "market_cap_eok": 185072.0,
+  "per": 5.38,
+  "pbr": 1.24,
+  "dividend_yield": 0.061799999999999994,
   "roe": 0.2516,
   "debt_ratio": 1.3662999999999998,
   "op_margin": 0.1746,
-  "cns_per": 4.76,
+  "cns_per": 4.93,
   "cns_eps": 53005.0,
   "target": 437688.0,
   "recomm": 4.0
@@ -1074,6 +1074,39 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-21",
+   "time": null,
+   "title": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+   "source": "DART 공시",
+   "summary": "HD한국조선해양",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800316",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "14:14",
+   "title": "에이치디한국조선해양(주) (정정)단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+   "source": "거래소 공시",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%90%EC%9D%B4%EC%B9%98%EB%94%94%ED%95%9C%EA%B5%AD%EC%A1%B0%EC%84%A0%ED%95%B4%EC%96%91%28%EC%A3%BC%29%20%28%EC%A0%95%EC%A0%95%29%EB%8B%A8%EC%9D%BC%ED%8C%90%EB%A7%A4%E3%86%8D%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD%EC%B2%B4%EA%B2%B0%28%EC%9E%90%ED%9A%8C%EC%82%AC%EC%9D%98%20%EC%A3%BC%EC%9A%94%EA%B2%BD%EC%98%81%EC%82%AC%ED%95%AD%29",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "11:57",
+   "title": "HD한국조선해양(009540) 소폭 상승세 +3.37%",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=HD%ED%95%9C%EA%B5%AD%EC%A1%B0%EC%84%A0%ED%95%B4%EC%96%91%28009540%29%20%EC%86%8C%ED%8F%AD%20%EC%83%81%EC%8A%B9%EC%84%B8%20%2B3.37%25",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-21",
    "time": "08:08",
@@ -1098,17 +1131,6 @@
   },
   {
    "date": "2026-12-18",
-   "time": null,
-   "title": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
-   "source": "DART 공시",
-   "summary": "HD한국조선해양",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800383",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-12-18",
    "time": "16:20",
    "title": "고개드는 조선株…전문가 \"밸류 매력적\"",
    "source": "머니투데이",
@@ -1117,35 +1139,19 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "16:09",
-   "title": "코스피, 보합권 등락하다 0.06%↓…사흘만에 하락 마감(종합)",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EB%B3%B4%ED%95%A9%EA%B6%8C%20%EB%93%B1%EB%9D%BD%ED%95%98%EB%8B%A4%200.06%25%E2%86%93%E2%80%A6%EC%82%AC%ED%9D%98%EB%A7%8C%EC%97%90%20%ED%95%98%EB%9D%BD%20%EB%A7%88%EA%B0%90%28%EC%A2%85%ED%95%A9%29",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "15:46",
-   "title": "[특징주] 페루 잠수함 건조\u001a한미정상회담 기대…조선주, 강세 마감(종합)",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%8A%B9%EC%A7%95%EC%A3%BC%5D%20%ED%8E%98%EB%A3%A8%20%EC%9E%A0%EC%88%98%ED%95%A8%20%EA%B1%B4%EC%A1%B0%1A%ED%95%9C%EB%AF%B8%EC%A0%95%EC%83%81%ED%9A%8C%EB%8B%B4%20%EA%B8%B0%EB%8C%80%E2%80%A6%EC%A1%B0%EC%84%A0%EC%A3%BC%2C%20%EA%B0%95%EC%84%B8%20%EB%A7%88%EA%B0%90%28%EC%A2%85%ED%95%A9%29",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "009540",
  "name": "HD한국조선해양",
  "market": "KOSPI",
- "as_of": "2026-12-18",
+ "as_of": "2026-12-21",
  "disclosures": [
+  {
+   "date": "2026-12-21",
+   "title": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800316",
+   "impact": "긍정"
+  },
   {
    "date": "2026-12-18",
    "title": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
@@ -1172,14 +1178,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-20",
-   10361.0,
-   -6035.0,
-   -3354.0,
-   221500.0,
-   0.3319
-  ],
   [
    "2026-11-23",
    27967.0,
@@ -1331,6 +1329,14 @@
    8569.0,
    244500.0,
    0.3271
+  ],
+  [
+   "2026-12-18",
+   3054.0,
+   21626.0,
+   -24752.0,
+   254500.0,
+   0.3272
   ]
  ],
  "tracked": true

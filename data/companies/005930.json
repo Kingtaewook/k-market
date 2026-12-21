@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-11",
-   107300.0
-  ],
-  [
    "2025-12-12",
    108900.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-18",
-   178100.0
+   177800.0
+  ],
+  [
+   "2026-12-21",
+   185600.0
   ]
  ],
  "price": {
-  "close": 178100.0,
-  "r1m": -0.09317718940936859,
-  "r3m": -0.31499999999999995,
-  "pos52": 0.26798360044726055,
+  "close": 185600.0,
+  "r1m": 0.02598120508568269,
+  "r3m": -0.3250909090909091,
+  "pos52": 0.2877073906485671,
   "hi52": 374500.0,
-  "lo52": 106200.0,
-  "vol20": 17753550.5,
-  "last_date": "2026-12-18"
+  "lo52": 109300.0,
+  "vol20": 17829736.65,
+  "last_date": "2026-12-21"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 10412222.0,
-  "per": 5.6,
-  "pbr": 1.92,
-  "dividend_yield": 0.033,
+  "market_cap_eok": 10850693.0,
+  "per": 5.83,
+  "pbr": 2.0,
+  "dividend_yield": 0.0332,
   "roe": 0.4226,
   "debt_ratio": 0.2894,
   "op_margin": 0.5503,
-  "cns_per": 3.93,
+  "cns_per": 4.1,
   "cns_eps": 45308.0,
   "target": 460000.0,
   "recomm": 4.0
@@ -1076,65 +1076,61 @@
  "news": [
   {
    "date": "2026-12-21",
-   "time": "08:16",
-   "title": "[마켓뷰] 美 반도체 수출통제법 통과…코스피 불확실성 지속",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%A7%88%EC%BC%93%EB%B7%B0%5D%20%E7%BE%8E%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%88%98%EC%B6%9C%ED%86%B5%EC%A0%9C%EB%B2%95%20%ED%86%B5%EA%B3%BC%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%20%EB%B6%88%ED%99%95%EC%8B%A4%EC%84%B1%20%EC%A7%80%EC%86%8D",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-21",
-   "time": "08:15",
-   "title": "SKT “크리스마스부터 연말까지 에이닷올”…멤버십 혜택 늘렸다",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=SKT%20%E2%80%9C%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4%EB%B6%80%ED%84%B0%20%EC%97%B0%EB%A7%90%EA%B9%8C%EC%A7%80%20%EC%97%90%EC%9D%B4%EB%8B%B7%EC%98%AC%E2%80%9D%E2%80%A6%EB%A9%A4%EB%B2%84%EC%8B%AD%20%ED%98%9C%ED%83%9D%20%EB%8A%98%EB%A0%B8%EB%8B%A4",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-21",
-   "time": "08:11",
-   "title": "[굿모닝 증시]코스피 산타랠리 시험대…11일째 떠난 외국인 돌아올까",
-   "source": "아시아 경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EA%B5%BF%EB%AA%A8%EB%8B%9D%20%EC%A6%9D%EC%8B%9C%5D%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%82%B0%ED%83%80%EB%9E%A0%EB%A6%AC%20%EC%8B%9C%ED%97%98%EB%8C%80%E2%80%A611%EC%9D%BC%EC%A7%B8%20%EB%96%A0%EB%82%9C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EB%8F%8C%EC%95%84%EC%98%AC%EA%B9%8C",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-21",
-   "time": "08:10",
-   "title": "“삼전닉스, 이익 60~70% 감소까지 선반영…반등 가능”",
-   "source": "이데일리",
-   "summary": "삼성전자(005930)와 SK하이닉스(000660)의 주가가 시장 예상치 대비 60~70%의 이익 감소 가능성까지 반영하고 있다는 분석이 나왔다. 향후 실적 추정치가 하향 조정되더라도 그 폭이 주가에 반영된 수준보다 작다면 오히려 반등의 계기가 될 수...",
-   "url": "https://n.news.naver.com/mnews/article/018/0006428428",
+   "time": "15:47",
+   "title": "단일 레버리지 상폐 수순?…이찬진 거듭 반성·후회",
+   "source": "데일리안",
+   "summary": "이찬진 금융감독원장이 삼성전자·SK하이닉스 단일종목 레버리지·인버스 상품(이하 단일종목 레버리지) 출시를 막지 못한 데 대해 거듭 반성하고 후회한다고 밝혔다. 이 원장은 21일 여의도 금감원 본원에서 진행된 송년 기자간담회에서 \"정책...",
+   "url": "https://n.news.naver.com/mnews/article/119/0003168842",
    "impact": "중립",
    "auto": true
   },
   {
    "date": "2026-12-21",
-   "time": "08:07",
-   "title": "[전날 애프터마켓] '유증' 아이텍·'회생 불똥' 대동기어 휘청…삼성E&A·현대모비스 강세",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%A0%84%EB%82%A0%20%EC%95%A0%ED%94%84%ED%84%B0%EB%A7%88%EC%BC%93%5D%20%27%EC%9C%A0%EC%A6%9D%27%20%EC%95%84%EC%9D%B4%ED%85%8D%C2%B7%27%ED%9A%8C%EC%83%9D%20%EB%B6%88%EB%98%A5%27%20%EB%8C%80%EB%8F%99%EA%B8%B0%EC%96%B4%20%ED%9C%98%EC%B2%AD%E2%80%A6%EC%82%BC%EC%84%B1E%26A%C2%B7%ED%98%84%EB%8C%80%EB%AA%A8%EB%B9%84%EC%8A%A4%20%EA%B0%95%EC%84%B8",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
+   "time": "15:45",
+   "title": "이찬진 \"레버리지 ETF 도입, 지금도 후회\"‥본인 ETF는 \"제로베이스 비...",
+   "source": "MBC",
+   "summary": "이찬진 금융감독원장이 삼성전자와 SK하이닉스 단일종목 레버리지 ETF 도입을 막지 못한 걸 지금도 후회한다고 말했습니다. 이 원장은 오늘 출입기자단 송년간담회에서 지난 6월, 이 상품의 도입을 드러누워서라도 막아야 했다며 후회한 발언에 대해...",
+   "url": "https://n.news.naver.com/mnews/article/214/0001543495",
+   "impact": "중립",
+   "auto": true
   },
   {
    "date": "2026-12-21",
-   "time": "08:07",
-   "title": "[모닝 리포트] \"코스피, 연말 관망세 속 회복세 지속\"",
-   "source": "뉴스핌",
+   "time": "15:44",
+   "title": "“이재용 회장 새 차 뽑았대”…삼성 배터리 품은 GV90 선택에 현대차...",
+   "source": "서울경제",
+   "summary": "이재용 삼성전자 회장이 삼성SDI의 배터리를 탑재한 현대자동차의 최고급 전기 스포츠유틸리티차량(SUV) 제네시스 GV90을 구매한 것으로 알려졌다. 삼성과 현대차그룹의 미래 모빌리티 협력에 관심이 쏠리는 가운데 현대차 주가는 15% 넘게...",
+   "url": "https://n.news.naver.com/mnews/article/011/0004695086",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-21",
+   "time": "15:43",
+   "title": "현대차 끌고 삼전 밀고…코스피 5200선 탈환",
+   "source": "SBS Biz",
+   "summary": "코스피가 5200선을 회복해 연말 산타 랠리 기대감을 키우고 있습니다. 현대차그룹주 등 반도체 외 종목들이 강세를 보였는데요. 하락하던 반도체주에도 훈풍이 번지면서 지수 상승폭이 확대됐습니다. 최윤하 기자, 코스피가 2% 넘게 올랐다고요?...",
+   "url": "https://n.news.naver.com/mnews/article/374/0000550563",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-21",
+   "time": "15:41",
+   "title": "[속보] 코스피, 2.72% 오른 5,290선 마감",
+   "source": "YTN",
+   "summary": "코스피, 2.72% 오른 5,290선 마감 삼성전자, 4.2% 오른 18만5,600원 마감 SK하이닉스, 1.8% 오른 124만7천 원 마감 코스닥, 1.64% 오른 759선 마감 원·달러 환율, 5.7원 내린 1,332.4원(15:30 기준) ▶ 자세한 뉴스 잠시 뒤 이어집니다.",
+   "url": "https://n.news.naver.com/mnews/article/052/0002449866",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-21",
+   "time": "15:41",
+   "title": "오늘의 인기검색 20종목",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%AA%A8%EB%8B%9D%20%EB%A6%AC%ED%8F%AC%ED%8A%B8%5D%20%22%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%97%B0%EB%A7%90%20%EA%B4%80%EB%A7%9D%EC%84%B8%20%EC%86%8D%20%ED%9A%8C%EB%B3%B5%EC%84%B8%20%EC%A7%80%EC%86%8D%22",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EB%8A%98%EC%9D%98%20%EC%9D%B8%EA%B8%B0%EA%B2%80%EC%83%89%2020%EC%A2%85%EB%AA%A9",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
@@ -1143,7 +1139,7 @@
  "code": "005930",
  "name": "삼성전자",
  "market": "KOSPI",
- "as_of": "2026-12-18",
+ "as_of": "2026-12-21",
  "disclosures": [
   {
    "date": "2026-12-18",
@@ -1153,14 +1149,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-20",
-   -2299994.0,
-   -1915397.0,
-   4051865.0,
-   180900.0,
-   0.4585
-  ],
   [
    "2026-11-23",
    -45179.0,
@@ -1311,6 +1299,14 @@
    1899607.0,
    338497.0,
    180800.0,
+   0.4561
+  ],
+  [
+   "2026-12-18",
+   -388332.0,
+   -315112.0,
+   548596.0,
+   177800.0,
    0.4561
   ]
  ],

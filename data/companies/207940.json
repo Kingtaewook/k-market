@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-11",
-   1656152.0
-  ],
-  [
    "2025-12-12",
    1678975.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-18",
-   1377000.0
+   1381000.0
+  ],
+  [
+   "2026-12-21",
+   1365000.0
   ]
  ],
  "price": {
-  "close": 1377000.0,
-  "r1m": -0.0007256894049346707,
-  "r3m": -0.008089437629211327,
-  "pos52": 0.2762551965184543,
+  "close": 1365000.0,
+  "r1m": 0.021706586826347296,
+  "r3m": -0.01953671852946315,
+  "pos52": 0.26165139758355804,
   "hi52": 1971704.0,
   "lo52": 1150000.0,
-  "vol20": 63998.85,
-  "last_date": "2026-12-18"
+  "vol20": 65778.7,
+  "last_date": "2026-12-21"
  },
  "quarters": [
   {
@@ -1059,13 +1059,13 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 668684.0,
-  "per": 37.43,
-  "pbr": 7.39,
+  "market_cap_eok": 662857.0,
+  "per": 37.1,
+  "pbr": 7.32,
   "roe": 0.1726,
   "debt_ratio": 0.4581,
   "op_margin": 0.42950000000000005,
-  "cns_per": 35.16,
+  "cns_per": 34.85,
   "cns_eps": 39168.0,
   "target": 1944444.0,
   "recomm": 4.0
@@ -1074,65 +1074,68 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-20",
-   "time": "07:00",
-   "title": "빅파마가 따지는 ‘탄소 성적표’…삼바는 무엇이 다른가 [왜 '삼바'인...",
-   "source": "이코노미스트",
-   "summary": "글로벌 위탁개발생산(CDMO) 시장에서 입지를 굳힌 삼성바이오로직스가 이제는 ‘탄소 성적표’로 격차 벌리기에 나섰다. 글로벌 대형 제약사(빅파마)들이 협력사 선정과 계약 유지의 핵심 잣대로 ‘공장 밖 탄소배출(스코프 3)’ 관리 역량을 본격...",
-   "url": "https://n.news.naver.com/mnews/article/243/0000107385",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-20",
-   "time": "06:01",
-   "title": "중국 떠나는 빅파마…삼바로 향하는 이유 '셋' [왜 ‘삼바’인가]①",
-   "source": "이코노미스트",
-   "summary": "삼성바이오로직스가 순수 위탁개발생산(CDMO) 전환 1년 만에 글로벌 바이오 공급망 재편의 핵심 축으로 부상했다. 바이오시밀러 사업 분리로 이해상충 우려를 낮추고, 존 림 대표가 추진해 온 생산능력 확대와 해외 거점 확보에 속도를 내면서다....",
-   "url": "https://n.news.naver.com/mnews/article/243/0000107384",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-18",
-   "time": null,
-   "title": "특수관계인과의보험거래",
-   "source": "DART 공시",
-   "summary": "삼성바이오로직스",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000375",
-   "impact": "중립",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "18:35",
-   "title": "18일, 거래소 기관 순매도상위에 전기,전자 업종 3종목",
-   "source": "한국경제신문",
+   "date": "2026-12-21",
+   "time": "14:18",
+   "title": "삼전닉스 반등에 코스피 2%대 상승",
+   "source": "아시아 경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=18%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EA%B8%B0%EA%B4%80%20%EC%88%9C%EB%A7%A4%EB%8F%84%EC%83%81%EC%9C%84%EC%97%90%20%EC%A0%84%EA%B8%B0%2C%EC%A0%84%EC%9E%90%20%EC%97%85%EC%A2%85%203%EC%A2%85%EB%AA%A9",
-   "impact": "주의",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4%20%EB%B0%98%EB%93%B1%EC%97%90%20%EC%BD%94%EC%8A%A4%ED%94%BC%202%25%EB%8C%80%20%EC%83%81%EC%8A%B9",
+   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-18",
-   "time": "16:23",
-   "title": "[단독] 삼성바이오, 폴리펩타이드 EU 간이심사 착수…인수 시점 변수",
-   "source": "블로터",
-   "summary": "삼성바이오로직스가 스위스 폴리펩타이드그룹 인수를 위한 유럽연합(EU)의 기업결합심사에 들어갔다. 경쟁 제한 우려가 적은 거래를 대상으로 하는 간이 절차가 적용됐다. 통상적인 심사 일정으로는 내년 초 거래 종결에 무게가 실린다. 기존 주력...",
-   "url": "https://n.news.naver.com/mnews/article/293/0000095061",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-18",
-   "time": "16:09",
-   "title": "코스피, 보합권 등락하다 0.06%↓…사흘만에 하락 마감(종합)",
+   "date": "2026-12-21",
+   "time": "11:26",
+   "title": "코스피, 장중 1% 안팎 강세…외국인 매도 지속에 상승 제약",
    "source": "연합뉴스",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EB%B3%B4%ED%95%A9%EA%B6%8C%20%EB%93%B1%EB%9D%BD%ED%95%98%EB%8B%A4%200.06%25%E2%86%93%E2%80%A6%EC%82%AC%ED%9D%98%EB%A7%8C%EC%97%90%20%ED%95%98%EB%9D%BD%20%EB%A7%88%EA%B0%90%28%EC%A2%85%ED%95%A9%29",
-   "impact": "주의",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%EC%A4%91%201%25%20%EC%95%88%ED%8C%8E%20%EA%B0%95%EC%84%B8%E2%80%A6%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EB%A7%A4%EB%8F%84%20%EC%A7%80%EC%86%8D%EC%97%90%20%EC%83%81%EC%8A%B9%20%EC%A0%9C%EC%95%BD",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "09:40",
+   "title": "양 시장 상승 출발… 외국인 매수세 귀환은 아직",
+   "source": "아시아 경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%96%91%20%EC%8B%9C%EC%9E%A5%20%EC%83%81%EC%8A%B9%20%EC%B6%9C%EB%B0%9C%E2%80%A6%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EB%A7%A4%EC%88%98%EC%84%B8%20%EA%B7%80%ED%99%98%EC%9D%80%20%EC%95%84%EC%A7%81",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "09:23",
+   "title": "코스피 5200·코스닥 760 공방…美 훈풍에 상승출발",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%205200%C2%B7%EC%BD%94%EC%8A%A4%EB%8B%A5%20760%20%EA%B3%B5%EB%B0%A9%E2%80%A6%E7%BE%8E%20%ED%9B%88%ED%92%8D%EC%97%90%20%EC%83%81%EC%8A%B9%EC%B6%9C%EB%B0%9C",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "09:18",
+   "title": "코스피, 개인·기관 '사자'에 장 초반 5200선 돌파…코스닥은 2%대 급등",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EA%B0%9C%EC%9D%B8%C2%B7%EA%B8%B0%EA%B4%80%20%27%EC%82%AC%EC%9E%90%27%EC%97%90%20%EC%9E%A5%20%EC%B4%88%EB%B0%98%205200%EC%84%A0%20%EB%8F%8C%ED%8C%8C%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%202%25%EB%8C%80%20%EA%B8%89%EB%93%B1",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "09:11",
+   "title": "코스피, 1%대 상승해 5200선 회복…코스닥도 오름세",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%201%25%EB%8C%80%20%EC%83%81%EC%8A%B9%ED%95%B4%205200%EC%84%A0%20%ED%9A%8C%EB%B3%B5%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EB%8F%84%20%EC%98%A4%EB%A6%84%EC%84%B8",
+   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1140,7 +1143,7 @@
  "code": "207940",
  "name": "삼성바이오로직스",
  "market": "KOSPI",
- "as_of": "2026-12-18",
+ "as_of": "2026-12-21",
  "disclosures": [
   {
    "date": "2026-12-18",
@@ -1174,14 +1177,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-20",
-   7176.0,
-   -3128.0,
-   -3943.0,
-   1336000.0,
-   0.1255
-  ],
   [
    "2026-11-23",
    -11890.0,
@@ -1333,6 +1328,14 @@
    1294.0,
    1404000.0,
    0.1243
+  ],
+  [
+   "2026-12-18",
+   -5008.0,
+   -8112.0,
+   13145.0,
+   1381000.0,
+   0.1241
   ]
  ],
  "tracked": true

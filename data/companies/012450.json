@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-11",
-   904000.0
-  ],
-  [
    "2025-12-12",
    961000.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-18",
-   627000.0
+   631000.0
+  ],
+  [
+   "2026-12-21",
+   699000.0
   ]
  ],
  "price": {
-  "close": 627000.0,
-  "r1m": -0.009478672985781977,
-  "r3m": -0.42582417582417587,
-  "pos52": 0.05514705882352941,
+  "close": 699000.0,
+  "r1m": 0.15920398009950243,
+  "r3m": -0.34916201117318435,
+  "pos52": 0.1213235294117647,
   "hi52": 1655000.0,
   "lo52": 567000.0,
-  "vol20": 138901.5,
-  "last_date": "2026-12-18"
+  "vol20": 144227.4,
+  "last_date": "2026-12-21"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 323303.0,
-  "per": 22.11,
-  "pbr": 2.9,
-  "dividend_yield": 0.011000000000000001,
+  "market_cap_eok": 360428.0,
+  "per": 24.64,
+  "pbr": 3.23,
+  "dividend_yield": 0.011200000000000002,
   "roe": 0.1452,
   "debt_ratio": 2.0522,
   "op_margin": 0.0747,
-  "cns_per": 20.31,
+  "cns_per": 22.65,
   "cns_eps": 30866.0,
   "target": 1189000.0,
   "recomm": 4.0
@@ -1075,67 +1075,66 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-19",
-   "time": "10:12",
-   "title": "日 금리 1.5%에도 엔캐리 청산 없었다…미일 금리차 여전",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E6%97%A5%20%EA%B8%88%EB%A6%AC%201.5%25%EC%97%90%EB%8F%84%20%EC%97%94%EC%BA%90%EB%A6%AC%20%EC%B2%AD%EC%82%B0%20%EC%97%86%EC%97%88%EB%8B%A4%E2%80%A6%EB%AF%B8%EC%9D%BC%20%EA%B8%88%EB%A6%AC%EC%B0%A8%20%EC%97%AC%EC%A0%84",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-19",
-   "time": "10:12",
-   "title": "삼성전자, D램 왕좌 탈환…점유율 38%로 하이닉스 제쳐",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%2C%20D%EB%9E%A8%20%EC%99%95%EC%A2%8C%20%ED%83%88%ED%99%98%E2%80%A6%EC%A0%90%EC%9C%A0%EC%9C%A8%2038%25%EB%A1%9C%20%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%20%EC%A0%9C%EC%B3%90",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-19",
-   "time": "10:11",
-   "title": "K뷰티 M&A 규모 지난해 3.6조원 역대 최대",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=K%EB%B7%B0%ED%8B%B0%20M%26A%20%EA%B7%9C%EB%AA%A8%20%EC%A7%80%EB%82%9C%ED%95%B4%203.6%EC%A1%B0%EC%9B%90%20%EC%97%AD%EB%8C%80%20%EC%B5%9C%EB%8C%80",
+   "date": "2026-12-21",
+   "time": null,
+   "title": "단일판매ㆍ공급계약체결",
+   "source": "DART 공시",
+   "summary": "한화에어로스페이스",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800290",
    "impact": "긍정",
    "auto": true,
-   "kind": "뉴스"
+   "kind": "공시"
   },
   {
-   "date": "2026-12-19",
-   "time": "10:11",
-   "title": "반도체에 달린 성장률 3.7%…“내년 금리 최소 1번 더 인상”",
+   "date": "2026-12-21",
+   "time": "15:40",
+   "title": "한화에어로, 차륜형 대공포 ‘천호’ 3차 양산계약… 8612억 규모",
    "source": "서울경제",
+   "summary": "한화에어로스페이스(012450)가 국산 30㎜ 차륜형 대공포 ‘천호’ 3차 양산에 들어간다. 한화에어로스페이스는 21일 방위사업청과 8612억 원 규모의 30㎜ 차륜형 대공포 3차 양산계약을 체결했다고 공시했다. 계약 기간은 이번 달부터 2032년...",
+   "url": "https://n.news.naver.com/mnews/article/011/0004695084",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-21",
+   "time": "15:40",
+   "title": "LIG D&A, 내부 감사조직 감사위원회 직속으로 개편",
+   "source": "뉴스핌",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B0%98%EB%8F%84%EC%B2%B4%EC%97%90%20%EB%8B%AC%EB%A6%B0%20%EC%84%B1%EC%9E%A5%EB%A5%A0%203.7%25%E2%80%A6%E2%80%9C%EB%82%B4%EB%85%84%20%EA%B8%88%EB%A6%AC%20%EC%B5%9C%EC%86%8C%201%EB%B2%88%20%EB%8D%94%20%EC%9D%B8%EC%83%81%E2%80%9D",
+   "url": "https://search.naver.com/search.naver?where=news&query=LIG%20D%26A%2C%20%EB%82%B4%EB%B6%80%20%EA%B0%90%EC%82%AC%EC%A1%B0%EC%A7%81%20%EA%B0%90%EC%82%AC%EC%9C%84%EC%9B%90%ED%9A%8C%20%EC%A7%81%EC%86%8D%EC%9C%BC%EB%A1%9C%20%EA%B0%9C%ED%8E%B8",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-19",
-   "time": "05:30",
-   "title": "일주일새 100% 뛴 주식이…반도체주도 웃었다 [김근희의 증시 랩업]",
-   "source": "머니투데이",
+   "date": "2026-12-21",
+   "time": "15:32",
+   "title": "한화에어로, 8612억 차륜형 대공포 '천호' 양산계약",
+   "source": "파이낸셜",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%BC%EC%A3%BC%EC%9D%BC%EC%83%88%20100%25%20%EB%9B%B4%20%EC%A3%BC%EC%8B%9D%EC%9D%B4%E2%80%A6%EB%B0%98%EB%8F%84%EC%B2%B4%EC%A3%BC%EB%8F%84%20%EC%9B%83%EC%97%88%EB%8B%A4%20%5B%EA%B9%80%EA%B7%BC%ED%9D%AC%EC%9D%98%20%EC%A6%9D%EC%8B%9C%20%EB%9E%A9%EC%97%85%5D",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%97%90%EC%96%B4%EB%A1%9C%2C%208612%EC%96%B5%20%EC%B0%A8%EB%A5%9C%ED%98%95%20%EB%8C%80%EA%B3%B5%ED%8F%AC%20%27%EC%B2%9C%ED%98%B8%27%20%EC%96%91%EC%82%B0%EA%B3%84%EC%95%BD",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-18",
-   "time": "17:17",
-   "title": "증시요약(8) - 기술적 분석 특징주 B(코스피)",
-   "source": "인포스탁",
+   "date": "2026-12-21",
+   "time": "15:07",
+   "title": "한화에어로, 8612억원 규모 '천호' 3차 양산…대드론 방공망 강화",
+   "source": "뉴스핌",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%8B%9C%EC%9A%94%EC%95%BD%288%29%20-%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%97%90%EC%96%B4%EB%A1%9C%2C%208612%EC%96%B5%EC%9B%90%20%EA%B7%9C%EB%AA%A8%20%27%EC%B2%9C%ED%98%B8%27%203%EC%B0%A8%20%EC%96%91%EC%82%B0%E2%80%A6%EB%8C%80%EB%93%9C%EB%A1%A0%20%EB%B0%A9%EA%B3%B5%EB%A7%9D%20%EA%B0%95%ED%99%94",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "14:57",
+   "title": "한화에어로스페이스, 8천612억원 규모 대공포 '천호' 3차 양산",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%97%90%EC%96%B4%EB%A1%9C%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4%2C%208%EC%B2%9C612%EC%96%B5%EC%9B%90%20%EA%B7%9C%EB%AA%A8%20%EB%8C%80%EA%B3%B5%ED%8F%AC%20%27%EC%B2%9C%ED%98%B8%27%203%EC%B0%A8%20%EC%96%91%EC%82%B0",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
@@ -1144,48 +1143,16 @@
  "code": "012450",
  "name": "한화에어로스페이스",
  "market": "KOSPI",
- "as_of": "2026-12-18",
+ "as_of": "2026-12-21",
  "disclosures": [
   {
-   "date": "2026-12-15",
-   "title": "한화에어로스페이스(주) 기타 경영사항(자율공시)(배당기준일 안내)",
-   "id": 227312374
-  },
-  {
-   "date": "2026-12-15",
-   "title": "한화에어로스페이스(주) 주주명부폐쇄기간 또는 기준일 설정",
-   "id": 227247667
-  },
-  {
-   "date": "2026-12-09",
-   "title": "한화에어로스페이스(주) 풍문 또는 보도에 대한 해명(미확정)",
-   "id": 219277052
-  },
-  {
-   "date": "2026-12-04",
-   "title": "한화에어로스페이스(주) (정정)단일판매ㆍ공급계약체결",
-   "id": 214806186
-  },
-  {
-   "date": "2026-12-03",
-   "title": "한화에어로스페이스(주) 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(상승)",
-   "id": 213050801
-  },
-  {
-   "date": "2026-12-01",
-   "title": "한화에어로스페이스(주) (정정)생산중단",
-   "id": 208819184
+   "date": "2026-12-21",
+   "title": "단일판매ㆍ공급계약체결",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800290",
+   "impact": "긍정"
   }
  ],
  "flows": [
-  [
-   "2026-11-20",
-   -33462.0,
-   35397.0,
-   -1925.0,
-   603000.0,
-   0.4486
-  ],
   [
    "2026-11-23",
    2770.0,
@@ -1337,6 +1304,14 @@
    27386.0,
    639000.0,
    0.45039999999999997
+  ],
+  [
+   "2026-12-18",
+   11354.0,
+   -13943.0,
+   2530.0,
+   631000.0,
+   0.45049999999999996
   ]
  ],
  "tracked": true

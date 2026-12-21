@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-11",
-   20850.0
-  ],
-  [
    "2025-12-12",
    21450.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-18",
-   26300.0
+   26350.0
+  ],
+  [
+   "2026-12-21",
+   26500.0
   ]
  ],
  "price": {
-  "close": 26300.0,
-  "r1m": 0.019379844961240345,
-  "r3m": 0.11914893617021272,
-  "pos52": 0.5882352941176471,
+  "close": 26500.0,
+  "r1m": 0.0950413223140496,
+  "r3m": 0.14470842332613398,
+  "pos52": 0.6,
   "hi52": 33300.0,
   "lo52": 16300.0,
-  "vol20": 103344.15,
-  "last_date": "2026-12-18"
+  "vol20": 104683.0,
+  "last_date": "2026-12-21"
  },
  "quarters": [
   {
@@ -1059,8 +1059,8 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 2345.0,
-  "per": 2.21,
+  "market_cap_eok": 2363.0,
+  "per": 2.23,
   "pbr": 0.23,
   "dividend_yield": 0.026600000000000002,
   "roe": 0.111,
@@ -1072,6 +1072,28 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-21",
+   "time": "09:26",
+   "title": "계룡건설(013580) 소폭 상승세 +3.42%",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B3%84%EB%A3%A1%EA%B1%B4%EC%84%A4%28013580%29%20%EC%86%8C%ED%8F%AD%20%EC%83%81%EC%8A%B9%EC%84%B8%20%2B3.42%25",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "08:34",
+   "title": "증권사 신규추천 종목",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EA%B6%8C%EC%82%AC%20%EC%8B%A0%EA%B7%9C%EC%B6%94%EC%B2%9C%20%EC%A2%85%EB%AA%A9",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-20",
    "time": "09:01",
@@ -1113,34 +1135,12 @@
    "impact": "긍정",
    "auto": true,
    "kind": "공시"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "17:21",
-   "title": "계룡건설산업(주) (정정)단일판매ㆍ공급계약체결",
-   "source": "거래소 공시",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B3%84%EB%A3%A1%EA%B1%B4%EC%84%A4%EC%82%B0%EC%97%85%28%EC%A3%BC%29%20%28%EC%A0%95%EC%A0%95%29%EB%8B%A8%EC%9D%BC%ED%8C%90%EB%A7%A4%E3%86%8D%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD%EC%B2%B4%EA%B2%B0",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "14:15",
-   "title": "계룡건설 수주공시 - 남양주왕숙 S-8BL 아파트 건설공사 13공구 959.7억원 (매출액대비 3.32 %)",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B3%84%EB%A3%A1%EA%B1%B4%EC%84%A4%20%EC%88%98%EC%A3%BC%EA%B3%B5%EC%8B%9C%20-%20%EB%82%A8%EC%96%91%EC%A3%BC%EC%99%95%EC%88%99%20S-8BL%20%EC%95%84%ED%8C%8C%ED%8A%B8%20%EA%B1%B4%EC%84%A4%EA%B3%B5%EC%82%AC%2013%EA%B3%B5%EA%B5%AC%20959.7%EC%96%B5%EC%9B%90%20%28%EB%A7%A4%EC%B6%9C%EC%95%A1%EB%8C%80%EB%B9%84%203.32%20%25%29",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "013580",
  "name": "계룡건설",
  "market": "KOSPI",
- "as_of": "2026-12-18",
+ "as_of": "2026-12-21",
  "disclosures": [
   {
    "date": "2026-12-18",
@@ -1168,14 +1168,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-20",
-   -10680.0,
-   51.0,
-   -10607.0,
-   24200.0,
-   0.107
-  ],
   [
    "2026-11-23",
    -13003.0,
@@ -1327,6 +1319,14 @@
    -2660.0,
    26550.0,
    0.1165
+  ],
+  [
+   "2026-12-18",
+   12643.0,
+   564.0,
+   -13207.0,
+   26350.0,
+   0.1176
   ]
  ],
  "tracked": true

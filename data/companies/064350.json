@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-11",
-   179200.0
-  ],
-  [
    "2025-12-12",
    186400.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-18",
-   67600.0
+   68000.0
+  ],
+  [
+   "2026-12-21",
+   70000.0
   ]
  ],
  "price": {
-  "close": 67600.0,
-  "r1m": 0.007451564828613977,
-  "r3m": -0.4526315789473684,
-  "pos52": 0.04837993786063027,
+  "close": 70000.0,
+  "r1m": 0.14754098360655732,
+  "r3m": -0.41908713692946054,
+  "pos52": 0.05903240124278739,
   "hi52": 282000.0,
   "lo52": 56700.0,
-  "vol20": 430244.15,
-  "last_date": "2026-12-18"
+  "vol20": 419254.85,
+  "last_date": "2026-12-21"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 73780.0,
-  "per": 9.39,
-  "pbr": 2.06,
-  "dividend_yield": 0.0088,
+  "market_cap_eok": 76400.0,
+  "per": 9.72,
+  "pbr": 2.14,
+  "dividend_yield": 0.0089,
   "roe": 0.243,
   "debt_ratio": 1.4816,
   "op_margin": 0.1525,
-  "cns_per": 9.33,
+  "cns_per": 9.66,
   "cns_eps": 7247.0,
   "target": 150410.0,
   "recomm": 4.0
@@ -1074,6 +1074,39 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-21",
+   "time": null,
+   "title": "약관에의한금융거래시계열금융회사의거래상대방의공시",
+   "source": "DART 공시",
+   "summary": "현대로템",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000126",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "15:18",
+   "title": "현대모비스, 소화전 1000개 새 단장…지역사회 안전 지킨다",
+   "source": "딜사이트",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%98%84%EB%8C%80%EB%AA%A8%EB%B9%84%EC%8A%A4%2C%20%EC%86%8C%ED%99%94%EC%A0%84%201000%EA%B0%9C%20%EC%83%88%20%EB%8B%A8%EC%9E%A5%E2%80%A6%EC%A7%80%EC%97%AD%EC%82%AC%ED%9A%8C%20%EC%95%88%EC%A0%84%20%EC%A7%80%ED%82%A8%EB%8B%A4",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "13:56",
+   "title": "한미정상회담 수혜주…K방산 한화에어로 10%대 급등 [줍줍리포트]",
+   "source": "서울경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EB%AF%B8%EC%A0%95%EC%83%81%ED%9A%8C%EB%8B%B4%20%EC%88%98%ED%98%9C%EC%A3%BC%E2%80%A6K%EB%B0%A9%EC%82%B0%20%ED%95%9C%ED%99%94%EC%97%90%EC%96%B4%EB%A1%9C%2010%25%EB%8C%80%20%EA%B8%89%EB%93%B1%20%5B%EC%A4%8D%EC%A4%8D%EB%A6%AC%ED%8F%AC%ED%8A%B8%5D",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-21",
    "time": "08:08",
@@ -1106,45 +1139,19 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-20",
-   "time": "17:39",
-   "title": "K방산 남미 최대 파트너 ‘페루’…잠수함·K2 본계약 ‘엘니뇨’에 묶였다",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=K%EB%B0%A9%EC%82%B0%20%EB%82%A8%EB%AF%B8%20%EC%B5%9C%EB%8C%80%20%ED%8C%8C%ED%8A%B8%EB%84%88%20%E2%80%98%ED%8E%98%EB%A3%A8%E2%80%99%E2%80%A6%EC%9E%A0%EC%88%98%ED%95%A8%C2%B7K2%20%EB%B3%B8%EA%B3%84%EC%95%BD%20%E2%80%98%EC%97%98%EB%8B%88%EB%87%A8%E2%80%99%EC%97%90%20%EB%AC%B6%EC%98%80%EB%8B%A4",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-20",
-   "time": "08:14",
-   "title": "지하철 역에서 ‘청록색 띠’ 따라갔더니…교통약자 이동시간 10분→4분",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A7%80%ED%95%98%EC%B2%A0%20%EC%97%AD%EC%97%90%EC%84%9C%20%E2%80%98%EC%B2%AD%EB%A1%9D%EC%83%89%20%EB%9D%A0%E2%80%99%20%EB%94%B0%EB%9D%BC%EA%B0%94%EB%8D%94%EB%8B%88%E2%80%A6%EA%B5%90%ED%86%B5%EC%95%BD%EC%9E%90%20%EC%9D%B4%EB%8F%99%EC%8B%9C%EA%B0%84%2010%EB%B6%84%E2%86%924%EB%B6%84",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-20",
-   "time": "07:01",
-   "title": "軍 '로봇개' 입찰 3파전 예고…라이온로보틱스, 현대로템·LIG에 도전장",
-   "source": "아이뉴스24",
-   "summary": "현대로템과 LIG 디펜스&에어로스페이스(LIG D&A)의 2파전으로 예상됐던 군 다족보행로봇 도입 사업에 로봇 스타트업 라이온로보틱스가 뛰어든다. 한화와의 투자 협상이 결렬된 뒤 독자 개발한 사족보행로봇 '라이보 3.0'으로 두 방산 대기업에...",
-   "url": "https://n.news.naver.com/mnews/article/031/0001085510",
-   "impact": "중립",
-   "auto": true
   }
  ],
  "code": "064350",
  "name": "현대로템",
  "market": "KOSPI",
- "as_of": "2026-12-18",
+ "as_of": "2026-12-21",
  "disclosures": [
+  {
+   "date": "2026-12-21",
+   "title": "약관에의한금융거래시계열금융회사의거래상대방의공시",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000126",
+   "impact": "중립"
+  },
   {
    "date": "2026-12-18",
    "title": "단일판매ㆍ공급계약체결",
@@ -1153,14 +1160,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-20",
-   -44369.0,
-   17765.0,
-   26099.0,
-   61000.0,
-   0.39189999999999997
-  ],
   [
    "2026-11-23",
    20973.0,
@@ -1312,6 +1311,14 @@
    14512.0,
    68900.0,
    0.3865
+  ],
+  [
+   "2026-12-18",
+   -47896.0,
+   -14313.0,
+   62293.0,
+   68000.0,
+   0.386
   ]
  ],
  "tracked": true

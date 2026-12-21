@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-11",
-   113100.0
-  ],
-  [
    "2025-12-12",
    114100.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-18",
-   53000.0
+   54500.0
+  ],
+  [
+   "2026-12-21",
+   52000.0
   ]
  ],
  "price": {
-  "close": 53000.0,
-  "r1m": 0.17647058823529416,
-  "r3m": -0.3652694610778443,
-  "pos52": 0.1170858629661752,
+  "close": 52000.0,
+  "r1m": 0.24105011933174225,
+  "r3m": -0.36969696969696975,
+  "pos52": 0.10841283607979185,
   "hi52": 154800.0,
   "lo52": 39500.0,
-  "vol20": 865927.4,
-  "last_date": "2026-12-18"
+  "vol20": 858635.0,
+  "last_date": "2026-12-21"
  },
  "quarters": [
   {
@@ -1059,13 +1059,13 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 162399.0,
-  "per": 8.33,
-  "pbr": 2.19,
+  "market_cap_eok": 159335.0,
+  "per": 8.17,
+  "pbr": 2.14,
   "roe": 0.3023,
   "debt_ratio": 1.7412,
   "op_margin": 0.1423,
-  "cns_per": 9.57,
+  "cns_per": 9.39,
   "cns_eps": 5539.0,
   "target": 93864.0,
   "recomm": 4.0
@@ -1075,64 +1075,65 @@
  "news": [
   {
    "date": "2026-12-21",
-   "time": "07:00",
-   "title": "\"생산능력 50% 늘렸는데 일감이 없다\"…한화오션 특수선 적자 장기화 걱정",
-   "source": "인베스트조선",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%22%EC%83%9D%EC%82%B0%EB%8A%A5%EB%A0%A5%2050%25%20%EB%8A%98%EB%A0%B8%EB%8A%94%EB%8D%B0%20%EC%9D%BC%EA%B0%90%EC%9D%B4%20%EC%97%86%EB%8B%A4%22%E2%80%A6%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98%20%ED%8A%B9%EC%88%98%EC%84%A0%20%EC%A0%81%EC%9E%90%20%EC%9E%A5%EA%B8%B0%ED%99%94%20%EA%B1%B1%EC%A0%95",
-   "impact": "주의",
+   "time": null,
+   "title": "동일인등출자계열회사와의상품ㆍ용역거래",
+   "source": "DART 공시",
+   "summary": "한화오션",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000213",
+   "impact": "중립",
    "auto": true,
-   "kind": "뉴스"
+   "kind": "공시"
   },
   {
    "date": "2026-12-21",
-   "time": "00:34",
-   "title": "고래 생존 위협하는 바닷속 소음… ‘조용한 선박’ 만드는 조선업계",
-   "source": "조선일보",
-   "summary": "HD현대·한화오션 관련 기술 개발 글로벌 규제 도입 움직임에 대응 요즘 국내·외 조선업계가 운항 중 선박 소음을 줄이는 기술 개발에 나서고 있다. 인적 없는 망망대해를 항해하는 배가 왜 소음 줄이기에 나설까. 다름 아닌 바닷속 고래 등 해양...",
-   "url": "https://n.news.naver.com/mnews/article/023/0004016490",
+   "time": null,
+   "title": "약관에의한금융거래시계열금융회사의거래상대방의공시",
+   "source": "DART 공시",
+   "summary": "한화오션",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000208",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-21",
+   "time": null,
+   "title": "특수관계인과의보험거래",
+   "source": "DART 공시",
+   "summary": "한화오션",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000204",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-21",
+   "time": null,
+   "title": "특수관계인과의내부거래",
+   "source": "DART 공시",
+   "summary": "한화오션",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000184",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "14:38",
+   "title": "다쏘시스템-한화오션, 조선 특화 AI 공동 개발 추진",
+   "source": "지디넷코리아",
+   "summary": "다쏘시스템과 한화오션이 선박 설계부터 생산까지 축적된 데이터를 활용해 조선 산업에 특화된 인공지능(AI)을 공동 개발한다. 양사는 부산 동구 다쏘시스템 부산 테크노센터에서 조선 산업의 AI 전환(AX)을 위한 전략적 업무협약(MOU)을 체결했다고...",
+   "url": "https://n.news.naver.com/mnews/article/092/0002450419",
    "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-12-20",
-   "time": "18:26",
-   "title": "'성과공유 재정지원' 모범답안 있었다… 한화오션 회생 재조명",
-   "source": "파이낸셜뉴스",
-   "summary": "이재명 정부와 더불어민주당이 기업 지원의 과실을 국민과 나누는 '성과공유형 재정지원'을 추진하면서 한화오션의 회생 과정이 재조명되고 있다. 공공지원으로 지켜낸 산업 기반에 민간의 자본과 경영역량이 더해지면서 정책금융기관의 투자금...",
-   "url": "https://n.news.naver.com/mnews/article/014/0005621920",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-20",
-   "time": "16:49",
-   "title": "당정 '성과공유형 재정지원' 두고 한화오션·AIG 회생 선례 주목",
-   "source": "파이낸셜",
+   "date": "2026-12-21",
+   "time": "14:20",
+   "title": "1억원 이상 매도체결 상위 20 종목(코스피)",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%8B%B9%EC%A0%95%20%27%EC%84%B1%EA%B3%BC%EA%B3%B5%EC%9C%A0%ED%98%95%20%EC%9E%AC%EC%A0%95%EC%A7%80%EC%9B%90%27%20%EB%91%90%EA%B3%A0%20%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98%C2%B7AIG%20%ED%9A%8C%EC%83%9D%20%EC%84%A0%EB%A1%80%20%EC%A3%BC%EB%AA%A9",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-20",
-   "time": "15:30",
-   "title": "한미 '핵잠수함·마스가' 속도 내나..반도체·車 대미 투자는 부담",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EB%AF%B8%20%27%ED%95%B5%EC%9E%A0%EC%88%98%ED%95%A8%C2%B7%EB%A7%88%EC%8A%A4%EA%B0%80%27%20%EC%86%8D%EB%8F%84%20%EB%82%B4%EB%82%98..%EB%B0%98%EB%8F%84%EC%B2%B4%C2%B7%E8%BB%8A%20%EB%8C%80%EB%AF%B8%20%ED%88%AC%EC%9E%90%EB%8A%94%20%EB%B6%80%EB%8B%B4",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-19",
-   "time": "08:50",
-   "title": "한국형 구축함 탄생시킨 '이곳' K함정 영토 넓힌다[K방산 체크리스트]",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EA%B5%AD%ED%98%95%20%EA%B5%AC%EC%B6%95%ED%95%A8%20%ED%83%84%EC%83%9D%EC%8B%9C%ED%82%A8%20%27%EC%9D%B4%EA%B3%B3%27%20K%ED%95%A8%EC%A0%95%20%EC%98%81%ED%86%A0%20%EB%84%93%ED%9E%8C%EB%8B%A4%5BK%EB%B0%A9%EC%82%B0%20%EC%B2%B4%ED%81%AC%EB%A6%AC%EC%8A%A4%ED%8A%B8%5D",
+   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EB%8F%84%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
@@ -1141,8 +1142,32 @@
  "code": "042660",
  "name": "한화오션",
  "market": "KOSPI",
- "as_of": "2026-12-18",
+ "as_of": "2026-12-21",
  "disclosures": [
+  {
+   "date": "2026-12-21",
+   "title": "동일인등출자계열회사와의상품ㆍ용역거래",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000213",
+   "impact": "중립"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "약관에의한금융거래시계열금융회사의거래상대방의공시",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000208",
+   "impact": "중립"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "특수관계인과의보험거래",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000204",
+   "impact": "중립"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "특수관계인과의내부거래",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000184",
+   "impact": "중립"
+  },
   {
    "date": "2026-12-16",
    "title": "주주명부폐쇄기간또는기준일설정",
@@ -1151,14 +1176,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-20",
-   21435.0,
-   -110069.0,
-   90042.0,
-   41900.0,
-   0.1023
-  ],
   [
    "2026-11-23",
    210322.0,
@@ -1309,6 +1326,14 @@
    -7511.0,
    163405.0,
    52000.0,
+   0.09609999999999999
+  ],
+  [
+   "2026-12-18",
+   -97612.0,
+   235544.0,
+   -138278.0,
+   54500.0,
    0.09609999999999999
   ]
  ],

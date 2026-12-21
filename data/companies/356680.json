@@ -47,9 +47,9 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 8477.0,
-  "per": 144.88,
-  "pbr": 18.0,
+  "market_cap_eok": 9405.0,
+  "per": 160.73,
+  "pbr": 19.97,
   "roe": 0.1322,
   "debt_ratio": 0.4056,
   "op_margin": -0.1416
@@ -299,77 +299,71 @@
  ],
  "news": [
   {
-   "date": "2026-12-18",
-   "time": null,
-   "title": "주식등의대량보유상황보고서(일반)",
-   "source": "DART 공시",
-   "summary": "가비아",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000260",
-   "impact": "중립",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "15:27",
-   "title": "엑스게이트, 주식등의 대량보유자 소유주식수 변동",
+   "date": "2026-12-21",
+   "time": "15:51",
+   "title": "코스닥 기관 순매수,도 상위20종목",
    "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%91%EC%8A%A4%EA%B2%8C%EC%9D%B4%ED%8A%B8%2C%20%EC%A3%BC%EC%8B%9D%EB%93%B1%EC%9D%98%20%EB%8C%80%EB%9F%89%EB%B3%B4%EC%9C%A0%EC%9E%90%20%EC%86%8C%EC%9C%A0%EC%A3%BC%EC%8B%9D%EC%88%98%20%EB%B3%80%EB%8F%99",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "12:08",
-   "title": "오전장 기술적 분석 특징주 B(코스닥)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EC%A0%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "09:05",
-   "title": "다우데이타(032190) +14.90%, 모니터랩 +6.35%, 한컴위드 +5.83%, 엑스게이트 +4.92%, 샌즈랩 +4.67%",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%8B%A4%EC%9A%B0%EB%8D%B0%EC%9D%B4%ED%83%80%28032190%29%20%2B14.90%25%2C%20%EB%AA%A8%EB%8B%88%ED%84%B0%EB%9E%A9%20%2B6.35%25%2C%20%ED%95%9C%EC%BB%B4%EC%9C%84%EB%93%9C%20%2B5.83%25%2C%20%EC%97%91%EC%8A%A4%EA%B2%8C%EC%9D%B4%ED%8A%B8%20%2B4.92",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-17",
-   "time": "10:59",
-   "title": "엑스게이트(356680) 소폭 상승세 +4.72%",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%91%EC%8A%A4%EA%B2%8C%EC%9D%B4%ED%8A%B8%28356680%29%20%EC%86%8C%ED%8F%AD%20%EC%83%81%EC%8A%B9%EC%84%B8%20%2B4.72%25",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EA%B8%B0%EA%B4%80%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%8420%EC%A2%85%EB%AA%A9",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-17",
-   "time": "10:43",
-   "title": "잇단 해킹 사고에 보안株 급등…안랩 14%↑[코주부]",
-   "source": "서울경제",
+   "date": "2026-12-21",
+   "time": "15:22",
+   "title": "엑스게이트, 양자보안 기술 3종 결합한 VPN 실증",
+   "source": "블로터",
+   "summary": "보안전문기업 엑스게이트가 기존 상용 네트워크 보안장비에 세 가지 양자보안 기술을 결합해 가상사설망(VPN) 통신을 구현했다. 기존 제품에 적용한 양자내성암호(PQC)와 양자난수생성기(QRNG)에 양자키분배(QKD) 기술을 추가로 연동했다....",
+   "url": "https://n.news.naver.com/mnews/article/293/0000095157",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-21",
+   "time": "14:35",
+   "title": "코스닥 상승률 상위 20종목(직전 30분 기준)",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9E%87%EB%8B%A8%20%ED%95%B4%ED%82%B9%20%EC%82%AC%EA%B3%A0%EC%97%90%20%EB%B3%B4%EC%95%88%E6%A0%AA%20%EA%B8%89%EB%93%B1%E2%80%A6%EC%95%88%EB%9E%A9%2014%25%E2%86%91%5B%EC%BD%94%EC%A3%BC%EB%B6%80%5D",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EC%83%81%EC%8A%B9%EB%A5%A0%20%EC%83%81%EC%9C%84%2020%EC%A2%85%EB%AA%A9%28%EC%A7%81%EC%A0%84%2030%EB%B6%84%20%EA%B8%B0%EC%A4%80%29",
    "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "09:37",
+   "title": "[테크스냅] 코난테크놀로지, GPU 1장으로 문서 검색하는 경량AI 출시",
+   "source": "연합뉴스",
+   "summary": "메가존클라우드, 이스라엘 퀀텀아트와 양자컴퓨팅 협력 엑스게이트, 양자보안 기술 3종 결합한 VPN 실증 나루씨큐리티, 글로벌 팁스 선정…AI 자율방어 개발 로그프레소, 통합보안 플랫폼 CC인증 획득 (서울=연합뉴스) 권하영 기자...",
+   "url": "https://n.news.naver.com/mnews/article/001/0016510637",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-21",
+   "time": "09:01",
+   "title": "드림시큐리티(203650) +18.38%, 라온시큐어 +9.89%, 아이씨티케이 +7.31%, 우리넷 +6.70%, 엑스게이트 +5.39%",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%93%9C%EB%A6%BC%EC%8B%9C%ED%81%90%EB%A6%AC%ED%8B%B0%28203650%29%20%2B18.38%25%2C%20%EB%9D%BC%EC%98%A8%EC%8B%9C%ED%81%90%EC%96%B4%20%2B9.89%25%2C%20%EC%95%84%EC%9D%B4%EC%94%A8%ED%8B%B0%EC%BC%80%EC%9D%B4%20%2B7.31%25%2C%20%EC%9A%B0%EB%A6%AC%EB%84%B7%20%2B6.",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "08:30",
+   "title": "엑스게이트, PQC,QRNG 넘어 QKD까지…3대 양자보안 기술 결합 실증 성공",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%91%EC%8A%A4%EA%B2%8C%EC%9D%B4%ED%8A%B8%2C%20PQC%2CQRNG%20%EB%84%98%EC%96%B4%20QKD%EA%B9%8C%EC%A7%80%E2%80%A63%EB%8C%80%20%EC%96%91%EC%9E%90%EB%B3%B4%EC%95%88%20%EA%B8%B0%EC%88%A0%20%EA%B2%B0%ED%95%A9%20%EC%8B%A4%EC%A6%9D%20%EC%84%B1%EA%B3%B5",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   }
  ],
  "history": [
-  [
-   "2025-12-11",
-   7870.0
-  ],
   [
    "2025-12-12",
    8050.0
@@ -1365,27 +1359,23 @@
   [
    "2026-12-18",
    29700.0
+  ],
+  [
+   "2026-12-21",
+   32950.0
   ]
  ],
  "price": {
-  "close": 29700.0,
-  "r1m": 1.3094867807153965,
-  "r3m": 0.7108294930875576,
-  "pos52": 0.801358234295416,
+  "close": 32950.0,
+  "r1m": 1.683224755700326,
+  "r3m": 0.8264966740576496,
+  "pos52": 0.9117147707979627,
   "hi52": 35550.0,
   "lo52": 6100.0,
-  "vol20": 5509478.4,
-  "last_date": "2026-12-18"
+  "vol20": 5712995.7,
+  "last_date": "2026-12-21"
  },
  "flows": [
-  [
-   "2026-11-20",
-   -77199.0,
-   2.0,
-   69700.0,
-   12280.0,
-   0.0106
-  ],
   [
    "2026-11-23",
    34401.0,
@@ -1537,6 +1527,14 @@
    20932.0,
    28950.0,
    0.0655
+  ],
+  [
+   "2026-12-18",
+   49226.0,
+   -117754.0,
+   64175.0,
+   29700.0,
+   0.0675
   ]
  ]
 }

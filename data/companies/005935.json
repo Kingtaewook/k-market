@@ -47,11 +47,11 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1223616.0,
-  "per": 4.79,
-  "cns_per": 3.37,
+  "market_cap_eok": 1295027.0,
+  "per": 5.07,
+  "cns_per": 3.56,
   "cns_eps": 45308.0,
-  "pbr": 1.64,
+  "pbr": 1.74,
   "dividend_yield": 0.0388,
   "target": 460000.0,
   "recomm": 4.0,
@@ -289,10 +289,6 @@
  "tracked": true,
  "as_of": "2026-12-21",
  "history": [
-  [
-   "2025-12-11",
-   81400.0
-  ],
   [
    "2025-12-12",
    82700.0
@@ -1287,29 +1283,25 @@
   ],
   [
    "2026-12-18",
-   152500.0
+   151700.0
+  ],
+  [
+   "2026-12-21",
+   161400.0
   ]
  ],
  "price": {
-  "close": 152500.0,
-  "r1m": -0.04268675455116133,
-  "r3m": -0.2254951752158456,
-  "pos52": 0.4358338499690019,
+  "close": 161400.0,
+  "r1m": 0.1334269662921348,
+  "r3m": -0.23325415676959615,
+  "pos52": 0.48332284455632474,
   "hi52": 243500.0,
-  "lo52": 82200.0,
-  "vol20": 3882309.7,
-  "last_date": "2026-12-18"
+  "lo52": 84600.0,
+  "vol20": 3929302.55,
+  "last_date": "2026-12-21"
  },
  "disclosures": [],
  "flows": [
-  [
-   "2026-11-20",
-   -318379.0,
-   -683024.0,
-   943706.0,
-   142400.0,
-   0.7454000000000001
-  ],
   [
    "2026-11-23",
    268718.0,
@@ -1461,71 +1453,79 @@
    -11667.0,
    154100.0,
    0.7454999999999999
+  ],
+  [
+   "2026-12-18",
+   -890263.0,
+   63982.0,
+   769954.0,
+   151700.0,
+   0.7445
   ]
  ],
  "news": [
   {
    "date": "2026-12-21",
-   "time": "08:16",
-   "title": "[마켓뷰] 美 반도체 수출통제법 통과…코스피 불확실성 지속",
-   "source": "연합뉴스",
+   "time": "15:51",
+   "title": "코스피 기관 순매수,도 상위20종목",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%A7%88%EC%BC%93%EB%B7%B0%5D%20%E7%BE%8E%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%88%98%EC%B6%9C%ED%86%B5%EC%A0%9C%EB%B2%95%20%ED%86%B5%EA%B3%BC%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%20%EB%B6%88%ED%99%95%EC%8B%A4%EC%84%B1%20%EC%A7%80%EC%86%8D",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-21",
-   "time": "08:15",
-   "title": "SKT “크리스마스부터 연말까지 에이닷올”…멤버십 혜택 늘렸다",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=SKT%20%E2%80%9C%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4%EB%B6%80%ED%84%B0%20%EC%97%B0%EB%A7%90%EA%B9%8C%EC%A7%80%20%EC%97%90%EC%9D%B4%EB%8B%B7%EC%98%AC%E2%80%9D%E2%80%A6%EB%A9%A4%EB%B2%84%EC%8B%AD%20%ED%98%9C%ED%83%9D%20%EB%8A%98%EB%A0%B8%EB%8B%A4",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-21",
-   "time": "08:11",
-   "title": "[굿모닝 증시]코스피 산타랠리 시험대…11일째 떠난 외국인 돌아올까",
-   "source": "아시아 경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EA%B5%BF%EB%AA%A8%EB%8B%9D%20%EC%A6%9D%EC%8B%9C%5D%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%82%B0%ED%83%80%EB%9E%A0%EB%A6%AC%20%EC%8B%9C%ED%97%98%EB%8C%80%E2%80%A611%EC%9D%BC%EC%A7%B8%20%EB%96%A0%EB%82%9C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EB%8F%8C%EC%95%84%EC%98%AC%EA%B9%8C",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-21",
-   "time": "08:08",
-   "title": "“삼전닉스, 이익 60~70% 감소까지 선반영…반등 가능”",
-   "source": "이데일리",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%9C%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4%2C%20%EC%9D%B4%EC%9D%B5%2060~70%25%20%EA%B0%90%EC%86%8C%EA%B9%8C%EC%A7%80%20%EC%84%A0%EB%B0%98%EC%98%81%E2%80%A6%EB%B0%98%EB%93%B1%20%EA%B0%80%EB%8A%A5%E2%80%9D",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-21",
-   "time": "08:07",
-   "title": "[전날 애프터마켓] '유증' 아이텍·'회생 불똥' 대동기어 휘청…삼성E&A·현대모비스 강세",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%A0%84%EB%82%A0%20%EC%95%A0%ED%94%84%ED%84%B0%EB%A7%88%EC%BC%93%5D%20%27%EC%9C%A0%EC%A6%9D%27%20%EC%95%84%EC%9D%B4%ED%85%8D%C2%B7%27%ED%9A%8C%EC%83%9D%20%EB%B6%88%EB%98%A5%27%20%EB%8C%80%EB%8F%99%EA%B8%B0%EC%96%B4%20%ED%9C%98%EC%B2%AD%E2%80%A6%EC%82%BC%EC%84%B1E%26A%C2%B7%ED%98%84%EB%8C%80%EB%AA%A8%EB%B9%84%EC%8A%A4%20%EA%B0%95%EC%84%B8",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EA%B8%B0%EA%B4%80%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%8420%EC%A2%85%EB%AA%A9",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-21",
-   "time": "08:07",
-   "title": "[모닝 리포트] \"코스피, 연말 관망세 속 회복세 지속\"",
+   "time": "15:50",
+   "title": "코스피, 장중 5300선 찍고 5290 마감…삼성전자 4%대 급등",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%EC%A4%91%205300%EC%84%A0%20%EC%B0%8D%EA%B3%A0%205290%20%EB%A7%88%EA%B0%90%E2%80%A6%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%204%25%EB%8C%80%20%EA%B8%89%EB%93%B1",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "15:41",
+   "title": "오늘의 인기검색 20종목",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EB%8A%98%EC%9D%98%20%EC%9D%B8%EA%B8%B0%EA%B2%80%EC%83%89%2020%EC%A2%85%EB%AA%A9",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "15:35",
+   "title": "옴디아, 내년 D램 가격 상승률 전망 41%로 높여…현물가 약세와 반대 흐름",
+   "source": "이데일리",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%B4%EB%94%94%EC%95%84%2C%20%EB%82%B4%EB%85%84%20D%EB%9E%A8%20%EA%B0%80%EA%B2%A9%20%EC%83%81%EC%8A%B9%EB%A5%A0%20%EC%A0%84%EB%A7%9D%2041%25%EB%A1%9C%20%EB%86%92%EC%97%AC%E2%80%A6%ED%98%84%EB%AC%BC%EA%B0%80%20%EC%95%BD%EC%84%B8%EC%99%80%20%EB%B0%98%EB%8C%80%20%ED%9D%90%EB%A6%84",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "15:26",
+   "title": "갤럭시S27, AI 유료화 '보류' 가닥…삼성 MX 수익성 고민 그대로",
    "source": "뉴스핌",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%AA%A8%EB%8B%9D%20%EB%A6%AC%ED%8F%AC%ED%8A%B8%5D%20%22%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%97%B0%EB%A7%90%20%EA%B4%80%EB%A7%9D%EC%84%B8%20%EC%86%8D%20%ED%9A%8C%EB%B3%B5%EC%84%B8%20%EC%A7%80%EC%86%8D%22",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B0%A4%EB%9F%AD%EC%8B%9CS27%2C%20AI%20%EC%9C%A0%EB%A3%8C%ED%99%94%20%27%EB%B3%B4%EB%A5%98%27%20%EA%B0%80%EB%8B%A5%E2%80%A6%EC%82%BC%EC%84%B1%20MX%20%EC%88%98%EC%9D%B5%EC%84%B1%20%EA%B3%A0%EB%AF%BC%20%EA%B7%B8%EB%8C%80%EB%A1%9C",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "15:26",
+   "title": "\"삼성전자, 하이닉스 역전\"…1년 만에 '파격 전망' 나왔다",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%22%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%2C%20%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%20%EC%97%AD%EC%A0%84%22%E2%80%A61%EB%85%84%20%EB%A7%8C%EC%97%90%20%27%ED%8C%8C%EA%B2%A9%20%EC%A0%84%EB%A7%9D%27%20%EB%82%98%EC%99%94%EB%8B%A4",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"

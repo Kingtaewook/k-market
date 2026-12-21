@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-11",
-   559000.0
-  ],
-  [
    "2025-12-12",
    573000.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-18",
-   275000.0
+   279000.0
+  ],
+  [
+   "2026-12-21",
+   276000.0
   ]
  ],
  "price": {
-  "close": 275000.0,
-  "r1m": 0.06589147286821695,
-  "r3m": -0.40476190476190477,
-  "pos52": 0.07459867799811143,
+  "close": 276000.0,
+  "r1m": 0.1174089068825912,
+  "r3m": -0.3893805309734514,
+  "pos52": 0.0764872521246459,
   "hi52": 765000.0,
   "lo52": 235500.0,
-  "vol20": 211321.8,
-  "last_date": "2026-12-18"
+  "vol20": 214315.85,
+  "last_date": "2026-12-21"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 288643.0,
-  "per": 11.53,
-  "pbr": 2.82,
-  "dividend_yield": 0.038900000000000004,
+  "market_cap_eok": 289693.0,
+  "per": 11.57,
+  "pbr": 2.83,
+  "dividend_yield": 0.036699999999999997,
   "roe": 0.2925,
   "debt_ratio": 1.7353999999999998,
   "op_margin": 0.1563,
-  "cns_per": 10.37,
+  "cns_per": 10.4,
   "cns_eps": 26531.0,
   "target": 562522.0,
   "recomm": 4.0
@@ -1074,6 +1074,49 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-21",
+   "time": "14:20",
+   "title": "1억원 이상 매도체결 상위 20 종목(코스피)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EB%8F%84%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "10:36",
+   "title": "잠수함 이어 상선까지…HD현대, 페루로 넓히는 글로벌 생산지도",
+   "source": "더팩트",
+   "summary": "정기선, 李 대통령 페루 순방 동행…시마조선소와 상선 건조 협약 1600t급 잠수함 2척 공동건조…\"현대重, 내년 수주 모멘텀\" HD현대중공업이 이재명 대통령의 페루 순방을 계기로 중남미 시장에서 수주 기회를 넓힐 수 있다는 전망이 나온다. 정기선...",
+   "url": "https://n.news.naver.com/mnews/article/629/0000563646",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-21",
+   "time": "09:04",
+   "title": "울산 최고 숙련기술자 ‘울산광역시명장’ 5명 선정",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9A%B8%EC%82%B0%20%EC%B5%9C%EA%B3%A0%20%EC%88%99%EB%A0%A8%EA%B8%B0%EC%88%A0%EC%9E%90%20%E2%80%98%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%EB%AA%85%EC%9E%A5%E2%80%99%205%EB%AA%85%20%EC%84%A0%EC%A0%95",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "08:29",
+   "title": "SK證 \"2조 페루 잠수함에 한미 핵잠 물꼬까지…내년 K조선, 수주 엔진 다시 켠다\"",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=SK%E8%AD%89%20%222%EC%A1%B0%20%ED%8E%98%EB%A3%A8%20%EC%9E%A0%EC%88%98%ED%95%A8%EC%97%90%20%ED%95%9C%EB%AF%B8%20%ED%95%B5%EC%9E%A0%20%EB%AC%BC%EA%BC%AC%EA%B9%8C%EC%A7%80%E2%80%A6%EB%82%B4%EB%85%84%20K%EC%A1%B0%EC%84%A0%2C%20%EC%88%98%EC%A3%BC%20%EC%97%94%EC%A7%84%20%EB%8B%A4%EC%8B%9C%20%EC%BC%A0%EB%8B%A4%22",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-21",
    "time": "07:59",
@@ -1093,54 +1136,12 @@
    "url": "https://n.news.naver.com/mnews/article/014/0005622036",
    "impact": "중립",
    "auto": true
-  },
-  {
-   "date": "2026-12-21",
-   "time": "06:00",
-   "title": "코스피 주춤한 사이 한 달 새 16% 껑충…기계장비, 전 업종 1위 '독주'",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%A3%BC%EC%B6%A4%ED%95%9C%20%EC%82%AC%EC%9D%B4%20%ED%95%9C%20%EB%8B%AC%20%EC%83%88%2016%25%20%EA%BB%91%EC%B6%A9%E2%80%A6%EA%B8%B0%EA%B3%84%EC%9E%A5%EB%B9%84%2C%20%EC%A0%84%20%EC%97%85%EC%A2%85%201%EC%9C%84%20%27%EB%8F%85%EC%A3%BC%27",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-21",
-   "time": "00:31",
-   "title": "75조원 차세대 구축함 사업… 加, HD현대重에 참여 요청",
-   "source": "동아일보",
-   "summary": "캐나다 국방부가 총 75조 원 규모의 자국 차세대 구축함 도입 사업에 HD현대중공업의 참여를 요청한 것으로 알려졌다. ‘빠른 납품’이 강점인 한국 기업의 역량을 더해 실전 투입 시기를 앞당기겠다는 복안으로 풀이된다. 20일 업계에 따르면...",
-   "url": "https://n.news.naver.com/mnews/article/020/0003771128",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-20",
-   "time": "19:37",
-   "title": "캐나다, HD현대에 구축함 건조 지원 요청",
-   "source": "파이낸셜뉴스",
-   "summary": "캐나다 해군이 차세대 구축함 건조 기간을 단축하기 위해 HD현대중공업에 지원을 요청한 것으로 알려졌다. 20일 업계에 따르면, 캐나다 차세대 구축함 도입 사업을 맡은 캐나다 어빙조선소가 설계사인 영국 BAE시스템스와 협의해 HD현대중공업에...",
-   "url": "https://n.news.naver.com/mnews/article/014/0005621986",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-20",
-   "time": "17:39",
-   "title": "K방산 남미 최대 파트너 ‘페루’…잠수함·K2 본계약 ‘엘니뇨’에 묶였다",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=K%EB%B0%A9%EC%82%B0%20%EB%82%A8%EB%AF%B8%20%EC%B5%9C%EB%8C%80%20%ED%8C%8C%ED%8A%B8%EB%84%88%20%E2%80%98%ED%8E%98%EB%A3%A8%E2%80%99%E2%80%A6%EC%9E%A0%EC%88%98%ED%95%A8%C2%B7K2%20%EB%B3%B8%EA%B3%84%EC%95%BD%20%E2%80%98%EC%97%98%EB%8B%88%EB%87%A8%E2%80%99%EC%97%90%20%EB%AC%B6%EC%98%80%EB%8B%A4",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "329180",
  "name": "HD현대중공업",
  "market": "KOSPI",
- "as_of": "2026-12-18",
+ "as_of": "2026-12-21",
  "disclosures": [
   {
    "date": "2026-12-18",
@@ -1168,14 +1169,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-20",
-   43290.0,
-   -48559.0,
-   6383.0,
-   247000.0,
-   0.14
-  ],
   [
    "2026-11-23",
    45603.0,
@@ -1327,6 +1320,14 @@
    41507.0,
    261500.0,
    0.133
+  ],
+  [
+   "2026-12-18",
+   -5545.0,
+   54824.0,
+   -52760.0,
+   279000.0,
+   0.1331
   ]
  ],
  "tracked": true

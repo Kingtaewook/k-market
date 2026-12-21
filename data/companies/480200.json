@@ -1,0 +1,68 @@
+{
+ "quarters": [
+  {
+   "period": "2026.09",
+   "revenue": 32.0,
+   "op_income": -26.0,
+   "net_income": -26.0,
+   "op_margin": -0.8077,
+   "roe": null,
+   "debt_ratio": 1.307
+  },
+  {
+   "period": "2026.06",
+   "revenue": 26.0,
+   "op_income": -35.0,
+   "net_income": -41.0,
+   "op_margin": -1.365,
+   "roe": null,
+   "debt_ratio": 1.148
+  },
+  {
+   "period": "2025.12",
+   "revenue": 46.0,
+   "op_income": -3.0,
+   "net_income": 3.0,
+   "op_margin": -0.0659,
+   "roe": null,
+   "debt_ratio": 14.188699999999999
+  },
+  {
+   "period": "2025.09",
+   "revenue": 9.0,
+   "op_income": -27.0,
+   "net_income": -30.0,
+   "op_margin": -2.8854,
+   "roe": null,
+   "debt_ratio": null
+  },
+  {
+   "period": "2025.06",
+   "revenue": 15.0,
+   "op_income": -25.0,
+   "net_income": -149.0,
+   "op_margin": -1.6456,
+   "roe": null,
+   "debt_ratio": null
+  }
+ ],
+ "fundamentals": {
+  "market_cap_eok": 1770.0,
+  "pbr": 8.87,
+  "debt_ratio": 1.307,
+  "op_margin": -0.8077
+ },
+ "source": "네이버 증권",
+ "unit": "억원",
+ "history_w": [
+  [
+   "2026-12-21",
+   12680.0
+  ]
+ ],
+ "code": "480200",
+ "name": "인터엑스",
+ "market": "KOSDAQ",
+ "tracked": false,
+ "as_of": "2026-12-21"
+}

@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-11",
-   446000.0
-  ],
-  [
    "2025-12-12",
    445500.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-18",
-   352500.0
+   351500.0
+  ],
+  [
+   "2026-12-21",
+   352000.0
   ]
  ],
  "price": {
-  "close": 352500.0,
-  "r1m": 0.14820846905537466,
-  "r3m": -0.030261348005502064,
-  "pos52": 0.3144208037825059,
+  "close": 352000.0,
+  "r1m": 0.18319327731092439,
+  "r3m": -0.009845288326300938,
+  "pos52": 0.3120567375886525,
   "hi52": 497500.0,
   "lo52": 286000.0,
-  "vol20": 685026.35,
-  "last_date": "2026-12-18"
+  "vol20": 680704.6,
+  "last_date": "2026-12-21"
  },
  "quarters": [
   {
@@ -1059,12 +1059,12 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 824850.0,
-  "pbr": 4.38,
+  "market_cap_eok": 823680.0,
+  "pbr": 4.37,
   "roe": -0.1225,
   "debt_ratio": 1.7077,
   "op_margin": 0.08460000000000001,
-  "cns_per": -71.43,
+  "cns_per": -71.33,
   "cns_eps": -4935.0,
   "target": 507571.0,
   "recomm": 3.95
@@ -1074,67 +1074,67 @@
  "news": [
   {
    "date": "2026-12-21",
-   "time": "06:00",
-   "title": "코스피 주춤한 사이 한 달 새 16% 껑충…기계장비, 전 업종 1위 '독주'",
-   "source": "이투데이",
+   "time": "14:18",
+   "title": "삼전닉스 반등에 코스피 2%대 상승",
+   "source": "아시아 경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%A3%BC%EC%B6%A4%ED%95%9C%20%EC%82%AC%EC%9D%B4%20%ED%95%9C%20%EB%8B%AC%20%EC%83%88%2016%25%20%EA%BB%91%EC%B6%A9%E2%80%A6%EA%B8%B0%EA%B3%84%EC%9E%A5%EB%B9%84%2C%20%EC%A0%84%20%EC%97%85%EC%A2%85%201%EC%9C%84%20%27%EB%8F%85%EC%A3%BC%27",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4%20%EB%B0%98%EB%93%B1%EC%97%90%20%EC%BD%94%EC%8A%A4%ED%94%BC%202%25%EB%8C%80%20%EC%83%81%EC%8A%B9",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-20",
-   "time": "14:20",
-   "title": "LNG부터 조선까지 투자받을 준비도 안된 美…“원전은 부지도 못 정해”",
-   "source": "서울경제",
+   "date": "2026-12-21",
+   "time": "12:16",
+   "title": "올해 해킹 사건 5200여건… “LG엔솔 해킹 자료 분석 중”",
+   "source": "조선경제i",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=LNG%EB%B6%80%ED%84%B0%20%EC%A1%B0%EC%84%A0%EA%B9%8C%EC%A7%80%20%ED%88%AC%EC%9E%90%EB%B0%9B%EC%9D%84%20%EC%A4%80%EB%B9%84%EB%8F%84%20%EC%95%88%EB%90%9C%20%E7%BE%8E%E2%80%A6%E2%80%9C%EC%9B%90%EC%A0%84%EC%9D%80%20%EB%B6%80%EC%A7%80%EB%8F%84%20%EB%AA%BB%20%EC%A0%95%ED%95%B4%E2%80%9D",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%AC%ED%95%B4%20%ED%95%B4%ED%82%B9%20%EC%82%AC%EA%B1%B4%205200%EC%97%AC%EA%B1%B4%E2%80%A6%20%E2%80%9CLG%EC%97%94%EC%86%94%20%ED%95%B4%ED%82%B9%20%EC%9E%90%EB%A3%8C%20%EB%B6%84%EC%84%9D%20%EC%A4%91%E2%80%9D",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-20",
-   "time": "06:30",
-   "title": "대기업도 속수무책…12월 첫 보름간 해킹사고 작년의 10배",
-   "source": "연합뉴스",
+   "date": "2026-12-21",
+   "time": "11:18",
+   "title": "구광모의 AI 승부수…“AI 혁신 역량 외부에 있다면 과감히 손잡자”",
+   "source": "헤럴드경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%8C%80%EA%B8%B0%EC%97%85%EB%8F%84%20%EC%86%8D%EC%88%98%EB%AC%B4%EC%B1%85%E2%80%A612%EC%9B%94%20%EC%B2%AB%20%EB%B3%B4%EB%A6%84%EA%B0%84%20%ED%95%B4%ED%82%B9%EC%82%AC%EA%B3%A0%20%EC%9E%91%EB%85%84%EC%9D%98%2010%EB%B0%B0",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B5%AC%EA%B4%91%EB%AA%A8%EC%9D%98%20AI%20%EC%8A%B9%EB%B6%80%EC%88%98%E2%80%A6%E2%80%9CAI%20%ED%98%81%EC%8B%A0%20%EC%97%AD%EB%9F%89%20%EC%99%B8%EB%B6%80%EC%97%90%20%EC%9E%88%EB%8B%A4%EB%A9%B4%20%EA%B3%BC%EA%B0%90%ED%9E%88%20%EC%86%90%EC%9E%A1%EC%9E%90%E2%80%9D",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-18",
-   "time": "18:35",
-   "title": "18일, 외국인 거래소에서 삼성전자우(0.00%), 삼성전자(-0.50%) 등 순매도",
-   "source": "한국경제신문",
+   "date": "2026-12-21",
+   "time": "11:10",
+   "title": "2차전지, 2027년 미국 배터리 시장 22% 성장 전환 전망-유진",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=18%EC%9D%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EA%B1%B0%EB%9E%98%EC%86%8C%EC%97%90%EC%84%9C%20%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%EC%9A%B0%280.00%25%29%2C%20%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%28-0.50%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EB%8F%84",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "18:15",
-   "title": "[단독]LG엔솔에 유치권 걸었던 제일엠앤에스 캐나다법인, 회생절차",
-   "source": "이데일리",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%8B%A8%EB%8F%85%5DLG%EC%97%94%EC%86%94%EC%97%90%20%EC%9C%A0%EC%B9%98%EA%B6%8C%20%EA%B1%B8%EC%97%88%EB%8D%98%20%EC%A0%9C%EC%9D%BC%EC%97%A0%EC%95%A4%EC%97%90%EC%8A%A4%20%EC%BA%90%EB%82%98%EB%8B%A4%EB%B2%95%EC%9D%B8%2C%20%ED%9A%8C%EC%83%9D%EC%A0%88%EC%B0%A8",
+   "url": "https://search.naver.com/search.naver?where=news&query=2%EC%B0%A8%EC%A0%84%EC%A7%80%2C%202027%EB%85%84%20%EB%AF%B8%EA%B5%AD%20%EB%B0%B0%ED%84%B0%EB%A6%AC%20%EC%8B%9C%EC%9E%A5%2022%25%20%EC%84%B1%EC%9E%A5%20%EC%A0%84%ED%99%98%20%EC%A0%84%EB%A7%9D-%EC%9C%A0%EC%A7%84",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-18",
-   "time": "17:31",
-   "title": "코스피 ‘늑장’ 코스닥 ‘번복’…공시위반 132건",
-   "source": "서울경제",
+   "date": "2026-12-21",
+   "time": "10:00",
+   "title": "구광모 LG 회장 \"새로운 AI 시대, 현실세계 확장해 '차별적 가치' 더해야\"",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%E2%80%98%EB%8A%91%EC%9E%A5%E2%80%99%20%EC%BD%94%EC%8A%A4%EB%8B%A5%20%E2%80%98%EB%B2%88%EB%B3%B5%E2%80%99%E2%80%A6%EA%B3%B5%EC%8B%9C%EC%9C%84%EB%B0%98%20132%EA%B1%B4",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B5%AC%EA%B4%91%EB%AA%A8%20LG%20%ED%9A%8C%EC%9E%A5%20%22%EC%83%88%EB%A1%9C%EC%9A%B4%20AI%20%EC%8B%9C%EB%8C%80%2C%20%ED%98%84%EC%8B%A4%EC%84%B8%EA%B3%84%20%ED%99%95%EC%9E%A5%ED%95%B4%20%27%EC%B0%A8%EB%B3%84%EC%A0%81%20%EA%B0%80%EC%B9%98%27%20%EB%8D%94%ED%95%B4%EC%95%BC%22",
    "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "09:40",
+   "title": "양 시장 상승 출발… 외국인 매수세 귀환은 아직",
+   "source": "아시아 경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%96%91%20%EC%8B%9C%EC%9E%A5%20%EC%83%81%EC%8A%B9%20%EC%B6%9C%EB%B0%9C%E2%80%A6%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EB%A7%A4%EC%88%98%EC%84%B8%20%EA%B7%80%ED%99%98%EC%9D%80%20%EC%95%84%EC%A7%81",
+   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1142,7 +1142,7 @@
  "code": "373220",
  "name": "LG에너지솔루션",
  "market": "KOSPI",
- "as_of": "2026-12-18",
+ "as_of": "2026-12-21",
  "disclosures": [
   {
    "date": "2026-12-17",
@@ -1158,14 +1158,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-20",
-   25500.0,
-   -3557.0,
-   -22020.0,
-   297500.0,
-   0.0546
-  ],
   [
    "2026-11-23",
    -23880.0,
@@ -1317,6 +1309,14 @@
    -16411.0,
    360000.0,
    0.0545
+  ],
+  [
+   "2026-12-18",
+   -26868.0,
+   29062.0,
+   -550.0,
+   351500.0,
+   0.054299999999999994
   ]
  ],
  "tracked": true

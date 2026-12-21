@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-11",
-   846000.0
-  ],
-  [
    "2025-12-12",
    866000.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-18",
-   549000.0
+   554000.0
+  ],
+  [
+   "2026-12-21",
+   571000.0
   ]
  ],
  "price": {
-  "close": 549000.0,
-  "r1m": 0.4149484536082475,
-  "r3m": -0.24484181568088037,
-  "pos52": 0.18726937269372693,
+  "close": 571000.0,
+  "r1m": 0.47927461139896366,
+  "r3m": -0.20914127423822715,
+  "pos52": 0.20756457564575645,
   "hi52": 1430000.0,
   "lo52": 346000.0,
-  "vol20": 225754.9,
-  "last_date": "2026-12-18"
+  "vol20": 226166.15,
+  "last_date": "2026-12-21"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 197899.0,
-  "per": 23.48,
-  "pbr": 8.57,
-  "dividend_yield": 0.0165,
+  "market_cap_eok": 205829.0,
+  "per": 24.42,
+  "pbr": 8.91,
+  "dividend_yield": 0.0166,
   "roe": 0.4128,
   "debt_ratio": 1.347,
   "op_margin": 0.24109999999999998,
-  "cns_per": 22.93,
+  "cns_per": 23.85,
   "cns_eps": 23944.0,
   "target": 831158.0,
   "recomm": 4.0
@@ -1074,6 +1074,28 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-21",
+   "time": "09:09",
+   "title": "LS마린솔루션(060370) +3.62%, 에이루트 +3.59%, 한국전력 +2.87%, 보성파워텍 +2.81%, HD현대일렉트릭 +2.55%",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=LS%EB%A7%88%EB%A6%B0%EC%86%94%EB%A3%A8%EC%85%98%28060370%29%20%2B3.62%25%2C%20%EC%97%90%EC%9D%B4%EB%A3%A8%ED%8A%B8%20%2B3.59%25%2C%20%ED%95%9C%EA%B5%AD%EC%A0%84%EB%A0%A5%20%2B2.87%25%2C%20%EB%B3%B4%EC%84%B1%ED%8C%8C%EC%9B%8C%ED%85%8D%20%2B2.8",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "08:25",
+   "title": "호황기에 미래 대비…국내 주요 기업 '선제 투자' 잰걸음",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%98%B8%ED%99%A9%EA%B8%B0%EC%97%90%20%EB%AF%B8%EB%9E%98%20%EB%8C%80%EB%B9%84%E2%80%A6%EA%B5%AD%EB%82%B4%20%EC%A3%BC%EC%9A%94%20%EA%B8%B0%EC%97%85%20%27%EC%84%A0%EC%A0%9C%20%ED%88%AC%EC%9E%90%27%20%EC%9E%B0%EA%B1%B8%EC%9D%8C",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-21",
    "time": "06:00",
@@ -1117,34 +1139,12 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "08:50",
-   "title": "AI 데이터센터 폭증에 'K변압기' 3년 뒤 수요까지 대비",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=AI%20%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0%20%ED%8F%AD%EC%A6%9D%EC%97%90%20%27K%EB%B3%80%EC%95%95%EA%B8%B0%27%203%EB%85%84%20%EB%92%A4%20%EC%88%98%EC%9A%94%EA%B9%8C%EC%A7%80%20%EB%8C%80%EB%B9%84",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-17",
-   "time": "19:14",
-   "title": "HD현대일렉트릭·협력사協, 3년째 지역 어르신 후원",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=HD%ED%98%84%EB%8C%80%EC%9D%BC%EB%A0%89%ED%8A%B8%EB%A6%AD%C2%B7%ED%98%91%EB%A0%A5%EC%82%AC%E5%8D%94%2C%203%EB%85%84%EC%A7%B8%20%EC%A7%80%EC%97%AD%20%EC%96%B4%EB%A5%B4%EC%8B%A0%20%ED%9B%84%EC%9B%90",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "267260",
  "name": "HD현대일렉트릭",
  "market": "KOSPI",
- "as_of": "2026-12-18",
+ "as_of": "2026-12-21",
  "disclosures": [
   {
    "date": "2026-12-15",
@@ -1178,14 +1178,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-20",
-   -17316.0,
-   8473.0,
-   8911.0,
-   386000.0,
-   0.3382
-  ],
   [
    "2026-11-23",
    -21313.0,
@@ -1337,6 +1329,14 @@
    -16670.0,
    560000.0,
    0.3287
+  ],
+  [
+   "2026-12-18",
+   1203.0,
+   9149.0,
+   -10948.0,
+   554000.0,
+   0.3289
   ]
  ],
  "tracked": true
