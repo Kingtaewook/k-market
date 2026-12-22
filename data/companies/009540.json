@@ -1075,6 +1075,50 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-23",
+   "time": "06:58",
+   "title": "글로벌 유조선 발주 53년만 최대..K조선 수주 훈풍",
+   "source": "파이낸셜",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B8%80%EB%A1%9C%EB%B2%8C%20%EC%9C%A0%EC%A1%B0%EC%84%A0%20%EB%B0%9C%EC%A3%BC%2053%EB%85%84%EB%A7%8C%20%EC%B5%9C%EB%8C%80..K%EC%A1%B0%EC%84%A0%20%EC%88%98%EC%A3%BC%20%ED%9B%88%ED%92%8D",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "19:47",
+   "title": "베트남 부총리, HD현대에 기술 이전·R&D 확대 요청...\"연 30척 건조해달라\"",
+   "source": "파이낸셜",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B2%A0%ED%8A%B8%EB%82%A8%20%EB%B6%80%EC%B4%9D%EB%A6%AC%2C%20HD%ED%98%84%EB%8C%80%EC%97%90%20%EA%B8%B0%EC%88%A0%20%EC%9D%B4%EC%A0%84%C2%B7R%26D%20%ED%99%95%EB%8C%80%20%EC%9A%94%EC%B2%AD...%22%EC%97%B0%2030%EC%B2%99%20%EA%B1%B4%EC%A1%B0%ED%95%B4%EB%8B%AC%EB%9D%BC%22",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "19:24",
+   "title": "[마켓인]조선·정유 쌍끌이…나신평, HD현대 3사 신용등급 전망 일제히 ‘긍정적’",
+   "source": "이데일리",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%A7%88%EC%BC%93%EC%9D%B8%5D%EC%A1%B0%EC%84%A0%C2%B7%EC%A0%95%EC%9C%A0%20%EC%8C%8D%EB%81%8C%EC%9D%B4%E2%80%A6%EB%82%98%EC%8B%A0%ED%8F%89%2C%20HD%ED%98%84%EB%8C%80%203%EC%82%AC%20%EC%8B%A0%EC%9A%A9%EB%93%B1%EA%B8%89%20%EC%A0%84%EB%A7%9D%20%EC%9D%BC%EC%A0%9C%ED%9E%88%20%E2%80%98%EA%B8%8D%EC%A0%95%EC%A0%81%E2%80%99",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "18:35",
+   "title": "22일, 거래소 기관 순매수상위에 운수장비 업종 8종목",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=22%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EA%B8%B0%EA%B4%80%20%EC%88%9C%EB%A7%A4%EC%88%98%EC%83%81%EC%9C%84%EC%97%90%20%EC%9A%B4%EC%88%98%EC%9E%A5%EB%B9%84%20%EC%97%85%EC%A2%85%208%EC%A2%85%EB%AA%A9",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-22",
    "time": "15:22",
    "title": "'곳간 두둑' 조선 3사, 마지막까지 고삐 죈다",
@@ -1095,50 +1139,6 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "10:58",
-   "title": "[특징주] 韓·페루 협력에 조선주 동반 강세?HD한국조선해양 4%↑",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%8A%B9%EC%A7%95%EC%A3%BC%5D%20%E9%9F%93%C2%B7%ED%8E%98%EB%A3%A8%20%ED%98%91%EB%A0%A5%EC%97%90%20%EC%A1%B0%EC%84%A0%EC%A3%BC%20%EB%8F%99%EB%B0%98%20%EA%B0%95%EC%84%B8%3FHD%ED%95%9C%EA%B5%AD%EC%A1%B0%EC%84%A0%ED%95%B4%EC%96%91%204%25%E2%86%91",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "10:16",
-   "title": "[장중수급포착] HD한국조선해양, 외국인/기관 동시 순매수… 주가 +4.78%",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20HD%ED%95%9C%EA%B5%AD%EC%A1%B0%EC%84%A0%ED%95%B4%EC%96%91%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8/%EA%B8%B0%EA%B4%80%20%EB%8F%99%EC%8B%9C%20%EC%88%9C%EB%A7%A4%EC%88%98%E2%80%A6%20%EC%A3%BC%EA%B0%80%20%2B4.78%25",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "09:02",
-   "title": "대한조선(439260) +3.39%, 삼성중공업 +3.38%, HD현대중공업 +3.26%, 한화오션 +2.31%, HD한국조선해양 +1.91%",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%8C%80%ED%95%9C%EC%A1%B0%EC%84%A0%28439260%29%20%2B3.39%25%2C%20%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85%20%2B3.38%25%2C%20HD%ED%98%84%EB%8C%80%EC%A4%91%EA%B3%B5%EC%97%85%20%2B3.26%25%2C%20%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98%20%2B2.3",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-21",
-   "time": null,
-   "title": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
-   "source": "DART 공시",
-   "summary": "HD한국조선해양",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800316",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "공시"
   }
  ],
  "code": "009540",

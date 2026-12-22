@@ -1075,6 +1075,59 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-23",
+   "time": "07:00",
+   "title": "[新회계제도 시대 개막] PF 부실, 영업손실로 올라온다…DL이앤씨·대우건설 직격탄",
+   "source": "딜사이트",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%E6%96%B0%ED%9A%8C%EA%B3%84%EC%A0%9C%EB%8F%84%20%EC%8B%9C%EB%8C%80%20%EA%B0%9C%EB%A7%89%5D%20PF%20%EB%B6%80%EC%8B%A4%2C%20%EC%98%81%EC%97%85%EC%86%90%EC%8B%A4%EB%A1%9C%20%EC%98%AC%EB%9D%BC%EC%98%A8%EB%8B%A4%E2%80%A6DL%EC%9D%B4%EC%95%A4%EC%94%A8%C2%B7%EB%8C%80%EC%9A%B0%EA%B1%B4%EC%84%A4%20%EC%A7%81%EA%B2%A9%ED%83%84",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-22",
+   "time": null,
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "source": "DART 공시",
+   "summary": "DL이앤씨",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800793",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "18:22",
+   "title": "'압여목성 대어' 나눠 품은 5대 건설사… 올 수주액 50조 돌파",
+   "source": "파이낸셜뉴스",
+   "summary": "삼성물산, 현대건설, 대우건설, DL이앤씨, GS건설 등 국내 대형 건설 5사의 올해 도시정비사업 수주액이 50조원을 훌쩍 넘어섰다. 지난해와 비교하면 20조원 가까이 늘어난 수치다. '압구정·여의도·목동·성수'(압여목성) 재건축 사업이...",
+   "url": "https://n.news.naver.com/mnews/article/014/0005623270",
+   "impact": "긍정",
+   "auto": true
+  },
+  {
+   "date": "2026-12-22",
+   "time": "17:08",
+   "title": "디엘이앤씨 주식회사 (정정)단일판매ㆍ공급계약체결",
+   "source": "거래소 공시",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%94%94%EC%97%98%EC%9D%B4%EC%95%A4%EC%94%A8%20%EC%A3%BC%EC%8B%9D%ED%9A%8C%EC%82%AC%20%28%EC%A0%95%EC%A0%95%29%EB%8B%A8%EC%9D%BC%ED%8C%90%EB%A7%A4%E3%86%8D%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD%EC%B2%B4%EA%B2%B0",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "16:41",
+   "title": "\"논란은 덮는 게 아니라 도려내는 것\"…GC그룹의 단호한 위기 수습 [기...",
+   "source": "데일리안",
+   "summary": "#지난달 DL그룹 오너 3세인 이해욱 회장이 DL이앤씨 직원들을 심야에 소집하며 큰 논란이 됐다. 이 회장은 주요 프로젝트의 문제를 질책하는 과정에서 퇴근한 직원 약 400명을 밤 10시께 회사로 다시 불러들였다. DL이앤씨 이사회는 보도 5일이 지나서야...",
+   "url": "https://n.news.naver.com/mnews/article/119/0003169453",
+   "impact": "주의",
+   "auto": true
+  },
+  {
    "date": "2026-12-22",
    "time": "15:11",
    "title": "업계 첫 15조·역대 최대 줄줄이?도시정비 ‘10조 클럽’만 3곳",
@@ -1084,58 +1137,6 @@
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "15:08",
-   "title": "노동부, '새만금수목원 추락사' DL이앤씨 압수수색…중처법 위반 여부 수사",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%85%B8%EB%8F%99%EB%B6%80%2C%20%27%EC%83%88%EB%A7%8C%EA%B8%88%EC%88%98%EB%AA%A9%EC%9B%90%20%EC%B6%94%EB%9D%BD%EC%82%AC%27%20DL%EC%9D%B4%EC%95%A4%EC%94%A8%20%EC%95%95%EC%88%98%EC%88%98%EC%83%89%E2%80%A6%EC%A4%91%EC%B2%98%EB%B2%95%20%EC%9C%84%EB%B0%98%20%EC%97%AC%EB%B6%80%20%EC%88%98%EC%82%AC",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "13:42",
-   "title": "DL이앤씨 압수수색…김제 수목원 사망사고 책임 규명",
-   "source": "시사저널",
-   "summary": "지난달 20일 국립새만금수목원 조성 공사 현장서 노동자 추락사 노동부·경찰, 산업안전보건법·중대재해처벌법 위반 여부 수사 고용노동부와 경찰이 DL이앤씨의 공사 현장에서 발생한 노동자 추락 사망사고와 관련해 강제수사에 착수했다. 사고...",
-   "url": "https://n.news.naver.com/mnews/article/586/0000144874",
-   "impact": "주의",
-   "auto": true
-  },
-  {
-   "date": "2026-12-22",
-   "time": "12:08",
-   "title": "오전장 기술적 분석 특징주 A(코스피)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EC%A0%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20A%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "11:05",
-   "title": "[위기 속 기회 K건설]中企와 공동 개발한 기술, 현장 적용 넘어 사업화...",
-   "source": "아시아경제",
-   "summary": "DL이앤씨가 건설 분야 혁신기술 확보를 위해 중소·전문기업과의 기술협력을 강화하고 있다. 공동 개발한 기술은 실제 건설 현장에 적용하는 데 그치지 않고 사업화까지 추진하며 협력사와의 동반성장을 도모하고 있다. 22일 건설업계에 따르면...",
-   "url": "https://n.news.naver.com/mnews/article/277/0005859608",
-   "impact": "주의",
-   "auto": true
-  },
-  {
-   "date": "2026-12-22",
-   "time": "10:54",
-   "title": "[위기 속 기회 K건설]설계부터 품질·안전 관리까지…AI로 '스마트'하...",
-   "source": "아시아경제",
-   "summary": "DL이앤씨가 설계·시공부터 원가·품질·안전관리까지 건설사업 전반에 인공지능(AI)을 접목하는 기술 혁신에 나섰다. 200여개 건설현장에서 축적한 데이터를 통합 관리하고 이를 실제 의사결정에 활용해 생산성을 높인다는 전략이다. 드론과 디지털...",
-   "url": "https://n.news.naver.com/mnews/article/277/0005859581",
-   "impact": "주의",
-   "auto": true
   }
  ],
  "code": "375500",
@@ -1143,6 +1144,18 @@
  "market": "KOSPI",
  "as_of": "2026-12-22",
  "disclosures": [
+  {
+   "date": "2026-12-22",
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800793",
+   "impact": "긍정"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800743",
+   "impact": "긍정"
+  },
   {
    "date": "2026-12-18",
    "title": "투자판단관련주요경영사항",

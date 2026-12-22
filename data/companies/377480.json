@@ -281,40 +281,38 @@
  "name": "마음AI",
  "market": "KOSDAQ",
  "tracked": true,
- "as_of": "2026-12-22",
+ "as_of": "2026-12-23",
  "disclosures": [
   {
-   "date": "2026-12-11",
-   "title": "(주)마음에이아이 주주명부폐쇄기간 또는 기준일 설정",
-   "id": 223589647
-  },
-  {
-   "date": "2026-12-09",
-   "title": "(주)마음에이아이 (정정)단일판매ㆍ공급계약체결",
-   "id": 219371915
-  },
-  {
-   "date": "2026-09-23",
-   "title": "(주)마음에이아이 투자판단 관련 주요경영사항(국책과제 선정 (완전자율운항선박 전선(Ship-wide) 자율안전관리 통합 대응플랫폼 개발,  산업통상부))",
-   "id": 138462042
-  },
-  {
-   "date": "2026-09-21",
-   "title": "(주)마음에이아이 임시주주총회결과",
-   "id": 136895748
-  },
-  {
-   "date": "2026-09-11",
-   "title": "(주)마음에이아이 단일판매ㆍ공급계약체결",
-   "id": 129307485
-  },
-  {
-   "date": "2026-09-11",
-   "title": "(주)마음에이아이 단기차입금증가결정",
-   "id": 129277312
+   "date": "2026-12-22",
+   "title": "전환주식의전환청구권행사",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900740",
+   "impact": "중립"
   }
  ],
  "news": [
+  {
+   "date": "2026-12-22",
+   "time": null,
+   "title": "전환주식의전환청구권행사",
+   "source": "DART 공시",
+   "summary": "마음AI",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900740",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "16:56",
+   "title": "(주)마음에이아이 전환주식의 전환청구권 행사",
+   "source": "코스닥 공시",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EB%A7%88%EC%9D%8C%EC%97%90%EC%9D%B4%EC%95%84%EC%9D%B4%20%EC%A0%84%ED%99%98%EC%A3%BC%EC%8B%9D%EC%9D%98%20%EC%A0%84%ED%99%98%EC%B2%AD%EA%B5%AC%EA%B6%8C%20%ED%96%89%EC%82%AC",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-21",
    "time": "15:05",
@@ -358,26 +356,6 @@
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "16:29",
-   "title": "마음AI 유태준 \"피지컬 AI 병목은 현장 행동 데이터…RaaS로 뚫겠다\"",
-   "source": "머니투데이",
-   "summary": "\"춤추고 뜀박질하는 대단한 휴머노이드 로봇, 왜 산업 현장엔 없을까요? 병목은 현장 행동 데이터입니다.\" 유태준 마음AI 대표는 8일 서울 동대문디자인플라자(DDP)에서 열린 '국민소통포럼' 세션3 주제발표에서 이같이 말했다. 이날 포럼은...",
-   "url": "https://n.news.naver.com/mnews/article/008/0005452419",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-08",
-   "time": "15:38",
-   "title": "[사진]'피지컬 AI가 만들 산업 변화'",
-   "source": "머니투데이",
-   "summary": "유태준 마음AI 대표가 8일 오후 서울 중구 동대문디자인플라자에서 열린 국민소통포럼 'K-성장엔진, AI 인프라'에서 '피지컬 AI가 만들 산업 변화와 가능성을 중심으로'에 대해 발표하고 있다.",
-   "url": "https://n.news.naver.com/mnews/article/008/0005452367",
-   "impact": "중립",
-   "auto": true
   }
  ],
  "history": [

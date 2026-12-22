@@ -1074,67 +1074,66 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-22",
-   "time": "14:23",
-   "title": "결국 5200 밑으로…코스피, 삼전·닉스 약세에 2%대 하락 [fn오후시황]",
-   "source": "파이낸셜",
+   "date": "2026-12-23",
+   "time": null,
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "source": "DART 공시",
+   "summary": "삼성바이오로직스",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800003",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "07:49",
+   "title": "삼성바이오로직스, 유럽 제약사 계약 4289억으로 증액",
+   "source": "헤럴드경제",
+   "summary": "삼성바이오로직스가 유럽 소재 제약사와 체결한 바이오의약품 위탁생산(CMO) 계약 규모를 약 282억원 추가 확대했다. 23일 금융감독원 전자공시시스템에 따르면 삼성바이오로직스는 유럽 소재 제약사와의 의약품 위탁생산계약 금액을 기존...",
+   "url": "https://n.news.naver.com/mnews/article/016/0002740609",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-23",
+   "time": "07:36",
+   "title": "삼성바이오로직스(주) (정정)단일판매ㆍ공급계약체결",
+   "source": "거래소 공시",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B2%B0%EA%B5%AD%205200%20%EB%B0%91%EC%9C%BC%EB%A1%9C%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%82%BC%EC%A0%84%C2%B7%EB%8B%89%EC%8A%A4%20%EC%95%BD%EC%84%B8%EC%97%90%202%25%EB%8C%80%20%ED%95%98%EB%9D%BD%20%5Bfn%EC%98%A4%ED%9B%84%EC%8B%9C%ED%99%A9%5D",
-   "impact": "주의",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EB%B0%94%EC%9D%B4%EC%98%A4%EB%A1%9C%EC%A7%81%EC%8A%A4%28%EC%A3%BC%29%20%28%EC%A0%95%EC%A0%95%29%EB%8B%A8%EC%9D%BC%ED%8C%90%EB%A7%A4%E3%86%8D%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD%EC%B2%B4%EA%B2%B0",
+   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-22",
-   "time": "11:29",
-   "title": "코스피, 장중 1%대 약세…삼전닉스, 2~4%대로 낙폭 확대",
-   "source": "연합뉴스",
+   "time": "19:07",
+   "title": "돌아오지 않는 외인…美 수출통제법 악재에 또 휘청",
+   "source": "서울경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%EC%A4%91%201%25%EB%8C%80%20%EC%95%BD%EC%84%B8%E2%80%A6%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4%2C%202~4%25%EB%8C%80%EB%A1%9C%20%EB%82%99%ED%8F%AD%20%ED%99%95%EB%8C%80",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "10:55",
-   "title": "美 대중 반도체 수출규제 강화에 삼전·하닉 '뚝'…코스피 장중 5200선 붕괴 [fn오전",
-   "source": "파이낸셜",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E7%BE%8E%20%EB%8C%80%EC%A4%91%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%88%98%EC%B6%9C%EA%B7%9C%EC%A0%9C%20%EA%B0%95%ED%99%94%EC%97%90%20%EC%82%BC%EC%A0%84%C2%B7%ED%95%98%EB%8B%89%20%27%EB%9A%9D%27%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%9E%A5%EC%A4%91%205200%EC%84%A0%20%EB%B6%95%EA%B4%B4%20%5Bfn%EC%98%A4%EC%A0%84",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%8F%8C%EC%95%84%EC%98%A4%EC%A7%80%20%EC%95%8A%EB%8A%94%20%EC%99%B8%EC%9D%B8%E2%80%A6%E7%BE%8E%20%EC%88%98%EC%B6%9C%ED%86%B5%EC%A0%9C%EB%B2%95%20%EC%95%85%EC%9E%AC%EC%97%90%20%EB%98%90%20%ED%9C%98%EC%B2%AD",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-22",
-   "time": "09:17",
-   "title": "코스피, 美 반도체 수출통제 강화에 약세…코스닥도 1%대 하락",
+   "time": "18:35",
+   "title": "22일, 거래소 외국인 순매수상위에 의약품 업종 2종목",
    "source": "한국경제신문",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%E7%BE%8E%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%88%98%EC%B6%9C%ED%86%B5%EC%A0%9C%20%EA%B0%95%ED%99%94%EC%97%90%20%EC%95%BD%EC%84%B8%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EB%8F%84%201%25%EB%8C%80%20%ED%95%98%EB%9D%BD",
-   "impact": "주의",
+   "url": "https://search.naver.com/search.naver?where=news&query=22%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EC%88%98%EC%83%81%EC%9C%84%EC%97%90%20%EC%9D%98%EC%95%BD%ED%92%88%20%EC%97%85%EC%A2%85%202%EC%A2%85%EB%AA%A9",
+   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-22",
-   "time": "09:02",
-   "title": "[속보]美 대중 반도체 수출통제 강화…코스피, 약세",
-   "source": "이데일리",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%86%8D%EB%B3%B4%5D%E7%BE%8E%20%EB%8C%80%EC%A4%91%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%88%98%EC%B6%9C%ED%86%B5%EC%A0%9C%20%EA%B0%95%ED%99%94%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%95%BD%EC%84%B8",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-21",
-   "time": "18:35",
-   "title": "21일, 기관 거래소에서 KODEX 200선물인버스2X(-6.36%), KODEX 200(+2.92%) 등 순매도",
+   "time": "15:53",
+   "title": "외인 13거래일째 '팔자'…美 반도체 수출규제 여파에 코스피 2%대 급락",
    "source": "한국경제신문",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=21%EC%9D%BC%2C%20%EA%B8%B0%EA%B4%80%20%EA%B1%B0%EB%9E%98%EC%86%8C%EC%97%90%EC%84%9C%20KODEX%20200%EC%84%A0%EB%AC%BC%EC%9D%B8%EB%B2%84%EC%8A%A42X%28-6.36%25%29%2C%20KODEX%20200%28%2B2.92%25%29%20%EB%93%B1%20",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EC%9D%B8%2013%EA%B1%B0%EB%9E%98%EC%9D%BC%EC%A7%B8%20%27%ED%8C%94%EC%9E%90%27%E2%80%A6%E7%BE%8E%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%88%98%EC%B6%9C%EA%B7%9C%EC%A0%9C%20%EC%97%AC%ED%8C%8C%EC%97%90%20%EC%BD%94%EC%8A%A4%ED%94%BC%202%25%EB%8C%80%20%EA%B8%89%EB%9D%BD",
    "impact": "주의",
    "auto": true,
    "kind": "뉴스"
@@ -1145,6 +1144,12 @@
  "market": "KOSPI",
  "as_of": "2026-12-22",
  "disclosures": [
+  {
+   "date": "2026-12-23",
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800003",
+   "impact": "긍정"
+  },
   {
    "date": "2026-12-18",
    "title": "특수관계인과의보험거래",

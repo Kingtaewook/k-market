@@ -1075,67 +1075,66 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-22",
-   "time": "15:46",
-   "title": "코스피, 2% 내린 5173 마감…코스닥도 하락",
-   "source": "아시아 경제",
+   "date": "2026-12-23",
+   "time": "08:16",
+   "title": "삼성전자 서울 R&D 캠퍼스, 글로벌 스마트빌딩 인증 최고 등급 '플래티...",
+   "source": "뉴시스",
+   "summary": "삼성전자 서울 R&D 캠퍼스가 글로벌 스마트빌딩 인증 기관인 와이어드스코어(WiredScore)로부터 '스마트스코어(SmartScore)' 인증 최고 등급인 '플래티넘(Platinum)'을 국내 최초로 획득했다고 23일 밝혔다. 사진은 삼성전자의 'b.IoT 디지털...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014401126",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-23",
+   "time": "08:15",
+   "title": "엔비디아 강등·수출통제에도…프리마켓 삼전·SK하닉 강보합 출발",
+   "source": "디지털타임스",
+   "summary": "간밤 뉴욕증시가 대중국 반도체 수출통제 강화와 엔비디아 신용등급 강등 악재에 일제히 하락했지만 23일 프리마켓에서 삼성전자와 SK하이닉스는 강보합권에서 출발하고 있다. 전날 악재를 먼저 반영하며 숨 고르기에 들어간 모습이다....",
+   "url": "https://n.news.naver.com/mnews/article/029/0003065931",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-23",
+   "time": "08:11",
+   "title": "삼전·SK하닉, 프리마켓서 보합권 등락…美반도체 급락에도 '선방'",
+   "source": "뉴시스",
+   "summary": "미국의 대중국 반도체 수출통제 강화 여파로 간밤 뉴욕증시에서 주요 반도체주가 급락한 가운데 삼성전자와 SK하이닉스가 23일 프리마켓에서 보합권 등락을 이어가고 있다. 전날 관련 악재를 상당 부분 선반영한 영향이다. 대체거래소...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014401121",
+   "impact": "주의",
+   "auto": true
+  },
+  {
+   "date": "2026-12-23",
+   "time": "08:11",
+   "title": "한화證 \"삼전·닉스 다시 달린다…美 연준 내년 1월 마지막 금리 인상...",
+   "source": "뉴시스",
+   "summary": "미국 연방준비제도(Fed·연준)가 내년 1월을 끝으로 기준금리 인상을 마무리할 가능성이 높으며, 이는 삼성전자와 SK하이닉스의 주도주 복귀를 이끌 것이라는 분석이 나왔다. 하장권 한화투자증권 연구원은 23일 보고서를 통해 \"시장은 내년 두 차례의...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014401120",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-23",
+   "time": "08:11",
+   "title": "[AI MY 증시전망] 코스피, 美 반도체주 급락에 약세 전망",
+   "source": "뉴스핌",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%202%25%20%EB%82%B4%EB%A6%B0%205173%20%EB%A7%88%EA%B0%90%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EB%8F%84%20%ED%95%98%EB%9D%BD",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5BAI%20MY%20%EC%A6%9D%EC%8B%9C%EC%A0%84%EB%A7%9D%5D%20%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%E7%BE%8E%20%EB%B0%98%EB%8F%84%EC%B2%B4%EC%A3%BC%20%EA%B8%89%EB%9D%BD%EC%97%90%20%EC%95%BD%EC%84%B8%20%EC%A0%84%EB%A7%9D",
    "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-22",
-   "time": "15:45",
-   "title": "삼성전자 반도체, 하반기 성과급 최대 100% 받는다…스마트폰 25%",
-   "source": "더팩트",
-   "summary": "하반기 목표달성장려금 지급률 공지 삼성전자 반도체 사업을 담당하는 디바이스솔루션(DS)부문이 올해 하반기 월 기본급의 최대 100%를 성과급으로 받는다. 스마트폰 사업부는 25% 수준이다. 22일 관련 업계에 따르면 삼성전자는 이날 오후...",
-   "url": "https://n.news.naver.com/mnews/article/629/0000564385",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-22",
-   "time": "15:45",
-   "title": "[마켓뷰] 美 반도체 수출 규제 우려에…코스피, 2% 하락 마감",
-   "source": "조선경제i",
+   "date": "2026-12-23",
+   "time": "08:07",
+   "title": "[1223개장체크] 美 증시, 반도체 칩 수출통제법·엔비디아 강등에 하락",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%A7%88%EC%BC%93%EB%B7%B0%5D%20%E7%BE%8E%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%88%98%EC%B6%9C%20%EA%B7%9C%EC%A0%9C%20%EC%9A%B0%EB%A0%A4%EC%97%90%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%2C%202%25%20%ED%95%98%EB%9D%BD%20%EB%A7%88%EA%B0%90",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B1223%EA%B0%9C%EC%9E%A5%EC%B2%B4%ED%81%AC%5D%20%E7%BE%8E%20%EC%A6%9D%EC%8B%9C%2C%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%B9%A9%20%EC%88%98%EC%B6%9C%ED%86%B5%EC%A0%9C%EB%B2%95%C2%B7%EC%97%94%EB%B9%84%EB%94%94%EC%95%84%20%EA%B0%95%EB%93%B1%EC%97%90%20%ED%95%98%EB%9D%BD",
    "impact": "주의",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "15:44",
-   "title": "메모리 100% vs 가전 12.5%……삼성 하반기 성과급 8배 격차",
-   "source": "중앙일보",
-   "summary": "삼성전자 메모리사업부와 생활가전사업부의 하반기 성과급 지급률 격차가 8배로 벌어졌다. 22일 삼성전자에 따르면 이날 사내망을 통해 공지한 올해 하반기 목표달성장려금(TAI) 지급률은 메모리사업부가 월 기본급의 100%, 생활가전사업부가 12....",
-   "url": "https://n.news.naver.com/mnews/article/025/0003574415",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-22",
-   "time": "15:43",
-   "title": "美 반도체 수출규제 쇼크, 코스피 2.21% 하락? 외국인 13거래일째 ‘팔자’",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E7%BE%8E%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%88%98%EC%B6%9C%EA%B7%9C%EC%A0%9C%20%EC%87%BC%ED%81%AC%2C%20%EC%BD%94%EC%8A%A4%ED%94%BC%202.21%25%20%ED%95%98%EB%9D%BD%3F%20%EC%99%B8%EA%B5%AD%EC%9D%B8%2013%EA%B1%B0%EB%9E%98%EC%9D%BC%EC%A7%B8%20%E2%80%98%ED%8C%94%EC%9E%90%E2%80%99",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "15:42",
-   "title": "美 '중국 반도체 통제' 삼전닉스 털썩…코스피 5100선 후퇴",
-   "source": "SBS Biz",
-   "summary": "코스피가 하루 만에 다시 5100선으로 후퇴했습니다. 미국의 대중국 반도체 수출규제 강화에 국내 반도체에 대한 투자심리도 위축된 영향인데요. 삼성전자와 SK하이닉스가 동반 약세를 보이며 코스피는 어제 상승분을 대부분 반납했습니다. 윤지혜...",
-   "url": "https://n.news.naver.com/mnews/article/374/0000550835",
-   "impact": "중립",
-   "auto": true
   }
  ],
  "code": "005930",

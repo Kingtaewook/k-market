@@ -1076,65 +1076,66 @@
  "news": [
   {
    "date": "2026-12-22",
-   "time": "14:28",
-   "title": "현대로템 K2-페루 이행계약, 수주 잔액 '변곡점'…최대 변수는 엘니뇨",
-   "source": "블로터",
-   "summary": "현대로템이 국산 K2 전차 총괄협약을 페루 당국과 맺은 지 1년이 됐지만 실제 수출 여부는 이행계약에서 판가름 날 전망이다. 물량과 가격을 확정하는 이행계약이 엘니뇨 대응이 시급한 페루의 예산 절차와 맞물려 있기 때문이다. 최근 한·페루...",
-   "url": "https://n.news.naver.com/mnews/article/293/0000095226",
-   "impact": "긍정",
-   "auto": true
+   "time": null,
+   "title": "기타경영사항(자율공시)",
+   "source": "DART 공시",
+   "summary": "현대로템",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800660",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
   },
   {
    "date": "2026-12-22",
-   "time": "11:13",
-   "title": "‘시총 200조원 재돌파’한 현대차그룹",
+   "time": null,
+   "title": "단일판매ㆍ공급계약체결",
+   "source": "DART 공시",
+   "summary": "현대로템",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800612",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "20:40",
+   "title": "‘삼전닉스’ 대신 이걸 살걸…‘몸값 200조’ 현대차그룹의 질주 [투자360]",
    "source": "헤럴드경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%98%EC%8B%9C%EC%B4%9D%20200%EC%A1%B0%EC%9B%90%20%EC%9E%AC%EB%8F%8C%ED%8C%8C%E2%80%99%ED%95%9C%20%ED%98%84%EB%8C%80%EC%B0%A8%EA%B7%B8%EB%A3%B9",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%98%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4%E2%80%99%20%EB%8C%80%EC%8B%A0%20%EC%9D%B4%EA%B1%B8%20%EC%82%B4%EA%B1%B8%E2%80%A6%E2%80%98%EB%AA%B8%EA%B0%92%20200%EC%A1%B0%E2%80%99%20%ED%98%84%EB%8C%80%EC%B0%A8%EA%B7%B8%EB%A3%B9%EC%9D%98%20%EC%A7%88%EC%A3%BC%20%5B%ED%88%AC%EC%9E%90360%5D",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-22",
-   "time": "11:03",
-   "title": "외국계 순매수,도 상위종목(코스피) 수량기준",
-   "source": "인포스탁",
+   "time": "19:07",
+   "title": "돌아오지 않는 외인…美 수출통제법 악재에 또 휘청",
+   "source": "서울경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29%20%EC%88%98%EB%9F%89%EA%B8%B0%EC%A4%80",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "10:21",
-   "title": "[특징주] 정부 지원·우주 데이터센터 기대에 우주항공株 'AP위성·루미르' 18%↑",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%8A%B9%EC%A7%95%EC%A3%BC%5D%20%EC%A0%95%EB%B6%80%20%EC%A7%80%EC%9B%90%C2%B7%EC%9A%B0%EC%A3%BC%20%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0%20%EA%B8%B0%EB%8C%80%EC%97%90%20%EC%9A%B0%EC%A3%BC%ED%95%AD%EA%B3%B5%E6%A0%AA%20%27AP%EC%9C%84%EC%84%B1%C2%B7%EB%A3%A8%EB%AF%B8%EB%A5%B4%27%2018%25%E2%86%91",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%8F%8C%EC%95%84%EC%98%A4%EC%A7%80%20%EC%95%8A%EB%8A%94%20%EC%99%B8%EC%9D%B8%E2%80%A6%E7%BE%8E%20%EC%88%98%EC%B6%9C%ED%86%B5%EC%A0%9C%EB%B2%95%20%EC%95%85%EC%9E%AC%EC%97%90%20%EB%98%90%20%ED%9C%98%EC%B2%AD",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-22",
-   "time": "09:37",
-   "title": "[특징주] 한화에어로, 국방비 증액 기대ㆍ공급계약에 4%대 강세",
-   "source": "이투데이",
+   "time": "18:35",
+   "title": "22일, 거래소 외국인 순매도상위에 전기,전자 업종 6종목",
+   "source": "한국경제신문",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%8A%B9%EC%A7%95%EC%A3%BC%5D%20%ED%95%9C%ED%99%94%EC%97%90%EC%96%B4%EB%A1%9C%2C%20%EA%B5%AD%EB%B0%A9%EB%B9%84%20%EC%A6%9D%EC%95%A1%20%EA%B8%B0%EB%8C%80%E3%86%8D%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD%EC%97%90%204%25%EB%8C%80%20%EA%B0%95%EC%84%B8",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=22%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EB%8F%84%EC%83%81%EC%9C%84%EC%97%90%20%EC%A0%84%EA%B8%B0%2C%EC%A0%84%EC%9E%90%20%EC%97%85%EC%A2%85%206%EC%A2%85%EB%AA%A9",
+   "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-22",
-   "time": "09:19",
-   "title": "우주항공과국방株, 투자 확대 기대에 장초반 강세",
-   "source": "머니투데이",
+   "time": "18:35",
+   "title": "22일, 거래소 기관 순매수상위에 운수장비 업종 8종목",
+   "source": "한국경제신문",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9A%B0%EC%A3%BC%ED%95%AD%EA%B3%B5%EA%B3%BC%EA%B5%AD%EB%B0%A9%E6%A0%AA%2C%20%ED%88%AC%EC%9E%90%20%ED%99%95%EB%8C%80%20%EA%B8%B0%EB%8C%80%EC%97%90%20%EC%9E%A5%EC%B4%88%EB%B0%98%20%EA%B0%95%EC%84%B8",
+   "url": "https://search.naver.com/search.naver?where=news&query=22%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EA%B8%B0%EA%B4%80%20%EC%88%9C%EB%A7%A4%EC%88%98%EC%83%81%EC%9C%84%EC%97%90%20%EC%9A%B4%EC%88%98%EC%9E%A5%EB%B9%84%20%EC%97%85%EC%A2%85%208%EC%A2%85%EB%AA%A9",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
@@ -1145,6 +1146,18 @@
  "market": "KOSPI",
  "as_of": "2026-12-22",
  "disclosures": [
+  {
+   "date": "2026-12-22",
+   "title": "기타경영사항(자율공시)",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800660",
+   "impact": "중립"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "단일판매ㆍ공급계약체결",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800612",
+   "impact": "긍정"
+  },
   {
    "date": "2026-12-21",
    "title": "약관에의한금융거래시계열금융회사의거래상대방의공시",

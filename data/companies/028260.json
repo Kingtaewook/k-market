@@ -1075,66 +1075,65 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-22",
-   "time": "15:11",
-   "title": "업계 첫 15조·역대 최대 줄줄이?도시정비 ‘10조 클럽’만 3곳",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%85%EA%B3%84%20%EC%B2%AB%2015%EC%A1%B0%C2%B7%EC%97%AD%EB%8C%80%20%EC%B5%9C%EB%8C%80%20%EC%A4%84%EC%A4%84%EC%9D%B4%3F%EB%8F%84%EC%8B%9C%EC%A0%95%EB%B9%84%20%E2%80%9810%EC%A1%B0%20%ED%81%B4%EB%9F%BD%E2%80%99%EB%A7%8C%203%EA%B3%B3",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "10:55",
-   "title": "美 대중 반도체 수출규제 강화에 삼전·하닉 '뚝'…코스피 장중 5200선 붕괴 [fn오전",
-   "source": "파이낸셜",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E7%BE%8E%20%EB%8C%80%EC%A4%91%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%88%98%EC%B6%9C%EA%B7%9C%EC%A0%9C%20%EA%B0%95%ED%99%94%EC%97%90%20%EC%82%BC%EC%A0%84%C2%B7%ED%95%98%EB%8B%89%20%27%EB%9A%9D%27%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%9E%A5%EC%A4%91%205200%EC%84%A0%20%EB%B6%95%EA%B4%B4%20%5Bfn%EC%98%A4%EC%A0%84",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "09:17",
-   "title": "코스피, 美 반도체 수출통제 강화에 약세…코스닥도 1%대 하락",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%E7%BE%8E%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%88%98%EC%B6%9C%ED%86%B5%EC%A0%9C%20%EA%B0%95%ED%99%94%EC%97%90%20%EC%95%BD%EC%84%B8%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EB%8F%84%201%25%EB%8C%80%20%ED%95%98%EB%9D%BD",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "09:02",
-   "title": "[속보]美 대중 반도체 수출통제 강화…코스피, 약세",
-   "source": "이데일리",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%86%8D%EB%B3%B4%5D%E7%BE%8E%20%EB%8C%80%EC%A4%91%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%88%98%EC%B6%9C%ED%86%B5%EC%A0%9C%20%EA%B0%95%ED%99%94%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%95%BD%EC%84%B8",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "00:31",
-   "title": "에버랜드에 나타난 ‘먼작귀’ 성탄 장식",
-   "source": "동아일보",
-   "summary": "크리스마스를 맞아 경기 용인시 에버랜드 정문에 ‘먼작귀’(먼가 작고 귀여운 녀석, 치이카와) 크리스마스트리가 설치된 모습. 삼성물산 리조트부문이 운영하는 에버랜드는 인기 캐릭터 먼작귀와 협업해 체험존 등 다양한 행사를 마련했다.",
-   "url": "https://n.news.naver.com/mnews/article/020/0003771442",
+   "date": "2026-12-23",
+   "time": "07:01",
+   "title": "시총 격차 불과 1조 원대…삼성물산·KB금융·셀트리온, 코스피 ‘톱1...",
+   "source": "서울경제",
+   "summary": "삼성물산과 KB금융, 셀트리온이 유가증권시장 시가총액 10위권을 놓고 치열한 순위 경쟁을 벌이고 있다. 세 종목의 시총이 50조 원 안팎에 밀집한 가운데 주주환원 확대와 실적 개선 등 각기 다른 투자 재료가 부각되면서 소폭의 주가 등락에...",
+   "url": "https://n.news.naver.com/mnews/article/011/0004695702",
    "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-12-21",
+   "date": "2026-12-23",
+   "time": "07:01",
+   "title": "상품 설명 60만개 뜯어고쳤다…까다로운 '손님' 등장에 술렁",
+   "source": "한국경제",
+   "summary": "편의점 세븐일레븐은 신상품을 알리는 보도자료를 쓸 때 기자뿐 아니라 인공지능(AI)이 읽을 것까지 고려하기로 했다. 삼성물산 패션부문은 온라인몰 SSF샵의 상품 설명을 소비자가 AI에 던질 만한 질문에 답하는 방식으로 바꾸고 있다. 소비자를...",
+   "url": "https://n.news.naver.com/mnews/article/015/0005368780",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-22",
+   "time": null,
+   "title": "특수관계인과의보험거래",
+   "source": "DART 공시",
+   "summary": "삼성물산",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000617",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "18:45",
+   "title": "AI 전력난에 베트남 원전 부활… 초대형 '한·베 드림팀' 뜨나",
+   "source": "파이낸셜",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=AI%20%EC%A0%84%EB%A0%A5%EB%82%9C%EC%97%90%20%EB%B2%A0%ED%8A%B8%EB%82%A8%20%EC%9B%90%EC%A0%84%20%EB%B6%80%ED%99%9C%E2%80%A6%20%EC%B4%88%EB%8C%80%ED%98%95%20%27%ED%95%9C%C2%B7%EB%B2%A0%20%EB%93%9C%EB%A6%BC%ED%8C%80%27%20%EB%9C%A8%EB%82%98",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-22",
    "time": "18:35",
-   "title": "21일, 거래소 기관 순매수상위에 전기,전자 업종 5종목",
+   "title": "22일, 거래소 외국인 순매도상위에 전기,전자 업종 6종목",
    "source": "한국경제신문",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=21%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EA%B8%B0%EA%B4%80%20%EC%88%9C%EB%A7%A4%EC%88%98%EC%83%81%EC%9C%84%EC%97%90%20%EC%A0%84%EA%B8%B0%2C%EC%A0%84%EC%9E%90%20%EC%97%85%EC%A2%85%205%EC%A2%85%EB%AA%A9",
+   "url": "https://search.naver.com/search.naver?where=news&query=22%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EB%8F%84%EC%83%81%EC%9C%84%EC%97%90%20%EC%A0%84%EA%B8%B0%2C%EC%A0%84%EC%9E%90%20%EC%97%85%EC%A2%85%206%EC%A2%85%EB%AA%A9",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "18:35",
+   "title": "22일, 거래소 기관 순매수상위에 운수장비 업종 8종목",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=22%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EA%B8%B0%EA%B4%80%20%EC%88%9C%EB%A7%A4%EC%88%98%EC%83%81%EC%9C%84%EC%97%90%20%EC%9A%B4%EC%88%98%EC%9E%A5%EB%B9%84%20%EC%97%85%EC%A2%85%208%EC%A2%85%EB%AA%A9",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
@@ -1145,6 +1144,36 @@
  "market": "KOSPI",
  "as_of": "2026-12-22",
  "disclosures": [
+  {
+   "date": "2026-12-22",
+   "title": "특수관계인과의보험거래",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000617",
+   "impact": "중립"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "특수관계인과의보험거래",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000614",
+   "impact": "중립"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "특수관계인과의보험거래",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000604",
+   "impact": "중립"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "특수관계인과의보험거래",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000596",
+   "impact": "중립"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "[기재정정]특수관계인과의보험거래",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000590",
+   "impact": "중립"
+  },
   {
    "date": "2026-12-18",
    "title": "단일판매ㆍ공급계약체결",

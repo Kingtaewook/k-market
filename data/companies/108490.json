@@ -1074,6 +1074,28 @@
  "news": [
   {
    "date": "2026-12-22",
+   "time": "18:35",
+   "title": "22일, 기관 코스닥에서 주성엔지니어링(-8.48%), 레인보우로보틱스(-4.74%) 등 순매도",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=22%EC%9D%BC%2C%20%EA%B8%B0%EA%B4%80%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EC%A3%BC%EC%84%B1%EC%97%94%EC%A7%80%EB%8B%88%EC%96%B4%EB%A7%81%28-8.48%25%29%2C%20%EB%A0%88%EC%9D%B8%EB%B3%B4%EC%9A%B0%EB%A1%9C%EB%B3%B4%ED%8B%B1%EC%8A%A4%28-4.74%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EB%8F%84",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "18:10",
+   "title": "다시 늘어난 코스닥 빚투… 로봇주 사고 보안주 팔았다",
+   "source": "파이낸셜",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%8B%A4%EC%8B%9C%20%EB%8A%98%EC%96%B4%EB%82%9C%20%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EB%B9%9A%ED%88%AC%E2%80%A6%20%EB%A1%9C%EB%B4%87%EC%A3%BC%20%EC%82%AC%EA%B3%A0%20%EB%B3%B4%EC%95%88%EC%A3%BC%20%ED%8C%94%EC%95%98%EB%8B%A4",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-22",
    "time": "14:20",
    "title": "1억원 이상 매도체결 상위 20 종목(코스닥)",
    "source": "인포스탁",
@@ -1113,28 +1135,6 @@
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=21%EC%9D%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EB%A0%88%EC%9D%B8%EB%B3%B4%EC%9A%B0%EB%A1%9C%EB%B3%B4%ED%8B%B1%EC%8A%A4%28%2B3.98%25%29%2C%20%EB%A1%9C%EB%B3%B4%ED%8B%B0%EC%A6%88%28%2B1.68%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EC%88%98",
    "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-21",
-   "time": "16:45",
-   "title": "반도체 수출 호조에 코스피 2.7%↑…5300선 문턱",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%88%98%EC%B6%9C%20%ED%98%B8%EC%A1%B0%EC%97%90%20%EC%BD%94%EC%8A%A4%ED%94%BC%202.7%25%E2%86%91%E2%80%A65300%EC%84%A0%20%EB%AC%B8%ED%84%B1",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-21",
-   "time": "16:36",
-   "title": "피지컬AI 유망세에도 주가 랠리는 언제쯤",
-   "source": "이데일리",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%94%BC%EC%A7%80%EC%BB%ACAI%20%EC%9C%A0%EB%A7%9D%EC%84%B8%EC%97%90%EB%8F%84%20%EC%A3%BC%EA%B0%80%20%EB%9E%A0%EB%A6%AC%EB%8A%94%20%EC%96%B8%EC%A0%9C%EC%AF%A4",
-   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   }

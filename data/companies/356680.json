@@ -282,7 +282,7 @@
  "name": "엑스게이트",
  "market": "KOSDAQ",
  "tracked": true,
- "as_of": "2026-12-22",
+ "as_of": "2026-12-23",
  "disclosures": [
   {
    "date": "2026-12-18",
@@ -292,6 +292,17 @@
   }
  ],
  "news": [
+  {
+   "date": "2026-12-22",
+   "time": "20:00",
+   "title": "(주)엑스게이트 [투자주의]투자경고종목 지정해제 및 재지정 예고",
+   "source": "코스닥 공시",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EC%97%91%EC%8A%A4%EA%B2%8C%EC%9D%B4%ED%8A%B8%20%5B%ED%88%AC%EC%9E%90%EC%A3%BC%EC%9D%98%5D%ED%88%AC%EC%9E%90%EA%B2%BD%EA%B3%A0%EC%A2%85%EB%AA%A9%20%EC%A7%80%EC%A0%95%ED%95%B4%EC%A0%9C%20%EB%B0%8F%20%EC%9E%AC%EC%A7%80%EC%A0%95%20%EC%98%88%EA%B3%A0",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-22",
    "time": "10:12",
@@ -346,16 +357,6 @@
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-21",
-   "time": "15:22",
-   "title": "엑스게이트, 양자보안 기술 3종 결합한 VPN 실증",
-   "source": "블로터",
-   "summary": "보안전문기업 엑스게이트가 기존 상용 네트워크 보안장비에 세 가지 양자보안 기술을 결합해 가상사설망(VPN) 통신을 구현했다. 기존 제품에 적용한 양자내성암호(PQC)와 양자난수생성기(QRNG)에 양자키분배(QKD) 기술을 추가로 연동했다....",
-   "url": "https://n.news.naver.com/mnews/article/293/0000095157",
-   "impact": "중립",
-   "auto": true
   }
  ],
  "history": [

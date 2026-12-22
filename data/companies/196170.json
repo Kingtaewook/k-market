@@ -1076,6 +1076,28 @@
  "news": [
   {
    "date": "2026-12-22",
+   "time": "18:35",
+   "title": "22일, 기관 코스닥에서 보로노이(+3.06%), 비에이치아이(+7.77%) 등 순매수",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=22%EC%9D%BC%2C%20%EA%B8%B0%EA%B4%80%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EB%B3%B4%EB%A1%9C%EB%85%B8%EC%9D%B4%28%2B3.06%25%29%2C%20%EB%B9%84%EC%97%90%EC%9D%B4%EC%B9%98%EC%95%84%EC%9D%B4%28%2B7.77%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EC%88%98",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "16:36",
+   "title": "美 ‘반도체 족쇄’에 삼전·하닉 뚝…외인 13일째 13.8조 투매 [투자360]",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E7%BE%8E%20%E2%80%98%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%A1%B1%EC%87%84%E2%80%99%EC%97%90%20%EC%82%BC%EC%A0%84%C2%B7%ED%95%98%EB%8B%89%20%EB%9A%9D%E2%80%A6%EC%99%B8%EC%9D%B8%2013%EC%9D%BC%EC%A7%B8%2013.8%EC%A1%B0%20%ED%88%AC%EB%A7%A4%20%5B%ED%88%AC%EC%9E%90360%5D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-22",
    "time": "15:46",
    "title": "코스피, 2% 내린 5173 마감…코스닥도 하락",
    "source": "아시아 경제",
@@ -1114,28 +1136,6 @@
    "source": "아시아 경제",
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%201%25%EB%8C%80%20%EB%82%B4%EB%A0%A4%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EB%8F%84%20%ED%95%98%EB%9D%BD",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "09:34",
-   "title": "코스닥, 연말 계절성 유효하나 변수는 수급-하나",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%EB%8B%A5%2C%20%EC%97%B0%EB%A7%90%20%EA%B3%84%EC%A0%88%EC%84%B1%20%EC%9C%A0%ED%9A%A8%ED%95%98%EB%82%98%20%EB%B3%80%EC%88%98%EB%8A%94%20%EC%88%98%EA%B8%89-%ED%95%98%EB%82%98",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "09:17",
-   "title": "코스피, 美 반도체 수출통제 강화에 약세…코스닥도 1%대 하락",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%E7%BE%8E%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%88%98%EC%B6%9C%ED%86%B5%EC%A0%9C%20%EA%B0%95%ED%99%94%EC%97%90%20%EC%95%BD%EC%84%B8%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EB%8F%84%201%25%EB%8C%80%20%ED%95%98%EB%9D%BD",
    "impact": "주의",
    "auto": true,
    "kind": "뉴스"

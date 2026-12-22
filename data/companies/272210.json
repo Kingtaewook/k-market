@@ -1076,66 +1076,66 @@
  "news": [
   {
    "date": "2026-12-22",
+   "time": null,
+   "title": "주요사항보고서(자기주식처분결정)",
+   "source": "DART 공시",
+   "summary": "한화시스템",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000622",
+   "impact": "주의",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-22",
+   "time": null,
+   "title": "특수관계인과의보험거래",
+   "source": "DART 공시",
+   "summary": "한화시스템",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000572",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-22",
+   "time": null,
+   "title": "동일인등출자계열회사와의상품ㆍ용역거래",
+   "source": "DART 공시",
+   "summary": "한화시스템",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000560",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "17:45",
+   "title": "한화시스템, 보통주 72,562주(51.88억원) 규모 자사주 처분 결정",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%8B%9C%EC%8A%A4%ED%85%9C%2C%20%EB%B3%B4%ED%86%B5%EC%A3%BC%2072%2C562%EC%A3%BC%2851.88%EC%96%B5%EC%9B%90%29%20%EA%B7%9C%EB%AA%A8%20%EC%9E%90%EC%82%AC%EC%A3%BC%20%EC%B2%98%EB%B6%84%20%EA%B2%B0%EC%A0%95",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "17:45",
+   "title": "한화시스템(주) 자기주식 처분 결정",
+   "source": "거래소 공시",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%8B%9C%EC%8A%A4%ED%85%9C%28%EC%A3%BC%29%20%EC%9E%90%EA%B8%B0%EC%A3%BC%EC%8B%9D%20%EC%B2%98%EB%B6%84%20%EA%B2%B0%EC%A0%95",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-22",
    "time": "10:48",
    "title": "나신평 \"LIG D&A 영구채 발행, 신용도 영향 제한적\"",
    "source": "뉴스핌",
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%EB%82%98%EC%8B%A0%ED%8F%89%20%22LIG%20D%26A%20%EC%98%81%EA%B5%AC%EC%B1%84%20%EB%B0%9C%ED%96%89%2C%20%EC%8B%A0%EC%9A%A9%EB%8F%84%20%EC%98%81%ED%96%A5%20%EC%A0%9C%ED%95%9C%EC%A0%81%22",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "09:19",
-   "title": "우주항공과국방株, 투자 확대 기대에 장초반 강세",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9A%B0%EC%A3%BC%ED%95%AD%EA%B3%B5%EA%B3%BC%EA%B5%AD%EB%B0%A9%E6%A0%AA%2C%20%ED%88%AC%EC%9E%90%20%ED%99%95%EB%8C%80%20%EA%B8%B0%EB%8C%80%EC%97%90%20%EC%9E%A5%EC%B4%88%EB%B0%98%20%EA%B0%95%EC%84%B8",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "09:08",
-   "title": "LK삼양(225190) +8.56%, 하나에어로 +8.66%, 현대로템 +4.43%, 한화시스템 +2.66%, 티앤이코리아 +2.14%",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=LK%EC%82%BC%EC%96%91%28225190%29%20%2B8.56%25%2C%20%ED%95%98%EB%82%98%EC%97%90%EC%96%B4%EB%A1%9C%20%2B8.66%25%2C%20%ED%98%84%EB%8C%80%EB%A1%9C%ED%85%9C%20%2B4.43%25%2C%20%ED%95%9C%ED%99%94%EC%8B%9C%EC%8A%A4%ED%85%9C%20%2B2.66%25",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-21",
-   "time": "14:08",
-   "title": "오후장 기술적 분석 특징주 A(코스피)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%ED%9B%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20A%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-21",
-   "time": "13:56",
-   "title": "한미정상회담 수혜주…K방산 한화에어로 10%대 급등 [줍줍리포트]",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EB%AF%B8%EC%A0%95%EC%83%81%ED%9A%8C%EB%8B%B4%20%EC%88%98%ED%98%9C%EC%A3%BC%E2%80%A6K%EB%B0%A9%EC%82%B0%20%ED%95%9C%ED%99%94%EC%97%90%EC%96%B4%EB%A1%9C%2010%25%EB%8C%80%20%EA%B8%89%EB%93%B1%20%5B%EC%A4%8D%EC%A4%8D%EB%A6%AC%ED%8F%AC%ED%8A%B8%5D",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-21",
-   "time": "09:36",
-   "title": "조준경 속 적 위치, 팀원 지도에 바로…‘개인전장가시화체계’ 양산",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A1%B0%EC%A4%80%EA%B2%BD%20%EC%86%8D%20%EC%A0%81%20%EC%9C%84%EC%B9%98%2C%20%ED%8C%80%EC%9B%90%20%EC%A7%80%EB%8F%84%EC%97%90%20%EB%B0%94%EB%A1%9C%E2%80%A6%E2%80%98%EA%B0%9C%EC%9D%B8%EC%A0%84%EC%9E%A5%EA%B0%80%EC%8B%9C%ED%99%94%EC%B2%B4%EA%B3%84%E2%80%99%20%EC%96%91%EC%82%B0",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
@@ -1147,34 +1147,28 @@
  "as_of": "2026-12-22",
  "disclosures": [
   {
-   "date": "2026-12-16",
-   "title": "한화시스템(주) 주주명부폐쇄기간 또는 기준일 설정",
-   "id": 230342097
+   "date": "2026-12-22",
+   "title": "주요사항보고서(자기주식처분결정)",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000622",
+   "impact": "주의"
   },
   {
-   "date": "2026-12-15",
-   "title": "한화시스템(주) 단일판매ㆍ공급계약체결",
-   "id": 226820067
+   "date": "2026-12-22",
+   "title": "특수관계인과의보험거래",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000572",
+   "impact": "중립"
   },
   {
-   "date": "2026-12-07",
-   "title": "한화시스템(주) (정정)타법인 주식 및 출자증권 처분결정(종속회사의 주요경영사항)",
-   "id": 216833808
+   "date": "2026-12-22",
+   "title": "특수관계인과의보험거래",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000564",
+   "impact": "중립"
   },
   {
-   "date": "2026-12-04",
-   "title": "한화시스템(주) 단일판매ㆍ공급계약체결",
-   "id": 214953405
-  },
-  {
-   "date": "2026-12-03",
-   "title": "한화시스템(주) 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(상승)",
-   "id": 212744987
-  },
-  {
-   "date": "2026-12-03",
-   "title": "한화시스템(주) (정정)단일판매ㆍ공급계약체결",
-   "id": 212676235
+   "date": "2026-12-22",
+   "title": "동일인등출자계열회사와의상품ㆍ용역거래",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000560",
+   "impact": "중립"
   }
  ],
  "flows": [

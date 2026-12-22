@@ -1075,65 +1075,63 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-22",
-   "time": "15:48",
-   "title": "지에스건설(주) (정정)단일판매ㆍ공급계약체결",
-   "source": "거래소 공시",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A7%80%EC%97%90%EC%8A%A4%EA%B1%B4%EC%84%A4%28%EC%A3%BC%29%20%28%EC%A0%95%EC%A0%95%29%EB%8B%A8%EC%9D%BC%ED%8C%90%EB%A7%A4%E3%86%8D%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD%EC%B2%B4%EA%B2%B0",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "15:11",
-   "title": "업계 첫 15조·역대 최대 줄줄이?도시정비 ‘10조 클럽’만 3곳",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%85%EA%B3%84%20%EC%B2%AB%2015%EC%A1%B0%C2%B7%EC%97%AD%EB%8C%80%20%EC%B5%9C%EB%8C%80%20%EC%A4%84%EC%A4%84%EC%9D%B4%3F%EB%8F%84%EC%8B%9C%EC%A0%95%EB%B9%84%20%E2%80%9810%EC%A1%B0%20%ED%81%B4%EB%9F%BD%E2%80%99%EB%A7%8C%203%EA%B3%B3",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "15:08",
-   "title": "GS건설·포스코이앤씨, 5700억 규모 필리핀 호반도로 공동 수주",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=GS%EA%B1%B4%EC%84%A4%C2%B7%ED%8F%AC%EC%8A%A4%EC%BD%94%EC%9D%B4%EC%95%A4%EC%94%A8%2C%205700%EC%96%B5%20%EA%B7%9C%EB%AA%A8%20%ED%95%84%EB%A6%AC%ED%95%80%20%ED%98%B8%EB%B0%98%EB%8F%84%EB%A1%9C%20%EA%B3%B5%EB%8F%99%20%EC%88%98%EC%A3%BC",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "14:50",
-   "title": "GS건설, 포스코이앤씨와 필리핀 라구나호 호반도로 건설공사 공동 수...",
-   "source": "데일리안",
-   "summary": "GS건설과 포스코이앤씨가 필리핀 대형 국책 인프라 사업인 라구나호 호반도로 건설공사를 공동 수주했다. GS건설은 필리핀 공공사업도로부(이하 DPWH)가 발주한 ‘라구나호 호반도로(이하 LLRN) Stage 1–CP1B’ 건설공사 계약을 체결했다고 22일...",
-   "url": "https://n.news.naver.com/mnews/article/119/0003169334",
+   "date": "2026-12-23",
+   "time": "06:05",
+   "title": "건설사 10곳 정비사업 77조 원 잔치…'8년 연속' 1위 현대건설",
+   "source": "뉴스1",
+   "summary": "올해 정비사업 수주액 상위 10개 건설사가 77조 원이 넘는 일감을 따냈다. 현대건설은 15조 원 넘게 수주하며 8년 연속 1위를 사실상 확정했다. 서울 압구정·여의도·목동·성수의 대형 사업장이 전체 수주액의 40% 가까이를 차지하며 순위를...",
+   "url": "https://n.news.naver.com/mnews/article/421/0009360322",
    "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-12-22",
-   "time": "14:48",
-   "title": "1기 신도시 재건축 내년 10만가구 길 열린다…대형 건설사 수주전 채...",
-   "source": "동아일보",
-   "summary": "정부가 내년 1기 신도시 특별정비구역 지정 가능 물량을 10만 가구 가까이로 확대하면서 대형 건설사들의 도시정비사업 수주 경쟁이 본격화될 전망이다. 분당에서는 공사비 4조 원이 넘는 대규모 통합재건축 사업이 추진되고 있으며 산본과...",
-   "url": "https://n.news.naver.com/mnews/article/020/0003771624",
+   "date": "2026-12-23",
+   "time": "06:02",
+   "title": "GS건설·포스코이앤씨 필리핀 호반도로 건설 수주",
+   "source": "세계일보",
+   "summary": "5700억원 규모… 교량 포함 GS건설과 포스코이앤씨가 필리핀에서 5700억원 규모의 도로 건설공사를 공동 수주했다. GS건설은 22일 필리핀 공공사업도로부와 라구나호 호반도로 건설공사 계약을 체결했다고 밝혔다. 전체 공사비 5719억원 중...",
+   "url": "https://n.news.naver.com/mnews/article/022/0004185188",
    "impact": "긍정",
    "auto": true
   },
   {
    "date": "2026-12-22",
-   "time": "14:24",
-   "title": "GS건설·포스코이앤씨, 필리핀 도로건설 공동 수주…5719억 원 규모",
-   "source": "서울경제",
-   "summary": "GS건설과 포스코이앤씨가 필리핀에서 5700억 원 규모의 도로 건설사업을 공동으로 수주했다. 필리핀 정부가 수도 마닐라 일대의 교통난 해소를 위해 필리핀 최대 호수인 라구나호를 따라 왕복 4~6차로 도로를 놓는 사업이다. GS건설은 필리핀...",
-   "url": "https://n.news.naver.com/mnews/article/011/0004695451",
+   "time": null,
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "source": "DART 공시",
+   "summary": "GS건설",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800516",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "18:28",
+   "title": "GS건설·포스코이앤씨, 필리핀 라구나호 도로공사 수주",
+   "source": "디지털타임스",
+   "summary": "GS건설은 포스코이앤씨와 함께 필리핀 공공사업도로부가 발주한 5719억원 규모 라구나호 호반도로 건설공사를 수주했다고 22일 밝혔다. 전체 공사비 가운데 주관사인 GS건설의 지분은 55%(3146억원), 포스코이앤씨는 45%(2573억원)다. 라구나호 호반도로...",
+   "url": "https://n.news.naver.com/mnews/article/029/0003065891",
+   "impact": "긍정",
+   "auto": true
+  },
+  {
+   "date": "2026-12-22",
+   "time": "18:22",
+   "title": "'압여목성 대어' 나눠 품은 5대 건설사… 올 수주액 50조 돌파",
+   "source": "파이낸셜뉴스",
+   "summary": "삼성물산, 현대건설, 대우건설, DL이앤씨, GS건설 등 국내 대형 건설 5사의 올해 도시정비사업 수주액이 50조원을 훌쩍 넘어섰다. 지난해와 비교하면 20조원 가까이 늘어난 수치다. '압구정·여의도·목동·성수'(압여목성) 재건축 사업이...",
+   "url": "https://n.news.naver.com/mnews/article/014/0005623270",
+   "impact": "긍정",
+   "auto": true
+  },
+  {
+   "date": "2026-12-22",
+   "time": "17:40",
+   "title": "GS건설·포스코이앤씨, 필리핀 도로건설 수주",
+   "source": "매일경제",
+   "summary": "GS건설이 포스코이앤씨와 함께 필리핀 라구나호 호반도로 건설공사를 수주했다고 22일 밝혔다. 주관사는 GS건설이며 양사의 지분은 GS건설 55%, 포스코이앤씨 45%다. 전체 공사금액은 부가가치세 제외 기준 4억2361만달러(약 5719억원) 규모다. 이...",
+   "url": "https://n.news.naver.com/mnews/article/009/0005781435",
    "impact": "긍정",
    "auto": true
   }
@@ -1143,6 +1141,12 @@
  "market": "KOSPI",
  "as_of": "2026-12-22",
  "disclosures": [
+  {
+   "date": "2026-12-22",
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800516",
+   "impact": "긍정"
+  },
   {
    "date": "2026-12-21",
    "title": "단일판매ㆍ공급계약체결",
@@ -1160,12 +1164,6 @@
    "title": "투자판단관련주요경영사항",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800234",
    "impact": "중립"
-  },
-  {
-   "date": "2026-12-17",
-   "title": "단일판매ㆍ공급계약체결",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800255",
-   "impact": "긍정"
   }
  ],
  "flows": [

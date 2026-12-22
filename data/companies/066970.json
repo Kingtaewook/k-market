@@ -1074,6 +1074,38 @@
  "news": [
   {
    "date": "2026-12-22",
+   "time": null,
+   "title": "[기재정정]자기교환사채만기전취득결정",
+   "source": "DART 공시",
+   "summary": "엘앤에프",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800569",
+   "impact": "주의",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "16:05",
+   "title": "(주)엘앤에프 (정정)자기 교환사채 만기전 취득 결정",
+   "source": "거래소 공시",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EC%97%98%EC%95%A4%EC%97%90%ED%94%84%20%28%EC%A0%95%EC%A0%95%29%EC%9E%90%EA%B8%B0%20%EA%B5%90%ED%99%98%EC%82%AC%EC%B1%84%20%EB%A7%8C%EA%B8%B0%EC%A0%84%20%EC%B7%A8%EB%93%9D%20%EA%B2%B0%EC%A0%95",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "16:01",
+   "title": "엘앤에프 주가 하락에 최대주주 새로닉스, 담보 주식 20만주 더 내줬다",
+   "source": "아시아경제",
+   "summary": "엘앤에프 주가 하락의 여파가 최대주주인 새로닉스의 재무 부담으로 이어지고 있다. 금융기관의 요구로 담보 주식을 추가 제공하면서 보유한 엘앤에프 주식의 약 60%가 담보로 잡힌 데다 단기간에 담보 비중을 낮추기도 어려운 상황이다. 22일...",
+   "url": "https://n.news.naver.com/mnews/article/277/0005859820",
+   "impact": "주의",
+   "auto": true
+  },
+  {
+   "date": "2026-12-22",
    "time": "09:00",
    "title": "배터리 셀도, 양극재도 ‘메이드 인 코리아’…내년 LFP 공급망 구축 원년 [비즈360]",
    "source": "헤럴드경제",
@@ -1104,37 +1136,6 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-17",
-   "time": "16:05",
-   "title": "배터리 염폐수를 자원으로…부강테크·엘앤에프, 재활용 기술 실증",
-   "source": "서울경제",
-   "summary": "배터리 소재 생산 과정에서 발생하는 고농도 염폐수를 처리하고 폐수 속 자원을 생산 공정에 재이용하는 기술이 실제 산업 현장에서 검증됐다. 배터리 소재 생산 과정에서 발생하는 환경 부담을 줄이는 동시에 자원순환을 통한 제조 경쟁력 강화에도...",
-   "url": "https://n.news.naver.com/mnews/article/011/0004693955",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-17",
-   "time": "13:42",
-   "title": "오늘의 메모[12월 18일]",
-   "source": "서울경제",
-   "summary": "▲신주배정기준일=한익스프레스(014130)(무상) ▲보통주추가상장=미원화학(주식매수선택권행사) 에이프로젠(유상) 엘앤에프(066970)(신주인수권행사) ▲주권변경상장=삼양사·F&F(주식소각) ▲공모주청약=피지티(주관사 한국)...",
-   "url": "https://n.news.naver.com/mnews/article/011/0004693875",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-16",
-   "time": "15:34",
-   "title": "기업 공시 [12월 16일]",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B8%B0%EC%97%85%20%EA%B3%B5%EC%8B%9C%20%5B12%EC%9B%94%2016%EC%9D%BC%5D",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "066970",
@@ -1142,6 +1143,12 @@
  "market": "KOSPI",
  "as_of": "2026-12-22",
  "disclosures": [
+  {
+   "date": "2026-12-22",
+   "title": "[기재정정]자기교환사채만기전취득결정",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800569",
+   "impact": "주의"
+  },
   {
    "date": "2026-12-21",
    "title": "주식등의대량보유상황보고서(일반)",

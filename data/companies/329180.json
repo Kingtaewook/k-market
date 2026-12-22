@@ -1075,64 +1075,65 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-22",
-   "time": "14:56",
-   "title": "HD현대중공업, 해군에 최신예 이지스구축함 ‘다산정약용함’ 조기 인...",
-   "source": "매일경제",
-   "summary": "HD현대중공업이 8200t급 차세대 이지스구축함 ‘다산정약용함’을 해군에 인도했다. 최신 이지스 전투체계와 국산 통합소나체계 등을 탑재한 정조대왕급 두 번째 함정으로, 당초 일정보다 조기 인도했다. HD현대중공업은 22일 울산조선소에서...",
-   "url": "https://n.news.naver.com/mnews/article/009/0005781261",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-22",
-   "time": "14:40",
-   "title": "HD현대중공업, 차세대 이지스구축함 ‘다산정약용함’ 해군에 조기 인...",
-   "source": "동아일보",
-   "summary": "HD현대중공업이 독자 설계·건조한 차세대 이지스구축함 ‘다산정약용함’을 해군에 조기 인도했다. 국내 최초 국산 전투함 개발에 착수한 지 50년 만에 해군이 발주한 이지스구축함 6척 가운데 5척을 건조하며 함정 사업 역량을 확대하고 있다....",
-   "url": "https://n.news.naver.com/mnews/article/020/0003771621",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-22",
-   "time": "14:39",
-   "title": "HD현대重, 이지스구축함 '다산정약용함' 인도",
-   "source": "연합뉴스",
+   "date": "2026-12-23",
+   "time": "07:56",
+   "title": "SB선보, 대선조선 인수 시너지 주목…BMPP 시장 조준",
+   "source": "딜사이트",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=HD%ED%98%84%EB%8C%80%E9%87%8D%2C%20%EC%9D%B4%EC%A7%80%EC%8A%A4%EA%B5%AC%EC%B6%95%ED%95%A8%20%27%EB%8B%A4%EC%82%B0%EC%A0%95%EC%95%BD%EC%9A%A9%ED%95%A8%27%20%EC%9D%B8%EB%8F%84",
+   "url": "https://search.naver.com/search.naver?where=news&query=SB%EC%84%A0%EB%B3%B4%2C%20%EB%8C%80%EC%84%A0%EC%A1%B0%EC%84%A0%20%EC%9D%B8%EC%88%98%20%EC%8B%9C%EB%84%88%EC%A7%80%20%EC%A3%BC%EB%AA%A9%E2%80%A6BMPP%20%EC%8B%9C%EC%9E%A5%20%EC%A1%B0%EC%A4%80",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "06:58",
+   "title": "글로벌 유조선 발주 53년만 최대..K조선 수주 훈풍",
+   "source": "파이낸셜",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B8%80%EB%A1%9C%EB%B2%8C%20%EC%9C%A0%EC%A1%B0%EC%84%A0%20%EB%B0%9C%EC%A3%BC%2053%EB%85%84%EB%A7%8C%20%EC%B5%9C%EB%8C%80..K%EC%A1%B0%EC%84%A0%20%EC%88%98%EC%A3%BC%20%ED%9B%88%ED%92%8D",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "05:06",
+   "title": "최신예 다산정약용함 해군 인도",
+   "source": "서울신문",
+   "summary": "울산 HD현대중공업에서 22일 최신예 이지스구축함 인도식이 열렸다. 해군에 인도된 다산정약용함은 8200t급 차세대 이지스구축함의 두 번째 함정이다. 사진은 이날 HD현대중공업 울산조선소에 정박 중인 다산정약용함. HD현대중공업 제공",
+   "url": "https://n.news.naver.com/mnews/article/081/0003711451",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-22",
+   "time": "19:49",
+   "title": "HD현대重, 국산 이지스함 건조 50년…다산정약용함 조기 인도로 수출...",
+   "source": "한경비즈니스",
+   "summary": "HD현대중공업이 최신예 이지스구축함 다산정약용함을 해군에 조기 인도하며 국산 함정 건조 역량을 입증했다. 첫 국산 전투함 울산함 개발에 착수한 지 50년 만에 차세대 이지스함 건조까지 수행한 HD현대중공업은 축적된 기술력을 바탕으로 글로벌...",
+   "url": "https://n.news.naver.com/mnews/article/050/0000114815",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-22",
+   "time": "19:24",
+   "title": "[마켓인]조선·정유 쌍끌이…나신평, HD현대 3사 신용등급 전망 일제히 ‘긍정적’",
+   "source": "이데일리",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%A7%88%EC%BC%93%EC%9D%B8%5D%EC%A1%B0%EC%84%A0%C2%B7%EC%A0%95%EC%9C%A0%20%EC%8C%8D%EB%81%8C%EC%9D%B4%E2%80%A6%EB%82%98%EC%8B%A0%ED%8F%89%2C%20HD%ED%98%84%EB%8C%80%203%EC%82%AC%20%EC%8B%A0%EC%9A%A9%EB%93%B1%EA%B8%89%20%EC%A0%84%EB%A7%9D%20%EC%9D%BC%EC%A0%9C%ED%9E%88%20%E2%80%98%EA%B8%8D%EC%A0%95%EC%A0%81%E2%80%99",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-22",
-   "time": "14:31",
-   "title": "HD현대중공업, '바다의 방패' 이지스구축함 다산정약용함 인도",
-   "source": "노컷뉴스",
-   "summary": "HD현대중공업이 최신예 이지스구축함 '다산정약용함'을 해군에 조기 인도했다. HD현대중공업은 22일 울산조선소에서 최상덕 방위사업청 함정사업부장, 황종서 해군 제8전투훈련단장, 김산 HD현대중공업 함정안전생산 부문장 등이 참석한 가운데...",
-   "url": "https://n.news.naver.com/mnews/article/079/0004222832",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-22",
-   "time": "14:22",
-   "title": "HD현대중공업, 최신예 이지스구축함 '다산정약용함' 해군 조기 인도",
-   "source": "컨슈머타임스",
+   "time": "18:43",
+   "title": "HD현대重, 최신예 이지스함 ‘다산정약용함’ 조기 인도",
+   "source": "서울경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=HD%ED%98%84%EB%8C%80%EC%A4%91%EA%B3%B5%EC%97%85%2C%20%EC%B5%9C%EC%8B%A0%EC%98%88%20%EC%9D%B4%EC%A7%80%EC%8A%A4%EA%B5%AC%EC%B6%95%ED%95%A8%20%27%EB%8B%A4%EC%82%B0%EC%A0%95%EC%95%BD%EC%9A%A9%ED%95%A8%27%20%ED%95%B4%EA%B5%B0%20%EC%A1%B0%EA%B8%B0%20%EC%9D%B8%EB%8F%84",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "14:17",
-   "title": "HD현대重, '다산정약용함' 조기 인도…탄도미사일 요격 가능",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=HD%ED%98%84%EB%8C%80%E9%87%8D%2C%20%27%EB%8B%A4%EC%82%B0%EC%A0%95%EC%95%BD%EC%9A%A9%ED%95%A8%27%20%EC%A1%B0%EA%B8%B0%20%EC%9D%B8%EB%8F%84%E2%80%A6%ED%83%84%EB%8F%84%EB%AF%B8%EC%82%AC%EC%9D%BC%20%EC%9A%94%EA%B2%A9%20%EA%B0%80%EB%8A%A5",
+   "url": "https://search.naver.com/search.naver?where=news&query=HD%ED%98%84%EB%8C%80%E9%87%8D%2C%20%EC%B5%9C%EC%8B%A0%EC%98%88%20%EC%9D%B4%EC%A7%80%EC%8A%A4%ED%95%A8%20%E2%80%98%EB%8B%A4%EC%82%B0%EC%A0%95%EC%95%BD%EC%9A%A9%ED%95%A8%E2%80%99%20%EC%A1%B0%EA%B8%B0%20%EC%9D%B8%EB%8F%84",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
@@ -1148,12 +1149,6 @@
    "title": "[기재정정]단일판매ㆍ공급계약체결",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800375",
    "impact": "긍정"
-  },
-  {
-   "date": "2026-12-17",
-   "title": "조회공시요구(풍문또는보도)에대한답변(미확정)",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800315",
-   "impact": "중립"
   }
  ],
  "flows": [

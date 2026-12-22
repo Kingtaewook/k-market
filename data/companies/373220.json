@@ -1073,6 +1073,28 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-23",
+   "time": "08:11",
+   "title": "LG, 자사주 매입·소각 통한 추가 주주환원 기대…'매수'-유안타",
+   "source": "이데일리",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=LG%2C%20%EC%9E%90%EC%82%AC%EC%A3%BC%20%EB%A7%A4%EC%9E%85%C2%B7%EC%86%8C%EA%B0%81%20%ED%86%B5%ED%95%9C%20%EC%B6%94%EA%B0%80%20%EC%A3%BC%EC%A3%BC%ED%99%98%EC%9B%90%20%EA%B8%B0%EB%8C%80%E2%80%A6%27%EB%A7%A4%EC%88%98%27-%EC%9C%A0%EC%95%88%ED%83%80",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "15:53",
+   "title": "외인 13거래일째 '팔자'…美 반도체 수출규제 여파에 코스피 2%대 급락",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EC%9D%B8%2013%EA%B1%B0%EB%9E%98%EC%9D%BC%EC%A7%B8%20%27%ED%8C%94%EC%9E%90%27%E2%80%A6%E7%BE%8E%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%88%98%EC%B6%9C%EA%B7%9C%EC%A0%9C%20%EC%97%AC%ED%8C%8C%EC%97%90%20%EC%BD%94%EC%8A%A4%ED%94%BC%202%25%EB%8C%80%20%EA%B8%89%EB%9D%BD",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-22",
    "time": "15:46",
    "title": "코스피, 2% 내린 5173 마감…코스닥도 하락",
@@ -1115,28 +1137,6 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "10:20",
-   "title": "삼성전자, 내년 HBM 점유율 40% 전망…SK하이닉스 제치고 1위",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%2C%20%EB%82%B4%EB%85%84%20HBM%20%EC%A0%90%EC%9C%A0%EC%9C%A8%2040%25%20%EC%A0%84%EB%A7%9D%E2%80%A6SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%20%EC%A0%9C%EC%B9%98%EA%B3%A0%201%EC%9C%84",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "10:17",
-   "title": "美 상원, 대중 반도체 수출통제 강화법 만장일치 통과",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E7%BE%8E%20%EC%83%81%EC%9B%90%2C%20%EB%8C%80%EC%A4%91%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%88%98%EC%B6%9C%ED%86%B5%EC%A0%9C%20%EA%B0%95%ED%99%94%EB%B2%95%20%EB%A7%8C%EC%9E%A5%EC%9D%BC%EC%B9%98%20%ED%86%B5%EA%B3%BC",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "373220",
@@ -1146,9 +1146,33 @@
  "disclosures": [
   {
    "date": "2026-12-17",
-   "title": "[기재정정]단일판매ㆍ공급계약체결",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800476",
-   "impact": "긍정"
+   "title": "(주)엘지에너지솔루션 (정정)단일판매ㆍ공급계약체결",
+   "id": 235065774
+  },
+  {
+   "date": "2026-12-16",
+   "title": "(주)엘지에너지솔루션 주주명부폐쇄기간 또는 기준일 설정",
+   "id": 229341508
+  },
+  {
+   "date": "2026-12-08",
+   "title": "(주)엘지에너지솔루션 (정정)생산중단",
+   "id": 217617773
+  },
+  {
+   "date": "2026-12-07",
+   "title": "(주)엘지에너지솔루션 생산중단",
+   "id": 216532942
+  },
+  {
+   "date": "2026-12-01",
+   "title": "(주)엘지에너지솔루션 (정정)유상증자결정(종속회사의 주요경영사항)",
+   "id": 209154119
+  },
+  {
+   "date": "2026-12-01",
+   "title": "(주)엘지에너지솔루션 (정정)타법인주식및출자증권취득결정",
+   "id": 209135070
   }
  ],
  "flows": [
