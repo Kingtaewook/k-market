@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-12",
-   120200.0
-  ],
-  [
    "2025-12-15",
    118500.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-21",
-   179800.0
+   179600.0
+  ],
+  [
+   "2026-12-22",
+   168100.0
   ]
  ],
  "price": {
-  "close": 179800.0,
-  "r1m": 0.18601583113456455,
-  "r3m": -0.24769874476987452,
-  "pos52": 0.19987000324991874,
+  "close": 168100.0,
+  "r1m": 0.10883905013192607,
+  "r3m": -0.30103950103950106,
+  "pos52": 0.14602649006622517,
   "hi52": 426000.0,
-  "lo52": 118300.0,
-  "vol20": 661662.1,
-  "last_date": "2026-12-21"
+  "lo52": 124000.0,
+  "vol20": 653294.8,
+  "last_date": "2026-12-22"
  },
  "quarters": [
   {
@@ -1059,9 +1059,9 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 171371.0,
-  "per": 89.59,
-  "pbr": 21.82,
+  "market_cap_eok": 160220.0,
+  "per": 83.76,
+  "pbr": 20.4,
   "dividend_yield": 0.0045000000000000005,
   "roe": 0.266,
   "debt_ratio": 0.1591,
@@ -1072,6 +1072,49 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-22",
+   "time": "11:23",
+   "title": "한미반도체, 美 수출통제 빗겨났다… TC본더 사업 '굳건'",
+   "source": "블로터",
+   "summary": "한미반도체가 미국발 TC본더(열압착 본딩 장비) 수출 규제 여파를 비켜갈 전망이다. 주력 제품인 HBM(고대역폭메모리)용 TC본더 고객사가 중국 외 지역에 집중돼 있는 데다 파운드리용 신제품도 현지 수요가 제한적이다. 다만 중국 업체들의 기술...",
+   "url": "https://n.news.naver.com/mnews/article/293/0000095214",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-22",
+   "time": "11:03",
+   "title": "외국계 순매수,도 상위종목(코스피) 금액기준",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29%20%EA%B8%88%EC%95%A1%EA%B8%B0%EC%A4%80",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "11:03",
+   "title": "외국계 순매수,도 상위종목(코스피) 수량기준",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29%20%EC%88%98%EB%9F%89%EA%B8%B0%EC%A4%80",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "09:30",
+   "title": "코스피 하락률 상위 50종목",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%ED%95%98%EB%9D%BD%EB%A5%A0%20%EC%83%81%EC%9C%84%2050%EC%A2%85%EB%AA%A9",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-20",
    "time": "06:00",
@@ -1093,55 +1136,12 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "18:35",
-   "title": "18일, 외국인 거래소에서 SK하이닉스(+0.08%), KODEX 레버리지(-0.40%) 등 순매수",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=18%EC%9D%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EA%B1%B0%EB%9E%98%EC%86%8C%EC%97%90%EC%84%9C%20SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%28%2B0.08%25%29%2C%20KODEX%20%EB%A0%88%EB%B2%84%EB%A6%AC%EC%A7%80%28-0.40%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EC%88%98",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "14:14",
-   "title": "한미반도체, 광복회·적십자사 등에 1억3000만원 기부",
-   "source": "매일경제",
-   "summary": "한미반도체가 2026년 연말연시를 맞아 국내외 12개 사회공헌 단체에 약 1억3000만원의 장학금과 기부금을 전달했다고 18일 밝혔다. 한미반도체는 2019년부터 광복회, 프로젝트 솔져, 대한적십자사, 월드비전, 굿네이버스, 홀트아동복지회, 한국심장재단...",
-   "url": "https://n.news.naver.com/mnews/article/009/0005779781",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-18",
-   "time": "14:09",
-   "title": "SK하이닉스, 기획예산처와 기후테크 기업 육성 맞손",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%2C%20%EA%B8%B0%ED%9A%8D%EC%98%88%EC%82%B0%EC%B2%98%EC%99%80%20%EA%B8%B0%ED%9B%84%ED%85%8C%ED%81%AC%20%EA%B8%B0%EC%97%85%20%EC%9C%A1%EC%84%B1%20%EB%A7%9E%EC%86%90",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "11:17",
-   "title": "한미반도체, 연말 맞아 국내외 12개 단체에 1억3000만원 기부",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EB%AF%B8%EB%B0%98%EB%8F%84%EC%B2%B4%2C%20%EC%97%B0%EB%A7%90%20%EB%A7%9E%EC%95%84%20%EA%B5%AD%EB%82%B4%EC%99%B8%2012%EA%B0%9C%20%EB%8B%A8%EC%B2%B4%EC%97%90%201%EC%96%B53000%EB%A7%8C%EC%9B%90%20%EA%B8%B0%EB%B6%80",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "042700",
  "name": "한미반도체",
  "market": "KOSPI",
- "as_of": "2026-12-21",
+ "as_of": "2026-12-22",
  "disclosures": [
   {
    "date": "2026-12-15",
@@ -1175,14 +1175,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-23",
-   82980.0,
-   -39760.0,
-   -43929.0,
-   154100.0,
-   0.077
-  ],
   [
    "2026-11-24",
    16974.0,
@@ -1333,6 +1325,14 @@
    1547.0,
    -42046.0,
    177400.0,
+   0.0762
+  ],
+  [
+   "2026-12-21",
+   -48838.0,
+   25524.0,
+   24488.0,
+   179600.0,
    0.0762
   ]
  ],

@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-12",
-   24200.0
-  ],
-  [
    "2025-12-15",
    23200.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-21",
-   12290.0
+   12350.0
+  ],
+  [
+   "2026-12-22",
+   12150.0
   ]
  ],
  "price": {
-  "close": 12290.0,
-  "r1m": 0.20372184133202742,
-  "r3m": -0.19515389652914206,
-  "pos52": 0.10337640683618174,
+  "close": 12150.0,
+  "r1m": 0.19000979431929488,
+  "r3m": -0.19854881266490765,
+  "pos52": 0.09754064193413922,
   "hi52": 33800.0,
   "lo52": 9810.0,
-  "vol20": 205121.3,
-  "last_date": "2026-12-21"
+  "vol20": 207287.4,
+  "last_date": "2026-12-22"
  },
  "quarters": [
   {
@@ -1059,9 +1059,9 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 11097.0,
-  "per": 6.19,
-  "pbr": 1.39,
+  "market_cap_eok": 10971.0,
+  "per": 6.12,
+  "pbr": 1.37,
   "roe": 0.3127,
   "debt_ratio": 2.3275,
   "op_margin": 0.09
@@ -1071,66 +1071,67 @@
  "news": [
   {
    "date": "2026-12-22",
-   "time": "07:45",
-   "title": "유현조, 골프 꿈나무 육성 위해 디딤돌재단에 2000만 원 기부",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9C%A0%ED%98%84%EC%A1%B0%2C%20%EA%B3%A8%ED%94%84%20%EA%BF%88%EB%82%98%EB%AC%B4%20%EC%9C%A1%EC%84%B1%20%EC%9C%84%ED%95%B4%20%EB%94%94%EB%94%A4%EB%8F%8C%EC%9E%AC%EB%8B%A8%EC%97%90%202000%EB%A7%8C%20%EC%9B%90%20%EA%B8%B0%EB%B6%80",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-21",
    "time": null,
-   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "title": "단일판매ㆍ공급계약체결",
    "source": "DART 공시",
    "summary": "HJ중공업",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800237",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800404",
    "impact": "긍정",
    "auto": true,
    "kind": "공시"
   },
   {
-   "date": "2026-12-21",
-   "time": "15:01",
-   "title": "영등 해모로 에클라임, 견본주택 오픈 첫 주말 3일간 5천여 명 방문",
-   "source": "전자신문",
-   "summary": "HJ중공업이 시공하는 '영등 해모로 에클라임'이 합리적인 분양가와 한층 높아진 주거 상품성을 앞세워 실수요자들의 관심을 모으고 있다. 지난 18일 개관한 견본주택에는 첫 주말인 20일까지 3일간 약 5천여 명이 방문했다. 견본주택을 찾은...",
-   "url": "https://n.news.naver.com/mnews/article/030/0003499205",
-   "impact": "중립",
-   "auto": true
+   "date": "2026-12-22",
+   "time": null,
+   "title": "주식소각결정",
+   "source": "DART 공시",
+   "summary": "HJ중공업",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800351",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "공시"
   },
   {
-   "date": "2026-12-21",
-   "time": "12:49",
-   "title": "(주)에이치제이중공업 (정정)단일판매ㆍ공급계약체결",
-   "source": "거래소 공시",
+   "date": "2026-12-22",
+   "time": null,
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "source": "DART 공시",
+   "summary": "HJ중공업",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800224",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "15:00",
+   "title": "HJ중공업 수주공시 - 국가 핵심광물 전용 비축기지 구축사업 건축공사 548.1억원 (매출액대비 2.74 %)",
+   "source": "한국경제신문",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EC%97%90%EC%9D%B4%EC%B9%98%EC%A0%9C%EC%9D%B4%EC%A4%91%EA%B3%B5%EC%97%85%20%28%EC%A0%95%EC%A0%95%29%EB%8B%A8%EC%9D%BC%ED%8C%90%EB%A7%A4%E3%86%8D%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD%EC%B2%B4%EA%B2%B0",
+   "url": "https://search.naver.com/search.naver?where=news&query=HJ%EC%A4%91%EA%B3%B5%EC%97%85%20%EC%88%98%EC%A3%BC%EA%B3%B5%EC%8B%9C%20-%20%EA%B5%AD%EA%B0%80%20%ED%95%B5%EC%8B%AC%EA%B4%91%EB%AC%BC%20%EC%A0%84%EC%9A%A9%20%EB%B9%84%EC%B6%95%EA%B8%B0%EC%A7%80%20%EA%B5%AC%EC%B6%95%EC%82%AC%EC%97%85%20%EA%B1%B4%EC%B6%95%EA%B3%B5%EC%82%AC%20548.1%EC%96%B5%EC%9B%90%20%28%EB%A7%A4%EC%B6%9C%EC%95%A1%EB%8C%80%EB%B9%84%202.74%20%25",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-21",
-   "time": "11:44",
-   "title": "HJ중공업(097230) 소폭 상승세 +3.01%",
+   "date": "2026-12-22",
+   "time": "14:52",
+   "title": "HJ중공업, 548.08억원 규모 공급계약(국가 핵심광물 전용 비축기지 구축사업 건축공사) 체결",
    "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=HJ%EC%A4%91%EA%B3%B5%EC%97%85%28097230%29%20%EC%86%8C%ED%8F%AD%20%EC%83%81%EC%8A%B9%EC%84%B8%20%2B3.01%25",
+   "url": "https://search.naver.com/search.naver?where=news&query=HJ%EC%A4%91%EA%B3%B5%EC%97%85%2C%20548.08%EC%96%B5%EC%9B%90%20%EA%B7%9C%EB%AA%A8%20%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD%28%EA%B5%AD%EA%B0%80%20%ED%95%B5%EC%8B%AC%EA%B4%91%EB%AC%BC%20%EC%A0%84%EC%9A%A9%20%EB%B9%84%EC%B6%95%EA%B8%B0%EC%A7%80%20%EA%B5%AC%EC%B6%95%EC%82%AC%EC%97%85%20%EA%B1%B4%EC%B6%95%EA%B3%B5%EC%82%AC%29%20%EC%B2%B4%EA%B2%B0",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-18",
-   "time": "13:45",
-   "title": "수주 순풍에 닻 올려…급락했던 조선주 반등",
-   "source": "머니투데이",
+   "date": "2026-12-22",
+   "time": "14:52",
+   "title": "(주)에이치제이중공업 단일판매ㆍ공급계약체결",
+   "source": "거래소 공시",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%88%98%EC%A3%BC%20%EC%88%9C%ED%92%8D%EC%97%90%20%EB%8B%BB%20%EC%98%AC%EB%A0%A4%E2%80%A6%EA%B8%89%EB%9D%BD%ED%96%88%EB%8D%98%20%EC%A1%B0%EC%84%A0%EC%A3%BC%20%EB%B0%98%EB%93%B1",
-   "impact": "중립",
+   "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EC%97%90%EC%9D%B4%EC%B9%98%EC%A0%9C%EC%9D%B4%EC%A4%91%EA%B3%B5%EC%97%85%20%EB%8B%A8%EC%9D%BC%ED%8C%90%EB%A7%A4%E3%86%8D%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD%EC%B2%B4%EA%B2%B0",
+   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1138,8 +1139,32 @@
  "code": "097230",
  "name": "HJ중공업",
  "market": "KOSPI",
- "as_of": "2026-12-21",
+ "as_of": "2026-12-22",
  "disclosures": [
+  {
+   "date": "2026-12-22",
+   "title": "단일판매ㆍ공급계약체결",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800404",
+   "impact": "긍정"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "주식소각결정",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800351",
+   "impact": "긍정"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800224",
+   "impact": "긍정"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800178",
+   "impact": "긍정"
+  },
   {
    "date": "2026-12-21",
    "title": "[기재정정]단일판매ㆍ공급계약체결",
@@ -1151,29 +1176,9 @@
    "title": "[기재정정]단일판매ㆍ공급계약체결",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800212",
    "impact": "긍정"
-  },
-  {
-   "date": "2026-12-17",
-   "title": "단일판매ㆍ공급계약체결",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800454",
-   "impact": "긍정"
-  },
-  {
-   "date": "2026-12-17",
-   "title": "투자판단관련주요경영사항",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800232",
-   "impact": "중립"
   }
  ],
  "flows": [
-  [
-   "2026-11-23",
-   2613.0,
-   10343.0,
-   -14146.0,
-   10100.0,
-   0.0636
-  ],
   [
    "2026-11-24",
    43893.0,
@@ -1325,6 +1330,14 @@
    -38146.0,
    12230.0,
    0.0662
+  ],
+  [
+   "2026-12-21",
+   43554.0,
+   -7770.0,
+   -45612.0,
+   12350.0,
+   0.0667
   ]
  ],
  "tracked": true

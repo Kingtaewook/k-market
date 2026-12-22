@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-12",
-   479000.0
-  ],
-  [
    "2025-12-15",
    478500.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-21",
-   548000.0
+   550000.0
+  ],
+  [
+   "2026-12-22",
+   522000.0
   ]
  ],
  "price": {
-  "close": 548000.0,
-  "r1m": 0.35980148883374685,
-  "r3m": 0.2468714448236633,
-  "pos52": 0.3671071953010279,
+  "close": 522000.0,
+  "r1m": 0.29528535980148884,
+  "r3m": 0.1809954751131222,
+  "pos52": 0.328928046989721,
   "hi52": 979000.0,
   "lo52": 298000.0,
-  "vol20": 271909.35,
-  "last_date": "2026-12-21"
+  "vol20": 262626.6,
+  "last_date": "2026-12-22"
  },
  "quarters": [
   {
@@ -1059,9 +1059,9 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 106311.0,
+  "market_cap_eok": 101267.0,
   "per": 7904.11,
-  "pbr": 81.25,
+  "pbr": 77.39,
   "roe": -0.0012,
   "debt_ratio": 0.08689999999999999,
   "op_margin": -0.1275,
@@ -1072,68 +1072,68 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-21",
-   "time": "18:35",
-   "title": "21일, 외국인 코스닥에서 레인보우로보틱스(+3.98%), 로보티즈(+1.68%) 등 순매수",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=21%EC%9D%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EB%A0%88%EC%9D%B8%EB%B3%B4%EC%9A%B0%EB%A1%9C%EB%B3%B4%ED%8B%B1%EC%8A%A4%28%2B3.98%25%29%2C%20%EB%A1%9C%EB%B3%B4%ED%8B%B0%EC%A6%88%28%2B1.68%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EC%88%98",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-21",
-   "time": "17:05",
-   "title": "증시요약(2) - 코스닥 마감시황",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%8B%9C%EC%9A%94%EC%95%BD%282%29%20-%20%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EB%A7%88%EA%B0%90%EC%8B%9C%ED%99%A9",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-21",
-   "time": "16:45",
-   "title": "반도체 수출 호조에 코스피 2.7%↑…5300선 문턱",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%88%98%EC%B6%9C%20%ED%98%B8%EC%A1%B0%EC%97%90%20%EC%BD%94%EC%8A%A4%ED%94%BC%202.7%25%E2%86%91%E2%80%A65300%EC%84%A0%20%EB%AC%B8%ED%84%B1",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-21",
-   "time": "16:36",
-   "title": "피지컬AI 유망세에도 주가 랠리는 언제쯤",
-   "source": "이데일리",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%94%BC%EC%A7%80%EC%BB%ACAI%20%EC%9C%A0%EB%A7%9D%EC%84%B8%EC%97%90%EB%8F%84%20%EC%A3%BC%EA%B0%80%20%EB%9E%A0%EB%A6%AC%EB%8A%94%20%EC%96%B8%EC%A0%9C%EC%AF%A4",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-21",
-   "time": "16:07",
-   "title": "외국인 매도 폭탄도 이겨냈다…코스피, 2.7% 급등한 5290 마감[투자360]",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EB%A7%A4%EB%8F%84%20%ED%8F%AD%ED%83%84%EB%8F%84%20%EC%9D%B4%EA%B2%A8%EB%83%88%EB%8B%A4%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%2C%202.7%25%20%EA%B8%89%EB%93%B1%ED%95%9C%205290%20%EB%A7%88%EA%B0%90%5B%ED%88%AC%EC%9E%90360%5D",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-21",
-   "time": "16:02",
-   "title": "코스피 2.72% 상승…외국인은 12일째 '팔자'",
+   "date": "2026-12-22",
+   "time": "15:46",
+   "title": "코스피, 2% 내린 5173 마감…코스닥도 하락",
    "source": "아시아 경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%202.72%25%20%EC%83%81%EC%8A%B9%E2%80%A6%EC%99%B8%EA%B5%AD%EC%9D%B8%EC%9D%80%2012%EC%9D%BC%EC%A7%B8%20%27%ED%8C%94%EC%9E%90%27",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%202%25%20%EB%82%B4%EB%A6%B0%205173%20%EB%A7%88%EA%B0%90%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EB%8F%84%20%ED%95%98%EB%9D%BD",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "14:20",
+   "title": "1억원 이상 매도체결 상위 20 종목(코스닥)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EB%8F%84%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "11:29",
+   "title": "코스피, 장중 1%대 약세…삼전닉스, 2~4%대로 낙폭 확대",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%EC%A4%91%201%25%EB%8C%80%20%EC%95%BD%EC%84%B8%E2%80%A6%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4%2C%202~4%25%EB%8C%80%EB%A1%9C%20%EB%82%99%ED%8F%AD%20%ED%99%95%EB%8C%80",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "10:29",
+   "title": "[2027 경제정책] '3대 메가프로젝트' 시동…용인 팹 가동·로봇 1.5만대 보급",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B2027%20%EA%B2%BD%EC%A0%9C%EC%A0%95%EC%B1%85%5D%20%273%EB%8C%80%20%EB%A9%94%EA%B0%80%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%27%20%EC%8B%9C%EB%8F%99%E2%80%A6%EC%9A%A9%EC%9D%B8%20%ED%8C%B9%20%EA%B0%80%EB%8F%99%C2%B7%EB%A1%9C%EB%B4%87%201.5%EB%A7%8C%EB%8C%80%20%EB%B3%B4%EA%B8%89",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "09:38",
+   "title": "코스피, 1%대 내려…코스닥도 하락",
+   "source": "아시아 경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%201%25%EB%8C%80%20%EB%82%B4%EB%A0%A4%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EB%8F%84%20%ED%95%98%EB%9D%BD",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "09:34",
+   "title": "코스닥, 연말 계절성 유효하나 변수는 수급-하나",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%EB%8B%A5%2C%20%EC%97%B0%EB%A7%90%20%EA%B3%84%EC%A0%88%EC%84%B1%20%EC%9C%A0%ED%9A%A8%ED%95%98%EB%82%98%20%EB%B3%80%EC%88%98%EB%8A%94%20%EC%88%98%EA%B8%89-%ED%95%98%EB%82%98",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1141,7 +1141,7 @@
  "code": "277810",
  "name": "레인보우로보틱스",
  "market": "KOSDAQ",
- "as_of": "2026-12-21",
+ "as_of": "2026-12-22",
  "disclosures": [
   {
    "date": "2026-12-16",
@@ -1175,14 +1175,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-23",
-   -57412.0,
-   31369.0,
-   25798.0,
-   412000.0,
-   0.0508
-  ],
   [
    "2026-11-24",
    30506.0,
@@ -1334,6 +1326,14 @@
    77349.0,
    531000.0,
    0.052300000000000006
+  ],
+  [
+   "2026-12-21",
+   33313.0,
+   -845.0,
+   -31766.0,
+   550000.0,
+   0.055
   ]
  ],
  "tracked": true

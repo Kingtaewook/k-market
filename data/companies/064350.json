@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-12",
-   186400.0
-  ],
-  [
    "2025-12-15",
    181400.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-21",
-   70000.0
+   70300.0
+  ],
+  [
+   "2026-12-22",
+   71500.0
   ]
  ],
  "price": {
-  "close": 70000.0,
-  "r1m": 0.14754098360655732,
-  "r3m": -0.41908713692946054,
-  "pos52": 0.05903240124278739,
+  "close": 71500.0,
+  "r1m": 0.1721311475409837,
+  "r3m": -0.3945808636748518,
+  "pos52": 0.06569019085663559,
   "hi52": 282000.0,
   "lo52": 56700.0,
-  "vol20": 419254.85,
-  "last_date": "2026-12-21"
+  "vol20": 416795.2,
+  "last_date": "2026-12-22"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 76400.0,
-  "per": 9.72,
-  "pbr": 2.14,
-  "dividend_yield": 0.0089,
+  "market_cap_eok": 78037.0,
+  "per": 9.93,
+  "pbr": 2.18,
+  "dividend_yield": 0.0086,
   "roe": 0.243,
   "debt_ratio": 1.4816,
   "op_margin": 0.1525,
-  "cns_per": 9.66,
+  "cns_per": 9.87,
   "cns_eps": 7247.0,
   "target": 150410.0,
   "recomm": 4.0
@@ -1076,66 +1076,65 @@
  "news": [
   {
    "date": "2026-12-22",
-   "time": "08:00",
-   "title": "軍 첫 전투 로봇개 수주 3파전…400대 전력화 '야전 검증' 관건",
-   "source": "딜사이트",
+   "time": "14:28",
+   "title": "현대로템 K2-페루 이행계약, 수주 잔액 '변곡점'…최대 변수는 엘니뇨",
+   "source": "블로터",
+   "summary": "현대로템이 국산 K2 전차 총괄협약을 페루 당국과 맺은 지 1년이 됐지만 실제 수출 여부는 이행계약에서 판가름 날 전망이다. 물량과 가격을 확정하는 이행계약이 엘니뇨 대응이 시급한 페루의 예산 절차와 맞물려 있기 때문이다. 최근 한·페루...",
+   "url": "https://n.news.naver.com/mnews/article/293/0000095226",
+   "impact": "긍정",
+   "auto": true
+  },
+  {
+   "date": "2026-12-22",
+   "time": "11:13",
+   "title": "‘시총 200조원 재돌파’한 현대차그룹",
+   "source": "헤럴드경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E8%BB%8D%20%EC%B2%AB%20%EC%A0%84%ED%88%AC%20%EB%A1%9C%EB%B4%87%EA%B0%9C%20%EC%88%98%EC%A3%BC%203%ED%8C%8C%EC%A0%84%E2%80%A6400%EB%8C%80%20%EC%A0%84%EB%A0%A5%ED%99%94%20%27%EC%95%BC%EC%A0%84%20%EA%B2%80%EC%A6%9D%27%20%EA%B4%80%EA%B1%B4",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%98%EC%8B%9C%EC%B4%9D%20200%EC%A1%B0%EC%9B%90%20%EC%9E%AC%EB%8F%8C%ED%8C%8C%E2%80%99%ED%95%9C%20%ED%98%84%EB%8C%80%EC%B0%A8%EA%B7%B8%EB%A3%B9",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-21",
-   "time": null,
-   "title": "약관에의한금융거래시계열금융회사의거래상대방의공시",
-   "source": "DART 공시",
-   "summary": "현대로템",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000126",
-   "impact": "중립",
+   "date": "2026-12-22",
+   "time": "11:03",
+   "title": "외국계 순매수,도 상위종목(코스피) 수량기준",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29%20%EC%88%98%EB%9F%89%EA%B8%B0%EC%A4%80",
+   "impact": "긍정",
    "auto": true,
-   "kind": "공시"
+   "kind": "뉴스"
   },
   {
-   "date": "2026-12-21",
-   "time": "18:33",
-   "title": "[단독] ‘해상 로켓공항’ 설계…삼성重, 우주수송산업 도전장",
-   "source": "서울경제",
+   "date": "2026-12-22",
+   "time": "10:21",
+   "title": "[특징주] 정부 지원·우주 데이터센터 기대에 우주항공株 'AP위성·루미르' 18%↑",
+   "source": "뉴스핌",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%8B%A8%EB%8F%85%5D%20%E2%80%98%ED%95%B4%EC%83%81%20%EB%A1%9C%EC%BC%93%EA%B3%B5%ED%95%AD%E2%80%99%20%EC%84%A4%EA%B3%84%E2%80%A6%EC%82%BC%EC%84%B1%E9%87%8D%2C%20%EC%9A%B0%EC%A3%BC%EC%88%98%EC%86%A1%EC%82%B0%EC%97%85%20%EB%8F%84%EC%A0%84%EC%9E%A5",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%8A%B9%EC%A7%95%EC%A3%BC%5D%20%EC%A0%95%EB%B6%80%20%EC%A7%80%EC%9B%90%C2%B7%EC%9A%B0%EC%A3%BC%20%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0%20%EA%B8%B0%EB%8C%80%EC%97%90%20%EC%9A%B0%EC%A3%BC%ED%95%AD%EA%B3%B5%E6%A0%AA%20%27AP%EC%9C%84%EC%84%B1%C2%B7%EB%A3%A8%EB%AF%B8%EB%A5%B4%27%2018%25%E2%86%91",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-21",
-   "time": "18:00",
-   "title": "은퇴 후 붓 잡은 CEO·고위공직자들…‘인생 2막’ 미술에 빠진 까닭 [Deep Spot]",
-   "source": "헤럴드경제",
+   "date": "2026-12-22",
+   "time": "09:37",
+   "title": "[특징주] 한화에어로, 국방비 증액 기대ㆍ공급계약에 4%대 강세",
+   "source": "이투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%80%ED%87%B4%20%ED%9B%84%20%EB%B6%93%20%EC%9E%A1%EC%9D%80%20CEO%C2%B7%EA%B3%A0%EC%9C%84%EA%B3%B5%EC%A7%81%EC%9E%90%EB%93%A4%E2%80%A6%E2%80%98%EC%9D%B8%EC%83%9D%202%EB%A7%89%E2%80%99%20%EB%AF%B8%EC%88%A0%EC%97%90%20%EB%B9%A0%EC%A7%84%20%EA%B9%8C%EB%8B%AD%20%5BDeep%20Spot%5D",
-   "impact": "중립",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%8A%B9%EC%A7%95%EC%A3%BC%5D%20%ED%95%9C%ED%99%94%EC%97%90%EC%96%B4%EB%A1%9C%2C%20%EA%B5%AD%EB%B0%A9%EB%B9%84%20%EC%A6%9D%EC%95%A1%20%EA%B8%B0%EB%8C%80%E3%86%8D%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD%EC%97%90%204%25%EB%8C%80%20%EA%B0%95%EC%84%B8",
+   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-21",
-   "time": "15:18",
-   "title": "현대모비스, 소화전 1000개 새 단장…지역사회 안전 지킨다",
-   "source": "딜사이트",
+   "date": "2026-12-22",
+   "time": "09:19",
+   "title": "우주항공과국방株, 투자 확대 기대에 장초반 강세",
+   "source": "머니투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%98%84%EB%8C%80%EB%AA%A8%EB%B9%84%EC%8A%A4%2C%20%EC%86%8C%ED%99%94%EC%A0%84%201000%EA%B0%9C%20%EC%83%88%20%EB%8B%A8%EC%9E%A5%E2%80%A6%EC%A7%80%EC%97%AD%EC%82%AC%ED%9A%8C%20%EC%95%88%EC%A0%84%20%EC%A7%80%ED%82%A8%EB%8B%A4",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-21",
-   "time": "13:56",
-   "title": "한미정상회담 수혜주…K방산 한화에어로 10%대 급등 [줍줍리포트]",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EB%AF%B8%EC%A0%95%EC%83%81%ED%9A%8C%EB%8B%B4%20%EC%88%98%ED%98%9C%EC%A3%BC%E2%80%A6K%EB%B0%A9%EC%82%B0%20%ED%95%9C%ED%99%94%EC%97%90%EC%96%B4%EB%A1%9C%2010%25%EB%8C%80%20%EA%B8%89%EB%93%B1%20%5B%EC%A4%8D%EC%A4%8D%EB%A6%AC%ED%8F%AC%ED%8A%B8%5D",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9A%B0%EC%A3%BC%ED%95%AD%EA%B3%B5%EA%B3%BC%EA%B5%AD%EB%B0%A9%E6%A0%AA%2C%20%ED%88%AC%EC%9E%90%20%ED%99%95%EB%8C%80%20%EA%B8%B0%EB%8C%80%EC%97%90%20%EC%9E%A5%EC%B4%88%EB%B0%98%20%EA%B0%95%EC%84%B8",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
@@ -1144,7 +1143,7 @@
  "code": "064350",
  "name": "현대로템",
  "market": "KOSPI",
- "as_of": "2026-12-21",
+ "as_of": "2026-12-22",
  "disclosures": [
   {
    "date": "2026-12-21",
@@ -1160,14 +1159,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-23",
-   20973.0,
-   -60261.0,
-   39637.0,
-   58000.0,
-   0.3924
-  ],
   [
    "2026-11-24",
    82163.0,
@@ -1319,6 +1310,14 @@
    62293.0,
    68000.0,
    0.386
+  ],
+  [
+   "2026-12-21",
+   3658.0,
+   20972.0,
+   -21812.0,
+   70300.0,
+   0.38630000000000003
   ]
  ],
  "tracked": true

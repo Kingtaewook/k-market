@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-12",
-   449500.0
-  ],
-  [
    "2025-12-15",
    437000.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-21",
-   261500.0
+   263500.0
+  ],
+  [
+   "2026-12-22",
+   266500.0
   ]
  ],
  "price": {
-  "close": 261500.0,
-  "r1m": 0.1805869074492099,
-  "r3m": -0.22747415066469723,
-  "pos52": 0.1793478260869565,
+  "close": 266500.0,
+  "r1m": 0.20316027088036126,
+  "r3m": -0.21732745961820854,
+  "pos52": 0.19746376811594202,
   "hi52": 488000.0,
   "lo52": 212000.0,
-  "vol20": 182798.5,
-  "last_date": "2026-12-21"
+  "vol20": 184255.8,
+  "last_date": "2026-12-22"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 185072.0,
-  "per": 5.38,
-  "pbr": 1.24,
-  "dividend_yield": 0.061799999999999994,
+  "market_cap_eok": 188610.0,
+  "per": 5.49,
+  "pbr": 1.27,
+  "dividend_yield": 0.059699999999999996,
   "roe": 0.2516,
   "debt_ratio": 1.3662999999999998,
   "op_margin": 0.1746,
-  "cns_per": 4.93,
+  "cns_per": 5.03,
   "cns_eps": 53005.0,
   "target": 437688.0,
   "recomm": 4.0
@@ -1074,6 +1074,61 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-22",
+   "time": "15:22",
+   "title": "'곳간 두둑' 조선 3사, 마지막까지 고삐 죈다",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%27%EA%B3%B3%EA%B0%84%20%EB%91%90%EB%91%91%27%20%EC%A1%B0%EC%84%A0%203%EC%82%AC%2C%20%EB%A7%88%EC%A7%80%EB%A7%89%EA%B9%8C%EC%A7%80%20%EA%B3%A0%EC%82%90%20%EC%A3%88%EB%8B%A4",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "11:08",
+   "title": "오전장★테마동향",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EC%A0%84%EC%9E%A5%E2%98%85%ED%85%8C%EB%A7%88%EB%8F%99%ED%96%A5",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "10:58",
+   "title": "[특징주] 韓·페루 협력에 조선주 동반 강세?HD한국조선해양 4%↑",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%8A%B9%EC%A7%95%EC%A3%BC%5D%20%E9%9F%93%C2%B7%ED%8E%98%EB%A3%A8%20%ED%98%91%EB%A0%A5%EC%97%90%20%EC%A1%B0%EC%84%A0%EC%A3%BC%20%EB%8F%99%EB%B0%98%20%EA%B0%95%EC%84%B8%3FHD%ED%95%9C%EA%B5%AD%EC%A1%B0%EC%84%A0%ED%95%B4%EC%96%91%204%25%E2%86%91",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "10:16",
+   "title": "[장중수급포착] HD한국조선해양, 외국인/기관 동시 순매수… 주가 +4.78%",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20HD%ED%95%9C%EA%B5%AD%EC%A1%B0%EC%84%A0%ED%95%B4%EC%96%91%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8/%EA%B8%B0%EA%B4%80%20%EB%8F%99%EC%8B%9C%20%EC%88%9C%EB%A7%A4%EC%88%98%E2%80%A6%20%EC%A3%BC%EA%B0%80%20%2B4.78%25",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "09:02",
+   "title": "대한조선(439260) +3.39%, 삼성중공업 +3.38%, HD현대중공업 +3.26%, 한화오션 +2.31%, HD한국조선해양 +1.91%",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%8C%80%ED%95%9C%EC%A1%B0%EC%84%A0%28439260%29%20%2B3.39%25%2C%20%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85%20%2B3.38%25%2C%20HD%ED%98%84%EB%8C%80%EC%A4%91%EA%B3%B5%EC%97%85%20%2B3.26%25%2C%20%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98%20%2B2.3",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-21",
    "time": null,
@@ -1084,67 +1139,12 @@
    "impact": "긍정",
    "auto": true,
    "kind": "공시"
-  },
-  {
-   "date": "2026-12-21",
-   "time": "18:35",
-   "title": "21일, 거래소 외국인 순매도상위에 전기,전자 업종 6종목",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=21%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EB%8F%84%EC%83%81%EC%9C%84%EC%97%90%20%EC%A0%84%EA%B8%B0%2C%EC%A0%84%EC%9E%90%20%EC%97%85%EC%A2%85%206%EC%A2%85%EB%AA%A9",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-21",
-   "time": "14:14",
-   "title": "에이치디한국조선해양(주) (정정)단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
-   "source": "거래소 공시",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%90%EC%9D%B4%EC%B9%98%EB%94%94%ED%95%9C%EA%B5%AD%EC%A1%B0%EC%84%A0%ED%95%B4%EC%96%91%28%EC%A3%BC%29%20%28%EC%A0%95%EC%A0%95%29%EB%8B%A8%EC%9D%BC%ED%8C%90%EB%A7%A4%E3%86%8D%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD%EC%B2%B4%EA%B2%B0%28%EC%9E%90%ED%9A%8C%EC%82%AC%EC%9D%98%20%EC%A3%BC%EC%9A%94%EA%B2%BD%EC%98%81%EC%82%AC%ED%95%AD%29",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-21",
-   "time": "11:57",
-   "title": "HD한국조선해양(009540) 소폭 상승세 +3.37%",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=HD%ED%95%9C%EA%B5%AD%EC%A1%B0%EC%84%A0%ED%95%B4%EC%96%91%28009540%29%20%EC%86%8C%ED%8F%AD%20%EC%83%81%EC%8A%B9%EC%84%B8%20%2B3.37%25",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-21",
-   "time": "08:08",
-   "title": "“삼전닉스, 이익 60~70% 감소까지 선반영…반등 가능”",
-   "source": "이데일리",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%9C%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4%2C%20%EC%9D%B4%EC%9D%B5%2060~70%25%20%EA%B0%90%EC%86%8C%EA%B9%8C%EC%A7%80%20%EC%84%A0%EB%B0%98%EC%98%81%E2%80%A6%EB%B0%98%EB%93%B1%20%EA%B0%80%EB%8A%A5%E2%80%9D",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-21",
-   "time": "06:00",
-   "title": "코스피 주춤한 사이 한 달 새 16% 껑충…기계장비, 전 업종 1위 '독주'",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%A3%BC%EC%B6%A4%ED%95%9C%20%EC%82%AC%EC%9D%B4%20%ED%95%9C%20%EB%8B%AC%20%EC%83%88%2016%25%20%EA%BB%91%EC%B6%A9%E2%80%A6%EA%B8%B0%EA%B3%84%EC%9E%A5%EB%B9%84%2C%20%EC%A0%84%20%EC%97%85%EC%A2%85%201%EC%9C%84%20%27%EB%8F%85%EC%A3%BC%27",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "009540",
  "name": "HD한국조선해양",
  "market": "KOSPI",
- "as_of": "2026-12-21",
+ "as_of": "2026-12-22",
  "disclosures": [
   {
    "date": "2026-12-21",
@@ -1160,14 +1160,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-23",
-   27967.0,
-   -16378.0,
-   -7874.0,
-   214500.0,
-   0.33240000000000003
-  ],
   [
    "2026-11-24",
    16450.0,
@@ -1319,6 +1311,14 @@
    -24752.0,
    254500.0,
    0.3272
+  ],
+  [
+   "2026-12-21",
+   -25017.0,
+   17158.0,
+   3958.0,
+   263500.0,
+   0.32689999999999997
   ]
  ],
  "tracked": true

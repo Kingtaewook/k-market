@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-12",
-   26300.0
-  ],
-  [
    "2025-12-15",
    25700.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-21",
-   16000.0
+   16060.0
+  ],
+  [
+   "2026-12-22",
+   16060.0
   ]
  ],
  "price": {
-  "close": 16000.0,
-  "r1m": 0.0645375914836992,
-  "r3m": -0.22891566265060237,
-  "pos52": 0.11319890009165903,
+  "close": 16060.0,
+  "r1m": 0.06852960745176317,
+  "r3m": -0.22415458937198063,
+  "pos52": 0.11594867094408799,
   "hi52": 35350.0,
   "lo52": 13530.0,
-  "vol20": 3608729.2,
-  "last_date": "2026-12-21"
+  "vol20": 3598325.15,
+  "last_date": "2026-12-22"
  },
  "quarters": [
   {
@@ -1059,13 +1059,13 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 140800.0,
-  "per": 15.75,
-  "pbr": 3.27,
+  "market_cap_eok": 141328.0,
+  "per": 15.81,
+  "pbr": 3.28,
   "roe": 0.2187,
   "debt_ratio": 2.8879,
   "op_margin": 0.1074,
-  "cns_per": 12.84,
+  "cns_per": 12.89,
   "cns_eps": 1246.0,
   "target": 28000.0,
   "recomm": 4.0
@@ -1074,65 +1074,68 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-21",
-   "time": "17:49",
-   "title": "[단독] ‘해상 로켓공항’ 설계…삼성重, 우주수송산업 도전장",
-   "source": "서울경제",
-   "summary": "삼성중공업(010140)이 해상 우주수송 인프라를 미래 먹거리로 점찍고 발사체의 해상 발사·회수 기술 확보에 나섰다. 정부가 2033년 차세대발사체의 첫 회수 실증을 해상 귀환 방식으로 추진하겠다고 밝힌 가운데, 삼성중공업이 축적한 선행 기술이...",
-   "url": "https://n.news.naver.com/mnews/article/011/0004695155",
-   "impact": "중립",
-   "auto": true
+   "date": "2026-12-22",
+   "time": "15:23",
+   "title": "삼성重 FLNG 설계도면 유출 의혹…한화오션 본사 압수수색",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%E9%87%8D%20FLNG%20%EC%84%A4%EA%B3%84%EB%8F%84%EB%A9%B4%20%EC%9C%A0%EC%B6%9C%20%EC%9D%98%ED%98%B9%E2%80%A6%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98%20%EB%B3%B8%EC%82%AC%20%EC%95%95%EC%88%98%EC%88%98%EC%83%89",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
   },
   {
-   "date": "2026-12-21",
-   "time": "15:03",
-   "title": "외국계 순매수,도 상위종목(코스피) 수량기준",
+   "date": "2026-12-22",
+   "time": "15:22",
+   "title": "'곳간 두둑' 조선 3사, 마지막까지 고삐 죈다",
    "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29%20%EC%88%98%EB%9F%89%EA%B8%B0%EC%A4%80",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=%27%EA%B3%B3%EA%B0%84%20%EB%91%90%EB%91%91%27%20%EC%A1%B0%EC%84%A0%203%EC%82%AC%2C%20%EB%A7%88%EC%A7%80%EB%A7%89%EA%B9%8C%EC%A7%80%20%EA%B3%A0%EC%82%90%20%EC%A3%88%EB%8B%A4",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-21",
-   "time": "06:00",
-   "title": "코스피 주춤한 사이 한 달 새 16% 껑충…기계장비, 전 업종 1위 '독주'",
+   "date": "2026-12-22",
+   "time": "13:56",
+   "title": "한화오션, 삼성중공업 기술 유출 의혹에 압수수색",
+   "source": "딜사이트",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98%2C%20%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85%20%EA%B8%B0%EC%88%A0%20%EC%9C%A0%EC%B6%9C%20%EC%9D%98%ED%98%B9%EC%97%90%20%EC%95%95%EC%88%98%EC%88%98%EC%83%89",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "11:47",
+   "title": "중수청, 한화오션 압수수색… 삼성重 출신 직원 기술유출 혐의",
+   "source": "조선경제i",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A4%91%EC%88%98%EC%B2%AD%2C%20%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98%20%EC%95%95%EC%88%98%EC%88%98%EC%83%89%E2%80%A6%20%EC%82%BC%EC%84%B1%E9%87%8D%20%EC%B6%9C%EC%8B%A0%20%EC%A7%81%EC%9B%90%20%EA%B8%B0%EC%88%A0%EC%9C%A0%EC%B6%9C%20%ED%98%90%EC%9D%98",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "10:58",
+   "title": "[특징주] 韓·페루 협력에 조선주 동반 강세?HD한국조선해양 4%↑",
    "source": "이투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%A3%BC%EC%B6%A4%ED%95%9C%20%EC%82%AC%EC%9D%B4%20%ED%95%9C%20%EB%8B%AC%20%EC%83%88%2016%25%20%EA%BB%91%EC%B6%A9%E2%80%A6%EA%B8%B0%EA%B3%84%EC%9E%A5%EB%B9%84%2C%20%EC%A0%84%20%EC%97%85%EC%A2%85%201%EC%9C%84%20%27%EB%8F%85%EC%A3%BC%27",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%8A%B9%EC%A7%95%EC%A3%BC%5D%20%E9%9F%93%C2%B7%ED%8E%98%EB%A3%A8%20%ED%98%91%EB%A0%A5%EC%97%90%20%EC%A1%B0%EC%84%A0%EC%A3%BC%20%EB%8F%99%EB%B0%98%20%EA%B0%95%EC%84%B8%3FHD%ED%95%9C%EA%B5%AD%EC%A1%B0%EC%84%A0%ED%95%B4%EC%96%91%204%25%E2%86%91",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-19",
-   "time": "15:00",
-   "title": "삼성중공업, 美 전투함 정비 자격 땄다…MRO 수주전 합류",
-   "source": "비즈워치",
-   "summary": "항만보안·현장실사 통과…삼성중공업, '마스가' 역할 키운다 삼성중공업이 미국 해군 보급체계사령부(NAVSUP)와 함정정비협약(MSRA)을 체결했다고 지난 15일 밝혀. 이번 협약으로 미 해군 유지·보수·정비(MRO) 사업 입찰 범위를 기존...",
-   "url": "https://n.news.naver.com/mnews/article/648/0000053657",
-   "impact": "긍정",
-   "auto": true
-  },
-  {
-   "date": "2026-12-18",
-   "time": "21:00",
-   "title": "바다 위 AI 데이터센터 열린다…삼성중공업, 첫 수주 겨냥",
-   "source": "한국경제TV",
-   "summary": "'물 위의 데이터센터'의 시장이 열리고 있다. 처음으로 부유식 데이터센터(FDC)의 설계·건조에 관한 국제 선급 기준이 마련되면서 삼성중공업의 첫 수주에도 속도가 붙을 전망이다. 그간 기술 개발 중심이었던 부유식 데이터센터 사업이 상용화 단계로...",
-   "url": "https://n.news.naver.com/mnews/article/215/0001276755",
-   "impact": "긍정",
-   "auto": true
-  },
-  {
-   "date": "2026-12-18",
-   "time": "18:35",
-   "title": "18일, 외국인 거래소에서 SK하이닉스(+0.08%), KODEX 레버리지(-0.40%) 등 순매수",
-   "source": "한국경제신문",
+   "date": "2026-12-22",
+   "time": "10:30",
+   "title": "[2027 경제정책] 조선업 AI 전환에 1.4조 투입…제조업 혁신만이 살길",
+   "source": "뉴스핌",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=18%EC%9D%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EA%B1%B0%EB%9E%98%EC%86%8C%EC%97%90%EC%84%9C%20SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%28%2B0.08%25%29%2C%20KODEX%20%EB%A0%88%EB%B2%84%EB%A6%AC%EC%A7%80%28-0.40%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EC%88%98",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B2027%20%EA%B2%BD%EC%A0%9C%EC%A0%95%EC%B1%85%5D%20%EC%A1%B0%EC%84%A0%EC%97%85%20AI%20%EC%A0%84%ED%99%98%EC%97%90%201.4%EC%A1%B0%20%ED%88%AC%EC%9E%85%E2%80%A6%EC%A0%9C%EC%A1%B0%EC%97%85%20%ED%98%81%EC%8B%A0%EB%A7%8C%EC%9D%B4%20%EC%82%B4%EA%B8%B8",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1140,7 +1143,7 @@
  "code": "010140",
  "name": "삼성중공업",
  "market": "KOSPI",
- "as_of": "2026-12-21",
+ "as_of": "2026-12-22",
  "disclosures": [
   {
    "date": "2026-12-15",
@@ -1174,14 +1177,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-23",
-   395227.0,
-   -194253.0,
-   -199216.0,
-   14530.0,
-   0.2874
-  ],
   [
    "2026-11-24",
    175556.0,
@@ -1332,6 +1327,14 @@
    338320.0,
    -726702.0,
    16030.0,
+   0.2864
+  ],
+  [
+   "2026-12-21",
+   85113.0,
+   91793.0,
+   -153651.0,
+   16060.0,
    0.2864
   ]
  ],

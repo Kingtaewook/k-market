@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-12",
-   78000.0
-  ],
-  [
    "2025-12-15",
    73100.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-21",
+   84300.0
+  ],
+  [
+   "2026-12-22",
    84200.0
   ]
  ],
  "price": {
   "close": 84200.0,
   "r1m": 0.17597765363128492,
-  "r3m": -0.33333333333333337,
+  "r3m": -0.3611532625189682,
   "pos52": 0.14712471994025392,
   "hi52": 198400.0,
   "lo52": 64500.0,
-  "vol20": 381741.45,
-  "last_date": "2026-12-21"
+  "vol20": 371513.65,
+  "last_date": "2026-12-22"
  },
  "quarters": [
   {
@@ -1062,7 +1062,7 @@
   "market_cap_eok": 93762.0,
   "per": 21.37,
   "pbr": 1.05,
-  "dividend_yield": 0.009899999999999999,
+  "dividend_yield": 0.0095,
   "roe": 0.0518,
   "debt_ratio": 1.4953,
   "op_margin": 0.0355,
@@ -1076,66 +1076,64 @@
  "news": [
   {
    "date": "2026-12-22",
-   "time": "00:01",
-   "title": "4년 공들여 5조원 수주…현대·대우건설, LNG 시장 공략 속도",
-   "source": "더팩트",
-   "summary": "파푸아뉴기니 LNG 프로젝트서 가스 정제·액화시설 수주 사업 초기부터 참여해 수주 경쟁력·수익성 확보 현대건설과 대우건설이 남태평양 파푸아뉴기니에서 5조원대 액화천연가스(LNG) 플랜트 공사를 나란히 수주하며 해외 에너지 시장 공략에...",
-   "url": "https://n.news.naver.com/mnews/article/629/0000564058",
+   "time": "15:11",
+   "title": "업계 첫 15조·역대 최대 줄줄이?도시정비 ‘10조 클럽’만 3곳",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%85%EA%B3%84%20%EC%B2%AB%2015%EC%A1%B0%C2%B7%EC%97%AD%EB%8C%80%20%EC%B5%9C%EB%8C%80%20%EC%A4%84%EC%A4%84%EC%9D%B4%3F%EB%8F%84%EC%8B%9C%EC%A0%95%EB%B9%84%20%E2%80%9810%EC%A1%B0%20%ED%81%B4%EB%9F%BD%E2%80%99%EB%A7%8C%203%EA%B3%B3",
    "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "15:05",
+   "title": "현대건설, '사랑나눔기금' 2억2400만원 기부…누적 47억원",
+   "source": "데일리안",
+   "summary": "현대건설은 올해 임직원들이 조성한 사랑나눔기금 약 2억2400만원을 사회복지공동모금회에 기부했다고 22일 밝혔다. 지난 18일 서울 중구 사회복지공동모금회에서 열린 전달식에는 현대건설을 대표하는 사랑나눔기금 사원협의체 위원 3명과...",
+   "url": "https://n.news.naver.com/mnews/article/119/0003169358",
+   "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-12-21",
-   "time": null,
-   "title": "중대재해발생",
-   "source": "DART 공시",
-   "summary": "현대건설",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800826",
+   "date": "2026-12-22",
+   "time": "14:13",
+   "title": "대한전선, 최대 5980억 규모 해상풍력 발전사업 LOA 수령",
+   "source": "뉴스1",
+   "summary": "대한전선(001440)은 22일 현대건설로부터 5980억 원 규모의 완도금일 해상풍력 발전사업 낙찰통지서(LOA)를 받았다고 밝혔다. 이번 프로젝트는 해저케이블 내부망과 외부망의 자재 납품, 설치 및 시공 등을 진행하는 사업이다. 해당 프로젝트...",
+   "url": "https://n.news.naver.com/mnews/article/421/0009359232",
    "impact": "중립",
-   "auto": true,
-   "kind": "공시"
+   "auto": true
   },
   {
-   "date": "2026-12-21",
-   "time": null,
-   "title": "특수관계인에대한부동산임대",
-   "source": "DART 공시",
-   "summary": "현대건설",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000338",
-   "impact": "중립",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-12-21",
-   "time": null,
-   "title": "특수관계인으로부터부동산임차",
-   "source": "DART 공시",
-   "summary": "현대건설",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000335",
-   "impact": "중립",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-12-21",
-   "time": null,
-   "title": "특수관계인에대한출자",
-   "source": "DART 공시",
-   "summary": "현대건설",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000332",
-   "impact": "중립",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-12-21",
-   "time": "18:19",
-   "title": "'중국車 규제' 훈풍… 현대차그룹주 일제히 상승",
-   "source": "파이낸셜",
+   "date": "2026-12-22",
+   "time": "12:36",
+   "title": "현대건설, 임직원 사랑나눔기금 2억 2400만 원 기부",
+   "source": "서울경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%27%EC%A4%91%EA%B5%AD%E8%BB%8A%20%EA%B7%9C%EC%A0%9C%27%20%ED%9B%88%ED%92%8D%E2%80%A6%20%ED%98%84%EB%8C%80%EC%B0%A8%EA%B7%B8%EB%A3%B9%EC%A3%BC%20%EC%9D%BC%EC%A0%9C%ED%9E%88%20%EC%83%81%EC%8A%B9",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%98%84%EB%8C%80%EA%B1%B4%EC%84%A4%2C%20%EC%9E%84%EC%A7%81%EC%9B%90%20%EC%82%AC%EB%9E%91%EB%82%98%EB%88%94%EA%B8%B0%EA%B8%88%202%EC%96%B5%202400%EB%A7%8C%20%EC%9B%90%20%EA%B8%B0%EB%B6%80",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "10:41",
+   "title": "현대건설, 美 홀텍 SMR 시공 채비…자료 미비한 '환경평가' 변수로",
+   "source": "블로터",
+   "summary": "현대건설이 시공을 준비하는 미국 홀텍 소형모듈원전(SMR) 사업에서 '환경영향평가'가 주요 변수로 부상했다. 기초공사 착수 시점을 가를 핵심 요소로 분석되면서다. 미국 원자력규제위원회(NRC)는 홀텍이 미 육군 공병단에 제출해야 할 보완...",
+   "url": "https://n.news.naver.com/mnews/article/293/0000095211",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-22",
+   "time": "08:44",
+   "title": "현대건설, 17년째 '사랑나눔기금'…2억2400만원 전달",
+   "source": "컨슈머타임스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%98%84%EB%8C%80%EA%B1%B4%EC%84%A4%2C%2017%EB%85%84%EC%A7%B8%20%27%EC%82%AC%EB%9E%91%EB%82%98%EB%88%94%EA%B8%B0%EA%B8%88%27%E2%80%A62%EC%96%B52400%EB%A7%8C%EC%9B%90%20%EC%A0%84%EB%8B%AC",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1143,7 +1141,7 @@
  "code": "000720",
  "name": "현대건설",
  "market": "KOSPI",
- "as_of": "2026-12-21",
+ "as_of": "2026-12-22",
  "disclosures": [
   {
    "date": "2026-12-21",
@@ -1183,14 +1181,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-23",
-   32939.0,
-   -59800.0,
-   30083.0,
-   67300.0,
-   0.2635
-  ],
   [
    "2026-11-24",
    76672.0,
@@ -1342,6 +1332,14 @@
    -142943.0,
    81200.0,
    0.2659
+  ],
+  [
+   "2026-12-21",
+   -21779.0,
+   76721.0,
+   -53803.0,
+   84300.0,
+   0.266
   ]
  ],
  "tracked": true

@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-12",
-   383000.0
-  ],
-  [
    "2025-12-15",
    387000.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-21",
-   418500.0
+   421500.0
+  ],
+  [
+   "2026-12-22",
+   430000.0
   ]
  ],
  "price": {
-  "close": 418500.0,
-  "r1m": 0.20953757225433534,
-  "r3m": -0.42905866302864937,
-  "pos52": 0.1652744630071599,
+  "close": 430000.0,
+  "r1m": 0.24277456647398843,
+  "r3m": -0.3926553672316384,
+  "pos52": 0.17899761336515513,
   "hi52": 1118000.0,
   "lo52": 280000.0,
-  "vol20": 127627.45,
-  "last_date": "2026-12-21"
+  "vol20": 133192.9,
+  "last_date": "2026-12-22"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 92070.0,
-  "per": 41.38,
-  "pbr": 5.81,
-  "dividend_yield": 0.0076,
+  "market_cap_eok": 94600.0,
+  "per": 42.52,
+  "pbr": 5.97,
+  "dividend_yield": 0.0070999999999999995,
   "roe": 0.1491,
   "debt_ratio": 4.5409,
   "op_margin": 0.06309999999999999,
-  "cns_per": 34.28,
+  "cns_per": 35.22,
   "cns_eps": 12208.0,
   "target": 651500.0,
   "recomm": 4.0
@@ -1076,66 +1076,66 @@
  "news": [
   {
    "date": "2026-12-22",
-   "time": "08:15",
-   "title": "LIG D&A, 대드론 유도무기 성장동력...중동서만 3조~5조 잠재 수요",
-   "source": "파이낸셜",
+   "time": "14:35",
+   "title": "코스피 하락률 상위 20종목(직전 30분 기준)",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=LIG%20D%26A%2C%20%EB%8C%80%EB%93%9C%EB%A1%A0%20%EC%9C%A0%EB%8F%84%EB%AC%B4%EA%B8%B0%20%EC%84%B1%EC%9E%A5%EB%8F%99%EB%A0%A5...%EC%A4%91%EB%8F%99%EC%84%9C%EB%A7%8C%203%EC%A1%B0~5%EC%A1%B0%20%EC%9E%A0%EC%9E%AC%20%EC%88%98%EC%9A%94",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%ED%95%98%EB%9D%BD%EB%A5%A0%20%EC%83%81%EC%9C%84%2020%EC%A2%85%EB%AA%A9%28%EC%A7%81%EC%A0%84%2030%EB%B6%84%20%EA%B8%B0%EC%A4%80%29",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "14:08",
+   "title": "오후장 기술적 분석 특징주 A(코스피)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%ED%9B%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20A%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-22",
-   "time": "08:00",
-   "title": "軍 첫 전투 로봇개 수주 3파전…400대 전력화 '야전 검증' 관건",
-   "source": "딜사이트",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E8%BB%8D%20%EC%B2%AB%20%EC%A0%84%ED%88%AC%20%EB%A1%9C%EB%B4%87%EA%B0%9C%20%EC%88%98%EC%A3%BC%203%ED%8C%8C%EC%A0%84%E2%80%A6400%EB%8C%80%20%EC%A0%84%EB%A0%A5%ED%99%94%20%27%EC%95%BC%EC%A0%84%20%EA%B2%80%EC%A6%9D%27%20%EA%B4%80%EA%B1%B4",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-21",
-   "time": "15:51",
-   "title": "코스피 외국인 순매수,도 상위20종목",
+   "time": "12:08",
+   "title": "오전장 기술적 분석 특징주 A(코스피)",
    "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%8420%EC%A2%85%EB%AA%A9",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EC%A0%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20A%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "11:30",
+   "title": "[장중수급포착] LIG디펜스앤에어로스페이스, 외국인 5일 연속 순매수행진... 주가 +5.14%",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20LIG%EB%94%94%ED%8E%9C%EC%8A%A4%EC%95%A4%EC%97%90%EC%96%B4%EB%A1%9C%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%205%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%88%9C%EB%A7%A4%EC%88%98%ED%96%89%EC%A7%84...%20%EC%A3%BC%EA%B0%80%20%2B5.14%25",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-21",
-   "time": "15:40",
-   "title": "LIG D&A, 내부 감사조직 감사위원회 직속으로 개편",
-   "source": "뉴스핌",
+   "date": "2026-12-22",
+   "time": "11:08",
+   "title": "오전장 특징주★(코스피)",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=LIG%20D%26A%2C%20%EB%82%B4%EB%B6%80%20%EA%B0%90%EC%82%AC%EC%A1%B0%EC%A7%81%20%EA%B0%90%EC%82%AC%EC%9C%84%EC%9B%90%ED%9A%8C%20%EC%A7%81%EC%86%8D%EC%9C%BC%EB%A1%9C%20%EA%B0%9C%ED%8E%B8",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EC%A0%84%EC%9E%A5%20%ED%8A%B9%EC%A7%95%EC%A3%BC%E2%98%85%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-21",
-   "time": "15:19",
-   "title": "LIG D&A 감사조직 감사위원회 직속으로 개편…독립성 강화",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=LIG%20D%26A%20%EA%B0%90%EC%82%AC%EC%A1%B0%EC%A7%81%20%EA%B0%90%EC%82%AC%EC%9C%84%EC%9B%90%ED%9A%8C%20%EC%A7%81%EC%86%8D%EC%9C%BC%EB%A1%9C%20%EA%B0%9C%ED%8E%B8%E2%80%A6%EB%8F%85%EB%A6%BD%EC%84%B1%20%EA%B0%95%ED%99%94",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-21",
-   "time": "15:07",
-   "title": "한화에어로, 8612억원 규모 '천호' 3차 양산…대드론 방공망 강화",
+   "date": "2026-12-22",
+   "time": "10:48",
+   "title": "나신평 \"LIG D&A 영구채 발행, 신용도 영향 제한적\"",
    "source": "뉴스핌",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%97%90%EC%96%B4%EB%A1%9C%2C%208612%EC%96%B5%EC%9B%90%20%EA%B7%9C%EB%AA%A8%20%27%EC%B2%9C%ED%98%B8%27%203%EC%B0%A8%20%EC%96%91%EC%82%B0%E2%80%A6%EB%8C%80%EB%93%9C%EB%A1%A0%20%EB%B0%A9%EA%B3%B5%EB%A7%9D%20%EA%B0%95%ED%99%94",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%82%98%EC%8B%A0%ED%8F%89%20%22LIG%20D%26A%20%EC%98%81%EA%B5%AC%EC%B1%84%20%EB%B0%9C%ED%96%89%2C%20%EC%8B%A0%EC%9A%A9%EB%8F%84%20%EC%98%81%ED%96%A5%20%EC%A0%9C%ED%95%9C%EC%A0%81%22",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
@@ -1144,7 +1144,7 @@
  "code": "079550",
  "name": "LIG넥스원",
  "market": "KOSPI",
- "as_of": "2026-12-21",
+ "as_of": "2026-12-22",
  "disclosures": [
   {
    "date": "2026-12-18",
@@ -1184,14 +1184,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-23",
-   2228.0,
-   1155.0,
-   -3272.0,
-   340000.0,
-   0.2774
-  ],
   [
    "2026-11-24",
    9360.0,
@@ -1343,6 +1335,14 @@
    -8033.0,
    391500.0,
    0.28309999999999996
+  ],
+  [
+   "2026-12-21",
+   55837.0,
+   6949.0,
+   -62840.0,
+   421500.0,
+   0.2858
   ]
  ],
  "tracked": true

@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-12",
-   20600.0
-  ],
-  [
    "2025-12-15",
    19780.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-21",
+   31250.0
+  ],
+  [
+   "2026-12-22",
    31100.0
   ]
  ],
  "price": {
   "close": 31100.0,
   "r1m": 0.10088495575221246,
-  "r3m": -0.15489130434782605,
+  "r3m": -0.17066666666666663,
   "pos52": 0.4836650394292152,
   "hi52": 44850.0,
   "lo52": 18220.0,
-  "vol20": 996449.25,
-  "last_date": "2026-12-21"
+  "vol20": 955352.25,
+  "last_date": "2026-12-22"
  },
  "quarters": [
   {
@@ -1062,7 +1062,7 @@
   "market_cap_eok": 26616.0,
   "per": 19.58,
   "pbr": 0.56,
-  "dividend_yield": 0.0168,
+  "dividend_yield": 0.0161,
   "roe": 0.0294,
   "debt_ratio": 2.1815,
   "op_margin": 0.0348,
@@ -1075,74 +1075,73 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-21",
-   "time": null,
-   "title": "단일판매ㆍ공급계약체결",
-   "source": "DART 공시",
-   "summary": "GS건설",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800703",
+   "date": "2026-12-22",
+   "time": "15:48",
+   "title": "지에스건설(주) (정정)단일판매ㆍ공급계약체결",
+   "source": "거래소 공시",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A7%80%EC%97%90%EC%8A%A4%EA%B1%B4%EC%84%A4%28%EC%A3%BC%29%20%28%EC%A0%95%EC%A0%95%29%EB%8B%A8%EC%9D%BC%ED%8C%90%EB%A7%A4%E3%86%8D%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD%EC%B2%B4%EA%B2%B0",
    "impact": "긍정",
    "auto": true,
-   "kind": "공시"
+   "kind": "뉴스"
   },
   {
-   "date": "2026-12-21",
-   "time": null,
-   "title": "투자판단관련주요경영사항",
-   "source": "DART 공시",
-   "summary": "GS건설",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800240",
-   "impact": "중립",
+   "date": "2026-12-22",
+   "time": "15:11",
+   "title": "업계 첫 15조·역대 최대 줄줄이?도시정비 ‘10조 클럽’만 3곳",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%85%EA%B3%84%20%EC%B2%AB%2015%EC%A1%B0%C2%B7%EC%97%AD%EB%8C%80%20%EC%B5%9C%EB%8C%80%20%EC%A4%84%EC%A4%84%EC%9D%B4%3F%EB%8F%84%EC%8B%9C%EC%A0%95%EB%B9%84%20%E2%80%9810%EC%A1%B0%20%ED%81%B4%EB%9F%BD%E2%80%99%EB%A7%8C%203%EA%B3%B3",
+   "impact": "긍정",
    "auto": true,
-   "kind": "공시"
+   "kind": "뉴스"
   },
   {
-   "date": "2026-12-21",
-   "time": "18:28",
-   "title": "GS건설·대우건설 '도시정비' 날았다... 서울 핵심지 품고 창사이래 최...",
-   "source": "파이낸셜뉴스",
-   "summary": "GS건설의 올해 도시정비사업 수주액은 창사 최대인 11조1688억원이다. 2015년 세운 종전 최고치 8조810억원을 11년 만에 넘어섰다. 대우건설의 올해 정비사업 누적 수주액도 8조원을 돌파해 창사 이래 최대 규모를 기록했다. 21일 GS건설에 따르면...",
-   "url": "https://n.news.naver.com/mnews/article/014/0005622605",
+   "date": "2026-12-22",
+   "time": "15:08",
+   "title": "GS건설·포스코이앤씨, 5700억 규모 필리핀 호반도로 공동 수주",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=GS%EA%B1%B4%EC%84%A4%C2%B7%ED%8F%AC%EC%8A%A4%EC%BD%94%EC%9D%B4%EC%95%A4%EC%94%A8%2C%205700%EC%96%B5%20%EA%B7%9C%EB%AA%A8%20%ED%95%84%EB%A6%AC%ED%95%80%20%ED%98%B8%EB%B0%98%EB%8F%84%EB%A1%9C%20%EA%B3%B5%EB%8F%99%20%EC%88%98%EC%A3%BC",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "14:50",
+   "title": "GS건설, 포스코이앤씨와 필리핀 라구나호 호반도로 건설공사 공동 수...",
+   "source": "데일리안",
+   "summary": "GS건설과 포스코이앤씨가 필리핀 대형 국책 인프라 사업인 라구나호 호반도로 건설공사를 공동 수주했다. GS건설은 필리핀 공공사업도로부(이하 DPWH)가 발주한 ‘라구나호 호반도로(이하 LLRN) Stage 1–CP1B’ 건설공사 계약을 체결했다고 22일...",
+   "url": "https://n.news.naver.com/mnews/article/119/0003169334",
    "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-12-21",
-   "time": "17:55",
-   "title": "하안주공12?독산2도 잡아…GS, 정비사업 수주 첫 11조",
+   "date": "2026-12-22",
+   "time": "14:48",
+   "title": "1기 신도시 재건축 내년 10만가구 길 열린다…대형 건설사 수주전 채...",
+   "source": "동아일보",
+   "summary": "정부가 내년 1기 신도시 특별정비구역 지정 가능 물량을 10만 가구 가까이로 확대하면서 대형 건설사들의 도시정비사업 수주 경쟁이 본격화될 전망이다. 분당에서는 공사비 4조 원이 넘는 대규모 통합재건축 사업이 추진되고 있으며 산본과...",
+   "url": "https://n.news.naver.com/mnews/article/020/0003771624",
+   "impact": "긍정",
+   "auto": true
+  },
+  {
+   "date": "2026-12-22",
+   "time": "14:24",
+   "title": "GS건설·포스코이앤씨, 필리핀 도로건설 공동 수주…5719억 원 규모",
    "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%98%EC%95%88%EC%A3%BC%EA%B3%B512%3F%EB%8F%85%EC%82%B02%EB%8F%84%20%EC%9E%A1%EC%95%84%E2%80%A6GS%2C%20%EC%A0%95%EB%B9%84%EC%82%AC%EC%97%85%20%EC%88%98%EC%A3%BC%20%EC%B2%AB%2011%EC%A1%B0",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-21",
-   "time": "17:40",
-   "title": "GS건설, 필리핀서 3145억원 규모 도로 공사 수주",
-   "source": "SBS Biz",
-   "summary": "GS건설이 필리핀에서 3145억원 규모의 도로 건설 사업을 수주했습니다. GS건설은 필리핀 공공사업도로부(Department of Public Works and Highways)와 '라구나 레이크쇼어 도로 네트워크(LLRN) 1단계 CP1B' 공사 계약을 체결했다고 21일...",
-   "url": "https://n.news.naver.com/mnews/article/374/0000550621",
+   "summary": "GS건설과 포스코이앤씨가 필리핀에서 5700억 원 규모의 도로 건설사업을 공동으로 수주했다. 필리핀 정부가 수도 마닐라 일대의 교통난 해소를 위해 필리핀 최대 호수인 라구나호를 따라 왕복 4~6차로 도로를 놓는 사업이다. GS건설은 필리핀...",
+   "url": "https://n.news.naver.com/mnews/article/011/0004695451",
    "impact": "긍정",
    "auto": true
-  },
-  {
-   "date": "2026-12-21",
-   "time": "17:20",
-   "title": "GS건설 수주공시 - Laguna Lakeshore Road Network(LLRN) Stage1-CP1B 3,145.6억원 (매출액대비 2.53 %)",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=GS%EA%B1%B4%EC%84%A4%20%EC%88%98%EC%A3%BC%EA%B3%B5%EC%8B%9C%20-%20Laguna%20Lakeshore%20Road%20Network%28LLRN%29%20Stage1-CP1B%20",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "006360",
  "name": "GS건설",
  "market": "KOSPI",
- "as_of": "2026-12-21",
+ "as_of": "2026-12-22",
  "disclosures": [
   {
    "date": "2026-12-21",
@@ -1170,14 +1169,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-23",
-   50891.0,
-   -805496.0,
-   748825.0,
-   25650.0,
-   0.2181
-  ],
   [
    "2026-11-24",
    146938.0,
@@ -1329,6 +1320,14 @@
    -46396.0,
    30000.0,
    0.231
+  ],
+  [
+   "2026-12-21",
+   -23814.0,
+   142147.0,
+   -114928.0,
+   31250.0,
+   0.2305
   ]
  ],
  "tracked": true

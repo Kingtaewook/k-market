@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-12",
-   573000.0
-  ],
-  [
    "2025-12-15",
    551000.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-21",
-   276000.0
+   278000.0
+  ],
+  [
+   "2026-12-22",
+   280000.0
   ]
  ],
  "price": {
-  "close": 276000.0,
-  "r1m": 0.1174089068825912,
-  "r3m": -0.3893805309734514,
-  "pos52": 0.0764872521246459,
+  "close": 280000.0,
+  "r1m": 0.1336032388663968,
+  "r3m": -0.3832599118942731,
+  "pos52": 0.08404154863078375,
   "hi52": 765000.0,
   "lo52": 235500.0,
-  "vol20": 214315.85,
-  "last_date": "2026-12-21"
+  "vol20": 216072.15,
+  "last_date": "2026-12-22"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 289693.0,
-  "per": 11.57,
-  "pbr": 2.83,
-  "dividend_yield": 0.036699999999999997,
+  "market_cap_eok": 293891.0,
+  "per": 11.74,
+  "pbr": 2.88,
+  "dividend_yield": 0.0365,
   "roe": 0.2925,
   "debt_ratio": 1.7353999999999998,
   "op_margin": 0.1563,
-  "cns_per": 10.4,
+  "cns_per": 10.55,
   "cns_eps": 26531.0,
   "target": 562522.0,
   "recomm": 4.0
@@ -1075,74 +1075,73 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-21",
-   "time": "18:33",
-   "title": "[단독] ‘해상 로켓공항’ 설계…삼성重, 우주수송산업 도전장",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%8B%A8%EB%8F%85%5D%20%E2%80%98%ED%95%B4%EC%83%81%20%EB%A1%9C%EC%BC%93%EA%B3%B5%ED%95%AD%E2%80%99%20%EC%84%A4%EA%B3%84%E2%80%A6%EC%82%BC%EC%84%B1%E9%87%8D%2C%20%EC%9A%B0%EC%A3%BC%EC%88%98%EC%86%A1%EC%82%B0%EC%97%85%20%EB%8F%84%EC%A0%84%EC%9E%A5",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-21",
-   "time": "14:20",
-   "title": "1억원 이상 매도체결 상위 20 종목(코스피)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EB%8F%84%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-21",
-   "time": "10:36",
-   "title": "잠수함 이어 상선까지…HD현대, 페루로 넓히는 글로벌 생산지도",
-   "source": "더팩트",
-   "summary": "정기선, 李 대통령 페루 순방 동행…시마조선소와 상선 건조 협약 1600t급 잠수함 2척 공동건조…\"현대重, 내년 수주 모멘텀\" HD현대중공업이 이재명 대통령의 페루 순방을 계기로 중남미 시장에서 수주 기회를 넓힐 수 있다는 전망이 나온다. 정기선...",
-   "url": "https://n.news.naver.com/mnews/article/629/0000563646",
+   "date": "2026-12-22",
+   "time": "14:56",
+   "title": "HD현대중공업, 해군에 최신예 이지스구축함 ‘다산정약용함’ 조기 인...",
+   "source": "매일경제",
+   "summary": "HD현대중공업이 8200t급 차세대 이지스구축함 ‘다산정약용함’을 해군에 인도했다. 최신 이지스 전투체계와 국산 통합소나체계 등을 탑재한 정조대왕급 두 번째 함정으로, 당초 일정보다 조기 인도했다. HD현대중공업은 22일 울산조선소에서...",
+   "url": "https://n.news.naver.com/mnews/article/009/0005781261",
    "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-12-21",
-   "time": "09:04",
-   "title": "울산 최고 숙련기술자 ‘울산광역시명장’ 5명 선정",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9A%B8%EC%82%B0%20%EC%B5%9C%EA%B3%A0%20%EC%88%99%EB%A0%A8%EA%B8%B0%EC%88%A0%EC%9E%90%20%E2%80%98%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%EB%AA%85%EC%9E%A5%E2%80%99%205%EB%AA%85%20%EC%84%A0%EC%A0%95",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-21",
-   "time": "08:29",
-   "title": "SK證 \"2조 페루 잠수함에 한미 핵잠 물꼬까지…내년 K조선, 수주 엔진 다시 켠다\"",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=SK%E8%AD%89%20%222%EC%A1%B0%20%ED%8E%98%EB%A3%A8%20%EC%9E%A0%EC%88%98%ED%95%A8%EC%97%90%20%ED%95%9C%EB%AF%B8%20%ED%95%B5%EC%9E%A0%20%EB%AC%BC%EA%BC%AC%EA%B9%8C%EC%A7%80%E2%80%A6%EB%82%B4%EB%85%84%20K%EC%A1%B0%EC%84%A0%2C%20%EC%88%98%EC%A3%BC%20%EC%97%94%EC%A7%84%20%EB%8B%A4%EC%8B%9C%20%EC%BC%A0%EB%8B%A4%22",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-21",
-   "time": "07:59",
-   "title": "HD현대중공업, 페루서 잠수함 2척 공동 건조…2조 원 추산",
-   "source": "KBS",
-   "summary": "HD현대중공업이 페루 현지 조선소와 손잡고 잠수함 시장 진출에 나섭니다. HD현대중공업은 페루 국영 시마 조선소에서 양국 정상이 참석한 가운데 조선 및 방산 협력 서명식을 열고, 차세대 잠수함 2척을 현지에서 공동 건조하기로 합의했습니다. 두...",
-   "url": "https://n.news.naver.com/mnews/article/056/0012316990",
+   "date": "2026-12-22",
+   "time": "14:40",
+   "title": "HD현대중공업, 차세대 이지스구축함 ‘다산정약용함’ 해군에 조기 인...",
+   "source": "동아일보",
+   "summary": "HD현대중공업이 독자 설계·건조한 차세대 이지스구축함 ‘다산정약용함’을 해군에 조기 인도했다. 국내 최초 국산 전투함 개발에 착수한 지 50년 만에 해군이 발주한 이지스구축함 6척 가운데 5척을 건조하며 함정 사업 역량을 확대하고 있다....",
+   "url": "https://n.news.naver.com/mnews/article/020/0003771621",
    "impact": "중립",
    "auto": true
+  },
+  {
+   "date": "2026-12-22",
+   "time": "14:39",
+   "title": "HD현대重, 이지스구축함 '다산정약용함' 인도",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=HD%ED%98%84%EB%8C%80%E9%87%8D%2C%20%EC%9D%B4%EC%A7%80%EC%8A%A4%EA%B5%AC%EC%B6%95%ED%95%A8%20%27%EB%8B%A4%EC%82%B0%EC%A0%95%EC%95%BD%EC%9A%A9%ED%95%A8%27%20%EC%9D%B8%EB%8F%84",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "14:31",
+   "title": "HD현대중공업, '바다의 방패' 이지스구축함 다산정약용함 인도",
+   "source": "노컷뉴스",
+   "summary": "HD현대중공업이 최신예 이지스구축함 '다산정약용함'을 해군에 조기 인도했다. HD현대중공업은 22일 울산조선소에서 최상덕 방위사업청 함정사업부장, 황종서 해군 제8전투훈련단장, 김산 HD현대중공업 함정안전생산 부문장 등이 참석한 가운데...",
+   "url": "https://n.news.naver.com/mnews/article/079/0004222832",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-22",
+   "time": "14:22",
+   "title": "HD현대중공업, 최신예 이지스구축함 '다산정약용함' 해군 조기 인도",
+   "source": "컨슈머타임스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=HD%ED%98%84%EB%8C%80%EC%A4%91%EA%B3%B5%EC%97%85%2C%20%EC%B5%9C%EC%8B%A0%EC%98%88%20%EC%9D%B4%EC%A7%80%EC%8A%A4%EA%B5%AC%EC%B6%95%ED%95%A8%20%27%EB%8B%A4%EC%82%B0%EC%A0%95%EC%95%BD%EC%9A%A9%ED%95%A8%27%20%ED%95%B4%EA%B5%B0%20%EC%A1%B0%EA%B8%B0%20%EC%9D%B8%EB%8F%84",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "14:17",
+   "title": "HD현대重, '다산정약용함' 조기 인도…탄도미사일 요격 가능",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=HD%ED%98%84%EB%8C%80%E9%87%8D%2C%20%27%EB%8B%A4%EC%82%B0%EC%A0%95%EC%95%BD%EC%9A%A9%ED%95%A8%27%20%EC%A1%B0%EA%B8%B0%20%EC%9D%B8%EB%8F%84%E2%80%A6%ED%83%84%EB%8F%84%EB%AF%B8%EC%82%AC%EC%9D%BC%20%EC%9A%94%EA%B2%A9%20%EA%B0%80%EB%8A%A5",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
   }
  ],
  "code": "329180",
  "name": "HD현대중공업",
  "market": "KOSPI",
- "as_of": "2026-12-21",
+ "as_of": "2026-12-22",
  "disclosures": [
   {
    "date": "2026-12-18",
@@ -1158,14 +1157,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-23",
-   45603.0,
-   -28142.0,
-   -17018.0,
-   240500.0,
-   0.1405
-  ],
   [
    "2026-11-24",
    11131.0,
@@ -1317,6 +1308,14 @@
    -52760.0,
    279000.0,
    0.1331
+  ],
+  [
+   "2026-12-21",
+   -18871.0,
+   -23038.0,
+   40461.0,
+   278000.0,
+   0.1333
   ]
  ],
  "tracked": true

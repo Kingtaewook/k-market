@@ -47,12 +47,12 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 638885.0,
-  "per": 10.97,
-  "cns_per": 9.56,
+  "market_cap_eok": 642954.0,
+  "per": 11.04,
+  "cns_per": 9.62,
   "cns_eps": 32853.0,
   "pbr": 0.71,
-  "dividend_yield": 0.036699999999999997,
+  "dividend_yield": 0.0319,
   "target": 473333.0,
   "recomm": 4.0,
   "roe": 0.0661,
@@ -289,10 +289,6 @@
  "tracked": true,
  "as_of": "2026-12-22",
  "history": [
-  [
-   "2025-12-12",
-   301500.0
-  ],
   [
    "2025-12-15",
    293500.0
@@ -1287,18 +1283,22 @@
   ],
   [
    "2026-12-21",
-   314000.0
+   320000.0
+  ],
+  [
+   "2026-12-22",
+   316000.0
   ]
  ],
  "price": {
-  "close": 314000.0,
-  "r1m": 0.24110671936758887,
-  "r3m": -0.13139695712309818,
-  "pos52": 0.13548387096774195,
+  "close": 316000.0,
+  "r1m": 0.24901185770750978,
+  "r3m": -0.1270718232044199,
+  "pos52": 0.1391705069124424,
   "hi52": 783000.0,
   "lo52": 240500.0,
-  "vol20": 578518.55,
-  "last_date": "2026-12-21"
+  "vol20": 622635.95,
+  "last_date": "2026-12-22"
  },
  "disclosures": [
   {
@@ -1333,14 +1333,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-23",
-   14144.0,
-   48190.0,
-   -61865.0,
-   248500.0,
-   0.24050000000000002
-  ],
   [
    "2026-11-24",
    74530.0,
@@ -1492,69 +1484,77 @@
    -106517.0,
    274500.0,
    0.23629999999999998
+  ],
+  [
+   "2026-12-21",
+   332060.0,
+   167470.0,
+   -486422.0,
+   320000.0,
+   0.23829999999999998
   ]
  ],
  "news": [
   {
    "date": "2026-12-22",
-   "time": "08:13",
-   "title": "[AI MY 증시전망] 코스피, 수출 호조에 상승세 지속 전망",
-   "source": "뉴스핌",
+   "time": "15:46",
+   "title": "현대차, 11월 유럽 판매량 20% 급감… 기아는 10% 성장",
+   "source": "조선경제i",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5BAI%20MY%20%EC%A6%9D%EC%8B%9C%EC%A0%84%EB%A7%9D%5D%20%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%88%98%EC%B6%9C%20%ED%98%B8%EC%A1%B0%EC%97%90%20%EC%83%81%EC%8A%B9%EC%84%B8%20%EC%A7%80%EC%86%8D%20%EC%A0%84%EB%A7%9D",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%98%84%EB%8C%80%EC%B0%A8%2C%2011%EC%9B%94%20%EC%9C%A0%EB%9F%BD%20%ED%8C%90%EB%A7%A4%EB%9F%89%2020%25%20%EA%B8%89%EA%B0%90%E2%80%A6%20%EA%B8%B0%EC%95%84%EB%8A%94%2010%25%20%EC%84%B1%EC%9E%A5",
+   "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-22",
-   "time": "07:55",
-   "title": "한경유레카, 연말 BIG EVENT… AI 종목추천 알고리즘 16개 '2주 무료체험'",
-   "source": "한국경제신문",
+   "time": "15:41",
+   "title": "오늘의 인기검색 20종목",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EA%B2%BD%EC%9C%A0%EB%A0%88%EC%B9%B4%2C%20%EC%97%B0%EB%A7%90%20BIG%20EVENT%E2%80%A6%20AI%20%EC%A2%85%EB%AA%A9%EC%B6%94%EC%B2%9C%20%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98%2016%EA%B0%9C%20%272%EC%A3%BC%20%EB%AC%B4%EB%A3%8C%EC%B2%B4%ED%97%98%27",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EB%8A%98%EC%9D%98%20%EC%9D%B8%EA%B8%B0%EA%B2%80%EC%83%89%2020%EC%A2%85%EB%AA%A9",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-22",
-   "time": "07:52",
-   "title": "CES서 아틀라스 신전략 공개 예정…현대차, 급등 [애프터마켓 리뷰]",
-   "source": "SBS Biz",
-   "summary": "■ 모닝벨 '애프터마켓 리뷰' - 도지은 애프터마켓 정리해 드립니다. 어제(21일) 특징주 두 개 살펴보시죠. 먼저 첫 번째 특징주, 현대차입니다. 어제 저녁에도 17%넘게 급등해 32만 원선에서 마감했습니다. 주가가 30만 원대로 돌아온 건 지난 10월...",
-   "url": "https://n.news.naver.com/mnews/article/374/0000550693",
-   "impact": "긍정",
+   "time": "15:33",
+   "title": "유럽서 현대차 판매 20% 급감…BYD·체리·상하이차에 줄줄이 밀렸다",
+   "source": "경향신문",
+   "summary": "유럽 자동차 시장은 커지는데 현대차 판매는 거꾸로 20% 가까이 줄었다. 중국 비야디(BYD)와 체리자동차, 상하이자동차가 월간 판매에서 각각 현대차를 앞질렀다. 기아가 선전했지만 현대차의 빈자리를 다 메우지는 못했다. 22일...",
+   "url": "https://n.news.naver.com/mnews/article/032/0003490533",
+   "impact": "주의",
    "auto": true
   },
   {
    "date": "2026-12-22",
-   "time": "07:03",
-   "title": "EU '메이드 인 유럽' 제외에 튀르키예 발끈... 현대차 공장도 영향권",
-   "source": "파이낸셜뉴스",
-   "summary": "유럽연합(EU)이 추진 중인 '메이드 인 유럽(Made in Europe)' 규정에서 주요 자동차 생산 거점인 튀르키예가 제외될 조짐을 보이자 앙카라 당국이 강하게 반발하고 나섰다. 레제프 타이이프 에르도안 튀르키예 대통령은 협상 결렬 시 독자적 대안을...",
-   "url": "https://n.news.naver.com/mnews/article/014/0005622705",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-22",
-   "time": "07:00",
-   "title": "현대오토에버, 공정거래 자율준수 평가서 AAA 등급 획득",
+   "time": "15:32",
+   "title": "현대차, 11월 유럽 판매 전년비 20% 감소…기아는 10%↑",
    "source": "연합뉴스",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%98%84%EB%8C%80%EC%98%A4%ED%86%A0%EC%97%90%EB%B2%84%2C%20%EA%B3%B5%EC%A0%95%EA%B1%B0%EB%9E%98%20%EC%9E%90%EC%9C%A8%EC%A4%80%EC%88%98%20%ED%8F%89%EA%B0%80%EC%84%9C%20AAA%20%EB%93%B1%EA%B8%89%20%ED%9A%8D%EB%93%9D",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%98%84%EB%8C%80%EC%B0%A8%2C%2011%EC%9B%94%20%EC%9C%A0%EB%9F%BD%20%ED%8C%90%EB%A7%A4%20%EC%A0%84%EB%85%84%EB%B9%84%2020%25%20%EA%B0%90%EC%86%8C%E2%80%A6%EA%B8%B0%EC%95%84%EB%8A%94%2010%25%E2%86%91",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-22",
-   "time": "07:00",
-   "title": "현대오토에버, 공정위 자율준수프로그램 등급평가 최고 ‘AAA’ 획득…“CP 운영 체계 지속 고도화”",
-   "source": "헤럴드경제",
+   "time": "15:29",
+   "title": "튀르키예·한국산 부품 배제 땐…현대차 유럽 공략 차질 우려",
+   "source": "매경이코노미",
+   "summary": "회원국 올해 안 합의 불발 현대차 이즈미트 공장 긴장 중국산 공세에 맞선 EU의 ‘유럽산’ 규정에서 튀르키예가 제외될 가능성이 커지자 튀르키예가 강하게 반발하고 있다. 현지에 공장을 둔 현대차 등 국내 자동차업계도 긴장하는 분위기다....",
+   "url": "https://n.news.naver.com/mnews/article/024/0000110513",
+   "impact": "주의",
+   "auto": true
+  },
+  {
+   "date": "2026-12-22",
+   "time": "15:29",
+   "title": "유럽서 고전하는 현대차, 11월 판매 19.9% ↓…기아는 9.9% ↑",
+   "source": "머니투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%98%84%EB%8C%80%EC%98%A4%ED%86%A0%EC%97%90%EB%B2%84%2C%20%EA%B3%B5%EC%A0%95%EC%9C%84%20%EC%9E%90%EC%9C%A8%EC%A4%80%EC%88%98%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%20%EB%93%B1%EA%B8%89%ED%8F%89%EA%B0%80%20%EC%B5%9C%EA%B3%A0%20%E2%80%98AAA%E2%80%99%20%ED%9A%8D%EB%93%9D%E2%80%A6%E2%80%9CCP%20%EC%9A%B4%EC%98%81%20%EC%B2%B4%EA%B3%84%20%EC%A7%80%EC%86%8D%20%EA%B3%A0%EB%8F%84%ED%99%94%E2%80%9D",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9C%A0%EB%9F%BD%EC%84%9C%20%EA%B3%A0%EC%A0%84%ED%95%98%EB%8A%94%20%ED%98%84%EB%8C%80%EC%B0%A8%2C%2011%EC%9B%94%20%ED%8C%90%EB%A7%A4%2019.9%25%20%E2%86%93%E2%80%A6%EA%B8%B0%EC%95%84%EB%8A%94%209.9%25%20%E2%86%91",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"

@@ -47,12 +47,12 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 22889.0,
-  "per": 26.57,
-  "cns_per": 21.62,
+  "market_cap_eok": 22824.0,
+  "per": 26.49,
+  "cns_per": 21.56,
   "cns_eps": 3275.0,
-  "pbr": 1.46,
-  "dividend_yield": 0.0077,
+  "pbr": 1.45,
+  "dividend_yield": 0.0070999999999999995,
   "target": 93500.0,
   "recomm": 4.0,
   "roe": 0.0594,
@@ -289,10 +289,6 @@
  "tracked": true,
  "as_of": "2026-12-22",
  "history": [
-  [
-   "2025-12-12",
-   30000.0
-  ],
   [
    "2025-12-15",
    30750.0
@@ -1287,18 +1283,22 @@
   ],
   [
    "2026-12-21",
-   70800.0
+   71700.0
+  ],
+  [
+   "2026-12-22",
+   70600.0
   ]
  ],
  "price": {
-  "close": 70800.0,
-  "r1m": 0.15686274509803932,
-  "r3m": 0.25978647686832734,
-  "pos52": 0.6992604765817584,
+  "close": 70600.0,
+  "r1m": 0.15359477124182996,
+  "r3m": 0.23859649122807025,
+  "pos52": 0.6959737058340181,
   "hi52": 89100.0,
   "lo52": 28250.0,
-  "vol20": 246285.55,
-  "last_date": "2026-12-21"
+  "vol20": 228994.2,
+  "last_date": "2026-12-22"
  },
  "disclosures": [
   {
@@ -1333,14 +1333,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-23",
-   82428.0,
-   -283786.0,
-   202490.0,
-   50000.0,
-   0.1489
-  ],
   [
    "2026-11-24",
    845.0,
@@ -1492,17 +1484,36 @@
    6016.0,
    66000.0,
    0.14279999999999998
+  ],
+  [
+   "2026-12-21",
+   -74665.0,
+   60626.0,
+   8939.0,
+   71700.0,
+   0.14029999999999998
   ]
  ],
  "news": [
   {
-   "date": "2026-12-21",
-   "time": "14:05",
+   "date": "2026-12-22",
+   "time": "11:05",
    "title": "코스피 하락률 상위 20종목(직전 30분 기준)",
    "source": "인포스탁",
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%ED%95%98%EB%9D%BD%EB%A5%A0%20%EC%83%81%EC%9C%84%2020%EC%A2%85%EB%AA%A9%28%EC%A7%81%EC%A0%84%2030%EB%B6%84%20%EA%B8%B0%EC%A4%80%29",
    "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "09:28",
+   "title": "KB운용, RISE 코리아AI데이터센터 TOP10 ETF 출시",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=KB%EC%9A%B4%EC%9A%A9%2C%20RISE%20%EC%BD%94%EB%A6%AC%EC%95%84AI%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0%20TOP10%20ETF%20%EC%B6%9C%EC%8B%9C",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
@@ -1547,17 +1558,6 @@
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%83%81%EC%8A%B9%EB%A5%A0%20%EC%83%81%EC%9C%84%2050%EC%A2%85%EB%AA%A9",
    "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-21",
-   "time": "09:10",
-   "title": "NHN(181710) +9.17%, 위메이드맥스 +6.94%, 이스트소프트 +5.24%, 위메이드 +4.47%, 티쓰리 +4.33%",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=NHN%28181710%29%20%2B9.17%25%2C%20%EC%9C%84%EB%A9%94%EC%9D%B4%EB%93%9C%EB%A7%A5%EC%8A%A4%20%2B6.94%25%2C%20%EC%9D%B4%EC%8A%A4%ED%8A%B8%EC%86%8C%ED%94%84%ED%8A%B8%20%2B5.24%25%2C%20%EC%9C%84%EB%A9%94%EC%9D%B4%EB%93%9C%20%2B4.47",
-   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   }
