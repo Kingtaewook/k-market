@@ -320,8 +320,9 @@
       <thead><tr><th>종목</th><th class="r">종가</th><th class="r">1개월</th><th class="r">3개월</th><th>52주 위치</th><th>모멘텀</th><th>메모</th></tr></thead>
       <tbody>${codes.map((c) => {
         const s = MK.stocks[c] || {};
+        const gt = goldTrace(c);
         return `<tr class="link" data-go="#/company/${c}">
-          <td><span class="stock-name">${esc(s.name || nameOf(c))}</span><span class="code">${c}</span>${warnBadge(c)}</td>
+          <td><span class="stock-name">${esc(s.name || nameOf(c))}</span><span class="code">${c}</span>${warnBadge(c)}${gt ? `<div class="stock-sub">${gt}</div>` : ""}</td>
           <td class="r num">${won(s.close)}</td>
           <td class="r num ${cls(s.r1m)}">${pct(s.r1m)}</td>
           <td class="r num ${cls(s.r3m)}">${pct(s.r3m)}</td>
@@ -730,7 +731,6 @@
       <div style="display:flex;gap:8px;align-items:center">${SB ? `<button class="btn" id="star" data-code="${code}" data-name="${esc(c.name || nameOf(code))}" title="관심 종목">${starred ? "★ 관심" : "☆ 관심 추가"}</button>` : ""}
       <div class="company-search">${searchBox("cq")}</div></div>
     </div>
-    ${CAN_SEE() ? `<div class="card section bigcard"><div class="card-head"><h2>💥 큰 체결 <span class="muted" style="font-size:12.5px;font-weight:500">5,000만원 이상 · 거래대금 상위 40종목 하루 집계</span></h2></div><div id="bigtrades" data-code="${code}">${bigRows(code)}</div></div>` : ""}
     ${!c.fundamentals ? `<div class="banner">이 종목의 재무·분기 실적은 아직 수집 전이에요. 전 종목 재무는 평일마다 나눠서 받아 <b>1주일에 한 번</b> 갱신됩니다.</div>` : ""}
     ${c.source === "엑셀 수기 입력" || (age !== null && age > 30) ? `<div class="banner">이 종목의 재무·뉴스는 <b>${esc(c.as_of || "")}</b> 기준${age !== null ? ` (${age}일 전)` : ""}입니다.${c.source === "엑셀 수기 입력" ? " 엑셀에서 옮긴 값이며, 자동 갱신이 시작되면 최신 자료로 바뀝니다." : ""}</div>` : ""}
     <div class="grid g4">
@@ -1113,8 +1113,8 @@
       </div>
       <div class="card section"><div class="card-head"><h2>소속 종목</h2><a class="more" href="#/market/g/${kind}/${no}">정렬 가능한 표 →</a></div>
         <div class="table-wrap"><table><thead><tr><th>종목</th><th class="r">현재가</th><th class="r">오늘</th><th class="r">1주</th><th class="r">1개월</th><th>52주 위치</th><th class="r">시총</th></tr></thead>
-        <tbody>${mem.slice(0, 30).map((r) => `<tr class="link" data-go="#/company/${r.code}"><td><span class="stock-name">${esc(r.name)}</span><span class="code">${r.code}</span></td>
-          <td class="r num">${won(r.close)}</td><td class="r num ${cls(r.chg)}">${pct(r.chg, 2)}</td><td class="r num ${cls(r.r1w)}">${pct(r.r1w)}</td><td class="r num ${cls(r.r1m)}">${pct(r.r1m)}</td><td>${pos52(r.pos52)}</td><td class="r num">${cap(r.marcap)}</td></tr>`).join("")}</tbody></table></div></div>`;
+        <tbody>${mem.slice(0, 30).map((r) => { const gt = goldTrace(r.code); return `<tr class="link" data-go="#/company/${r.code}"><td><span class="stock-name">${esc(r.name)}</span><span class="code">${r.code}</span>${gt ? `<div class="stock-sub">${gt}</div>` : ""}</td>
+          <td class="r num">${won(r.close)}</td><td class="r num ${cls(r.chg)}">${pct(r.chg, 2)}</td><td class="r num ${cls(r.r1w)}">${pct(r.r1w)}</td><td class="r num ${cls(r.r1m)}">${pct(r.r1m)}</td><td>${pos52(r.pos52)}</td><td class="r num">${cap(r.marcap)}</td></tr>`; }).join("")}</tbody></table></div></div>`;
   }
   // 섹터·테마 화면 맨 위: 매일 바뀌는 자동 섹터 순위
   function autoSectorCard() {
@@ -1303,17 +1303,17 @@
         ${!G ? (() => { const qc = quickCounts(); return `<div class="quick">${Object.entries(QUICK).map(([k, q]) => `<button class="qchip ${mkState.quick === k ? "on" : ""}" data-quick="${k}">${q.label}${qc[k] !== null ? ` <b class="num">${qc[k]}</b>` : ""}</button>`).join("")}</div>`; })() : ""}
         ${Object.keys(ALL).length ? `<div class="table-wrap"><table class="mk-table">
           <thead><tr><th class="rank">순위</th><th class="heart-td"></th><th>종목</th>${th("close", "현재가")}${th("chg", "등락률")}${th("amount", "거래대금")}${th("marcap", "시가총액")}<th class="r opt sortable" data-sort="r1w">1주${mkState.sort === "r1w" ? (mkState.dir === -1 ? " ▼" : " ▲") : ""}</th><th class="r opt sortable" data-sort="r1m">1개월${mkState.sort === "r1m" ? (mkState.dir === -1 ? " ▼" : " ▲") : ""}</th><th class="opt sortable" data-sort="pos52">52주 위치${mkState.sort === "pos52" ? (mkState.dir === -1 ? " ▼" : " ▲") : ""}</th></tr></thead>
-          <tbody>${rows.slice(0, mkState.limit).map((r, i) => `<tr class="link" data-go="#/company/${r.code}">
+          <tbody>${rows.slice(0, mkState.limit).map((r, i) => { const gt = goldTrace(r.code); return `<tr class="link" data-go="#/company/${r.code}">
             <td class="rank num">${i + 1}</td>
             <td class="heart-td"><button class="heart ${WSET.has(r.code) ? "on" : ""}" data-heart="${r.code}" data-name="${esc(r.name)}" aria-label="관심 종목">♥</button></td>
-            <td><div class="stock-cell">${logoMark(r.code, r.name)}<div><span class="stock-name">${esc(r.name)}</span><span class="code">${r.code}</span>${warnBadge(r.code)}${r.sector ? `<div class="muted" style="font-size:11.5px">${esc(r.sector)}</div>` : ""}</div></div></td>
+            <td><div class="stock-cell">${logoMark(r.code, r.name)}<div><span class="stock-name">${esc(r.name)}</span><span class="code">${r.code}</span>${warnBadge(r.code)}${(gt || r.sector) ? `<div class="stock-sub">${gt}${r.sector ? `<span class="muted sub-sector">${esc(r.sector)}</span>` : ""}</div>` : ""}</div></div></td>
             <td class="r num"><span class="px" data-px="${r.code}">${won(r.close)}원</span></td>
             <td class="r num"><span class="chg-pill ${cls(r.chg)}" data-px="${r.code}">${pct(r.chg, 2)}</span></td>
             <td class="r num">${bigWon(r.amount)}</td>
             <td class="r num">${cap(r.marcap)}</td>
             <td class="r num opt ${cls(r.r1w)}">${pct(r.r1w)}</td>
             <td class="r num opt ${cls(r.r1m)}">${pct(r.r1m)}</td>
-            <td class="opt">${pos52(r.pos52)}</td></tr>`).join("")}</tbody></table></div>
+            <td class="opt">${pos52(r.pos52)}</td></tr>`; }).join("")}</tbody></table></div>
           ${rows.length > mkState.limit ? `<button class="more-bar" id="more">더보기 <span class="muted num">${mkState.limit} / ${rows.length.toLocaleString()}</span> ⌄</button>` : ""}
           ${!rows.length ? `<div class="empty">지금 조건에 맞는 종목이 없어요.</div>` : ""}`
         : `<div class="empty">전 종목 시세는 다음 자동 갱신(평일 16:20) 후 표시됩니다.</div>`}
@@ -2263,6 +2263,45 @@
     return b.length >= 12 ? `${tf} · ${+b.slice(4, 6)}/${+b.slice(6, 8)} ${b.slice(8, 10)}:${b.slice(10, 12)}` : tf;
   };
 
+  // 📈 종목 목록의 「황금봉 거래대금 흔적」 — golden.json(회원은 최신 member_data) 행을 종목코드별 한 줄로 추린다.
+  //   우선순위: 키움 엄격 기준(GOLD_DEF) 충족 행 중 가장 최근(같은 날이면 거래대금 큰 봉) → 없으면 전체 신호 중 가장 최근·거래대금 큰 행
+  let GTRACE_SRC = null, GTRACE_MAP = null;
+  const goldStrict = (h) => { const d = GOLD_DEF[h.tf]; return !!(d && h.vx >= d[0] && h.rise >= d[1]); };
+  const goldBetter = (a, b) => {
+    const da = isNum(a.days) ? a.days : 99, db = isNum(b.days) ? b.days : 99;
+    if (da !== db) return da < db;
+    if ((a.amt || 0) !== (b.amt || 0)) return (a.amt || 0) > (b.amt || 0);
+    return (a.vx || 0) > (b.vx || 0);
+  };
+  function goldTraceMap() {
+    const G = GOLDEN;
+    if (!G || typeof G !== "object" || !Array.isArray(G.rows)) return null;
+    if (GTRACE_SRC === G && GTRACE_MAP) return GTRACE_MAP;
+    const m = new Map();
+    for (const h of G.rows) {
+      if (!h || !h.code) continue;
+      let e = m.get(h.code);
+      if (!e) { e = { any: null, strict: null }; m.set(h.code, e); }
+      if (!e.any || goldBetter(h, e.any)) e.any = h;
+      if (goldStrict(h) && (!e.strict || goldBetter(h, e.strict))) e.strict = h;
+    }
+    GTRACE_SRC = G; GTRACE_MAP = m;
+    return m;
+  }
+  function goldTraceWhen(h) {
+    const day = String(h.date || (h.tf === "d" ? h.bar : "") || "").slice(5, 10);
+    return /^\d{2}-\d{2}$/.test(day) ? `${+day.slice(0, 2)}/${+day.slice(3, 5)}` : "";
+  }
+  function goldTrace(code) {
+    const m = goldTraceMap(), e = m && m.get(code);
+    if (!e) return "";
+    const h = e.strict || e.any;
+    if (!h) return "";
+    const strict = !!e.strict, amt = bigWon(h.amt), when = goldTraceWhen(h);
+    const tip = `${goldBarLabel(h)} · 거래량 ${isNum(h.vx) ? h.vx.toFixed(1) : "–"}배 · 시가→종가 +${isNum(h.rise) ? h.rise.toFixed(1) : "–"}% · 거래대금 ${amt}${strict ? " · 키움 황금봉 기준 충족" : " · 약한 기준(거래량 2배↑·+1%↑)"}`;
+    return `<span class="gtrace${strict ? "" : " loose"}" title="${esc(tip)}">황금봉 <b class="num">${esc(amt)}</b>${when ? `<span class="gt-when num">· ${esc(when)}</span>` : ""}</span>`;
+  }
+
   function pageGolden() {
     if (!CAN_SIGNAL()) return `<div class="card empty" style="padding:28px">🟡 황금봉은 <b>관리자가 열어 준 회원</b>만 볼 수 있어요.</div>`;
     if (GOLDEN === null) { GOLDEN = false; loadGolden().then(rerender); }
@@ -2712,6 +2751,11 @@
       return;
     }
     if (page === "admin" && !IS_ADMIN()) { location.replace("#/"); return; }
+    // 종목 목록 화면(시장·테마·섹터)의 황금봉 거래대금 흔적은 golden.json(회원은 최신 member_data)로 그리므로 미리 불러 둔다
+    if ((page === "market" || page === "themes" || page === "sectors") && GOLDEN === null) {
+      GOLDEN = false;
+      loadGolden().then(() => rerender()).catch(() => { GOLDEN = "none"; });
+    }
     if ((page === "sectors" || page === "themes") && !GNEWS) GNEWS = (await getJSON("group_news.json")) || { g: {} };
     if ((page === "themes" || page === "sectors" || page === "market") && USER && CAN_SEE() && !MYCACHE) await loadMine().catch(() => {});
     if (!window.__kmKeepScroll) FLASH = {};
@@ -2745,7 +2789,6 @@
     if (page === "company") {
       const code = parts[1] || trackedCodes()[0];
       if (parts[1]) pushRecent(code);
-      if (CAN_SEE()) { loadBig(code); clearInterval(window.__kmBig); window.__kmBig = setInterval(() => { if (location.hash.startsWith(`#/company/${code}`) && document.visibilityState === "visible") loadBig(code); else clearInterval(window.__kmBig); }, 60000); }
       const c = await getJSON(`companies/${code}.json`);
       wireChart(sliceHist(c, chartRange));
       document.getElementById("star")?.addEventListener("click", (e) => toggleStar(e.currentTarget));
@@ -2986,67 +3029,7 @@
     el.textContent = text || ""; el.style.display = text ? "block" : "none"; el.className = bad ? "bad" : "";
   }
   let RT_LAST = 0;
-  // 큰 체결(5,000만원 이상) 하루 집계: 거래대금 상위 40종목을 서버가 장 내내 모음 → 종목 화면에서 1분마다 읽어 그래프로
-  const BIG = {}, BIG_TOP = {};
-  const manWon = (v) => (v >= 1e8 ? `${(v / 1e8).toFixed(v >= 1e10 ? 0 : 1)}억` : `${Math.round(v / 1e4).toLocaleString()}만`) + "원";
-  async function loadBig(code) {
-    const c = window.KM_CONFIG?.supabase;
-    if (!c?.url) return;
-    if (!TOKEN) { setTimeout(() => loadBig(code), 2000); return; }
-    const day = new Date(Date.now() + 9 * 3600000).toISOString().slice(0, 10);
-    try {
-      const r = await fetch(`${c.url}/rest/v1/big_trades_day?code=eq.${code}&order=d.desc&limit=1&select=d,data,updated_at`, { headers: { apikey: c.anonKey, Authorization: `Bearer ${TOKEN}` }, cache: "no-store" });
-      if (!r.ok) return;
-      const [row] = await r.json();
-      const prevTop = BIG_TOP[code];
-      BIG[code] = row ? { ...row.data, d: row.d, today: row.d === day, at: row.updated_at } : null;
-      const top = BIG[code]?.recent?.[0];
-      BIG_TOP[code] = top ? `${top.t}${top.px}${top.vol}` : null;
-      renderBig(code);
-      if (prevTop !== undefined && top && BIG_TOP[code] !== prevTop && BIG[code].today) {
-        const fresh = [];
-        for (const x of BIG[code].recent) { if (`${x.t}${x.px}${x.vol}` === prevTop) break; fresh.push(x); }
-        fresh.filter((x) => x.side === "buy").slice(0, 3).forEach((x, i) => setTimeout(() => bigToast(x), i * 900));
-      }
-    } catch {}
-  }
-  function bigChart(D) {
-    const S = D.slots || [], maxC = Math.max(1, ...S.map((x) => x[0] + x[1])), maxA = Math.max(1, ...S.map((x) => x[2]));
-    const lab = (i) => { const m = 540 + i * 30; return `${String(Math.floor(m / 60)).padStart(2, "0")}:${String(m % 60).padStart(2, "0")}`; };
-    const peak = S.reduce((b, x, i) => (x[0] + x[1] > (S[b]?.[0] || 0) + (S[b]?.[1] || 0) ? i : b), 0);
-    return `<div class="bchart">${S.map((x, i) => `<div class="bcol ${i === peak && x[0] + x[1] ? "peak" : ""}" title="${lab(i)} · 큰 체결 ${x[0] + x[1]}회 (매수 ${x[0]} · 매도 ${x[1]}) · 거래대금 ${manWon(x[2])}">
-        <div class="bstack" style="height:${((x[0] + x[1]) / maxC) * 100}%"><i class="b" style="flex:${x[0]}"></i><i class="s" style="flex:${x[1]}"></i></div>
-        <div class="bflow" style="height:${(x[2] / maxA) * 100}%"></div><span class="blab num">${i % 2 ? "" : lab(i).replace(":00", "시").replace(":30", "시반")}</span></div>`).join("")}</div>
-      <div class="bleg"><span><i class="b"></i>매수 큰 체결</span><span><i class="s"></i>매도 큰 체결</span><span><i class="f"></i>시간대 전체 거래대금</span></div>`;
-  }
-  function bigRows(code) {
-    const D = BIG[code];
-    if (D === undefined) return `<div class="muted" style="font-size:13px">불러오는 중…</div>`;
-    if (D === null) return `<div class="muted" style="font-size:13px">큰 체결은 그날 <b>거래대금 상위 40종목</b>만 장 내내 모아요. 이 종목은 아직 기록이 없어요.</div>`;
-    const S = D.slots || [], peak = S.reduce((b, x, i) => (x[0] + x[1] > S[b][0] + S[b][1] ? i : b), 0), pm = 540 + peak * 30;
-    const buyR = D.count ? D.buy / D.count : 0;
-    return `<div class="bsum">
-        <div><span class="muted">${D.today ? "오늘" : esc(D.d)} 큰 체결</span><b class="num">${D.count.toLocaleString()}회</b></div>
-        <div><span class="muted">매수</span><b class="num up">${D.buy}회 · ${manWon(D.buy_amt)}</b></div>
-        <div><span class="muted">매도</span><b class="num down">${D.sell}회 · ${manWon(D.sell_amt)}</b></div>
-        <div><span class="muted">가장 몰린 때</span><b class="num">${D.count ? `${String(Math.floor(pm / 60)).padStart(2, "0")}:${String(pm % 60).padStart(2, "0")}~` : "–"}</b></div>
-      </div>
-      ${D.count ? `<div class="bratio"><i style="width:${(buyR * 100).toFixed(1)}%"></i></div><div class="muted" style="font-size:12px;margin:4px 0 12px">매수 비율 ${(buyR * 100).toFixed(0)}% · 5,000만원 이상 체결 기준 · 체결 구분은 증권사 제공</div>` : ""}
-      ${bigChart(D)}
-      ${(D.recent || []).length ? `<div class="eyebrow" style="margin-top:14px">최근 큰 체결</div><div class="bigtrades">${D.recent.slice(0, 12).map((x) => `<div class="bt ${x.side}"><span class="num muted">${esc(x.t)}</span><span class="bt-s">${x.side === "buy" ? "매수" : x.side === "sell" ? "매도" : "체결"}</span><span class="num">${won(x.px)}원 × ${x.vol.toLocaleString()}주</span><b class="num">${manWon(x.amt)}</b></div>`).join("")}</div>` : ""}`;
-  }
-  function renderBig(code) {
-    const el = document.getElementById("bigtrades");
-    if (el && el.dataset.code === code) el.innerHTML = bigRows(code);
-  }
-  function bigToast(x) {
-    const el = document.createElement("div");
-    el.className = "big-toast";
-    el.innerHTML = `💥 <b>큰 매수</b> <span class="num">${manWon(x.amt)}</span><span class="muted num">${esc(x.t)} · ${won(x.px)}원 × ${x.vol.toLocaleString()}주</span>`;
-    document.body.appendChild(el);
-    document.querySelectorAll(".px[data-px], .bigcard").forEach((p) => { p.classList.remove("flash-big"); void p.offsetWidth; p.classList.add("flash-big"); });
-    setTimeout(() => el.remove(), 3600);
-  }
+
   async function realtimeTick() {
     const [page, a1] = (location.hash.replace(/^#\/?/, "") || "home").split("/");
     const loud = page === "company" || page === "my";

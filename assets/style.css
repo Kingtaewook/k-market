@@ -859,41 +859,17 @@ td { border-bottom: 0 !important; }
 .flash-up { animation: kmFlashUp 1s ease-out; }
 .flash-down { animation: kmFlashDown 1s ease-out; }
 
-/* 큰 체결 (500만원 이상) */
-.bigtrades { display: flex; flex-direction: column; gap: 4px; max-height: 300px; overflow-y: auto; }
-.bt { display: grid; grid-template-columns: 70px 40px 1fr auto; gap: 10px; align-items: center; padding: 8px 10px; border-radius: 10px; font-size: 13.5px; }
-.bt.buy { background: var(--up-soft); } .bt.buy .bt-s, .bt.buy b { color: var(--up); }
-.bt.sell { background: var(--down-soft); } .bt.sell .bt-s, .bt.sell b { color: var(--down); }
-.bt-s { font-weight: 800; font-size: 12.5px; }
-@keyframes kmBig { 0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--up) 70%, transparent); background: var(--up-soft); } 60% { box-shadow: 0 0 0 14px transparent; } 100% { box-shadow: 0 0 0 0 transparent; } }
-.flash-big { animation: kmBig 1.1s ease-out 2; }
-.big-toast { position: fixed; left: 50%; top: 76px; transform: translateX(-50%); z-index: 60; display: flex; gap: 8px; align-items: center; flex-wrap: wrap; justify-content: center;
-  padding: 12px 18px; border-radius: 16px; background: var(--up); color: #fff; font-size: 15px; font-weight: 700;
-  box-shadow: 0 16px 40px -12px color-mix(in srgb, var(--up) 70%, transparent); animation: kmToast 3.6s ease forwards; }
-.big-toast .muted { color: #ffffffcc; font-size: 12.5px; font-weight: 600; }
-@keyframes kmToast { 0% { opacity: 0; transform: translate(-50%, -12px) scale(.96); } 8% { opacity: 1; transform: translate(-50%, 0) scale(1.04); } 14% { transform: translate(-50%, 0) scale(1); } 85% { opacity: 1; } 100% { opacity: 0; transform: translate(-50%, -8px); } }
-@media (prefers-reduced-motion: reduce) { .flash-up, .flash-down, .flash-big, .big-toast { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .flash-up, .flash-down { animation: none; } }
+/* ---------- v6 (v43): 종목 목록 「황금봉 거래대금 흔적」 ---------- */
+.stock-sub { display: flex; flex-wrap: wrap; align-items: center; gap: 3px 6px; margin-top: 3px; font-size: 11.5px; line-height: 1.35; }
+.stock-sub .sub-sector { font-size: 11.5px; }
+.gtrace { display: inline-flex; align-items: baseline; gap: 3px; max-width: 100%; padding: 1px 7px; border-radius: 999px;
+  background: var(--warn-soft); color: var(--warn); font-size: 11.5px; font-weight: 700; white-space: nowrap; }
+.gtrace b { font-weight: 800; letter-spacing: -.01em; flex: none; }
+.gtrace .gt-when { font-weight: 600; font-size: 11px; opacity: .78; white-space: nowrap; flex: none; }
+.gtrace.loose { background: transparent; border: 1px dashed color-mix(in srgb, var(--warn) 50%, transparent); padding: 0 6px; font-weight: 600; color: color-mix(in srgb, var(--warn) 82%, var(--ink)); }
+.gtrace.loose b { font-weight: 700; }
 
-/* 큰 체결 하루 집계 */
-.bsum { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-bottom: 12px; }
-.bsum > div { background: var(--surface-2); border-radius: 14px; padding: 12px 14px; display: flex; flex-direction: column; gap: 2px; }
-.bsum span { font-size: 12px; }
-.bsum b { font-size: 17px; font-weight: 800; letter-spacing: -.02em; }
-.bratio { height: 8px; border-radius: 99px; background: var(--down); overflow: hidden; }
-.bratio i { display: block; height: 100%; background: var(--up); }
-.bchart { display: grid; grid-template-columns: repeat(14, 1fr); gap: 4px; height: 150px; align-items: end; padding-bottom: 18px; position: relative; }
-.bcol { position: relative; height: 100%; display: flex; align-items: flex-end; justify-content: center; }
-.bstack { position: relative; z-index: 2; width: 70%; min-height: 0; display: flex; flex-direction: column-reverse; border-radius: 6px 6px 2px 2px; overflow: hidden; }
-.bstack i { display: block; min-height: 0; }
-.bstack i.b, .bleg i.b { background: var(--up); }
-.bstack i.s, .bleg i.s { background: var(--down); }
-.bflow { position: absolute; bottom: 0; left: 0; right: 0; z-index: 1; background: var(--surface-2); border-radius: 6px 6px 2px 2px; }
-.bcol.peak .bstack { box-shadow: 0 0 0 2px var(--ink); }
-.blab { position: absolute; bottom: -18px; font-size: 10.5px; color: var(--ink-3); white-space: nowrap; }
-.bleg { display: flex; gap: 14px; flex-wrap: wrap; font-size: 12px; color: var(--ink-3); margin-top: 6px; }
-.bleg i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 4px; vertical-align: -1px; }
-.bleg i.f { background: var(--line); }
-@media (max-width: 700px) { .bsum { grid-template-columns: repeat(2, 1fr); } .bchart { height: 120px; gap: 2px; } }
 footer p { margin: 0 0 8px; line-height: 1.6; }
 footer b { color: var(--ink-2); }
 footer a { color: var(--accent); }
