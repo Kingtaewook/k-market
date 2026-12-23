@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-15",
-   96600.0
-  ],
-  [
    "2025-12-16",
    95800.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-22",
-   154000.0
+   151400.0
+  ],
+  [
+   "2026-12-23",
+   155700.0
   ]
  ],
  "price": {
-  "close": 154000.0,
-  "r1m": 0.4206642066420665,
-  "r3m": -0.27014218009478674,
-  "pos52": 0.2612244897959184,
+  "close": 155700.0,
+  "r1m": 0.3901785714285715,
+  "r3m": -0.24782608695652175,
+  "pos52": 0.26816326530612244,
   "hi52": 335000.0,
   "lo52": 90000.0,
-  "vol20": 732818.25,
-  "last_date": "2026-12-22"
+  "vol20": 728547.3,
+  "last_date": "2026-12-23"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 231000.0,
-  "per": 49.82,
-  "pbr": 9.13,
-  "dividend_yield": 0.0038,
+  "market_cap_eok": 233550.0,
+  "per": 50.37,
+  "pbr": 9.23,
+  "dividend_yield": 0.0039000000000000003,
   "roe": 0.20670000000000002,
   "debt_ratio": 1.4561000000000002,
   "op_margin": 0.1244,
-  "cns_per": 41.3,
+  "cns_per": 41.75,
   "cns_eps": 3729.0,
   "target": 253895.0,
   "recomm": 4.0
@@ -1075,67 +1075,67 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-22",
-   "time": "17:09",
-   "title": "증시요약(1) - 코스피 마감시황",
-   "source": "인포스탁",
+   "date": "2026-12-23",
+   "time": null,
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "source": "DART 공시",
+   "summary": "엘에스일렉트릭",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800475",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "15:45",
+   "title": "엘에스일렉트릭 주식회사 (정정)단일판매ㆍ공급계약체결",
+   "source": "거래소 공시",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%8B%9C%EC%9A%94%EC%95%BD%281%29%20-%20%EC%BD%94%EC%8A%A4%ED%94%BC%20%EB%A7%88%EA%B0%90%EC%8B%9C%ED%99%A9",
-   "impact": "중립",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%98%EC%97%90%EC%8A%A4%EC%9D%BC%EB%A0%89%ED%8A%B8%EB%A6%AD%20%EC%A3%BC%EC%8B%9D%ED%9A%8C%EC%82%AC%20%28%EC%A0%95%EC%A0%95%29%EB%8B%A8%EC%9D%BC%ED%8C%90%EB%A7%A4%E3%86%8D%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD%EC%B2%B4%EA%B2%B0",
+   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-22",
-   "time": "17:03",
-   "title": "[TOP's Pick] [중후장대] 포스코퓨처엠, 국내 첫 LFP 양극재 양산 출하 外",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5BTOP%27s%20Pick%5D%20%5B%EC%A4%91%ED%9B%84%EC%9E%A5%EB%8C%80%5D%20%ED%8F%AC%EC%8A%A4%EC%BD%94%ED%93%A8%EC%B2%98%EC%97%A0%2C%20%EA%B5%AD%EB%82%B4%20%EC%B2%AB%20LFP%20%EC%96%91%EA%B7%B9%EC%9E%AC%20%EC%96%91%EC%82%B0%20%EC%B6%9C%ED%95%98%20%E5%A4%96",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "11:00",
-   "title": "\"정부 믿고 수천억 투자했는데\"…호남 반도체에 발목 잡힌 '전선 업계'",
-   "source": "딜사이트",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%22%EC%A0%95%EB%B6%80%20%EB%AF%BF%EA%B3%A0%20%EC%88%98%EC%B2%9C%EC%96%B5%20%ED%88%AC%EC%9E%90%ED%96%88%EB%8A%94%EB%8D%B0%22%E2%80%A6%ED%98%B8%EB%82%A8%20%EB%B0%98%EB%8F%84%EC%B2%B4%EC%97%90%20%EB%B0%9C%EB%AA%A9%20%EC%9E%A1%ED%9E%8C%20%27%EC%A0%84%EC%84%A0%20%EC%97%85%EA%B3%84%27",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "10:12",
-   "title": "LS사우타, 네이버클라우드와 데이터센터 운영 고도화 기술검증 완료",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=LS%EC%82%AC%EC%9A%B0%ED%83%80%2C%20%EB%84%A4%EC%9D%B4%EB%B2%84%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C%EC%99%80%20%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0%20%EC%9A%B4%EC%98%81%20%EA%B3%A0%EB%8F%84%ED%99%94%20%EA%B8%B0%EC%88%A0%EA%B2%80%EC%A6%9D%20%EC%99%84%EB%A3%8C",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "09:55",
-   "title": "LS일렉, 네이버클라우드와 데이터센터 냉각 효율 높인다",
+   "date": "2026-12-23",
+   "time": "13:22",
+   "title": "변압기부터 초고압케이블까지…일진전기, 쌍두마차 송?변전 일감 3조 돌파",
    "source": "서울경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=LS%EC%9D%BC%EB%A0%89%2C%20%EB%84%A4%EC%9D%B4%EB%B2%84%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C%EC%99%80%20%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0%20%EB%83%89%EA%B0%81%20%ED%9A%A8%EC%9C%A8%20%EB%86%92%EC%9D%B8%EB%8B%A4",
-   "impact": "중립",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B3%80%EC%95%95%EA%B8%B0%EB%B6%80%ED%84%B0%20%EC%B4%88%EA%B3%A0%EC%95%95%EC%BC%80%EC%9D%B4%EB%B8%94%EA%B9%8C%EC%A7%80%E2%80%A6%EC%9D%BC%EC%A7%84%EC%A0%84%EA%B8%B0%2C%20%EC%8C%8D%EB%91%90%EB%A7%88%EC%B0%A8%20%EC%86%A1%3F%EB%B3%80%EC%A0%84%20%EC%9D%BC%EA%B0%90%203%EC%A1%B0%20%EB%8F%8C%ED%8C%8C",
+   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-22",
-   "time": "09:55",
-   "title": "LS사우타·네이버클라우드, 데이터센터 운영 기술검증 완료",
+   "date": "2026-12-23",
+   "time": "10:32",
+   "title": "정전 우려 커진 미국, K전력기업에는 기회",
    "source": "머니투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=LS%EC%82%AC%EC%9A%B0%ED%83%80%C2%B7%EB%84%A4%EC%9D%B4%EB%B2%84%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C%2C%20%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0%20%EC%9A%B4%EC%98%81%20%EA%B8%B0%EC%88%A0%EA%B2%80%EC%A6%9D%20%EC%99%84%EB%A3%8C",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A0%95%EC%A0%84%20%EC%9A%B0%EB%A0%A4%20%EC%BB%A4%EC%A7%84%20%EB%AF%B8%EA%B5%AD%2C%20K%EC%A0%84%EB%A0%A5%EA%B8%B0%EC%97%85%EC%97%90%EB%8A%94%20%EA%B8%B0%ED%9A%8C",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "10:17",
+   "title": "[장중수급포착] LS ELECTRIC, 외국인/기관 동시 순매수… 주가 +2.08%",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20LS%20ELECTRIC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8/%EA%B8%B0%EA%B4%80%20%EB%8F%99%EC%8B%9C%20%EC%88%9C%EB%A7%A4%EC%88%98%E2%80%A6%20%EC%A3%BC%EA%B0%80%20%2B2.08%25",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "08:55",
+   "title": "LS에코에너지, 베트남 LSCV 매출 급성…AI·희토류 사업 확대",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=LS%EC%97%90%EC%BD%94%EC%97%90%EB%84%88%EC%A7%80%2C%20%EB%B2%A0%ED%8A%B8%EB%82%A8%20LSCV%20%EB%A7%A4%EC%B6%9C%20%EA%B8%89%EC%84%B1%E2%80%A6AI%C2%B7%ED%9D%AC%ED%86%A0%EB%A5%98%20%EC%82%AC%EC%97%85%20%ED%99%95%EB%8C%80",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
@@ -1144,8 +1144,14 @@
  "code": "010120",
  "name": "LS ELECTRIC",
  "market": "KOSPI",
- "as_of": "2026-12-22",
+ "as_of": "2026-12-23",
  "disclosures": [
+  {
+   "date": "2026-12-23",
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800475",
+   "impact": "긍정"
+  },
   {
    "date": "2026-12-21",
    "title": "[기재정정]단일판매ㆍ공급계약체결",
@@ -1154,14 +1160,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-24",
-   131019.0,
-   92134.0,
-   -220925.0,
-   116400.0,
-   0.187
-  ],
   [
    "2026-11-25",
    13256.0,
@@ -1313,6 +1311,14 @@
    -2027.0,
    157200.0,
    0.185
+  ],
+  [
+   "2026-12-22",
+   23160.0,
+   -18361.0,
+   -5240.0,
+   151400.0,
+   0.18539999999999998
   ]
  ],
  "tracked": true

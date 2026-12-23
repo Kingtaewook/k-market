@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-15",
-   387000.0
-  ],
-  [
    "2025-12-16",
    377500.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-22",
-   430000.0
+   428000.0
+  ],
+  [
+   "2026-12-23",
+   437000.0
   ]
  ],
  "price": {
-  "close": 430000.0,
-  "r1m": 0.24277456647398843,
-  "r3m": -0.3926553672316384,
-  "pos52": 0.17899761336515513,
+  "close": 437000.0,
+  "r1m": 0.2852941176470589,
+  "r3m": -0.37482117310443486,
+  "pos52": 0.1873508353221957,
   "hi52": 1118000.0,
   "lo52": 280000.0,
-  "vol20": 133192.9,
-  "last_date": "2026-12-22"
+  "vol20": 130424.95,
+  "last_date": "2026-12-23"
  },
  "quarters": [
   {
@@ -1059,21 +1059,65 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 94600.0,
-  "per": 42.52,
-  "pbr": 5.97,
-  "dividend_yield": 0.0070999999999999995,
+  "market_cap_eok": 96140.0,
+  "per": 43.21,
+  "pbr": 6.06,
+  "dividend_yield": 0.0069,
   "roe": 0.1491,
   "debt_ratio": 4.5409,
   "op_margin": 0.06309999999999999,
-  "cns_per": 35.22,
-  "cns_eps": 12208.0,
-  "target": 651500.0,
+  "cns_per": 35.83,
+  "cns_eps": 12197.0,
+  "target": 654000.0,
   "recomm": 4.0
  },
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-23",
+   "time": null,
+   "title": "기타경영사항(자율공시)",
+   "source": "DART 공시",
+   "summary": "LIG디펜스앤에어로스페이스",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800392",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-23",
+   "time": null,
+   "title": "[기재정정]주요사항보고서(자본으로인정되는채무증권발행결정)",
+   "source": "DART 공시",
+   "summary": "LIG디펜스앤에어로스페이스",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000337",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "15:00",
+   "title": "방산 빅4, 올해 영업익 첫 5조 돌파 전망…신규 수주 내년엔 회복하나 [비즈360]",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B0%A9%EC%82%B0%20%EB%B9%854%2C%20%EC%98%AC%ED%95%B4%20%EC%98%81%EC%97%85%EC%9D%B5%20%EC%B2%AB%205%EC%A1%B0%20%EB%8F%8C%ED%8C%8C%20%EC%A0%84%EB%A7%9D%E2%80%A6%EC%8B%A0%EA%B7%9C%20%EC%88%98%EC%A3%BC%20%EB%82%B4%EB%85%84%EC%97%94%20%ED%9A%8C%EB%B3%B5%ED%95%98%EB%82%98%20%5B%EB%B9%84%EC%A6%88360%5D",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "14:49",
+   "title": "엘아이지디펜스앤에어로스페이스(주) 기타 경영사항(자율공시)",
+   "source": "거래소 공시",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%98%EC%95%84%EC%9D%B4%EC%A7%80%EB%94%94%ED%8E%9C%EC%8A%A4%EC%95%A4%EC%97%90%EC%96%B4%EB%A1%9C%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4%28%EC%A3%BC%29%20%EA%B8%B0%ED%83%80%20%EA%B2%BD%EC%98%81%EC%82%AC%ED%95%AD%28%EC%9E%90%EC%9C%A8%EA%B3%B5%EC%8B%9C%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-22",
    "time": "17:13",
@@ -1095,57 +1139,25 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "14:35",
-   "title": "코스피 하락률 상위 20종목(직전 30분 기준)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%ED%95%98%EB%9D%BD%EB%A5%A0%20%EC%83%81%EC%9C%84%2020%EC%A2%85%EB%AA%A9%28%EC%A7%81%EC%A0%84%2030%EB%B6%84%20%EA%B8%B0%EC%A4%80%29",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "14:08",
-   "title": "오후장 기술적 분석 특징주 A(코스피)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%ED%9B%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20A%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "12:08",
-   "title": "오전장 기술적 분석 특징주 A(코스피)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EC%A0%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20A%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "11:30",
-   "title": "[장중수급포착] LIG디펜스앤에어로스페이스, 외국인 5일 연속 순매수행진... 주가 +5.14%",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20LIG%EB%94%94%ED%8E%9C%EC%8A%A4%EC%95%A4%EC%97%90%EC%96%B4%EB%A1%9C%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%205%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%88%9C%EB%A7%A4%EC%88%98%ED%96%89%EC%A7%84...%20%EC%A3%BC%EA%B0%80%20%2B5.14%25",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "079550",
  "name": "LIG넥스원",
  "market": "KOSPI",
- "as_of": "2026-12-22",
+ "as_of": "2026-12-23",
  "disclosures": [
+  {
+   "date": "2026-12-23",
+   "title": "기타경영사항(자율공시)",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800392",
+   "impact": "중립"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "[기재정정]주요사항보고서(자본으로인정되는채무증권발행결정)",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000337",
+   "impact": "중립"
+  },
   {
    "date": "2026-12-18",
    "title": "주요사항보고서(자본으로인정되는채무증권발행결정)",
@@ -1169,23 +1181,9 @@
    "title": "동일인등출자계열회사와의상품ㆍ용역거래",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000333",
    "impact": "중립"
-  },
-  {
-   "date": "2026-12-18",
-   "title": "공정거래자율준수프로그램운영현황(안내공시)",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800669",
-   "impact": "중립"
   }
  ],
  "flows": [
-  [
-   "2026-11-24",
-   9360.0,
-   -2765.0,
-   -6594.0,
-   354000.0,
-   0.2785
-  ],
   [
    "2026-11-25",
    -11966.0,
@@ -1337,6 +1335,14 @@
    -62840.0,
    421500.0,
    0.2858
+  ],
+  [
+   "2026-12-22",
+   -6489.0,
+   43662.0,
+   -37288.0,
+   428000.0,
+   0.2854
   ]
  ],
  "tracked": true

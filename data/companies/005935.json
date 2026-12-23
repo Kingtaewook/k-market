@@ -47,12 +47,12 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1243675.0,
+  "market_cap_eok": 1242071.0,
   "per": 4.87,
   "cns_per": 3.42,
-  "cns_eps": 45308.0,
+  "cns_eps": 45267.0,
   "pbr": 1.67,
-  "dividend_yield": 0.0366,
+  "dividend_yield": 0.0382,
   "target": 460000.0,
   "recomm": 4.0,
   "roe": 0.4226,
@@ -289,10 +289,6 @@
  "tracked": true,
  "as_of": "2026-12-23",
  "history": [
-  [
-   "2025-12-15",
-   81000.0
-  ],
   [
    "2025-12-16",
    79800.0
@@ -1287,29 +1283,25 @@
   ],
   [
    "2026-12-22",
-   155000.0
+   154100.0
+  ],
+  [
+   "2026-12-23",
+   154800.0
   ]
  ],
  "price": {
-  "close": 155000.0,
-  "r1m": 0.08848314606741581,
-  "r3m": -0.2705882352941177,
-  "pos52": 0.4416403785488959,
+  "close": 154800.0,
+  "r1m": 0.07128027681660898,
+  "r3m": -0.3027027027027027,
+  "pos52": 0.4393173198482933,
   "hi52": 243500.0,
-  "lo52": 85000.0,
-  "vol20": 3990580.1,
-  "last_date": "2026-12-22"
+  "lo52": 85300.0,
+  "vol20": 4020494.15,
+  "last_date": "2026-12-23"
  },
  "disclosures": [],
  "flows": [
-  [
-   "2026-11-24",
-   443910.0,
-   40835.0,
-   -502417.0,
-   145000.0,
-   0.7463
-  ],
   [
    "2026-11-25",
    -795561.0,
@@ -1461,72 +1453,80 @@
    554066.0,
    162200.0,
    0.7432
+  ],
+  [
+   "2026-12-22",
+   -1454499.0,
+   14258.0,
+   1299117.0,
+   154100.0,
+   0.7414000000000001
   ]
  ],
  "news": [
   {
    "date": "2026-12-23",
-   "time": "08:11",
-   "title": "[AI MY 증시전망] 코스피, 美 반도체주 급락에 약세 전망",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5BAI%20MY%20%EC%A6%9D%EC%8B%9C%EC%A0%84%EB%A7%9D%5D%20%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%E7%BE%8E%20%EB%B0%98%EB%8F%84%EC%B2%B4%EC%A3%BC%20%EA%B8%89%EB%9D%BD%EC%97%90%20%EC%95%BD%EC%84%B8%20%EC%A0%84%EB%A7%9D",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "08:07",
-   "title": "[1223개장체크] 美 증시, 반도체 칩 수출통제법·엔비디아 강등에 하락",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B1223%EA%B0%9C%EC%9E%A5%EC%B2%B4%ED%81%AC%5D%20%E7%BE%8E%20%EC%A6%9D%EC%8B%9C%2C%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%B9%A9%20%EC%88%98%EC%B6%9C%ED%86%B5%EC%A0%9C%EB%B2%95%C2%B7%EC%97%94%EB%B9%84%EB%94%94%EC%95%84%20%EA%B0%95%EB%93%B1%EC%97%90%20%ED%95%98%EB%9D%BD",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "08:03",
-   "title": "한경유레카, 연말 BIG EVENT… AI 종목추천 알고리즘 16개 '2주 무료체험'",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EA%B2%BD%EC%9C%A0%EB%A0%88%EC%B9%B4%2C%20%EC%97%B0%EB%A7%90%20BIG%20EVENT%E2%80%A6%20AI%20%EC%A2%85%EB%AA%A9%EC%B6%94%EC%B2%9C%20%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98%2016%EA%B0%9C%20%272%EC%A3%BC%20%EB%AC%B4%EB%A3%8C%EC%B2%B4%ED%97%98%27",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "08:00",
-   "title": "\"삼전닉스만 바라봤는데…\" 연말에 웃던 곳은 따로 있었다 [분석+]",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%22%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4%EB%A7%8C%20%EB%B0%94%EB%9D%BC%EB%B4%A4%EB%8A%94%EB%8D%B0%E2%80%A6%22%20%EC%97%B0%EB%A7%90%EC%97%90%20%EC%9B%83%EB%8D%98%20%EA%B3%B3%EC%9D%80%20%EB%94%B0%EB%A1%9C%20%EC%9E%88%EC%97%88%EB%8B%A4%20%5B%EB%B6%84%EC%84%9D%2B%5D",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "08:00",
-   "title": "[마켓뷰] 반도체 수출통제에 美산타랠리 급제동…코스피 향방은",
+   "time": "15:48",
+   "title": "삼전, 美반도체 급락에도 1%대 상승마감…SK하이닉스는 0.4%↓(종합)",
    "source": "연합뉴스",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%A7%88%EC%BC%93%EB%B7%B0%5D%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%88%98%EC%B6%9C%ED%86%B5%EC%A0%9C%EC%97%90%20%E7%BE%8E%EC%82%B0%ED%83%80%EB%9E%A0%EB%A6%AC%20%EA%B8%89%EC%A0%9C%EB%8F%99%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%20%ED%96%A5%EB%B0%A9%EC%9D%80",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%A0%84%2C%20%E7%BE%8E%EB%B0%98%EB%8F%84%EC%B2%B4%20%EA%B8%89%EB%9D%BD%EC%97%90%EB%8F%84%201%25%EB%8C%80%20%EC%83%81%EC%8A%B9%EB%A7%88%EA%B0%90%E2%80%A6SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%EB%8A%94%200.4%25%E2%86%93%28%EC%A2%85%ED%95%A9%29",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "15:43",
+   "title": "기관 1조 쓸어담자 코스피 5220선 회복…외국인은 14일째 '팔자'",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B8%B0%EA%B4%80%201%EC%A1%B0%20%EC%93%B8%EC%96%B4%EB%8B%B4%EC%9E%90%20%EC%BD%94%EC%8A%A4%ED%94%BC%205220%EC%84%A0%20%ED%9A%8C%EB%B3%B5%E2%80%A6%EC%99%B8%EA%B5%AD%EC%9D%B8%EC%9D%80%2014%EC%9D%BC%EC%A7%B8%20%27%ED%8C%94%EC%9E%90%27",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-23",
-   "time": "07:56",
-   "title": "[오늘의 투자전략] 코스피 하락 출발 전망?美 수출통제법 통과 여파",
-   "source": "이투데이",
+   "time": "15:41",
+   "title": "오늘의 인기검색 20종목",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%98%A4%EB%8A%98%EC%9D%98%20%ED%88%AC%EC%9E%90%EC%A0%84%EB%9E%B5%5D%20%EC%BD%94%EC%8A%A4%ED%94%BC%20%ED%95%98%EB%9D%BD%20%EC%B6%9C%EB%B0%9C%20%EC%A0%84%EB%A7%9D%3F%E7%BE%8E%20%EC%88%98%EC%B6%9C%ED%86%B5%EC%A0%9C%EB%B2%95%20%ED%86%B5%EA%B3%BC%20%EC%97%AC%ED%8C%8C",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EB%8A%98%EC%9D%98%20%EC%9D%B8%EA%B8%B0%EA%B2%80%EC%83%89%2020%EC%A2%85%EB%AA%A9",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "15:40",
+   "title": "\"점포 136곳 줄이고도 적자…\" 롯데하이마트 신용등급 '빨간불' [fn마켓워치]",
+   "source": "파이낸셜",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%22%EC%A0%90%ED%8F%AC%20136%EA%B3%B3%20%EC%A4%84%EC%9D%B4%EA%B3%A0%EB%8F%84%20%EC%A0%81%EC%9E%90%E2%80%A6%22%20%EB%A1%AF%EB%8D%B0%ED%95%98%EC%9D%B4%EB%A7%88%ED%8A%B8%20%EC%8B%A0%EC%9A%A9%EB%93%B1%EA%B8%89%20%27%EB%B9%A8%EA%B0%84%EB%B6%88%27%20%5Bfn%EB%A7%88%EC%BC%93%EC%9B%8C%EC%B9%98%5D",
    "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "15:40",
+   "title": "SK하이닉스, 강남 신사옥 매입…삼성전자와 이웃사촌",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%2C%20%EA%B0%95%EB%82%A8%20%EC%8B%A0%EC%82%AC%EC%98%A5%20%EB%A7%A4%EC%9E%85%E2%80%A6%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%EC%99%80%20%EC%9D%B4%EC%9B%83%EC%82%AC%EC%B4%8C",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "15:36",
+   "title": "30년간 1월 평균 3.4% 상승…올해 20% 빠진 코스닥, 연초 반등 기대",
+   "source": "파이낸셜",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=30%EB%85%84%EA%B0%84%201%EC%9B%94%20%ED%8F%89%EA%B7%A0%203.4%25%20%EC%83%81%EC%8A%B9%E2%80%A6%EC%98%AC%ED%95%B4%2020%25%20%EB%B9%A0%EC%A7%84%20%EC%BD%94%EC%8A%A4%EB%8B%A5%2C%20%EC%97%B0%EC%B4%88%20%EB%B0%98%EB%93%B1%20%EA%B8%B0%EB%8C%80",
+   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   }

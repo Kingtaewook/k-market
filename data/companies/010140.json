@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-15",
-   25700.0
-  ],
-  [
    "2025-12-16",
    24900.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-22",
-   16060.0
+   15950.0
+  ],
+  [
+   "2026-12-23",
+   16130.0
   ]
  ],
  "price": {
-  "close": 16060.0,
-  "r1m": 0.06852960745176317,
-  "r3m": -0.22415458937198063,
-  "pos52": 0.11594867094408799,
+  "close": 16130.0,
+  "r1m": 0.11011699931176877,
+  "r3m": -0.2112469437652812,
+  "pos52": 0.11915673693858846,
   "hi52": 35350.0,
   "lo52": 13530.0,
-  "vol20": 3598325.15,
-  "last_date": "2026-12-22"
+  "vol20": 3553717.35,
+  "last_date": "2026-12-23"
  },
  "quarters": [
   {
@@ -1059,13 +1059,13 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 141328.0,
-  "per": 15.81,
-  "pbr": 3.28,
+  "market_cap_eok": 141944.0,
+  "per": 15.88,
+  "pbr": 3.3,
   "roe": 0.2187,
   "debt_ratio": 2.8879,
   "op_margin": 0.1074,
-  "cns_per": 12.89,
+  "cns_per": 12.95,
   "cns_eps": 1246.0,
   "target": 28000.0,
   "recomm": 4.0
@@ -1075,73 +1075,74 @@
  "news": [
   {
    "date": "2026-12-23",
-   "time": "08:14",
-   "title": "유진證 “삼성중공업, FLNG·환헤지로 실적 방어…해상 데이터센터 성장동력”",
+   "time": "15:03",
+   "title": "외국계 순매수,도 상위종목(코스피) 수량기준",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29%20%EC%88%98%EB%9F%89%EA%B8%B0%EC%A4%80",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "14:51",
+   "title": "兆단위 FLNG 수주 경쟁 이면…K조선 기술보호 딜레마",
    "source": "이투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9C%A0%EC%A7%84%E8%AD%89%20%E2%80%9C%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85%2C%20FLNG%C2%B7%ED%99%98%ED%97%A4%EC%A7%80%EB%A1%9C%20%EC%8B%A4%EC%A0%81%20%EB%B0%A9%EC%96%B4%E2%80%A6%ED%95%B4%EC%83%81%20%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0%20%EC%84%B1%EC%9E%A5%EB%8F%99%EB%A0%A5%E2%80%9D",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E5%85%86%EB%8B%A8%EC%9C%84%20FLNG%20%EC%88%98%EC%A3%BC%20%EA%B2%BD%EC%9F%81%20%EC%9D%B4%EB%A9%B4%E2%80%A6K%EC%A1%B0%EC%84%A0%20%EA%B8%B0%EC%88%A0%EB%B3%B4%ED%98%B8%20%EB%94%9C%EB%A0%88%EB%A7%88",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "10:23",
+   "title": "[리포트 브리핑]삼성중공업, 'FLNG와 환헤지는 방어, FDC는 공격 카드' 목표가 27,000원 - 유진투자증권",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%A6%AC%ED%8F%AC%ED%8A%B8%20%EB%B8%8C%EB%A6%AC%ED%95%91%5D%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85%2C%20%27FLNG%EC%99%80%20%ED%99%98%ED%97%A4%EC%A7%80%EB%8A%94%20%EB%B0%A9%EC%96%B4%2C%20FDC%EB%8A%94%20%EA%B3%B5%EA%B2%A9%20%EC%B9%B4%EB%93%9C%27%20%EB%AA%A9%ED%91%9C%EA%B0%80%2027%2C000%EC%9B%90%20-%20%EC%9C%A0%EC%A7%84",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-23",
-   "time": "07:56",
-   "title": "SB선보, 대선조선 인수 시너지 주목…BMPP 시장 조준",
-   "source": "딜사이트",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=SB%EC%84%A0%EB%B3%B4%2C%20%EB%8C%80%EC%84%A0%EC%A1%B0%EC%84%A0%20%EC%9D%B8%EC%88%98%20%EC%8B%9C%EB%84%88%EC%A7%80%20%EC%A3%BC%EB%AA%A9%E2%80%A6BMPP%20%EC%8B%9C%EC%9E%A5%20%EC%A1%B0%EC%A4%80",
+   "time": "08:49",
+   "title": "유진증권, 삼성중공업 목표가↓…\"조선업종 큰폭 조정 영향\"",
+   "source": "연합뉴스",
+   "summary": "유진투자증권은 23일 삼성중공업에 대해 \"최근 상선 시황 및 중국 조선소 점유율 확대에 대한 시장 우려로 조선 업종이 전반적으로 큰 폭의 조정을 받고 있다\"며 목표주가를 기존 4만1천원에서 2만7천원으로 하향조정했다. 투자의견 '매수'는...",
+   "url": "https://n.news.naver.com/mnews/article/001/0016515503",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
+   "auto": true
   },
   {
-   "date": "2026-12-22",
-   "time": "18:38",
-   "title": "[단독] 미래에셋운용, 블랙록과 '맞손'.. 글로벌 인프라에 3600억 투자",
-   "source": "파이낸셜",
+   "date": "2026-12-23",
+   "time": "08:47",
+   "title": "유진투자證 “삼성중공업, 고선가 수주 효과 2028년까지…FLNG·FDC로 성장 동력 확보”",
+   "source": "조선경제i",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%8B%A8%EB%8F%85%5D%20%EB%AF%B8%EB%9E%98%EC%97%90%EC%85%8B%EC%9A%B4%EC%9A%A9%2C%20%EB%B8%94%EB%9E%99%EB%A1%9D%EA%B3%BC%20%27%EB%A7%9E%EC%86%90%27..%20%EA%B8%80%EB%A1%9C%EB%B2%8C%20%EC%9D%B8%ED%94%84%EB%9D%BC%EC%97%90%203600%EC%96%B5%20%ED%88%AC%EC%9E%90",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "18:35",
-   "title": "22일, 거래소 기관 순매수상위에 운수장비 업종 8종목",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=22%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EA%B8%B0%EA%B4%80%20%EC%88%9C%EB%A7%A4%EC%88%98%EC%83%81%EC%9C%84%EC%97%90%20%EC%9A%B4%EC%88%98%EC%9E%A5%EB%B9%84%20%EC%97%85%EC%A2%85%208%EC%A2%85%EB%AA%A9",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9C%A0%EC%A7%84%ED%88%AC%EC%9E%90%E8%AD%89%20%E2%80%9C%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85%2C%20%EA%B3%A0%EC%84%A0%EA%B0%80%20%EC%88%98%EC%A3%BC%20%ED%9A%A8%EA%B3%BC%202028%EB%85%84%EA%B9%8C%EC%A7%80%E2%80%A6FLNG%C2%B7FDC%EB%A1%9C%20%EC%84%B1%EC%9E%A5%20%EB%8F%99%EB%A0%A5%20%ED%99%95%EB%B3%B4%E2%80%9D",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-22",
-   "time": "18:08",
-   "title": "한화오션 \"FLNG 독보적 기술 보유, 자료 받을 이유 없어\"",
-   "source": "머니투데이",
-   "summary": "중대범죄수사청의 기술 유출 의혹 수사를 받고 있는 한화오션이 \"삼성중공업에서 재직하던 기술직원들로부터 FLNG(부유식 액화천연가스 생산설비) 관련 기술자료를 받은 사실이 없다\"고 22일 밝혔다. 한화오션은 이날 입장문을 통해 \"이미 FLNG 관련...",
-   "url": "https://n.news.naver.com/mnews/article/008/0005459083",
+   "date": "2026-12-23",
+   "time": "08:41",
+   "title": "삼성중공업, 고선가,환헤지 효과…안정적인 이익 성장 기대",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85%2C%20%EA%B3%A0%EC%84%A0%EA%B0%80%2C%ED%99%98%ED%97%A4%EC%A7%80%20%ED%9A%A8%EA%B3%BC%E2%80%A6%EC%95%88%EC%A0%95%EC%A0%81%EC%9D%B8%20%EC%9D%B4%EC%9D%B5%20%EC%84%B1%EC%9E%A5%20%EA%B8%B0%EB%8C%80",
    "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-22",
-   "time": "17:58",
-   "title": "FLNG 기술유출 의혹 압수수색에 한화오션 측 '부인'",
-   "source": "비즈워치",
-   "summary": "삼성중공업의 부유식 액화천연가스 생산설비(FLNG) 관련 기술유출 의혹과 관련해 수사당국이 한화오션에 대한 압수수색에 나섰다. 한화오션은 해당 기술자료를 받은 사실이 없다며 관련 의혹을 전면 부인했다. 22일 법조계 및 조선업계에 따르면...",
-   "url": "https://n.news.naver.com/mnews/article/648/0000053727",
-   "impact": "주의",
-   "auto": true
+   "auto": true,
+   "kind": "뉴스"
   }
  ],
  "code": "010140",
  "name": "삼성중공업",
  "market": "KOSPI",
- "as_of": "2026-12-22",
+ "as_of": "2026-12-23",
  "disclosures": [
   {
    "date": "2026-12-15",
@@ -1175,14 +1176,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-24",
-   175556.0,
-   179608.0,
-   -345938.0,
-   14650.0,
-   0.2874
-  ],
   [
    "2026-11-25",
    190645.0,
@@ -1334,6 +1327,14 @@
    -153651.0,
    16060.0,
    0.2864
+  ],
+  [
+   "2026-12-22",
+   -326851.0,
+   587836.0,
+   -231732.0,
+   15950.0,
+   0.2861
   ]
  ],
  "tracked": true

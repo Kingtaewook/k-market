@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-15",
-   23200.0
-  ],
-  [
    "2025-12-16",
    22300.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-22",
-   12150.0
+   12050.0
+  ],
+  [
+   "2026-12-23",
+   12690.0
   ]
  ],
  "price": {
-  "close": 12150.0,
-  "r1m": 0.19000979431929488,
-  "r3m": -0.19854881266490765,
-  "pos52": 0.09754064193413922,
+  "close": 12690.0,
+  "r1m": 0.25643564356435644,
+  "r3m": -0.14775016789791806,
+  "pos52": 0.1200500208420175,
   "hi52": 33800.0,
   "lo52": 9810.0,
-  "vol20": 207287.4,
-  "last_date": "2026-12-22"
+  "vol20": 216398.8,
+  "last_date": "2026-12-23"
  },
  "quarters": [
   {
@@ -1059,9 +1059,9 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 10971.0,
-  "per": 6.12,
-  "pbr": 1.37,
+  "market_cap_eok": 11458.0,
+  "per": 6.4,
+  "pbr": 1.43,
   "roe": 0.3127,
   "debt_ratio": 2.3275,
   "op_margin": 0.09
@@ -1070,68 +1070,65 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "time": null,
    "title": "단일판매ㆍ공급계약체결",
    "source": "DART 공시",
    "summary": "HJ중공업",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800404",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800150",
    "impact": "긍정",
    "auto": true,
    "kind": "공시"
   },
   {
-   "date": "2026-12-22",
-   "time": null,
-   "title": "주식소각결정",
-   "source": "DART 공시",
-   "summary": "HJ중공업",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800351",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-12-22",
-   "time": null,
-   "title": "[기재정정]단일판매ㆍ공급계약체결",
-   "source": "DART 공시",
-   "summary": "HJ중공업",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800224",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "15:58",
-   "title": "기업 공시 [12월 22일]",
-   "source": "서울경제",
+   "date": "2026-12-23",
+   "time": "15:40",
+   "title": "장중 주요 종목 공시",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B8%B0%EC%97%85%20%EA%B3%B5%EC%8B%9C%20%5B12%EC%9B%94%2022%EC%9D%BC%5D",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9E%A5%EC%A4%91%20%EC%A3%BC%EC%9A%94%20%EC%A2%85%EB%AA%A9%20%EA%B3%B5%EC%8B%9C",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-22",
-   "time": "15:00",
-   "title": "HJ중공업 수주공시 - 국가 핵심광물 전용 비축기지 구축사업 건축공사 548.1억원 (매출액대비 2.74 %)",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=HJ%EC%A4%91%EA%B3%B5%EC%97%85%20%EC%88%98%EC%A3%BC%EA%B3%B5%EC%8B%9C%20-%20%EA%B5%AD%EA%B0%80%20%ED%95%B5%EC%8B%AC%EA%B4%91%EB%AC%BC%20%EC%A0%84%EC%9A%A9%20%EB%B9%84%EC%B6%95%EA%B8%B0%EC%A7%80%20%EA%B5%AC%EC%B6%95%EC%82%AC%EC%97%85%20%EA%B1%B4%EC%B6%95%EA%B3%B5%EC%82%AC%20548.1%EC%96%B5%EC%9B%90%20%28%EB%A7%A4%EC%B6%9C%EC%95%A1%EB%8C%80%EB%B9%84%202.74%20%25",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
+   "date": "2026-12-23",
+   "time": "15:26",
+   "title": "HJ중공업, 조선 부문 40개 협력사와 상생협약",
+   "source": "부산일보",
+   "summary": "HJ중공업이 조선 부문 40개 협력사와 상생 발전을 위한 협약을 맺었다. HJ중공업은 지난 22일 부산 영도조선소에서 조선 부문 협력사 40곳과 동반성장과 상생협력을 위한 협약식을 개최했다고 23일 밝혔다. 협약식에는 HJ중공업 유상철 대표이사와 협력사...",
+   "url": "https://n.news.naver.com/mnews/article/082/0001413172",
+   "impact": "중립",
+   "auto": true
   },
   {
-   "date": "2026-12-22",
-   "time": "14:52",
-   "title": "HJ중공업, 548.08억원 규모 공급계약(국가 핵심광물 전용 비축기지 구축사업 건축공사) 체결",
+   "date": "2026-12-23",
+   "time": "15:17",
+   "title": "HJ중공업, 협력사 40곳과 상생협약 체결",
+   "source": "세계일보",
+   "summary": "HJ중공업이 조선부문 협력사 40곳과 상생협약을 체결하고, 동반성장 체계 강화에 나섰다. 협력사의 경영 안정과 숙련 인력 확보를 지원하고, 생산성 향상과 원가절감 성과를 공유해 조선소의 생산·품질 경쟁력을 높인다는 계획이다. HJ중공업은 지난...",
+   "url": "https://n.news.naver.com/mnews/article/022/0004185319",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-23",
+   "time": "14:55",
+   "title": "기업공시 [12월 23일]",
+   "source": "서울경제",
+   "summary": "▲카카오(035720)=종속회사 카카오엔터테인먼트 분할 결정, 카카오엔터가 존속회사로 남고 카카오페이지를 물적분할 ▲HJ중공업(097230)=부산도시공사와 579억 원 규모 서부산 행정복합타운 건립공사 계약 체결 ▲씨에스윈드(112610)...",
+   "url": "https://n.news.naver.com/mnews/article/011/0004695929",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-23",
+   "time": "14:34",
+   "title": "오후장 특징주★(코스피)",
    "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=HJ%EC%A4%91%EA%B3%B5%EC%97%85%2C%20548.08%EC%96%B5%EC%9B%90%20%EA%B7%9C%EB%AA%A8%20%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD%28%EA%B5%AD%EA%B0%80%20%ED%95%B5%EC%8B%AC%EA%B4%91%EB%AC%BC%20%EC%A0%84%EC%9A%A9%20%EB%B9%84%EC%B6%95%EA%B8%B0%EC%A7%80%20%EA%B5%AC%EC%B6%95%EC%82%AC%EC%97%85%20%EA%B1%B4%EC%B6%95%EA%B3%B5%EC%82%AC%29%20%EC%B2%B4%EA%B2%B0",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%ED%9B%84%EC%9E%A5%20%ED%8A%B9%EC%A7%95%EC%A3%BC%E2%98%85%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1139,8 +1136,14 @@
  "code": "097230",
  "name": "HJ중공업",
  "market": "KOSPI",
- "as_of": "2026-12-22",
+ "as_of": "2026-12-23",
  "disclosures": [
+  {
+   "date": "2026-12-23",
+   "title": "단일판매ㆍ공급계약체결",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800150",
+   "impact": "긍정"
+  },
   {
    "date": "2026-12-22",
    "title": "단일판매ㆍ공급계약체결",
@@ -1170,23 +1173,9 @@
    "title": "[기재정정]단일판매ㆍ공급계약체결",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800237",
    "impact": "긍정"
-  },
-  {
-   "date": "2026-12-18",
-   "title": "[기재정정]단일판매ㆍ공급계약체결",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800212",
-   "impact": "긍정"
   }
  ],
  "flows": [
-  [
-   "2026-11-24",
-   43893.0,
-   981.0,
-   -43651.0,
-   10300.0,
-   0.0641
-  ],
   [
    "2026-11-25",
    19499.0,
@@ -1338,6 +1327,14 @@
    -45612.0,
    12350.0,
    0.0667
+  ],
+  [
+   "2026-12-22",
+   -21091.0,
+   -2638.0,
+   18729.0,
+   12050.0,
+   0.0665
   ]
  ],
  "tracked": true

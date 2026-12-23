@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-15",
-   118500.0
-  ],
-  [
    "2025-12-16",
    116300.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-22",
-   168100.0
+   166900.0
+  ],
+  [
+   "2026-12-23",
+   168200.0
   ]
  ],
  "price": {
-  "close": 168100.0,
-  "r1m": 0.10883905013192607,
-  "r3m": -0.30103950103950106,
-  "pos52": 0.14602649006622517,
+  "close": 168200.0,
+  "r1m": 0.09149902660609999,
+  "r3m": -0.30781893004115224,
+  "pos52": 0.14635761589403973,
   "hi52": 426000.0,
   "lo52": 124000.0,
-  "vol20": 653294.8,
-  "last_date": "2026-12-22"
+  "vol20": 639143.3,
+  "last_date": "2026-12-23"
  },
  "quarters": [
   {
@@ -1059,10 +1059,10 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 160220.0,
-  "per": 83.76,
-  "pbr": 20.4,
-  "dividend_yield": 0.0045000000000000005,
+  "market_cap_eok": 160315.0,
+  "per": 83.81,
+  "pbr": 20.41,
+  "dividend_yield": 0.0048,
   "roe": 0.266,
   "debt_ratio": 0.1591,
   "op_margin": 0.5015999999999999,
@@ -1073,6 +1073,61 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-23",
+   "time": "14:28",
+   "title": "중국산 공습에 美 규제까지...K반도체장비 수출길 막히나",
+   "source": "이데일리",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A4%91%EA%B5%AD%EC%82%B0%20%EA%B3%B5%EC%8A%B5%EC%97%90%20%E7%BE%8E%20%EA%B7%9C%EC%A0%9C%EA%B9%8C%EC%A7%80...K%EB%B0%98%EB%8F%84%EC%B2%B4%EC%9E%A5%EB%B9%84%20%EC%88%98%EC%B6%9C%EA%B8%B8%20%EB%A7%89%ED%9E%88%EB%82%98",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "13:11",
+   "title": "코스피 2.21% 급락…외국인 13거래일 연속 순매도",
+   "source": "서울경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%202.21%25%20%EA%B8%89%EB%9D%BD%E2%80%A6%EC%99%B8%EA%B5%AD%EC%9D%B8%2013%EA%B1%B0%EB%9E%98%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%88%9C%EB%A7%A4%EB%8F%84",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "13:10",
+   "title": "美 매치법 의회 통과…韓 HBM 장비업계 대중 수출 비상",
+   "source": "서울경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E7%BE%8E%20%EB%A7%A4%EC%B9%98%EB%B2%95%20%EC%9D%98%ED%9A%8C%20%ED%86%B5%EA%B3%BC%E2%80%A6%E9%9F%93%20HBM%20%EC%9E%A5%EB%B9%84%EC%97%85%EA%B3%84%20%EB%8C%80%EC%A4%91%20%EC%88%98%EC%B6%9C%20%EB%B9%84%EC%83%81",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "13:09",
+   "title": "美 수출통제 강화에 中 비상…CXMT?YMTC 장비 재고 점검",
+   "source": "서울경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E7%BE%8E%20%EC%88%98%EC%B6%9C%ED%86%B5%EC%A0%9C%20%EA%B0%95%ED%99%94%EC%97%90%20%E4%B8%AD%20%EB%B9%84%EC%83%81%E2%80%A6CXMT%3FYMTC%20%EC%9E%A5%EB%B9%84%20%EC%9E%AC%EA%B3%A0%20%EC%A0%90%EA%B2%80",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "10:41",
+   "title": "올해 주식 부호 100명 가치 18조↑… 이재용 39조 1위",
+   "source": "서울경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%AC%ED%95%B4%20%EC%A3%BC%EC%8B%9D%20%EB%B6%80%ED%98%B8%20100%EB%AA%85%20%EA%B0%80%EC%B9%98%2018%EC%A1%B0%E2%86%91%E2%80%A6%20%EC%9D%B4%EC%9E%AC%EC%9A%A9%2039%EC%A1%B0%201%EC%9C%84",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-22",
    "time": "19:07",
    "title": "돌아오지 않는 외인…美 수출통제법 악재에 또 휘청",
@@ -1082,66 +1137,12 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "18:35",
-   "title": "22일, 거래소 기관 순매도상위에 전기,전자 업종 4종목",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=22%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EA%B8%B0%EA%B4%80%20%EC%88%9C%EB%A7%A4%EB%8F%84%EC%83%81%EC%9C%84%EC%97%90%20%EC%A0%84%EA%B8%B0%2C%EC%A0%84%EC%9E%90%20%EC%97%85%EC%A2%85%204%EC%A2%85%EB%AA%A9",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "11:23",
-   "title": "한미반도체, 美 수출통제 빗겨났다… TC본더 사업 '굳건'",
-   "source": "블로터",
-   "summary": "한미반도체가 미국발 TC본더(열압착 본딩 장비) 수출 규제 여파를 비켜갈 전망이다. 주력 제품인 HBM(고대역폭메모리)용 TC본더 고객사가 중국 외 지역에 집중돼 있는 데다 파운드리용 신제품도 현지 수요가 제한적이다. 다만 중국 업체들의 기술...",
-   "url": "https://n.news.naver.com/mnews/article/293/0000095214",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-22",
-   "time": "11:03",
-   "title": "외국계 순매수,도 상위종목(코스피) 금액기준",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29%20%EA%B8%88%EC%95%A1%EA%B8%B0%EC%A4%80",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "11:03",
-   "title": "외국계 순매수,도 상위종목(코스피) 수량기준",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29%20%EC%88%98%EB%9F%89%EA%B8%B0%EC%A4%80",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "09:30",
-   "title": "코스피 하락률 상위 50종목",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%ED%95%98%EB%9D%BD%EB%A5%A0%20%EC%83%81%EC%9C%84%2050%EC%A2%85%EB%AA%A9",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "042700",
  "name": "한미반도체",
  "market": "KOSPI",
- "as_of": "2026-12-22",
+ "as_of": "2026-12-23",
  "disclosures": [
   {
    "date": "2026-12-15",
@@ -1175,14 +1176,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-24",
-   16974.0,
-   78853.0,
-   -95120.0,
-   155800.0,
-   0.077
-  ],
   [
    "2026-11-25",
    5449.0,
@@ -1334,6 +1327,14 @@
    24488.0,
    179600.0,
    0.0762
+  ],
+  [
+   "2026-12-22",
+   -39692.0,
+   -106240.0,
+   145019.0,
+   166900.0,
+   0.0755
   ]
  ],
  "tracked": true

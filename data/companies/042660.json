@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-15",
-   113300.0
-  ],
-  [
    "2025-12-16",
    108700.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-22",
-   52000.0
+   51600.0
+  ],
+  [
+   "2026-12-23",
+   52800.0
   ]
  ],
  "price": {
-  "close": 52000.0,
-  "r1m": 0.24105011933174225,
-  "r3m": -0.36585365853658536,
-  "pos52": 0.10841283607979185,
+  "close": 52800.0,
+  "r1m": 0.306930693069307,
+  "r3m": -0.34572490706319703,
+  "pos52": 0.11535125758889853,
   "hi52": 154800.0,
   "lo52": 39500.0,
-  "vol20": 836423.25,
-  "last_date": "2026-12-22"
+  "vol20": 819839.05,
+  "last_date": "2026-12-23"
  },
  "quarters": [
   {
@@ -1059,15 +1059,15 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 159335.0,
-  "per": 8.17,
-  "pbr": 2.14,
+  "market_cap_eok": 161786.0,
+  "per": 8.3,
+  "pbr": 2.18,
   "roe": 0.3023,
   "debt_ratio": 1.7412,
   "op_margin": 0.1423,
-  "cns_per": 9.39,
+  "cns_per": 9.53,
   "cns_eps": 5539.0,
-  "target": 93864.0,
+  "target": 92826.0,
   "recomm": 4.0
  },
  "source": "네이버 증권",
@@ -1075,64 +1075,65 @@
  "news": [
   {
    "date": "2026-12-23",
-   "time": "06:58",
-   "title": "글로벌 유조선 발주 53년만 최대..K조선 수주 훈풍",
-   "source": "파이낸셜",
+   "time": "14:51",
+   "title": "兆단위 FLNG 수주 경쟁 이면…K조선 기술보호 딜레마",
+   "source": "이투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B8%80%EB%A1%9C%EB%B2%8C%20%EC%9C%A0%EC%A1%B0%EC%84%A0%20%EB%B0%9C%EC%A3%BC%2053%EB%85%84%EB%A7%8C%20%EC%B5%9C%EB%8C%80..K%EC%A1%B0%EC%84%A0%20%EC%88%98%EC%A3%BC%20%ED%9B%88%ED%92%8D",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E5%85%86%EB%8B%A8%EC%9C%84%20FLNG%20%EC%88%98%EC%A3%BC%20%EA%B2%BD%EC%9F%81%20%EC%9D%B4%EB%A9%B4%E2%80%A6K%EC%A1%B0%EC%84%A0%20%EA%B8%B0%EC%88%A0%EB%B3%B4%ED%98%B8%20%EB%94%9C%EB%A0%88%EB%A7%88",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-23",
-   "time": "04:36",
-   "title": "중수청, 삼성重 기술 유출 의혹 한화오션 압수수색",
-   "source": "동아일보",
-   "summary": "중대범죄수사청(중수청)이 다른 조선업체 출신 직원들의 국가핵심기술 유출 의혹과 관련해 한화오션을 압수수색했다. 한화오션은 “이들로부터 관련 자료를 받은 적이 없다”고 밝혔다. 서울중수청 첨단수사국은 22일 경남 거제시 한화오션 본사와...",
-   "url": "https://n.news.naver.com/mnews/article/020/0003771874",
-   "impact": "주의",
-   "auto": true
-  },
-  {
-   "date": "2026-12-22",
-   "time": "19:30",
-   "title": "기술유출 의혹...한화솔루션·한화오션 동시 압수수색",
-   "source": "머니투데이",
+   "time": "14:12",
+   "title": "상선 수주 목표 140%, 함정은 13%…HD현대重 복잡해진 도크 셈법",
+   "source": "뉴스핌",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B8%B0%EC%88%A0%EC%9C%A0%EC%B6%9C%20%EC%9D%98%ED%98%B9...%ED%95%9C%ED%99%94%EC%86%94%EB%A3%A8%EC%85%98%C2%B7%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98%20%EB%8F%99%EC%8B%9C%20%EC%95%95%EC%88%98%EC%88%98%EC%83%89",
-   "impact": "주의",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%83%81%EC%84%A0%20%EC%88%98%EC%A3%BC%20%EB%AA%A9%ED%91%9C%20140%25%2C%20%ED%95%A8%EC%A0%95%EC%9D%80%2013%25%E2%80%A6HD%ED%98%84%EB%8C%80%E9%87%8D%20%EB%B3%B5%EC%9E%A1%ED%95%B4%EC%A7%84%20%EB%8F%84%ED%81%AC%20%EC%85%88%EB%B2%95",
+   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-22",
-   "time": "18:08",
-   "title": "한화오션 \"FLNG 독보적 기술 보유, 자료 받을 이유 없어\"",
-   "source": "머니투데이",
-   "summary": "중대범죄수사청의 기술 유출 의혹 수사를 받고 있는 한화오션이 \"삼성중공업에서 재직하던 기술직원들로부터 FLNG(부유식 액화천연가스 생산설비) 관련 기술자료를 받은 사실이 없다\"고 22일 밝혔다. 한화오션은 이날 입장문을 통해 \"이미 FLNG 관련...",
-   "url": "https://n.news.naver.com/mnews/article/008/0005459083",
-   "impact": "중립",
+   "date": "2026-12-23",
+   "time": "13:50",
+   "title": "한화엔진, 1758억 규모 선박용 엔진 공급계약",
+   "source": "헤럴드경제",
+   "summary": "한화엔진은 계열사 한화오션과 선박용 엔진 공급계약을 체결했다고 23일 공시했다. 계약금액은 1757억5261만원으로 이는 2025년 매출 대비 12.8%에 해당하는 규모이다. 계약기간은 2029년 2월 26일까지다.",
+   "url": "https://n.news.naver.com/mnews/article/016/0002740943",
+   "impact": "긍정",
    "auto": true
   },
   {
-   "date": "2026-12-22",
-   "time": "17:58",
-   "title": "FLNG 기술유출 의혹 압수수색에 한화오션 측 '부인'",
-   "source": "비즈워치",
-   "summary": "삼성중공업의 부유식 액화천연가스 생산설비(FLNG) 관련 기술유출 의혹과 관련해 수사당국이 한화오션에 대한 압수수색에 나섰다. 한화오션은 해당 기술자료를 받은 사실이 없다며 관련 의혹을 전면 부인했다. 22일 법조계 및 조선업계에 따르면...",
-   "url": "https://n.news.naver.com/mnews/article/648/0000053727",
-   "impact": "주의",
-   "auto": true
-  },
-  {
-   "date": "2026-12-22",
-   "time": "17:55",
-   "title": "한화오션, '바다 위 LNG 공장' 재도전 길목서 압수수색…삼성重 도면 유출 의혹",
-   "source": "머니투데이",
+   "date": "2026-12-23",
+   "time": "13:31",
+   "title": "한화솔루션·한화오션 기술유출 의혹, 법조계가 본 쟁점은",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98%2C%20%27%EB%B0%94%EB%8B%A4%20%EC%9C%84%20LNG%20%EA%B3%B5%EC%9E%A5%27%20%EC%9E%AC%EB%8F%84%EC%A0%84%20%EA%B8%B8%EB%AA%A9%EC%84%9C%20%EC%95%95%EC%88%98%EC%88%98%EC%83%89%E2%80%A6%EC%82%BC%EC%84%B1%E9%87%8D%20%EB%8F%84%EB%A9%B4%20%EC%9C%A0%EC%B6%9C%20%EC%9D%98%ED%98%B9",
-   "impact": "주의",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%86%94%EB%A3%A8%EC%85%98%C2%B7%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98%20%EA%B8%B0%EC%88%A0%EC%9C%A0%EC%B6%9C%20%EC%9D%98%ED%98%B9%2C%20%EB%B2%95%EC%A1%B0%EA%B3%84%EA%B0%80%20%EB%B3%B8%20%EC%9F%81%EC%A0%90%EC%9D%80",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "11:02",
+   "title": "수주 훈풍 한화오션, 삼성重 출신 직원 기술유출 의혹 관련 압색에 난...",
+   "source": "더팩트",
+   "summary": "중수청, 삼성重 출신 직원 등 3명 입건…본사 압수수색 한화오션 \"자료 받을 이유 없어\" 전면 부인 한화오션이 이달 3조원대 액화천연가스(LNG)운반선 수주로 일감을 늘리던 가운데 삼성중공업 출신 직원들의 기술유출 의혹과 관련해 압수수색을...",
+   "url": "https://n.news.naver.com/mnews/article/629/0000564618",
+   "impact": "긍정",
+   "auto": true
+  },
+  {
+   "date": "2026-12-23",
+   "time": "10:17",
+   "title": "[장중수급포착] 한화오션, 외국인/기관 동시 순매수… 주가 +1.54%",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8/%EA%B8%B0%EA%B4%80%20%EB%8F%99%EC%8B%9C%20%EC%88%9C%EB%A7%A4%EC%88%98%E2%80%A6%20%EC%A3%BC%EA%B0%80%20%2B1.54%25",
+   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1140,7 +1141,7 @@
  "code": "042660",
  "name": "한화오션",
  "market": "KOSPI",
- "as_of": "2026-12-22",
+ "as_of": "2026-12-23",
  "disclosures": [
   {
    "date": "2026-12-21",
@@ -1180,14 +1181,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-24",
-   145281.0,
-   -16040.0,
-   -411181.0,
-   41750.0,
-   0.10369999999999999
-  ],
   [
    "2026-11-25",
    1108.0,
@@ -1339,6 +1332,14 @@
    109080.0,
    52300.0,
    0.09570000000000001
+  ],
+  [
+   "2026-12-22",
+   30116.0,
+   10833.0,
+   -44159.0,
+   51600.0,
+   0.0962
   ]
  ],
  "tracked": true

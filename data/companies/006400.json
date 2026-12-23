@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-15",
-   303000.0
-  ],
-  [
    "2025-12-16",
    293500.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-22",
-   441000.0
+   438000.0
+  ],
+  [
+   "2026-12-23",
+   431500.0
   ]
  ],
  "price": {
-  "close": 441000.0,
-  "r1m": 0.1066499372647427,
-  "r3m": -0.1694915254237288,
-  "pos52": 0.3922413793103448,
+  "close": 431500.0,
+  "r1m": 0.07471980074719808,
+  "r3m": -0.17178502879078694,
+  "pos52": 0.37176724137931033,
   "hi52": 723000.0,
   "lo52": 259000.0,
-  "vol20": 502768.5,
-  "last_date": "2026-12-22"
+  "vol20": 504989.55,
+  "last_date": "2026-12-23"
  },
  "quarters": [
   {
@@ -1059,13 +1059,13 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 340691.0,
-  "per": 61.42,
-  "pbr": 1.51,
+  "market_cap_eok": 333352.0,
+  "per": 60.1,
+  "pbr": 1.48,
   "roe": 0.026600000000000002,
   "debt_ratio": 0.6653,
   "op_margin": 0.087,
-  "cns_per": 42.3,
+  "cns_per": 41.39,
   "cns_eps": 10426.0,
   "target": 768429.0,
   "recomm": 3.95
@@ -1074,67 +1074,67 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-22",
-   "time": "19:07",
-   "title": "또 갈린 삼성전자 하반기 성과급…메모리 100%?가전 12.5%",
-   "source": "서울경제",
+   "date": "2026-12-23",
+   "time": "15:03",
+   "title": "외국계 순매수,도 상위종목(코스피) 금액기준",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%98%90%20%EA%B0%88%EB%A6%B0%20%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%ED%95%98%EB%B0%98%EA%B8%B0%20%EC%84%B1%EA%B3%BC%EA%B8%89%E2%80%A6%EB%A9%94%EB%AA%A8%EB%A6%AC%20100%25%3F%EA%B0%80%EC%A0%84%2012.5%25",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29%20%EA%B8%88%EC%95%A1%EA%B8%B0%EC%A4%80",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "14:20",
+   "title": "1억원 이상 매도체결 상위 20 종목(코스피)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EB%8F%84%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-22",
-   "time": "19:06",
-   "title": "포스코퓨처엠, 국내 첫 LFP 양극재 양산 돌입",
-   "source": "서울경제",
+   "date": "2026-12-23",
+   "time": "14:08",
+   "title": "오후장 기술적 분석 특징주 B(코스피)",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%8F%AC%EC%8A%A4%EC%BD%94%ED%93%A8%EC%B2%98%EC%97%A0%2C%20%EA%B5%AD%EB%82%B4%20%EC%B2%AB%20LFP%20%EC%96%91%EA%B7%B9%EC%9E%AC%20%EC%96%91%EC%82%B0%20%EB%8F%8C%EC%9E%85",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%ED%9B%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-22",
-   "time": "18:35",
-   "title": "22일, 거래소 기관 순매도상위에 전기,전자 업종 4종목",
-   "source": "한국경제신문",
+   "date": "2026-12-23",
+   "time": "12:08",
+   "title": "오전장 기술적 분석 특징주 B(코스피)",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=22%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EA%B8%B0%EA%B4%80%20%EC%88%9C%EB%A7%A4%EB%8F%84%EC%83%81%EC%9C%84%EC%97%90%20%EC%A0%84%EA%B8%B0%2C%EC%A0%84%EC%9E%90%20%EC%97%85%EC%A2%85%204%EC%A2%85%EB%AA%A9",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EC%A0%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "10:32",
+   "title": "정전 우려 커진 미국, K전력기업에는 기회",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A0%95%EC%A0%84%20%EC%9A%B0%EB%A0%A4%20%EC%BB%A4%EC%A7%84%20%EB%AF%B8%EA%B5%AD%2C%20K%EC%A0%84%EB%A0%A5%EA%B8%B0%EC%97%85%EC%97%90%EB%8A%94%20%EA%B8%B0%ED%9A%8C",
    "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-22",
-   "time": "18:35",
-   "title": "22일, 거래소 외국인 순매도상위에 전기,전자 업종 6종목",
-   "source": "한국경제신문",
+   "date": "2026-12-23",
+   "time": "10:31",
+   "title": "[리포트 브리핑]삼성SDI, '기대를 충족한 이후' 목표가 700,000원 - DB증권",
+   "source": "뉴스핌",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=22%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EB%8F%84%EC%83%81%EC%9C%84%EC%97%90%20%EC%A0%84%EA%B8%B0%2C%EC%A0%84%EC%9E%90%20%EC%97%85%EC%A2%85%206%EC%A2%85%EB%AA%A9",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "17:18",
-   "title": "삼성SDI, 사이버 보안 힘 쏟는 이유…배터리 안전 새 기준",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1SDI%2C%20%EC%82%AC%EC%9D%B4%EB%B2%84%20%EB%B3%B4%EC%95%88%20%ED%9E%98%20%EC%8F%9F%EB%8A%94%20%EC%9D%B4%EC%9C%A0%E2%80%A6%EB%B0%B0%ED%84%B0%EB%A6%AC%20%EC%95%88%EC%A0%84%20%EC%83%88%20%EA%B8%B0%EC%A4%80",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "17:09",
-   "title": "증시요약(1) - 코스피 마감시황",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%8B%9C%EC%9A%94%EC%95%BD%281%29%20-%20%EC%BD%94%EC%8A%A4%ED%94%BC%20%EB%A7%88%EA%B0%90%EC%8B%9C%ED%99%A9",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%A6%AC%ED%8F%AC%ED%8A%B8%20%EB%B8%8C%EB%A6%AC%ED%95%91%5D%EC%82%BC%EC%84%B1SDI%2C%20%27%EA%B8%B0%EB%8C%80%EB%A5%BC%20%EC%B6%A9%EC%A1%B1%ED%95%9C%20%EC%9D%B4%ED%9B%84%27%20%EB%AA%A9%ED%91%9C%EA%B0%80%20700%2C000%EC%9B%90%20-%20DB%EC%A6%9D%EA%B6%8C",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
@@ -1143,7 +1143,7 @@
  "code": "006400",
  "name": "삼성SDI",
  "market": "KOSPI",
- "as_of": "2026-12-22",
+ "as_of": "2026-12-23",
  "disclosures": [
   {
    "date": "2026-12-14",
@@ -1177,14 +1177,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-24",
-   92199.0,
-   231917.0,
-   -321661.0,
-   431000.0,
-   0.245
-  ],
   [
    "2026-11-25",
    -6961.0,
@@ -1336,6 +1328,14 @@
    79218.0,
    471000.0,
    0.2583
+  ],
+  [
+   "2026-12-22",
+   -99121.0,
+   -242037.0,
+   336965.0,
+   438000.0,
+   0.2557
   ]
  ],
  "tracked": true

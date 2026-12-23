@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-15",
-   179004.0
-  ],
-  [
    "2025-12-16",
    176907.0
   ],
@@ -999,17 +995,21 @@
   [
    "2026-12-22",
    213500.0
+  ],
+  [
+   "2026-12-23",
+   216000.0
   ]
  ],
  "price": {
-  "close": 213500.0,
-  "r1m": 0.004705882352941115,
-  "r3m": 0.1974200785193494,
-  "pos52": 0.6811651639750322,
+  "close": 216000.0,
+  "r1m": 0.06666666666666665,
+  "r3m": 0.2128017967434026,
+  "pos52": 0.7121272168829882,
   "hi52": 239244.0,
   "lo52": 158500.0,
-  "vol20": 507364.3,
-  "last_date": "2026-12-22"
+  "vol20": 492088.45,
+  "last_date": "2026-12-23"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 495596.0,
-  "per": 38.42,
-  "pbr": 2.81,
+  "market_cap_eok": 501399.0,
+  "per": 38.87,
+  "pbr": 2.84,
   "dividend_yield": 0.0034000000000000002,
   "roe": 0.0776,
   "debt_ratio": 0.3118,
   "op_margin": 0.33340000000000003,
-  "cns_per": 36.78,
+  "cns_per": 37.21,
   "cns_eps": 5805.0,
   "target": 296316.0,
   "recomm": 4.0
@@ -1076,62 +1076,65 @@
  "news": [
   {
    "date": "2026-12-23",
-   "time": "07:14",
-   "title": "외국인 232조 내다 팔 때 홀로 2조 쓸어 담은 이 종목",
-   "source": "이데일리",
-   "summary": "올해 들어 외국인이 코스피 시장에서 232조 원을 순매도 중인 가운데, 가장 많이 사들인 종목은 셀트리온으로 집계됐다. 23일 한국거래소에 따르면 올해 들어 이날까지 코스피 시장에서 외국인이 가장 많이 순매수한 종목은 셀트리온으로...",
-   "url": "https://n.news.naver.com/mnews/article/018/0006429659",
+   "time": "15:29",
+   "title": "셀트리온 “항암제 베그젤마 유럽 처방1위”",
+   "source": "조선비즈",
+   "summary": "셀트리온은 유방암과 전이성 직결장암 치료제 베그젤마가 올해 2분기 유럽에서 시장 점유율 30%를 기록했다고 23일 밝혔다. 베그젤마는 스위스 제약사 로슈 아바스틴의 바이오시밀러(바이오 의약품 복제약)다. 시장 조사 기관 아이큐비아에 따르면...",
+   "url": "https://n.news.naver.com/mnews/article/366/0001213637",
    "impact": "중립",
    "auto": true
   },
   {
    "date": "2026-12-23",
-   "time": "07:01",
-   "title": "시총 격차 불과 1조 원대…삼성물산·KB금융·셀트리온, 코스피 ‘톱1...",
-   "source": "서울경제",
-   "summary": "삼성물산과 KB금융, 셀트리온이 유가증권시장 시가총액 10위권을 놓고 치열한 순위 경쟁을 벌이고 있다. 세 종목의 시총이 50조 원 안팎에 밀집한 가운데 주주환원 확대와 실적 개선 등 각기 다른 투자 재료가 부각되면서 소폭의 주가 등락에...",
-   "url": "https://n.news.naver.com/mnews/article/011/0004695702",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-23",
-   "time": "00:02",
-   "title": "[Biz & Now] 셀트리온 4중 작용 비만치료제 가속도",
-   "source": "중앙일보",
-   "summary": "셀트리온은 GLP-1·GIP·글루카곤·아밀린 등 4가지 호르몬 경로에 동시에 작용하는 4중 작용 비만치료제 후보물질 ‘CT-G32’의 주요 독성시험을 마쳤다고 22일 밝혔다. 이 같은 작용 기전은 세계 최초라는 게 회사 측 설명이다. 미국 식품의약국...",
-   "url": "https://n.news.naver.com/mnews/article/025/0003574516",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-22",
-   "time": "19:48",
-   "title": "232조 내다 판 외국인…유일하게 ‘2조’ 쓸어 담은 이 종목 [투자360]",
-   "source": "헤럴드경제",
-   "summary": "올해 들어 외국인이 코스피 시장에서 232조원을 순매도 중인 가운데, 가장 많이 사들인 종목은 셀트리온으로 집계됐다. 주요 대형주를 중심으로 매도 물량이 쏟아지는 상황에서 수급이 바이오, 화장품 등 대안 업종으로 이동하고 있다. 22일...",
-   "url": "https://n.news.naver.com/mnews/article/016/0002740536",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-22",
-   "time": "19:07",
-   "title": "돌아오지 않는 외인…美 수출통제법 악재에 또 휘청",
-   "source": "서울경제",
+   "time": "10:55",
+   "title": "1억원 이상 매도체결 상위 20 종목(코스피)",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%8F%8C%EC%95%84%EC%98%A4%EC%A7%80%20%EC%95%8A%EB%8A%94%20%EC%99%B8%EC%9D%B8%E2%80%A6%E7%BE%8E%20%EC%88%98%EC%B6%9C%ED%86%B5%EC%A0%9C%EB%B2%95%20%EC%95%85%EC%9E%AC%EC%97%90%20%EB%98%90%20%ED%9C%98%EC%B2%AD",
+   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EB%8F%84%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-22",
-   "time": "18:35",
-   "title": "셀트리온 차세대 비만약... 글로벌 임상준비 본격화",
+   "date": "2026-12-23",
+   "time": "10:09",
+   "title": "셀트리온 베그젤마, 유럽 베바시주맙 처방 2년 연속 1위",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%85%80%ED%8A%B8%EB%A6%AC%EC%98%A8%20%EB%B2%A0%EA%B7%B8%EC%A0%A4%EB%A7%88%2C%20%EC%9C%A0%EB%9F%BD%20%EB%B2%A0%EB%B0%94%EC%8B%9C%EC%A3%BC%EB%A7%99%20%EC%B2%98%EB%B0%A9%202%EB%85%84%20%EC%97%B0%EC%86%8D%201%EC%9C%84",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "09:46",
+   "title": "美 반도체 악재에도 코스피 급반등…외국인도 돌아왔다[fn오전시황]",
    "source": "파이낸셜",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%85%80%ED%8A%B8%EB%A6%AC%EC%98%A8%20%EC%B0%A8%EC%84%B8%EB%8C%80%20%EB%B9%84%EB%A7%8C%EC%95%BD...%20%EA%B8%80%EB%A1%9C%EB%B2%8C%20%EC%9E%84%EC%83%81%EC%A4%80%EB%B9%84%20%EB%B3%B8%EA%B2%A9%ED%99%94",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E7%BE%8E%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%95%85%EC%9E%AC%EC%97%90%EB%8F%84%20%EC%BD%94%EC%8A%A4%ED%94%BC%20%EA%B8%89%EB%B0%98%EB%93%B1%E2%80%A6%EC%99%B8%EA%B5%AD%EC%9D%B8%EB%8F%84%20%EB%8F%8C%EC%95%84%EC%99%94%EB%8B%A4%5Bfn%EC%98%A4%EC%A0%84%EC%8B%9C%ED%99%A9%5D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "09:43",
+   "title": "셀트리온 ‘베그젤마’, 유럽 점유율 30%로 2년 연속 1위",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%85%80%ED%8A%B8%EB%A6%AC%EC%98%A8%20%E2%80%98%EB%B2%A0%EA%B7%B8%EC%A0%A4%EB%A7%88%E2%80%99%2C%20%EC%9C%A0%EB%9F%BD%20%EC%A0%90%EC%9C%A0%EC%9C%A8%2030%25%EB%A1%9C%202%EB%85%84%20%EC%97%B0%EC%86%8D%201%EC%9C%84",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "09:42",
+   "title": "[BioS]셀트리온, '항암제 시밀러' 유럽전역서 \"처방성과 견조\"",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5BBioS%5D%EC%85%80%ED%8A%B8%EB%A6%AC%EC%98%A8%2C%20%27%ED%95%AD%EC%95%94%EC%A0%9C%20%EC%8B%9C%EB%B0%80%EB%9F%AC%27%20%EC%9C%A0%EB%9F%BD%EC%A0%84%EC%97%AD%EC%84%9C%20%22%EC%B2%98%EB%B0%A9%EC%84%B1%EA%B3%BC%20%EA%B2%AC%EC%A1%B0%22",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
@@ -1140,7 +1143,7 @@
  "code": "068270",
  "name": "셀트리온",
  "market": "KOSPI",
- "as_of": "2026-12-22",
+ "as_of": "2026-12-23",
  "disclosures": [
   {
    "date": "2026-12-18",
@@ -1156,14 +1159,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-24",
-   -9447.0,
-   56969.0,
-   -48316.0,
-   207000.0,
-   0.2571
-  ],
   [
    "2026-11-25",
    132230.0,
@@ -1314,6 +1309,14 @@
    -153083.0,
    81170.0,
    207500.0,
+   0.2638
+  ],
+  [
+   "2026-12-22",
+   152085.0,
+   -30720.0,
+   -130815.0,
+   213500.0,
    0.2638
   ]
  ],

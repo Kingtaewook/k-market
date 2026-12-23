@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-15",
-   177900.0
-  ],
-  [
    "2025-12-16",
    172200.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-22",
-   66600.0
+   66900.0
+  ],
+  [
+   "2026-12-23",
+   65400.0
   ]
  ],
  "price": {
-  "close": 66600.0,
-  "r1m": 0.2882011605415862,
-  "r3m": -0.1685393258426966,
-  "pos52": 0.10178622058406578,
+  "close": 65400.0,
+  "r1m": 0.2748538011695907,
+  "r3m": -0.18959107806691455,
+  "pos52": 0.09498157074000567,
   "hi52": 225000.0,
   "lo52": 48650.0,
-  "vol20": 362398.6,
-  "last_date": "2026-12-22"
+  "vol20": 359375.65,
+  "last_date": "2026-12-23"
  },
  "quarters": [
   {
@@ -1059,19 +1059,41 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 24664.0,
-  "pbr": 3.14,
+  "market_cap_eok": 24220.0,
+  "pbr": 3.08,
   "roe": -0.3144,
   "debt_ratio": 0.1963,
   "op_margin": -3.4706,
   "target": 166667.0,
   "recomm": 4.0,
-  "cns_per": -12.27,
+  "cns_per": -12.05,
   "cns_eps": -5427.0
  },
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-23",
+   "time": "09:12",
+   "title": "에이티넘인베, 김제욱 사장 승진 인사…\"대형 펀드 운용역량 강화\"",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%90%EC%9D%B4%ED%8B%B0%EB%84%98%EC%9D%B8%EB%B2%A0%2C%20%EA%B9%80%EC%A0%9C%EC%9A%B1%20%EC%82%AC%EC%9E%A5%20%EC%8A%B9%EC%A7%84%20%EC%9D%B8%EC%82%AC%E2%80%A6%22%EB%8C%80%ED%98%95%20%ED%8E%80%EB%93%9C%20%EC%9A%B4%EC%9A%A9%EC%97%AD%EB%9F%89%20%EA%B0%95%ED%99%94%22",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "08:50",
+   "title": "'263억 연봉킹' 김제욱, 에이티넘인베스트먼트 지휘봉 잡는다 [fn마켓워치]",
+   "source": "파이낸셜",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%27263%EC%96%B5%20%EC%97%B0%EB%B4%89%ED%82%B9%27%20%EA%B9%80%EC%A0%9C%EC%9A%B1%2C%20%EC%97%90%EC%9D%B4%ED%8B%B0%EB%84%98%EC%9D%B8%EB%B2%A0%EC%8A%A4%ED%8A%B8%EB%A8%BC%ED%8A%B8%20%EC%A7%80%ED%9C%98%EB%B4%89%20%EC%9E%A1%EB%8A%94%EB%8B%A4%20%5Bfn%EB%A7%88%EC%BC%93%EC%9B%8C%EC%B9%98%5D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-23",
    "time": "07:00",
@@ -1114,34 +1136,12 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-21",
-   "time": "15:35",
-   "title": "(주)리가켐 바이오사이언스 투자판단 관련 주요경영사항(임상시험 계획 승인신청)(BCMA 항체약물 접합체 (ADC) LCB43의 제 1a/1b상 임상시험의 미국 임상시험계획(IND) 승인 신청)",
-   "source": "코스닥 공시",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EB%A6%AC%EA%B0%80%EC%BC%90%20%EB%B0%94%EC%9D%B4%EC%98%A4%EC%82%AC%EC%9D%B4%EC%96%B8%EC%8A%A4%20%ED%88%AC%EC%9E%90%ED%8C%90%EB%8B%A8%20%EA%B4%80%EB%A0%A8%20%EC%A3%BC%EC%9A%94%EA%B2%BD%EC%98%81%EC%82%AC%ED%95%AD%28%EC%9E%84%EC%83%81%EC%8B%9C%ED%97%98%20%EA%B3%84%ED%9A%8D%20%EC%8A%B9%EC%9D%B8%EC%8B%A0%EC%B2%AD%29%28BCMA%20%ED%95%AD%EC%B2%B4%EC%95%BD%EB%AC%BC%20%EC%A0%91%ED%95%A9%EC%B2%B4%20%28A",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-21",
-   "time": "13:30",
-   "title": "이억원 \"바이오산업에 대규모 인내자본 공급\"?국민성장펀드 지원 강화",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EC%96%B5%EC%9B%90%20%22%EB%B0%94%EC%9D%B4%EC%98%A4%EC%82%B0%EC%97%85%EC%97%90%20%EB%8C%80%EA%B7%9C%EB%AA%A8%20%EC%9D%B8%EB%82%B4%EC%9E%90%EB%B3%B8%20%EA%B3%B5%EA%B8%89%22%3F%EA%B5%AD%EB%AF%BC%EC%84%B1%EC%9E%A5%ED%8E%80%EB%93%9C%20%EC%A7%80%EC%9B%90%20%EA%B0%95%ED%99%94",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "141080",
  "name": "리가켐바이오",
  "market": "KOSDAQ GLOBAL",
- "as_of": "2026-12-22",
+ "as_of": "2026-12-23",
  "disclosures": [
   {
    "date": "2026-12-21",
@@ -1151,14 +1151,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-24",
-   2340.0,
-   31202.0,
-   -21534.0,
-   51400.0,
-   0.1422
-  ],
   [
    "2026-11-25",
    -28436.0,
@@ -1310,6 +1302,14 @@
    34494.0,
    68200.0,
    0.1192
+  ],
+  [
+   "2026-12-22",
+   -39949.0,
+   3055.0,
+   37488.0,
+   66900.0,
+   0.1173
   ]
  ],
  "tracked": true

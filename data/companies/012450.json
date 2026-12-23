@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-15",
-   908000.0
-  ],
-  [
    "2025-12-16",
    875000.0
   ],
@@ -999,17 +995,21 @@
   [
    "2026-12-22",
    726000.0
+  ],
+  [
+   "2026-12-23",
+   742000.0
   ]
  ],
  "price": {
-  "close": 726000.0,
-  "r1m": 0.20398009950248763,
-  "r3m": -0.3163841807909604,
-  "pos52": 0.14613970588235295,
+  "close": 742000.0,
+  "r1m": 0.27710843373493965,
+  "r3m": -0.2803103782735209,
+  "pos52": 0.16084558823529413,
   "hi52": 1655000.0,
   "lo52": 567000.0,
-  "vol20": 145496.65,
-  "last_date": "2026-12-22"
+  "vol20": 146348.8,
+  "last_date": "2026-12-23"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 374350.0,
-  "per": 25.6,
-  "pbr": 3.35,
-  "dividend_yield": 0.01,
+  "market_cap_eok": 382600.0,
+  "per": 26.16,
+  "pbr": 3.43,
+  "dividend_yield": 0.0096,
   "roe": 0.1452,
   "debt_ratio": 2.0522,
   "op_margin": 0.0747,
-  "cns_per": 23.52,
+  "cns_per": 24.04,
   "cns_eps": 30866.0,
   "target": 1189000.0,
   "recomm": 4.0
@@ -1075,67 +1075,66 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-22",
-   "time": null,
-   "title": "[기재정정]단일판매ㆍ공급계약체결",
-   "source": "DART 공시",
-   "summary": "한화에어로스페이스",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800003",
+   "date": "2026-12-23",
+   "time": "15:01",
+   "title": "방산 빅4, 올해 영업익 첫 5조 돌파 전망…신규 수주 내년엔 회복하나...",
+   "source": "헤럴드경제",
+   "summary": "국내 방산 4사(한화에어로스페이스·현대로템·LIG D&A·한국항공우주(KAI))의 올해 합산 영업이익이 처음으로 5조원을 넘어설 전망이다. 다만 올해 대형 수출 계약이 뜸해 수주잔고가 줄어든 만큼 내년 신규 수주 회복 여부에 관심이 쏠린다. 23일...",
+   "url": "https://n.news.naver.com/mnews/article/016/0002740989",
    "impact": "긍정",
-   "auto": true,
-   "kind": "공시"
+   "auto": true
   },
   {
-   "date": "2026-12-22",
-   "time": "19:07",
-   "title": "돌아오지 않는 외인…美 수출통제법 악재에 또 휘청",
-   "source": "서울경제",
+   "date": "2026-12-23",
+   "time": "14:12",
+   "title": "상선 수주 목표 140%, 함정은 13%…HD현대重 복잡해진 도크 셈법",
+   "source": "뉴스핌",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%8F%8C%EC%95%84%EC%98%A4%EC%A7%80%20%EC%95%8A%EB%8A%94%20%EC%99%B8%EC%9D%B8%E2%80%A6%E7%BE%8E%20%EC%88%98%EC%B6%9C%ED%86%B5%EC%A0%9C%EB%B2%95%20%EC%95%85%EC%9E%AC%EC%97%90%20%EB%98%90%20%ED%9C%98%EC%B2%AD",
-   "impact": "중립",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%83%81%EC%84%A0%20%EC%88%98%EC%A3%BC%20%EB%AA%A9%ED%91%9C%20140%25%2C%20%ED%95%A8%EC%A0%95%EC%9D%80%2013%25%E2%80%A6HD%ED%98%84%EB%8C%80%E9%87%8D%20%EB%B3%B5%EC%9E%A1%ED%95%B4%EC%A7%84%20%EB%8F%84%ED%81%AC%20%EC%85%88%EB%B2%95",
+   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-22",
-   "time": "16:50",
-   "title": "[영상] 대드론 방공전력 강화…30㎜ 차륜형 대공포 '천호' 3차 양산",
-   "source": "연합뉴스",
-   "summary": "한화에어로스페이스가 국산 30㎜ 차륜형 대공포 '천호'의 3차 양산에 들어갑니다. 한화에어로스페이스는 방위사업청과 8천612억원 규모의 30㎜ 차륜형 대공포 3차 양산 계약을 체결했다고 21일 공시했습니다. 계약 기간은 이달부터 2032년...",
-   "url": "https://n.news.naver.com/mnews/article/001/0016514931",
+   "date": "2026-12-23",
+   "time": "10:15",
+   "title": "[장중수급포착] 한화에어로스페이스, 외국인 6일 연속 순매수행진... 주가 +3.17%",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20%ED%95%9C%ED%99%94%EC%97%90%EC%96%B4%EB%A1%9C%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%206%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%88%9C%EB%A7%A4%EC%88%98%ED%96%89%EC%A7%84...%20%EC%A3%BC%EA%B0%80%20%2B3.17%25",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "09:57",
+   "title": "코스피 상승출발…외인·기관 매수에 2%대↑",
+   "source": "아시아 경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%83%81%EC%8A%B9%EC%B6%9C%EB%B0%9C%E2%80%A6%EC%99%B8%EC%9D%B8%C2%B7%EA%B8%B0%EA%B4%80%20%EB%A7%A4%EC%88%98%EC%97%90%202%25%EB%8C%80%E2%86%91",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "09:14",
+   "title": "한화에어로 대공포 ‘천호’ 3차 양산…8천6백억 규모",
+   "source": "KBS",
+   "summary": "한화에어로스페이스가 방위사업청과 8천6백억 원대 국산 30mm 차륜형 대공포 '천호' 3차 양산 계약을 맺었습니다. 천호는 구형 20mm 대공포 발칸을 대체한 것으로 사거리가 3km 이상이고 전자광학추적장치를 갖췄습니다.",
+   "url": "https://n.news.naver.com/mnews/article/056/0012318727",
    "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-12-22",
-   "time": "16:36",
-   "title": "美 ‘반도체 족쇄’에 삼전·하닉 뚝…외인 13일째 13.8조 투매 [투자360]",
-   "source": "헤럴드경제",
+   "date": "2026-12-23",
+   "time": "08:47",
+   "title": "인포스탁 모닝 브리핑 - TIGER 200(102110, 2026.12.23)",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E7%BE%8E%20%E2%80%98%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%A1%B1%EC%87%84%E2%80%99%EC%97%90%20%EC%82%BC%EC%A0%84%C2%B7%ED%95%98%EB%8B%89%20%EB%9A%9D%E2%80%A6%EC%99%B8%EC%9D%B8%2013%EC%9D%BC%EC%A7%B8%2013.8%EC%A1%B0%20%ED%88%AC%EB%A7%A4%20%5B%ED%88%AC%EC%9E%90360%5D",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B8%ED%8F%AC%EC%8A%A4%ED%83%81%20%EB%AA%A8%EB%8B%9D%20%EB%B8%8C%EB%A6%AC%ED%95%91%20-%20TIGER%20200%28102110%2C%202026.12.23%29",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "16:31",
-   "title": "코스피, 하루 만에 상승분 반납…\"외국인 등 연말 수급 상황 관건\"",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%ED%95%98%EB%A3%A8%20%EB%A7%8C%EC%97%90%20%EC%83%81%EC%8A%B9%EB%B6%84%20%EB%B0%98%EB%82%A9%E2%80%A6%22%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EB%93%B1%20%EC%97%B0%EB%A7%90%20%EC%88%98%EA%B8%89%20%EC%83%81%ED%99%A9%20%EA%B4%80%EA%B1%B4%22",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "15:24",
-   "title": "KAI, 보잉과 6년 더 간다…엔진 장착 부품 공급계약 연장",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=KAI%2C%20%EB%B3%B4%EC%9E%89%EA%B3%BC%206%EB%85%84%20%EB%8D%94%20%EA%B0%84%EB%8B%A4%E2%80%A6%EC%97%94%EC%A7%84%20%EC%9E%A5%EC%B0%A9%20%EB%B6%80%ED%92%88%20%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD%20%EC%97%B0%EC%9E%A5",
-   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1143,7 +1142,7 @@
  "code": "012450",
  "name": "한화에어로스페이스",
  "market": "KOSPI",
- "as_of": "2026-12-22",
+ "as_of": "2026-12-23",
  "disclosures": [
   {
    "date": "2026-12-22",
@@ -1165,14 +1164,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-24",
-   2346.0,
-   13829.0,
-   -11391.0,
-   612000.0,
-   0.44909999999999994
-  ],
   [
    "2026-11-25",
    -12362.0,
@@ -1324,6 +1315,14 @@
    -35567.0,
    700000.0,
    0.451
+  ],
+  [
+   "2026-12-22",
+   5196.0,
+   7194.0,
+   -12181.0,
+   726000.0,
+   0.4511
   ]
  ],
  "tracked": true

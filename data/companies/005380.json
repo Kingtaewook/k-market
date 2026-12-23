@@ -47,12 +47,12 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 642954.0,
-  "per": 11.04,
-  "cns_per": 9.62,
+  "market_cap_eok": 643971.0,
+  "per": 11.06,
+  "cns_per": 9.63,
   "cns_eps": 32853.0,
   "pbr": 0.71,
-  "dividend_yield": 0.0319,
+  "dividend_yield": 0.0317,
   "target": 473333.0,
   "recomm": 4.0,
   "roe": 0.0661,
@@ -289,10 +289,6 @@
  "tracked": true,
  "as_of": "2026-12-23",
  "history": [
-  [
-   "2025-12-15",
-   293500.0
-  ],
   [
    "2025-12-16",
    286000.0
@@ -1287,18 +1283,22 @@
   ],
   [
    "2026-12-22",
-   316000.0
+   312000.0
+  ],
+  [
+   "2026-12-23",
+   316500.0
   ]
  ],
  "price": {
-  "close": 316000.0,
-  "r1m": 0.24901185770750978,
-  "r3m": -0.1270718232044199,
-  "pos52": 0.1391705069124424,
+  "close": 316500.0,
+  "r1m": 0.27364185110663986,
+  "r3m": -0.11344537815126055,
+  "pos52": 0.1400921658986175,
   "hi52": 783000.0,
   "lo52": 240500.0,
-  "vol20": 622635.95,
-  "last_date": "2026-12-22"
+  "vol20": 651217.95,
+  "last_date": "2026-12-23"
  },
  "disclosures": [
   {
@@ -1333,14 +1333,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-24",
-   74530.0,
-   201805.0,
-   -278776.0,
-   264500.0,
-   0.2413
-  ],
   [
    "2026-11-25",
    -10796.0,
@@ -1492,69 +1484,76 @@
    -486422.0,
    320000.0,
    0.23829999999999998
+  ],
+  [
+   "2026-12-22",
+   -148568.0,
+   149708.0,
+   5333.0,
+   312000.0,
+   0.2371
   ]
  ],
  "news": [
   {
    "date": "2026-12-23",
-   "time": "08:11",
-   "title": "[AI MY 증시전망] 코스피, 美 반도체주 급락에 약세 전망",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5BAI%20MY%20%EC%A6%9D%EC%8B%9C%EC%A0%84%EB%A7%9D%5D%20%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%E7%BE%8E%20%EB%B0%98%EB%8F%84%EC%B2%B4%EC%A3%BC%20%EA%B8%89%EB%9D%BD%EC%97%90%20%EC%95%BD%EC%84%B8%20%EC%A0%84%EB%A7%9D",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "08:03",
-   "title": "한경유레카, 연말 BIG EVENT… AI 종목추천 알고리즘 16개 '2주 무료체험'",
+   "time": "15:43",
+   "title": "기관 1조 쓸어담자 코스피 5220선 회복…외국인은 14일째 '팔자'",
    "source": "한국경제신문",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EA%B2%BD%EC%9C%A0%EB%A0%88%EC%B9%B4%2C%20%EC%97%B0%EB%A7%90%20BIG%20EVENT%E2%80%A6%20AI%20%EC%A2%85%EB%AA%A9%EC%B6%94%EC%B2%9C%20%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98%2016%EA%B0%9C%20%272%EC%A3%BC%20%EB%AC%B4%EB%A3%8C%EC%B2%B4%ED%97%98%27",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B8%B0%EA%B4%80%201%EC%A1%B0%20%EC%93%B8%EC%96%B4%EB%8B%B4%EC%9E%90%20%EC%BD%94%EC%8A%A4%ED%94%BC%205220%EC%84%A0%20%ED%9A%8C%EB%B3%B5%E2%80%A6%EC%99%B8%EA%B5%AD%EC%9D%B8%EC%9D%80%2014%EC%9D%BC%EC%A7%B8%20%27%ED%8C%94%EC%9E%90%27",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-23",
-   "time": "07:58",
-   "title": "현대차 울산공장, 물류타워 외벽에 미디어 파사드 구축",
-   "source": "KBS",
-   "summary": "현대자동차 울산공장이 사내 대형 물류타워 외벽에 예술적 감각과 디자인 개념을 적용한 미디어 아트를 구축했습니다. 현대차 울산공장이 67억 원을 들여 만든 미디어 아트는 약 3,000㎡ 규모의 물류타워 2~4층 외벽에 경관 조명이 설치됐고, 타워...",
-   "url": "https://n.news.naver.com/mnews/article/056/0012318654",
+   "time": "15:32",
+   "title": "공장 다음은 택배…현대차 로봇, '120조 배송시장' 노린다",
+   "source": "한국경제TV",
+   "summary": "현대자동차그룹이 로봇 사업의 다음 무대로 물류를 택했다. 미국에서만 한 해 120조원이 드는 '집 앞 배송'이 핵심이다. 현대차그룹 로봇 계열사 보스턴다이내믹스의 로봇개 '스팟'은 미국 주택가에서 택배 시범 배송을 시작했고, 휴머노이드 로봇...",
+   "url": "https://n.news.naver.com/mnews/article/215/0001277266",
    "impact": "중립",
    "auto": true
   },
   {
    "date": "2026-12-23",
-   "time": "07:43",
-   "title": "출고 4년 만에 냉각수 ‘줄줄’…현대차 전기차에 무슨 일?",
-   "source": "KBS",
-   "summary": "3~4년 전 생산된 현대차의 한 전기차 모델에서 냉각수가 샌다는 차주들 증언이 잇따르고 있습니다. 전기차의 모터나 배터리를 식혀주는 핵심 부품에 문제가 있다는 건데, 이상을 알아차리는 것도 쉽지 않다고 합니다. 곽우진 기자가 취재했습니다....",
-   "url": "https://n.news.naver.com/mnews/article/056/0012318638",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-23",
-   "time": "07:39",
-   "title": "배당락 지나면 주도주 바뀐다…최근 2년간 코스피보다 8.5%p 더 오른 종목은",
-   "source": "파이낸셜",
+   "time": "15:20",
+   "title": "모셔널 로보택시 만난 아틀라스…현대차그룹, 티저 영상 공개",
+   "source": "서울경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B0%B0%EB%8B%B9%EB%9D%BD%20%EC%A7%80%EB%82%98%EB%A9%B4%20%EC%A3%BC%EB%8F%84%EC%A3%BC%20%EB%B0%94%EB%80%90%EB%8B%A4%E2%80%A6%EC%B5%9C%EA%B7%BC%202%EB%85%84%EA%B0%84%20%EC%BD%94%EC%8A%A4%ED%94%BC%EB%B3%B4%EB%8B%A4%208.5%25p%20%EB%8D%94%20%EC%98%A4%EB%A5%B8%20%EC%A2%85%EB%AA%A9%EC%9D%80",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%AA%A8%EC%85%94%EB%84%90%20%EB%A1%9C%EB%B3%B4%ED%83%9D%EC%8B%9C%20%EB%A7%8C%EB%82%9C%20%EC%95%84%ED%8B%80%EB%9D%BC%EC%8A%A4%E2%80%A6%ED%98%84%EB%8C%80%EC%B0%A8%EA%B7%B8%EB%A3%B9%2C%20%ED%8B%B0%EC%A0%80%20%EC%98%81%EC%83%81%20%EA%B3%B5%EA%B0%9C",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-23",
-   "time": "07:07",
-   "title": "친구가 내차 보더니 “너, 성공했구나”…한국인은 벤츠 대신 BMW, 이유있는 배신 [최기성의 허브車]",
+   "time": "15:12",
+   "title": "로보택시 만난 아틀라스...\"문 닫아주고 배웅\"",
+   "source": "YTN",
+   "summary": "현대차그룹은 보스턴 다이내믹스의 인간형 로봇 '아틀라스'가 무인 로보택시를 배웅하는 영상을 공개했습니다. 영상을 보면 아틀라스는 운전석에 놓인 물체에 안전띠가 채워져 있는지 확인한 뒤, 로보택시 문을 닫고 차가 출발하자 손을 흔듭니다....",
+   "url": "https://n.news.naver.com/mnews/article/052/0002450937",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-23",
+   "time": "15:05",
+   "title": "[단독] 정의선 2년 연속 CES 간다... 4대그룹 총수 중 유일",
    "source": "매일경제",
+   "summary": "현대차그룹 사장단 美 총출동 완성차 넘어 부품·물류 수장까지 中 추격에 미래 먹거리 확보 사활 로봇·자율주행서 돌파구 모색 정의선 현대자동차그룹 회장이 내달 미국 라스베이거스에서 열리는 세계 최대 정보기술(IT)·가전 전시회 ‘CES 2027’에...",
+   "url": "https://n.news.naver.com/mnews/article/009/0005781794",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-23",
+   "time": "14:20",
+   "title": "1억원 이상 매도체결 상위 20 종목(코스피)",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%B9%9C%EA%B5%AC%EA%B0%80%20%EB%82%B4%EC%B0%A8%20%EB%B3%B4%EB%8D%94%EB%8B%88%20%E2%80%9C%EB%84%88%2C%20%EC%84%B1%EA%B3%B5%ED%96%88%EA%B5%AC%EB%82%98%E2%80%9D%E2%80%A6%ED%95%9C%EA%B5%AD%EC%9D%B8%EC%9D%80%20%EB%B2%A4%EC%B8%A0%20%EB%8C%80%EC%8B%A0%20BMW%2C%20%EC%9D%B4%EC%9C%A0%EC%9E%88%EB%8A%94%20%EB%B0%B0%EC%8B%A0%20%5B%EC%B5%9C%EA%B8%B0%EC%84%B1%EC%9D%98%20%ED%97%88%EB%B8%8C%E8%BB%8A%5D",
+   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EB%8F%84%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"

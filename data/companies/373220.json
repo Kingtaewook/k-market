@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-15",
-   442500.0
-  ],
-  [
    "2025-12-16",
    418000.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-22",
-   350500.0
+   347000.0
+  ],
+  [
+   "2026-12-23",
+   349500.0
   ]
  ],
  "price": {
-  "close": 350500.0,
-  "r1m": 0.17815126050420171,
-  "r3m": -0.0042613636363636465,
-  "pos52": 0.3049645390070922,
+  "close": 349500.0,
+  "r1m": 0.19283276450511955,
+  "r3m": -0.007102272727272707,
+  "pos52": 0.30023640661938533,
   "hi52": 497500.0,
   "lo52": 286000.0,
-  "vol20": 668130.0,
-  "last_date": "2026-12-22"
+  "vol20": 268677.55,
+  "last_date": "2026-12-23"
  },
  "quarters": [
   {
@@ -1059,12 +1059,12 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 820170.0,
-  "pbr": 4.35,
+  "market_cap_eok": 817830.0,
+  "pbr": 4.34,
   "roe": -0.1225,
   "debt_ratio": 1.7077,
   "op_margin": 0.08460000000000001,
-  "cns_per": -71.02,
+  "cns_per": -70.82,
   "cns_eps": -4935.0,
   "target": 507571.0,
   "recomm": 3.95
@@ -1074,66 +1074,64 @@
  "news": [
   {
    "date": "2026-12-23",
-   "time": "08:11",
-   "title": "LG, 자사주 매입·소각 통한 추가 주주환원 기대…'매수'-유안타",
-   "source": "이데일리",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=LG%2C%20%EC%9E%90%EC%82%AC%EC%A3%BC%20%EB%A7%A4%EC%9E%85%C2%B7%EC%86%8C%EA%B0%81%20%ED%86%B5%ED%95%9C%20%EC%B6%94%EA%B0%80%20%EC%A3%BC%EC%A3%BC%ED%99%98%EC%9B%90%20%EA%B8%B0%EB%8C%80%E2%80%A6%27%EB%A7%A4%EC%88%98%27-%EC%9C%A0%EC%95%88%ED%83%80",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "15:53",
-   "title": "외인 13거래일째 '팔자'…美 반도체 수출규제 여파에 코스피 2%대 급락",
+   "time": "15:43",
+   "title": "기관 1조 쓸어담자 코스피 5220선 회복…외국인은 14일째 '팔자'",
    "source": "한국경제신문",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EC%9D%B8%2013%EA%B1%B0%EB%9E%98%EC%9D%BC%EC%A7%B8%20%27%ED%8C%94%EC%9E%90%27%E2%80%A6%E7%BE%8E%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%88%98%EC%B6%9C%EA%B7%9C%EC%A0%9C%20%EC%97%AC%ED%8C%8C%EC%97%90%20%EC%BD%94%EC%8A%A4%ED%94%BC%202%25%EB%8C%80%20%EA%B8%89%EB%9D%BD",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "15:46",
-   "title": "코스피, 2% 내린 5173 마감…코스닥도 하락",
-   "source": "아시아 경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%202%25%20%EB%82%B4%EB%A6%B0%205173%20%EB%A7%88%EA%B0%90%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EB%8F%84%20%ED%95%98%EB%9D%BD",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "11:29",
-   "title": "코스피, 장중 1%대 약세…삼전닉스, 2~4%대로 낙폭 확대",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%EC%A4%91%201%25%EB%8C%80%20%EC%95%BD%EC%84%B8%E2%80%A6%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4%2C%202~4%25%EB%8C%80%EB%A1%9C%20%EB%82%99%ED%8F%AD%20%ED%99%95%EB%8C%80",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "10:55",
-   "title": "美 대중 반도체 수출규제 강화에 삼전·하닉 '뚝'…코스피 장중 5200선 붕괴 [fn오전",
-   "source": "파이낸셜",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E7%BE%8E%20%EB%8C%80%EC%A4%91%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%88%98%EC%B6%9C%EA%B7%9C%EC%A0%9C%20%EA%B0%95%ED%99%94%EC%97%90%20%EC%82%BC%EC%A0%84%C2%B7%ED%95%98%EB%8B%89%20%27%EB%9A%9D%27%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%9E%A5%EC%A4%91%205200%EC%84%A0%20%EB%B6%95%EA%B4%B4%20%5Bfn%EC%98%A4%EC%A0%84",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B8%B0%EA%B4%80%201%EC%A1%B0%20%EC%93%B8%EC%96%B4%EB%8B%B4%EC%9E%90%20%EC%BD%94%EC%8A%A4%ED%94%BC%205220%EC%84%A0%20%ED%9A%8C%EB%B3%B5%E2%80%A6%EC%99%B8%EA%B5%AD%EC%9D%B8%EC%9D%80%2014%EC%9D%BC%EC%A7%B8%20%27%ED%8C%94%EC%9E%90%27",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-22",
-   "time": "10:38",
-   "title": "오전장 기술적 분석 특징주 B(코스피)",
+   "date": "2026-12-23",
+   "time": "14:47",
+   "title": "공학한림원, 이종호 前 과기부 장관·김동명 LG엔솔 사장 등 신입 정회...",
+   "source": "조선일보",
+   "summary": "3줄 요약 ㆍ학계 52명·산업계 51명 등 일반회원 103명 선정 ㆍ정관 개정으로 외국인 전문가 12명 첫 선출 ㆍ10개월 심사 거쳐 정회원 총 297명 확대 한국공학한림원은 이종호 전 과학기술정보통신부 장관(서울대 교수)과 김동명 LG에너지솔루션...",
+   "url": "https://n.news.naver.com/mnews/article/023/0004017129",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-23",
+   "time": "14:17",
+   "title": "[30대 기업 결산] [LG] 글로벌 현장 누빈 구광모…키워드는 로봇·AI '기술 결집'",
    "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EC%A0%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B30%EB%8C%80%20%EA%B8%B0%EC%97%85%20%EA%B2%B0%EC%82%B0%5D%20%5BLG%5D%20%EA%B8%80%EB%A1%9C%EB%B2%8C%20%ED%98%84%EC%9E%A5%20%EB%88%84%EB%B9%88%20%EA%B5%AC%EA%B4%91%EB%AA%A8%E2%80%A6%ED%82%A4%EC%9B%8C%EB%93%9C%EB%8A%94%20%EB%A1%9C%EB%B4%87%C2%B7AI%20%27%EA%B8%B0%EC%88%A0%20%EA%B2%B0%EC%A7%91%27",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "11:34",
+   "title": "12g 카메라로 지구 첫 촬영…LG이노텍, 우주 장비 진출",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=12g%20%EC%B9%B4%EB%A9%94%EB%9D%BC%EB%A1%9C%20%EC%A7%80%EA%B5%AC%20%EC%B2%AB%20%EC%B4%AC%EC%98%81%E2%80%A6LG%EC%9D%B4%EB%85%B8%ED%85%8D%2C%20%EC%9A%B0%EC%A3%BC%20%EC%9E%A5%EB%B9%84%20%EC%A7%84%EC%B6%9C",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "11:21",
+   "title": "배터리 M&A의 새로운 공식",
+   "source": "헤럴드경제",
+   "summary": "올해 초 LG에너지솔루션이 캐나다 배터리 합작법인 넥스트스타에너지(NextStar Energy) 지분을 인수했다. 스텔란티스와 공동설립한 합작법인을 단독 소유 체제로 전환해 지배력을 강화한 거래로 보인다. 그러나 이번 거래는 단순한 지분율 변화를 넘어...",
+   "url": "https://n.news.naver.com/mnews/article/016/0002740848",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-23",
+   "time": "11:20",
+   "title": "LG이노텍 카메라 모듈, 우주서도 통했다…지구 촬영 성공",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=LG%EC%9D%B4%EB%85%B8%ED%85%8D%20%EC%B9%B4%EB%A9%94%EB%9D%BC%20%EB%AA%A8%EB%93%88%2C%20%EC%9A%B0%EC%A3%BC%EC%84%9C%EB%8F%84%20%ED%86%B5%ED%96%88%EB%8B%A4%E2%80%A6%EC%A7%80%EA%B5%AC%20%EC%B4%AC%EC%98%81%20%EC%84%B1%EA%B3%B5",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
@@ -1142,7 +1140,7 @@
  "code": "373220",
  "name": "LG에너지솔루션",
  "market": "KOSPI",
- "as_of": "2026-12-22",
+ "as_of": "2026-12-23",
  "disclosures": [
   {
    "date": "2026-12-17",
@@ -1176,14 +1174,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-24",
-   -27962.0,
-   89139.0,
-   -58951.0,
-   304500.0,
-   0.0545
-  ],
   [
    "2026-11-25",
    3028.0,
@@ -1335,6 +1325,14 @@
    -3610.0,
    353500.0,
    0.054400000000000004
+  ],
+  [
+   "2026-12-22",
+   13275.0,
+   -3264.0,
+   -9160.0,
+   347000.0,
+   0.0545
   ]
  ],
  "tracked": true
