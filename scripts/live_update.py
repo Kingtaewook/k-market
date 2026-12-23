@@ -9,6 +9,9 @@ GitHub Actions 에서 장중 15분마다(09:05~15:35), 11:02(브리핑), 15:47(�
 옵션
   --brief  10초 브리핑 스냅샷(코스피·상승/하락·테마 등락)도 함께 저장
   --nxt    넥스트레이드 마감 가격 기준 (밤 8시 이후)
+
+실행할 때마다 시세 저장이 끝난 뒤 뉴스 종합(`market_news.py`)도 확인해서, 마지막 수집 후 13분이
+지났으면 주요속보·뉴스 종합을 새로 받는다(실패해도 시세·브리핑 갱신은 그대로 성공).
 """
 from __future__ import annotations
 
@@ -213,6 +216,13 @@ def main():
         save_journal(now, slot, label, rows, kospi, out["brief"])
     save(DATA / "live.json", out, compact=True)
     print("live.json 저장" + (" + 브리핑" if brief else ""))
+    # 뉴스 종합(주요속보 포함)도 장중에 신선하게 — 마지막 수집 후 13분 넘었을 때만 새로 받고,
+    # 뉴스 수집이 실패해도 시세·브리핑 갱신(이미 저장됨)에는 영향이 없게 따로 막는다.
+    try:
+        import market_news
+        market_news.collect_and_save_if_stale(now)
+    except Exception as e:
+        print(f"[뉴스 종합] 건너뜀(시세 갱신은 정상): {e}")
 
 
 if __name__ == "__main__":

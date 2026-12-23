@@ -856,7 +856,7 @@
   function newsMainPane() {
     const MN = MNEWS;
     const items = ((MN && MN.items) || []).filter((n) => n && n.title && n.url);
-    if (!items.length) return `<div class="card"><div class="empty">뉴스 종합 데이터를 아직 받지 못했어요.<br>다음 자동 수집(평일 08:20 · 15:47) 뒤에 표시돼요.</div></div>`;
+    if (!items.length) return `<div class="card"><div class="empty">뉴스 종합 데이터를 아직 받지 못했어요.<br>다음 자동 수집(평일 장중 15분마다 · 08:20 · 15:47) 뒤에 표시돼요.</div></div>`;
     const cats = MN.categories && MN.categories.length ? MN.categories : ["국내시황", "글로벌·미국", "경제·금리", "주요속보"];
     if (newsCat !== "전체" && !cats.includes(newsCat)) newsCat = "전체";
     const inCat = items.filter((n) => newsCat === "전체" || n.category === newsCat)
@@ -926,7 +926,7 @@
   }
   function pageNews() {
     const lede = newsTab === "main"
-      ? "국내 시황 · 글로벌·미국 · 경제·금리 · 주요속보 헤드라인을 하루 두 번 모아 자동 분류해요 (참고용)."
+      ? "국내 시황 · 글로벌·미국 · 경제·금리 · 주요속보 헤드라인을 장중 15분마다·장 전후로 모아 자동 분류해요 (참고용)."
       : "추천 테마 종목 뉴스를 하루 두 번 모아 긍정·보통·악재로 자동 분류해요 (참고용).";
     return `<div class="page-head"><div><h1>뉴스</h1><p class="lede">${lede}</p></div></div>
       <div class="mn-tabs" role="tablist">
@@ -2236,6 +2236,33 @@
     return `${when} · 거래량 <b>${h.vx.toFixed(1)}배</b> · 시가→종가 <b class="up">+${h.rise.toFixed(1)}%</b> · 거래대금 ${bigWon(h.amt)}`;
   };
 
+  // 오른쪽 패널 「오늘 황금봉 TOP 5」 — 오늘(days=0) 키움 수식 황금봉 중 거래가 얇지 않은(thin 아님) 종목을
+  // 거래량 배수(vx) 높은 순으로 종목당 한 줄. 자료는 황금봉 화면과 같은 loadGolden() (회원은 최신 member_data, 아니면 공개 golden.json)
+  const kstDate = () => new Date(Date.now() + 9 * 3600000).toISOString().slice(0, 10);
+  function goldenTop5() {
+    const G = GOLDEN;
+    if (!G || typeof G !== "object" || !Array.isArray(G.rows)) return [];
+    if (G.today && G.today !== kstDate()) return []; // 장 전·휴장일(자료가 전일 기준) 등 오늘 자료가 아직 없음
+    const def = G.def || {};
+    const rows = G.rows.filter((h) => {
+      const d = GOLD_DEF[h.tf] || (def[h.tf] && [def[h.tf].vx, def[h.tf].rise]);
+      return d && h.days === 0 && !h.thin && h.vx >= d[0] && h.rise >= d[1];
+    }).sort((a, b) => b.vx - a.vx);
+    const seen = new Set(), top = [];
+    for (const h of rows) {
+      if (seen.has(h.code)) continue;
+      seen.add(h.code); top.push(h);
+      if (top.length >= 5) break;
+    }
+    return top;
+  }
+  const goldBarLabel = (h) => {
+    const b = String(h.bar || "");
+    if (h.tf === "d") return h.date ? `일봉 · ${+h.date.slice(5, 7)}/${+h.date.slice(8, 10)}` : "일봉";
+    const tf = h.tf === "60" ? "60분봉" : "5분봉";
+    return b.length >= 12 ? `${tf} · ${+b.slice(4, 6)}/${+b.slice(6, 8)} ${b.slice(8, 10)}:${b.slice(10, 12)}` : tf;
+  };
+
   function pageGolden() {
     if (!CAN_SIGNAL()) return `<div class="card empty" style="padding:28px">🟡 황금봉은 <b>관리자가 열어 준 회원</b>만 볼 수 있어요.</div>`;
     if (GOLDEN === null) { GOLDEN = false; loadGolden().then(rerender); }
@@ -2912,26 +2939,36 @@
       .map((tr) => tr.dataset.go.split("/").pop()).slice(0, 30);
   }
   const DOCK_ON = () => window.innerWidth >= 1400;
-  // 오른쪽 관심 종목 패널(넓은 화면) + 맨 아래 지수 바
+  // 오른쪽 패널(넓은 화면): 오늘 황금봉 TOP 5 + 맨 아래 지수 바
   function renderDock() {
     if (!$app) return;
     let p = document.getElementById("watch-dock");
-    if (!p) {
-      p = document.createElement("aside"); p.id = "watch-dock"; document.body.appendChild(p);
-      p.addEventListener("click", (e) => { if (e.target.closest("[data-dock-login]")) openAuth("login"); });
+    if (!p) { p = document.createElement("aside"); p.id = "watch-dock"; document.body.appendChild(p); }
+    // 자료는 황금봉 화면과 같은 곳(loadGolden)에서 — 회원은 최신 member_data, 아니면 공개 data/golden.json
+    if (GOLDEN === null && DOCK_ON()) {
+      GOLDEN = false;
+      loadGolden().then(() => { if (location.hash.startsWith("#/golden")) rerender(); else renderDock(); })
+        .catch(() => { GOLDEN = "none"; renderDock(); });
     }
     let body;
-    if (!SB) body = `<div class="dock-empty">관심 종목 기능은 준비 중이에요</div>`;
-    else if (!USER) body = `<div class="dock-empty">로그인하면 관심 종목이<br>여기에 모여요<br><button class="btn primary" data-dock-login style="margin-top:12px">로그인</button></div>`;
-    else if (!CAN_SEE()) body = `<div class="dock-empty">관리자 승인 후<br>관심 종목을 쓸 수 있어요</div>`;
-    else if (!MYCACHE) { body = `<div class="dock-empty">불러오는 중…</div>`; if (DOCK_ON()) loadMine().then(renderDock).catch(() => {}); }
-    else if (!MYCACHE.watch.length) body = `<div class="dock-empty">시장 탭에서 ♥를 누르면<br>여기에 추가돼요</div>`;
-    else body = MYCACHE.watch.map((w) => {
-      const q = priceOf(w.code), base = isNum(q.close) && isNum(q.chg) ? q.close / (1 + q.chg) : null;
-      return `<div class="dock-row" data-go="#/company/${w.code}">${logoMark(w.code, w.name)}<div class="dn">${esc(w.name)}${(WARNS[w.code] || []).length ? ` <span class="wdot" title="${esc(WARNS[w.code].join(", "))}">⚠</span>` : ""}</div>
-        <div class="r"><div class="num dp" data-px="${w.code}">${won(q.close)}원</div><div class="num ${cls(q.chg)} dc">${isNum(base) ? signWon(q.close - base).replace("원", "") : ""} (${pct(q.chg, 1)})</div></div></div>`;
-    }).join("");
-    p.innerHTML = `<div class="dock-head"><b>관심 종목</b>${MYCACHE?.watch?.length ? `<span class="muted">${MYCACHE.watch.length}</span>` : ""}<a class="more" href="#/my">전체 →</a></div><div class="dock-list">${body}</div>`;
+    if (GOLDEN === null || GOLDEN === false) body = `<div class="dock-empty">불러오는 중…</div>`;
+    else {
+      const top = goldenTop5();
+      if (!top.length) body = `<div class="dock-empty">오늘 포착된 황금봉이 아직 없어요</div>`;
+      else body = top.map((h) => {
+        const q = ALL[h.code] || MK.stocks?.[h.code] || {};
+        const now = isNum(q.close) ? q.close : h.c;
+        const chg = isNum(q.chg) ? q.chg : (isNum(h.vs) ? h.vs / 100 : null);
+        return `<div class="dock-row gdock-row" data-go="#/company/${h.code}" title="${esc(`${h.name} (${h.code}) · ${goldBarLabel(h)} · 거래량 ${h.vx.toFixed(1)}배 · 시가→종가 +${h.rise.toFixed(1)}% · 거래대금 ${bigWon(h.amt)}`)}">
+          ${logoMark(h.code, h.name)}
+          <div class="dn"><div class="gdn-top"><span class="nm">${esc(h.name)}</span><span class="code num">${esc(h.code)}</span></div>
+            <div class="gdn-sub"><b class="num vx">${h.vx >= 100 ? h.vx.toFixed(0) : h.vx.toFixed(1)}배</b><span class="bar">${esc(goldBarLabel(h))}</span></div></div>
+          <div class="r"><div class="num dp" data-px="${h.code}">${won(now)}원</div><div class="num ${cls(chg)} dc">${isNum(chg) ? pct(chg, 2) : "–"}</div></div>
+        </div>`;
+      }).join("");
+    }
+    const stamp = GOLDEN && typeof GOLDEN === "object" ? String(GOLDEN.updated_at || "").slice(11, 16) : "";
+    p.innerHTML = `<div class="dock-head"><b>오늘 황금봉 TOP 5</b>${stamp ? `<span class="muted num" style="font-size:11.5px">${esc(stamp)} 기준</span>` : ""}<a class="more" href="#/golden">전체 →</a></div><div class="dock-list">${body}</div>`;
     // 맨 아래 지수 바
     let t = document.getElementById("ticker");
     if (!t) { t = document.createElement("div"); t.id = "ticker"; document.body.appendChild(t); }

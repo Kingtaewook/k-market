@@ -686,6 +686,19 @@ body.locked .nav, body.locked .status, body.locked #tabbar { display: none !impo
   .dock-row .dp { font-size: 14px; font-weight: 700; padding: 1px 4px; border-radius: 6px; }
   .dock-row .dc { font-size: 12px; }
   .dock-empty { text-align: center; color: var(--ink-3); font-size: 13.5px; padding: 40px 10px; line-height: 1.6; }
+  /* 오늘 황금봉 TOP 5 */
+  .gdock-row { gap: 9px; }
+  .gdock-row .logo { flex: none; width: 28px; height: 28px; font-size: 12px; }
+  .gdock-row .dn { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 1px; overflow: hidden; }
+  .gdock-row .gdn-top { display: flex; align-items: baseline; gap: 5px; min-width: 0; }
+  .gdock-row .gdn-top .nm { min-width: 0; font-size: 13.5px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .gdock-row .gdn-top .code { flex: none; font-size: 10.5px; font-weight: 600; color: var(--ink-3); }
+  .gdock-row .gdn-sub { display: flex; align-items: baseline; gap: 5px; min-width: 0; font-size: 11px; color: var(--ink-3); white-space: nowrap; }
+  .gdock-row .gdn-sub .vx { flex: none; font-weight: 700; color: var(--warn); }
+  .gdock-row .gdn-sub .bar { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+  .gdock-row .r { flex: none; text-align: right; white-space: nowrap; }
+  .gdock-row .dp { font-size: 13px; font-weight: 700; padding: 0; }
+  .gdock-row .dc { font-size: 12px; font-weight: 700; }
 }
 
 #ticker { position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; height: 34px; display: flex; align-items: center; gap: 22px; padding: 0 20px;
