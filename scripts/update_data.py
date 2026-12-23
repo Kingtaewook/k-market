@@ -923,11 +923,11 @@ def main():
         print(f"  [뉴스 종합] 실패: {e}")
         failures.append({"code": "*", "step": "뉴스 종합", "error": str(e)[:200]})
 
-    # ---- 60분봉 매수 타점 — 장 마감 뒤에만 확인(45분 쿨다운은 스캐너가 판단). 실패해도 전체 갱신에 영향 없음
+    # ---- 60분봉 매수 타점 — 장 마감 뒤에만 확인(force: 장 마감 확정 데이터로 한 번 더). 실패해도 전체 갱신에 영향 없음
     if not morning:
         try:
             import screen_entry
-            screen_entry.collect_and_save_if_stale(now)
+            screen_entry.collect_and_save_if_stale(now, force=True)
         except Exception as e:
             print(f"  [타점] 건너뜀(전체 갱신은 정상): {e}")
 

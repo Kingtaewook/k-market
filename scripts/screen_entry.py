@@ -500,14 +500,15 @@ def run_scan(now=None, save_file=True):
     return out
 
 
-def collect_and_save_if_stale(now=None):
+def collect_and_save_if_stale(now=None, force=False):
     """자동 갱신용 — 마지막 스캔이 쿨다운(45분)보다 오래됐을 때만 다시 스캔해 data/entry.json 저장.
+    force=True 면 장 마감(close) 뒤 한 번 더 — 쿨다운을 건너뛰고 마감 확정 데이터로 스캔한다.
     실패해도 호출한 쪽(시세·황금봉·뉴스 갱신)을 막지 않도록 호출부에서 try/except 로 감싼다."""
     now = now or dt.datetime.now(KST)
     if now.tzinfo is None:
         now = now.replace(tzinfo=KST)
     cur = load(ENTRY, {}) or {}
-    if cur.get("as_of"):
+    if not force and cur.get("as_of"):
         try:
             t = dt.datetime.fromisoformat(str(cur["as_of"]))
             if t.tzinfo is None:
