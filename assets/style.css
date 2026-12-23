@@ -992,3 +992,60 @@ footer a { color: var(--accent); }
   .sig-r { min-width: 66px; }
   .sig-r > b { font-size: 14.5px; }
 }
+
+/* ---------- 뉴스 종합 (「종합」 기본 탭 · 토스증권 톤) ---------- */
+.mn-tabs { display: inline-flex; gap: 4px; background: var(--surface-2); border: 1px solid var(--line); border-radius: 999px; padding: 4px; margin-bottom: 16px; }
+.mn-tabs button { border: 0; background: none; padding: 8px 22px; border-radius: 999px; font: inherit; font-weight: 700; font-size: 14px; color: var(--ink-3); cursor: pointer; }
+.mn-tabs button.on { background: var(--surface); color: var(--ink); box-shadow: 0 1px 4px rgba(16, 24, 40, .12); }
+.mn-chips { margin-bottom: 14px; }
+.mn-mood { margin-bottom: 16px; }
+.mn-cat { display: inline-flex; align-items: center; padding: 2px 8px; border-radius: 6px; font-size: 11.5px; font-weight: 700; background: var(--surface-2); color: var(--ink-2); border: 1px solid var(--line); white-space: nowrap; }
+.mn-cat[data-cat="국내시황"] { background: var(--accent-soft); color: var(--accent); border-color: transparent; }
+.mn-cat[data-cat="글로벌·미국"] { background: var(--down-soft); color: var(--down); border-color: transparent; }
+.mn-cat[data-cat="경제·금리"] { background: var(--warn-soft); color: var(--warn); border-color: transparent; }
+.mn-cat[data-cat="주요속보"] { background: var(--up-soft); color: var(--up); border-color: transparent; }
+.mn-when { margin-left: auto; font-size: 12px; color: var(--ink-3); flex: none; }
+.mn-hero-grid { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); gap: 14px; margin-bottom: 16px; align-items: stretch; }
+.mn-hero { display: flex; flex-direction: column; gap: 10px; padding: 22px 24px; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); box-shadow: var(--shadow); color: inherit; text-decoration: none; min-width: 0; }
+.mn-hero[href]:hover { border-color: var(--accent); }
+.mn-hero-top, .mn-mini-top { display: flex; align-items: center; gap: 8px; }
+.mn-hero-ttl { font-size: 22px; font-weight: 800; line-height: 1.38; letter-spacing: -.02em; word-break: keep-all; }
+.mn-hero-sum { font-size: 14px; color: var(--ink-2); line-height: 1.62; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.mn-hero-meta { margin-top: auto; display: flex; align-items: center; gap: 8px; font-size: 12.5px; color: var(--ink-3); padding-top: 4px; }
+.mn-go { margin-left: auto; color: var(--accent); font-weight: 700; }
+.mn-side { display: grid; grid-template-rows: repeat(3, minmax(0, 1fr)); gap: 10px; min-width: 0; }
+.mn-mini { display: flex; flex-direction: column; gap: 5px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); color: inherit; text-decoration: none; min-width: 0; }
+.mn-mini[href]:hover { border-color: var(--accent); }
+.mn-mini-ttl { font-size: 14.5px; font-weight: 700; line-height: 1.42; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; word-break: keep-all; }
+.mn-mini-meta { margin-top: auto; display: flex; align-items: center; gap: 6px; font-size: 12px; color: var(--ink-3); }
+.mn-listcard { padding: 18px 20px 14px; }
+.mn-list { display: grid; }
+.mn-item { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 12px; align-items: center; padding: 14px 2px; border-bottom: 1px solid var(--line); color: inherit; text-decoration: none; }
+.mn-item:last-child { border-bottom: 0; }
+.mn-item[href]:hover .mn-item-ttl { color: var(--accent); }
+.mn-item-top { display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--ink-3); }
+.mn-item-ttl { font-size: 16px; font-weight: 700; line-height: 1.45; margin: 5px 0 3px; word-break: keep-all; }
+.mn-item-sum { font-size: 13.5px; color: var(--ink-2); line-height: 1.55; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.mn-item-side { flex: none; }
+.mn-note { font-size: 12px; margin-top: 16px; line-height: 1.6; }
+.mn-hero.locked, .mn-mini.locked, .mn-item.locked { background: repeating-linear-gradient(-45deg, var(--surface), var(--surface) 8px, var(--surface-2) 8px, var(--surface-2) 16px); }
+.mn-subseg { margin-bottom: 12px; }
+@media (max-width: 900px) {
+  .mn-hero-grid { grid-template-columns: 1fr; }
+  .mn-side { grid-template-rows: none; grid-template-columns: 1fr; }
+  .mn-hero-ttl { font-size: 20px; }
+  .mn-listcard { background: transparent; border: 0; box-shadow: none; padding: 0; }
+  .mn-listcard .card-head { padding: 0 2px; }
+}
+@media (max-width: 560px) {
+  .mn-tabs { display: flex; }
+  .mn-tabs button { flex: 1; padding: 9px 0; }
+  .mn-hero { padding: 18px 16px; }
+  .mn-hero-ttl { font-size: 19px; }
+  .mn-hero-sum { font-size: 13.5px; -webkit-line-clamp: 2; }
+  .mn-mini { padding: 12px; }
+  .mn-item { gap: 8px; padding: 13px 2px; }
+  .mn-item-ttl { font-size: 15.5px; }
+  .mn-item-sum { font-size: 13px; }
+  .mn-go { display: none; }
+}

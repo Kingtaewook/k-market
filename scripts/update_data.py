@@ -914,6 +914,15 @@ def main():
     tn["auto_as_of"] = today
     save(DATA / "theme_news.json", tn)
 
+    # ---- 뉴스 종합(국내시황 · 글로벌·미국 · 경제·금리 · 주요속보) — 하루 두 번(news · close)
+    #      실패해도 시세·테마 뉴스 갱신 전체가 멈추지 않도록 따로 막는다.
+    try:
+        import market_news
+        market_news.collect_and_save(now)
+    except Exception as e:
+        print(f"  [뉴스 종합] 실패: {e}")
+        failures.append({"code": "*", "step": "뉴스 종합", "error": str(e)[:200]})
+
     if not morning:
         dates = [s.get("last_date") for s in stocks.values() if s.get("last_date")]
         breadth = {"up": sum(1 for v in allrows.values() if (v.get("chg") or 0) > 0),

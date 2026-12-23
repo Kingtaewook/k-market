@@ -16,7 +16,7 @@
     return cache[path];
   }
 
-  let CFG, MK, LIST, NEWS, ALL = {}, GROUPS = null, US = null;
+  let CFG, MK, LIST, NEWS, ALL = {}, GROUPS = null, US = null, MNEWS = null;
   const CODE2THEMES = {};
   let SB = null, USER = null, MYCACHE = null;
   const $app = document.getElementById("app");
@@ -788,8 +788,25 @@
   }
 
   // ------------------------------------------------------------ 뉴스
-  let newsFilter = "전체", newsTone = "전체", newsTab = "auto", newsLimit = 20;
+  // newsTab: 종합(기본) · 테마별  /  테마별 탭은 기존 theme_news.json(자동 수집+핵심 뉴스) 그대로
+  let newsTab = "main";
+  let newsCat = "전체", newsToneMain = "전체", newsLimitMain = 12;
+  let newsFilter = "전체", newsTone = "전체", newsSub = "auto", newsLimit = 20;
   const toneOf = (imp) => (imp === "긍정" ? "긍정" : imp === "주의" || imp === "부정" ? "악재" : "보통");
+  const toneCount = (items) => { const c = { 긍정: 0, 보통: 0, 악재: 0 }; items.forEach((n) => c[toneOf(n.impact)]++); return c; };
+  const moodOf = (cnt) => (cnt.긍정 > cnt.악재 ? ["긍정 우세", "up"] : cnt.악재 > cnt.긍정 ? ["악재 우세", "down"] : ["팽팽", ""]);
+  const mnewsWhen = (n) => {
+    const iso = n.datetime || n.date || "";
+    const day = iso.slice(0, 10), t = n.time || iso.slice(11, 16);
+    if (!day) return "";
+    const today = new Date(Date.now() + 9 * 3600000).toISOString().slice(0, 10);
+    const yday = new Date(Date.parse(today + "T00:00:00Z") - 86400000).toISOString().slice(0, 10);
+    if (day === today) return `오늘 ${t}`.trim();
+    if (day === yday) return `어제 ${t}`.trim();
+    return `${+day.slice(5, 7)}월 ${+day.slice(8, 10)}일 ${t}`.trim();
+  };
+  const mnewsStamp = (iso) => { if (!iso) return ""; const d = iso.slice(0, 10), t = iso.slice(11, 16); return `${+d.slice(5, 7)}.${+d.slice(8, 10)} ${t}`; };
+  const mnCatTag = (cat) => (cat ? `<span class="mn-cat" data-cat="${esc(cat)}">${esc(cat)}</span>` : "");
   const dayLabel = (d) => { const n = daysSince(d); return n === 0 ? "오늘" : n === 1 ? "어제" : d ? `${+d.slice(5, 7)}월 ${+d.slice(8, 10)}일` : "날짜 없음"; };
   function newsCards(items, opts = {}) {
     if (!items.length) return `<div class="empty">조건에 맞는 뉴스가 없어요.</div>`;
@@ -807,7 +824,78 @@
         <div class="nsrc">${esc(n.source || "")}</div></a>`;
     }).join("")}</div>`;
   }
-  function pageNews() {
+  function mnHero(n) {
+    const cat = mnCatTag(n.category);
+    if (posLocked(n.impact)) return `<div class="mn-hero t-${toneOf(n.impact)} locked">
+      <div class="mn-hero-top">${cat}<span class="mn-when num">${esc(mnewsWhen(n))}</span></div>
+      <div class="mn-hero-ttl">${posLockHTML(n.impact)}</div>
+      <div class="mn-hero-meta">${sentBadge(n.impact)}<span>${esc(n.source || "")}</span></div></div>`;
+    return `<a class="mn-hero t-${toneOf(n.impact)}" href="${esc(n.url)}" target="_blank" rel="noopener">
+      <div class="mn-hero-top">${cat}<span class="mn-when num">${esc(mnewsWhen(n))}</span></div>
+      <div class="mn-hero-ttl">${esc(n.title)}</div>
+      ${n.summary ? `<div class="mn-hero-sum">${esc(n.summary)}</div>` : ""}
+      <div class="mn-hero-meta">${sentBadge(n.impact)}<span>${esc(n.source || "")}</span><span class="mn-go">원문 보기 ↗</span></div></a>`;
+  }
+  function mnMini(n) {
+    if (posLocked(n.impact)) return `<div class="mn-mini t-${toneOf(n.impact)} locked">
+      <div class="mn-mini-top">${mnCatTag(n.category)}<span class="mn-when num">${esc(mnewsWhen(n))}</span></div>
+      <div class="mn-mini-ttl">${posLockHTML(n.impact)}</div>
+      <div class="mn-mini-meta">${sentBadge(n.impact)}<span>${esc(n.source || "")}</span></div></div>`;
+    return `<a class="mn-mini t-${toneOf(n.impact)}" href="${esc(n.url)}" target="_blank" rel="noopener">
+      <div class="mn-mini-top">${mnCatTag(n.category)}<span class="mn-when num">${esc(mnewsWhen(n))}</span></div>
+      <div class="mn-mini-ttl">${esc(n.title)}</div>
+      <div class="mn-mini-meta">${sentBadge(n.impact)}<span>${esc(n.source || "")}</span></div></a>`;
+  }
+  function mnItem(n) {
+    const top = `<div class="mn-item-top">${mnCatTag(n.category)}<span>${esc(n.source || "")}</span><span class="num">${esc(mnewsWhen(n))}</span></div>`;
+    if (posLocked(n.impact)) return `<div class="mn-item t-${toneOf(n.impact)} locked"><div class="mn-item-main">${top}${posLockHTML(n.impact)}</div><div class="mn-item-side">${sentBadge(n.impact)}</div></div>`;
+    return `<a class="mn-item t-${toneOf(n.impact)}" href="${esc(n.url)}" target="_blank" rel="noopener">
+      <div class="mn-item-main">${top}<div class="mn-item-ttl">${esc(n.title)}</div>${n.summary ? `<div class="mn-item-sum">${esc(n.summary)}</div>` : ""}</div>
+      <div class="mn-item-side">${sentBadge(n.impact)}</div></a>`;
+  }
+  function newsMainPane() {
+    const MN = MNEWS;
+    const items = ((MN && MN.items) || []).filter((n) => n && n.title && n.url);
+    if (!items.length) return `<div class="card"><div class="empty">뉴스 종합 데이터를 아직 받지 못했어요.<br>다음 자동 수집(평일 08:20 · 15:47) 뒤에 표시돼요.</div></div>`;
+    const cats = MN.categories && MN.categories.length ? MN.categories : ["국내시황", "글로벌·미국", "경제·금리", "주요속보"];
+    if (newsCat !== "전체" && !cats.includes(newsCat)) newsCat = "전체";
+    const inCat = items.filter((n) => newsCat === "전체" || n.category === newsCat)
+      .sort((a, b) => (b.datetime || "").localeCompare(a.datetime || ""));
+    const cnt = toneCount(inCat);
+    const tot = cnt.긍정 + cnt.보통 + cnt.악재;
+    const [mood, moodCls] = moodOf(cnt);
+    const matchTone = (n) => newsToneMain === "전체" || toneOf(n.impact) === newsToneMain;
+    let hero = null, side = [], rest = [], shownCount = 0, listLabel = "최신순";
+    if (newsCat === "전체") {
+      // 종합은 카테고리 골고루: 히어로=국내시황 최신, 사이드=나머지 카테고리 최신 1건씩, 목록=카테고리 번갈아
+      const groups = cats.map((c) => inCat.filter((n) => n.category === c && matchTone(n)));
+      shownCount = groups.reduce((a, g) => a + g.length, 0);
+      const hi = groups.findIndex((g) => g.length);
+      if (hi >= 0) {
+        hero = groups[hi][0];
+        side = groups.map((g, i) => (i === hi ? null : g[0])).filter(Boolean).slice(0, 3);
+        const qs = groups.map((g) => g.slice(1));
+        while (qs.some((q) => q.length)) for (const q of qs) if (q.length) rest.push(q.shift());
+        listLabel = "카테고리 골고루 · 최신순";
+      }
+    } else {
+      const fl = inCat.filter(matchTone);
+      shownCount = fl.length;
+      hero = fl[0] || null; side = fl.slice(1, 4); rest = fl.slice(4);
+    }
+    return `<div class="hscroll chips mn-chips">${["전체", ...cats].map((c) => `<button class="chip ${c === newsCat ? "on" : ""}" data-ncat="${esc(c)}">${esc(c)}</button>`).join("")}</div>
+      <div class="card nmood mn-mood">
+        <div class="nmood-top"><div><div class="label">${newsCat === "전체" ? "전체" : esc(newsCat)} 뉴스 분위기</div><b class="${moodCls}">${mood}</b></div><span class="muted num" style="font-size:12.5px">${tot}건 · ${esc(mnewsStamp(MN.updated_at || MN.as_of))} 수집</span></div>
+        ${tot ? `<div class="sent-bar" style="height:12px;border-radius:6px"><i class="p" style="flex:${cnt.긍정}"></i><i class="m" style="flex:${cnt.보통}"></i><i class="n" style="flex:${cnt.악재}"></i></div>` : ""}
+        <div class="tone-btns">${[["전체", tot, ""], ["긍정", cnt.긍정, "up"], ["보통", cnt.보통, ""], ["악재", cnt.악재, "down"]].map(([k, v, c]) => `<button class="tone ${newsToneMain === k ? "on" : ""}" data-mtone="${k}"><span>${k}</span><b class="num ${c}">${v}</b></button>`).join("")}</div>
+      </div>
+      ${hero ? `<div class="mn-hero-grid">${mnHero(hero)}${side.length ? `<div class="mn-side">${side.map(mnMini).join("")}</div>` : ""}</div>
+        ${rest.length ? `<div class="card mn-listcard"><div class="card-head"><h2>최신 뉴스</h2><span class="muted" style="font-size:12.5px">${listLabel} · ${shownCount}건</span></div>
+          <div class="mn-list">${rest.slice(0, newsLimitMain).map(mnItem).join("")}</div>
+          ${rest.length > newsLimitMain ? `<button class="btn" style="width:100%;margin-top:12px" id="mnews-more">더 보기 (${newsLimitMain}/${rest.length})</button>` : ""}</div>` : ""}` : `<div class="card"><div class="empty">조건에 맞는 뉴스가 없어요.</div></div>`}
+      <p class="muted mn-note">※ 제목 키워드 기반 자동 분류이며 참고용입니다. 기사 전문은 원문 링크에서 확인하세요.</p>`;
+  }
+  function newsThemePane() {
     const themes = CFG.themes.map((t) => t.name);
     const inTheme = (n) => newsFilter === "전체" || n.theme === newsFilter;
     const curatedAll = (NEWS?.curated || []).filter(inTheme).sort((a, b) => (b.date || "").localeCompare(a.date || ""));
@@ -816,21 +904,19 @@
       .filter(inTheme).filter((n) => (seen.has(n.title) ? false : seen.add(n.title)))
       .sort((a, b) => `${b.date}${b.time || ""}`.localeCompare(`${a.date}${a.time || ""}`));
     const both = [...autoAll, ...curatedAll];
-    const cnt = { 긍정: 0, 보통: 0, 악재: 0 };
-    both.forEach((n) => cnt[toneOf(n.impact)]++);
+    const cnt = toneCount(both);
     const byTone = (l) => (newsTone === "전체" ? l : l.filter((n) => toneOf(n.impact) === newsTone));
     const auto = byTone(autoAll), curated = byTone(curatedAll);
     const tot = cnt.긍정 + cnt.보통 + cnt.악재;
-    const mood = cnt.긍정 > cnt.악재 ? ["긍정 우세", "up"] : cnt.악재 > cnt.긍정 ? ["악재 우세", "down"] : ["팽팽", ""];
-    return `<div class="page-head"><div><h1>뉴스</h1><p class="lede">추천 테마 종목 뉴스를 하루 두 번 모아 긍정·보통·악재로 자동 분류해요 (참고용).</p></div></div>
-      <div class="hscroll chips">${["전체", ...themes].map((t) => `<button class="chip ${t === newsFilter ? "on" : ""}" data-nf="${esc(t)}">${esc(t)}</button>`).join("")}</div>
+    const [mood, moodCls] = moodOf(cnt);
+    return `<div class="hscroll chips">${["전체", ...themes].map((t) => `<button class="chip ${t === newsFilter ? "on" : ""}" data-nf="${esc(t)}">${esc(t)}</button>`).join("")}</div>
       <div class="card nmood">
-        <div class="nmood-top"><div><div class="label">${newsFilter === "전체" ? "전체" : esc(newsFilter)} 뉴스 분위기</div><b class="${mood[1]}">${mood[0]}</b></div><span class="muted num" style="font-size:12.5px">${tot}건 · ${esc(NEWS?.auto_as_of || "")} 수집</span></div>
+        <div class="nmood-top"><div><div class="label">${newsFilter === "전체" ? "전체" : esc(newsFilter)} 뉴스 분위기</div><b class="${moodCls}">${mood}</b></div><span class="muted num" style="font-size:12.5px">${tot}건 · ${esc(NEWS?.auto_as_of || "")} 수집</span></div>
         ${tot ? `<div class="sent-bar" style="height:12px;border-radius:6px"><i class="p" style="flex:${cnt.긍정}"></i><i class="m" style="flex:${cnt.보통}"></i><i class="n" style="flex:${cnt.악재}"></i></div>` : ""}
         <div class="tone-btns">${[["전체", tot, ""], ["긍정", cnt.긍정, "up"], ["보통", cnt.보통, ""], ["악재", cnt.악재, "down"]].map(([k, v, c]) => `<button class="tone ${newsTone === k ? "on" : ""}" data-nt="${k}"><span>${k}</span><b class="num ${c}">${v}</b></button>`).join("")}</div>
       </div>
-      <div class="seg"><button class="${newsTab === "auto" ? "on" : ""}" data-ntab="auto">자동 수집 <b class="num">${auto.length}</b></button><button class="${newsTab === "cur" ? "on" : ""}" data-ntab="cur">핵심 뉴스 <b class="num">${curated.length}</b></button></div>
-      <div class="ncols show-${newsTab}">
+      <div class="seg mn-subseg"><button class="${newsSub === "auto" ? "on" : ""}" data-nsub="auto">자동 수집 <b class="num">${auto.length}</b></button><button class="${newsSub === "cur" ? "on" : ""}" data-nsub="cur">핵심 뉴스 <b class="num">${curated.length}</b></button></div>
+      <div class="ncols show-${newsSub}">
         <div class="card ncol-auto"><div class="card-head"><h2>자동 수집 뉴스</h2><span class="muted" style="font-size:12.5px">최신순 · ${auto.length}건</span></div>
           ${autoAll.length ? newsCards(auto.slice(0, newsLimit), { group: true }) : `<div class="empty">다음 자동 수집 후 표시돼요.</div>`}
           ${auto.length > newsLimit ? `<button class="btn" style="width:100%;margin-top:12px" id="news-more">더 보기 (${newsLimit}/${auto.length})</button>` : ""}</div>
@@ -838,7 +924,17 @@
           ${newsCards(curated)}</div>
       </div>`;
   }
-
+  function pageNews() {
+    const lede = newsTab === "main"
+      ? "국내 시황 · 글로벌·미국 · 경제·금리 · 주요속보 헤드라인을 하루 두 번 모아 자동 분류해요 (참고용)."
+      : "추천 테마 종목 뉴스를 하루 두 번 모아 긍정·보통·악재로 자동 분류해요 (참고용).";
+    return `<div class="page-head"><div><h1>뉴스</h1><p class="lede">${lede}</p></div></div>
+      <div class="mn-tabs" role="tablist">
+        <button class="${newsTab === "main" ? "on" : ""}" data-ntab="main" role="tab" aria-selected="${newsTab === "main"}">종합</button>
+        <button class="${newsTab === "theme" ? "on" : ""}" data-ntab="theme" role="tab" aria-selected="${newsTab === "theme"}">테마별</button>
+      </div>
+      ${newsTab === "main" ? newsMainPane() : newsThemePane()}`;
+  }
   // ------------------------------------------------------------ 주도 테마·업종 (네이버 테마 전체)
   function groupLeaders(g, n = 3) {
     return (g.codes || []).map((c) => ({ code: c, name: nameOf(c), chg: ALL[c]?.chg, amount: ALL[c]?.amount }))
@@ -2629,11 +2725,15 @@
       document.querySelectorAll("[data-range]").forEach((b) => b.addEventListener("click", () => { chartRange = b.dataset.range; rerender(); }));
     }
     if (page === "news") {
+      document.querySelectorAll("[data-ntab]").forEach((b) => b.addEventListener("click", () => { newsTab = b.dataset.ntab; rerender(); }));
+      document.querySelectorAll("[data-ncat]").forEach((b) => b.addEventListener("click", () => { newsCat = b.dataset.ncat; newsLimitMain = 12; rerender(); }));
+      document.querySelectorAll("[data-mtone]").forEach((b) => b.addEventListener("click", () => { newsToneMain = b.dataset.mtone; newsLimitMain = 12; rerender(); }));
+      document.getElementById("mnews-more")?.addEventListener("click", () => { newsLimitMain += 12; rerender(); });
       document.querySelectorAll("[data-nf]").forEach((b) => b.addEventListener("click", () => { newsFilter = b.dataset.nf; newsLimit = 20; rerender(); }));
       document.querySelectorAll("[data-nt]").forEach((b) => b.addEventListener("click", () => { newsTone = b.dataset.nt; newsLimit = 20; rerender(); }));
-      document.querySelectorAll("[data-ntab]").forEach((b) => b.addEventListener("click", () => { newsTab = b.dataset.ntab; rerender(); }));
+      document.querySelectorAll("[data-nsub]").forEach((b) => b.addEventListener("click", () => { newsSub = b.dataset.nsub; rerender(); }));
       document.getElementById("news-more")?.addEventListener("click", () => { newsLimit += 20; rerender(); });
-      document.querySelector(".chip.on[data-nf]")?.scrollIntoView({ block: "nearest", inline: "center" });
+      document.querySelector(".chip.on[data-nf], .chip.on[data-ncat]")?.scrollIntoView({ block: "nearest", inline: "center" });
     }
     if (!window.__kmKeepScroll) window.scrollTo(0, 0);
   }
@@ -2652,7 +2752,7 @@
     let all;
     let live;
     let warn;
-    [CFG, MK, LIST, NEWS, all, GROUPS, live, warn, US] = await Promise.all([getJSON("config.json"), getJSON("market.json"), getJSON("stocks.json"), getJSON("theme_news.json"), getJSON("market_all.json"), getJSON("groups.json"), getJSON("live.json"), getJSON("warnings.json"), getJSON("us_market.json")]);
+    [MNEWS, CFG, MK, LIST, NEWS, all, GROUPS, live, warn, US] = await Promise.all([getJSON("market_news.json"), getJSON("config.json"), getJSON("market.json"), getJSON("stocks.json"), getJSON("theme_news.json"), getJSON("market_all.json"), getJSON("groups.json"), getJSON("live.json"), getJSON("warnings.json"), getJSON("us_market.json")]);
     WARNS = warn?.w || {};
     (GROUPS?.themes || []).forEach((g) => (g.codes || []).forEach((c) => (CODE2THEMES[c] ||= []).push(g)));
     Object.values(CODE2THEMES).forEach((l) => l.sort((a, b) => b.chg - a.chg));
