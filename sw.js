@@ -1,12 +1,21 @@
 // 앱 껍데기는 캐시, 데이터는 항상 네트워크 우선 (오프라인이면 마지막 데이터)
-const CACHE = "kmarket-v43";
-const SHELL = ["./", "index.html", "assets/style.css?v=43", "assets/app.js?v=43", "assets/config.js?v=43", "manifest.webmanifest", "assets/icon-192.png"];
-self.addEventListener("install", (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting())); });
-self.addEventListener("activate", (e) => { e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim())); });
+const CACHE = "kmarket-v44";
+const SHELL = ["./", "index.html", "assets/style.css?v=44", "assets/app.js?v=44", "assets/config.js?v=44", "manifest.webmanifest", "assets/icon-192.png"];
+self.addEventListener("install", (e) => {
+  // 설치할 때는 HTTP 캐시를 건너뛰고(reload) 새 껍데기를 담는다 — 배포 직후 옛 파일이 새 캐시에 들어가는 일 방지
+  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL.map((u) => new Request(u, { cache: "reload" })))).then(() => self.skipWaiting()));
+});
+self.addEventListener("activate", (e) => {
+  // 새 버전이 바로 활성화되고, 구버전 캐시(kmarket-v43 등)는 지운다
+  e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim()));
+});
 self.addEventListener("fetch", (e) => {
   const u = new URL(e.request.url);
   if (e.request.method !== "GET" || u.origin !== location.origin) return;
-  e.respondWith(fetch(e.request).then((r) => {
+  // 껍데기(HTML·CSS·JS)는 HTTP 캐시(max-age 10분)를 건너뛰고 서버에 새로 물어본다 — 배포 직후에도 바로 새 버전이 보이도록
+  const shell = e.request.mode === "navigate" || /\.(?:html|css|js|webmanifest)$/.test(u.pathname) || u.pathname.endsWith("/");
+  const req = shell ? new Request(e.request, { cache: "no-cache" }) : e.request;
+  e.respondWith(fetch(req).then((r) => {
     if (r.ok) { const copy = r.clone(); caches.open(CACHE).then((c) => c.put(e.request, copy)); }
     return r;
   }).catch(() => caches.match(e.request)));

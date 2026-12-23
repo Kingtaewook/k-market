@@ -320,9 +320,9 @@
       <thead><tr><th>종목</th><th class="r">종가</th><th class="r">1개월</th><th class="r">3개월</th><th>52주 위치</th><th>모멘텀</th><th>메모</th></tr></thead>
       <tbody>${codes.map((c) => {
         const s = MK.stocks[c] || {};
-        const gt = goldTrace(c);
+        const gt = goldTrace(c), bt = boraTrace(c);
         return `<tr class="link" data-go="#/company/${c}">
-          <td><span class="stock-name">${esc(s.name || nameOf(c))}</span><span class="code">${c}</span>${warnBadge(c)}${gt ? `<div class="stock-sub">${gt}</div>` : ""}</td>
+          <td><span class="stock-name">${esc(s.name || nameOf(c))}</span><span class="code">${c}</span>${warnBadge(c)}${(gt || bt) ? `<div class="stock-sub">${gt}${bt}</div>` : ""}</td>
           <td class="r num">${won(s.close)}</td>
           <td class="r num ${cls(s.r1m)}">${pct(s.r1m)}</td>
           <td class="r num ${cls(s.r3m)}">${pct(s.r3m)}</td>
@@ -494,7 +494,31 @@
     const q = ALL[r[1]] || {}, th = themeOfCode(r[1]);
     return `<button data-code="${r[1]}" data-name="${esc(r[0])}" class="${i === hi ? "hi" : ""}">${logoMark(r[1], r[0])}
       <span class="sg-main"><b>${esc(r[0])}</b><span class="sg-sub"><span class="num">${r[1]}</span>${r[2] ? ` · ${esc(r[2])}` : ""}${th.length ? ` · ${esc(th[0])}` : ""}</span></span>
-      <span class="sg-px"><span class="num">${isNum(q.close) ? won(q.close) + "원" : ""}</span><span class="num ${cls(q.chg)}">${isNum(q.chg) ? pct(q.chg, 2) : ""}</span></span></button>`;
+      <span class="sg-px"><span class="num">${isNum(q.close) ? won(q.close) + "원" : ""}</span><span class="num ${cls(q.chg)}">${isNum(q.chg) ? pct(q.chg, 2) : ""}</span></span><span class="sg-cons"></span></button>`;
+  }
+  // 검색 결과(드롭다운)에도 종목별 「목표주가 · 투자의견」 한 줄 — 종목 상세와 같은 companies/<코드>.json 컨센서스
+  const CONS_PROMISE = new Map();
+  function consensusOf(code) {
+    if (!CONS_PROMISE.has(code)) {
+      CONS_PROMISE.set(code, getJSON(`companies/${code}.json`).then((c) => {
+        if (!c) return null;
+        return consensusData(c.fundamentals || {}, ALL[code]?.close ?? c.price?.close);
+      }).catch(() => null));
+    }
+    return CONS_PROMISE.get(code);
+  }
+  function hydrateCons(box) {
+    if (!CAN_SEE()) return; // 목표주가·투자의견은 종목 상세와 마찬가지로 승인 회원만
+    box.querySelectorAll("button[data-code]").forEach((btn) => {
+      const el = btn.querySelector(".sg-cons");
+      if (!el) return;
+      consensusOf(btn.dataset.code).then((d) => {
+        if (!btn.isConnected) return;
+        const html = consMiniHTML(d);
+        el.innerHTML = html;
+        el.classList.toggle("on", !!html);
+      });
+    });
   }
 
   function wireSearch(id) {
@@ -507,6 +531,7 @@
       if (!hits.length) { box.hidden = true; return; }
       box.hidden = false;
       box.innerHTML = hits.map((r, i) => (r.head ? `<div class="sg-h">${esc(r.head)}</div>` : suggestRow(r, i, hi))).join("");
+      hydrateCons(box);
     };
     const home = () => {
       const rec = recentCodes().map(byCode).filter(Boolean).slice(0, 5);
@@ -1113,7 +1138,7 @@
       </div>
       <div class="card section"><div class="card-head"><h2>소속 종목</h2><a class="more" href="#/market/g/${kind}/${no}">정렬 가능한 표 →</a></div>
         <div class="table-wrap"><table><thead><tr><th>종목</th><th class="r">현재가</th><th class="r">오늘</th><th class="r">1주</th><th class="r">1개월</th><th>52주 위치</th><th class="r">시총</th></tr></thead>
-        <tbody>${mem.slice(0, 30).map((r) => { const gt = goldTrace(r.code); return `<tr class="link" data-go="#/company/${r.code}"><td><span class="stock-name">${esc(r.name)}</span><span class="code">${r.code}</span>${gt ? `<div class="stock-sub">${gt}</div>` : ""}</td>
+        <tbody>${mem.slice(0, 30).map((r) => { const gt = goldTrace(r.code), bt = boraTrace(r.code); return `<tr class="link" data-go="#/company/${r.code}"><td><span class="stock-name">${esc(r.name)}</span><span class="code">${r.code}</span>${(gt || bt) ? `<div class="stock-sub">${gt}${bt}</div>` : ""}</td>
           <td class="r num">${won(r.close)}</td><td class="r num ${cls(r.chg)}">${pct(r.chg, 2)}</td><td class="r num ${cls(r.r1w)}">${pct(r.r1w)}</td><td class="r num ${cls(r.r1m)}">${pct(r.r1m)}</td><td>${pos52(r.pos52)}</td><td class="r num">${cap(r.marcap)}</td></tr>`; }).join("")}</tbody></table></div></div>`;
   }
   // 섹터·테마 화면 맨 위: 매일 바뀌는 자동 섹터 순위
@@ -1190,15 +1215,30 @@
           <span class="fcell" title="${shares(r[2])}">${bar(r[2])}<em class="num ${cls(r[2])}">${shares(r[2])}</em></span></div>`).join("")}
       </div></div>`;
   }
+  // 목표주가·투자의견(증권사 컨센서스) — 종목 상세 카드와 검색 결과 한 줄이 같은 데이터·규칙을 쓴다
+  function consensusData(f, close) {
+    if (!f) return null;
+    const d = {};
+    if (isNum(f.target) && f.target > 0) { d.target = f.target; d.up = isNum(close) ? f.target / close - 1 : null; }
+    if (isNum(f.recomm)) { d.recomm = f.recomm; d.grade = f.recomm >= 4.5 ? "강력매수" : f.recomm >= 3.5 ? "매수" : f.recomm >= 2.5 ? "중립" : "매도"; }
+    if (isNum(f.cns_per)) d.cnsPer = f.cns_per;
+    return (d.target || d.grade || d.cnsPer) ? d : null;
+  }
   function consensusLine(f, price) {
-    const parts = [];
-    if (isNum(f.target) && f.target > 0) {
-      const up = isNum(price.close) ? f.target / price.close - 1 : null;
-      parts.push(`목표주가 <b class="num">${won(f.target)}원</b>${up !== null ? ` <span class="${cls(up)}">(현재가 대비 ${pct(up)})</span>` : ""}`);
-    }
-    if (isNum(f.recomm)) parts.push(`투자의견 <b>${f.recomm >= 4.5 ? "강력매수" : f.recomm >= 3.5 ? "매수" : f.recomm >= 2.5 ? "중립" : "매도"}</b> <span class="muted num">(${f.recomm.toFixed(2)}/5)</span>`);
-    if (isNum(f.cns_per)) parts.push(`추정 PER <b class="num">${times(f.cns_per)}</b>`);
-    return parts.length ? `<div class="consensus">${parts.join('<span class="sep">·</span>')}<span class="muted" style="font-size:12px"> 증권사 컨센서스</span></div>` : "";
+    const d = consensusData(f, price?.close);
+    if (!d) return "";
+    const cells = [];
+    if (isNum(d.target)) cells.push(`<div class="cons-cell"><span class="cons-lab">목표주가</span><div class="cons-val"><b class="num">${won(d.target)}원</b>${d.up !== null ? `<em class="${cls(d.up)}">현재가 대비 ${pct(d.up)}</em>` : ""}</div></div>`);
+    if (d.grade) cells.push(`<div class="cons-cell"><span class="cons-lab">투자의견</span><div class="cons-val"><b>${d.grade}</b><em class="num cons-score">${d.recomm.toFixed(2)}/5</em></div></div>`);
+    if (isNum(d.cnsPer)) cells.push(`<div class="cons-cell"><span class="cons-lab">추정 PER</span><div class="cons-val"><b class="num">${times(d.cnsPer)}</b></div></div>`);
+    return `<div class="consensus"><div class="cons-head"><b>목표주가 · 투자의견</b><span>증권사 컨센서스</span></div><div class="cons-grid">${cells.join("")}</div></div>`;
+  }
+  function consMiniHTML(d) {
+    if (!d) return "";
+    const g = [];
+    if (isNum(d.target)) g.push(`<span class="sgc"><i>목표주가</i> <b class="num">${won(d.target)}원</b>${d.up !== null ? ` <em class="${cls(d.up)}">${pct(d.up)}</em>` : ""}</span>`);
+    if (d.grade) g.push(`<span class="sgc"><i>투자의견</i> <b>${d.grade}</b> <em class="num muted">${d.recomm.toFixed(2)}/5</em></span>`);
+    return g.join('<span class="sep">·</span>');
   }
   function disclosureCard(c) {
     const d = c.disclosures || [];
@@ -1303,10 +1343,10 @@
         ${!G ? (() => { const qc = quickCounts(); return `<div class="quick">${Object.entries(QUICK).map(([k, q]) => `<button class="qchip ${mkState.quick === k ? "on" : ""}" data-quick="${k}">${q.label}${qc[k] !== null ? ` <b class="num">${qc[k]}</b>` : ""}</button>`).join("")}</div>`; })() : ""}
         ${Object.keys(ALL).length ? `<div class="table-wrap"><table class="mk-table">
           <thead><tr><th class="rank">순위</th><th class="heart-td"></th><th>종목</th>${th("close", "현재가")}${th("chg", "등락률")}${th("amount", "거래대금")}${th("marcap", "시가총액")}<th class="r opt sortable" data-sort="r1w">1주${mkState.sort === "r1w" ? (mkState.dir === -1 ? " ▼" : " ▲") : ""}</th><th class="r opt sortable" data-sort="r1m">1개월${mkState.sort === "r1m" ? (mkState.dir === -1 ? " ▼" : " ▲") : ""}</th><th class="opt sortable" data-sort="pos52">52주 위치${mkState.sort === "pos52" ? (mkState.dir === -1 ? " ▼" : " ▲") : ""}</th></tr></thead>
-          <tbody>${rows.slice(0, mkState.limit).map((r, i) => { const gt = goldTrace(r.code); return `<tr class="link" data-go="#/company/${r.code}">
+          <tbody>${rows.slice(0, mkState.limit).map((r, i) => { const gt = goldTrace(r.code), bt = boraTrace(r.code); return `<tr class="link" data-go="#/company/${r.code}">
             <td class="rank num">${i + 1}</td>
             <td class="heart-td"><button class="heart ${WSET.has(r.code) ? "on" : ""}" data-heart="${r.code}" data-name="${esc(r.name)}" aria-label="관심 종목">♥</button></td>
-            <td><div class="stock-cell">${logoMark(r.code, r.name)}<div><span class="stock-name">${esc(r.name)}</span><span class="code">${r.code}</span>${warnBadge(r.code)}${(gt || r.sector) ? `<div class="stock-sub">${gt}${r.sector ? `<span class="muted sub-sector">${esc(r.sector)}</span>` : ""}</div>` : ""}</div></div></td>
+            <td><div class="stock-cell">${logoMark(r.code, r.name)}<div><span class="stock-name">${esc(r.name)}</span><span class="code">${r.code}</span>${warnBadge(r.code)}${(gt || bt || r.sector) ? `<div class="stock-sub">${gt}${bt}${r.sector ? `<span class="muted sub-sector">${esc(r.sector)}</span>` : ""}</div>` : ""}</div></div></td>
             <td class="r num"><span class="px" data-px="${r.code}">${won(r.close)}원</span></td>
             <td class="r num"><span class="chg-pill ${cls(r.chg)}" data-px="${r.code}">${pct(r.chg, 2)}</span></td>
             <td class="r num">${bigWon(r.amount)}</td>
@@ -2109,7 +2149,7 @@
   const purpleOpt = () => { try { return { ...PURPLE_DEF, ...JSON.parse(localStorage.getItem("km-purple") || "{}") }; } catch { return { ...PURPLE_DEF }; } };
   async function loadPurple() {
     const c = window.KM_CONFIG?.supabase;
-    if (!c?.url || !TOKEN) return;
+    if (!c?.url || !TOKEN) { PURPLE = false; return; }
     try {
       const r = await fetch(`${c.url}/rest/v1/member_data?id=eq.purple&select=data`, { headers: { apikey: c.anonKey, Authorization: `Bearer ${TOKEN}` }, cache: "no-store" });
       if (r.ok) PURPLE = (await r.json())[0]?.data || { events: [] };
@@ -2300,6 +2340,35 @@
     const strict = !!e.strict, amt = bigWon(h.amt), when = goldTraceWhen(h);
     const tip = `${goldBarLabel(h)} · 거래량 ${isNum(h.vx) ? h.vx.toFixed(1) : "–"}배 · 시가→종가 +${isNum(h.rise) ? h.rise.toFixed(1) : "–"}% · 거래대금 ${amt}${strict ? " · 키움 황금봉 기준 충족" : " · 약한 기준(거래량 2배↑·+1%↑)"}`;
     return `<span class="gtrace${strict ? "" : " loose"}" title="${esc(tip)}">황금봉 <b class="num">${esc(amt)}</b>${when ? `<span class="gt-when num">· ${esc(when)}</span>` : ""}</span>`;
+  }
+
+  // 🟣 종목 목록의 「일봉 보라봉 며칠 전」 — #/purple 화면과 같은 PURPLE(member_data purple) events에서
+  //   기본 기준(고가 +15%·몸통 +9%·폭 +15%·거래대금 500억↑)·최근 20거래일 안 최신 보라봉을 종목당 한 줄로 추린다.
+  let BTRACE_SRC = null, BTRACE_MAP = null;
+  function boraTraceMap() {
+    const P = PURPLE;
+    if (!P || typeof P !== "object" || !Array.isArray(P.events)) return null;
+    if (BTRACE_SRC === P && BTRACE_MAP) return BTRACE_MAP;
+    const o = PURPLE_LIMIT, m = new Map();
+    for (const e of P.events) {
+      if (!e || !e.code || e.ago === null || e.ago === undefined || e.ago >= o.win) continue;
+      if (e.high_pct < o.high || e.body_pct < o.body || e.range_pct < o.range || e.amt < o.amt * 1e8) continue;
+      const prev = m.get(e.code);
+      if (!prev || String(e.date) > String(prev.date) || (e.date === prev.date && (e.amt || 0) > (prev.amt || 0))) m.set(e.code, e);
+    }
+    BTRACE_SRC = P; BTRACE_MAP = m;
+    return m;
+  }
+  const boraBaseDate = () => ALLMETA?.as_of || MK?.as_of || (PURPLE && PURPLE.last_date) || kstDate();
+  function boraTrace(code) {
+    const m = boraTraceMap(), e = m && m.get(code);
+    if (!e) return "";
+    const base = boraBaseDate(), t0 = Date.parse(base), t1 = Date.parse(e.date);
+    const days = isFinite(t0) && isFinite(t1) ? Math.max(0, Math.round((t0 - t1) / 86400000)) : null;
+    const md = `${+String(e.date).slice(5, 7)}/${+String(e.date).slice(8, 10)}`;
+    const when = days === 0 ? "오늘" : days === null ? md : days <= 3 ? `${days}일 전` : `${md}(${days}일 전)`;
+    const tip = `일봉 보라봉 ${e.date}${days !== null ? ` (${days}일 전 · 거래일 기준 ${e.ago}일 전)` : ""} · 거래대금 ${bigWon(e.amt)} · 고가 +${e.high_pct}% · 몸통 +${e.body_pct}% · 폭 +${e.range_pct}%`;
+    return `<span class="btrace" title="${esc(tip)}">보라봉 <b class="num">${esc(when)}</b></span>`;
   }
 
   function pageGolden() {
@@ -2756,6 +2825,11 @@
       GOLDEN = false;
       loadGolden().then(() => rerender()).catch(() => { GOLDEN = "none"; });
     }
+    // 종목 목록의 「일봉 보라봉 며칠 전」 배지도 #/purple 과 같은 보라봉 자료(PURPLE)로 그린다
+    if ((page === "market" || page === "themes" || page === "sectors") && PURPLE === null) {
+      PURPLE = false;
+      loadPurple().then(() => rerender()).catch(() => {});
+    }
     if ((page === "sectors" || page === "themes") && !GNEWS) GNEWS = (await getJSON("group_news.json")) || { g: {} };
     if ((page === "themes" || page === "sectors" || page === "market") && USER && CAN_SEE() && !MYCACHE) await loadMine().catch(() => {});
     if (!window.__kmKeepScroll) FLASH = {};
@@ -2859,7 +2933,7 @@
         setTimeout(async () => {
           const was = USER?.id;
           USER = session?.user || null;
-          if (was !== USER?.id) { MYCACHE = null; await loadProfile(); if (USER) await checkDevice(); }
+          if (was !== USER?.id) { MYCACHE = null; PURPLE = null; await loadProfile(); if (USER) await checkDevice(); }
           renderAuthButton();
           if (USER && NEEDS_INFO() && was !== USER.id) openProfileInfo();
           if (ev === "PASSWORD_RECOVERY" && !document.getElementById("pwform")) openNewPassword();
@@ -2885,7 +2959,16 @@
     }
     renderAuthButton();
     renderTabbar();
-    if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register("sw.js").catch(() => {});
+    if ("serviceWorker" in navigator && location.protocol === "https:") {
+      // 새 버전이 배포되면 sw.js 가 바로 skipWaiting→clients.claim → 여기서 한 번 새로고침해 새 화면으로 바꾼다
+      const hadCtrl = !!navigator.serviceWorker.controller;
+      navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }).then((reg) => {
+        reg.update().catch(() => {});
+        document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") reg.update().catch(() => {}); });
+      }).catch(() => {});
+      let swReloaded = false;
+      navigator.serviceWorker.addEventListener("controllerchange", () => { if (hadCtrl && !swReloaded) { swReloaded = true; location.reload(); } });
+    }
     window.addEventListener("hashchange", route);
     route();
     startLivePolling();
