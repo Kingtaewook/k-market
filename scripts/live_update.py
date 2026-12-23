@@ -223,6 +223,12 @@ def main():
         market_news.collect_and_save_if_stale(now)
     except Exception as e:
         print(f"[뉴스 종합] 건너뜀(시세 갱신은 정상): {e}")
+    # 60분봉 매수 타점 스캐너 — 45분 쿨다운으로 드물게 돌고, 실패해도 시세·브리핑 갱신에는 영향 없음
+    try:
+        import screen_entry
+        screen_entry.collect_and_save_if_stale(now)
+    except Exception as e:
+        print(f"[타점] 건너뜀(시세 갱신은 정상): {e}")
 
 
 if __name__ == "__main__":

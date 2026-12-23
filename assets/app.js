@@ -300,6 +300,7 @@
     ${briefCard()}
     ${heatmapCard()}
     ${leadersCard()}
+    ${entryHomeBanner()}
     ${signalHomeCard()}
     <div class="grid g-main section">
       ${rankingCard()}
@@ -2377,7 +2378,7 @@
     const o = goldOpt();
     if (o.pool?.purple && PURPLE === null) { PURPLE = false; loadPurple().then(rerender); }
     const head = `<div class="page-head"><div><h1>🟡 황금봉</h1><p class="lede">거래량이 확 터지면서 봉이 강하게 오른 자리예요. 키움 「황금봉」 수식 그대로 — 일봉은 <b>거래량 6배 · 시가대비 +5%</b>, 60분·5분봉은 <b>3배 · +2%</b>. 종목 풀은 <b>🟣 보라봉 500억↑</b> 안에서 먼저 보여드려요.</p></div>
-      <button class="btn sm" id="gold-refresh">새로고침</button></div>`;
+      <div class="btn-row" style="margin-top:0"><a class="btn sm" href="#/entry">매수 타점 →</a><button class="btn sm" id="gold-refresh">새로고침</button></div></div>`;
     if (!GOLDEN) return head + `<div class="card empty">불러오는 중…</div>`;
     if (GOLDEN === "none" || !GOLDEN.rows) return head + `<div class="card empty">아직 황금봉 자료가 없어요. 장중·장 마감 뒤 자동으로 채워져요.</div>`;
     const G = GOLDEN;
@@ -2463,6 +2464,91 @@
         ${tile("#/golden", "5", g?.strict?.["5"], "최근 40봉")}
         ${tile("#/purple", "p", null, "20봉 안 선점")}
       </div></div>`;
+  }
+
+  // ------------------------------------------------------------ 매수 타점 (60분봉 · data/entry.json)
+  // scripts/screen_entry.py 가 만든다 — 두 패턴을 나눠 보여준다.
+  //   패턴 A: 일봉 5·10·20선 "안/위"에서 60분봉 황금봉 → 60분봉 RSI 과매도 + 스토캐스틱·MACD 골든크로스
+  //   패턴 B: 일봉 20일선 "아래"에서 60분봉 RSI 과매도 + 반등 골든크로스
+  let ENTRY = null, entryPat = "all", entryStat = "all";
+  const EN_ST = { trigger: "타점", near: "임박", watching: "대기", broken: "제외" };
+  function entryBadge(it) {
+    const bits = [];
+    if (it.gold_bar) bits.push(`<span class="en-tag ${it.gold_bar.in_band ? "in" : "above"}">${esc(it.gold_bar.band)}</span>`);
+    if ((it.pattern || "").includes("B")) bits.push(`<span class="en-tag below">20일선 아래</span>`);
+    return `<span class="en-st ${esc(it.status)}">${EN_ST[it.status] || esc(it.status)}</span>${bits.join("")}`;
+  }
+  function entryCard(it) {
+    const m = it.daily_ma || {}, r = it.rsi || {}, s = it.stoch || {}, mc = it.macd || {}, g = it.gold_bar;
+    const g6 = g ? `${Number(g.date.slice(5, 7))}/${Number(g.date.slice(8, 10))} ${esc(g.time)}` : "–";
+    const maWhere = m.below_ma20 ? "20일선 아래" : m.above_all ? "3선 위" : "3선 사이";
+    const cr = (v, ago) => (v ? (ago === 0 ? "골든 (이번 봉)" : `골든 ${ago}봉 전`) : "–");
+    const rsiNote = r.strict_hit ? "RSI 14 이하 엄격 충족" : r.touch ? `과매도(${ENTRY?.params?.rsi_oversold ?? 30} 이하) 터치` : "과매도 전";
+    const fb = it.first_gold_bar;
+    const fbPos = fb ? (fb.pos === "above_all" ? "3선 위" : fb.pos === "in_band" ? "3선 안" : "3선 아래") : "";
+    const goldLine = it.gold_count > 0 ? `<div class="en-goldc">60분봉 황금봉 <b>${it.gold_count}회</b> · 첫 출발 <b>${fb ? `${Number(fb.date.slice(5, 7))}/${Number(fb.date.slice(8, 10))} ${esc(fb.time)}` : "–"}</b>${fb ? ` · 당시 ${fbPos}` : ""}</div>` : "";
+    return `<a class="en-card" href="#/company/${it.code}">
+      <div class="en-top">
+        ${logoMark(it.code, it.name)}
+        <div class="en-nm"><b>${esc(it.name)}</b><span class="num">${it.code}</span></div>
+        <div class="en-bd">${entryBadge(it)}</div>
+        <div class="en-px"><b class="num">${won(it.price)}</b><span class="num ${cls((it.rise || 0) / 100)}">${pct((it.rise || 0) / 100, 2)}</span></div>
+      </div>
+      <div class="en-mx">
+        <div class="en-mi"><span>60분봉 황금봉</span><b class="num">${g6}</b><em>${g ? `${times(g.vx)} · ${bigWon(g.amt)}` : "황금봉 없음 (패턴 B)"}</em></div>
+        <div class="en-mi"><span>일봉 5·10·20선</span><b>${maWhere}</b><em>5 ${won(m.ma5)} · 10 ${won(m.ma10)} · 20 ${won(m.ma20)}</em></div>
+        <div class="en-mi"><span>60분 RSI</span><b class="num">${isNum(r.value) ? r.value.toFixed(1) : "–"} <small>· 최근 5봉 최저 ${isNum(r.rsi_min) ? r.rsi_min.toFixed(1) : "–"}</small></b><em>${rsiNote}</em></div>
+        <div class="en-mi"><span>스토캐스틱 · MACD</span><b>스토 ${cr(s.recent, s.cross_ago)} · MACD ${cr(mc.recent, mc.cross_ago)}</b><em>K ${s.k ?? "–"} / D ${s.d ?? "–"} · MACD ${mc.macd ?? "–"} / 신호 ${mc.signal ?? "–"}</em></div>
+      </div>
+      ${goldLine}
+      <div class="en-why">${esc(it.reason || "")}</div>
+    </a>`;
+  }
+  function entryHomeBanner() {
+    return `<a class="card en-banner" href="#/entry"><b>60분봉 매수 타점</b><span class="muted">5·10·20선 안/위 황금봉(패턴 A) · 20일선 아래 과매도 반등(패턴 B)</span><span class="en-banner-go">보기 →</span></a>`;
+  }
+  function pageEntry() {
+    const head = `<div class="page-head"><div><h1>60분봉 매수 타점</h1><p class="lede">일봉 <b>5·10·20선</b>과 <b>60분봉 황금봉</b>, 60분봉 <b>RSI · 스토캐스틱 · MACD</b>가 만나는 자리를 두 패턴으로 모았어요. 참고용 정보이며 매수·매도 권유가 아니에요.</p></div>
+      <div class="btn-row" style="margin-top:0"><a class="btn sm" href="#/golden">황금봉 →</a><button class="btn sm" id="en-refresh">새로고침</button></div></div>`;
+    if (ENTRY === null) { ENTRY = false; getJSON("entry.json").then((j) => { ENTRY = j || "none"; rerender(); }); }
+    if (ENTRY === false) return head + `<div class="card empty">불러오는 중…</div>`;
+    if (!ENTRY || ENTRY === "none" || !Array.isArray(ENTRY.items)) return head + `<div class="card empty">아직 타점 자료가 없어요. 장중·장 마감 뒤 자동으로 채워져요.</div>`;
+    const E = ENTRY, P = E.params || {}, C = E.counts || {}, items = E.items || [];
+    const A = C.A || {}, B = C.B || {};
+    const pat = entryPat, stat = entryStat;
+    const pc = pat === "all" ? { trigger: C.trigger || 0, near: C.near || 0, watching: C.watching || 0 } : (C[pat] || { trigger: 0, near: 0, watching: 0 });
+    const inPat = (it) => pat === "all" || (it.pattern || "").includes(pat);
+    const rows = items.filter((it) => inPat(it) && (stat === "all" || it.status === stat));
+    const broken = items.filter((it) => it.status === "broken" && inPat(it));
+    const chip = (attr, v, label, on) => `<a class="chip ${on ? "on" : ""}" ${attr}="${v}" href="javascript:void 0">${label}</a>`;
+    const statCell = (k, label) => `<button type="button" class="en-cell ${k}${stat === k ? " on" : ""}" data-enstat="${k}" title="눌러서 이 상태만 보기"><span>${label}</span><b class="num">${pc[k] ?? 0}</b></button>`;
+    return head + `
+      <div class="card section en-sum">
+        <div class="en-rule">현재 파라미터 <b>RSI ${P.rsi_period}(${P.rsi_oversold}) · Stoch ${P.stoch_k},${P.stoch_slow_k},${P.stoch_slow_d} · MACD ${P.macd_fast},${P.macd_slow},${P.macd_signal}</b> — 1차 표준값 · 일봉 5·10·20선 기준 · 60분봉 황금봉(거래량 ${P.gold_vx}배 · 시가대비 +${P.gold_rise}%↑) 최근 ${P.valid_days}거래일</div>
+        <div class="sig-pills">
+          <span class="sig-lab">패턴</span>
+          ${chip("data-enpat", "all", `전체 <b class="num">${C.total ?? 0}</b>`, pat === "all")}
+          ${chip("data-enpat", "A", `패턴 A · 5·10·20선 안/위 황금봉 <b class="num">${A.total ?? 0}</b>`, pat === "A")}
+          ${chip("data-enpat", "B", `패턴 B · 20일선 아래 반등 <b class="num">${B.total ?? 0}</b>`, pat === "B")}
+        </div>
+        <div class="en-cells">${statCell("trigger", "타점 발사")}${statCell("near", "임박")}${statCell("watching", "관심 대기")}</div>
+        <div class="sig-pills sm" style="margin:8px 0 0"><span class="sig-lab">상태</span>
+          ${chip("data-enst", "all", `전체 ${(pc.trigger || 0) + (pc.near || 0) + (pc.watching || 0)}`, stat === "all")}
+          ${chip("data-enst", "trigger", "타점", stat === "trigger")}${chip("data-enst", "near", "임박", stat === "near")}${chip("data-enst", "watching", "대기", stat === "watching")}
+        </div>
+      </div>
+      <div class="card section">
+        ${rows.length ? `<div class="en-list">${rows.map(entryCard).join("")}</div>` : `<div class="empty">조건에 딱 맞는 매수 타점이 아직 없어요.</div>`}
+        ${broken.length ? `<details class="sig-detail"><summary>20일선 이탈로 제외된 종목 ${broken.length}</summary><div class="en-list" style="margin-top:10px">${broken.map(entryCard).join("")}</div></details>` : ""}
+        <p class="muted sig-note">패턴 A = 일봉 5·10·20선 안/위에서 60분봉 황금봉이 뜬 뒤, 60분봉 RSI 과매도(최근 5봉 ≤ ${P.rsi_oversold})와 스토캐스틱·MACD 골든크로스가 오는 자리 · 패턴 B = 일봉 20일선 아래에서 같은 과매도 반등 신호가 오는 자리 · RSI ≤ ${P.rsi_strict} 엄격 조건 충족도 함께 표시해요.<br>
+          ${esc(String(E.as_of || "").replace("T", " ").slice(0, 16))} 기준 · ${E.closed ? "장 마감 확정" : "장중(마지막 봉은 아직 움직여요)"} · 후보 ${E.pool?.total ?? "–"}종목 중 ${E.scanned ?? "–"}종목 스캔 · 자동 갱신(45분 쿨다운)</p>
+      </div>`;
+  }
+  function wireEntry() {
+    document.querySelectorAll("[data-enpat]").forEach((a) => a.addEventListener("click", () => { entryPat = a.dataset.enpat; rerender(); }));
+    document.querySelectorAll("[data-enst]").forEach((a) => a.addEventListener("click", () => { entryStat = a.dataset.enst; rerender(); }));
+    document.querySelectorAll("button[data-enstat]").forEach((b) => b.addEventListener("click", () => { entryStat = entryStat === b.dataset.enstat ? "all" : b.dataset.enstat; rerender(); }));
+    document.getElementById("en-refresh")?.addEventListener("click", () => { delete cache["entry.json"]; ENTRY = null; rerender(); });
   }
 
   // ------------------------------------------------------------ 🟣 보라봉 (12/10 태욱 전략: 20봉 안 보라봉 종목에서 선점)
@@ -2841,6 +2927,7 @@
     else if (page === "admin") html = await pageAdmin();
     else if (page === "alerts") html = USER ? pageAlerts() : gateCard("알람");
     else if (page === "golden") html = USER ? pageGolden() : gateCard("황금봉");
+    else if (page === "entry") html = pageEntry();
     else if (page === "purple" || page === "signals") html = USER ? pagePurple() : gateCard("보라봉");
     else if (page === "my") html = await pageMy(parts[1]);
     else if (page === "terms") html = pageTerms();
@@ -2853,6 +2940,7 @@
     document.getElementById("sig-refresh")?.addEventListener("click", async () => { await loadSignals(true); SIGNAL_CAND = null; PURPLE = null; rerender(); });
     if (page === "purple" || page === "signals") wirePP();
     if (page === "golden") wireGolden();
+    if (page === "entry") wireEntry();
     if (page === "market") wireMarket();
     if (page === "sectors" && !parts[1]) wireSectors();
     document.getElementById("tstar")?.addEventListener("click", (e) => toggleTheme(e.currentTarget).then(rerender));

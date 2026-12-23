@@ -1,0 +1,535 @@
+"""60분봉 매수 타점 스캐너 (태욱님 확정 전략 · 2026-12-23)
+
+두 가지 핵심 패턴을 분리해서 찾는다.
+
+■ 패턴 A — 「5·10·20선 안/위 황금봉」 (ma_band_golden)
+  ① 기준 이동평균은 **일봉 종가** 기준 SMA(5) · SMA(10) · SMA(20)  (60분봉 이평선 절대 금지!)
+  ② 60분봉 황금봉 (V > V(1)×3 and C > O×1.02) 이 최근 10거래일(60분봉 약 65봉) 안에 출현
+     - 황금봉 종가 C > 세 선 중 가장 높은 선(ma_max)              → 「3선 위」  (above_all)
+     - 또는 종가가 세 선 사이(ma_min ≤ C ≤ ma_max)이거나
+       봉의 저가~고가가 세 선 중 하나 이상을 관통               → 「3선 안」  (in_band)
+  ③ 그 뒤 60분봉에서
+     - RSI 과매도 터치(최근 5봉 내 ≤ 30) AND 스토캐스틱·MACD 골든크로스 동시(±2봉) → trigger (타점)
+     - RSI 과매도 터치 or 둘 중 하나만 먼저 골든크로스                       → near (임박)
+     - 아직 아무것도 안 오면                                               → watching (대기)
+     - 이후 60분봉 종가가 일봉 20일선 아래로 이탈                            → broken (제외 표시)
+
+■ 패턴 B — 「20일선 아래 과매도 반등」 (below_ma20_rebound)
+  일봉 20일선 아래(C < MA20)라도 절대 탈락시키지 않고 따로 포착한다.
+     - 일봉 20일선 아래  AND  최근 5봉 안에 60분봉 RSI ≤ 30 (과매도 터치, RSI ≤ 14 엄격 충족도 함께 표시)
+     - 최근 2봉 안 스토캐스틱·MACD 골든크로스 동시 → trigger / 하나만 먼저 또는 과매도 터치 직후 → near
+
+두 패턴에 모두 해당하면 pattern = "AB".
+
+숫자를 바꿀 때는 아래 PARAMS 만 고치면 된다 (영웅문 수식 숫자가 오면 1줄씩 교체).
+저장: data/entry.json  (화면 #/entry 가 읽음)
+실행: python scripts/screen_entry.py                 # 실제 스캔 → data/entry.json
+      ENTRY_LIMIT=5 python scripts/screen_entry.py   # 시험용: 앞 5종목만
+자동: live_update.py · update_data.py(장 마감) 가 collect_and_save_if_stale(now) 를 try/except 로 불러
+      45분 쿨다운으로 다시 스캔한다 (실패해도 시세·황금봉·뉴스 갱신은 그대로).
+"""
+from __future__ import annotations
+
+import datetime as dt
+import os
+import re
+import sys
+import time
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).parent))
+from update_data import DATA, KST, get, history, load, save  # noqa: E402
+
+# ---------------------------------------------------------------- 표준 파라미터
+# (영웅문 수식 숫자가 나중에 오면 여기 값만 바꿔 다시 실행하면 된다)
+PARAMS = {
+    # 후보 종목 풀 — 과도한 API 호출 방지: 최대 120종목
+    "pool_max": 120,
+    "pool_gold60_top": 80,     # data/golden.json 60분봉 황금봉 종목 중 거래대금 상위
+    "pool_amt_top": 25,        # data/live.json 오늘 거래대금 상위
+    "pool_gold5_top": 15,      # data/golden.json 5분봉 황금봉 종목 중 거래대금 상위
+    "min_bars60": 30,          # 60분봉 지표(RSI14 · 스토캐스틱 12,5,5 · MACD 12,26,9)에 필요한 최소 봉 수
+    # ① 1단계 — 일봉 종가 이동평균 (60분봉 이평선 아님!)
+    "ma5": 5,
+    "ma10": 10,
+    "ma20": 20,
+    # ① 1단계 — 60분봉 황금봉 (키움 수식 그대로: V > V(1)×3 and C > O×1.02)
+    "gold_vx": 3.0,
+    "gold_rise": 2.0,
+    "valid_days": 10,          # 최근 10거래일 안 발생 건
+    "valid_bars": 65,          # 또는 60분봉 약 65봉 안 (네이버 1분봉 한도상 실제로는 약 7거래일 ≈ 49봉)
+    # ② 2단계 — 60분봉 지표 (여기 숫자만 교체)
+    "rsi_period": 14,          # RSI 기간 (짧게 RSI 2~6 로 바꿔도 됨)
+    "rsi_oversold": 30,        # 과매도 기준: 최근 5봉 안 RSI ≤ 30
+    "rsi_strict": 14,          # 태욱님이 말한 RSI ≤ 14 엄격 조건 — 충족 여부를 함께 저장·표시
+    "rsi_touch_bars": 5,       # 최근 몇 봉 안에 과매도 터치를 볼지
+    "stoch_k": 12,             # Stochastic Slow (12, 5, 5)
+    "stoch_slow_k": 5,
+    "stoch_slow_d": 5,
+    "macd_fast": 12,           # MACD (12, 26, 9)
+    "macd_slow": 26,
+    "macd_signal": 9,
+    "cross_within": 2,         # 골든크로스 "최근 N봉 이내" 기준 (동시 발생 ±N봉)
+    "cross_lookback": 10,      # 교차가 없을 때 몇 봉까지 거슬러 볼지
+    "minute_count": 2400,      # 네이버 1분봉 개수 (약 7거래일 → 정규장 60분봉 약 49봉)
+    # 자동 갱신
+    "cooldown_min": 45,
+}
+
+ENTRY = DATA / "entry.json"
+LIVE_ROWS: dict = {}           # data/live.json rows {code: [close, chg, amount]}
+GOLD_DEF = {"60": (3.0, 2.0), "5": (3.0, 2.0)}   # 후보 풀을 고를 때 쓰는 키움 황금봉 수식
+
+
+# ---------------------------------------------------------------- 수학 · 지표
+def sma(vals, n, end):
+    """vals[end-n+1 .. end] 단순평균 (모자라면 None)"""
+    if end - n + 1 < 0 or end < 0:
+        return None
+    return sum(vals[end - n + 1:end + 1]) / n
+
+
+def rsi_series(closes, period=14):
+    """Wilder RSI 전체 시계열 (앞 period개는 None)."""
+    out = [None] * len(closes)
+    if len(closes) <= period:
+        return out
+    gains = [max(closes[i] - closes[i - 1], 0.0) for i in range(1, len(closes))]
+    losses = [max(closes[i - 1] - closes[i], 0.0) for i in range(1, len(closes))]
+    ag = sum(gains[:period]) / period
+    al = sum(losses[:period]) / period
+    out[period] = 100.0 if al == 0 else 100.0 - 100.0 / (1.0 + ag / al)
+    for i in range(period + 1, len(closes)):
+        ag = (ag * (period - 1) + gains[i - 1]) / period
+        al = (al * (period - 1) + losses[i - 1]) / period
+        out[i] = 100.0 if al == 0 else 100.0 - 100.0 / (1.0 + ag / al)
+    return out
+
+
+def stoch_slow(highs, lows, closes, k=12, slow_k=5, slow_d=5):
+    """Stochastic Slow — %K = SMA(Fast %K, slow_k), %D = SMA(%K, slow_d)."""
+    n = len(closes)
+    fast = [None] * n
+    for i in range(k - 1, n):
+        hh = max(highs[i - k + 1:i + 1])
+        ll = min(lows[i - k + 1:i + 1])
+        fast[i] = 50.0 if hh == ll else (closes[i] - ll) / (hh - ll) * 100.0
+    kk = [None] * n
+    for i in range(k - 1 + slow_k - 1, n):
+        seg = fast[i - slow_k + 1:i + 1]
+        if all(x is not None for x in seg):
+            kk[i] = sum(seg) / slow_k
+    dd = [None] * n
+    for i in range(k - 1 + slow_k - 1 + slow_d - 1, n):
+        seg = kk[i - slow_d + 1:i + 1]
+        if all(x is not None for x in seg):
+            dd[i] = sum(seg) / slow_d
+    return kk, dd
+
+
+def ema_series(vals, n):
+    a = 2.0 / (n + 1)
+    out = []
+    for i, v in enumerate(vals):
+        out.append(v if i == 0 else out[-1] + a * (v - out[-1]))
+    return out
+
+
+def macd_series(closes, fast=12, slow=26, sig=9):
+    ef, es = ema_series(closes, fast), ema_series(closes, slow)
+    macd = [a - b for a, b in zip(ef, es)]
+    signal = ema_series(macd, sig)
+    return macd, signal
+
+
+def last_golden_cross(a, b, lookback=10):
+    """a 가 b 를 아래에서 위로 뚫은 가장 최근 봉까지의 거리 (0 = 이번 봉). 없으면 None."""
+    n = min(len(a), len(b))
+    for i in range(n - 1, max(0, n - 1 - lookback), -1):
+        if a[i] is None or b[i] is None or a[i - 1] is None or b[i - 1] is None:
+            continue
+        if a[i] > b[i] and a[i - 1] <= b[i - 1]:
+            return n - 1 - i
+    return None
+
+
+# ---------------------------------------------------------------- 네이버 1분봉 → 60분봉
+def minutes_60(code):
+    """네이버 1분봉(fchart) → [(YYYYMMDDHHMM, 종가, 그 분 거래량)] · 정규장 09:00~15:30만.
+    네이버 1분봉 거래량은 그날 누적값이라 앞 분과의 차이를 그 분 거래량으로 쓴다 (screen_golden 과 같은 방식)."""
+    t = get(f"https://fchart.stock.naver.com/sise.nhn?symbol={code}&timeframe=minute"
+            f"&count={PARAMS['minute_count']}&requestType=0").text
+    out, day, cum = [], None, 0.0
+    for d in re.findall(r'data="([^"]+)"', t):
+        f = d.split("|")
+        if len(f) < 6 or len(f[0]) != 12 or f[4] in ("", "null"):
+            continue
+        ts, hhmm = f[0], f[0][8:12]
+        if not ("0900" <= hhmm <= "1530"):     # 시간외(넥스트레이드·시간외단일가)는 봉에서 제외
+            continue
+        c = float(f[4])
+        total = float(f[5]) if f[5] not in ("", "null") else 0.0
+        if ts[:8] != day:                      # 날짜가 바뀌면 누적 거래량 초기화
+            day, cum = ts[:8], 0.0
+        out.append((ts, c, max(0.0, total - cum)))
+        cum = total
+    return out
+
+
+def bars60(mins):
+    """1분봉 → 60분봉 (09시대, 10시대 … 15시대 7봉/일).
+    시가 = 그 봉 첫 1분 종가, 고·저 = 봉 안 1분 종가의 최대·최소, 거래량 = 봉 안 거래량 합."""
+    out, order = {}, []
+    for ts, c, v in mins:
+        k = ts[:8] + ts[8:10] + "00"
+        b = out.get(k)
+        if b is None:
+            out[k] = {"k": k, "o": c, "h": c, "l": c, "c": c, "v": v}
+            order.append(k)
+        else:
+            b["h"] = max(b["h"], c)
+            b["l"] = min(b["l"], c)
+            b["c"] = c
+            b["v"] += v
+    return [out[k] for k in order]
+
+
+# ---------------------------------------------------------------- 종목 하나
+def analyze(pair):
+    name, code = pair
+    r = {"code": code, "name": name, "item": None, "err": None, "skip": None}
+    try:
+        drows = [x for x in history(code, days=120) if x.get("close")]
+        if len(drows) < PARAMS["ma20"] + 5:
+            r["skip"] = "일봉 부족"
+            return r
+        b = bars60(minutes_60(code))
+    except Exception as e:  # noqa: BLE001
+        r["err"] = str(e)[:90]
+        return r
+    if len(b) < PARAMS["min_bars60"]:
+        r["skip"] = f"60분봉 부족({len(b)})"
+        return r
+
+    n = len(b)
+    closes = [x["c"] for x in b]
+    highs = [x["h"] for x in b]
+    lows = [x["l"] for x in b]
+    last60 = closes[-1]
+
+    # ---- 일봉 종가 이동평균 (현재)
+    dcl = [x["close"] for x in drows]
+    last_di = len(drows) - 1
+    didx = {x["date"]: i for i, x in enumerate(drows)}
+    ma5 = sma(dcl, PARAMS["ma5"], last_di)
+    ma10 = sma(dcl, PARAMS["ma10"], last_di)
+    ma20 = sma(dcl, PARAMS["ma20"], last_di)
+    if ma5 is None or ma10 is None or ma20 is None:
+        r["skip"] = "일봉 이평 계산 불가"
+        return r
+    ma_min, ma_max = min(ma5, ma10, ma20), max(ma5, ma10, ma20)
+    live = LIVE_ROWS.get(code)
+    cur_price = float(live[0]) if live and live[0] else dcl[-1]      # 현재가(정규장 종가) — 네이버 일봉 종가는 시간외가 섞여서
+    above_all_now = cur_price > ma_max
+    below_ma20 = cur_price < ma20
+
+    # ---- 60분봉 지표 (2단계)
+    rsi_all = rsi_series(closes, PARAMS["rsi_period"])
+    rsi_win = [x for x in rsi_all[-PARAMS["rsi_touch_bars"]:] if x is not None]
+    rsi_now = rsi_all[-1]
+    rsi_min = min(rsi_win) if rsi_win else None
+    rsi_prev = next((x for x in reversed(rsi_all[:-1]) if x is not None), None)
+    rsi_touch = rsi_min is not None and rsi_min <= PARAMS["rsi_oversold"]
+    rsi_strict_hit = rsi_min is not None and rsi_min <= PARAMS["rsi_strict"]
+
+    slowk, slowd = stoch_slow(highs, lows, closes, PARAMS["stoch_k"], PARAMS["stoch_slow_k"], PARAMS["stoch_slow_d"])
+    stoch_ago = last_golden_cross(slowk, slowd, PARAMS["cross_lookback"])
+    macd, signal = macd_series(closes, PARAMS["macd_fast"], PARAMS["macd_slow"], PARAMS["macd_signal"])
+    macd_ago = last_golden_cross(macd, signal, PARAMS["cross_lookback"])
+    stoch_recent = stoch_ago is not None and stoch_ago <= PARAMS["cross_within"]
+    macd_recent = macd_ago is not None and macd_ago <= PARAMS["cross_within"]
+    both_cross = stoch_recent and macd_recent and abs(stoch_ago - macd_ago) <= PARAMS["cross_within"]
+
+    # ---- 1단계 · 60분봉 황금봉 (최근 valid_days 거래일 · valid_bars 봉 안)
+    #      모든 황금봉을 gold_bars 에 누적(gold_count · first_gold_bar)하고,
+    #      그중 「3선 위 / 3선 안」인 가장 최근 봉을 패턴 A 적격(gold)으로 삼는다.
+    gold_bars = []
+    for i in range(max(1, n - PARAMS["valid_bars"]), n):
+        cur, prev = b[i], b[i - 1]
+        if not (cur["v"] > 0 and prev["v"] > 0 and cur["o"] > 0 and cur["c"] > 0):
+            continue
+        vx = cur["v"] / prev["v"]
+        rise = (cur["c"] / cur["o"] - 1) * 100
+        if not (vx >= PARAMS["gold_vx"] - 1e-9 and rise >= PARAMS["gold_rise"] - 1e-9):
+            continue
+        date_iso = f"{cur['k'][:4]}-{cur['k'][4:6]}-{cur['k'][6:8]}"
+        di = didx.get(date_iso)
+        if di is None:
+            if date_iso >= drows[-1]["date"]:      # 오늘 봉이 아직 일봉에 없으면 마지막 일봉 사용
+                di = last_di
+            else:
+                continue
+        days_ago = last_di - di
+        if days_ago > PARAMS["valid_days"]:
+            continue
+        g5 = sma(dcl, PARAMS["ma5"], di)
+        g10 = sma(dcl, PARAMS["ma10"], di)
+        g20 = sma(dcl, PARAMS["ma20"], di)
+        if g5 is None or g10 is None or g20 is None:
+            continue
+        gmin, gmax = min(g5, g10, g20), max(g5, g10, g20)
+        above = cur["c"] > gmax                                   # 3선 위
+        in_band = (gmin <= cur["c"] <= gmax) or any(cur["l"] <= m <= cur["h"] for m in (g5, g10, g20))  # 3선 안(관통 포함)
+        pos = "in_band" if in_band else ("above_all" if above else "below")
+        gold_bars.append({
+            "bar": cur["k"], "date": date_iso, "time": f"{cur['k'][8:10]}:{cur['k'][10:12]}",
+            "ago_bar": n - 1 - i, "days_ago": days_ago,
+            "open": round(cur["o"], 2), "high": round(cur["h"], 2), "low": round(cur["l"], 2), "close": round(cur["c"], 2),
+            "vx": round(vx, 2), "rise": round(rise, 2),
+            "amt": round((cur["o"] + cur["h"] + cur["l"] + cur["c"]) / 4 * cur["v"]),
+            "above_all": above, "in_band": in_band, "pos": pos,
+            "band": "3선 안" if in_band else ("3선 위" if above else "3선 아래"),
+            "ma_at_gold": {"ma5": round(g5), "ma10": round(g10), "ma20": round(g20), "ma_min": round(gmin), "ma_max": round(gmax)},
+            "qualifies": bool(above or in_band),
+        })
+    gold_count = len(gold_bars)
+    first_gold = gold_bars[0] if gold_bars else None
+    first_gold_bar = None if first_gold is None else {
+        k: first_gold[k] for k in ("bar", "date", "time", "close", "pos", "band", "vx", "rise", "days_ago")
+    }
+    qual = [g for g in gold_bars if g["qualifies"]]
+    gold = None
+    if qual:
+        gold = {k: v for k, v in qual[-1].items() if k != "qualifies"}   # 가장 최근 적격(3선 위/3선 안) 황금봉
+
+    # ---- 패턴 판정
+    is_a = gold is not None
+    is_b = below_ma20 and rsi_touch
+    broken = is_a and last60 < ma20          # 이후 60분봉 종가가 일봉 20일선 아래로 이탈
+    if is_b:
+        status = "trigger" if both_cross else "near"
+    elif is_a and broken:
+        status = "broken"
+    elif is_a:
+        if rsi_touch and both_cross:
+            status = "trigger"
+        elif rsi_touch or stoch_recent or macd_recent:
+            status = "near"
+        else:
+            status = "watching"
+    else:
+        r["skip"] = "패턴 A·B 모두 아님"
+        return r
+    pattern = "AB" if (is_a and is_b) else ("A" if is_a else "B")
+
+    # ---- 현재가 · 등락률
+    price = cur_price
+    if live and len(live) > 1 and live[1] is not None:
+        rise_today = float(live[1]) * 100
+    else:
+        rise_today = (dcl[-1] / dcl[-2] - 1) * 100 if len(dcl) > 1 else 0.0
+
+    # ---- 한 줄 설명
+    when = f"{int(gold['date'][5:7])}/{int(gold['date'][8:10])} {gold['time']}" if gold else ""
+    if pattern == "A":
+        head = f"60분봉 황금봉({when}) {gold['band']}에서 발생"
+    elif pattern == "B":
+        head = f"일봉 20일선 아래 · 60분봉 RSI {rsi_min:.1f} 과매도 터치"
+    else:
+        head = f"일봉 20일선 아래 · 60분봉 황금봉({when}) {gold['band']} · RSI {rsi_min:.1f} 과매도 터치"
+    cross_note = []
+    if stoch_recent:
+        cross_note.append(f"스토캐스틱 골든{' (이번 봉)' if stoch_ago == 0 else f' {stoch_ago}봉 전'}")
+    if macd_recent:
+        cross_note.append(f"MACD 골든{' (이번 봉)' if macd_ago == 0 else f' {macd_ago}봉 전'}")
+    if status == "trigger":
+        tail = " · ".join(cross_note) + " 동시 → 매수 타점"
+    elif status == "near":
+        bits = []
+        if pattern == "A" and rsi_touch:
+            bits.append(f"RSI {rsi_min:.1f} 과매도 터치")
+        bits += cross_note
+        if not bits:
+            bits.append("과매도 터치 후 반등 대기")
+        tail = " · ".join(bits) + " → 발사 임박"
+    elif status == "watching":
+        tail = "RSI 과매도·골든크로스 대기"
+    else:
+        tail = "이후 60분봉 종가가 일봉 20일선 아래로 이탈 → 제외"
+    if rsi_strict_hit and status in ("trigger", "near"):
+        tail += " (RSI ≤ 14 엄격 충족)"
+    reason = f"{head} · {tail}"
+
+    item = {
+        "code": code, "name": name,
+        "price": round(price),
+        "rise": round(rise_today, 2),
+        "status": status,
+        "pattern": pattern,
+        "patterns": [p for p in ("A", "B") if p in pattern],
+        "broken": broken if status == "broken" else False,
+        "gold_bar": gold,
+        "gold_count": gold_count,
+        "first_gold_bar": first_gold_bar,
+        "daily_ma": {"ma5": round(ma5), "ma10": round(ma10), "ma20": round(ma20),
+                     "ma_min": round(ma_min), "ma_max": round(ma_max),
+                     "above_all": above_all_now, "below_ma20": below_ma20,
+                     "vs_ma20": round((cur_price / ma20 - 1) * 100, 2)},
+        "rsi": {"value": round(rsi_now, 1) if rsi_now is not None else None,
+                "rsi_min": round(rsi_min, 1) if rsi_min is not None else None,
+                "prev": round(rsi_prev, 1) if rsi_prev is not None else None,
+                "touch": rsi_touch, "strict_hit": rsi_strict_hit},
+        "stoch": {"k": round(slowk[-1], 1) if slowk[-1] is not None else None,
+                  "d": round(slowd[-1], 1) if slowd[-1] is not None else None,
+                  "cross_ago": stoch_ago, "recent": stoch_recent},
+        "macd": {"macd": round(macd[-1], 2), "signal": round(signal[-1], 2),
+                 "cross_ago": macd_ago, "recent": macd_recent},
+        "last_bar": b[-1]["k"], "last_close": round(last60),
+        "reason": reason,
+    }
+    r["item"] = item
+    return r
+
+
+# ---------------------------------------------------------------- 후보 종목 풀
+def build_pool():
+    """data/golden.json 의 60분봉·5분봉 황금봉 종목 + data/live.json 거래대금 상위 → 최대 pool_max(120)종목."""
+    listing = load(DATA / "stocks.json", []) or []
+    by = {r[1]: r[0] for r in listing if len(r) > 1}
+    g = load(DATA / "golden.json", {}) or {}
+    rows = [x for x in (g.get("rows") or []) if x.get("code") in by]
+
+    def pick(tf, top):
+        vx, rise = GOLD_DEF[tf]
+        c = [x for x in rows if x.get("tf") == tf and (x.get("vx") or 0) >= vx and (x.get("rise") or 0) >= rise]
+        c.sort(key=lambda x: (-(x.get("amt") or 0), x.get("days") if x.get("days") is not None else 99,
+                              x.get("ago") if x.get("ago") is not None else 99))
+        return c[:top], len(c)
+
+    p60, n60 = pick("60", PARAMS["pool_gold60_top"])
+    p5, _ = pick("5", PARAMS["pool_gold5_top"])
+    live = load(DATA / "live.json", {}) or {}
+    amt_ranked = sorted(((c, v[2]) for c, v in (live.get("rows") or {}).items()
+                         if c in by and isinstance(v, list) and len(v) > 2 and v[2]), key=lambda kv: -kv[1])
+    pamt = amt_ranked[:PARAMS["pool_amt_top"]]
+
+    out, seen = [], set()
+    info = {"gold60": 0, "amt": 0, "gold5": 0, "gold60_all": n60}
+    for key, codes in (("gold60", [x["code"] for x in p60]),
+                       ("amt", [c for c, _ in pamt]),
+                       ("gold5", [x["code"] for x in p5])):
+        for code in codes:
+            if code in seen or len(out) >= PARAMS["pool_max"]:
+                continue
+            seen.add(code)
+            info[key] += 1
+            out.append((by[code], code))
+    return out, info
+
+
+# ---------------------------------------------------------------- 집계 · 저장
+STATUS_ORDER = {"trigger": 0, "near": 1, "watching": 2, "broken": 3}
+
+
+def _count(items):
+    st = {"trigger": 0, "near": 0, "watching": 0, "broken": 0}
+    for it in items:
+        st[it["status"]] = st.get(it["status"], 0) + 1
+    return st
+
+
+def count_all(items):
+    tot = _count(items)
+    a_items = [x for x in items if "A" in x["pattern"]]
+    b_items = [x for x in items if "B" in x["pattern"]]
+    ca, cb = _count(a_items), _count(b_items)
+    return {
+        "watching": tot["watching"], "near": tot["near"], "trigger": tot["trigger"], "broken": tot["broken"],
+        "total": tot["trigger"] + tot["near"] + tot["watching"],
+        "A": {"total": ca["trigger"] + ca["near"] + ca["watching"], **ca},
+        "B": {"total": cb["trigger"] + cb["near"] + cb["watching"], **cb},
+    }
+
+
+def run_scan(now=None, save_file=True):
+    t0 = time.time()
+    now = now or dt.datetime.now(KST)
+    global LIVE_ROWS
+    LIVE_ROWS = (load(DATA / "live.json", {}) or {}).get("rows") or {}
+    pool, pinfo = build_pool()
+    limit = int(os.environ.get("ENTRY_LIMIT", "0") or 0)
+    if limit:
+        pool = pool[:limit]
+    print(f"[타점] 후보 {len(pool)}종목 (60분 황금봉 {pinfo['gold60']} · 거래대금 {pinfo['amt']} · 5분 황금봉 {pinfo['gold5']})"
+          f" · RSI {PARAMS['rsi_period']}({PARAMS['rsi_oversold']}) · Stoch {PARAMS['stoch_k']},{PARAMS['stoch_slow_k']},{PARAMS['stoch_slow_d']}"
+          f" · MACD {PARAMS['macd_fast']},{PARAMS['macd_slow']},{PARAMS['macd_signal']}")
+    with ThreadPoolExecutor(int(os.environ.get("ENTRY_WORKERS", "8"))) as ex:
+        res = list(ex.map(analyze, pool))
+    errs = [x for x in res if x.get("err")]
+    for x in errs[:8]:
+        print(f"  [오류] {x['name']}({x['code']}): {x['err']}")
+    items = [x["item"] for x in res if x.get("item")]
+    items.sort(key=lambda it: (STATUS_ORDER.get(it["status"], 9),
+                               it["rsi"]["rsi_min"] if it["rsi"]["rsi_min"] is not None else 999,
+                               (it["gold_bar"] or {}).get("days_ago", 99)))
+    counts = count_all(items)
+    out = {
+        "as_of": now.isoformat(timespec="seconds"),
+        "closed": (now.hour * 60 + now.minute >= 15 * 60 + 35),
+        "params": PARAMS,
+        "counts": counts,
+        "pool": {"total": len(pool), **pinfo},
+        "scanned": sum(1 for x in res if not x.get("err") and not x.get("skip")),
+        "errors": len(errs),
+        "items": items,
+    }
+    if save_file:
+        save(ENTRY, out, compact=True)
+    print(f"[타점] 결과 — 활성 {counts['total']}종목 · 타점(trigger) {counts['trigger']} · 임박(near) {counts['near']}"
+          f" · 대기(watching) {counts['watching']} · 제외(broken) {counts['broken']}"
+          f" | 패턴 A {counts['A']['total']} (타점 {counts['A']['trigger']}·임박 {counts['A']['near']}·대기 {counts['A']['watching']}·제외 {counts['A']['broken']})"
+          f" · 패턴 B {counts['B']['total']} (타점 {counts['B']['trigger']}·임박 {counts['B']['near']})"
+          f" · 오류 {len(errs)} · {time.time() - t0:.0f}초")
+    for it in items:
+        if it["status"] in ("trigger", "near"):
+            print(f"  [{it['status']}] {it['name']}({it['code']}) {it['pattern']} · {it['price']:,}원 {it['rise']:+.2f}% — {it['reason']}")
+    if save_file:
+        print(f"[저장] {ENTRY.relative_to(ENTRY.parent.parent)} {ENTRY.stat().st_size / 1024:.0f}KB · "
+              f"{time.time() - t0:.0f}초")
+    return out
+
+
+def collect_and_save_if_stale(now=None):
+    """자동 갱신용 — 마지막 스캔이 쿨다운(45분)보다 오래됐을 때만 다시 스캔해 data/entry.json 저장.
+    실패해도 호출한 쪽(시세·황금봉·뉴스 갱신)을 막지 않도록 호출부에서 try/except 로 감싼다."""
+    now = now or dt.datetime.now(KST)
+    if now.tzinfo is None:
+        now = now.replace(tzinfo=KST)
+    cur = load(ENTRY, {}) or {}
+    if cur.get("as_of"):
+        try:
+            t = dt.datetime.fromisoformat(str(cur["as_of"]))
+            if t.tzinfo is None:
+                t = t.replace(tzinfo=KST)
+            age = (now - t).total_seconds() / 60.0
+            if 0 <= age < PARAMS["cooldown_min"]:
+                print(f"[타점] {age:.0f}분 전 갱신({cur['as_of']}) → {PARAMS['cooldown_min']}분 쿨다운, 건너뜀")
+                return False
+        except Exception:  # noqa: BLE001
+            pass
+    try:
+        from review import is_trading
+        if not is_trading(now.date()):
+            print(f"[타점] {now.date()} 휴장일 → 건너뜀")
+            return False
+    except Exception:  # noqa: BLE001
+        if now.weekday() >= 5:
+            print(f"[타점] 주말({now.date()}) → 건너뜀")
+            return False
+    run_scan(now=now, save_file=True)
+    return True
+
+
+if __name__ == "__main__":
+    run_scan(save_file=os.environ.get("ENTRY_FILE", "1") != "0")
