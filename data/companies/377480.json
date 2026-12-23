@@ -281,7 +281,7 @@
  "name": "마음AI",
  "market": "KOSDAQ",
  "tracked": true,
- "as_of": "2026-12-23",
+ "as_of": "2026-12-24",
  "disclosures": [
   {
    "date": "2026-12-22",
@@ -326,6 +326,16 @@
   },
   {
    "date": "2026-12-21",
+   "time": "13:51",
+   "title": "마음AI, 두산밥캣서 독자 모델 실증…피지컬 AI 주권 확보 시동",
+   "source": "블로터",
+   "summary": "국내 산업 현장에 축적된 데이터를 기반으로 독자 피지컬 인공지능(AI) 모델을 개발하려는 움직임이 본격화하고 있다. 마음AI가 자체 개발한 모델을 두산밥캣의 건설장비에 적용해 산업적 유효성을 검증한 것이 대표적이다. 정부도 내년 피지컬 AI...",
+   "url": "https://n.news.naver.com/mnews/article/293/0000095149",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-21",
    "time": "11:26",
    "title": "배경훈 \"2030년 피지컬AI 1강…외국산 플랫폼 국산화 서둘러야\"(종합)",
    "source": "연합뉴스",
@@ -343,17 +353,6 @@
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EB%A7%88%EC%9D%8C%EC%97%90%EC%9D%B4%EC%95%84%EC%9D%B4%20%EC%A3%BC%EC%A3%BC%EB%AA%85%EB%B6%80%ED%8F%90%EC%87%84%EA%B8%B0%EA%B0%84%20%EB%98%90%EB%8A%94%20%EA%B8%B0%EC%A4%80%EC%9D%BC%20%EC%84%A4%EC%A0%95",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "17:40",
-   "title": "(주)마음에이아이 (정정)단일판매ㆍ공급계약체결",
-   "source": "코스닥 공시",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EB%A7%88%EC%9D%8C%EC%97%90%EC%9D%B4%EC%95%84%EC%9D%B4%20%28%EC%A0%95%EC%A0%95%29%EB%8B%A8%EC%9D%BC%ED%8C%90%EB%A7%A4%E3%86%8D%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD%EC%B2%B4%EA%B2%B0",
-   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   }

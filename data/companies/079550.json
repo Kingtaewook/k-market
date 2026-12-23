@@ -1098,6 +1098,28 @@
   },
   {
    "date": "2026-12-23",
+   "time": "19:02",
+   "title": "방위비 증액·수주에 살아난 방산주 투심",
+   "source": "파이낸셜",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B0%A9%EC%9C%84%EB%B9%84%20%EC%A6%9D%EC%95%A1%C2%B7%EC%88%98%EC%A3%BC%EC%97%90%20%EC%82%B4%EC%95%84%EB%82%9C%20%EB%B0%A9%EC%82%B0%EC%A3%BC%20%ED%88%AC%EC%8B%AC",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "17:09",
+   "title": "“수년 훈련했어도 한순간에 부상”…방산업계가 요즘 주목한다는 이 기술",
+   "source": "매일경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%9C%EC%88%98%EB%85%84%20%ED%9B%88%EB%A0%A8%ED%96%88%EC%96%B4%EB%8F%84%20%ED%95%9C%EC%88%9C%EA%B0%84%EC%97%90%20%EB%B6%80%EC%83%81%E2%80%9D%E2%80%A6%EB%B0%A9%EC%82%B0%EC%97%85%EA%B3%84%EA%B0%80%20%EC%9A%94%EC%A6%98%20%EC%A3%BC%EB%AA%A9%ED%95%9C%EB%8B%A4%EB%8A%94%20%EC%9D%B4%20%EA%B8%B0%EC%88%A0",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-23",
    "time": "15:00",
    "title": "방산 빅4, 올해 영업익 첫 5조 돌파 전망…신규 수주 내년엔 회복하나 [비즈360]",
    "source": "헤럴드경제",
@@ -1114,28 +1136,6 @@
    "source": "거래소 공시",
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%98%EC%95%84%EC%9D%B4%EC%A7%80%EB%94%94%ED%8E%9C%EC%8A%A4%EC%95%A4%EC%97%90%EC%96%B4%EB%A1%9C%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4%28%EC%A3%BC%29%20%EA%B8%B0%ED%83%80%20%EA%B2%BD%EC%98%81%EC%82%AC%ED%95%AD%28%EC%9E%90%EC%9C%A8%EA%B3%B5%EC%8B%9C%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "17:13",
-   "title": "증시요약(7) - 기술적 분석 특징주 A(코스피)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%8B%9C%EC%9A%94%EC%95%BD%287%29%20-%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20A%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "16:36",
-   "title": "美 ‘반도체 족쇄’에 삼전·하닉 뚝…외인 13일째 13.8조 투매 [투자360]",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E7%BE%8E%20%E2%80%98%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%A1%B1%EC%87%84%E2%80%99%EC%97%90%20%EC%82%BC%EC%A0%84%C2%B7%ED%95%98%EB%8B%89%20%EB%9A%9D%E2%80%A6%EC%99%B8%EC%9D%B8%2013%EC%9D%BC%EC%A7%B8%2013.8%EC%A1%B0%20%ED%88%AC%EB%A7%A4%20%5B%ED%88%AC%EC%9E%90360%5D",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
@@ -1156,30 +1156,6 @@
    "date": "2026-12-23",
    "title": "[기재정정]주요사항보고서(자본으로인정되는채무증권발행결정)",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000337",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-12-18",
-   "title": "주요사항보고서(자본으로인정되는채무증권발행결정)",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000356",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-12-18",
-   "title": "특수관계인과의내부거래",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000339",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-12-18",
-   "title": "특수관계인과의내부거래",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000337",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-12-18",
-   "title": "동일인등출자계열회사와의상품ㆍ용역거래",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000333",
    "impact": "중립"
   }
  ],

@@ -1075,68 +1075,67 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-23",
-   "time": "14:49",
-   "title": "[특징주] 건설주, 공공기관 지방이전 발표에 강세",
-   "source": "연합뉴스",
-   "summary": "정부가 23일 제2차 공공기관 지방이전 계획을 발표하면서 건설 업종이 강세다. 이날 유가증권시장에서 오후 2시 44분 현재 현대건설은 8.19% 급등 거래 중이다. 대우건설(3.80%), DL이앤씨(2.58%), GS건설(2.57%), 삼성물산(1.59%) 등 다른 대형...",
-   "url": "https://n.news.naver.com/mnews/article/001/0016517030",
-   "impact": "긍정",
-   "auto": true
-  },
-  {
-   "date": "2026-12-23",
-   "time": "11:30",
-   "title": "[장중수급포착] 현대건설, 외국인/기관 동시 순매수… 주가 +6.06%",
-   "source": "뉴스핌",
+   "date": "2026-12-24",
+   "time": "07:51",
+   "title": "건설:새해에도 계속될 수주 기대감",
+   "source": "한국투자증권",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20%ED%98%84%EB%8C%80%EA%B1%B4%EC%84%A4%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8/%EA%B8%B0%EA%B4%80%20%EB%8F%99%EC%8B%9C%20%EC%88%9C%EB%A7%A4%EC%88%98%E2%80%A6%20%EC%A3%BC%EA%B0%80%20%2B6.06%25",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B1%B4%EC%84%A4%3A%EC%83%88%ED%95%B4%EC%97%90%EB%8F%84%20%EA%B3%84%EC%86%8D%EB%90%A0%20%EC%88%98%EC%A3%BC%20%EA%B8%B0%EB%8C%80%EA%B0%90",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-23",
-   "time": "11:24",
-   "title": "공공기관 지방이전에 \"환호\"...건설주 줄줄이 '불기둥'",
-   "source": "머니투데이",
+   "date": "2026-12-24",
+   "time": "07:00",
+   "title": "[新회계제도 시대 개막] 시행사 대여금 부실 어디에 넣나…건설사 손익 '희비'",
+   "source": "딜사이트",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B3%B5%EA%B3%B5%EA%B8%B0%EA%B4%80%20%EC%A7%80%EB%B0%A9%EC%9D%B4%EC%A0%84%EC%97%90%20%22%ED%99%98%ED%98%B8%22...%EA%B1%B4%EC%84%A4%EC%A3%BC%20%EC%A4%84%EC%A4%84%EC%9D%B4%20%27%EB%B6%88%EA%B8%B0%EB%91%A5%27",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%E6%96%B0%ED%9A%8C%EA%B3%84%EC%A0%9C%EB%8F%84%20%EC%8B%9C%EB%8C%80%20%EA%B0%9C%EB%A7%89%5D%20%EC%8B%9C%ED%96%89%EC%82%AC%20%EB%8C%80%EC%97%AC%EA%B8%88%20%EB%B6%80%EC%8B%A4%20%EC%96%B4%EB%94%94%EC%97%90%20%EB%84%A3%EB%82%98%E2%80%A6%EA%B1%B4%EC%84%A4%EC%82%AC%20%EC%86%90%EC%9D%B5%20%27%ED%9D%AC%EB%B9%84%27",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-23",
-   "time": "11:16",
-   "title": "\"360도 카메라로 공사 현장 사각지대 줄인다\"…현대건설, 품질 관리 철...",
-   "source": "더팩트",
-   "summary": "영상통해 가상 현장 구현 시기별 현장 비교 가능 \"360도 카메라로 현장을 사각지대 없이 촬영하고, 시기별 영상을 비교해 공정 변화와 시공 이력을 확인할 수 있습니다. 현장 재방문 횟수도 줄어 업무 효율이 높아졌습니다.\" (현대건설...",
-   "url": "https://n.news.naver.com/mnews/article/629/0000564630",
+   "time": null,
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "source": "DART 공시",
+   "summary": "현대건설",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800897",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "22:44",
+   "title": "LH·현대건설 등 공공 공사 대금 30일 내 현금 지급 추진",
+   "source": "SBS Biz",
+   "summary": "LH와 한국도로공사, 현대건설 등 주요 건설사들이 공공공사 대금을 30일 안에 현금으로 지급하기로 했습니다. 현행 하도급법상 지급 기한인 60일의 절반 수준입니다. 더불어민주당 품격민생위원회와 을지로위원회는 오늘(23일) 국회에서 이 같은 내용의...",
+   "url": "https://n.news.naver.com/mnews/article/374/0000551114",
    "impact": "중립",
    "auto": true
   },
   {
    "date": "2026-12-23",
-   "time": "11:00",
-   "title": "공학한림원 신입 정회원에 김동명\u001a이종호 등 48명",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B3%B5%ED%95%99%ED%95%9C%EB%A6%BC%EC%9B%90%20%EC%8B%A0%EC%9E%85%20%EC%A0%95%ED%9A%8C%EC%9B%90%EC%97%90%20%EA%B9%80%EB%8F%99%EB%AA%85%1A%EC%9D%B4%EC%A2%85%ED%98%B8%20%EB%93%B1%2048%EB%AA%85",
+   "time": "22:11",
+   "title": "SK하이닉스, 강남 르메르디앙 부지 샀다… 1.3조 보증 현대건설 숨통",
+   "source": "조선비즈",
+   "summary": "역삼동 3135평 매매계약… 잔금도 연내 납부 SK하이닉스가 서울 강남 한복판에 사옥 지을 땅을 확보했다. 6년 가까이 첫 삽을 뜨지 못한 역삼동 옛 르메르디앙호텔 부지를 사들이기로 했다. 이 사업에 1조3200억원 한도로 보증을 선 현대건설도...",
+   "url": "https://n.news.naver.com/mnews/article/366/0001213729",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
+   "auto": true
   },
   {
    "date": "2026-12-23",
-   "time": "10:53",
-   "title": "공공기관 이전에 다시 주목받는 건설사들…인프라 확충·청사 신축 기대감",
-   "source": "인베스트조선",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B3%B5%EA%B3%B5%EA%B8%B0%EA%B4%80%20%EC%9D%B4%EC%A0%84%EC%97%90%20%EB%8B%A4%EC%8B%9C%20%EC%A3%BC%EB%AA%A9%EB%B0%9B%EB%8A%94%20%EA%B1%B4%EC%84%A4%EC%82%AC%EB%93%A4%E2%80%A6%EC%9D%B8%ED%94%84%EB%9D%BC%20%ED%99%95%EC%B6%A9%C2%B7%EC%B2%AD%EC%82%AC%20%EC%8B%A0%EC%B6%95%20%EA%B8%B0%EB%8C%80%EA%B0%90",
+   "time": "20:16",
+   "title": "SK하이닉스, 서울 강남 옛 르메르디앙호텔 부지 인수…사옥 건립 추진",
+   "source": "조선일보",
+   "summary": "3줄 요약 ㆍSK하이닉스, 강남 옛 르메르디앙호텔 부지 인수 ㆍ대지 1만362.8㎡ 업무시설 중심 개발 추진 ㆍ현대건설 컨소시엄 7000억 매입 후 투자금 회수 SK하이닉스가 서울 강남의 옛 르메르디앙호텔 부지를 인수해 사옥 건립에 나선다. 당초 고급...",
+   "url": "https://n.news.naver.com/mnews/article/023/0004017180",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
+   "auto": true
   }
  ],
  "code": "000720",
@@ -1144,6 +1143,12 @@
  "market": "KOSPI",
  "as_of": "2026-12-23",
  "disclosures": [
+  {
+   "date": "2026-12-23",
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800897",
+   "impact": "긍정"
+  },
   {
    "date": "2026-12-21",
    "title": "중대재해발생",
@@ -1172,12 +1177,6 @@
    "date": "2026-12-21",
    "title": "[기재정정]단일판매ㆍ공급계약체결",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800428",
-   "impact": "긍정"
-  },
-  {
-   "date": "2026-12-18",
-   "title": "단일판매ㆍ공급계약체결",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800520",
    "impact": "긍정"
   }
  ],

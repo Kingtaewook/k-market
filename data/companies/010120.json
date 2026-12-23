@@ -1087,6 +1087,17 @@
   },
   {
    "date": "2026-12-23",
+   "time": "16:51",
+   "title": "전력기기:PJM 용량 경매: 재확인된 전력 인프라 투자 필요성",
+   "source": "한국투자증권",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A0%84%EB%A0%A5%EA%B8%B0%EA%B8%B0%3APJM%20%EC%9A%A9%EB%9F%89%20%EA%B2%BD%EB%A7%A4%3A%20%EC%9E%AC%ED%99%95%EC%9D%B8%EB%90%9C%20%EC%A0%84%EB%A0%A5%20%EC%9D%B8%ED%94%84%EB%9D%BC%20%ED%88%AC%EC%9E%90%20%ED%95%84%EC%9A%94%EC%84%B1",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-23",
    "time": "15:45",
    "title": "엘에스일렉트릭 주식회사 (정정)단일판매ㆍ공급계약체결",
    "source": "거래소 공시",
@@ -1110,10 +1121,10 @@
   {
    "date": "2026-12-23",
    "time": "10:32",
-   "title": "정전 우려 커진 미국, K전력기업에는 기회",
+   "title": "미국 정전 우려 커져…한국 전력기업엔 기회",
    "source": "머니투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A0%95%EC%A0%84%20%EC%9A%B0%EB%A0%A4%20%EC%BB%A4%EC%A7%84%20%EB%AF%B8%EA%B5%AD%2C%20K%EC%A0%84%EB%A0%A5%EA%B8%B0%EC%97%85%EC%97%90%EB%8A%94%20%EA%B8%B0%ED%9A%8C",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%AF%B8%EA%B5%AD%20%EC%A0%95%EC%A0%84%20%EC%9A%B0%EB%A0%A4%20%EC%BB%A4%EC%A0%B8%E2%80%A6%ED%95%9C%EA%B5%AD%20%EC%A0%84%EB%A0%A5%EA%B8%B0%EC%97%85%EC%97%94%20%EA%B8%B0%ED%9A%8C",
    "impact": "주의",
    "auto": true,
    "kind": "뉴스"
@@ -1126,17 +1137,6 @@
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20LS%20ELECTRIC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8/%EA%B8%B0%EA%B4%80%20%EB%8F%99%EC%8B%9C%20%EC%88%9C%EB%A7%A4%EC%88%98%E2%80%A6%20%EC%A3%BC%EA%B0%80%20%2B2.08%25",
    "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "08:55",
-   "title": "LS에코에너지, 베트남 LSCV 매출 급성…AI·희토류 사업 확대",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=LS%EC%97%90%EC%BD%94%EC%97%90%EB%84%88%EC%A7%80%2C%20%EB%B2%A0%ED%8A%B8%EB%82%A8%20LSCV%20%EB%A7%A4%EC%B6%9C%20%EA%B8%89%EC%84%B1%E2%80%A6AI%C2%B7%ED%9D%AC%ED%86%A0%EB%A5%98%20%EC%82%AC%EC%97%85%20%ED%99%95%EB%8C%80",
-   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   }

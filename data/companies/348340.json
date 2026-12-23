@@ -1070,6 +1070,17 @@
  "news": [
   {
    "date": "2026-12-23",
+   "time": "16:24",
+   "title": "美·中 각축장 뛰어든 K로봇…CES서 승부수",
+   "source": "이데일리",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E7%BE%8E%C2%B7%E4%B8%AD%20%EA%B0%81%EC%B6%95%EC%9E%A5%20%EB%9B%B0%EC%96%B4%EB%93%A0%20K%EB%A1%9C%EB%B4%87%E2%80%A6CES%EC%84%9C%20%EC%8A%B9%EB%B6%80%EC%88%98",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-23",
    "time": "12:04",
    "title": "뉴로메카 휴머노이드 '에이르', CE 적합성 평가 완료…글로벌 상용화...",
    "source": "전자신문",
@@ -1121,17 +1132,6 @@
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-22",
-   "time": null,
-   "title": "주식등의대량보유상황보고서(약식)",
-   "source": "DART 공시",
-   "summary": "삼성액티브자산운용",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000459",
-   "impact": "중립",
-   "auto": true,
-   "kind": "공시"
   }
  ],
  "code": "348340",

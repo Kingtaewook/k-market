@@ -1075,7 +1075,40 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-22",
+   "date": "2026-12-24",
+   "time": "08:13",
+   "title": "유안타證 \"삼성E&A, 올해 목표 달성 무난…승부처는 내년 상반기 수주\"",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9C%A0%EC%95%88%ED%83%80%E8%AD%89%20%22%EC%82%BC%EC%84%B1E%26A%2C%20%EC%98%AC%ED%95%B4%20%EB%AA%A9%ED%91%9C%20%EB%8B%AC%EC%84%B1%20%EB%AC%B4%EB%82%9C%E2%80%A6%EC%8A%B9%EB%B6%80%EC%B2%98%EB%8A%94%20%EB%82%B4%EB%85%84%20%EC%83%81%EB%B0%98%EA%B8%B0%20%EC%88%98%EC%A3%BC%22",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "07:51",
+   "title": "건설:새해에도 계속될 수주 기대감",
+   "source": "한국투자증권",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B1%B4%EC%84%A4%3A%EC%83%88%ED%95%B4%EC%97%90%EB%8F%84%20%EA%B3%84%EC%86%8D%EB%90%A0%20%EC%88%98%EC%A3%BC%20%EA%B8%B0%EB%8C%80%EA%B0%90",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "18:35",
+   "title": "23일, 기관 거래소에서 KODEX 레버리지(+1.32%), 삼성SDI(-2.15%) 등 순매도",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=23%EC%9D%BC%2C%20%EA%B8%B0%EA%B4%80%20%EA%B1%B0%EB%9E%98%EC%86%8C%EC%97%90%EC%84%9C%20KODEX%20%EB%A0%88%EB%B2%84%EB%A6%AC%EC%A7%80%28%2B1.32%25%29%2C%20%EC%82%BC%EC%84%B1SDI%28-2.15%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EB%8F%84",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-23",
    "time": "18:05",
    "title": "주식대차거래 잔고감소 상위종목(코스피)",
    "source": "인포스탁",
@@ -1086,7 +1119,7 @@
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "time": "18:05",
    "title": "주식대차거래 상환 상위종목(코스피)",
    "source": "인포스탁",
@@ -1097,46 +1130,13 @@
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-21",
-   "time": "14:20",
-   "title": "1억원 이상 매도체결 상위 20 종목(코스피)",
-   "source": "인포스탁",
+   "date": "2026-12-23",
+   "time": "17:33",
+   "title": "자사주 매입 100조면 뭐하나…38조는 삼전닉스 직원용",
+   "source": "이데일리",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EB%8F%84%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-21",
-   "time": "10:17",
-   "title": "[장중수급포착] 삼성E&A, 외국인/기관 동시 순매수… 주가 +2.37%",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20%EC%82%BC%EC%84%B1E%26A%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8/%EA%B8%B0%EA%B4%80%20%EB%8F%99%EC%8B%9C%20%EC%88%9C%EB%A7%A4%EC%88%98%E2%80%A6%20%EC%A3%BC%EA%B0%80%20%2B2.37%25",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9E%90%EC%82%AC%EC%A3%BC%20%EB%A7%A4%EC%9E%85%20100%EC%A1%B0%EB%A9%B4%20%EB%AD%90%ED%95%98%EB%82%98%E2%80%A638%EC%A1%B0%EB%8A%94%20%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4%20%EC%A7%81%EC%9B%90%EC%9A%A9",
    "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-21",
-   "time": "09:37",
-   "title": "'삼성E&A' 52주 신고가 경신, 전일 외국인 대량 순매수",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%27%EC%82%BC%EC%84%B1E%26A%27%2052%EC%A3%BC%20%EC%8B%A0%EA%B3%A0%EA%B0%80%20%EA%B2%BD%EC%8B%A0%2C%20%EC%A0%84%EC%9D%BC%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EB%8C%80%EB%9F%89%20%EC%88%9C%EB%A7%A4%EC%88%98",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-21",
-   "time": "08:30",
-   "title": "[30대 기업 결산] [삼성] 이재용의 '현장 지도'…반도체서 출발해 로봇·에너지로",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B30%EB%8C%80%20%EA%B8%B0%EC%97%85%20%EA%B2%B0%EC%82%B0%5D%20%5B%EC%82%BC%EC%84%B1%5D%20%EC%9D%B4%EC%9E%AC%EC%9A%A9%EC%9D%98%20%27%ED%98%84%EC%9E%A5%20%EC%A7%80%EB%8F%84%27%E2%80%A6%EB%B0%98%EB%8F%84%EC%B2%B4%EC%84%9C%20%EC%B6%9C%EB%B0%9C%ED%95%B4%20%EB%A1%9C%EB%B4%87%C2%B7%EC%97%90%EB%84%88%EC%A7%80%EB%A1%9C",
-   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   }

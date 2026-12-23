@@ -1085,55 +1085,55 @@
   },
   {
    "date": "2026-12-23",
-   "time": "15:40",
-   "title": "장중 주요 종목 공시",
-   "source": "인포스탁",
+   "time": "17:00",
+   "title": "'14일 만의 외국인 귀환' 코스피, 미국 PCE 발표 주목",
+   "source": "머니투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9E%A5%EC%A4%91%20%EC%A3%BC%EC%9A%94%20%EC%A2%85%EB%AA%A9%20%EA%B3%B5%EC%8B%9C",
+   "url": "https://search.naver.com/search.naver?where=news&query=%2714%EC%9D%BC%20%EB%A7%8C%EC%9D%98%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EA%B7%80%ED%99%98%27%20%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EB%AF%B8%EA%B5%AD%20PCE%20%EB%B0%9C%ED%91%9C%20%EC%A3%BC%EB%AA%A9",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-23",
-   "time": "15:36",
-   "title": "코스피 상승률 상위 50종목",
-   "source": "인포스탁",
+   "time": "16:17",
+   "title": "외국인 14거래일 만에 '사자'…코스피 5220선 반등",
+   "source": "머니투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%83%81%EC%8A%B9%EB%A5%A0%20%EC%83%81%EC%9C%84%2050%EC%A2%85%EB%AA%A9",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EC%9D%B8%2014%EA%B1%B0%EB%9E%98%EC%9D%BC%20%EB%A7%8C%EC%97%90%20%27%EC%82%AC%EC%9E%90%27%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%205220%EC%84%A0%20%EB%B0%98%EB%93%B1",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "16:16",
+   "title": "[특징주] 건설주, 공공기관 지방이전 발표에 강세…현대건설 8%↑(종합)",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%8A%B9%EC%A7%95%EC%A3%BC%5D%20%EA%B1%B4%EC%84%A4%EC%A3%BC%2C%20%EA%B3%B5%EA%B3%B5%EA%B8%B0%EA%B4%80%20%EC%A7%80%EB%B0%A9%EC%9D%B4%EC%A0%84%20%EB%B0%9C%ED%91%9C%EC%97%90%20%EA%B0%95%EC%84%B8%E2%80%A6%ED%98%84%EB%8C%80%EA%B1%B4%EC%84%A4%208%25%E2%86%91%28%EC%A2%85%ED%95%A9%29",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-23",
-   "time": "15:36",
-   "title": "전일대비 거래량 급증 종목(코스피)",
+   "time": "15:59",
+   "title": "코스피 거래량 갱신 상위 20종목(60일 기준)",
    "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A0%84%EC%9D%BC%EB%8C%80%EB%B9%84%20%EA%B1%B0%EB%9E%98%EB%9F%89%20%EA%B8%89%EC%A6%9D%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EA%B1%B0%EB%9E%98%EB%9F%89%20%EA%B0%B1%EC%8B%A0%20%EC%83%81%EC%9C%84%2020%EC%A2%85%EB%AA%A9%2860%EC%9D%BC%20%EA%B8%B0%EC%A4%80%29",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-23",
-   "time": "14:57",
-   "title": "전일대비 거래량 증가 종목(코스피)",
+   "time": "15:59",
+   "title": "코스피 거래량 갱신 상위 20종목(20일 기준)",
    "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A0%84%EC%9D%BC%EB%8C%80%EB%B9%84%20%EA%B1%B0%EB%9E%98%EB%9F%89%20%EC%A6%9D%EA%B0%80%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "14:54",
-   "title": "기업공시 [12월 23일]",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B8%B0%EC%97%85%EA%B3%B5%EC%8B%9C%20%5B12%EC%9B%94%2023%EC%9D%BC%5D",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EA%B1%B0%EB%9E%98%EB%9F%89%20%EA%B0%B1%EC%8B%A0%20%EC%83%81%EC%9C%84%2020%EC%A2%85%EB%AA%A9%2820%EC%9D%BC%20%EA%B8%B0%EC%A4%80%29",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
@@ -1160,18 +1160,6 @@
    "date": "2026-12-21",
    "title": "[기재정정]단일판매ㆍ공급계약체결",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800794",
-   "impact": "긍정"
-  },
-  {
-   "date": "2026-12-18",
-   "title": "[기재정정]단일판매ㆍ공급계약체결",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800900",
-   "impact": "긍정"
-  },
-  {
-   "date": "2026-12-18",
-   "title": "단일판매ㆍ공급계약체결",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800393",
    "impact": "긍정"
   }
  ],

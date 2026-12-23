@@ -282,16 +282,51 @@
  "name": "엑스게이트",
  "market": "KOSDAQ",
  "tracked": true,
- "as_of": "2026-12-23",
+ "as_of": "2026-12-24",
  "disclosures": [
   {
-   "date": "2026-12-18",
-   "title": "주식등의대량보유상황보고서(일반)",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000260",
-   "impact": "중립"
+   "date": "2026-12-23",
+   "title": "(주)엑스게이트 공매도 과열종목 지정(공매도 거래 금지 적용)",
+   "id": 244513187
+  },
+  {
+   "date": "2026-12-22",
+   "title": "(주)엑스게이트 [투자주의]투자경고종목 지정해제 및 재지정 예고",
+   "id": 243079290
+  },
+  {
+   "date": "2026-12-21",
+   "title": "(주)엑스게이트 매매거래정지 예고",
+   "id": 242173665
+  },
+  {
+   "date": "2026-12-16",
+   "title": "(주)엑스게이트 주주명부폐쇄기간 또는 기준일 설정",
+   "id": 230075196
+  },
+  {
+   "date": "2026-12-04",
+   "title": "(주)엑스게이트 투자경고종목지정",
+   "id": 215870269
+  },
+  {
+   "date": "2026-12-03",
+   "title": "(주)엑스게이트 [투자주의]투자경고종목 지정예고",
+   "id": 213765687
   }
  ],
  "news": [
+  {
+   "date": "2026-12-23",
+   "time": "20:13",
+   "title": "(주)엑스게이트 공매도 과열종목 지정(공매도 거래 금지 적용)",
+   "source": "코스닥 공시",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EC%97%91%EC%8A%A4%EA%B2%8C%EC%9D%B4%ED%8A%B8%20%EA%B3%B5%EB%A7%A4%EB%8F%84%20%EA%B3%BC%EC%97%B4%EC%A2%85%EB%AA%A9%20%EC%A7%80%EC%A0%95%28%EA%B3%B5%EB%A7%A4%EB%8F%84%20%EA%B1%B0%EB%9E%98%20%EA%B8%88%EC%A7%80%20%EC%A0%81%EC%9A%A9%29",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-23",
    "time": "15:36",
@@ -344,17 +379,6 @@
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%EC%84%9D%20%EB%8B%AC%20%EC%A0%84%20100%EB%A7%8C%EC%9B%90%20%EB%84%A3%EC%97%88%EB%8B%A4%EB%A9%B4%20480%EB%A7%8C%EC%9B%90%E2%80%A6%EB%AC%B4%EC%84%AD%EA%B2%8C%20%EB%9B%B0%EB%8A%94%20%27%EC%9D%B4%20%EC%A3%BC%EC%8B%9D%27%20%5BIT%20%ED%85%8C%EB%A7%88%EC%A3%BC%20%ED%9D%AC%EB%B9%84%EA%B5%90%EC%B0%A8%5D",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "09:30",
-   "title": "오전 9:30 현재 코스닥은 50:50으로 보합세, 매수강세 업종은 종이?목재업(0.60%↓)",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EC%A0%84%209%3A30%20%ED%98%84%EC%9E%AC%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%2050%3A50%EC%9C%BC%EB%A1%9C%20%EB%B3%B4%ED%95%A9%EC%84%B8%2C%20%EB%A7%A4%EC%88%98%EA%B0%95%EC%84%B8%20%EC%97%85%EC%A2%85%EC%9D%80%20%EC%A2%85%EC%9D%B4%3F%EB%AA%A9%EC%9E%AC%EC%97%85%280.60%25%E2%86%93%29",
-   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   }

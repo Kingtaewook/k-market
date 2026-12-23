@@ -287,7 +287,7 @@
  "name": "NHN",
  "market": "KOSPI",
  "tracked": true,
- "as_of": "2026-12-23",
+ "as_of": "2026-12-24",
  "history": [
   [
    "2025-12-16",
@@ -1519,6 +1519,16 @@
   },
   {
    "date": "2026-12-21",
+   "time": "14:04",
+   "title": "[2026 혁신상품] NHN와플랫 'AI 생활지원사'…스마트폰 하나로 재가 돌...",
+   "source": "디지털데일리",
+   "summary": "고령화와 인구 감소, 만성질환 증가로 돌봄 수요가 빠르게 늘고 있다. 올해 3월 '의료·요양 등 지역 돌봄의 통합지원에 관한 법률(돌봄통합지원법)'이 전국에서 시행되면서 돌봄의 중심도 병원과 시설에서 집과 예방으로 옮겨가고 있다. 정부...",
+   "url": "https://n.news.naver.com/mnews/article/138/0002252845",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-21",
    "time": "11:30",
    "title": "[장중수급포착] NHN, 외국인/기관 동시 순매수… 주가 +11.93%",
    "source": "뉴스핌",
@@ -1547,17 +1557,6 @@
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EC%A0%84%2010%3A00%20%ED%98%84%EC%9E%AC%20%EC%BD%94%EC%8A%A4%ED%94%BC%EB%8A%94%2040%3A60%EC%9C%BC%EB%A1%9C%20%EB%A7%A4%EC%88%98%EC%9A%B0%EC%9C%84%2C%20%EB%A7%A4%EB%8F%84%EA%B0%95%EC%84%B8%20%EC%97%85%EC%A2%85%EC%9D%80%20%EA%B8%B0%EA%B3%84%EC%97%85%282.20%25%E2%86%91%29",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-21",
-   "time": "09:30",
-   "title": "코스피 상승률 상위 50종목",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%83%81%EC%8A%B9%EB%A5%A0%20%EC%83%81%EC%9C%84%2050%EC%A2%85%EB%AA%A9",
-   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   }

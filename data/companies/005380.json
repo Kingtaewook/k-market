@@ -287,7 +287,7 @@
  "name": "현대차",
  "market": "KOSPI",
  "tracked": true,
- "as_of": "2026-12-23",
+ "as_of": "2026-12-24",
  "history": [
   [
    "2025-12-16",
@@ -1496,64 +1496,66 @@
  ],
  "news": [
   {
-   "date": "2026-12-23",
-   "time": "15:43",
-   "title": "기관 1조 쓸어담자 코스피 5220선 회복…외국인은 14일째 '팔자'",
-   "source": "한국경제신문",
+   "date": "2026-12-24",
+   "time": "08:17",
+   "title": "[AI MY 증시전망] 코스피, 반도체 수출 규제 완화 기대에 강세 전망",
+   "source": "뉴스핌",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B8%B0%EA%B4%80%201%EC%A1%B0%20%EC%93%B8%EC%96%B4%EB%8B%B4%EC%9E%90%20%EC%BD%94%EC%8A%A4%ED%94%BC%205220%EC%84%A0%20%ED%9A%8C%EB%B3%B5%E2%80%A6%EC%99%B8%EA%B5%AD%EC%9D%B8%EC%9D%80%2014%EC%9D%BC%EC%A7%B8%20%27%ED%8C%94%EC%9E%90%27",
-   "impact": "중립",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5BAI%20MY%20%EC%A6%9D%EC%8B%9C%EC%A0%84%EB%A7%9D%5D%20%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%88%98%EC%B6%9C%20%EA%B7%9C%EC%A0%9C%20%EC%99%84%ED%99%94%20%EA%B8%B0%EB%8C%80%EC%97%90%20%EA%B0%95%EC%84%B8%20%EC%A0%84%EB%A7%9D",
+   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-23",
-   "time": "15:32",
-   "title": "공장 다음은 택배…현대차 로봇, '120조 배송시장' 노린다",
-   "source": "한국경제TV",
-   "summary": "현대자동차그룹이 로봇 사업의 다음 무대로 물류를 택했다. 미국에서만 한 해 120조원이 드는 '집 앞 배송'이 핵심이다. 현대차그룹 로봇 계열사 보스턴다이내믹스의 로봇개 '스팟'은 미국 주택가에서 택배 시범 배송을 시작했고, 휴머노이드 로봇...",
-   "url": "https://n.news.naver.com/mnews/article/215/0001277266",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-23",
-   "time": "15:20",
-   "title": "모셔널 로보택시 만난 아틀라스…현대차그룹, 티저 영상 공개",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%AA%A8%EC%85%94%EB%84%90%20%EB%A1%9C%EB%B3%B4%ED%83%9D%EC%8B%9C%20%EB%A7%8C%EB%82%9C%20%EC%95%84%ED%8B%80%EB%9D%BC%EC%8A%A4%E2%80%A6%ED%98%84%EB%8C%80%EC%B0%A8%EA%B7%B8%EB%A3%B9%2C%20%ED%8B%B0%EC%A0%80%20%EC%98%81%EC%83%81%20%EA%B3%B5%EA%B0%9C",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "15:12",
-   "title": "로보택시 만난 아틀라스...\"문 닫아주고 배웅\"",
-   "source": "YTN",
-   "summary": "현대차그룹은 보스턴 다이내믹스의 인간형 로봇 '아틀라스'가 무인 로보택시를 배웅하는 영상을 공개했습니다. 영상을 보면 아틀라스는 운전석에 놓인 물체에 안전띠가 채워져 있는지 확인한 뒤, 로보택시 문을 닫고 차가 출발하자 손을 흔듭니다....",
-   "url": "https://n.news.naver.com/mnews/article/052/0002450937",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-23",
-   "time": "15:05",
-   "title": "[단독] 정의선 2년 연속 CES 간다... 4대그룹 총수 중 유일",
-   "source": "매일경제",
-   "summary": "현대차그룹 사장단 美 총출동 완성차 넘어 부품·물류 수장까지 中 추격에 미래 먹거리 확보 사활 로봇·자율주행서 돌파구 모색 정의선 현대자동차그룹 회장이 내달 미국 라스베이거스에서 열리는 세계 최대 정보기술(IT)·가전 전시회 ‘CES 2027’에...",
-   "url": "https://n.news.naver.com/mnews/article/009/0005781794",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-23",
-   "time": "14:20",
-   "title": "1억원 이상 매도체결 상위 20 종목(코스피)",
+   "date": "2026-12-24",
+   "time": "08:10",
+   "title": "정의선 현대차그룹 회장, CES 2027 직접 살핀다",
    "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EB%8F%84%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A0%95%EC%9D%98%EC%84%A0%20%ED%98%84%EB%8C%80%EC%B0%A8%EA%B7%B8%EB%A3%B9%20%ED%9A%8C%EC%9E%A5%2C%20CES%202027%20%EC%A7%81%EC%A0%91%20%EC%82%B4%ED%95%80%EB%8B%A4",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "07:59",
+   "title": "[증시키워드] 반도체 낙폭 만회...희토류 통제 가능성에 LS에너지 '上'",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%A6%9D%EC%8B%9C%ED%82%A4%EC%9B%8C%EB%93%9C%5D%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EB%82%99%ED%8F%AD%20%EB%A7%8C%ED%9A%8C...%ED%9D%AC%ED%86%A0%EB%A5%98%20%ED%86%B5%EC%A0%9C%20%EA%B0%80%EB%8A%A5%EC%84%B1%EC%97%90%20LS%EC%97%90%EB%84%88%EC%A7%80%20%27%E4%B8%8A%27",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "07:50",
+   "title": "[전날 애프터마켓] 삼성전자 오름폭 확대ㆍSK하이닉스 상승 전환",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%A0%84%EB%82%A0%20%EC%95%A0%ED%94%84%ED%84%B0%EB%A7%88%EC%BC%93%5D%20%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EC%98%A4%EB%A6%84%ED%8F%AD%20%ED%99%95%EB%8C%80%E3%86%8DSK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%20%EC%83%81%EC%8A%B9%20%EC%A0%84%ED%99%98",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "06:48",
+   "title": "현대차, 자동차도 로봇도 선두에 선다...아틀라스로 ‘로봇리더십’ ...",
+   "source": "매일경제",
+   "summary": "정의선 회장 2년연속 CES행 완성차·부품사 수장까지 출동 자율주행차와 로봇 결합 시사 절대강자 없는 피지컬AI 시장 완전 무인물류·대량양산 승부 현대자동차그룹이 로봇 시장 주도권을 쥐기 위한 총력전에 나선디. 자율주행 분야에서 미국과 중국...",
+   "url": "https://n.news.naver.com/mnews/article/009/0005782115",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-24",
+   "time": "06:30",
+   "title": "\"피지컬 AI 이제 시작…로봇發 메모리 수요 폭발한다\" [2027 증시를 묻다]",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%22%ED%94%BC%EC%A7%80%EC%BB%AC%20AI%20%EC%9D%B4%EC%A0%9C%20%EC%8B%9C%EC%9E%91%E2%80%A6%EB%A1%9C%EB%B4%87%E7%99%BC%20%EB%A9%94%EB%AA%A8%EB%A6%AC%20%EC%88%98%EC%9A%94%20%ED%8F%AD%EB%B0%9C%ED%95%9C%EB%8B%A4%22%20%5B2027%20%EC%A6%9D%EC%8B%9C%EB%A5%BC%20%EB%AC%BB%EB%8B%A4%5D",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"

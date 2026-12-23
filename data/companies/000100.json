@@ -1076,6 +1076,17 @@
  "news": [
   {
    "date": "2026-12-23",
+   "time": "19:00",
+   "title": "“기저귀에 기술과 배려를 담다”…저출생에도 진화하는 유한킴벌리[그 회사 어때]",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%9C%EA%B8%B0%EC%A0%80%EA%B7%80%EC%97%90%20%EA%B8%B0%EC%88%A0%EA%B3%BC%20%EB%B0%B0%EB%A0%A4%EB%A5%BC%20%EB%8B%B4%EB%8B%A4%E2%80%9D%E2%80%A6%EC%A0%80%EC%B6%9C%EC%83%9D%EC%97%90%EB%8F%84%20%EC%A7%84%ED%99%94%ED%95%98%EB%8A%94%20%EC%9C%A0%ED%95%9C%ED%82%B4%EB%B2%8C%EB%A6%AC%5B%EA%B7%B8%20%ED%9A%8C%EC%82%AC%20%EC%96%B4%EB%95%8C%5D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-23",
    "time": "14:39",
    "title": "유한양행, '비컴플 런' 야광팔찌 기획 세트 출시…CU 단독 판매",
    "source": "컨슈머타임스",
@@ -1127,16 +1138,6 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "08:36",
-   "title": "렉라자 급여 변수는 ‘리브리반트 약값’…퀘벡, 한 달 보류 후 등재",
-   "source": "이데일리",
-   "summary": "이 기사는 2026년12월20일 08시35분에 팜이데일리 프리미엄 콘텐츠로 선공개 되었습니다. 유한양행(000100)의 폐암 치료제 렉라자(성분명 레이저티닙)와 병용하는 얀센의 리브리반트(아미반타맙)가 피하주사(SC) 제형으로 출시되면서 투여 편의성이...",
-   "url": "https://n.news.naver.com/mnews/article/018/0006429038",
-   "impact": "중립",
-   "auto": true
   }
  ],
  "code": "000100",

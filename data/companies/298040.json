@@ -1076,6 +1076,38 @@
  "news": [
   {
    "date": "2026-12-23",
+   "time": "22:00",
+   "title": "\"내년 '만스피' 간다\" 반전 전망에…\"숫자 장사\" 개미들 분통 [분석+]",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%22%EB%82%B4%EB%85%84%20%27%EB%A7%8C%EC%8A%A4%ED%94%BC%27%20%EA%B0%84%EB%8B%A4%22%20%EB%B0%98%EC%A0%84%20%EC%A0%84%EB%A7%9D%EC%97%90%E2%80%A6%22%EC%88%AB%EC%9E%90%20%EC%9E%A5%EC%82%AC%22%20%EA%B0%9C%EB%AF%B8%EB%93%A4%20%EB%B6%84%ED%86%B5%20%5B%EB%B6%84%EC%84%9D%2B%5D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "17:55",
+   "title": "효성 자회사 진흥기업, 경영권 매각에 장마감 후 10%대 급등 [이런국장...",
+   "source": "서울경제",
+   "summary": "코스피 상장사 진흥기업(002780)의 주가가 정규장 마감 이후 10% 넘게 뛰었다. 모회사인 효성중공업(298040)이 보유 지분 전량을 매각하기로 결정했다는 소식이 전해지면서 새 주인을 둘러싼 기대감이 주가를 밀어올린 것으로 풀이된다. 23일...",
+   "url": "https://n.news.naver.com/mnews/article/011/0004696037",
+   "impact": "긍정",
+   "auto": true
+  },
+  {
+   "date": "2026-12-23",
+   "time": "16:51",
+   "title": "전력기기:PJM 용량 경매: 재확인된 전력 인프라 투자 필요성",
+   "source": "한국투자증권",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A0%84%EB%A0%A5%EA%B8%B0%EA%B8%B0%3APJM%20%EC%9A%A9%EB%9F%89%20%EA%B2%BD%EB%A7%A4%3A%20%EC%9E%AC%ED%99%95%EC%9D%B8%EB%90%9C%20%EC%A0%84%EB%A0%A5%20%EC%9D%B8%ED%94%84%EB%9D%BC%20%ED%88%AC%EC%9E%90%20%ED%95%84%EC%9A%94%EC%84%B1",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-23",
    "time": "13:22",
    "title": "변압기부터 초고압케이블까지…일진전기, 쌍두마차 송?변전 일감 3조 돌파",
    "source": "서울경제",
@@ -1099,44 +1131,11 @@
   {
    "date": "2026-12-23",
    "time": "10:32",
-   "title": "정전 우려 커진 미국, K전력기업에는 기회",
+   "title": "미국 정전 우려 커져…한국 전력기업엔 기회",
    "source": "머니투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A0%95%EC%A0%84%20%EC%9A%B0%EB%A0%A4%20%EC%BB%A4%EC%A7%84%20%EB%AF%B8%EA%B5%AD%2C%20K%EC%A0%84%EB%A0%A5%EA%B8%B0%EC%97%85%EC%97%90%EB%8A%94%20%EA%B8%B0%ED%9A%8C",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%AF%B8%EA%B5%AD%20%EC%A0%95%EC%A0%84%20%EC%9A%B0%EB%A0%A4%20%EC%BB%A4%EC%A0%B8%E2%80%A6%ED%95%9C%EA%B5%AD%20%EC%A0%84%EB%A0%A5%EA%B8%B0%EC%97%85%EC%97%94%20%EA%B8%B0%ED%9A%8C",
    "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-22",
-   "time": null,
-   "title": "[기재정정]단일판매ㆍ공급계약체결",
-   "source": "DART 공시",
-   "summary": "효성중공업",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800781",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "17:51",
-   "title": "효성중공업(주) (정정)단일판매ㆍ공급계약체결",
-   "source": "거래소 공시",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%9A%A8%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85%28%EC%A3%BC%29%20%28%EC%A0%95%EC%A0%95%29%EB%8B%A8%EC%9D%BC%ED%8C%90%EB%A7%A4%E3%86%8D%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD%EC%B2%B4%EA%B2%B0",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "15:48",
-   "title": "효성중공업, 부패방지 국제표준 'ISO 37001' 인증 획득",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%9A%A8%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85%2C%20%EB%B6%80%ED%8C%A8%EB%B0%A9%EC%A7%80%20%EA%B5%AD%EC%A0%9C%ED%91%9C%EC%A4%80%20%27ISO%2037001%27%20%EC%9D%B8%EC%A6%9D%20%ED%9A%8D%EB%93%9D",
-   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1150,12 +1149,6 @@
    "date": "2026-12-22",
    "title": "[기재정정]단일판매ㆍ공급계약체결",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800781",
-   "impact": "긍정"
-  },
-  {
-   "date": "2026-12-18",
-   "title": "단일판매ㆍ공급계약체결",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800784",
    "impact": "긍정"
   }
  ],

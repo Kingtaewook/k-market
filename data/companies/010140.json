@@ -1075,6 +1075,27 @@
  "news": [
   {
    "date": "2026-12-23",
+   "time": "17:20",
+   "title": "삼성중공업, 14년 만에 순현금 전환…이익 성장 '순풍' 탄다",
+   "source": "블로터",
+   "summary": "삼성중공업이 14년 만에 순현금 체제로 전환하는 등 현금 축적에 속도를 내고 있다. 고부가가치 선박과 해양플랜트의 매출 비중이 확대되면서 현금창출력이 높아진 결과다. 차입금 상환 부담을 덜어낸 삼성중공업이 자사주 소각에 이어 배당...",
+   "url": "https://n.news.naver.com/mnews/article/293/0000095314",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-23",
+   "time": "16:36",
+   "title": "삼성중공업(주) 변경상장(주식소각)",
+   "source": "거래소 공시",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85%28%EC%A3%BC%29%20%EB%B3%80%EA%B2%BD%EC%83%81%EC%9E%A5%28%EC%A3%BC%EC%8B%9D%EC%86%8C%EA%B0%81%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-23",
    "time": "15:03",
    "title": "외국계 순매수,도 상위종목(코스피) 수량기준",
    "source": "인포스탁",
@@ -1115,28 +1136,6 @@
    "url": "https://n.news.naver.com/mnews/article/001/0016515503",
    "impact": "중립",
    "auto": true
-  },
-  {
-   "date": "2026-12-23",
-   "time": "08:47",
-   "title": "유진투자證 “삼성중공업, 고선가 수주 효과 2028년까지…FLNG·FDC로 성장 동력 확보”",
-   "source": "조선경제i",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9C%A0%EC%A7%84%ED%88%AC%EC%9E%90%E8%AD%89%20%E2%80%9C%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85%2C%20%EA%B3%A0%EC%84%A0%EA%B0%80%20%EC%88%98%EC%A3%BC%20%ED%9A%A8%EA%B3%BC%202028%EB%85%84%EA%B9%8C%EC%A7%80%E2%80%A6FLNG%C2%B7FDC%EB%A1%9C%20%EC%84%B1%EC%9E%A5%20%EB%8F%99%EB%A0%A5%20%ED%99%95%EB%B3%B4%E2%80%9D",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "08:41",
-   "title": "삼성중공업, 고선가,환헤지 효과…안정적인 이익 성장 기대",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85%2C%20%EA%B3%A0%EC%84%A0%EA%B0%80%2C%ED%99%98%ED%97%A4%EC%A7%80%20%ED%9A%A8%EA%B3%BC%E2%80%A6%EC%95%88%EC%A0%95%EC%A0%81%EC%9D%B8%20%EC%9D%B4%EC%9D%B5%20%EC%84%B1%EC%9E%A5%20%EA%B8%B0%EB%8C%80",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "010140",
@@ -1144,6 +1143,11 @@
  "market": "KOSPI",
  "as_of": "2026-12-23",
  "disclosures": [
+  {
+   "date": "2026-12-23",
+   "title": "삼성중공업(주) 변경상장(주식소각)",
+   "id": 244247095
+  },
   {
    "date": "2026-12-15",
    "title": "삼성중공업(주) 단일판매ㆍ공급계약체결",
@@ -1168,11 +1172,6 @@
    "date": "2026-11-02",
    "title": "삼성중공업(주) 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(상승)",
    "id": 175963447
-  },
-  {
-   "date": "2026-10-29",
-   "title": "삼성중공업(주) 기타 경영사항(자율공시)",
-   "id": 171552253
   }
  ],
  "flows": [

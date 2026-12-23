@@ -1074,6 +1074,49 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-24",
+   "time": "05:00",
+   "title": "수출로 몸집 키운 K방산, 내수도 커진다…‘국방비 3.5%’ 시대의 기회",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%88%98%EC%B6%9C%EB%A1%9C%20%EB%AA%B8%EC%A7%91%20%ED%82%A4%EC%9A%B4%20K%EB%B0%A9%EC%82%B0%2C%20%EB%82%B4%EC%88%98%EB%8F%84%20%EC%BB%A4%EC%A7%84%EB%8B%A4%E2%80%A6%E2%80%98%EA%B5%AD%EB%B0%A9%EB%B9%84%203.5%25%E2%80%99%20%EC%8B%9C%EB%8C%80%EC%9D%98%20%EA%B8%B0%ED%9A%8C",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-23",
+   "time": null,
+   "title": "[기재정정]주요사항보고서(전환사채권발행결정)",
+   "source": "DART 공시",
+   "summary": "한화오션",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000519",
+   "impact": "주의",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "16:35",
+   "title": "\"내부 단속만으론 역부족\"…협력사 공유부터 해외 수리까지 K조선, 기...",
+   "source": "뉴시스",
+   "summary": "중대범죄수사청(중수청)이 기술유출 의혹과 관련해 한화오션을 압수수색하면서 조선업계의 핵심 설계도면 보호 문제가 다시 부각되고 있다. 조선업은 기술자료의 무단 반출을 막으면서도 선박 건조·검사·수리에 필요한 정보를 외부에 제공해야...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014403309",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-23",
+   "time": "16:03",
+   "title": "한화오션(주) (정정)전환사채권발행결정",
+   "source": "거래소 공시",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98%28%EC%A3%BC%29%20%28%EC%A0%95%EC%A0%95%29%EC%A0%84%ED%99%98%EC%82%AC%EC%B1%84%EA%B6%8C%EB%B0%9C%ED%96%89%EA%B2%B0%EC%A0%95",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-23",
    "time": "14:51",
    "title": "兆단위 FLNG 수주 경쟁 이면…K조선 기술보호 딜레마",
@@ -1094,48 +1137,6 @@
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "13:50",
-   "title": "한화엔진, 1758억 규모 선박용 엔진 공급계약",
-   "source": "헤럴드경제",
-   "summary": "한화엔진은 계열사 한화오션과 선박용 엔진 공급계약을 체결했다고 23일 공시했다. 계약금액은 1757억5261만원으로 이는 2025년 매출 대비 12.8%에 해당하는 규모이다. 계약기간은 2029년 2월 26일까지다.",
-   "url": "https://n.news.naver.com/mnews/article/016/0002740943",
-   "impact": "긍정",
-   "auto": true
-  },
-  {
-   "date": "2026-12-23",
-   "time": "13:31",
-   "title": "한화솔루션·한화오션 기술유출 의혹, 법조계가 본 쟁점은",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%86%94%EB%A3%A8%EC%85%98%C2%B7%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98%20%EA%B8%B0%EC%88%A0%EC%9C%A0%EC%B6%9C%20%EC%9D%98%ED%98%B9%2C%20%EB%B2%95%EC%A1%B0%EA%B3%84%EA%B0%80%20%EB%B3%B8%20%EC%9F%81%EC%A0%90%EC%9D%80",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "11:02",
-   "title": "수주 훈풍 한화오션, 삼성重 출신 직원 기술유출 의혹 관련 압색에 난...",
-   "source": "더팩트",
-   "summary": "중수청, 삼성重 출신 직원 등 3명 입건…본사 압수수색 한화오션 \"자료 받을 이유 없어\" 전면 부인 한화오션이 이달 3조원대 액화천연가스(LNG)운반선 수주로 일감을 늘리던 가운데 삼성중공업 출신 직원들의 기술유출 의혹과 관련해 압수수색을...",
-   "url": "https://n.news.naver.com/mnews/article/629/0000564618",
-   "impact": "긍정",
-   "auto": true
-  },
-  {
-   "date": "2026-12-23",
-   "time": "10:17",
-   "title": "[장중수급포착] 한화오션, 외국인/기관 동시 순매수… 주가 +1.54%",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8/%EA%B8%B0%EA%B4%80%20%EB%8F%99%EC%8B%9C%20%EC%88%9C%EB%A7%A4%EC%88%98%E2%80%A6%20%EC%A3%BC%EA%B0%80%20%2B1.54%25",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "042660",
@@ -1143,6 +1144,12 @@
  "market": "KOSPI",
  "as_of": "2026-12-23",
  "disclosures": [
+  {
+   "date": "2026-12-23",
+   "title": "[기재정정]주요사항보고서(전환사채권발행결정)",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000519",
+   "impact": "주의"
+  },
   {
    "date": "2026-12-21",
    "title": "특수관계인에대한출자",
@@ -1171,12 +1178,6 @@
    "date": "2026-12-21",
    "title": "특수관계인과의보험거래",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000204",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-12-21",
-   "title": "특수관계인과의내부거래",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000184",
    "impact": "중립"
   }
  ],

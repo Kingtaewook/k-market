@@ -1076,68 +1076,69 @@
  "news": [
   {
    "date": "2026-12-23",
-   "time": "14:55",
-   "title": "라인 바꾸고 공장 늘리고…양극재 3사, LFP 시장 선점 경쟁 본격화",
-   "source": "이데일리",
-   "summary": "포스코퓨처엠이 22일 포항 양극재 공장에서 리튬인산철(LFP) 양극재 제품을 초도 출하했다. (사진=포스코퓨처엠) 국내 양극재 업계가 하이니켈 삼원계 중심의 사업구조에서 벗어나 리튬인산철(LFP) 양극재 사업 확대에 속도를 내고 있다. 전기차...",
-   "url": "https://n.news.naver.com/mnews/article/018/0006430006",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-23",
-   "time": "09:01",
-   "title": "리튬포어스(073570) +14.74%, 포스코엠텍 +4.75%, 미래나노텍 +3.67%, POSCO홀딩스 +2.56%, 포스코퓨처엠 +2.47%",
-   "source": "인포스탁",
+   "time": "18:35",
+   "title": "23일, 기관 거래소에서 KODEX 레버리지(+1.32%), 삼성SDI(-2.15%) 등 순매도",
+   "source": "한국경제신문",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%A6%AC%ED%8A%AC%ED%8F%AC%EC%96%B4%EC%8A%A4%28073570%29%20%2B14.74%25%2C%20%ED%8F%AC%EC%8A%A4%EC%BD%94%EC%97%A0%ED%85%8D%20%2B4.75%25%2C%20%EB%AF%B8%EB%9E%98%EB%82%98%EB%85%B8%ED%85%8D%20%2B3.67%25%2C%20POSCO%ED%99%80%EB%94%A9%EC%8A%A4%20",
-   "impact": "중립",
+   "url": "https://search.naver.com/search.naver?where=news&query=23%EC%9D%BC%2C%20%EA%B8%B0%EA%B4%80%20%EA%B1%B0%EB%9E%98%EC%86%8C%EC%97%90%EC%84%9C%20KODEX%20%EB%A0%88%EB%B2%84%EB%A6%AC%EC%A7%80%28%2B1.32%25%29%2C%20%EC%82%BC%EC%84%B1SDI%28-2.15%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EB%8F%84",
+   "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-23",
-   "time": "08:43",
-   "title": "포스코인터, 1.2억달러 인니 안다만 해상 가스전 인수",
-   "source": "딜사이트",
+   "time": "18:35",
+   "title": "23일, 외국인 거래소에서 삼성전자(+1.06%), SK하이닉스(-0.42%) 등 순매수",
+   "source": "한국경제신문",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%8F%AC%EC%8A%A4%EC%BD%94%EC%9D%B8%ED%84%B0%2C%201.2%EC%96%B5%EB%8B%AC%EB%9F%AC%20%EC%9D%B8%EB%8B%88%20%EC%95%88%EB%8B%A4%EB%A7%8C%20%ED%95%B4%EC%83%81%20%EA%B0%80%EC%8A%A4%EC%A0%84%20%EC%9D%B8%EC%88%98",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-22",
-   "time": null,
-   "title": "주식소각결정",
-   "source": "DART 공시",
-   "summary": "포스코퓨처엠",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800798",
+   "url": "https://search.naver.com/search.naver?where=news&query=23%EC%9D%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EA%B1%B0%EB%9E%98%EC%86%8C%EC%97%90%EC%84%9C%20%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%28%2B1.06%25%29%2C%20SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%28-0.42%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EC%88%98",
    "impact": "긍정",
    "auto": true,
-   "kind": "공시"
+   "kind": "뉴스"
   },
   {
-   "date": "2026-12-22",
-   "time": null,
-   "title": "공정거래자율준수프로그램운영현황(안내공시)",
-   "source": "DART 공시",
-   "summary": "포스코퓨처엠",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800789",
+   "date": "2026-12-23",
+   "time": "17:09",
+   "title": "한 달간 소외된 반도체株…삼성전자·대덕전자·디아이 이익 성장성 '두각'",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%20%EB%8B%AC%EA%B0%84%20%EC%86%8C%EC%99%B8%EB%90%9C%20%EB%B0%98%EB%8F%84%EC%B2%B4%E6%A0%AA%E2%80%A6%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%C2%B7%EB%8C%80%EB%8D%95%EC%A0%84%EC%9E%90%C2%B7%EB%94%94%EC%95%84%EC%9D%B4%20%EC%9D%B4%EC%9D%B5%20%EC%84%B1%EC%9E%A5%EC%84%B1%20%27%EB%91%90%EA%B0%81%27",
    "impact": "중립",
    "auto": true,
-   "kind": "공시"
+   "kind": "뉴스"
   },
   {
-   "date": "2026-12-22",
-   "time": null,
-   "title": "특수관계인에대한증여",
-   "source": "DART 공시",
-   "summary": "포스코퓨처엠",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000578",
+   "date": "2026-12-23",
+   "time": "16:35",
+   "title": "포스코, 중소기업 AI 전환·금융지원…철강 공급망 상생 강화",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%8F%AC%EC%8A%A4%EC%BD%94%2C%20%EC%A4%91%EC%86%8C%EA%B8%B0%EC%97%85%20AI%20%EC%A0%84%ED%99%98%C2%B7%EA%B8%88%EC%9C%B5%EC%A7%80%EC%9B%90%E2%80%A6%EC%B2%A0%EA%B0%95%20%EA%B3%B5%EA%B8%89%EB%A7%9D%20%EC%83%81%EC%83%9D%20%EA%B0%95%ED%99%94",
    "impact": "중립",
    "auto": true,
-   "kind": "공시"
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "16:35",
+   "title": "포스코청암재단, 미래 과학자 육성…연구자 3명에 10억원 지원",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%8F%AC%EC%8A%A4%EC%BD%94%EC%B2%AD%EC%95%94%EC%9E%AC%EB%8B%A8%2C%20%EB%AF%B8%EB%9E%98%20%EA%B3%BC%ED%95%99%EC%9E%90%20%EC%9C%A1%EC%84%B1%E2%80%A6%EC%97%B0%EA%B5%AC%EC%9E%90%203%EB%AA%85%EC%97%90%2010%EC%96%B5%EC%9B%90%20%EC%A7%80%EC%9B%90",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "16:14",
+   "title": "포스코인터내셔널, 1억2000만달러 규모 인니 해상 가스전 인수 추진",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%8F%AC%EC%8A%A4%EC%BD%94%EC%9D%B8%ED%84%B0%EB%82%B4%EC%85%94%EB%84%90%2C%201%EC%96%B52000%EB%A7%8C%EB%8B%AC%EB%9F%AC%20%EA%B7%9C%EB%AA%A8%20%EC%9D%B8%EB%8B%88%20%ED%95%B4%EC%83%81%20%EA%B0%80%EC%8A%A4%EC%A0%84%20%EC%9D%B8%EC%88%98%20%EC%B6%94%EC%A7%84",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
   }
  ],
  "code": "003670",
@@ -1161,18 +1162,6 @@
    "date": "2026-12-22",
    "title": "특수관계인에대한증여",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000578",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-12-18",
-   "title": "[기재정정]단일판매ㆍ공급계약체결",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800916",
-   "impact": "긍정"
-  },
-  {
-   "date": "2026-12-18",
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000395",
    "impact": "중립"
   }
  ],
