@@ -1077,6 +1077,17 @@
   {
    "date": "2026-12-24",
    "time": null,
+   "title": "중대재해발생",
+   "source": "DART 공시",
+   "summary": "GS건설",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800938",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-24",
+   "time": null,
    "title": "단일판매ㆍ공급계약체결",
    "source": "DART 공시",
    "summary": "GS건설",
@@ -1087,56 +1098,44 @@
   },
   {
    "date": "2026-12-24",
-   "time": "15:32",
-   "title": "기업공시 [12월 24일]",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B8%B0%EC%97%85%EA%B3%B5%EC%8B%9C%20%5B12%EC%9B%94%2024%EC%9D%BC%5D",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "15:20",
-   "title": "“현장 홍보 요원 사라졌다”…GS건설, 상대원2구역에서 사실상 철수",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%9C%ED%98%84%EC%9E%A5%20%ED%99%8D%EB%B3%B4%20%EC%9A%94%EC%9B%90%20%EC%82%AC%EB%9D%BC%EC%A1%8C%EB%8B%A4%E2%80%9D%E2%80%A6GS%EA%B1%B4%EC%84%A4%2C%20%EC%83%81%EB%8C%80%EC%9B%902%EA%B5%AC%EC%97%AD%EC%97%90%EC%84%9C%20%EC%82%AC%EC%8B%A4%EC%83%81%20%EC%B2%A0%EC%88%98",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "15:02",
-   "title": "GS건설, 자이 전용서체 '자이산스_결' 공개…내년 1월 무료 공개",
-   "source": "TV조선",
-   "summary": "GS건설이 자이(XI)의 브랜드 정체성이 담긴 전용서체 ‘자이산스_결(XI Sans Gyeol)’을 개발했다고 24일 밝혔다. ‘자이산스_결’은 자이 상징 곡선을 활자 디자인으로 확장한 서체다. 지난 2024년 브랜드를 재정립할 당시 계승한 자이 로고 본연의...",
-   "url": "https://n.news.naver.com/mnews/article/448/0000659538",
+   "time": "21:53",
+   "title": "GS건설 안산 아파트 공사장서 60대 노동자 사망…항타기 부품에 맞아",
+   "source": "헤럴드경제",
+   "summary": "경기 안산시 GS건설 아파트 공사 현장에서 항타기 부품을 내리던 60대 하청업체 노동자가 부품에 맞아 숨졌다. 24일 고용노동부에 따르면 수급업체 소속 내국인 남성 A(63)씨는 트레일러에 실린 항타기 부품을 하역하던 중 굴러떨어진 부품에 맞아...",
+   "url": "https://n.news.naver.com/mnews/article/016/0002741591",
    "impact": "중립",
    "auto": true
   },
   {
    "date": "2026-12-24",
-   "time": "14:13",
-   "title": "25돌 맞은 두산건설 '위브'…패턴·색채·굿즈로 젊어진다",
-   "source": "파이낸셜뉴스",
-   "summary": "멀리서 아파트 외벽만 봐도 어느 건설사 단지인지 알아볼 수 있도록 두산건설이 브랜드 디자인 손질에 나섰다. 2001년 첫선을 보인 주거 브랜드 '위브(We've)'가 올해 25주년을 맞으면서다. 고유 패턴과 전용 색채를 만들고, 젊은 세대를 겨냥한...",
-   "url": "https://n.news.naver.com/mnews/article/014/0005624331",
+   "time": "17:58",
+   "title": "지에스건설(주) 중대재해 발생",
+   "source": "거래소 공시",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A7%80%EC%97%90%EC%8A%A4%EA%B1%B4%EC%84%A4%28%EC%A3%BC%29%20%EC%A4%91%EB%8C%80%EC%9E%AC%ED%95%B4%20%EB%B0%9C%EC%83%9D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "17:15",
+   "title": "서울 마지막 달동네 '백사마을', 3178가구 자이로…GS건설 1.4조 계약 ...",
+   "source": "조세일보",
+   "summary": "서울의 마지막 달동네로 불리는 노원구 중계본동 백사마을이 최고 35층, 3178가구 규모의 아파트 대단지로 탈바꿈한다. GS건설이 시공사로 선정된 지 5년 만에 본계약을 체결하면서 공사금액도 당초 예상의 약 2.8배로 늘었다. GS건설은...",
+   "url": "https://n.news.naver.com/mnews/article/123/0002396914",
    "impact": "중립",
    "auto": true
   },
   {
    "date": "2026-12-24",
-   "time": "14:10",
-   "title": "GS건설 수주공시 - 중계본동 주택재개발정비사업 공동주택 건설,전기,정보통신공사 1.4조 (매출액대비 11.26 %)",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=GS%EA%B1%B4%EC%84%A4%20%EC%88%98%EC%A3%BC%EA%B3%B5%EC%8B%9C%20-%20%EC%A4%91%EA%B3%84%EB%B3%B8%EB%8F%99%20%EC%A3%BC%ED%83%9D%EC%9E%AC%EA%B0%9C%EB%B0%9C%EC%A0%95%EB%B9%84%EC%82%AC%EC%97%85%20%EA%B3%B5%EB%8F%99%EC%A3%BC%ED%83%9D%20%EA%B1%B4%EC%84%A4%2C%EC%A0%84%EA%B8%B0%2C%EC%A0%95%EB%B3%B4%ED%86%B5%EC%8B%A0%EA%B3%B5%EC%82%AC%201.4%EC%A1%B0%20%28%EB%A7%A4%EC%B6%9C%EC%95%A1%EB%8C%80%EB%B9%84%2011.",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
+   "time": "16:46",
+   "title": "GS건설, 자이 전용서체 '자이산스_결' 공개…내년 1월 무료 배포",
+   "source": "아이뉴스24",
+   "summary": "GS건설이 아파트 브랜드 자이(XI)의 정체성을 담은 전용서체를 개발했다. 2024년 브랜드 개편 이후 건축과 주거 공간에 적용해 온 디자인을 일상에서 사용하는 글자로 확장한 것이다. GS건설은 전용서체 '자이산스_결(XI Sans Gyeol)'을 개발해 내년...",
+   "url": "https://n.news.naver.com/mnews/article/031/0001087052",
+   "impact": "중립",
+   "auto": true
   }
  ],
  "code": "006360",
@@ -1144,6 +1143,12 @@
  "market": "KOSPI",
  "as_of": "2026-12-24",
  "disclosures": [
+  {
+   "date": "2026-12-24",
+   "title": "중대재해발생",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800938",
+   "impact": "중립"
+  },
   {
    "date": "2026-12-24",
    "title": "단일판매ㆍ공급계약체결",

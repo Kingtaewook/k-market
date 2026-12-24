@@ -1075,6 +1075,16 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-25",
+   "time": "07:21",
+   "title": "[2026 제약바이오 결산]마운자로 독주 속 국산 비만약 첫발",
+   "source": "비즈워치",
+   "summary": "올해 국내 비만치료제 시장의 주도권이 위고비에서 마운자로로 넘어갔다. 수입 비만치료제가 주도하던 시장에 한미약품이 자체 개발한 '에페'를 출시하면서 국산 신약도 경쟁에 가세했다. 신약 개발 경쟁에도 변화가 나타났다. 글로벌 시장에서...",
+   "url": "https://n.news.naver.com/mnews/article/648/0000053793",
+   "impact": "중립",
+   "auto": true
+  },
+  {
    "date": "2026-12-24",
    "time": "14:48",
    "title": "[바이오스냅] 한미사이언스·한미약품, 지역사회공헌 최고등급 획득",
@@ -1124,17 +1134,6 @@
    "source": "조선경제i",
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%EB%B9%84%EB%A7%8C%EC%95%BD%EC%9D%80%20%EB%8D%94%20%EC%98%A4%EB%9E%98%2C%20RNA%EB%8A%94%20%EB%8D%94%20%EB%A9%80%EB%A6%AC%E2%80%A6%20%EB%B9%85%ED%8C%8C%EB%A7%88%EC%9D%98%2035%EC%A1%B0%EC%9B%90%20%EA%B8%B0%EC%88%A0%20%ED%99%95%EB%B3%B4%EC%A0%84",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "17:12",
-   "title": "선두 추격 나선 HK이노엔, 국산 비만약 판 키운다",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%84%A0%EB%91%90%20%EC%B6%94%EA%B2%A9%20%EB%82%98%EC%84%A0%20HK%EC%9D%B4%EB%85%B8%EC%97%94%2C%20%EA%B5%AD%EC%82%B0%20%EB%B9%84%EB%A7%8C%EC%95%BD%20%ED%8C%90%20%ED%82%A4%EC%9A%B4%EB%8B%A4",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"

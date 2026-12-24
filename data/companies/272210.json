@@ -1076,6 +1076,17 @@
  "news": [
   {
    "date": "2026-12-24",
+   "time": "15:51",
+   "title": "[특징주] 방산주, 장중 강세보이다 상승분 반납 마감(종합)",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%8A%B9%EC%A7%95%EC%A3%BC%5D%20%EB%B0%A9%EC%82%B0%EC%A3%BC%2C%20%EC%9E%A5%EC%A4%91%20%EA%B0%95%EC%84%B8%EB%B3%B4%EC%9D%B4%EB%8B%A4%20%EC%83%81%EC%8A%B9%EB%B6%84%20%EB%B0%98%EB%82%A9%20%EB%A7%88%EA%B0%90%28%EC%A2%85%ED%95%A9%29",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-24",
    "time": "10:53",
    "title": "제주, 우주산업에 1조원대 민간투자 유치",
    "source": "헤럴드경제",
@@ -1097,6 +1108,16 @@
   },
   {
    "date": "2026-12-24",
+   "time": "10:24",
+   "title": "제주도-한화시스템, ‘우주산업 메가프로젝트’ 투자 협약 체결",
+   "source": "KBS",
+   "summary": "제주도는 어제(23일) 한화 제주우주센터에서 '5극 3특' 성장엔진 7대 패키지 지원과 연계한 '제주 우주산업 메가프로젝트' 투자 협약식을 개최했습니다. 이번 협약은 오는 2032년까지 5년간 1조 원대 민간 투자를 통해 위성 제조부터 관제와 데이터...",
+   "url": "https://n.news.naver.com/mnews/article/056/0012319787",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-24",
    "time": "09:35",
    "title": "[특징주] 대규모 계약 등에 방산주 강세",
    "source": "연합뉴스",
@@ -1113,28 +1134,6 @@
    "source": "뉴스핌",
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=LIG%20D%26A%2C%20%EC%97%B0%EB%A7%90%20%EB%A7%9E%EC%95%84%20%EA%B5%AD%EA%B0%80%EC%9C%A0%EA%B3%B5%EC%9E%90%C2%B7%EC%B7%A8%EC%95%BD%EA%B3%84%EC%B8%B5%20%EC%A7%80%EC%9B%90",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "09:02",
-   "title": "현대로템(064350) +5.35%, 이녹스첨단소재 +3.97%, LIG디펜스앤에어로스페이스 +3.43%, 한화시스템 +2.96%, 쎄트렉아이 +3.11%",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%98%84%EB%8C%80%EB%A1%9C%ED%85%9C%28064350%29%20%2B5.35%25%2C%20%EC%9D%B4%EB%85%B9%EC%8A%A4%EC%B2%A8%EB%8B%A8%EC%86%8C%EC%9E%AC%20%2B3.97%25%2C%20LIG%EB%94%94%ED%8E%9C%EC%8A%A4%EC%95%A4%EC%97%90%EC%96%B4%EB%A1%9C%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4%20%2B3.43%25%2C%20",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "08:11",
-   "title": "[전일 주요공시] 카카오엔터테인먼트ㆍ한화시스템ㆍ두산에너빌리티 등",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%A0%84%EC%9D%BC%20%EC%A3%BC%EC%9A%94%EA%B3%B5%EC%8B%9C%5D%20%EC%B9%B4%EC%B9%B4%EC%98%A4%EC%97%94%ED%84%B0%ED%85%8C%EC%9D%B8%EB%A8%BC%ED%8A%B8%E3%86%8D%ED%95%9C%ED%99%94%EC%8B%9C%EC%8A%A4%ED%85%9C%E3%86%8D%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0%20%EB%93%B1",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"

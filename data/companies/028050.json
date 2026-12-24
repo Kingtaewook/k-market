@@ -1076,6 +1076,17 @@
  "news": [
   {
    "date": "2026-12-24",
+   "time": "18:35",
+   "title": "24일, 기관 거래소에서 삼성SDI(-0.93%), KODEX 레버리지(+1.98%) 등 순매도",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=24%EC%9D%BC%2C%20%EA%B8%B0%EA%B4%80%20%EA%B1%B0%EB%9E%98%EC%86%8C%EC%97%90%EC%84%9C%20%EC%82%BC%EC%84%B1SDI%28-0.93%25%29%2C%20KODEX%20%EB%A0%88%EB%B2%84%EB%A6%AC%EC%A7%80%28%2B1.98%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EB%8F%84",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-24",
    "time": "14:49",
    "title": "하락장서 13.2%p 버틴 '자사주 방패'…내년 1분기 소각 공시 앞둔 상장사 '기대감↑'",
    "source": "인포스탁",
@@ -1127,17 +1138,6 @@
    "url": "https://n.news.naver.com/mnews/article/008/0005459782",
    "impact": "긍정",
    "auto": true
-  },
-  {
-   "date": "2026-12-24",
-   "time": "08:42",
-   "title": "[모닝 리포트] \"삼성E&A, 가이던스 달성은 무난…승부는 내년 수주\"",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%AA%A8%EB%8B%9D%20%EB%A6%AC%ED%8F%AC%ED%8A%B8%5D%20%22%EC%82%BC%EC%84%B1E%26A%2C%20%EA%B0%80%EC%9D%B4%EB%8D%98%EC%8A%A4%20%EB%8B%AC%EC%84%B1%EC%9D%80%20%EB%AC%B4%EB%82%9C%E2%80%A6%EC%8A%B9%EB%B6%80%EB%8A%94%20%EB%82%B4%EB%85%84%20%EC%88%98%EC%A3%BC%22",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "028050",

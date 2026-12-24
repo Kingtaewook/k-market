@@ -1075,69 +1075,68 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-24",
-   "time": "15:03",
-   "title": "외국계 순매수,도 상위종목(코스피) 금액기준",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29%20%EA%B8%88%EC%95%A1%EA%B8%B0%EC%A4%80",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "12:34",
-   "title": "기관 1조원 순매수에 코스피 5250선 강보합?코스닥 하락 전환",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B8%B0%EA%B4%80%201%EC%A1%B0%EC%9B%90%20%EC%88%9C%EB%A7%A4%EC%88%98%EC%97%90%20%EC%BD%94%EC%8A%A4%ED%94%BC%205250%EC%84%A0%20%EA%B0%95%EB%B3%B4%ED%95%A9%3F%EC%BD%94%EC%8A%A4%EB%8B%A5%20%ED%95%98%EB%9D%BD%20%EC%A0%84%ED%99%98",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "11:32",
-   "title": "삼성물산, 비이커·아미 앞세워 홀리데이 마케팅",
-   "source": "헤럴드경제",
-   "summary": "삼성물산 패션부문의 편집숍 비이커(BEAKER)와 프랑스 브랜드 아미(AMI)가 연말을 맞아 각 브랜드의 정체성을 담은 홀리데이 마케팅을 펼친다. 비이커는 뮤지션 놀이도감, 주혜린과 협업해 홀리데이 뮤직 캠페인 ‘썸웨어 웜(Somewhere Warm)’을...",
-   "url": "https://n.news.naver.com/mnews/article/016/0002741399",
+   "date": "2026-12-25",
+   "time": "06:01",
+   "title": "美 땅 사서 아파트 짓고 임대까지… 매각 차익도 노리는 건설사들",
+   "source": "조선비즈",
+   "summary": "대우, 뉴저지 540가구 개발 추진 반도, LA 262가구 내년 1월 준공 삼성물산은 日 기업과 인프라 협력 국내 건설사들이 미국에서 직접 땅을 사 아파트를 짓고 임대·매각까지 맡는 부동산 개발사업에 잇따라 나서고 있다. 일본에선 현지 기업과 손잡고...",
+   "url": "https://n.news.naver.com/mnews/article/366/0001213998",
    "impact": "중립",
    "auto": true
   },
   {
    "date": "2026-12-24",
-   "time": "11:01",
-   "title": "\"산타 왔다\" 美반도체주 반등 선물 '툭'…훈훈한 코스피, 상승세 타려면",
-   "source": "머니투데이",
+   "time": null,
+   "title": "단일판매ㆍ공급계약체결",
+   "source": "DART 공시",
+   "summary": "삼성물산",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800810",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "18:35",
+   "title": "24일, 거래소 외국인 순매도상위에 전기,전자 업종 7종목",
+   "source": "한국경제신문",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%22%EC%82%B0%ED%83%80%20%EC%99%94%EB%8B%A4%22%20%E7%BE%8E%EB%B0%98%EB%8F%84%EC%B2%B4%EC%A3%BC%20%EB%B0%98%EB%93%B1%20%EC%84%A0%EB%AC%BC%20%27%ED%88%AD%27%E2%80%A6%ED%9B%88%ED%9B%88%ED%95%9C%20%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%83%81%EC%8A%B9%EC%84%B8%20%ED%83%80%EB%A0%A4%EB%A9%B4",
+   "url": "https://search.naver.com/search.naver?where=news&query=24%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EB%8F%84%EC%83%81%EC%9C%84%EC%97%90%20%EC%A0%84%EA%B8%B0%2C%EC%A0%84%EC%9E%90%20%EC%97%85%EC%A2%85%207%EC%A2%85%EB%AA%A9",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "18:35",
+   "title": "24일, 거래소 기관 순매수상위에 전기,전자 업종 6종목",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=24%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EA%B8%B0%EA%B4%80%20%EC%88%9C%EB%A7%A4%EC%88%98%EC%83%81%EC%9C%84%EC%97%90%20%EC%A0%84%EA%B8%B0%2C%EC%A0%84%EC%9E%90%20%EC%97%85%EC%A2%85%206%EC%A2%85%EB%AA%A9",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-24",
-   "time": "09:23",
-   "title": "코스피, 강보합 출발…한때 5300선 근접",
-   "source": "아시아 경제",
+   "time": "17:36",
+   "title": "삼성전자만 8000억 쓸어담았다…증권가 주목한 '큰손' 정체",
+   "source": "한국경제신문",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EA%B0%95%EB%B3%B4%ED%95%A9%20%EC%B6%9C%EB%B0%9C%E2%80%A6%ED%95%9C%EB%95%8C%205300%EC%84%A0%20%EA%B7%BC%EC%A0%91",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%EB%A7%8C%208000%EC%96%B5%20%EC%93%B8%EC%96%B4%EB%8B%B4%EC%95%98%EB%8B%A4%E2%80%A6%EC%A6%9D%EA%B6%8C%EA%B0%80%20%EC%A3%BC%EB%AA%A9%ED%95%9C%20%27%ED%81%B0%EC%86%90%27%20%EC%A0%95%EC%B2%B4",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-24",
-   "time": "09:14",
-   "title": "코스피·코스닥 동반 상승 출발…삼전닉스 1%대↑",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%C2%B7%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EB%8F%99%EB%B0%98%20%EC%83%81%EC%8A%B9%20%EC%B6%9C%EB%B0%9C%E2%80%A6%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4%201%25%EB%8C%80%E2%86%91",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
+   "time": "17:13",
+   "title": "삼성물산도 2.3조…삼성전자 평택 P5 마감공사만 5조 넘었다 [공시pick...",
+   "source": "조세일보",
+   "summary": "삼성물산이 삼성전자의 차세대 반도체 생산기지인 평택캠퍼스 5공장(P5)의 마감공사를 2조원 넘는 규모로 수행한다. 삼성물산은 삼성전자와 2조3154억원 규모의 '평택캠퍼스 P5 FAB1 Ph1 마감공사' 변경계약을 체결했다고 24일 공시했다....",
+   "url": "https://n.news.naver.com/mnews/article/123/0002396913",
+   "impact": "중립",
+   "auto": true
   }
  ],
  "code": "028260",
@@ -1145,6 +1144,12 @@
  "market": "KOSPI",
  "as_of": "2026-12-24",
  "disclosures": [
+  {
+   "date": "2026-12-24",
+   "title": "단일판매ㆍ공급계약체결",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800810",
+   "impact": "긍정"
+  },
   {
    "date": "2026-12-22",
    "title": "특수관계인과의보험거래",

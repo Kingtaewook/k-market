@@ -287,7 +287,7 @@
  "name": "현대차",
  "market": "KOSPI",
  "tracked": true,
- "as_of": "2026-12-24",
+ "as_of": "2026-12-25",
  "history": [
   [
    "2025-12-17",
@@ -1472,70 +1472,64 @@
  ],
  "news": [
   {
-   "date": "2026-12-24",
-   "time": null,
-   "title": "특수관계인으로부터기타유가증권매수",
-   "source": "DART 공시",
-   "summary": "현대자동차",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000399",
+   "date": "2026-12-25",
+   "time": "07:37",
+   "title": "\"'현대' 붙으면 다 오른다\"…한 달 새 79% 뛴 대반전 종목 [분석+]",
+   "source": "한국경제",
+   "summary": "현대차와 기아부터 현대오토에버, 현대모비스까지 현대자동차그룹 주요 계열사 주가가 연말 증시에서 동반 질주했다. 그동안 반도체주에 집중된 유동성이 다른 업종으로 확산하는 순환매 장세가 나타나면서 내년 초 세계 최대 가전·정보기술(IT)...",
+   "url": "https://n.news.naver.com/mnews/article/015/0005369688",
    "impact": "중립",
-   "auto": true,
-   "kind": "공시"
+   "auto": true
   },
   {
-   "date": "2026-12-24",
-   "time": "15:49",
-   "title": "현대차·기아 턱밑까지 왔다던 중국차…EU서 이미 40만대 앞서",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%98%84%EB%8C%80%EC%B0%A8%C2%B7%EA%B8%B0%EC%95%84%20%ED%84%B1%EB%B0%91%EA%B9%8C%EC%A7%80%20%EC%99%94%EB%8B%A4%EB%8D%98%20%EC%A4%91%EA%B5%AD%EC%B0%A8%E2%80%A6EU%EC%84%9C%20%EC%9D%B4%EB%AF%B8%2040%EB%A7%8C%EB%8C%80%20%EC%95%9E%EC%84%9C",
+   "date": "2026-12-25",
+   "time": "07:07",
+   "title": "[주末머니]\"운전대 잡을 일 없겠네\" CES 2027 휩쓸 로보택시, 현대차 성...",
+   "source": "아시아경제",
+   "summary": "내년 세계 최대 전자·IT 전시회 CES 2027에서 로봇과 함께 자율주행 상용화가 자동차 산업의 핵심 화두로 떠오를 전망이다. 로보택시 시장을 둘러싼 글로벌 완성차와 빅테크(대형 정보기술 기업) 간 주도권 경쟁도 본격화할 것으로 보인다. CES 2027...",
+   "url": "https://n.news.naver.com/mnews/article/277/0005860977",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
+   "auto": true
   },
   {
-   "date": "2026-12-24",
-   "time": "15:49",
-   "title": "코스피, 기관 1.8조 ‘사자’에 5240선 강보합 마감?코스닥은 반락",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EA%B8%B0%EA%B4%80%201.8%EC%A1%B0%20%E2%80%98%EC%82%AC%EC%9E%90%E2%80%99%EC%97%90%205240%EC%84%A0%20%EA%B0%95%EB%B3%B4%ED%95%A9%20%EB%A7%88%EA%B0%90%3F%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%20%EB%B0%98%EB%9D%BD",
+   "date": "2026-12-25",
+   "time": "07:00",
+   "title": "78만원 페라리 트리 장식부터 0원 현대차 눈 마을까지 [메리 인더스트...",
+   "source": "데일리안",
+   "summary": "손가락만 한 초록색 크리스마스트리가 빨간 끈에 매달려 있다. 크기는 7㎝, 가격은 77만8650원이다. 트리 한 그루가 아니라 트리에 다는 장식 하나의 값이다. 파는 곳은 이탈리아 슈퍼카 브랜드 페라리다. 부드러운 양가죽으로 트리 모양을 만들고...",
+   "url": "https://n.news.naver.com/mnews/article/119/0003170631",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
+   "auto": true
   },
   {
-   "date": "2026-12-24",
-   "time": "15:43",
-   "title": "크리스마스 이브에도 돌아오지 않은 외국인…코스피 강보합 [fn마감시황]",
-   "source": "파이낸셜",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4%20%EC%9D%B4%EB%B8%8C%EC%97%90%EB%8F%84%20%EB%8F%8C%EC%95%84%EC%98%A4%EC%A7%80%20%EC%95%8A%EC%9D%80%20%EC%99%B8%EA%B5%AD%EC%9D%B8%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%20%EA%B0%95%EB%B3%B4%ED%95%A9%20%5Bfn%EB%A7%88%EA%B0%90%EC%8B%9C%ED%99%A9%5D",
+   "date": "2026-12-25",
+   "time": "06:01",
+   "title": "[새만금 새도약] ① 35년 희망고문 끊어낸 '피지컬AI'",
+   "source": "연합뉴스",
+   "summary": "현대차 품은 새만금…내년 3월 AI데이터센터 착공으로 비상 '날갯짓' 편집자 주 = 1991년 첫 삽을 뜬 새만금 개발사업이 정권 교체와 예산 삭감, 대기업 투자 무산 등 35년간의 부침을 딛고 새 전환점을 맞고 있습니다. 지난 2월 새만금에 9조원대...",
+   "url": "https://n.news.naver.com/mnews/article/001/0016520046",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
+   "auto": true
   },
   {
-   "date": "2026-12-24",
-   "time": "15:42",
-   "title": "코스피, 기관 1.5조원 매수에 상승 마감…코스닥은 하락",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EA%B8%B0%EA%B4%80%201.5%EC%A1%B0%EC%9B%90%20%EB%A7%A4%EC%88%98%EC%97%90%20%EC%83%81%EC%8A%B9%20%EB%A7%88%EA%B0%90%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%20%ED%95%98%EB%9D%BD",
+   "date": "2026-12-25",
+   "time": "00:44",
+   "title": "현대차·기아도 접었는데… KGM·한국GM ‘PHEV 승부수’",
+   "source": "국민일보",
+   "summary": "국내 완성차 업계에서 사실상 자취를 감췄던 플러그인 하이브리드(PHEV) 시장에 KG모빌리티(KGM)와 한국GM이 잇따라 도전장을 내밀었다. 현대자동차와 기아가 국내 판매를 중단한 시장에 중견 완성차 업체들이 다시 뛰어든 것이다. 전기차 충전...",
+   "url": "https://n.news.naver.com/mnews/article/005/0001893369",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
+   "auto": true
   },
   {
-   "date": "2026-12-24",
-   "time": "15:41",
-   "title": "오늘의 인기검색 20종목",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EB%8A%98%EC%9D%98%20%EC%9D%B8%EA%B8%B0%EA%B2%80%EC%83%89%2020%EC%A2%85%EB%AA%A9",
+   "date": "2026-12-25",
+   "time": "00:03",
+   "title": "BYD의 EU 약진…현대차 이어 기아도 제쳐",
+   "source": "중앙일보",
+   "summary": "중국 전기차 업체 비야디(BYD)가 11월 유럽연합(EU) 시장에서 현대차에 이어 처음으로 기아까지 제쳤다. 전기차뿐 아니라 하이브리드차를 앞세워 시장을 공략한 전략이 먹힌 것으로 풀이된다. 24일 유럽자동차공업협회(ACEA)에 따르면 11월...",
+   "url": "https://n.news.naver.com/mnews/article/025/0003575131",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
+   "auto": true
   }
  ]
 }

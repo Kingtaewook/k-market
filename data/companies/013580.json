@@ -1085,6 +1085,17 @@
   },
   {
    "date": "2026-12-24",
+   "time": "18:05",
+   "title": "주식대차거래 잔고증가 상위종목(코스피)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A3%BC%EC%8B%9D%EB%8C%80%EC%B0%A8%EA%B1%B0%EB%9E%98%20%EC%9E%94%EA%B3%A0%EC%A6%9D%EA%B0%80%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-24",
    "time": "10:36",
    "title": "계룡건설산업(주) (정정)단일판매ㆍ공급계약체결",
    "source": "거래소 공시",
@@ -1124,17 +1135,6 @@
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EC%9D%B8%2014%EA%B1%B0%EB%9E%98%EC%9D%BC%20%EB%A7%8C%EC%97%90%20%27%EC%82%AC%EC%9E%90%27%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%205220%EC%84%A0%20%EB%B0%98%EB%93%B1",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "16:16",
-   "title": "[특징주] 건설주, 공공기관 지방이전 발표에 강세…현대건설 8%↑(종합)",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%8A%B9%EC%A7%95%EC%A3%BC%5D%20%EA%B1%B4%EC%84%A4%EC%A3%BC%2C%20%EA%B3%B5%EA%B3%B5%EA%B8%B0%EA%B4%80%20%EC%A7%80%EB%B0%A9%EC%9D%B4%EC%A0%84%20%EB%B0%9C%ED%91%9C%EC%97%90%20%EA%B0%95%EC%84%B8%E2%80%A6%ED%98%84%EB%8C%80%EA%B1%B4%EC%84%A4%208%25%E2%86%91%28%EC%A2%85%ED%95%A9%29",
-   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   }

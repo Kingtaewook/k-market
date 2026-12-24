@@ -1077,65 +1077,67 @@
   {
    "date": "2026-12-24",
    "time": null,
-   "title": "투자판단관련주요경영사항",
+   "title": "특수관계인과의내부거래",
    "source": "DART 공시",
    "summary": "DL이앤씨",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800094",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000655",
    "impact": "중립",
    "auto": true,
    "kind": "공시"
   },
   {
    "date": "2026-12-24",
-   "time": "15:37",
-   "title": "‘심야 소집’ 이해욱 DL 회장, 이사회서 사과",
-   "source": "매경이코노미",
-   "summary": "이사회 결정 수용 뜻 전해 DL이앤씨 노조, 탄원서 제출 ‘심야 직원 소집’으로 논란을 빚은 이해욱 DL그룹 회장이 DL이앤씨 이사회에서 사과했다. DL이앤씨는 이 회장이 지난 22일 이사회에 참석해 최근 일로 임직원과 이사회에 걱정을 끼친 데 대해...",
-   "url": "https://n.news.naver.com/mnews/article/024/0000110572",
+   "time": null,
+   "title": "[기재정정]특수관계인과의내부거래",
+   "source": "DART 공시",
+   "summary": "DL이앤씨",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000654",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-24",
+   "time": null,
+   "title": "동일인등출자계열회사와의상품ㆍ용역거래",
+   "source": "DART 공시",
+   "summary": "DL이앤씨",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000652",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-24",
+   "time": null,
+   "title": "독립이사의선임ㆍ해임또는중도퇴임에관한신고",
+   "source": "DART 공시",
+   "summary": "DL이앤씨",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000651",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "23:01",
+   "title": "'갑질 논란' 이해욱 DL 회장, 이사회서 사과",
+   "source": "연합뉴스TV",
+   "summary": "직원 심야 소집으로 '갑질' 논란을 빚은 이해욱 DL그룹 회장이 25일 만에 사과했습니다. DL이앤씨에 따르면 이 회장은 지난 22일 이사회에 참석해 임직원과 이사회에 심려를 끼친 데 대해 사과하고, 향후 이사회의 결정과 조치를 겸허히 수용하겠다고...",
+   "url": "https://n.news.naver.com/mnews/article/422/0000939619",
    "impact": "중립",
    "auto": true
   },
   {
    "date": "2026-12-24",
-   "time": "15:32",
-   "title": "이해욱 DL그룹 회장, 이사회서 사과…‘이사회 조치 수용’",
-   "source": "헤럴드경제",
+   "time": "19:57",
+   "title": "[분석] 25일 침묵 깬 이해욱 회장…이사회서 사과해도 노조 반발 '격화'",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%ED%95%B4%EC%9A%B1%20DL%EA%B7%B8%EB%A3%B9%20%ED%9A%8C%EC%9E%A5%2C%20%EC%9D%B4%EC%82%AC%ED%9A%8C%EC%84%9C%20%EC%82%AC%EA%B3%BC%E2%80%A6%E2%80%98%EC%9D%B4%EC%82%AC%ED%9A%8C%20%EC%A1%B0%EC%B9%98%20%EC%88%98%EC%9A%A9%E2%80%99",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%B6%84%EC%84%9D%5D%2025%EC%9D%BC%20%EC%B9%A8%EB%AC%B5%20%EA%B9%AC%20%EC%9D%B4%ED%95%B4%EC%9A%B1%20%ED%9A%8C%EC%9E%A5%E2%80%A6%EC%9D%B4%EC%82%AC%ED%9A%8C%EC%84%9C%20%EC%82%AC%EA%B3%BC%ED%95%B4%EB%8F%84%20%EB%85%B8%EC%A1%B0%20%EB%B0%98%EB%B0%9C%20%27%EA%B2%A9%ED%99%94%27",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "15:20",
-   "title": "“현장 홍보 요원 사라졌다”…GS건설, 상대원2구역에서 사실상 철수",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%9C%ED%98%84%EC%9E%A5%20%ED%99%8D%EB%B3%B4%20%EC%9A%94%EC%9B%90%20%EC%82%AC%EB%9D%BC%EC%A1%8C%EB%8B%A4%E2%80%9D%E2%80%A6GS%EA%B1%B4%EC%84%A4%2C%20%EC%83%81%EB%8C%80%EC%9B%902%EA%B5%AC%EC%97%AD%EC%97%90%EC%84%9C%20%EC%82%AC%EC%8B%A4%EC%83%81%20%EC%B2%A0%EC%88%98",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "15:05",
-   "title": "DL이앤씨, 안전조직 격상…플랜트 임원 3명 신규 발탁",
-   "source": "아이뉴스24",
-   "summary": "DL이앤씨가 안전관리 체계를 개편하고 플랜트사업 부문 임원을 보강했다. 안전 조직의 독립성을 확보하는 동시에 플랜트사업의 수주 경쟁력과 사업관리 역량을 강화하기 위한 조치다. DL이앤씨는 24일 강형구 안전감독원장(CSO)을 승진시키고 안전...",
-   "url": "https://n.news.naver.com/mnews/article/031/0001087002",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-24",
-   "time": "14:46",
-   "title": "DL이앤씨, 플랜트사업본부 조직개편 마무리…“사업 정상화 속도”",
-   "source": "매일경제",
-   "summary": "DL이앤씨가 플랜트사업본부 조직개편을 마무리하고 사업 정상화에 속도를 낸다. 수주 경쟁력과 설계 전문성을 높이고 원가·공정·품질관리 역량을 강화해 기존 프로젝트의 수익성 확보에 주력한다는 방침이다. DL이앤씨는 지난 23일 서울 강서구 마곡...",
-   "url": "https://n.news.naver.com/mnews/article/009/0005782361",
-   "impact": "중립",
-   "auto": true
   }
  ],
  "code": "375500",
@@ -1145,26 +1147,38 @@
  "disclosures": [
   {
    "date": "2026-12-24",
-   "title": "투자판단관련주요경영사항",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800094",
+   "title": "특수관계인과의내부거래",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000655",
    "impact": "중립"
   },
   {
-   "date": "2026-12-23",
-   "title": "[기재정정]단일판매ㆍ공급계약체결",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800872",
-   "impact": "긍정"
+   "date": "2026-12-24",
+   "title": "[기재정정]특수관계인과의내부거래",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000654",
+   "impact": "중립"
   },
   {
-   "date": "2026-12-22",
-   "title": "[기재정정]단일판매ㆍ공급계약체결",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800793",
-   "impact": "긍정"
+   "date": "2026-12-24",
+   "title": "동일인등출자계열회사와의상품ㆍ용역거래",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000652",
+   "impact": "중립"
   },
   {
-   "date": "2026-12-22",
+   "date": "2026-12-24",
+   "title": "독립이사의선임ㆍ해임또는중도퇴임에관한신고",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000651",
+   "impact": "중립"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "주요사항보고서(자기주식취득신탁계약해지결정)",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000538",
+   "impact": "주의"
+  },
+  {
+   "date": "2026-12-24",
    "title": "[기재정정]단일판매ㆍ공급계약체결",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800743",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800691",
    "impact": "긍정"
   }
  ],

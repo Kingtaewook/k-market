@@ -1075,6 +1075,17 @@
  "news": [
   {
    "date": "2026-12-24",
+   "time": "18:35",
+   "title": "24일, 거래소 외국인 순매도상위에 전기,전자 업종 7종목",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=24%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EB%8F%84%EC%83%81%EC%9C%84%EC%97%90%20%EC%A0%84%EA%B8%B0%2C%EC%A0%84%EC%9E%90%20%EC%97%85%EC%A2%85%207%EC%A2%85%EB%AA%A9",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-24",
    "time": "15:03",
    "title": "외국계 순매수,도 상위종목(코스피) 금액기준",
    "source": "인포스탁",
@@ -1126,17 +1137,6 @@
    "url": "https://n.news.naver.com/mnews/article/056/0012319796",
    "impact": "중립",
    "auto": true
-  },
-  {
-   "date": "2026-12-24",
-   "time": "08:25",
-   "title": "[기자수첩] 현대건설의 불완전한 동맹",
-   "source": "딜사이트",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EA%B8%B0%EC%9E%90%EC%88%98%EC%B2%A9%5D%20%ED%98%84%EB%8C%80%EA%B1%B4%EC%84%A4%EC%9D%98%20%EB%B6%88%EC%99%84%EC%A0%84%ED%95%9C%20%EB%8F%99%EB%A7%B9",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "034020",

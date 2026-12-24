@@ -1076,6 +1076,28 @@
  "news": [
   {
    "date": "2026-12-24",
+   "time": "18:46",
+   "title": "탈모·피부약 바르기 쉽게… 제약사들 '편의성' 경쟁",
+   "source": "파이낸셜",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%83%88%EB%AA%A8%C2%B7%ED%94%BC%EB%B6%80%EC%95%BD%20%EB%B0%94%EB%A5%B4%EA%B8%B0%20%EC%89%BD%EA%B2%8C%E2%80%A6%20%EC%A0%9C%EC%95%BD%EC%82%AC%EB%93%A4%20%27%ED%8E%B8%EC%9D%98%EC%84%B1%27%20%EA%B2%BD%EC%9F%81",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "18:05",
+   "title": "주식대차거래 체결 상위종목(코스피)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A3%BC%EC%8B%9D%EB%8C%80%EC%B0%A8%EA%B1%B0%EB%9E%98%20%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-24",
    "time": "15:27",
    "title": "바르는 약도, 먹는 약도...제약업계 '사용 편의성'에 승부수",
    "source": "파이낸셜",
@@ -1117,27 +1139,6 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "13:29",
-   "title": "유한양행, 러닝 특화 음료 '비컴플 런' 기획 제품 출시",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9C%A0%ED%95%9C%EC%96%91%ED%96%89%2C%20%EB%9F%AC%EB%8B%9D%20%ED%8A%B9%ED%99%94%20%EC%9D%8C%EB%A3%8C%20%27%EB%B9%84%EC%BB%B4%ED%94%8C%20%EB%9F%B0%27%20%EA%B8%B0%ED%9A%8D%20%EC%A0%9C%ED%92%88%20%EC%B6%9C%EC%8B%9C",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "11:04",
-   "title": "유한양행, '비컴플 런' 야광팔찌 기획 제품…야간 러너 공략",
-   "source": "뉴스1",
-   "summary": "유한양행(000100)이 러닝 전용 영양 보충 음료에 야광팔찌를 결합한 기획 제품을 선보이며 겨울철 야간 러닝을 즐기는 소비자 공략에 나섰다. 유한양행은 '비컴플 런'에 야광팔찌를 함께 담은 기획 제품을 전국 CU 편의점에서 단독 판매한다고 23일...",
-   "url": "https://n.news.naver.com/mnews/article/421/0009361128",
-   "impact": "중립",
-   "auto": true
   }
  ],
  "code": "000100",

@@ -1074,13 +1074,24 @@
  "news": [
   {
    "date": "2026-12-24",
-   "time": "14:54",
-   "title": "넥스트레이드, 내년 1분기 거래 종목 630개로 확대…카카오 등 90개 편...",
-   "source": "서울경제",
-   "summary": "내년 1월부터 대체거래소(ATS) 넥스트레이드에서 카카오와 대한항공·두산로보틱스 등 90개 종목을 새롭게 거래할 수 있게 된다. 넥스트레이드는 거래량 한도 초과에 따른 거래 중단 가능성을 최소화하면서 투자자들의 거래 기회를 늘리기 위해...",
-   "url": "https://n.news.naver.com/mnews/article/011/0004696341",
+   "time": "18:14",
+   "title": "퇴근 후 카카오 산다…내달 넥스트레이드 거래종목 630개로 확대",
+   "source": "파이낸셜뉴스",
+   "summary": "대체거래소(ATS) 넥스트레이드가 내년 1·4분기 거래 종목을 630개로 확대한다. 카카오와 두산로보틱스, 대한전선 등 90개 종목을 새로 편입하는 한편 기존 거래 종목 540개를 유지해 거래 연속성을 확보한다. 24일 넥스트레이드에 따르면 내년 1...",
+   "url": "https://n.news.naver.com/mnews/article/014/0005624500",
    "impact": "중립",
    "auto": true
+  },
+  {
+   "date": "2026-12-24",
+   "time": "14:27",
+   "title": "넥스트레이드, 내년 1분기 거래종목 630개로 확대…카카오 등 90개 편입",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%84%A5%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%93%9C%2C%20%EB%82%B4%EB%85%84%201%EB%B6%84%EA%B8%B0%20%EA%B1%B0%EB%9E%98%EC%A2%85%EB%AA%A9%20630%EA%B0%9C%EB%A1%9C%20%ED%99%95%EB%8C%80%E2%80%A6%EC%B9%B4%EC%B9%B4%EC%98%A4%20%EB%93%B1%2090%EA%B0%9C%20%ED%8E%B8%EC%9E%85",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
   },
   {
    "date": "2026-12-24",
@@ -1123,17 +1134,6 @@
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20%EB%91%90%EC%82%B0%EB%A1%9C%EB%B3%B4%ED%8B%B1%EC%8A%A4%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%205%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%88%9C%EB%A7%A4%EC%88%98%ED%96%89%EC%A7%84...%20%EC%A3%BC%EA%B0%80%20%2B1.23%25",
    "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "10:38",
-   "title": "오전장 기술적 분석 특징주 B(코스피)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EC%A0%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
-   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   }

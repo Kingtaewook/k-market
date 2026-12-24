@@ -1073,68 +1073,67 @@
  "news": [
   {
    "date": "2026-12-24",
-   "time": "15:42",
-   "title": "코스피, 기관 1.5조원 매수에 상승 마감…코스닥은 하락",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EA%B8%B0%EA%B4%80%201.5%EC%A1%B0%EC%9B%90%20%EB%A7%A4%EC%88%98%EC%97%90%20%EC%83%81%EC%8A%B9%20%EB%A7%88%EA%B0%90%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%20%ED%95%98%EB%9D%BD",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "14:20",
-   "title": "1억원 이상 매수체결 상위 20 종목(코스닥)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EC%88%98%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "11:03",
-   "title": "외국계 순매수,도 상위종목(코스닥) 금액기준",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29%20%EA%B8%88%EC%95%A1%EA%B8%B0%EC%A4%80",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "11:01",
-   "title": "\"산타 왔다\" 美반도체주 반등 선물 '툭'…훈훈한 코스피, 상승세 타려면",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%22%EC%82%B0%ED%83%80%20%EC%99%94%EB%8B%A4%22%20%E7%BE%8E%EB%B0%98%EB%8F%84%EC%B2%B4%EC%A3%BC%20%EB%B0%98%EB%93%B1%20%EC%84%A0%EB%AC%BC%20%27%ED%88%AD%27%E2%80%A6%ED%9B%88%ED%9B%88%ED%95%9C%20%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%83%81%EC%8A%B9%EC%84%B8%20%ED%83%80%EB%A0%A4%EB%A9%B4",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "10:55",
-   "title": "1억원 이상 매도체결 상위 20 종목(코스닥)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EB%8F%84%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "10:54",
-   "title": "레인보우로보틱스, 美 로봇 규제 문턱 넘었다",
-   "source": "이데일리",
-   "summary": "레인보우로보틱스(277810)가 미국 정부의 외국산 첨단 로봇 규제에 대한 조건부 승인을 획득했다. 미국 로봇 규제로 제동이 걸렸던 해외 사업에 다시 속도가 붙을 전망이다. 24일 로봇업계에 따르면 레인보우로보틱스의 이동형 양팔로봇 ‘RB-Y1’이...",
-   "url": "https://n.news.naver.com/mnews/article/018/0006430527",
+   "time": "19:25",
+   "title": "삼성 로봇 美 안보장벽 넘었다…레인보우 'RB-Y1' 수출 재개 청신호",
+   "source": "조세일보",
+   "summary": "삼성전자의 로봇 자회사 레인보우로보틱스가 미국의 첨단 로봇 안보 규제에 가로막혔던 수출길을 다시 열었다. 주력 휴머노이드 로봇 'RB-Y1'이 미 국방부의 조건부 승인을 받으면서다. 24일 중국 경제매체 시나파이낸스에 따르면 미국 국방부는...",
+   "url": "https://n.news.naver.com/mnews/article/123/0002396925",
    "impact": "중립",
    "auto": true
+  },
+  {
+   "date": "2026-12-24",
+   "time": "18:49",
+   "title": "삼성 휴머노이드, 美 안보규제 뚫었다",
+   "source": "서울경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%20%ED%9C%B4%EB%A8%B8%EB%85%B8%EC%9D%B4%EB%93%9C%2C%20%E7%BE%8E%20%EC%95%88%EB%B3%B4%EA%B7%9C%EC%A0%9C%20%EB%9A%AB%EC%97%88%EB%8B%A4",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "18:35",
+   "title": "24일, 외국인 코스닥에서 지니언스(+13.98%), 보로노이(-3.30%) 등 순매수",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=24%EC%9D%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EC%A7%80%EB%8B%88%EC%96%B8%EC%8A%A4%28%2B13.98%25%29%2C%20%EB%B3%B4%EB%A1%9C%EB%85%B8%EC%9D%B4%28-3.30%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EC%88%98",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "17:45",
+   "title": "삼성, 中에 빗장 건 美 로봇시장 선점…‘반도체 무인팹’ 구축도 날...",
+   "source": "서울경제",
+   "summary": "삼성전자(005930)가 공들여 온 휴머노이드 사업이 자회사인 레인보우로보틱스(277810)가 미국 안보 심사를 통과하면서 본격적으로 속도를 낼 것으로 전망된다. 미국의 안보 심사가 세계 로봇 생산 1위인 중국 기업들을 정조준하고 있어...",
+   "url": "https://n.news.naver.com/mnews/article/011/0004696429",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-24",
+   "time": "17:07",
+   "title": "증시요약(2) - 코스닥 마감시황",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%8B%9C%EC%9A%94%EC%95%BD%282%29%20-%20%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EB%A7%88%EA%B0%90%EC%8B%9C%ED%99%A9",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "15:51",
+   "title": "코스피, 기관 1.5조 순매수 전환에 상승 지켜…코스닥은 하락 반전",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EA%B8%B0%EA%B4%80%201.5%EC%A1%B0%20%EC%88%9C%EB%A7%A4%EC%88%98%20%EC%A0%84%ED%99%98%EC%97%90%20%EC%83%81%EC%8A%B9%20%EC%A7%80%EC%BC%9C%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%20%ED%95%98%EB%9D%BD%20%EB%B0%98%EC%A0%84",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
   }
  ],
  "code": "277810",

@@ -1075,6 +1075,37 @@
  "news": [
   {
    "date": "2026-12-24",
+   "time": "17:20",
+   "title": "한화오션에 공적자금 회수 시동 … 수은 \"1.3조원 영구채 쪼개달라\"",
+   "source": "매일경제",
+   "summary": "1천억원권 단위로 분할 요청 한화오션 \"이사회 거쳐 결정\" 한국수출입은행(수은)이 한화오션에 투입한 2조원이 넘는 공적자금 회수에 나섰다. 보유 중인 1조3000억원 규모의 영구 전환사채(CB)를 1000억원 단위로 나눠 줄 것을 한화오션에...",
+   "url": "https://n.news.naver.com/mnews/article/009/0005782476",
+   "impact": "주의",
+   "auto": true
+  },
+  {
+   "date": "2026-12-24",
+   "time": "17:07",
+   "title": "중수청 칼날 드리운 한화…곳곳 기술유출 의혹 [기업 백브리핑]",
+   "source": "SBS Biz",
+   "summary": "중수청은 지난 22일 오전 한화오션 거제 본사와 서울 사옥 일부 부서를 압수수색했습니다. 앞서 한 차례 신청했던 영장이 공소청 단계에서 기각됐지만 이후 다시 발부되면서 압수수색이 진행됐습니다. 중수청은 삼성중공업에서 한화오션으로 이직한...",
+   "url": "https://n.news.naver.com/mnews/article/374/0000551303",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-24",
+   "time": "16:21",
+   "title": "수은, 한화오션 공적자금 회수 시동… 1.3조 영구채 분할 요청",
+   "source": "서울경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%88%98%EC%9D%80%2C%20%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98%20%EA%B3%B5%EC%A0%81%EC%9E%90%EA%B8%88%20%ED%9A%8C%EC%88%98%20%EC%8B%9C%EB%8F%99%E2%80%A6%201.3%EC%A1%B0%20%EC%98%81%EA%B5%AC%EC%B1%84%20%EB%B6%84%ED%95%A0%20%EC%9A%94%EC%B2%AD",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-24",
    "time": "11:27",
    "title": "“가격 인상” vs “최소 동결”…철강·조선, 후판값 놓고 줄다리기",
    "source": "헤럴드경제",
@@ -1103,39 +1134,6 @@
    "url": "https://n.news.naver.com/mnews/article/037/0000039390",
    "impact": "중립",
    "auto": true
-  },
-  {
-   "date": "2026-12-24",
-   "time": "10:17",
-   "title": "하반기 가격 협상 내년까지 미뤄지나…조선·철강 후판 놓고 ‘줄다리기’ [원가 경쟁, 생존 경쟁]",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%98%EB%B0%98%EA%B8%B0%20%EA%B0%80%EA%B2%A9%20%ED%98%91%EC%83%81%20%EB%82%B4%EB%85%84%EA%B9%8C%EC%A7%80%20%EB%AF%B8%EB%A4%84%EC%A7%80%EB%82%98%E2%80%A6%EC%A1%B0%EC%84%A0%C2%B7%EC%B2%A0%EA%B0%95%20%ED%9B%84%ED%8C%90%20%EB%86%93%EA%B3%A0%20%E2%80%98%EC%A4%84%EB%8B%A4%EB%A6%AC%EA%B8%B0%E2%80%99%20%5B%EC%9B%90%EA%B0%80%20%EA%B2%BD%EC%9F%81%2C%20%EC%83%9D%EC%A1%B4%20%EA%B2%BD%EC%9F%81%5D",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "05:00",
-   "title": "수출로 몸집 키운 K방산, 내수도 커진다…‘국방비 3.5%’ 시대의 기회",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%88%98%EC%B6%9C%EB%A1%9C%20%EB%AA%B8%EC%A7%91%20%ED%82%A4%EC%9A%B4%20K%EB%B0%A9%EC%82%B0%2C%20%EB%82%B4%EC%88%98%EB%8F%84%20%EC%BB%A4%EC%A7%84%EB%8B%A4%E2%80%A6%E2%80%98%EA%B5%AD%EB%B0%A9%EB%B9%84%203.5%25%E2%80%99%20%EC%8B%9C%EB%8C%80%EC%9D%98%20%EA%B8%B0%ED%9A%8C",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-23",
-   "time": null,
-   "title": "[기재정정]주요사항보고서(전환사채권발행결정)",
-   "source": "DART 공시",
-   "summary": "한화오션",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000519",
-   "impact": "주의",
-   "auto": true,
-   "kind": "공시"
   }
  ],
  "code": "042660",
