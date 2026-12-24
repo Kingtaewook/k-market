@@ -47,11 +47,11 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1242071.0,
-  "per": 4.87,
-  "cns_per": 3.42,
-  "cns_eps": 45267.0,
-  "pbr": 1.67,
+  "market_cap_eok": 1259723.0,
+  "per": 4.94,
+  "cns_per": 3.47,
+  "cns_eps": 45205.0,
+  "pbr": 1.69,
   "dividend_yield": 0.0382,
   "target": 460000.0,
   "recomm": 4.0,
@@ -289,10 +289,6 @@
  "tracked": true,
  "as_of": "2026-12-24",
  "history": [
-  [
-   "2025-12-16",
-   79800.0
-  ],
   [
    "2025-12-17",
    83900.0
@@ -1287,29 +1283,25 @@
   ],
   [
    "2026-12-23",
-   154800.0
+   155900.0
+  ],
+  [
+   "2026-12-24",
+   157000.0
   ]
  ],
  "price": {
-  "close": 154800.0,
-  "r1m": 0.07128027681660898,
-  "r3m": -0.3027027027027027,
-  "pos52": 0.4393173198482933,
+  "close": 157000.0,
+  "r1m": 0.08275862068965512,
+  "r3m": -0.2927927927927928,
+  "pos52": 0.4514901712111604,
   "hi52": 243500.0,
-  "lo52": 85300.0,
-  "vol20": 4020494.15,
-  "last_date": "2026-12-23"
+  "lo52": 85800.0,
+  "vol20": 4089522.4,
+  "last_date": "2026-12-24"
  },
  "disclosures": [],
  "flows": [
-  [
-   "2026-11-25",
-   -795561.0,
-   -185250.0,
-   953482.0,
-   130800.0,
-   0.7454000000000001
-  ],
   [
    "2026-11-26",
    501496.0,
@@ -1461,71 +1453,79 @@
    1299117.0,
    154100.0,
    0.7414000000000001
+  ],
+  [
+   "2026-12-23",
+   -1180657.0,
+   134777.0,
+   987445.0,
+   155900.0,
+   0.7399
   ]
  ],
  "news": [
   {
    "date": "2026-12-24",
-   "time": "08:20",
-   "title": "SK하이닉스, 강남 르메르디앙호텔 부지 매매계약 체결…신사옥 건립 추진",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%2C%20%EA%B0%95%EB%82%A8%20%EB%A5%B4%EB%A9%94%EB%A5%B4%EB%94%94%EC%95%99%ED%98%B8%ED%85%94%20%EB%B6%80%EC%A7%80%20%EB%A7%A4%EB%A7%A4%EA%B3%84%EC%95%BD%20%EC%B2%B4%EA%B2%B0%E2%80%A6%EC%8B%A0%EC%82%AC%EC%98%A5%20%EA%B1%B4%EB%A6%BD%20%EC%B6%94%EC%A7%84",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "08:17",
-   "title": "[AI MY 증시전망] 코스피, 반도체 수출 규제 완화 기대에 강세 전망",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5BAI%20MY%20%EC%A6%9D%EC%8B%9C%EC%A0%84%EB%A7%9D%5D%20%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%88%98%EC%B6%9C%20%EA%B7%9C%EC%A0%9C%20%EC%99%84%ED%99%94%20%EA%B8%B0%EB%8C%80%EC%97%90%20%EA%B0%95%EC%84%B8%20%EC%A0%84%EB%A7%9D",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "08:11",
-   "title": "[마켓뷰] 미중 무역휴전 연장\u001a美기술주 강세…코스피 상승 이어갈까",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%A7%88%EC%BC%93%EB%B7%B0%5D%20%EB%AF%B8%EC%A4%91%20%EB%AC%B4%EC%97%AD%ED%9C%B4%EC%A0%84%20%EC%97%B0%EC%9E%A5%1A%E7%BE%8E%EA%B8%B0%EC%88%A0%EC%A3%BC%20%EA%B0%95%EC%84%B8%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%83%81%EC%8A%B9%20%EC%9D%B4%EC%96%B4%EA%B0%88%EA%B9%8C",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "08:07",
-   "title": "KB證 “삼성전자·SK하이닉스, 자사주 소각 재평가 기대…배당소득 분리과세 확대 수혜”",
+   "time": "15:49",
+   "title": "코스피, 기관 1.8조 ‘사자’에 5240선 강보합 마감?코스닥은 반락",
    "source": "이투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=KB%E8%AD%89%20%E2%80%9C%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%C2%B7SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%2C%20%EC%9E%90%EC%82%AC%EC%A3%BC%20%EC%86%8C%EA%B0%81%20%EC%9E%AC%ED%8F%89%EA%B0%80%20%EA%B8%B0%EB%8C%80%E2%80%A6%EB%B0%B0%EB%8B%B9%EC%86%8C%EB%93%9D%20%EB%B6%84%EB%A6%AC%EA%B3%BC%EC%84%B8%20%ED%99%95%EB%8C%80%20%EC%88%98%ED%98%9C%E2%80%9D",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "08:00",
-   "title": "[삼성·LG 달라진 제조 공식] TV 공장 닫고 냉각 공장 짓고…투자 무게중심 이동",
-   "source": "딜사이트",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%82%BC%EC%84%B1%C2%B7LG%20%EB%8B%AC%EB%9D%BC%EC%A7%84%20%EC%A0%9C%EC%A1%B0%20%EA%B3%B5%EC%8B%9D%5D%20TV%20%EA%B3%B5%EC%9E%A5%20%EB%8B%AB%EA%B3%A0%20%EB%83%89%EA%B0%81%20%EA%B3%B5%EC%9E%A5%20%EC%A7%93%EA%B3%A0%E2%80%A6%ED%88%AC%EC%9E%90%20%EB%AC%B4%EA%B2%8C%EC%A4%91%EC%8B%AC%20%EC%9D%B4%EB%8F%99",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EA%B8%B0%EA%B4%80%201.8%EC%A1%B0%20%E2%80%98%EC%82%AC%EC%9E%90%E2%80%99%EC%97%90%205240%EC%84%A0%20%EA%B0%95%EB%B3%B4%ED%95%A9%20%EB%A7%88%EA%B0%90%3F%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%20%EB%B0%98%EB%9D%BD",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-24",
-   "time": "08:00",
-   "title": "삼성전자, 우면동 AI 인력 일부 수원으로 옮긴다",
-   "source": "딜사이트",
+   "time": "15:43",
+   "title": "크리스마스 이브에도 돌아오지 않은 외국인…코스피 강보합 [fn마감시황]",
+   "source": "파이낸셜",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%2C%20%EC%9A%B0%EB%A9%B4%EB%8F%99%20AI%20%EC%9D%B8%EB%A0%A5%20%EC%9D%BC%EB%B6%80%20%EC%88%98%EC%9B%90%EC%9C%BC%EB%A1%9C%20%EC%98%AE%EA%B8%B4%EB%8B%A4",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4%20%EC%9D%B4%EB%B8%8C%EC%97%90%EB%8F%84%20%EB%8F%8C%EC%95%84%EC%98%A4%EC%A7%80%20%EC%95%8A%EC%9D%80%20%EC%99%B8%EA%B5%AD%EC%9D%B8%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%20%EA%B0%95%EB%B3%B4%ED%95%A9%20%5Bfn%EB%A7%88%EA%B0%90%EC%8B%9C%ED%99%A9%5D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "15:42",
+   "title": "코스피, 기관 1.5조원 매수에 상승 마감…코스닥은 하락",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EA%B8%B0%EA%B4%80%201.5%EC%A1%B0%EC%9B%90%20%EB%A7%A4%EC%88%98%EC%97%90%20%EC%83%81%EC%8A%B9%20%EB%A7%88%EA%B0%90%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%20%ED%95%98%EB%9D%BD",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "15:41",
+   "title": "오늘의 인기검색 20종목",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EB%8A%98%EC%9D%98%20%EC%9D%B8%EA%B8%B0%EA%B2%80%EC%83%89%2020%EC%A2%85%EB%AA%A9",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "15:34",
+   "title": "유럽 스마트폰 판매 16% 급감…애플만 웃었다",
+   "source": "이데일리",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9C%A0%EB%9F%BD%20%EC%8A%A4%EB%A7%88%ED%8A%B8%ED%8F%B0%20%ED%8C%90%EB%A7%A4%2016%25%20%EA%B8%89%EA%B0%90%E2%80%A6%EC%95%A0%ED%94%8C%EB%A7%8C%20%EC%9B%83%EC%97%88%EB%8B%A4",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "15:14",
+   "title": "한투증권 애널리스트 총출동…'2027 증시 대전망' 특집 방송 개최",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%88%AC%EC%A6%9D%EA%B6%8C%20%EC%95%A0%EB%84%90%EB%A6%AC%EC%8A%A4%ED%8A%B8%20%EC%B4%9D%EC%B6%9C%EB%8F%99%E2%80%A6%272027%20%EC%A6%9D%EC%8B%9C%20%EB%8C%80%EC%A0%84%EB%A7%9D%27%20%ED%8A%B9%EC%A7%91%20%EB%B0%A9%EC%86%A1%20%EA%B0%9C%EC%B5%9C",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"

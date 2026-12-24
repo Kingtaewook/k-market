@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-16",
-   460000.0
-  ],
-  [
    "2025-12-17",
    447000.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-23",
-   525000.0
+   526000.0
+  ],
+  [
+   "2026-12-24",
+   536000.0
   ]
  ],
  "price": {
-  "close": 525000.0,
-  "r1m": 0.27427184466019416,
-  "r3m": 0.2055109070034442,
-  "pos52": 0.3333333333333333,
+  "close": 536000.0,
+  "r1m": 0.18715393133997793,
+  "r3m": 0.23076923076923084,
+  "pos52": 0.34948604992657856,
   "hi52": 979000.0,
   "lo52": 298000.0,
-  "vol20": 257391.85,
-  "last_date": "2026-12-23"
+  "vol20": 250838.65,
+  "last_date": "2026-12-24"
  },
  "quarters": [
   {
@@ -1059,9 +1059,9 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 101849.0,
+  "market_cap_eok": 103983.0,
   "per": 7904.11,
-  "pbr": 77.84,
+  "pbr": 79.47,
   "roe": -0.0012,
   "debt_ratio": 0.08689999999999999,
   "op_margin": -0.1275,
@@ -1072,76 +1072,75 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-23",
-   "time": "18:35",
-   "title": "23일, 기관 코스닥에서 엠디에스코리아(+27.83%), 피에스케이(-2.60%) 등 순매도",
+   "date": "2026-12-24",
+   "time": "15:42",
+   "title": "코스피, 기관 1.5조원 매수에 상승 마감…코스닥은 하락",
    "source": "한국경제신문",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=23%EC%9D%BC%2C%20%EA%B8%B0%EA%B4%80%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EC%97%A0%EB%94%94%EC%97%90%EC%8A%A4%EC%BD%94%EB%A6%AC%EC%95%84%28%2B27.83%25%29%2C%20%ED%94%BC%EC%97%90%EC%8A%A4%EC%BC%80%EC%9D%B4%28-2.60%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EB%8F%84",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "18:35",
-   "title": "23일, 외국인 코스닥에서 엔키화이트햇(+13.23%), 알테오젠(-0.11%) 등 순매수",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=23%EC%9D%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EC%97%94%ED%82%A4%ED%99%94%EC%9D%B4%ED%8A%B8%ED%96%87%28%2B13.23%25%29%2C%20%EC%95%8C%ED%85%8C%EC%98%A4%EC%A0%A0%28-0.11%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EC%88%98",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "16:24",
-   "title": "美·中 각축장 뛰어든 K로봇…CES서 승부수",
-   "source": "이데일리",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E7%BE%8E%C2%B7%E4%B8%AD%20%EA%B0%81%EC%B6%95%EC%9E%A5%20%EB%9B%B0%EC%96%B4%EB%93%A0%20K%EB%A1%9C%EB%B4%87%E2%80%A6CES%EC%84%9C%20%EC%8A%B9%EB%B6%80%EC%88%98",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EA%B8%B0%EA%B4%80%201.5%EC%A1%B0%EC%9B%90%20%EB%A7%A4%EC%88%98%EC%97%90%20%EC%83%81%EC%8A%B9%20%EB%A7%88%EA%B0%90%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%20%ED%95%98%EB%9D%BD",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-23",
-   "time": "16:17",
-   "title": "외국인 14거래일 만에 '사자'…코스피 5220선 반등",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EC%9D%B8%2014%EA%B1%B0%EB%9E%98%EC%9D%BC%20%EB%A7%8C%EC%97%90%20%27%EC%82%AC%EC%9E%90%27%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%205220%EC%84%A0%20%EB%B0%98%EB%93%B1",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "15:51",
-   "title": "코스닥 외국인 순매수,도 상위20종목",
+   "date": "2026-12-24",
+   "time": "14:20",
+   "title": "1억원 이상 매수체결 상위 20 종목(코스닥)",
    "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%8420%EC%A2%85%EB%AA%A9",
+   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EC%88%98%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "11:03",
+   "title": "외국계 순매수,도 상위종목(코스닥) 금액기준",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29%20%EA%B8%88%EC%95%A1%EA%B8%B0%EC%A4%80",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-23",
-   "time": "15:43",
-   "title": "기관 1조 쓸어담자 코스피 5220선 회복…외국인은 14일째 '팔자'",
-   "source": "한국경제신문",
+   "date": "2026-12-24",
+   "time": "11:01",
+   "title": "\"산타 왔다\" 美반도체주 반등 선물 '툭'…훈훈한 코스피, 상승세 타려면",
+   "source": "머니투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B8%B0%EA%B4%80%201%EC%A1%B0%20%EC%93%B8%EC%96%B4%EB%8B%B4%EC%9E%90%20%EC%BD%94%EC%8A%A4%ED%94%BC%205220%EC%84%A0%20%ED%9A%8C%EB%B3%B5%E2%80%A6%EC%99%B8%EA%B5%AD%EC%9D%B8%EC%9D%80%2014%EC%9D%BC%EC%A7%B8%20%27%ED%8C%94%EC%9E%90%27",
+   "url": "https://search.naver.com/search.naver?where=news&query=%22%EC%82%B0%ED%83%80%20%EC%99%94%EB%8B%A4%22%20%E7%BE%8E%EB%B0%98%EB%8F%84%EC%B2%B4%EC%A3%BC%20%EB%B0%98%EB%93%B1%20%EC%84%A0%EB%AC%BC%20%27%ED%88%AD%27%E2%80%A6%ED%9B%88%ED%9B%88%ED%95%9C%20%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%83%81%EC%8A%B9%EC%84%B8%20%ED%83%80%EB%A0%A4%EB%A9%B4",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "10:55",
+   "title": "1억원 이상 매도체결 상위 20 종목(코스닥)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EB%8F%84%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "10:54",
+   "title": "레인보우로보틱스, 美 로봇 규제 문턱 넘었다",
+   "source": "이데일리",
+   "summary": "레인보우로보틱스(277810)가 미국 정부의 외국산 첨단 로봇 규제에 대한 조건부 승인을 획득했다. 미국 로봇 규제로 제동이 걸렸던 해외 사업에 다시 속도가 붙을 전망이다. 24일 로봇업계에 따르면 레인보우로보틱스의 이동형 양팔로봇 ‘RB-Y1’이...",
+   "url": "https://n.news.naver.com/mnews/article/018/0006430527",
+   "impact": "중립",
+   "auto": true
   }
  ],
  "code": "277810",
  "name": "레인보우로보틱스",
  "market": "KOSDAQ",
- "as_of": "2026-12-23",
+ "as_of": "2026-12-24",
  "disclosures": [
   {
    "date": "2026-12-16",
@@ -1175,14 +1174,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-25",
-   -44630.0,
-   35837.0,
-   8692.0,
-   455000.0,
-   0.049400000000000006
-  ],
   [
    "2026-11-26",
    -16922.0,
@@ -1334,6 +1325,14 @@
    27555.0,
    518000.0,
    0.0552
+  ],
+  [
+   "2026-12-23",
+   14980.0,
+   -6588.0,
+   -8112.0,
+   526000.0,
+   0.0565
   ]
  ],
  "tracked": true

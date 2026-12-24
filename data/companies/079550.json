@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-16",
-   377500.0
-  ],
-  [
    "2025-12-17",
    385000.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-23",
-   437000.0
+   438500.0
+  ],
+  [
+   "2026-12-24",
+   430500.0
   ]
  ],
  "price": {
-  "close": 437000.0,
-  "r1m": 0.2852941176470589,
-  "r3m": -0.37482117310443486,
-  "pos52": 0.1873508353221957,
+  "close": 430500.0,
+  "r1m": 0.21610169491525433,
+  "r3m": -0.38412017167381973,
+  "pos52": 0.17959427207637232,
   "hi52": 1118000.0,
   "lo52": 280000.0,
-  "vol20": 130424.95,
-  "last_date": "2026-12-23"
+  "vol20": 128028.75,
+  "last_date": "2026-12-24"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 96140.0,
-  "per": 43.21,
-  "pbr": 6.06,
-  "dividend_yield": 0.0069,
+  "market_cap_eok": 94710.0,
+  "per": 42.56,
+  "pbr": 5.97,
+  "dividend_yield": 0.0068000000000000005,
   "roe": 0.1491,
   "debt_ratio": 4.5409,
   "op_margin": 0.06309999999999999,
-  "cns_per": 35.83,
+  "cns_per": 35.3,
   "cns_eps": 12197.0,
   "target": 654000.0,
   "recomm": 4.0
@@ -1075,67 +1075,67 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "time": null,
-   "title": "기타경영사항(자율공시)",
+   "title": "단일판매ㆍ공급계약체결",
    "source": "DART 공시",
    "summary": "LIG디펜스앤에어로스페이스",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800392",
-   "impact": "중립",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800132",
+   "impact": "긍정",
    "auto": true,
    "kind": "공시"
   },
   {
-   "date": "2026-12-23",
-   "time": null,
-   "title": "[기재정정]주요사항보고서(자본으로인정되는채무증권발행결정)",
-   "source": "DART 공시",
-   "summary": "LIG디펜스앤에어로스페이스",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000337",
+   "date": "2026-12-24",
+   "time": "15:44",
+   "title": "LIG D&A, ‘사업 정지’ 때린 방사청과 이달만 9000억 공급 계약",
+   "source": "서울경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=LIG%20D%26A%2C%20%E2%80%98%EC%82%AC%EC%97%85%20%EC%A0%95%EC%A7%80%E2%80%99%20%EB%95%8C%EB%A6%B0%20%EB%B0%A9%EC%82%AC%EC%B2%AD%EA%B3%BC%20%EC%9D%B4%EB%8B%AC%EB%A7%8C%209000%EC%96%B5%20%EA%B3%B5%EA%B8%89%20%EA%B3%84%EC%95%BD",
    "impact": "중립",
    "auto": true,
-   "kind": "공시"
+   "kind": "뉴스"
   },
   {
-   "date": "2026-12-23",
-   "time": "19:02",
-   "title": "방위비 증액·수주에 살아난 방산주 투심",
+   "date": "2026-12-24",
+   "time": "15:32",
+   "title": "기업공시 [12월 24일]",
+   "source": "서울경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B8%B0%EC%97%85%EA%B3%B5%EC%8B%9C%20%5B12%EC%9B%94%2024%EC%9D%BC%5D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "15:28",
+   "title": "LIG D&A, 해양정보함 장비개발·현궁 양산 등 3300억 수주",
    "source": "파이낸셜",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B0%A9%EC%9C%84%EB%B9%84%20%EC%A6%9D%EC%95%A1%C2%B7%EC%88%98%EC%A3%BC%EC%97%90%20%EC%82%B4%EC%95%84%EB%82%9C%20%EB%B0%A9%EC%82%B0%EC%A3%BC%20%ED%88%AC%EC%8B%AC",
+   "url": "https://search.naver.com/search.naver?where=news&query=LIG%20D%26A%2C%20%ED%95%B4%EC%96%91%EC%A0%95%EB%B3%B4%ED%95%A8%20%EC%9E%A5%EB%B9%84%EA%B0%9C%EB%B0%9C%C2%B7%ED%98%84%EA%B6%81%20%EC%96%91%EC%82%B0%20%EB%93%B1%203300%EC%96%B5%20%EC%88%98%EC%A3%BC",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-23",
-   "time": "17:09",
-   "title": "“수년 훈련했어도 한순간에 부상”…방산업계가 요즘 주목한다는 이 기술",
-   "source": "매일경제",
+   "date": "2026-12-24",
+   "time": "11:38",
+   "title": "LIG D&A, 저소득 국가유공자·취약계층에 기부금",
+   "source": "헤럴드경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%9C%EC%88%98%EB%85%84%20%ED%9B%88%EB%A0%A8%ED%96%88%EC%96%B4%EB%8F%84%20%ED%95%9C%EC%88%9C%EA%B0%84%EC%97%90%20%EB%B6%80%EC%83%81%E2%80%9D%E2%80%A6%EB%B0%A9%EC%82%B0%EC%97%85%EA%B3%84%EA%B0%80%20%EC%9A%94%EC%A6%98%20%EC%A3%BC%EB%AA%A9%ED%95%9C%EB%8B%A4%EB%8A%94%20%EC%9D%B4%20%EA%B8%B0%EC%88%A0",
+   "url": "https://search.naver.com/search.naver?where=news&query=LIG%20D%26A%2C%20%EC%A0%80%EC%86%8C%EB%93%9D%20%EA%B5%AD%EA%B0%80%EC%9C%A0%EA%B3%B5%EC%9E%90%C2%B7%EC%B7%A8%EC%95%BD%EA%B3%84%EC%B8%B5%EC%97%90%20%EA%B8%B0%EB%B6%80%EA%B8%88",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-23",
-   "time": "15:00",
-   "title": "방산 빅4, 올해 영업익 첫 5조 돌파 전망…신규 수주 내년엔 회복하나 [비즈360]",
-   "source": "헤럴드경제",
+   "date": "2026-12-24",
+   "time": "11:24",
+   "title": "LIG D&A, 방사청과 해양정보함 정보수집체계 개발 계약…2179억 규모",
+   "source": "서울경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B0%A9%EC%82%B0%20%EB%B9%854%2C%20%EC%98%AC%ED%95%B4%20%EC%98%81%EC%97%85%EC%9D%B5%20%EC%B2%AB%205%EC%A1%B0%20%EB%8F%8C%ED%8C%8C%20%EC%A0%84%EB%A7%9D%E2%80%A6%EC%8B%A0%EA%B7%9C%20%EC%88%98%EC%A3%BC%20%EB%82%B4%EB%85%84%EC%97%94%20%ED%9A%8C%EB%B3%B5%ED%95%98%EB%82%98%20%5B%EB%B9%84%EC%A6%88360%5D",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "14:49",
-   "title": "엘아이지디펜스앤에어로스페이스(주) 기타 경영사항(자율공시)",
-   "source": "거래소 공시",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%98%EC%95%84%EC%9D%B4%EC%A7%80%EB%94%94%ED%8E%9C%EC%8A%A4%EC%95%A4%EC%97%90%EC%96%B4%EB%A1%9C%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4%28%EC%A3%BC%29%20%EA%B8%B0%ED%83%80%20%EA%B2%BD%EC%98%81%EC%82%AC%ED%95%AD%28%EC%9E%90%EC%9C%A8%EA%B3%B5%EC%8B%9C%29",
+   "url": "https://search.naver.com/search.naver?where=news&query=LIG%20D%26A%2C%20%EB%B0%A9%EC%82%AC%EC%B2%AD%EA%B3%BC%20%ED%95%B4%EC%96%91%EC%A0%95%EB%B3%B4%ED%95%A8%20%EC%A0%95%EB%B3%B4%EC%88%98%EC%A7%91%EC%B2%B4%EA%B3%84%20%EA%B0%9C%EB%B0%9C%20%EA%B3%84%EC%95%BD%E2%80%A62179%EC%96%B5%20%EA%B7%9C%EB%AA%A8",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
@@ -1144,8 +1144,20 @@
  "code": "079550",
  "name": "LIG넥스원",
  "market": "KOSPI",
- "as_of": "2026-12-23",
+ "as_of": "2026-12-24",
  "disclosures": [
+  {
+   "date": "2026-12-24",
+   "title": "단일판매ㆍ공급계약체결",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800132",
+   "impact": "긍정"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "단일판매ㆍ공급계약체결",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800055",
+   "impact": "긍정"
+  },
   {
    "date": "2026-12-23",
    "title": "기타경영사항(자율공시)",
@@ -1160,14 +1172,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-25",
-   -11966.0,
-   24893.0,
-   -14185.0,
-   382500.0,
-   0.2782
-  ],
   [
    "2026-11-26",
    5372.0,
@@ -1319,6 +1323,14 @@
    -37288.0,
    428000.0,
    0.2854
+  ],
+  [
+   "2026-12-23",
+   3990.0,
+   354.0,
+   -3926.0,
+   438500.0,
+   0.28559999999999997
   ]
  ],
  "tracked": true

@@ -47,12 +47,12 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 23600.0,
-  "per": 27.39,
-  "cns_per": 22.29,
+  "market_cap_eok": 24861.0,
+  "per": 28.86,
+  "cns_per": 23.48,
   "cns_eps": 3275.0,
-  "pbr": 1.5,
-  "dividend_yield": 0.0070999999999999995,
+  "pbr": 1.58,
+  "dividend_yield": 0.0069,
   "target": 93500.0,
   "recomm": 4.0,
   "roe": 0.0594,
@@ -289,10 +289,6 @@
  "tracked": true,
  "as_of": "2026-12-24",
  "history": [
-  [
-   "2025-12-16",
-   29500.0
-  ],
   [
    "2025-12-17",
    28550.0
@@ -1287,18 +1283,22 @@
   ],
   [
    "2026-12-23",
-   73000.0
+   73400.0
+  ],
+  [
+   "2026-12-24",
+   76900.0
   ]
  ],
  "price": {
-  "close": 73000.0,
-  "r1m": 0.45999999999999996,
-  "r3m": 0.30124777183600715,
-  "pos52": 0.7354149548069022,
+  "close": 76900.0,
+  "r1m": 0.501953125,
+  "r3m": 0.3707664884135473,
+  "pos52": 0.799506984387839,
   "hi52": 89100.0,
   "lo52": 28250.0,
-  "vol20": 221289.75,
-  "last_date": "2026-12-23"
+  "vol20": 218878.25,
+  "last_date": "2026-12-24"
  },
  "disclosures": [
   {
@@ -1333,14 +1333,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-25",
-   11608.0,
-   30657.0,
-   -43453.0,
-   54100.0,
-   0.1492
-  ],
   [
    "2026-11-26",
    -15807.0,
@@ -1492,9 +1484,39 @@
    -794.0,
    70400.0,
    0.1389
+  ],
+  [
+   "2026-12-23",
+   -22392.0,
+   34430.0,
+   -11978.0,
+   73400.0,
+   0.1382
   ]
  ],
  "news": [
+  {
+   "date": "2026-12-24",
+   "time": "10:05",
+   "title": "코스피 상승률 상위 20종목(직전 30분 기준)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%83%81%EC%8A%B9%EB%A5%A0%20%EC%83%81%EC%9C%84%2020%EC%A2%85%EB%AA%A9%28%EC%A7%81%EC%A0%84%2030%EB%B6%84%20%EA%B8%B0%EC%A4%80%29",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "09:53",
+   "title": "NHN(181710) 소폭 상승세 +3.01%",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=NHN%28181710%29%20%EC%86%8C%ED%8F%AD%20%EC%83%81%EC%8A%B9%EC%84%B8%20%2B3.01%25",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-22",
    "time": "11:05",
@@ -1535,28 +1557,6 @@
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20NHN%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8/%EA%B8%B0%EA%B4%80%20%EB%8F%99%EC%8B%9C%20%EC%88%9C%EB%A7%A4%EC%88%98%E2%80%A6%20%EC%A3%BC%EA%B0%80%20%2B11.93%25",
    "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-21",
-   "time": "10:16",
-   "title": "[장중수급포착] NHN, 기관 5일 연속 순매수행진... 주가 +14.22%",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20NHN%2C%20%EA%B8%B0%EA%B4%80%205%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%88%9C%EB%A7%A4%EC%88%98%ED%96%89%EC%A7%84...%20%EC%A3%BC%EA%B0%80%20%2B14.22%25",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-21",
-   "time": "10:00",
-   "title": "오전 10:00 현재 코스피는 40:60으로 매수우위, 매도강세 업종은 기계업(2.20%↑)",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EC%A0%84%2010%3A00%20%ED%98%84%EC%9E%AC%20%EC%BD%94%EC%8A%A4%ED%94%BC%EB%8A%94%2040%3A60%EC%9C%BC%EB%A1%9C%20%EB%A7%A4%EC%88%98%EC%9A%B0%EC%9C%84%2C%20%EB%A7%A4%EB%8F%84%EA%B0%95%EC%84%B8%20%EC%97%85%EC%A2%85%EC%9D%80%20%EA%B8%B0%EA%B3%84%EC%97%85%282.20%25%E2%86%91%29",
-   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   }

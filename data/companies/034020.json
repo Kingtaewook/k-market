@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-16",
-   77300.0
-  ],
-  [
    "2025-12-17",
    75500.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-23",
-   55900.0
+   57200.0
+  ],
+  [
+   "2026-12-24",
+   54900.0
   ]
  ],
  "price": {
-  "close": 55900.0,
-  "r1m": 0.3905472636815921,
-  "r3m": -0.32406287787182586,
-  "pos52": 0.1736111111111111,
+  "close": 54900.0,
+  "r1m": 0.3244873341375152,
+  "r3m": -0.3361547762998791,
+  "pos52": 0.1636904761904762,
   "hi52": 139200.0,
   "lo52": 38400.0,
-  "vol20": 2580733.35,
-  "last_date": "2026-12-23"
+  "vol20": 2622103.85,
+  "last_date": "2026-12-24"
  },
  "quarters": [
   {
@@ -1059,13 +1059,13 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 358074.0,
-  "per": 164.9,
-  "pbr": 4.8,
+  "market_cap_eok": 351668.0,
+  "per": 161.95,
+  "pbr": 4.71,
   "roe": 0.0287,
   "debt_ratio": 1.456,
   "op_margin": 0.0587,
-  "cns_per": 139.75,
+  "cns_per": 137.25,
   "cns_eps": 400.0,
   "target": 98733.0,
   "recomm": 4.0
@@ -1075,66 +1075,66 @@
  "news": [
   {
    "date": "2026-12-24",
-   "time": "08:11",
-   "title": "[전일 주요공시] 카카오엔터테인먼트ㆍ한화시스템ㆍ두산에너빌리티 등",
-   "source": "이투데이",
+   "time": "15:03",
+   "title": "외국계 순매수,도 상위종목(코스피) 금액기준",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%A0%84%EC%9D%BC%20%EC%A3%BC%EC%9A%94%EA%B3%B5%EC%8B%9C%5D%20%EC%B9%B4%EC%B9%B4%EC%98%A4%EC%97%94%ED%84%B0%ED%85%8C%EC%9D%B8%EB%A8%BC%ED%8A%B8%E3%86%8D%ED%95%9C%ED%99%94%EC%8B%9C%EC%8A%A4%ED%85%9C%E3%86%8D%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0%20%EB%93%B1",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "07:59",
-   "title": "[증시키워드] 반도체 낙폭 만회...희토류 통제 가능성에 LS에너지 '上'",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%A6%9D%EC%8B%9C%ED%82%A4%EC%9B%8C%EB%93%9C%5D%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EB%82%99%ED%8F%AD%20%EB%A7%8C%ED%9A%8C...%ED%9D%AC%ED%86%A0%EB%A5%98%20%ED%86%B5%EC%A0%9C%20%EA%B0%80%EB%8A%A5%EC%84%B1%EC%97%90%20LS%EC%97%90%EB%84%88%EC%A7%80%20%27%E4%B8%8A%27",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "05:00",
-   "title": "두산에너빌리티, 가스터빈 수주·원전 사업 순항…AI팩토리 전환으로...",
-   "source": "뉴시스",
-   "summary": "두산에너빌리티가 가스터빈 수주를 이어가는 가운데 해외 원전 사업에도 속도를 내며 발전사업 전반에서 성장세를 이어가고 있다. 24일 업계에 따르면 두산에너빌리티는 최근 한국남부발전이 추진하는 용인복합 3·4호기의 가스터빈 공급...",
-   "url": "https://n.news.naver.com/mnews/article/003/0014404044",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29%20%EA%B8%88%EC%95%A1%EA%B8%B0%EC%A4%80",
    "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "15:03",
+   "title": "외국계 순매수,도 상위종목(코스피) 수량기준",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29%20%EC%88%98%EB%9F%89%EA%B8%B0%EC%A4%80",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "14:20",
+   "title": "1억원 이상 매도체결 상위 20 종목(코스피)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EB%8F%84%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "13:51",
+   "title": "코스피, 성탄절 앞두고 반등 힘 빠져…외국인 5000억 ‘팔자’",
+   "source": "이데일리",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%84%B1%ED%83%84%EC%A0%88%20%EC%95%9E%EB%91%90%EA%B3%A0%20%EB%B0%98%EB%93%B1%20%ED%9E%98%20%EB%B9%A0%EC%A0%B8%E2%80%A6%EC%99%B8%EA%B5%AD%EC%9D%B8%205000%EC%96%B5%20%E2%80%98%ED%8C%94%EC%9E%90%E2%80%99",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "10:39",
+   "title": "두산에너빌 가스터빈 ‘AI 전환’ 866억 원 지원",
+   "source": "KBS",
+   "summary": "한국무역보험공사가 두산에너빌리티 창원 가스터빈 공장의 지능형 공장 전환을 위해 866억 원 규모의 중장기 금융을 지원합니다. 지원 자금은 인공지능 기반의 가공과 코팅, 검사 설비 등에 투입돼, 생산 능력을 확충하는 데 쓰입니다.",
+   "url": "https://n.news.naver.com/mnews/article/056/0012319796",
+   "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-12-23",
-   "time": null,
-   "title": "단일판매ㆍ공급계약체결",
-   "source": "DART 공시",
-   "summary": "두산에너빌리티",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800588",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-12-23",
-   "time": null,
-   "title": "[기재정정]단일판매ㆍ공급계약체결",
-   "source": "DART 공시",
-   "summary": "두산에너빌리티",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800550",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "18:35",
-   "title": "23일, 거래소 기관 순매수상위에 운수장비 업종 4종목",
-   "source": "한국경제신문",
+   "date": "2026-12-24",
+   "time": "08:25",
+   "title": "[기자수첩] 현대건설의 불완전한 동맹",
+   "source": "딜사이트",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=23%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EA%B8%B0%EA%B4%80%20%EC%88%9C%EB%A7%A4%EC%88%98%EC%83%81%EC%9C%84%EC%97%90%20%EC%9A%B4%EC%88%98%EC%9E%A5%EB%B9%84%20%EC%97%85%EC%A2%85%204%EC%A2%85%EB%AA%A9",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EA%B8%B0%EC%9E%90%EC%88%98%EC%B2%A9%5D%20%ED%98%84%EB%8C%80%EA%B1%B4%EC%84%A4%EC%9D%98%20%EB%B6%88%EC%99%84%EC%A0%84%ED%95%9C%20%EB%8F%99%EB%A7%B9",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1142,7 +1142,7 @@
  "code": "034020",
  "name": "두산에너빌리티",
  "market": "KOSPI",
- "as_of": "2026-12-23",
+ "as_of": "2026-12-24",
  "disclosures": [
   {
    "date": "2026-12-23",
@@ -1176,14 +1176,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-25",
-   -235172.0,
-   4626.0,
-   228558.0,
-   39000.0,
-   0.2227
-  ],
   [
    "2026-11-26",
    300843.0,
@@ -1335,6 +1327,14 @@
    84620.0,
    52100.0,
    0.2175
+  ],
+  [
+   "2026-12-23",
+   516835.0,
+   916005.0,
+   -1419467.0,
+   57200.0,
+   0.2164
   ]
  ],
  "tracked": true

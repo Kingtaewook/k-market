@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-16",
-   1898000.0
-  ],
-  [
    "2025-12-17",
    1910000.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-23",
-   2210000.0
+   2213000.0
+  ],
+  [
+   "2026-12-24",
+   2196000.0
   ]
  ],
  "price": {
-  "close": 2210000.0,
-  "r1m": 0.33052378085490663,
-  "r3m": -0.23582295988934998,
-  "pos52": 0.22164156163541346,
+  "close": 2196000.0,
+  "r1m": 0.30017761989342806,
+  "r3m": -0.2406639004149378,
+  "pos52": 0.21733784199200737,
   "hi52": 4742000.0,
   "lo52": 1489000.0,
-  "vol20": 52673.3,
-  "last_date": "2026-12-23"
+  "vol20": 51650.05,
+  "last_date": "2026-12-24"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 206073.0,
-  "per": 31.49,
-  "pbr": 7.63,
+  "market_cap_eok": 204767.0,
+  "per": 31.29,
+  "pbr": 7.58,
   "dividend_yield": 0.0034000000000000002,
   "roe": 0.2683,
   "debt_ratio": 2.0894999999999997,
   "op_margin": 0.1399,
-  "cns_per": 26.93,
+  "cns_per": 26.76,
   "cns_eps": 82054.0,
   "target": 3370588.0,
   "recomm": 4.0
@@ -1074,6 +1074,28 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-24",
+   "time": "10:21",
+   "title": "브로드컴 구매약정액 석 달 새 32% 급증…메모리 선점 경쟁 격화",
+   "source": "서울경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B8%8C%EB%A1%9C%EB%93%9C%EC%BB%B4%20%EA%B5%AC%EB%A7%A4%EC%95%BD%EC%A0%95%EC%95%A1%20%EC%84%9D%20%EB%8B%AC%20%EC%83%88%2032%25%20%EA%B8%89%EC%A6%9D%E2%80%A6%EB%A9%94%EB%AA%A8%EB%A6%AC%20%EC%84%A0%EC%A0%90%20%EA%B2%BD%EC%9F%81%20%EA%B2%A9%ED%99%94",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "10:21",
+   "title": "한은 세종 이전 추진…국가신용등급 하락 우려 확산",
+   "source": "서울경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EC%9D%80%20%EC%84%B8%EC%A2%85%20%EC%9D%B4%EC%A0%84%20%EC%B6%94%EC%A7%84%E2%80%A6%EA%B5%AD%EA%B0%80%EC%8B%A0%EC%9A%A9%EB%93%B1%EA%B8%89%20%ED%95%98%EB%9D%BD%20%EC%9A%B0%EB%A0%A4%20%ED%99%95%EC%82%B0",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-23",
    "time": "22:00",
@@ -1116,34 +1138,12 @@
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "10:41",
-   "title": "올해 주식 부호 100명 가치 18조↑… 이재용 39조 1위",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%AC%ED%95%B4%20%EC%A3%BC%EC%8B%9D%20%EB%B6%80%ED%98%B8%20100%EB%AA%85%20%EA%B0%80%EC%B9%98%2018%EC%A1%B0%E2%86%91%E2%80%A6%20%EC%9D%B4%EC%9E%AC%EC%9A%A9%2039%EC%A1%B0%201%EC%9C%84",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "10:32",
-   "title": "미국 정전 우려 커져…한국 전력기업엔 기회",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%AF%B8%EA%B5%AD%20%EC%A0%95%EC%A0%84%20%EC%9A%B0%EB%A0%A4%20%EC%BB%A4%EC%A0%B8%E2%80%A6%ED%95%9C%EA%B5%AD%20%EC%A0%84%EB%A0%A5%EA%B8%B0%EC%97%85%EC%97%94%20%EA%B8%B0%ED%9A%8C",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "298040",
  "name": "효성중공업",
  "market": "KOSPI",
- "as_of": "2026-12-23",
+ "as_of": "2026-12-24",
  "disclosures": [
   {
    "date": "2026-12-22",
@@ -1153,14 +1153,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-25",
-   -3452.0,
-   -6501.0,
-   9988.0,
-   1578000.0,
-   0.2515
-  ],
   [
    "2026-11-26",
    1997.0,
@@ -1312,6 +1304,14 @@
    35.0,
    2182000.0,
    0.2596
+  ],
+  [
+   "2026-12-23",
+   -187.0,
+   153.0,
+   -141.0,
+   2213000.0,
+   0.25989999999999996
   ]
  ],
  "tracked": true

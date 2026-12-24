@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-16",
-   50300.0
-  ],
-  [
    "2025-12-17",
    49750.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-23",
-   70900.0
+   71200.0
+  ],
+  [
+   "2026-12-24",
+   70800.0
   ]
  ],
  "price": {
-  "close": 70900.0,
-  "r1m": 0.5808249721293199,
-  "r3m": -0.04704301075268813,
-  "pos52": 0.19387027797576623,
+  "close": 70800.0,
+  "r1m": 0.529157667386609,
+  "r3m": -0.048387096774193505,
+  "pos52": 0.1931575196008553,
   "hi52": 184000.0,
   "lo52": 43700.0,
-  "vol20": 574282.75,
-  "last_date": "2026-12-23"
+  "vol20": 564974.75,
+  "last_date": "2026-12-24"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 133944.0,
-  "per": 181.79,
+  "market_cap_eok": 133755.0,
+  "per": 181.54,
   "pbr": 3.23,
-  "dividend_yield": 0.006999999999999999,
+  "dividend_yield": 0.0070999999999999995,
   "roe": 0.0166,
   "debt_ratio": 1.4071,
   "op_margin": 0.1192,
-  "cns_per": 122.88,
+  "cns_per": 122.7,
   "cns_eps": 577.0,
   "target": 95600.0,
   "recomm": 3.88
@@ -1074,6 +1074,60 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-24",
+   "time": "10:53",
+   "title": "제주, 우주산업에 1조원대 민간투자 유치",
+   "source": "헤럴드경제",
+   "summary": "제주에서 1조원대 우주산업 메가프로젝트가 시작된다. 제주특별자치도와 한화시스템은 23일 서귀포시 하원테크노캠퍼스 내 한화 제주우주센터에서 위성곤 제주지사와 양기원 한화시스템 대표이사 등이 참석한 가운데 ‘제주 우주산업...",
+   "url": "https://n.news.naver.com/mnews/article/016/0002741342",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-24",
+   "time": "10:35",
+   "title": "LIG D&A, 2179억 규모 해양정보함 핵심체계 개발 수주",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=LIG%20D%26A%2C%202179%EC%96%B5%20%EA%B7%9C%EB%AA%A8%20%ED%95%B4%EC%96%91%EC%A0%95%EB%B3%B4%ED%95%A8%20%ED%95%B5%EC%8B%AC%EC%B2%B4%EA%B3%84%20%EA%B0%9C%EB%B0%9C%20%EC%88%98%EC%A3%BC",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "09:35",
+   "title": "[특징주] 대규모 계약 등에 방산주 강세",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%8A%B9%EC%A7%95%EC%A3%BC%5D%20%EB%8C%80%EA%B7%9C%EB%AA%A8%20%EA%B3%84%EC%95%BD%20%EB%93%B1%EC%97%90%20%EB%B0%A9%EC%82%B0%EC%A3%BC%20%EA%B0%95%EC%84%B8",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "09:04",
+   "title": "LIG D&A, 연말 맞아 국가유공자·취약계층 지원",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=LIG%20D%26A%2C%20%EC%97%B0%EB%A7%90%20%EB%A7%9E%EC%95%84%20%EA%B5%AD%EA%B0%80%EC%9C%A0%EA%B3%B5%EC%9E%90%C2%B7%EC%B7%A8%EC%95%BD%EA%B3%84%EC%B8%B5%20%EC%A7%80%EC%9B%90",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "09:02",
+   "title": "현대로템(064350) +5.35%, 이녹스첨단소재 +3.97%, LIG디펜스앤에어로스페이스 +3.43%, 한화시스템 +2.96%, 쎄트렉아이 +3.11%",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%98%84%EB%8C%80%EB%A1%9C%ED%85%9C%28064350%29%20%2B5.35%25%2C%20%EC%9D%B4%EB%85%B9%EC%8A%A4%EC%B2%A8%EB%8B%A8%EC%86%8C%EC%9E%AC%20%2B3.97%25%2C%20LIG%EB%94%94%ED%8E%9C%EC%8A%A4%EC%95%A4%EC%97%90%EC%96%B4%EB%A1%9C%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4%20%2B3.43%25%2C%20",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-24",
    "time": "08:11",
@@ -1084,65 +1138,12 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "04:38",
-   "title": "1조 원대 투자… 제주 우주산업 날개 단다",
-   "source": "동아일보",
-   "summary": "제주의 우주산업이 한 단계 도약한다. 제주특별자치도와 한화시스템㈜은 23일 한화 제주 우주센터에서 1조 원대 규모의 민간투자를 진행하는 ‘제주 우주산업 메가프로젝트’ 투자협약을 체결했다. 이번 협약은 2027년부터 2032년까지 5년간 1조 원대...",
-   "url": "https://n.news.naver.com/mnews/article/020/0003772236",
-   "impact": "긍정",
-   "auto": true
-  },
-  {
-   "date": "2026-12-23",
-   "time": null,
-   "title": "[기재정정]타법인주식및출자증권처분결정(종속회사의주요경영사항)",
-   "source": "DART 공시",
-   "summary": "한화시스템",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800545",
-   "impact": "중립",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-12-23",
-   "time": null,
-   "title": "단일판매ㆍ공급계약체결",
-   "source": "DART 공시",
-   "summary": "한화시스템",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800388",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "19:23",
-   "title": "제주서 UHR SAR 위성 양산·관제까지…한화시스템 1조원대 투자 '일자리 확대'",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A0%9C%EC%A3%BC%EC%84%9C%20UHR%20SAR%20%EC%9C%84%EC%84%B1%20%EC%96%91%EC%82%B0%C2%B7%EA%B4%80%EC%A0%9C%EA%B9%8C%EC%A7%80%E2%80%A6%ED%95%9C%ED%99%94%EC%8B%9C%EC%8A%A4%ED%85%9C%201%EC%A1%B0%EC%9B%90%EB%8C%80%20%ED%88%AC%EC%9E%90%20%27%EC%9D%BC%EC%9E%90%EB%A6%AC%20%ED%99%95%EB%8C%80%27",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "18:02",
-   "title": "제주도-한화시스템, '제주 우주산업 메가프로젝트' 투자협약",
-   "source": "파이낸셜뉴스",
-   "summary": "제주특별자치도와 한화시스템이 정부의 '5극 3특' 국가균형발전 전략과 연계해 1조 원대 규모의 '제주 우주산업 메가프로젝트' 투자협약을 체결하고, 대한민국 민간 우주경제 거점 도약에 본격 나선다. 제주특별자치도는 23일 한화 제주우주센터에서...",
-   "url": "https://n.news.naver.com/mnews/article/014/0005623910",
-   "impact": "중립",
-   "auto": true
   }
  ],
  "code": "272210",
  "name": "한화시스템",
  "market": "KOSPI",
- "as_of": "2026-12-23",
+ "as_of": "2026-12-24",
  "disclosures": [
   {
    "date": "2026-12-23",
@@ -1182,14 +1183,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-25",
-   -23387.0,
-   35021.0,
-   -11938.0,
-   46200.0,
-   0.09759999999999999
-  ],
   [
    "2026-11-26",
    -82482.0,
@@ -1341,6 +1334,14 @@
    -48465.0,
    71800.0,
    0.0949
+  ],
+  [
+   "2026-12-23",
+   -22755.0,
+   49860.0,
+   -26383.0,
+   71200.0,
+   0.09519999999999999
   ]
  ],
  "tracked": true

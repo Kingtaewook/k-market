@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-16",
-   524000.0
-  ],
-  [
    "2025-12-17",
    519000.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-23",
-   282500.0
+   284500.0
+  ],
+  [
+   "2026-12-24",
+   278500.0
   ]
  ],
  "price": {
-  "close": 282500.0,
-  "r1m": 0.17463617463617465,
-  "r3m": -0.36373873873873874,
-  "pos52": 0.08876298394711993,
+  "close": 278500.0,
+  "r1m": 0.14609053497942392,
+  "r3m": -0.37274774774774777,
+  "pos52": 0.08120868744098206,
   "hi52": 765000.0,
   "lo52": 235500.0,
-  "vol20": 214314.4,
-  "last_date": "2026-12-23"
+  "vol20": 210972.7,
+  "last_date": "2026-12-24"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 296515.0,
-  "per": 11.84,
-  "pbr": 2.9,
-  "dividend_yield": 0.036000000000000004,
+  "market_cap_eok": 292317.0,
+  "per": 11.67,
+  "pbr": 2.86,
+  "dividend_yield": 0.035699999999999996,
   "roe": 0.2925,
   "debt_ratio": 1.7353999999999998,
   "op_margin": 0.1563,
-  "cns_per": 10.65,
+  "cns_per": 10.5,
   "cns_eps": 26531.0,
   "target": 562522.0,
   "recomm": 4.0
@@ -1076,112 +1076,84 @@
  "news": [
   {
    "date": "2026-12-24",
-   "time": "05:00",
-   "title": "수출로 몸집 키운 K방산, 내수도 커진다…‘국방비 3.5%’ 시대의 기회",
-   "source": "이투데이",
+   "time": null,
+   "title": "[기재정정]유형자산처분결정",
+   "source": "DART 공시",
+   "summary": "HD현대중공업",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800462",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "15:19",
+   "title": "에이치디현대중공업(주) (정정)유형자산 처분결정",
+   "source": "거래소 공시",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%88%98%EC%B6%9C%EB%A1%9C%20%EB%AA%B8%EC%A7%91%20%ED%82%A4%EC%9A%B4%20K%EB%B0%A9%EC%82%B0%2C%20%EB%82%B4%EC%88%98%EB%8F%84%20%EC%BB%A4%EC%A7%84%EB%8B%A4%E2%80%A6%E2%80%98%EA%B5%AD%EB%B0%A9%EB%B9%84%203.5%25%E2%80%99%20%EC%8B%9C%EB%8C%80%EC%9D%98%20%EA%B8%B0%ED%9A%8C",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%90%EC%9D%B4%EC%B9%98%EB%94%94%ED%98%84%EB%8C%80%EC%A4%91%EA%B3%B5%EC%97%85%28%EC%A3%BC%29%20%28%EC%A0%95%EC%A0%95%29%EC%9C%A0%ED%98%95%EC%9E%90%EC%82%B0%20%EC%B2%98%EB%B6%84%EA%B2%B0%EC%A0%95",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-23",
-   "time": "18:54",
-   "title": "HD현대중, 외국인 근로자 1인당 최대 660만원 성과급 지급",
-   "source": "디지털타임스",
-   "summary": "HD현대중공업이 올해 외국인 근로자에게 총 500억원의 성과·격려금을 지급하고, 직영 외국인 근로자 처우 개선을 위해 임금체계를 추가로 개편한다. 23일 조선업계에 따르면 HD현대중공업은 이달 말 직영·협력사 외국인 근로자에게 성과급 최대...",
-   "url": "https://n.news.naver.com/mnews/article/029/0003066117",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-23",
-   "time": "18:03",
-   "title": "산타 번호로 전화했더니 조선소 직원이 받았다 [메리 인더스트리①]",
-   "source": "데일리안",
-   "summary": "휴대전화 너머로 산타클로스의 목소리가 들려왔다. 녹음된 인사로 끝날 줄 알았던 전화를 잠시 뒤 누군가 진짜로 받았다. 산타가 아닌 HD현대중공업의 광고 담당 직원이었다. 기자가 전화를 건 번호는 HD현대중공업이 이달 공개한 광고 '12월의...",
-   "url": "https://n.news.naver.com/mnews/article/119/0003170045",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-23",
-   "time": "16:22",
-   "title": "HD현대중공업, 외국인 근로자에 500억 성과·격려금…처우 개선도",
-   "source": "데일리안",
-   "summary": "HD현대중공업이 올해 직영·협력사 외국인 근로자에게 총 500억원 규모의 성과급과 격려금을 지급한다. 1인당 최대 660만원으로 역대 최고 수준이다. 외국인 근로자들과 경영 성과를 공유하는 한편 현장 의견을 반영해 기본급을 인상하는 등 처우...",
-   "url": "https://n.news.naver.com/mnews/article/119/0003169977",
-   "impact": "긍정",
-   "auto": true
-  },
-  {
-   "date": "2026-12-23",
-   "time": "15:46",
-   "title": "HD현대, 14兆 순차입금 털었다…핵심 3사 등급 상향 '청신호' [fn마켓워치]",
-   "source": "파이낸셜",
+   "date": "2026-12-24",
+   "time": "11:39",
+   "title": "“해답 주는 리더보다 질문하는 리더 돼야”",
+   "source": "헤럴드경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=HD%ED%98%84%EB%8C%80%2C%2014%E5%85%86%20%EC%88%9C%EC%B0%A8%EC%9E%85%EA%B8%88%20%ED%84%B8%EC%97%88%EB%8B%A4%E2%80%A6%ED%95%B5%EC%8B%AC%203%EC%82%AC%20%EB%93%B1%EA%B8%89%20%EC%83%81%ED%96%A5%20%27%EC%B2%AD%EC%8B%A0%ED%98%B8%27%20%5Bfn%EB%A7%88%EC%BC%93%EC%9B%8C%EC%B9%98%5D",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%9C%ED%95%B4%EB%8B%B5%20%EC%A3%BC%EB%8A%94%20%EB%A6%AC%EB%8D%94%EB%B3%B4%EB%8B%A4%20%EC%A7%88%EB%AC%B8%ED%95%98%EB%8A%94%20%EB%A6%AC%EB%8D%94%20%EB%8F%BC%EC%95%BC%E2%80%9D",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-23",
-   "time": "15:31",
-   "title": "KR·HD현대중공업·HD한국조선해양, 120MW급 부유식 원전 설계 개념승...",
-   "source": "파이낸셜뉴스",
-   "summary": "한국선급(KR)은 HD현대중공업, HD한국조선해양과 공동으로 부유식 원자력 발전설비(FNPP)에 대한 위험도 평가를 수행하고, 해당 설비의 설계에 대해 개념승인(AIP)을 수여했다고 23일 밝혔다. 이번 개념승인 대상은 일체형 가압경수로 2기를 탑재해 약...",
-   "url": "https://n.news.naver.com/mnews/article/014/0005623802",
+   "date": "2026-12-24",
+   "time": "11:27",
+   "title": "“가격 인상” vs “최소 동결”…철강·조선, 후판값 놓고 줄다리기",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%9C%EA%B0%80%EA%B2%A9%20%EC%9D%B8%EC%83%81%E2%80%9D%20vs%20%E2%80%9C%EC%B5%9C%EC%86%8C%20%EB%8F%99%EA%B2%B0%E2%80%9D%E2%80%A6%EC%B2%A0%EA%B0%95%C2%B7%EC%A1%B0%EC%84%A0%2C%20%ED%9B%84%ED%8C%90%EA%B0%92%20%EB%86%93%EA%B3%A0%20%EC%A4%84%EB%8B%A4%EB%A6%AC%EA%B8%B0",
    "impact": "중립",
-   "auto": true
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "10:17",
+   "title": "하반기 가격 협상 내년까지 미뤄지나…조선·철강 후판 놓고 ‘줄다리기’ [원가 경쟁, 생존 경쟁]",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%98%EB%B0%98%EA%B8%B0%20%EA%B0%80%EA%B2%A9%20%ED%98%91%EC%83%81%20%EB%82%B4%EB%85%84%EA%B9%8C%EC%A7%80%20%EB%AF%B8%EB%A4%84%EC%A7%80%EB%82%98%E2%80%A6%EC%A1%B0%EC%84%A0%C2%B7%EC%B2%A0%EA%B0%95%20%ED%9B%84%ED%8C%90%20%EB%86%93%EA%B3%A0%20%E2%80%98%EC%A4%84%EB%8B%A4%EB%A6%AC%EA%B8%B0%E2%80%99%20%5B%EC%9B%90%EA%B0%80%20%EA%B2%BD%EC%9F%81%2C%20%EC%83%9D%EC%A1%B4%20%EA%B2%BD%EC%9F%81%5D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "08:50",
+   "title": "정기선 HD현대 회장 “AI 활용 넘어 일하는 방식 바꿔야”",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A0%95%EA%B8%B0%EC%84%A0%20HD%ED%98%84%EB%8C%80%20%ED%9A%8C%EC%9E%A5%20%E2%80%9CAI%20%ED%99%9C%EC%9A%A9%20%EB%84%98%EC%96%B4%20%EC%9D%BC%ED%95%98%EB%8A%94%20%EB%B0%A9%EC%8B%9D%20%EB%B0%94%EA%BF%94%EC%95%BC%E2%80%9D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
   }
  ],
  "code": "329180",
  "name": "HD현대중공업",
  "market": "KOSPI",
- "as_of": "2026-12-23",
+ "as_of": "2026-12-24",
  "disclosures": [
   {
-   "date": "2026-12-18",
-   "title": "에이치디현대중공업(주) (정정)단일판매ㆍ공급계약체결",
-   "id": 239351720
-  },
-  {
-   "date": "2026-12-17",
-   "title": "에이치디현대중공업(주) 조회공시 요구(풍문 또는 보도)에 대한 답변(미확정)",
-   "id": 234706092
-  },
-  {
-   "date": "2026-12-16",
-   "title": "에이치디현대중공업(주) 영업(잠정)실적(공정공시)",
-   "id": 230152665
-  },
-  {
-   "date": "2026-12-16",
-   "title": "에이치디현대중공업(주) (정정)단일판매ㆍ공급계약체결",
-   "id": 229495212
-  },
-  {
-   "date": "2026-12-11",
-   "title": "에이치디현대중공업(주) 주주명부폐쇄기간 또는 기준일 설정",
-   "id": 223154595
-  },
-  {
-   "date": "2026-11-24",
-   "title": "에이치디현대중공업(주) 영업(잠정)실적(공정공시)",
-   "id": 200062996
+   "date": "2026-12-24",
+   "title": "[기재정정]유형자산처분결정",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800462",
+   "impact": "중립"
   }
  ],
  "flows": [
-  [
-   "2026-11-25",
-   17008.0,
-   -3851.0,
-   -12612.0,
-   237500.0,
-   0.1398
-  ],
   [
    "2026-11-26",
    -25494.0,
@@ -1333,6 +1305,14 @@
    -10974.0,
    279000.0,
    0.133
+  ],
+  [
+   "2026-12-23",
+   -21359.0,
+   30161.0,
+   -9707.0,
+   284500.0,
+   0.13269999999999998
   ]
  ],
  "tracked": true

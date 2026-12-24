@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-16",
-   115100.0
-  ],
-  [
    "2025-12-17",
    114300.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-23",
-   75400.0
+   75500.0
+  ],
+  [
+   "2026-12-24",
+   73800.0
   ]
  ],
  "price": {
-  "close": 75400.0,
-  "r1m": -0.009198423127463884,
-  "r3m": 0.018918918918918948,
-  "pos52": 0.20272904483430798,
-  "hi52": 116300.0,
+  "close": 73800.0,
+  "r1m": -0.03780964797913955,
+  "r3m": -0.002702702702702675,
+  "pos52": 0.17288801571709234,
+  "hi52": 115900.0,
   "lo52": 65000.0,
-  "vol20": 224274.15,
-  "last_date": "2026-12-23"
+  "vol20": 223464.85,
+  "last_date": "2026-12-24"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 55506.0,
-  "per": 25.91,
-  "pbr": 2.36,
-  "dividend_yield": 0.0079,
+  "market_cap_eok": 54328.0,
+  "per": 25.36,
+  "pbr": 2.31,
+  "dividend_yield": 0.008,
   "roe": 0.10220000000000001,
   "debt_ratio": 0.3369,
   "op_margin": 0.055,
-  "cns_per": 37.38,
+  "cns_per": 36.59,
   "cns_eps": 2017.0,
   "target": 117500.0,
   "recomm": 4.0
@@ -1074,6 +1074,28 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-24",
+   "time": "15:27",
+   "title": "바르는 약도, 먹는 약도...제약업계 '사용 편의성'에 승부수",
+   "source": "파이낸셜",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B0%94%EB%A5%B4%EB%8A%94%20%EC%95%BD%EB%8F%84%2C%20%EB%A8%B9%EB%8A%94%20%EC%95%BD%EB%8F%84...%EC%A0%9C%EC%95%BD%EC%97%85%EA%B3%84%20%27%EC%82%AC%EC%9A%A9%20%ED%8E%B8%EC%9D%98%EC%84%B1%27%EC%97%90%20%EC%8A%B9%EB%B6%80%EC%88%98",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "13:05",
+   "title": "30% 커진 기미약 시장, 제약사 새 격전지로…동아·태극 양강 깨지나",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=30%25%20%EC%BB%A4%EC%A7%84%20%EA%B8%B0%EB%AF%B8%EC%95%BD%20%EC%8B%9C%EC%9E%A5%2C%20%EC%A0%9C%EC%95%BD%EC%82%AC%20%EC%83%88%20%EA%B2%A9%EC%A0%84%EC%A7%80%EB%A1%9C%E2%80%A6%EB%8F%99%EC%95%84%C2%B7%ED%83%9C%EA%B7%B9%20%EC%96%91%EA%B0%95%20%EA%B9%A8%EC%A7%80%EB%82%98",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-23",
    "time": "19:00",
@@ -1116,34 +1138,12 @@
    "url": "https://n.news.naver.com/mnews/article/421/0009361128",
    "impact": "중립",
    "auto": true
-  },
-  {
-   "date": "2026-12-23",
-   "time": "10:36",
-   "title": "유한양행, ‘비컴플 런’ 기획 제품 출시…야간 러닝족 겨냥",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9C%A0%ED%95%9C%EC%96%91%ED%96%89%2C%20%E2%80%98%EB%B9%84%EC%BB%B4%ED%94%8C%20%EB%9F%B0%E2%80%99%20%EA%B8%B0%ED%9A%8D%20%EC%A0%9C%ED%92%88%20%EC%B6%9C%EC%8B%9C%E2%80%A6%EC%95%BC%EA%B0%84%20%EB%9F%AC%EB%8B%9D%EC%A1%B1%20%EA%B2%A8%EB%83%A5",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "07:00",
-   "title": "제약·바이오업계 R&D 출신 경영 전면에…신약개발 힘 싣는다",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A0%9C%EC%95%BD%C2%B7%EB%B0%94%EC%9D%B4%EC%98%A4%EC%97%85%EA%B3%84%20R%26D%20%EC%B6%9C%EC%8B%A0%20%EA%B2%BD%EC%98%81%20%EC%A0%84%EB%A9%B4%EC%97%90%E2%80%A6%EC%8B%A0%EC%95%BD%EA%B0%9C%EB%B0%9C%20%ED%9E%98%20%EC%8B%A3%EB%8A%94%EB%8B%A4",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "000100",
  "name": "유한양행",
  "market": "KOSPI",
- "as_of": "2026-12-23",
+ "as_of": "2026-12-24",
  "disclosures": [
   {
    "date": "2026-12-10",
@@ -1177,14 +1177,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-25",
-   97971.0,
-   106011.0,
-   -203942.0,
-   82500.0,
-   0.2161
-  ],
   [
    "2026-11-26",
    646.0,
@@ -1336,6 +1328,14 @@
    -11278.0,
    75600.0,
    0.2097
+  ],
+  [
+   "2026-12-23",
+   9240.0,
+   -16508.0,
+   7047.0,
+   75500.0,
+   0.20980000000000001
   ]
  ],
  "tracked": true

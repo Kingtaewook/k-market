@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-16",
-   325863.0
-  ],
-  [
    "2025-12-17",
    323939.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-23",
-   180300.0
+   181400.0
+  ],
+  [
+   "2026-12-24",
+   176300.0
   ]
  ],
  "price": {
-  "close": 180300.0,
-  "r1m": 0.06686390532544384,
-  "r3m": -0.2831013916500994,
-  "pos52": 0.10921662607055865,
+  "close": 176300.0,
+  "r1m": 0.11441213653603044,
+  "r3m": -0.2990059642147117,
+  "pos52": 0.09350200361436317,
   "hi52": 407040.0,
   "lo52": 152500.0,
-  "vol20": 380712.2,
-  "last_date": "2026-12-23"
+  "vol20": 368881.25,
+  "last_date": "2026-12-24"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 125615.0,
-  "per": 59.56,
-  "pbr": 23.28,
+  "market_cap_eok": 122828.0,
+  "per": 58.24,
+  "pbr": 22.76,
   "dividend_yield": 0.0016,
   "roe": 0.46299999999999997,
   "debt_ratio": 0.35719999999999996,
   "op_margin": 0.6586,
-  "cns_per": 45.82,
+  "cns_per": 44.8,
   "cns_eps": 3935.0,
   "target": 391667.0,
   "recomm": 4.0
@@ -1076,67 +1076,67 @@
  "news": [
   {
    "date": "2026-12-24",
-   "time": "08:19",
-   "title": "알테오젠, 아일리아HD 바이오시밀러 신규 제형 국제특허 출원",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%95%8C%ED%85%8C%EC%98%A4%EC%A0%A0%2C%20%EC%95%84%EC%9D%BC%EB%A6%AC%EC%95%84HD%20%EB%B0%94%EC%9D%B4%EC%98%A4%EC%8B%9C%EB%B0%80%EB%9F%AC%20%EC%8B%A0%EA%B7%9C%20%EC%A0%9C%ED%98%95%20%EA%B5%AD%EC%A0%9C%ED%8A%B9%ED%97%88%20%EC%B6%9C%EC%9B%90",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "08:00",
-   "title": "'공장 없어도 내 약 품질은 내가 검사'…'MAH' 제도 첫걸음",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%27%EA%B3%B5%EC%9E%A5%20%EC%97%86%EC%96%B4%EB%8F%84%20%EB%82%B4%20%EC%95%BD%20%ED%92%88%EC%A7%88%EC%9D%80%20%EB%82%B4%EA%B0%80%20%EA%B2%80%EC%82%AC%27%E2%80%A6%27MAH%27%20%EC%A0%9C%EB%8F%84%20%EC%B2%AB%EA%B1%B8%EC%9D%8C",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "07:54",
-   "title": "아리바이오·알테오젠·한미가 떠받친 K제약바이오…기술수출 83% 집중",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%95%84%EB%A6%AC%EB%B0%94%EC%9D%B4%EC%98%A4%C2%B7%EC%95%8C%ED%85%8C%EC%98%A4%EC%A0%A0%C2%B7%ED%95%9C%EB%AF%B8%EA%B0%80%20%EB%96%A0%EB%B0%9B%EC%B9%9C%20K%EC%A0%9C%EC%95%BD%EB%B0%94%EC%9D%B4%EC%98%A4%E2%80%A6%EA%B8%B0%EC%88%A0%EC%88%98%EC%B6%9C%2083%25%20%EC%A7%91%EC%A4%91",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "07:50",
-   "title": "[전날 애프터마켓] 삼성전자 오름폭 확대ㆍSK하이닉스 상승 전환",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%A0%84%EB%82%A0%20%EC%95%A0%ED%94%84%ED%84%B0%EB%A7%88%EC%BC%93%5D%20%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EC%98%A4%EB%A6%84%ED%8F%AD%20%ED%99%95%EB%8C%80%E3%86%8DSK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%20%EC%83%81%EC%8A%B9%20%EC%A0%84%ED%99%98",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "06:00",
-   "title": "비만약은 더 오래, RNA는 더 멀리… 빅파마의 35조원 기술 확보전",
-   "source": "조선경제i",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B9%84%EB%A7%8C%EC%95%BD%EC%9D%80%20%EB%8D%94%20%EC%98%A4%EB%9E%98%2C%20RNA%EB%8A%94%20%EB%8D%94%20%EB%A9%80%EB%A6%AC%E2%80%A6%20%EB%B9%85%ED%8C%8C%EB%A7%88%EC%9D%98%2035%EC%A1%B0%EC%9B%90%20%EA%B8%B0%EC%88%A0%20%ED%99%95%EB%B3%B4%EC%A0%84",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "18:35",
-   "title": "23일, 외국인 코스닥에서 엔키화이트햇(+13.23%), 알테오젠(-0.11%) 등 순매수",
+   "time": "15:42",
+   "title": "코스피, 기관 1.5조원 매수에 상승 마감…코스닥은 하락",
    "source": "한국경제신문",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=23%EC%9D%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EC%97%94%ED%82%A4%ED%99%94%EC%9D%B4%ED%8A%B8%ED%96%87%28%2B13.23%25%29%2C%20%EC%95%8C%ED%85%8C%EC%98%A4%EC%A0%A0%28-0.11%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EC%88%98",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EA%B8%B0%EA%B4%80%201.5%EC%A1%B0%EC%9B%90%20%EB%A7%A4%EC%88%98%EC%97%90%20%EC%83%81%EC%8A%B9%20%EB%A7%88%EA%B0%90%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%20%ED%95%98%EB%9D%BD",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "15:23",
+   "title": "[TOP's Pick] [제약] 일동제약, 소화성궤양치료제 ‘큐라잔’ 식약처 품목허가 신청 外",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5BTOP%27s%20Pick%5D%20%5B%EC%A0%9C%EC%95%BD%5D%20%EC%9D%BC%EB%8F%99%EC%A0%9C%EC%95%BD%2C%20%EC%86%8C%ED%99%94%EC%84%B1%EA%B6%A4%EC%96%91%EC%B9%98%EB%A3%8C%EC%A0%9C%20%E2%80%98%ED%81%90%EB%9D%BC%EC%9E%94%E2%80%99%20%EC%8B%9D%EC%95%BD%EC%B2%98%20%ED%92%88%EB%AA%A9%ED%97%88%EA%B0%80%20%EC%8B%A0%EC%B2%AD%20%E5%A4%96",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "14:35",
+   "title": "‘자생력 키운’ 비티젠, 올해 949억 수주…외부 물량 82% 육박",
+   "source": "이데일리",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%98%EC%9E%90%EC%83%9D%EB%A0%A5%20%ED%82%A4%EC%9A%B4%E2%80%99%20%EB%B9%84%ED%8B%B0%EC%A0%A0%2C%20%EC%98%AC%ED%95%B4%20949%EC%96%B5%20%EC%88%98%EC%A3%BC%E2%80%A6%EC%99%B8%EB%B6%80%20%EB%AC%BC%EB%9F%89%2082%25%20%EC%9C%A1%EB%B0%95",
    "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "14:20",
+   "title": "1억원 이상 매도체결 상위 20 종목(코스닥)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EB%8F%84%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "14:08",
+   "title": "오후장 기술적 분석 특징주 B(코스닥)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%ED%9B%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "13:51",
+   "title": "코스피, 성탄절 앞두고 반등 힘 빠져…외국인 5000억 ‘팔자’",
+   "source": "이데일리",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%84%B1%ED%83%84%EC%A0%88%20%EC%95%9E%EB%91%90%EA%B3%A0%20%EB%B0%98%EB%93%B1%20%ED%9E%98%20%EB%B9%A0%EC%A0%B8%E2%80%A6%EC%99%B8%EA%B5%AD%EC%9D%B8%205000%EC%96%B5%20%E2%80%98%ED%8C%94%EC%9E%90%E2%80%99",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1144,7 +1144,7 @@
  "code": "196170",
  "name": "알테오젠",
  "market": "KOSDAQ GLOBAL",
- "as_of": "2026-12-23",
+ "as_of": "2026-12-24",
  "disclosures": [
   {
    "date": "2026-12-07",
@@ -1178,14 +1178,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-25",
-   277558.0,
-   64288.0,
-   -338919.0,
-   166200.0,
-   0.1724
-  ],
   [
    "2026-11-26",
    2182.0,
@@ -1337,6 +1329,14 @@
    -28706.0,
    180100.0,
    0.1699
+  ],
+  [
+   "2026-12-23",
+   54545.0,
+   9469.0,
+   -64410.0,
+   181400.0,
+   0.17079999999999998
   ]
  ],
  "tracked": true

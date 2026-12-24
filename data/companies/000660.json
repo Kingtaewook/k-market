@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-16",
-   530000.0
-  ],
-  [
    "2025-12-17",
    551000.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-23",
-   1177000.0
+   1187000.0
+  ],
+  [
+   "2026-12-24",
+   1178000.0
   ]
  ],
  "price": {
-  "close": 1177000.0,
-  "r1m": 0.06902815622161662,
-  "r3m": -0.3682232957595276,
-  "pos52": 0.24677486475239285,
+  "close": 1178000.0,
+  "r1m": 0.05840071877807729,
+  "r3m": -0.36768652710681693,
+  "pos52": 0.2453066332916145,
   "hi52": 2987000.0,
-  "lo52": 584000.0,
-  "vol20": 3428413.55,
-  "last_date": "2026-12-23"
+  "lo52": 590000.0,
+  "vol20": 3343671.5,
+  "last_date": "2026-12-24"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 8319025.0,
+  "market_cap_eok": 8326093.0,
   "per": 4.5,
-  "pbr": 2.71,
-  "dividend_yield": 0.0191,
+  "pbr": 2.72,
+  "dividend_yield": 0.0192,
   "roe": 0.9248999999999999,
   "debt_ratio": 0.2676,
   "op_margin": 0.7966,
-  "cns_per": 3.32,
+  "cns_per": 3.33,
   "cns_eps": 354185.0,
   "target": 2920952.0,
   "recomm": 4.0
@@ -1077,65 +1077,65 @@
   {
    "date": "2026-12-24",
    "time": null,
-   "title": "투자판단관련주요경영사항",
+   "title": "동일인등출자계열회사와의상품ㆍ용역거래",
    "source": "DART 공시",
    "summary": "SK하이닉스",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800001",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000239",
    "impact": "중립",
    "auto": true,
    "kind": "공시"
   },
   {
    "date": "2026-12-24",
-   "time": "08:20",
-   "title": "SK하이닉스, 강남 르메르디앙호텔 부지 매매계약 체결…신사옥 건립 추진",
-   "source": "뉴스핌",
+   "time": null,
+   "title": "특수관계인과의내부거래",
+   "source": "DART 공시",
+   "summary": "SK하이닉스",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000228",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "15:48",
+   "title": "SK, 연말 이웃사랑 성금 400억원 기탁…작년 두배로",
+   "source": "서울경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%2C%20%EA%B0%95%EB%82%A8%20%EB%A5%B4%EB%A9%94%EB%A5%B4%EB%94%94%EC%95%99%ED%98%B8%ED%85%94%20%EB%B6%80%EC%A7%80%20%EB%A7%A4%EB%A7%A4%EA%B3%84%EC%95%BD%20%EC%B2%B4%EA%B2%B0%E2%80%A6%EC%8B%A0%EC%82%AC%EC%98%A5%20%EA%B1%B4%EB%A6%BD%20%EC%B6%94%EC%A7%84",
+   "url": "https://search.naver.com/search.naver?where=news&query=SK%2C%20%EC%97%B0%EB%A7%90%20%EC%9D%B4%EC%9B%83%EC%82%AC%EB%9E%91%20%EC%84%B1%EA%B8%88%20400%EC%96%B5%EC%9B%90%20%EA%B8%B0%ED%83%81%E2%80%A6%EC%9E%91%EB%85%84%20%EB%91%90%EB%B0%B0%EB%A1%9C",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-24",
-   "time": "08:17",
-   "title": "[AI MY 증시전망] 코스피, 반도체 수출 규제 완화 기대에 강세 전망",
-   "source": "뉴스핌",
+   "time": "15:43",
+   "title": "크리스마스 이브에도 돌아오지 않은 외국인…코스피 강보합 [fn마감시황]",
+   "source": "파이낸셜",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5BAI%20MY%20%EC%A6%9D%EC%8B%9C%EC%A0%84%EB%A7%9D%5D%20%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%88%98%EC%B6%9C%20%EA%B7%9C%EC%A0%9C%20%EC%99%84%ED%99%94%20%EA%B8%B0%EB%8C%80%EC%97%90%20%EA%B0%95%EC%84%B8%20%EC%A0%84%EB%A7%9D",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4%20%EC%9D%B4%EB%B8%8C%EC%97%90%EB%8F%84%20%EB%8F%8C%EC%95%84%EC%98%A4%EC%A7%80%20%EC%95%8A%EC%9D%80%20%EC%99%B8%EA%B5%AD%EC%9D%B8%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%20%EA%B0%95%EB%B3%B4%ED%95%A9%20%5Bfn%EB%A7%88%EA%B0%90%EC%8B%9C%ED%99%A9%5D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "15:42",
+   "title": "美 기술주 강세에 삼성전자 1.6%↑…SK하이닉스는 강보합[핫스탁](종합...",
+   "source": "뉴시스",
+   "summary": "간밤 미국 뉴욕증시에서 기술주가 강세를 나타내면서 삼성전자가 1% 이상 올랐다. SK하이닉스는 강보합에 마감했다. 24일 한국거래소에 따르면 이날 삼성전자는 전일 대비 2900원(1.60%) 오른 18만3700원에 거래를 마쳤다. SK하이닉스는 1000원(0....",
+   "url": "https://n.news.naver.com/mnews/article/003/0014405765",
    "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "08:16",
-   "title": "SK하이닉스, AI·반도체 펀드에 13.4조 출자해 유망기업 투자(종합)",
-   "source": "연합뉴스",
-   "summary": "AI 산업 생태계 투자 기회 확대…외부 펀드 설립 통한 간접투자 내년 1년간 분기별 출자…기존 설비투자·주주환원 기조 유지 SK하이닉스가 내년 인공지능(AI)·반도체 펀드에 100억달러(약 13조4천억원)를 출자하며 중장기 산업 발전에 따른 투자...",
-   "url": "https://n.news.naver.com/mnews/article/001/0016518236",
-   "impact": "중립",
    "auto": true
   },
   {
    "date": "2026-12-24",
-   "time": "08:11",
-   "title": "[마켓뷰] 미중 무역휴전 연장\u001a美기술주 강세…코스피 상승 이어갈까",
-   "source": "연합뉴스",
+   "time": "15:42",
+   "title": "코스피, 기관 1.5조원 매수에 상승 마감…코스닥은 하락",
+   "source": "한국경제신문",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%A7%88%EC%BC%93%EB%B7%B0%5D%20%EB%AF%B8%EC%A4%91%20%EB%AC%B4%EC%97%AD%ED%9C%B4%EC%A0%84%20%EC%97%B0%EC%9E%A5%1A%E7%BE%8E%EA%B8%B0%EC%88%A0%EC%A3%BC%20%EA%B0%95%EC%84%B8%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%83%81%EC%8A%B9%20%EC%9D%B4%EC%96%B4%EA%B0%88%EA%B9%8C",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "08:07",
-   "title": "KB證 “삼성전자·SK하이닉스, 자사주 소각 재평가 기대…배당소득 분리과세 확대 수혜”",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=KB%E8%AD%89%20%E2%80%9C%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%C2%B7SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%2C%20%EC%9E%90%EC%82%AC%EC%A3%BC%20%EC%86%8C%EA%B0%81%20%EC%9E%AC%ED%8F%89%EA%B0%80%20%EA%B8%B0%EB%8C%80%E2%80%A6%EB%B0%B0%EB%8B%B9%EC%86%8C%EB%93%9D%20%EB%B6%84%EB%A6%AC%EA%B3%BC%EC%84%B8%20%ED%99%95%EB%8C%80%20%EC%88%98%ED%98%9C%E2%80%9D",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EA%B8%B0%EA%B4%80%201.5%EC%A1%B0%EC%9B%90%20%EB%A7%A4%EC%88%98%EC%97%90%20%EC%83%81%EC%8A%B9%20%EB%A7%88%EA%B0%90%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%20%ED%95%98%EB%9D%BD",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1143,54 +1143,46 @@
  "code": "000660",
  "name": "SK하이닉스",
  "market": "KOSPI",
- "as_of": "2026-12-23",
+ "as_of": "2026-12-24",
  "disclosures": [
+  {
+   "date": "2026-12-24",
+   "title": "동일인등출자계열회사와의상품ㆍ용역거래",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000239",
+   "impact": "중립"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "특수관계인과의내부거래",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000228",
+   "impact": "중립"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "동일인등출자계열회사와의상품ㆍ용역거래",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000217",
+   "impact": "중립"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "특수관계인과의내부거래",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000206",
+   "impact": "중립"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "동일인등출자계열회사와의상품ㆍ용역거래",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000202",
+   "impact": "중립"
+  },
   {
    "date": "2026-12-24",
    "title": "투자판단관련주요경영사항",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800001",
    "impact": "중립"
-  },
-  {
-   "date": "2026-12-22",
-   "title": "특수관계인에대한증여",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000515",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-12-22",
-   "title": "특수관계인에대한부동산임대",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000511",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-12-22",
-   "title": "특수관계인에대한부동산임대",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000509",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-12-22",
-   "title": "동일인등출자계열회사와의상품ㆍ용역거래",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000498",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-12-22",
-   "title": "동일인등출자계열회사와의상품ㆍ용역거래",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000481",
-   "impact": "중립"
   }
  ],
  "flows": [
-  [
-   "2026-11-25",
-   -496448.0,
-   -13339.0,
-   152556.0,
-   1014000.0,
-   0.4925
-  ],
   [
    "2026-11-26",
    296355.0,
@@ -1342,6 +1334,14 @@
    296764.0,
    1170000.0,
    0.4902
+  ],
+  [
+   "2026-12-23",
+   88746.0,
+   142955.0,
+   -225873.0,
+   1187000.0,
+   0.4904
   ]
  ],
  "tracked": true

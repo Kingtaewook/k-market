@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-16",
-   172200.0
-  ],
-  [
    "2025-12-17",
    168600.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-23",
-   65400.0
+   65800.0
+  ],
+  [
+   "2026-12-24",
+   63800.0
   ]
  ],
  "price": {
-  "close": 65400.0,
-  "r1m": 0.2748538011695907,
-  "r3m": -0.18959107806691455,
-  "pos52": 0.09498157074000567,
+  "close": 63800.0,
+  "r1m": 0.24124513618677046,
+  "r3m": -0.20941759603469645,
+  "pos52": 0.08590870428125887,
   "hi52": 225000.0,
   "lo52": 48650.0,
-  "vol20": 359375.65,
-  "last_date": "2026-12-23"
+  "vol20": 348108.55,
+  "last_date": "2026-12-24"
  },
  "quarters": [
   {
@@ -1059,19 +1059,52 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 24220.0,
-  "pbr": 3.08,
+  "market_cap_eok": 23627.0,
+  "pbr": 3.01,
   "roe": -0.3144,
   "debt_ratio": 0.1963,
   "op_margin": -3.4706,
-  "target": 166667.0,
+  "target": 167500.0,
   "recomm": 4.0,
-  "cns_per": -12.05,
+  "cns_per": -11.76,
   "cns_eps": -5427.0
  },
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-24",
+   "time": "14:08",
+   "title": "오후장 기술적 분석 특징주 B(코스닥)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%ED%9B%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "12:08",
+   "title": "오전장 기술적 분석 특징주 B(코스닥)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EC%A0%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "08:42",
+   "title": "[리포트 브리핑]리가켐바이오, '기술력에 수익을 더해야 할 시간' 목표가 170,000원 - 미래에셋증권",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%A6%AC%ED%8F%AC%ED%8A%B8%20%EB%B8%8C%EB%A6%AC%ED%95%91%5D%EB%A6%AC%EA%B0%80%EC%BC%90%EB%B0%94%EC%9D%B4%EC%98%A4%2C%20%27%EA%B8%B0%EC%88%A0%EB%A0%A5%EC%97%90%20%EC%88%98%EC%9D%B5%EC%9D%84%20%EB%8D%94%ED%95%B4%EC%95%BC%20%ED%95%A0%20%EC%8B%9C%EA%B0%84%27%20%EB%AA%A9%ED%91%9C%EA%B0%80%20170%2C000%EC%9B%90%20-%20%EB%AF%B8%EB%9E%98%EC%97%90%EC%85%8B%EC%A6%9D%EA%B6%8C",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-24",
    "time": "08:13",
@@ -1104,44 +1137,12 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "07:00",
-   "title": "제약·바이오업계 R&D 출신 경영 전면에…신약개발 힘 싣는다",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A0%9C%EC%95%BD%C2%B7%EB%B0%94%EC%9D%B4%EC%98%A4%EC%97%85%EA%B3%84%20R%26D%20%EC%B6%9C%EC%8B%A0%20%EA%B2%BD%EC%98%81%20%EC%A0%84%EB%A9%B4%EC%97%90%E2%80%A6%EC%8B%A0%EC%95%BD%EA%B0%9C%EB%B0%9C%20%ED%9E%98%20%EC%8B%A3%EB%8A%94%EB%8B%A4",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-21",
-   "time": null,
-   "title": "투자판단관련주요경영사항(임상시험계획승인신청) (BCMA 항체약물 접합체 (ADC) LCB43의 제 1a/1b상 임상시험의 미국 임상시험계획(IND) 승인 신청)",
-   "source": "DART 공시",
-   "summary": "리가켐바이오",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900434",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-12-21",
-   "time": "15:52",
-   "title": "리가켐바이오, 다발성골수종 치료제 美 임상 1상 신청",
-   "source": "이데일리",
-   "summary": "리가켐바이오사이언스 회사 전경. (사진=리가켐바이오사이언스) 리가켐바이오(141080)가 다발성골수종 치료제로 개발 중인 항체-약물접합체(ADC) 후보물질 ‘LCB43’의 글로벌 임상에 나선다. 21일 금융감독원 전자공시시스템에 따르면...",
-   "url": "https://n.news.naver.com/mnews/article/018/0006428754",
-   "impact": "중립",
-   "auto": true
   }
  ],
  "code": "141080",
  "name": "리가켐바이오",
  "market": "KOSDAQ GLOBAL",
- "as_of": "2026-12-23",
+ "as_of": "2026-12-24",
  "disclosures": [
   {
    "date": "2026-12-21",
@@ -1151,14 +1152,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-25",
-   -28436.0,
-   31090.0,
-   4303.0,
-   52200.0,
-   0.141
-  ],
   [
    "2026-11-26",
    -46366.0,
@@ -1310,6 +1303,14 @@
    37488.0,
    66900.0,
    0.1173
+  ],
+  [
+   "2026-12-23",
+   -20149.0,
+   -15176.0,
+   36129.0,
+   65800.0,
+   0.1166
   ]
  ],
  "tracked": true

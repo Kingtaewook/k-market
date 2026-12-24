@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-16",
-   81100.0
-  ],
-  [
    "2025-12-17",
    79600.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-23",
-   57900.0
+   58000.0
+  ],
+  [
+   "2026-12-24",
+   57600.0
   ]
  ],
  "price": {
-  "close": 57900.0,
-  "r1m": 0.20249221183800614,
-  "r3m": -0.18907563025210083,
-  "pos52": 0.10104250200481155,
+  "close": 57600.0,
+  "r1m": 0.12062256809338523,
+  "r3m": -0.19327731092436973,
+  "pos52": 0.09863672814755413,
   "hi52": 170000.0,
   "lo52": 45300.0,
-  "vol20": 439914.4,
-  "last_date": "2026-12-23"
+  "vol20": 438422.45,
+  "last_date": "2026-12-24"
  },
  "quarters": [
   {
@@ -1059,19 +1059,62 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 37531.0,
-  "pbr": 12.31,
+  "market_cap_eok": 37336.0,
+  "pbr": 12.25,
   "roe": -0.17010000000000003,
   "debt_ratio": 0.3385,
   "op_margin": -0.8287,
   "target": 65333.0,
   "recomm": 3.67,
-  "cns_per": -72.65,
+  "cns_per": -72.27,
   "cns_eps": -797.0
  },
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-24",
+   "time": "14:54",
+   "title": "넥스트레이드, 내년 1분기 거래 종목 630개로 확대…카카오 등 90개 편...",
+   "source": "서울경제",
+   "summary": "내년 1월부터 대체거래소(ATS) 넥스트레이드에서 카카오와 대한항공·두산로보틱스 등 90개 종목을 새롭게 거래할 수 있게 된다. 넥스트레이드는 거래량 한도 초과에 따른 거래 중단 가능성을 최소화하면서 투자자들의 거래 기회를 늘리기 위해...",
+   "url": "https://n.news.naver.com/mnews/article/011/0004696341",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-24",
+   "time": "14:07",
+   "title": "넥스트레이드, 내달 거래종목 630개로 확대…카카오 등 신규 편입",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%84%A5%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%93%9C%2C%20%EB%82%B4%EB%8B%AC%20%EA%B1%B0%EB%9E%98%EC%A2%85%EB%AA%A9%20630%EA%B0%9C%EB%A1%9C%20%ED%99%95%EB%8C%80%E2%80%A6%EC%B9%B4%EC%B9%B4%EC%98%A4%20%EB%93%B1%20%EC%8B%A0%EA%B7%9C%20%ED%8E%B8%EC%9E%85",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "11:35",
+   "title": "코스피 상승률 상위 20종목(직전 30분 기준)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%83%81%EC%8A%B9%EB%A5%A0%20%EC%83%81%EC%9C%84%2020%EC%A2%85%EB%AA%A9%28%EC%A7%81%EC%A0%84%2030%EB%B6%84%20%EA%B8%B0%EC%A4%80%29",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "08:30",
+   "title": "HT로보틱스, 휴머노이드 부품 공급 본격화…4분기 매출 50억 목표",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=HT%EB%A1%9C%EB%B3%B4%ED%8B%B1%EC%8A%A4%2C%20%ED%9C%B4%EB%A8%B8%EB%85%B8%EC%9D%B4%EB%93%9C%20%EB%B6%80%ED%92%88%20%EA%B3%B5%EA%B8%89%20%EB%B3%B8%EA%B2%A9%ED%99%94%E2%80%A64%EB%B6%84%EA%B8%B0%20%EB%A7%A4%EC%B6%9C%2050%EC%96%B5%20%EB%AA%A9%ED%91%9C",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-23",
    "time": "10:16",
@@ -1093,55 +1136,12 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-21",
-   "time": "10:18",
-   "title": "[장중수급포착] 두산로보틱스, 외국인/기관 동시 순매수… 주가 +2.67%",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20%EB%91%90%EC%82%B0%EB%A1%9C%EB%B3%B4%ED%8B%B1%EC%8A%A4%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8/%EA%B8%B0%EA%B4%80%20%EB%8F%99%EC%8B%9C%20%EC%88%9C%EB%A7%A4%EC%88%98%E2%80%A6%20%EC%A3%BC%EA%B0%80%20%2B2.67%25",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-21",
-   "time": "09:44",
-   "title": "두산그룹, 주력 사업 회복 속 신사업 체질 개선…성장 과제 조준",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%91%90%EC%82%B0%EA%B7%B8%EB%A3%B9%2C%20%EC%A3%BC%EB%A0%A5%20%EC%82%AC%EC%97%85%20%ED%9A%8C%EB%B3%B5%20%EC%86%8D%20%EC%8B%A0%EC%82%AC%EC%97%85%20%EC%B2%B4%EC%A7%88%20%EA%B0%9C%EC%84%A0%E2%80%A6%EC%84%B1%EC%9E%A5%20%EA%B3%BC%EC%A0%9C%20%EC%A1%B0%EC%A4%80",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "17:36",
-   "title": "우리금융캐피탈, 두산로보틱스와 맞손…로봇 전용 금융상품 선봬",
-   "source": "SBS Biz",
-   "summary": "우리금융캐피탈이 두산로보틱스와 손잡고 기업의 로봇 도입에 따른 초기 투자 부담을 낮추기 위한 전용 금융상품을 선보입니다. 우리금융캐피탈은 어제(17일) 서울 역삼동 본사에서 두산로보틱스와 로봇 도입 금융 지원을 위한 업무협약을 체결했다고...",
-   "url": "https://n.news.naver.com/mnews/article/374/0000550262",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-18",
-   "time": "11:16",
-   "title": "[경제스냅] 우리금융캐피탈, 두산로보틱스와 '로봇금융' 지원 업무협약",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EA%B2%BD%EC%A0%9C%EC%8A%A4%EB%83%85%5D%20%EC%9A%B0%EB%A6%AC%EA%B8%88%EC%9C%B5%EC%BA%90%ED%94%BC%ED%83%88%2C%20%EB%91%90%EC%82%B0%EB%A1%9C%EB%B3%B4%ED%8B%B1%EC%8A%A4%EC%99%80%20%27%EB%A1%9C%EB%B4%87%EA%B8%88%EC%9C%B5%27%20%EC%A7%80%EC%9B%90%20%EC%97%85%EB%AC%B4%ED%98%91%EC%95%BD",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "454910",
  "name": "두산로보틱스",
  "market": "KOSPI",
- "as_of": "2026-12-23",
+ "as_of": "2026-12-24",
  "disclosures": [
   {
    "date": "2026-12-16",
@@ -1175,14 +1175,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-25",
-   -96564.0,
-   32876.0,
-   63434.0,
-   49350.0,
-   0.0452
-  ],
   [
    "2026-11-26",
    -49896.0,
@@ -1334,6 +1326,14 @@
    41048.0,
    56700.0,
    0.0394
+  ],
+  [
+   "2026-12-23",
+   -950.0,
+   14161.0,
+   -10233.0,
+   58000.0,
+   0.0421
   ]
  ],
  "tracked": true

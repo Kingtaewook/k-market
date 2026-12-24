@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-16",
-   162894.0
-  ],
-  [
    "2025-12-17",
    163190.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-23",
-   95500.0
+   96300.0
+  ],
+  [
+   "2026-12-24",
+   94300.0
   ]
  ],
  "price": {
-  "close": 95500.0,
-  "r1m": 0.18781094527363185,
-  "r3m": -0.09478672985781988,
-  "pos52": 0.11233654479350551,
+  "close": 94300.0,
+  "r1m": 0.10810810810810811,
+  "r3m": -0.10616113744075828,
+  "pos52": 0.10569596086482538,
   "hi52": 255907.0,
   "lo52": 75200.0,
-  "vol20": 368973.65,
-  "last_date": "2026-12-23"
+  "vol20": 363241.1,
+  "last_date": "2026-12-24"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 102884.0,
-  "per": 860.36,
-  "pbr": 5.85,
-  "dividend_yield": 0.001,
+  "market_cap_eok": 101591.0,
+  "per": 849.55,
+  "pbr": 5.78,
+  "dividend_yield": 0.0011,
   "roe": 0.0067,
   "debt_ratio": 1.5709,
   "op_margin": 0.0215,
-  "cns_per": -809.32,
+  "cns_per": -799.15,
   "cns_eps": -118.0,
   "target": 130786.0,
   "recomm": 3.86
@@ -1075,65 +1075,66 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "time": null,
-   "title": "주식등의대량보유상황보고서(일반)",
+   "title": "전환사채(해외전환사채포함)발행후만기전사채취득",
    "source": "DART 공시",
-   "summary": "에코프로",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000384",
-   "impact": "중립",
+   "summary": "에코프로비엠",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900411",
+   "impact": "주의",
    "auto": true,
    "kind": "공시"
   },
   {
-   "date": "2026-12-23",
-   "time": "16:23",
-   "title": "나신평, 에코프로 신용등급 'BBB+'로 강등…\"재무부담 지속\"",
-   "source": "뉴시스",
-   "summary": "나이스신용평가가 23일 에코프로에 대한 신용등급을 'A-'에서 'BBB+'로 하향 조정했다. 2차전지 소재 업황 둔화로 계열 전반의 수익성이 저하된 가운데 계열사 자금 지원에 따른 지주사의 재무부담이 확대됐다는 판단이다. 이영규 나신평 연구원은...",
-   "url": "https://n.news.naver.com/mnews/article/003/0014403278",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-23",
-   "time": "16:17",
-   "title": "외국인 14거래일 만에 '사자'…코스피 5220선 반등",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EC%9D%B8%2014%EA%B1%B0%EB%9E%98%EC%9D%BC%20%EB%A7%8C%EC%97%90%20%27%EC%82%AC%EC%9E%90%27%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%205220%EC%84%A0%20%EB%B0%98%EB%93%B1",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "15:43",
-   "title": "기관 1조 쓸어담자 코스피 5220선 회복…외국인은 14일째 '팔자'",
+   "date": "2026-12-24",
+   "time": "15:42",
+   "title": "코스피, 기관 1.5조원 매수에 상승 마감…코스닥은 하락",
    "source": "한국경제신문",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B8%B0%EA%B4%80%201%EC%A1%B0%20%EC%93%B8%EC%96%B4%EB%8B%B4%EC%9E%90%20%EC%BD%94%EC%8A%A4%ED%94%BC%205220%EC%84%A0%20%ED%9A%8C%EB%B3%B5%E2%80%A6%EC%99%B8%EA%B5%AD%EC%9D%B8%EC%9D%80%2014%EC%9D%BC%EC%A7%B8%20%27%ED%8C%94%EC%9E%90%27",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EA%B8%B0%EA%B4%80%201.5%EC%A1%B0%EC%9B%90%20%EB%A7%A4%EC%88%98%EC%97%90%20%EC%83%81%EC%8A%B9%20%EB%A7%88%EA%B0%90%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%20%ED%95%98%EB%9D%BD",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-23",
-   "time": "15:35",
-   "title": "에코프로 신용등급, 'BBB+'로 강등...\"계열사 지원에 현금 소진\" [fn마...",
-   "source": "파이낸셜뉴스",
-   "summary": "에코프로가 계열사 출자와 대여금 지원에 재무부담이 커지면서 신용등급이 'BBB급'으로 떨어졌다. 에코프로비엠 지분 매각 등을 통해 1조원가량의 현금을 확보했지만 인도네시아 관계사 지원과 자회사 유상증자 참여로 상당 부분을 소진한 것으로...",
-   "url": "https://n.news.naver.com/mnews/article/014/0005623805",
-   "impact": "중립",
+   "date": "2026-12-24",
+   "time": "14:55",
+   "title": "(주)에코프로비엠 전환사채(해외전환사채포함)발행후만기전사채취득",
+   "source": "코스닥 공시",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EC%97%90%EC%BD%94%ED%94%84%EB%A1%9C%EB%B9%84%EC%97%A0%20%EC%A0%84%ED%99%98%EC%82%AC%EC%B1%84%28%ED%95%B4%EC%99%B8%EC%A0%84%ED%99%98%EC%82%AC%EC%B1%84%ED%8F%AC%ED%95%A8%29%EB%B0%9C%ED%96%89%ED%9B%84%EB%A7%8C%EA%B8%B0%EC%A0%84%EC%82%AC%EC%B1%84%EC%B7%A8%EB%93%9D",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "11:01",
+   "title": "\"산타 왔다\" 美반도체주 반등 선물 '툭'…훈훈한 코스피, 상승세 타려면",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%22%EC%82%B0%ED%83%80%20%EC%99%94%EB%8B%A4%22%20%E7%BE%8E%EB%B0%98%EB%8F%84%EC%B2%B4%EC%A3%BC%20%EB%B0%98%EB%93%B1%20%EC%84%A0%EB%AC%BC%20%27%ED%88%AD%27%E2%80%A6%ED%9B%88%ED%9B%88%ED%95%9C%20%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%83%81%EC%8A%B9%EC%84%B8%20%ED%83%80%EB%A0%A4%EB%A9%B4",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "09:56",
+   "title": "에코프로, 1조 조달 효과 반년뿐…순차입 전환에 신용도 하락",
+   "source": "블로터",
+   "summary": "에코프로가 자회사 에코프로비엠 지분 매각 등으로 약 1조원을 조달하고도 순현금으로 전환한 지 6개월 만에 다시 순차입 상태로 돌아섰다. 배터리 원료 공급망을 구축하기 위해 인도네시아 현지 법인에 대한 출자와 자금 대여를 확대하면서...",
+   "url": "https://n.news.naver.com/mnews/article/293/0000095333",
+   "impact": "주의",
    "auto": true
   },
   {
-   "date": "2026-12-23",
-   "time": "15:35",
-   "title": "나이스신평, 에코프로 신용등급 A-서 BBB+로 하향…계열사 지원 부담",
-   "source": "이투데이",
+   "date": "2026-12-24",
+   "time": "09:23",
+   "title": "코스피, 강보합 출발…한때 5300선 근접",
+   "source": "아시아 경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%82%98%EC%9D%B4%EC%8A%A4%EC%8B%A0%ED%8F%89%2C%20%EC%97%90%EC%BD%94%ED%94%84%EB%A1%9C%20%EC%8B%A0%EC%9A%A9%EB%93%B1%EA%B8%89%20A-%EC%84%9C%20BBB%2B%EB%A1%9C%20%ED%95%98%ED%96%A5%E2%80%A6%EA%B3%84%EC%97%B4%EC%82%AC%20%EC%A7%80%EC%9B%90%20%EB%B6%80%EB%8B%B4",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EA%B0%95%EB%B3%B4%ED%95%A9%20%EC%B6%9C%EB%B0%9C%E2%80%A6%ED%95%9C%EB%95%8C%205300%EC%84%A0%20%EA%B7%BC%EC%A0%91",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
@@ -1142,8 +1143,14 @@
  "code": "247540",
  "name": "에코프로비엠",
  "market": "KOSDAQ GLOBAL",
- "as_of": "2026-12-23",
+ "as_of": "2026-12-24",
  "disclosures": [
+  {
+   "date": "2026-12-24",
+   "title": "전환사채(해외전환사채포함)발행후만기전사채취득",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900411",
+   "impact": "주의"
+  },
   {
    "date": "2026-12-23",
    "title": "주식등의대량보유상황보고서(일반)",
@@ -1158,14 +1165,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-25",
-   -33561.0,
-   26568.0,
-   7151.0,
-   83200.0,
-   0.1417
-  ],
   [
    "2026-11-26",
    -109176.0,
@@ -1317,6 +1316,14 @@
    44278.0,
    95700.0,
    0.1438
+  ],
+  [
+   "2026-12-23",
+   5385.0,
+   -15634.0,
+   10234.0,
+   96300.0,
+   0.1441
   ]
  ],
  "tracked": true

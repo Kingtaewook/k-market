@@ -47,10 +47,10 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 39499.0,
-  "per": 88.24,
-  "pbr": 8.35,
-  "dividend_yield": 0.0040999999999999995,
+  "market_cap_eok": 39833.0,
+  "per": 88.99,
+  "pbr": 8.42,
+  "dividend_yield": 0.0039000000000000003,
   "roe": 0.11689999999999999,
   "debt_ratio": 0.3397,
   "op_margin": 0.1376
@@ -285,10 +285,6 @@
  "tracked": true,
  "as_of": "2026-12-24",
  "history": [
-  [
-   "2025-12-16",
-   62800.0
-  ],
   [
    "2025-12-17",
    62100.0
@@ -1283,18 +1279,22 @@
   ],
   [
    "2026-12-23",
-   355000.0
+   351000.0
+  ],
+  [
+   "2026-12-24",
+   358000.0
   ]
  ],
  "price": {
-  "close": 355000.0,
-  "r1m": 2.1004366812227073,
-  "r3m": 3.8233695652173916,
-  "pos52": 0.8837884950610111,
+  "close": 358000.0,
+  "r1m": 1.9465020576131686,
+  "r3m": 3.8641304347826084,
+  "pos52": 0.8925043579314352,
   "hi52": 395000.0,
   "lo52": 50800.0,
-  "vol20": 1007562.9,
-  "last_date": "2026-12-23"
+  "vol20": 949257.55,
+  "last_date": "2026-12-24"
  },
  "disclosures": [
   {
@@ -1329,14 +1329,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-25",
-   31275.0,
-   69524.0,
-   -88596.0,
-   157900.0,
-   0.2816
-  ],
   [
    "2026-11-26",
    -16813.0,
@@ -1488,72 +1480,82 @@
    -3933.0,
    351500.0,
    0.2867
+  ],
+  [
+   "2026-12-23",
+   -32462.0,
+   21665.0,
+   4745.0,
+   351000.0,
+   0.2852
   ]
  ],
  "news": [
   {
    "date": "2026-12-24",
-   "time": "07:59",
-   "title": "[증시키워드] 반도체 낙폭 만회...희토류 통제 가능성에 LS에너지 '上'",
-   "source": "이투데이",
+   "time": "15:03",
+   "title": "외국계 순매수,도 상위종목(코스닥) 금액기준",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%A6%9D%EC%8B%9C%ED%82%A4%EC%9B%8C%EB%93%9C%5D%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EB%82%99%ED%8F%AD%20%EB%A7%8C%ED%9A%8C...%ED%9D%AC%ED%86%A0%EB%A5%98%20%ED%86%B5%EC%A0%9C%20%EA%B0%80%EB%8A%A5%EC%84%B1%EC%97%90%20LS%EC%97%90%EB%84%88%EC%A7%80%20%27%E4%B8%8A%27",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "20:00",
-   "title": "(주)안랩 [투자주의]투자경고종목 지정예고",
-   "source": "코스닥 공시",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EC%95%88%EB%9E%A9%20%5B%ED%88%AC%EC%9E%90%EC%A3%BC%EC%9D%98%5D%ED%88%AC%EC%9E%90%EA%B2%BD%EA%B3%A0%EC%A2%85%EB%AA%A9%20%EC%A7%80%EC%A0%95%EC%98%88%EA%B3%A0",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "18:35",
-   "title": "23일, 외국인 코스닥에서 엑스게이트(-13.38%), 아이씨티케이(-11.76%) 등 순매도",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=23%EC%9D%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EC%97%91%EC%8A%A4%EA%B2%8C%EC%9D%B4%ED%8A%B8%28-13.38%25%29%2C%20%EC%95%84%EC%9D%B4%EC%94%A8%ED%8B%B0%EC%BC%80%EC%9D%B4%28-11.76%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EB%8F%84",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "18:35",
-   "title": "23일, 기관 코스닥에서 엔키화이트햇(+13.23%), 안랩(+3.65%) 등 순매수",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=23%EC%9D%BC%2C%20%EA%B8%B0%EA%B4%80%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EC%97%94%ED%82%A4%ED%99%94%EC%9D%B4%ED%8A%B8%ED%96%87%28%2B13.23%25%29%2C%20%EC%95%88%EB%9E%A9%28%2B3.65%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EC%88%98",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29%20%EA%B8%88%EC%95%A1%EA%B8%B0%EC%A4%80",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-23",
-   "time": "18:25",
-   "title": "신한금융, KB증권·안랩 출신에 신설 조직 맡겨",
-   "source": "파이낸셜뉴스",
-   "summary": "신한금융지주가 새해를 앞두고 자본시장과 정보보호 전담 조직을 신설하고 두 조직의 수장을 모두 외부에서 수혈했다. 자본시장 경쟁력을 높이는 동시에 금융권의 잇단 해킹 사고에 대응해 그룹 차원의 정보보호 역량을 강화한다는 구상이다. 23일...",
-   "url": "https://n.news.naver.com/mnews/article/014/0005623963",
+   "date": "2026-12-24",
+   "time": "14:20",
+   "title": "1억원 이상 매수체결 상위 20 종목(코스닥)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EC%88%98%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
    "impact": "중립",
-   "auto": true
+   "auto": true,
+   "kind": "뉴스"
   },
   {
-   "date": "2026-12-23",
-   "time": "18:16",
-   "title": "신한금융, 자본시장·정보보호 조직 신설…KB증권-안랩 출신 영입",
-   "source": "디지털데일리",
-   "summary": "자본시장·원신한파트 신설…지주 임원 9명서 11명으로 AI보안연구센터 출범…미래금융팀서 디지털자산 총괄 신한금융그룹이 자본시장 경쟁력과 그룹 정보보호 역량 강화에 방점을 찍은 조직개편을 단행했다. 자본시장과 정보보호파트를 신설하고...",
-   "url": "https://n.news.naver.com/mnews/article/138/0002253219",
+   "date": "2026-12-24",
+   "time": "11:01",
+   "title": "\"산타 왔다\" 美반도체주 반등 선물 '툭'…훈훈한 코스피, 상승세 타려면",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%22%EC%82%B0%ED%83%80%20%EC%99%94%EB%8B%A4%22%20%E7%BE%8E%EB%B0%98%EB%8F%84%EC%B2%B4%EC%A3%BC%20%EB%B0%98%EB%93%B1%20%EC%84%A0%EB%AC%BC%20%27%ED%88%AD%27%E2%80%A6%ED%9B%88%ED%9B%88%ED%95%9C%20%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%83%81%EC%8A%B9%EC%84%B8%20%ED%83%80%EB%A0%A4%EB%A9%B4",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "10:19",
+   "title": "“코스피에도 산타가 올까요?”…코스피, 美·中 무역휴전 연장에 1% 상승 출발 [투자360]",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%9C%EC%BD%94%EC%8A%A4%ED%94%BC%EC%97%90%EB%8F%84%20%EC%82%B0%ED%83%80%EA%B0%80%20%EC%98%AC%EA%B9%8C%EC%9A%94%3F%E2%80%9D%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%E7%BE%8E%C2%B7%E4%B8%AD%20%EB%AC%B4%EC%97%AD%ED%9C%B4%EC%A0%84%20%EC%97%B0%EC%9E%A5%EC%97%90%201%25%20%EC%83%81%EC%8A%B9%20%EC%B6%9C%EB%B0%9C%20%5B%ED%88%AC%EC%9E%90360%5D",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "09:30",
+   "title": "한 발 빠른 주식 실시간정보! 텔레그램에서 평생 무료 공개!",
+   "source": "딜사이트",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%20%EB%B0%9C%20%EB%B9%A0%EB%A5%B8%20%EC%A3%BC%EC%8B%9D%20%EC%8B%A4%EC%8B%9C%EA%B0%84%EC%A0%95%EB%B3%B4%21%20%ED%85%94%EB%A0%88%EA%B7%B8%EB%9E%A8%EC%97%90%EC%84%9C%20%ED%8F%89%EC%83%9D%20%EB%AC%B4%EB%A3%8C%20%EA%B3%B5%EA%B0%9C%21",
    "impact": "중립",
-   "auto": true
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "09:23",
+   "title": "코스피, 강보합 출발…한때 5300선 근접",
+   "source": "아시아 경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EA%B0%95%EB%B3%B4%ED%95%A9%20%EC%B6%9C%EB%B0%9C%E2%80%A6%ED%95%9C%EB%95%8C%205300%EC%84%A0%20%EA%B7%BC%EC%A0%91",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
   }
  ]
 }

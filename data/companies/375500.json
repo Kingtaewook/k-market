@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-16",
-   41600.0
-  ],
-  [
    "2025-12-17",
    42800.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-23",
-   51400.0
+   51800.0
+  ],
+  [
+   "2026-12-24",
+   51200.0
   ]
  ],
  "price": {
-  "close": 51400.0,
-  "r1m": 0.15896279594137552,
-  "r3m": -0.3662145499383477,
-  "pos52": 0.17918215613382898,
+  "close": 51200.0,
+  "r1m": 0.1505617977528091,
+  "r3m": -0.3686806411837238,
+  "pos52": 0.1762081784386617,
   "hi52": 106600.0,
   "lo52": 39350.0,
-  "vol20": 241733.6,
-  "last_date": "2026-12-23"
+  "vol20": 235738.0,
+  "last_date": "2026-12-24"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 19889.0,
-  "per": 4.71,
+  "market_cap_eok": 19811.0,
+  "per": 4.69,
   "pbr": 0.39,
-  "dividend_yield": 0.0177,
+  "dividend_yield": 0.0173,
   "roe": 0.0892,
   "debt_ratio": 0.7901,
   "op_margin": 0.0712,
-  "cns_per": 5.99,
+  "cns_per": 5.96,
   "cns_eps": 8587.0,
   "target": 81727.0,
   "recomm": 4.05
@@ -1075,76 +1075,80 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "time": null,
-   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "title": "투자판단관련주요경영사항",
    "source": "DART 공시",
    "summary": "DL이앤씨",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800872",
-   "impact": "긍정",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800094",
+   "impact": "중립",
    "auto": true,
    "kind": "공시"
   },
   {
-   "date": "2026-12-23",
-   "time": "17:52",
-   "title": "디엘이앤씨 주식회사 (정정)단일판매ㆍ공급계약체결",
-   "source": "거래소 공시",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%94%94%EC%97%98%EC%9D%B4%EC%95%A4%EC%94%A8%20%EC%A3%BC%EC%8B%9D%ED%9A%8C%EC%82%AC%20%28%EC%A0%95%EC%A0%95%29%EB%8B%A8%EC%9D%BC%ED%8C%90%EB%A7%A4%E3%86%8D%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD%EC%B2%B4%EA%B2%B0",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "16:16",
-   "title": "[특징주] 건설주, 공공기관 지방이전 발표에 강세…현대건설 8%↑(종합)",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%8A%B9%EC%A7%95%EC%A3%BC%5D%20%EA%B1%B4%EC%84%A4%EC%A3%BC%2C%20%EA%B3%B5%EA%B3%B5%EA%B8%B0%EA%B4%80%20%EC%A7%80%EB%B0%A9%EC%9D%B4%EC%A0%84%20%EB%B0%9C%ED%91%9C%EC%97%90%20%EA%B0%95%EC%84%B8%E2%80%A6%ED%98%84%EB%8C%80%EA%B1%B4%EC%84%A4%208%25%E2%86%91%28%EC%A2%85%ED%95%A9%29",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "11:24",
-   "title": "공공기관 지방이전에 \"환호\"...건설주 줄줄이 '불기둥'",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B3%B5%EA%B3%B5%EA%B8%B0%EA%B4%80%20%EC%A7%80%EB%B0%A9%EC%9D%B4%EC%A0%84%EC%97%90%20%22%ED%99%98%ED%98%B8%22...%EA%B1%B4%EC%84%A4%EC%A3%BC%20%EC%A4%84%EC%A4%84%EC%9D%B4%20%27%EB%B6%88%EA%B8%B0%EB%91%A5%27",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "10:30",
-   "title": "수달 정원 만들고 고구마 캐고…건설사 직원들이 나선 이유",
-   "source": "세계일보",
-   "summary": "대우건설, 21년째 헌혈에 중랑천 생태 복원 DL이앤씨, 직접 키운 묘목 300그루 넘게 심어 롯데건설, 임직원·가족 80여명 텃밭 봉사 서울 중랑천에 수달을 주제로 한 생태정원을 만들고, 집에서 도토리를 키워 공원에 옮겨 심는다. 텃밭에서 직접 캔...",
-   "url": "https://n.news.naver.com/mnews/article/022/0004185251",
+   "date": "2026-12-24",
+   "time": "15:37",
+   "title": "‘심야 소집’ 이해욱 DL 회장, 이사회서 사과",
+   "source": "매경이코노미",
+   "summary": "이사회 결정 수용 뜻 전해 DL이앤씨 노조, 탄원서 제출 ‘심야 직원 소집’으로 논란을 빚은 이해욱 DL그룹 회장이 DL이앤씨 이사회에서 사과했다. DL이앤씨는 이 회장이 지난 22일 이사회에 참석해 최근 일로 임직원과 이사회에 걱정을 끼친 데 대해...",
+   "url": "https://n.news.naver.com/mnews/article/024/0000110572",
    "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-12-23",
-   "time": "10:15",
-   "title": "[장중수급포착] DL이앤씨, 기관 5일 연속 순매수행진... 주가 +1.99%",
-   "source": "뉴스핌",
+   "date": "2026-12-24",
+   "time": "15:32",
+   "title": "이해욱 DL그룹 회장, 이사회서 사과…‘이사회 조치 수용’",
+   "source": "헤럴드경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20DL%EC%9D%B4%EC%95%A4%EC%94%A8%2C%20%EA%B8%B0%EA%B4%80%205%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%88%9C%EB%A7%A4%EC%88%98%ED%96%89%EC%A7%84...%20%EC%A3%BC%EA%B0%80%20%2B1.99%25",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%ED%95%B4%EC%9A%B1%20DL%EA%B7%B8%EB%A3%B9%20%ED%9A%8C%EC%9E%A5%2C%20%EC%9D%B4%EC%82%AC%ED%9A%8C%EC%84%9C%20%EC%82%AC%EA%B3%BC%E2%80%A6%E2%80%98%EC%9D%B4%EC%82%AC%ED%9A%8C%20%EC%A1%B0%EC%B9%98%20%EC%88%98%EC%9A%A9%E2%80%99",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "15:20",
+   "title": "“현장 홍보 요원 사라졌다”…GS건설, 상대원2구역에서 사실상 철수",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%9C%ED%98%84%EC%9E%A5%20%ED%99%8D%EB%B3%B4%20%EC%9A%94%EC%9B%90%20%EC%82%AC%EB%9D%BC%EC%A1%8C%EB%8B%A4%E2%80%9D%E2%80%A6GS%EA%B1%B4%EC%84%A4%2C%20%EC%83%81%EB%8C%80%EC%9B%902%EA%B5%AC%EC%97%AD%EC%97%90%EC%84%9C%20%EC%82%AC%EC%8B%A4%EC%83%81%20%EC%B2%A0%EC%88%98",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "15:05",
+   "title": "DL이앤씨, 안전조직 격상…플랜트 임원 3명 신규 발탁",
+   "source": "아이뉴스24",
+   "summary": "DL이앤씨가 안전관리 체계를 개편하고 플랜트사업 부문 임원을 보강했다. 안전 조직의 독립성을 확보하는 동시에 플랜트사업의 수주 경쟁력과 사업관리 역량을 강화하기 위한 조치다. DL이앤씨는 24일 강형구 안전감독원장(CSO)을 승진시키고 안전...",
+   "url": "https://n.news.naver.com/mnews/article/031/0001087002",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-24",
+   "time": "14:46",
+   "title": "DL이앤씨, 플랜트사업본부 조직개편 마무리…“사업 정상화 속도”",
+   "source": "매일경제",
+   "summary": "DL이앤씨가 플랜트사업본부 조직개편을 마무리하고 사업 정상화에 속도를 낸다. 수주 경쟁력과 설계 전문성을 높이고 원가·공정·품질관리 역량을 강화해 기존 프로젝트의 수익성 확보에 주력한다는 방침이다. DL이앤씨는 지난 23일 서울 강서구 마곡...",
+   "url": "https://n.news.naver.com/mnews/article/009/0005782361",
+   "impact": "중립",
+   "auto": true
   }
  ],
  "code": "375500",
  "name": "DL이앤씨",
  "market": "KOSPI",
- "as_of": "2026-12-23",
+ "as_of": "2026-12-24",
  "disclosures": [
+  {
+   "date": "2026-12-24",
+   "title": "투자판단관련주요경영사항",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800094",
+   "impact": "중립"
+  },
   {
    "date": "2026-12-23",
    "title": "[기재정정]단일판매ㆍ공급계약체결",
@@ -1165,14 +1169,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-25",
-   30756.0,
-   -26109.0,
-   -4966.0,
-   43550.0,
-   0.2401
-  ],
   [
    "2026-11-26",
    49074.0,
@@ -1324,6 +1320,14 @@
    -30685.0,
    50200.0,
    0.2446
+  ],
+  [
+   "2026-12-23",
+   -5212.0,
+   16181.0,
+   -11029.0,
+   51800.0,
+   0.2445
   ]
  ],
  "tracked": true
