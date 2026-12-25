@@ -719,7 +719,7 @@
     if (!codes.includes(code)) codes.unshift(code);
     const c = (await getJSON(`companies/${code}.json`)) || { code, name: nameOf(code), market: LMAP[code]?.[2] };
     const price = { ...(c.price || {}), ...priceOf(code) };
-    const starred = MYCACHE?.watch?.some((w) => w.code === code);
+    const starred = watchCodeSet().has(code);   // 회원은 계정 관심종목, 로그인 전에는 이 기기 관심종목
     const f = c.fundamentals || {};
     const sc = companyScore(c, price);
     const notes = CFG.company_notes?.[code];
