@@ -998,17 +998,17 @@
   ],
   [
    "2026-12-24",
-   338500.0
+   338000.0
   ]
  ],
  "price": {
-  "close": 338500.0,
-  "r1m": 0.11165845648604278,
-  "r3m": -0.03835227272727271,
-  "pos52": 0.24822695035460993,
+  "close": 338000.0,
+  "r1m": 0.11001642036124792,
+  "r3m": -0.03977272727272729,
+  "pos52": 0.2458628841607565,
   "hi52": 497500.0,
   "lo52": 286000.0,
-  "vol20": 269803.85,
+  "vol20": 269991.25,
   "last_date": "2026-12-24"
  },
  "quarters": [
@@ -1059,12 +1059,12 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 792090.0,
+  "market_cap_eok": 790920.0,
   "pbr": 4.2,
   "roe": -0.1225,
   "debt_ratio": 1.7077,
   "op_margin": 0.08460000000000001,
-  "cns_per": -68.59,
+  "cns_per": -68.49,
   "cns_eps": -4935.0,
   "target": 507571.0,
   "recomm": 3.95
@@ -1074,69 +1074,13 @@
  "news": [
   {
    "date": "2026-12-24",
-   "time": "18:35",
-   "title": "24일, 기관 거래소에서 삼성SDI(-0.93%), KODEX 레버리지(+1.98%) 등 순매도",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=24%EC%9D%BC%2C%20%EA%B8%B0%EA%B4%80%20%EA%B1%B0%EB%9E%98%EC%86%8C%EC%97%90%EC%84%9C%20%EC%82%BC%EC%84%B1SDI%28-0.93%25%29%2C%20KODEX%20%EB%A0%88%EB%B2%84%EB%A6%AC%EC%A7%80%28%2B1.98%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EB%8F%84",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "18:35",
-   "title": "24일, 거래소 외국인 순매수상위에 전기,전자 업종 4종목",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=24%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EC%88%98%EC%83%81%EC%9C%84%EC%97%90%20%EC%A0%84%EA%B8%B0%2C%EC%A0%84%EC%9E%90%20%EC%97%85%EC%A2%85%204%EC%A2%85%EB%AA%A9",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "17:10",
-   "title": "[1224마감체크] 코스피, 美-中 무역 휴전 연장에 소폭 상승... 5240선 마감",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B1224%EB%A7%88%EA%B0%90%EC%B2%B4%ED%81%AC%5D%20%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%E7%BE%8E-%E4%B8%AD%20%EB%AC%B4%EC%97%AD%20%ED%9C%B4%EC%A0%84%20%EC%97%B0%EC%9E%A5%EC%97%90%20%EC%86%8C%ED%8F%AD%20%EC%83%81%EC%8A%B9...%205240%EC%84%A0%20%EB%A7%88%EA%B0%90",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "17:10",
-   "title": "증시요약(8) - 기술적 분석 특징주 B(코스피)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%8B%9C%EC%9A%94%EC%95%BD%288%29%20-%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "time": "15:30",
+   "title": "LG엔솔, SK와 배터리 악연도 옛말…동박 거래 4.6배 '급증'",
+   "source": "블로터",
+   "summary": "LG에너지솔루션이 북미 ESS(에너지저장장치) 시장을 공략하면서 한때 멀어졌던 SK그룹과 다시 가까워지고 있다. 7년 전 배터리 영업비밀 침해 소송 이후 동박 공급선을 다변화해 왔지만 올해 본격적인 ESS 호황을 맞아 가격 경쟁력을 갖춘 SK...",
+   "url": "https://n.news.naver.com/mnews/article/293/0000095367",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "17:07",
-   "title": "증시요약(1) - 코스피 마감시황",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%8B%9C%EC%9A%94%EC%95%BD%281%29%20-%20%EC%BD%94%EC%8A%A4%ED%94%BC%20%EB%A7%88%EA%B0%90%EC%8B%9C%ED%99%A9",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "16:28",
-   "title": "[30대 기업 결산] [LG] 실적 양극화…전자·CNS 웃고 화학·부품 울어",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B30%EB%8C%80%20%EA%B8%B0%EC%97%85%20%EA%B2%B0%EC%82%B0%5D%20%5BLG%5D%20%EC%8B%A4%EC%A0%81%20%EC%96%91%EA%B7%B9%ED%99%94%E2%80%A6%EC%A0%84%EC%9E%90%C2%B7CNS%20%EC%9B%83%EA%B3%A0%20%ED%99%94%ED%95%99%C2%B7%EB%B6%80%ED%92%88%20%EC%9A%B8%EC%96%B4",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
+   "auto": true
   }
  ],
  "code": "373220",
@@ -1176,14 +1120,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-26",
-   -23077.0,
-   7563.0,
-   15335.0,
-   304000.0,
-   0.0545
-  ],
   [
    "2026-11-27",
    10834.0,
@@ -1335,6 +1271,14 @@
    -12260.0,
    350000.0,
    0.0545
+  ],
+  [
+   "2026-12-24",
+   37157.0,
+   -67112.0,
+   29933.0,
+   338000.0,
+   0.0546
   ]
  ],
  "tracked": true

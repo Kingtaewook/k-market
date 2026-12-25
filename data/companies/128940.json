@@ -998,17 +998,17 @@
   ],
   [
    "2026-12-24",
-   443500.0
+   443000.0
   ]
  ],
  "price": {
-  "close": 443500.0,
-  "r1m": -0.015538290788013276,
-  "r3m": -0.14547206165703275,
-  "pos52": 0.4101449275362319,
+  "close": 443000.0,
+  "r1m": -0.01664816870144281,
+  "r3m": -0.1464354527938343,
+  "pos52": 0.40869565217391307,
   "hi52": 647000.0,
   "lo52": 302000.0,
-  "vol20": 74478.4,
+  "vol20": 74510.85,
   "last_date": "2026-12-24"
  },
  "quarters": [
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 56438.0,
-  "per": 30.04,
+  "market_cap_eok": 56375.0,
+  "per": 30.0,
   "pbr": 4.11,
   "dividend_yield": 0.0045000000000000005,
   "roe": 0.1482,
   "debt_ratio": 0.42729999999999996,
   "op_margin": 0.1002,
-  "cns_per": 16.42,
+  "cns_per": 16.4,
   "cns_eps": 27005.0,
   "target": 677647.0,
   "recomm": 4.0
@@ -1095,48 +1095,15 @@
    "auto": true
   },
   {
-   "date": "2026-12-24",
-   "time": "11:32",
-   "title": "한미사이언스·한미약품, 지역사회공헌 인정제 최고등급 획득",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EB%AF%B8%EC%82%AC%EC%9D%B4%EC%96%B8%EC%8A%A4%C2%B7%ED%95%9C%EB%AF%B8%EC%95%BD%ED%92%88%2C%20%EC%A7%80%EC%97%AD%EC%82%AC%ED%9A%8C%EA%B3%B5%ED%97%8C%20%EC%9D%B8%EC%A0%95%EC%A0%9C%20%EC%B5%9C%EA%B3%A0%EB%93%B1%EA%B8%89%20%ED%9A%8D%EB%93%9D",
+   "date": "2026-12-21",
+   "time": null,
+   "title": "[기재정정]투자판단관련주요경영사항",
+   "source": "DART 공시",
+   "summary": "한미약품",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800650",
    "impact": "중립",
    "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "07:54",
-   "title": "아리바이오·알테오젠·한미가 떠받친 K제약바이오…기술수출 83% 집중",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%95%84%EB%A6%AC%EB%B0%94%EC%9D%B4%EC%98%A4%C2%B7%EC%95%8C%ED%85%8C%EC%98%A4%EC%A0%A0%C2%B7%ED%95%9C%EB%AF%B8%EA%B0%80%20%EB%96%A0%EB%B0%9B%EC%B9%9C%20K%EC%A0%9C%EC%95%BD%EB%B0%94%EC%9D%B4%EC%98%A4%E2%80%A6%EA%B8%B0%EC%88%A0%EC%88%98%EC%B6%9C%2083%25%20%EC%A7%91%EC%A4%91",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "06:00",
-   "title": "[한미 경영권의 향방 ①] 한미약품, 황상연 해임·최인영 선임…이사회 역학 주목",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%95%9C%EB%AF%B8%20%EA%B2%BD%EC%98%81%EA%B6%8C%EC%9D%98%20%ED%96%A5%EB%B0%A9%20%E2%91%A0%5D%20%ED%95%9C%EB%AF%B8%EC%95%BD%ED%92%88%2C%20%ED%99%A9%EC%83%81%EC%97%B0%20%ED%95%B4%EC%9E%84%C2%B7%EC%B5%9C%EC%9D%B8%EC%98%81%20%EC%84%A0%EC%9E%84%E2%80%A6%EC%9D%B4%EC%82%AC%ED%9A%8C%20%EC%97%AD%ED%95%99%20%EC%A3%BC%EB%AA%A9",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "06:00",
-   "title": "비만약은 더 오래, RNA는 더 멀리… 빅파마의 35조원 기술 확보전",
-   "source": "조선경제i",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B9%84%EB%A7%8C%EC%95%BD%EC%9D%80%20%EB%8D%94%20%EC%98%A4%EB%9E%98%2C%20RNA%EB%8A%94%20%EB%8D%94%20%EB%A9%80%EB%A6%AC%E2%80%A6%20%EB%B9%85%ED%8C%8C%EB%A7%88%EC%9D%98%2035%EC%A1%B0%EC%9B%90%20%EA%B8%B0%EC%88%A0%20%ED%99%95%EB%B3%B4%EC%A0%84",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
+   "kind": "공시"
   }
  ],
  "code": "128940",
@@ -1152,14 +1119,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-26",
-   -20009.0,
-   24484.0,
-   -4572.0,
-   471000.0,
-   0.1016
-  ],
   [
    "2026-11-27",
    -12792.0,
@@ -1311,6 +1270,14 @@
    6246.0,
    448000.0,
    0.109
+  ],
+  [
+   "2026-12-24",
+   6919.0,
+   -10332.0,
+   3425.0,
+   443000.0,
+   0.10949999999999999
   ]
  ],
  "tracked": true

@@ -998,17 +998,17 @@
   ],
   [
    "2026-12-24",
-   427500.0
+   427000.0
   ]
  ],
  "price": {
-  "close": 427500.0,
-  "r1m": -0.008120649651972123,
-  "r3m": -0.17946257197696736,
-  "pos52": 0.36314655172413796,
+  "close": 427000.0,
+  "r1m": -0.009280742459396807,
+  "r3m": -0.18042226487523993,
+  "pos52": 0.3620689655172414,
   "hi52": 723000.0,
   "lo52": 259000.0,
-  "vol20": 497313.45,
+  "vol20": 497902.15,
   "last_date": "2026-12-24"
  },
  "quarters": [
@@ -1059,13 +1059,13 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 330261.0,
-  "per": 59.54,
+  "market_cap_eok": 329875.0,
+  "per": 59.47,
   "pbr": 1.47,
   "roe": 0.026600000000000002,
   "debt_ratio": 0.6653,
   "op_margin": 0.087,
-  "cns_per": 40.38,
+  "cns_per": 40.34,
   "cns_eps": 10586.0,
   "target": 761762.0,
   "recomm": 3.95
@@ -1075,69 +1075,23 @@
  "news": [
   {
    "date": "2026-12-24",
-   "time": "18:35",
-   "title": "24일, 기관 거래소에서 삼성SDI(-0.93%), KODEX 레버리지(+1.98%) 등 순매도",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=24%EC%9D%BC%2C%20%EA%B8%B0%EA%B4%80%20%EA%B1%B0%EB%9E%98%EC%86%8C%EC%97%90%EC%84%9C%20%EC%82%BC%EC%84%B1SDI%28-0.93%25%29%2C%20KODEX%20%EB%A0%88%EB%B2%84%EB%A6%AC%EC%A7%80%28%2B1.98%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EB%8F%84",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "18:35",
-   "title": "24일, 거래소 외국인 순매수상위에 전기,전자 업종 4종목",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=24%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EC%88%98%EC%83%81%EC%9C%84%EC%97%90%20%EC%A0%84%EA%B8%B0%2C%EC%A0%84%EC%9E%90%20%EC%97%85%EC%A2%85%204%EC%A2%85%EB%AA%A9",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "15:51",
-   "title": "코스피 외국인 순매수,도 상위20종목",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%8420%EC%A2%85%EB%AA%A9",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "14:20",
-   "title": "1억원 이상 매도체결 상위 20 종목(코스피)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EB%8F%84%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "time": "07:35",
+   "title": "[클릭 e종목]삼성SDI, 4분기 실적 기대치 밑돌듯…목표가↓",
+   "source": "아시아경제",
+   "summary": "DB증권은 24일 삼성SDI에 대해 에너지저장장치(ESS) 사업의 성장과 신규 사업 확대가 기대된다며 투자의견 '매수'를 유지했다. 다만 전기차(EV) 배터리 부문의 실적 전망치를 낮추면서 목표주가는 기존 84만원에서 70만원으로 하향 조정했다....",
+   "url": "https://n.news.naver.com/mnews/article/277/0005860539",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
+   "auto": true
   },
   {
-   "date": "2026-12-24",
-   "time": "13:08",
-   "title": "[글로벌 이슈K] 유럽, 中배터리 통제…K배터리 밀어내고 '중국판' 심화 우려",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EA%B8%80%EB%A1%9C%EB%B2%8C%20%EC%9D%B4%EC%8A%88K%5D%20%EC%9C%A0%EB%9F%BD%2C%20%E4%B8%AD%EB%B0%B0%ED%84%B0%EB%A6%AC%20%ED%86%B5%EC%A0%9C%E2%80%A6K%EB%B0%B0%ED%84%B0%EB%A6%AC%20%EB%B0%80%EC%96%B4%EB%82%B4%EA%B3%A0%20%27%EC%A4%91%EA%B5%AD%ED%8C%90%27%20%EC%8B%AC%ED%99%94%20%EC%9A%B0%EB%A0%A4",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "11:25",
-   "title": "배터리 셀·양극재 ‘메이드 인 코리아’…내년 LFP 공급망 구축 원년",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B0%B0%ED%84%B0%EB%A6%AC%20%EC%85%80%C2%B7%EC%96%91%EA%B7%B9%EC%9E%AC%20%E2%80%98%EB%A9%94%EC%9D%B4%EB%93%9C%20%EC%9D%B8%20%EC%BD%94%EB%A6%AC%EC%95%84%E2%80%99%E2%80%A6%EB%82%B4%EB%85%84%20LFP%20%EA%B3%B5%EA%B8%89%EB%A7%9D%20%EA%B5%AC%EC%B6%95%20%EC%9B%90%EB%85%84",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
+   "date": "2026-12-23",
+   "time": "17:40",
+   "title": "K배터리 3사 ESS 수주 '순항'..연말까지 뒷심 발휘",
+   "source": "머니투데이",
+   "summary": "국내 배터리업계가 올해 에너지저장장치(ESS) 수주 경쟁에서 공격적으로 잡은 목표에 근접하는 성과를 내고 있다. 삼성SDI가 연간 수주 목표를 넘어선 것으로 알려진 가운데 SK온과 LG에너지솔루션도 목표 달성을 위한 막바지 수주전에 나서고...",
+   "url": "https://n.news.naver.com/mnews/article/008/0005459636",
+   "impact": "긍정",
+   "auto": true
   }
  ],
  "code": "006400",
@@ -1177,14 +1131,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-26",
-   -39696.0,
-   34749.0,
-   6232.0,
-   421000.0,
-   0.2439
-  ],
   [
    "2026-11-27",
    50127.0,
@@ -1336,6 +1282,14 @@
    142534.0,
    435000.0,
    0.256
+  ],
+  [
+   "2026-12-24",
+   74369.0,
+   -105101.0,
+   33640.0,
+   427000.0,
+   0.2569
   ]
  ],
  "tracked": true

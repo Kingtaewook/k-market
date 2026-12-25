@@ -998,17 +998,17 @@
   ],
   [
    "2026-12-24",
-   39550.0
+   39650.0
   ]
  ],
  "price": {
-  "close": 39550.0,
-  "r1m": 0.2758064516129033,
-  "r3m": -0.19450101832993894,
-  "pos52": 0.11380281690140845,
+  "close": 39650.0,
+  "r1m": 0.27903225806451615,
+  "r3m": -0.1924643584521385,
+  "pos52": 0.11492957746478873,
   "hi52": 118200.0,
   "lo52": 29450.0,
-  "vol20": 138715.4,
+  "vol20": 138799.45,
   "last_date": "2026-12-24"
  },
  "quarters": [
@@ -1059,13 +1059,13 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 13416.0,
-  "per": 6.14,
-  "pbr": 2.12,
+  "market_cap_eok": 13450.0,
+  "per": 6.15,
+  "pbr": 2.13,
   "roe": 0.4337,
   "debt_ratio": 0.7953,
   "op_margin": 0.2852,
-  "cns_per": 9.4,
+  "cns_per": 9.42,
   "cns_eps": 4207.0,
   "target": 81778.0,
   "recomm": 4.0
@@ -1074,70 +1074,24 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-22",
-   "time": "09:03",
-   "title": "태웅(044490) +4.48%, 한화엔진 +4.04%, 루미르 +3.89%, HD현대마린엔진 +3.58%, STX엔진 +2.27%",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%83%9C%EC%9B%85%28044490%29%20%2B4.48%25%2C%20%ED%95%9C%ED%99%94%EC%97%94%EC%A7%84%20%2B4.04%25%2C%20%EB%A3%A8%EB%AF%B8%EB%A5%B4%20%2B3.89%25%2C%20HD%ED%98%84%EB%8C%80%EB%A7%88%EB%A6%B0%EC%97%94%EC%A7%84%20%2B3.58%25%2C",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "10:16",
-   "title": "[장중수급포착] HD현대마린엔진, 기관 6일 연속 순매수행진... 주가 +4.66%",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20HD%ED%98%84%EB%8C%80%EB%A7%88%EB%A6%B0%EC%97%94%EC%A7%84%2C%20%EA%B8%B0%EA%B4%80%206%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%88%9C%EB%A7%A4%EC%88%98%ED%96%89%EC%A7%84...%20%EC%A3%BC%EA%B0%80%20%2B4.66%25",
+   "date": "2026-11-09",
+   "time": "15:12",
+   "title": "HD현대마린엔진, 삼성중공업과 361억원 규모 선박엔진 공급계약[공시...",
+   "source": "파이낸셜뉴스",
+   "summary": "HD현대마린엔진은 삼성중공업과 361억2014만원 규모의 선박엔진 공급계약을 체결했다고 9일 공시했다. 이는 지난해 연결 기준 매출액 4024억원의 9.0%에 해당하는 규모다. 계약기간은 이날부터 오는 2029년 6월 20일까지다. 계약대금은 엔진 공급...",
+   "url": "https://n.news.naver.com/mnews/article/014/0005601464",
    "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
+   "auto": true
   },
   {
-   "date": "2026-12-18",
-   "time": "09:41",
-   "title": "[특징주] 조선주, 미국\u001a페루와 협력 기대감에 장 초반 강세",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%8A%B9%EC%A7%95%EC%A3%BC%5D%20%EC%A1%B0%EC%84%A0%EC%A3%BC%2C%20%EB%AF%B8%EA%B5%AD%1A%ED%8E%98%EB%A3%A8%EC%99%80%20%ED%98%91%EB%A0%A5%20%EA%B8%B0%EB%8C%80%EA%B0%90%EC%97%90%20%EC%9E%A5%20%EC%B4%88%EB%B0%98%20%EA%B0%95%EC%84%B8",
+   "date": "2026-11-03",
+   "time": "09:11",
+   "title": "\"HD현대마린엔진, 3분기 어닝 서프라이즈…중장기 증설에 주목\" -현대...",
+   "source": "이데일리",
+   "summary": "현대차증권은 3일 HD현대마린엔진(071970)에 대해 고정비 절감 효과와 고선가 수주 물량 반영으로 3분기 대규모 어닝 서프라이즈(깜짝 실적)를 달성한 가운데, 단기 실적 변동보다는 생산능력(CAPA) 확대와 중장기 성장성에 주목해야 한다고...",
+   "url": "https://n.news.naver.com/mnews/article/018/0006402541",
    "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "09:08",
-   "title": "한국카본(017960) +4.80%, HD현대마린엔진 +4.41%, 한화엔진 +4.08%, 태웅 +2.41%, 오리엔탈정공 +2.27%",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EA%B5%AD%EC%B9%B4%EB%B3%B8%28017960%29%20%2B4.80%25%2C%20HD%ED%98%84%EB%8C%80%EB%A7%88%EB%A6%B0%EC%97%94%EC%A7%84%20%2B4.41%25%2C%20%ED%95%9C%ED%99%94%EC%97%94%EC%A7%84%20%2B4.08%25%2C%20%ED%83%9C%EC%9B%85%20%2B2.41%25",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "15:15",
-   "title": "HD현대마린엔진(071970) 소폭 상승세 +3.02%",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=HD%ED%98%84%EB%8C%80%EB%A7%88%EB%A6%B0%EC%97%94%EC%A7%84%28071970%29%20%EC%86%8C%ED%8F%AD%20%EC%83%81%EC%8A%B9%EC%84%B8%20%2B3.02%25",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "15:05",
-   "title": "코스피 상승률 상위 20종목(직전 30분 기준)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%83%81%EC%8A%B9%EB%A5%A0%20%EC%83%81%EC%9C%84%2020%EC%A2%85%EB%AA%A9%28%EC%A7%81%EC%A0%84%2030%EB%B6%84%20%EA%B8%B0%EC%A4%80%29",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
+   "auto": true
   }
  ],
  "code": "071970",
@@ -1177,14 +1131,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-26",
-   -4232.0,
-   -6669.0,
-   13313.0,
-   30850.0,
-   0.1393
-  ],
   [
    "2026-11-27",
    6556.0,
@@ -1336,6 +1282,14 @@
    -3217.0,
    40000.0,
    0.139
+  ],
+  [
+   "2026-12-24",
+   -13808.0,
+   14949.0,
+   952.0,
+   39650.0,
+   0.1386
   ]
  ],
  "tracked": true

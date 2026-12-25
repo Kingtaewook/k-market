@@ -998,17 +998,17 @@
   ],
   [
    "2026-12-24",
-   109800.0
+   109700.0
   ]
  ],
  "price": {
-  "close": 109800.0,
-  "r1m": -0.12089671737389907,
-  "r3m": -0.4832941176470589,
-  "pos52": 0.06307692307692307,
+  "close": 109700.0,
+  "r1m": -0.12169735788630909,
+  "r3m": -0.483764705882353,
+  "pos52": 0.06256410256410257,
   "hi52": 292500.0,
   "lo52": 97500.0,
-  "vol20": 176236.1,
+  "vol20": 176317.1,
   "last_date": "2026-12-24"
  },
  "quarters": [
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 23274.0,
-  "per": 30.51,
-  "pbr": 3.93,
+  "market_cap_eok": 23253.0,
+  "per": 30.48,
+  "pbr": 3.92,
   "dividend_yield": 0.0077,
   "roe": 0.1381,
   "debt_ratio": 0.1207,
   "op_margin": 0.3043,
-  "cns_per": 28.68,
+  "cns_per": 28.65,
   "cns_eps": 3829.0,
   "target": 197833.0,
   "recomm": 4.0
@@ -1075,70 +1075,54 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-24",
-   "time": "09:35",
-   "title": "외국계 순매수,도 상위종목(코스닥) 금액기준",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29%20%EA%B8%88%EC%95%A1%EA%B8%B0%EC%A4%80",
+   "date": "2026-12-16",
+   "time": "08:48",
+   "title": "\"ISC, 목표가 14.7만…칩 테스트 구조적 수혜\"-유안타",
+   "source": "머니투데이",
+   "summary": "유안타증권이 16일 ISC에 대해 투자의견 '매수', 목표주가 14만7000원을 신규 제시했다. 칩 테스트(검사)용 소모품 시장의 중장기적 성장을 점칠 수 있다는 분석이다. 전일 종가 대비 상승여력은 31.3%다. 백길현 유안타증권 연구원은 \"올 4분기...",
+   "url": "https://n.news.naver.com/mnews/article/008/0005455922",
    "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
+   "auto": true
   },
   {
-   "date": "2026-12-23",
-   "time": "18:35",
-   "title": "23일, 기관 코스닥에서 엠디에스코리아(+27.83%), 피에스케이(-2.60%) 등 순매도",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=23%EC%9D%BC%2C%20%EA%B8%B0%EA%B4%80%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EC%97%A0%EB%94%94%EC%97%90%EC%8A%A4%EC%BD%94%EB%A6%AC%EC%95%84%28%2B27.83%25%29%2C%20%ED%94%BC%EC%97%90%EC%8A%A4%EC%BC%80%EC%9D%B4%28-2.60%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EB%8F%84",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "18:35",
-   "title": "22일, 기관 코스닥에서 주성엔지니어링(-8.48%), 레인보우로보틱스(-4.74%) 등 순매도",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=22%EC%9D%BC%2C%20%EA%B8%B0%EA%B4%80%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EC%A3%BC%EC%84%B1%EC%97%94%EC%A7%80%EB%8B%88%EC%96%B4%EB%A7%81%28-8.48%25%29%2C%20%EB%A0%88%EC%9D%B8%EB%B3%B4%EC%9A%B0%EB%A1%9C%EB%B3%B4%ED%8B%B1%EC%8A%A4%28-4.74%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EB%8F%84",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "18:35",
-   "title": "22일, 외국인 코스닥에서 에코프로(-1.11%), 에스피지(+0.66%) 등 순매수",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=22%EC%9D%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EC%97%90%EC%BD%94%ED%94%84%EB%A1%9C%28-1.11%25%29%2C%20%EC%97%90%EC%8A%A4%ED%94%BC%EC%A7%80%28%2B0.66%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EC%88%98",
+   "date": "2026-12-06",
+   "time": "16:05",
+   "title": "AI 칩 검사 부품 수요 이끌어…수출액 역대 최대",
+   "source": "한국경제",
+   "summary": "반도체 테스트 솔루션 기업 아이에스시(ISC·대표 김정렬·사진)가 ‘1억불 수출의 탑’을 수상했다. 인공지능(AI) 인프라 투자 열풍에 맞춰 사업구조를 재편하고 연구개발(R&D)에 주력한 결과다. 아이에스시는 2001년 설립된 이후 전자 및 자동차...",
+   "url": "https://n.news.naver.com/mnews/article/015/0005362444",
    "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
+   "auto": true
   },
   {
-   "date": "2026-12-18",
-   "time": "14:22",
-   "title": "도시유전, ‘대한민국 신성장 경영대상’ 국무총리 표창",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%8F%84%EC%8B%9C%EC%9C%A0%EC%A0%84%2C%20%E2%80%98%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%20%EC%8B%A0%EC%84%B1%EC%9E%A5%20%EA%B2%BD%EC%98%81%EB%8C%80%EC%83%81%E2%80%99%20%EA%B5%AD%EB%AC%B4%EC%B4%9D%EB%A6%AC%20%ED%91%9C%EC%B0%BD",
+   "date": "2026-12-04",
+   "time": "17:33",
+   "title": "SKC, 'HBM 성공 주역' 이상락에 ISC 맡긴 까닭",
+   "source": "블로터",
+   "summary": "SKC가 SK하이닉스의 고대역폭메모리(HBM)시장 선점에 기여한 이상락 전 부사장을 반도체 테스트 소켓 투자사 ISC의 신임 대표로 영입했다. 생산능력 확대를 추진 중인 ISC에 글로벌 기술영업 전문가를 전진 배치하면서 인공지능(AI) 반도체시장...",
+   "url": "https://n.news.naver.com/mnews/article/293/0000094318",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
+   "auto": true
   },
   {
-   "date": "2026-12-18",
-   "time": "08:04",
-   "title": "[ANDA 포커스] ISC, 美 연구개발센터 구축 막바지…'WiDER-Max·AI 메모리' 공급 확대",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5BANDA%20%ED%8F%AC%EC%BB%A4%EC%8A%A4%5D%20ISC%2C%20%E7%BE%8E%20%EC%97%B0%EA%B5%AC%EA%B0%9C%EB%B0%9C%EC%84%BC%ED%84%B0%20%EA%B5%AC%EC%B6%95%20%EB%A7%89%EB%B0%94%EC%A7%80%E2%80%A6%27WiDER-Max%C2%B7AI%20%EB%A9%94%EB%AA%A8%EB%A6%AC%27%20%EA%B3%B5%EA%B8%89%20%ED%99%95%EB%8C%80",
+   "date": "2026-12-03",
+   "time": "17:08",
+   "title": "SKC, 반도체 테스트 소켓 자회사 ISC 대표에 이상락 영입…현장 실행력...",
+   "source": "디지털데일리",
+   "summary": "글로벌 네트워크·기술영업 전문성 갖춰 SKC가 핵심 사업의 본원적 경쟁력을 강화하고 실질적인 실적 턴어라운드를 달성하기 위한 2027년 조직개편과 정기 임원인사를 단행했다. SKC는 3일 사업별 핵심 과제 해결에 조직 역량을 집중하고 현장 실행력을...",
+   "url": "https://n.news.naver.com/mnews/article/138/0002250903",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
+   "auto": true
+  },
+  {
+   "date": "2026-12-03",
+   "time": "17:08",
+   "title": "[인사] SKC",
+   "source": "디지털데일리",
+   "summary": "◇ 투자사 대표 ▲ 이상락 ISC 대표 ▲ 최달병 SK리비오 대표 ◇ 신규 임원 ▲ 주영덕 Communication실장",
+   "url": "https://n.news.naver.com/mnews/article/138/0002250902",
+   "impact": "중립",
+   "auto": true
   }
  ],
  "code": "095340",
@@ -1178,14 +1162,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-26",
-   16663.0,
-   -7015.0,
-   -9641.0,
-   117200.0,
-   0.2615
-  ],
   [
    "2026-11-27",
    460.0,
@@ -1337,6 +1313,14 @@
    55778.0,
    111700.0,
    0.2584
+  ],
+  [
+   "2026-12-24",
+   -5244.0,
+   -9815.0,
+   14971.0,
+   109700.0,
+   0.2582
   ]
  ],
  "tracked": true

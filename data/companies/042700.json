@@ -998,17 +998,17 @@
   ],
   [
    "2026-12-24",
-   165100.0
+   164600.0
   ]
  ],
  "price": {
-  "close": 165100.0,
-  "r1m": 0.05969191270860086,
-  "r3m": -0.32057613168724275,
-  "pos52": 0.13293452974410103,
+  "close": 164600.0,
+  "r1m": 0.056482670089858855,
+  "r3m": -0.3226337448559671,
+  "pos52": 0.13127284812229978,
   "hi52": 426000.0,
   "lo52": 125100.0,
-  "vol20": 634206.0,
+  "vol20": 634842.45,
   "last_date": "2026-12-24"
  },
  "quarters": [
@@ -1059,9 +1059,9 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 157360.0,
-  "per": 82.26,
-  "pbr": 20.04,
+  "market_cap_eok": 156884.0,
+  "per": 82.01,
+  "pbr": 19.98,
   "dividend_yield": 0.0048,
   "roe": 0.266,
   "debt_ratio": 0.1591,
@@ -1073,70 +1073,14 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-23",
-   "time": "17:58",
-   "title": "동맹국 장비까지 묶는 미국, K소부장에 '불똥'",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%8F%99%EB%A7%B9%EA%B5%AD%20%EC%9E%A5%EB%B9%84%EA%B9%8C%EC%A7%80%20%EB%AC%B6%EB%8A%94%20%EB%AF%B8%EA%B5%AD%2C%20K%EC%86%8C%EB%B6%80%EC%9E%A5%EC%97%90%20%27%EB%B6%88%EB%98%A5%27",
+   "date": "2026-12-22",
+   "time": "11:23",
+   "title": "한미반도체, 美 수출통제 빗겨났다… TC본더 사업 '굳건'",
+   "source": "블로터",
+   "summary": "한미반도체가 미국발 TC본더(열압착 본딩 장비) 수출 규제 여파를 비켜갈 전망이다. 주력 제품인 HBM(고대역폭메모리)용 TC본더 고객사가 중국 외 지역에 집중돼 있는 데다 파운드리용 신제품도 현지 수요가 제한적이다. 다만 중국 업체들의 기술...",
+   "url": "https://n.news.naver.com/mnews/article/293/0000095214",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "17:01",
-   "title": "장비 팔고도 수리 못하나…美 매치법에 K-장비사 '긴장'",
-   "source": "딜사이트",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9E%A5%EB%B9%84%20%ED%8C%94%EA%B3%A0%EB%8F%84%20%EC%88%98%EB%A6%AC%20%EB%AA%BB%ED%95%98%EB%82%98%E2%80%A6%E7%BE%8E%20%EB%A7%A4%EC%B9%98%EB%B2%95%EC%97%90%20K-%EC%9E%A5%EB%B9%84%EC%82%AC%20%27%EA%B8%B4%EC%9E%A5%27",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "14:28",
-   "title": "중국산 공습에 美 규제까지...K반도체장비 수출길 막히나",
-   "source": "이데일리",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A4%91%EA%B5%AD%EC%82%B0%20%EA%B3%B5%EC%8A%B5%EC%97%90%20%E7%BE%8E%20%EA%B7%9C%EC%A0%9C%EA%B9%8C%EC%A7%80...K%EB%B0%98%EB%8F%84%EC%B2%B4%EC%9E%A5%EB%B9%84%20%EC%88%98%EC%B6%9C%EA%B8%B8%20%EB%A7%89%ED%9E%88%EB%82%98",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "13:11",
-   "title": "코스피 2.21% 급락…외국인 13거래일 연속 순매도",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%202.21%25%20%EA%B8%89%EB%9D%BD%E2%80%A6%EC%99%B8%EA%B5%AD%EC%9D%B8%2013%EA%B1%B0%EB%9E%98%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%88%9C%EB%A7%A4%EB%8F%84",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "13:10",
-   "title": "美 매치법 의회 통과…韓 HBM 장비업계 대중 수출 비상",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E7%BE%8E%20%EB%A7%A4%EC%B9%98%EB%B2%95%20%EC%9D%98%ED%9A%8C%20%ED%86%B5%EA%B3%BC%E2%80%A6%E9%9F%93%20HBM%20%EC%9E%A5%EB%B9%84%EC%97%85%EA%B3%84%20%EB%8C%80%EC%A4%91%20%EC%88%98%EC%B6%9C%20%EB%B9%84%EC%83%81",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "13:09",
-   "title": "美 수출통제 강화에 中 비상…CXMT?YMTC 장비 재고 점검",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E7%BE%8E%20%EC%88%98%EC%B6%9C%ED%86%B5%EC%A0%9C%20%EA%B0%95%ED%99%94%EC%97%90%20%E4%B8%AD%20%EB%B9%84%EC%83%81%E2%80%A6CXMT%3FYMTC%20%EC%9E%A5%EB%B9%84%20%EC%9E%AC%EA%B3%A0%20%EC%A0%90%EA%B2%80",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
+   "auto": true
   }
  ],
  "code": "042700",
@@ -1176,14 +1120,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-26",
-   -21630.0,
-   41665.0,
-   -18898.0,
-   148400.0,
-   0.0733
-  ],
   [
    "2026-11-27",
    162922.0,
@@ -1335,6 +1271,14 @@
    -23298.0,
    168700.0,
    0.0719
+  ],
+  [
+   "2026-12-24",
+   -65630.0,
+   -29710.0,
+   94818.0,
+   164600.0,
+   0.0712
   ]
  ],
  "tracked": true

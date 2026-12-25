@@ -998,17 +998,17 @@
   ],
   [
    "2026-12-24",
-   168400.0
+   168600.0
   ]
  ],
  "price": {
-  "close": 168400.0,
-  "r1m": 0.02184466019417486,
-  "r3m": -0.06755260243632333,
-  "pos52": 0.2905844155844156,
+  "close": 168600.0,
+  "r1m": 0.02305825242718451,
+  "r3m": -0.06644518272425248,
+  "pos52": 0.2916666666666667,
   "hi52": 299500.0,
   "lo52": 114700.0,
-  "vol20": 284154.35,
+  "vol20": 284539.5,
   "last_date": "2026-12-24"
  },
  "quarters": [
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 149785.0,
-  "per": 334.79,
-  "pbr": 3.76,
+  "market_cap_eok": 149963.0,
+  "per": 335.19,
+  "pbr": 3.77,
   "dividend_yield": 0.0015,
   "roe": 0.0111,
   "debt_ratio": 1.0446,
   "op_margin": 0.0984,
-  "cns_per": 334.13,
+  "cns_per": 334.52,
   "cns_eps": 504.0,
   "target": 225150.0,
   "recomm": 3.8
@@ -1086,59 +1086,57 @@
    "kind": "공시"
   },
   {
-   "date": "2026-12-24",
-   "time": "18:35",
-   "title": "24일, 기관 거래소에서 삼성SDI(-0.93%), KODEX 레버리지(+1.98%) 등 순매도",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=24%EC%9D%BC%2C%20%EA%B8%B0%EA%B4%80%20%EA%B1%B0%EB%9E%98%EC%86%8C%EC%97%90%EC%84%9C%20%EC%82%BC%EC%84%B1SDI%28-0.93%25%29%2C%20KODEX%20%EB%A0%88%EB%B2%84%EB%A6%AC%EC%A7%80%28%2B1.98%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EB%8F%84",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
+   "date": "2026-12-23",
+   "time": "14:55",
+   "title": "라인 바꾸고 공장 늘리고…양극재 3사, LFP 시장 선점 경쟁 본격화",
+   "source": "이데일리",
+   "summary": "포스코퓨처엠이 22일 포항 양극재 공장에서 리튬인산철(LFP) 양극재 제품을 초도 출하했다. (사진=포스코퓨처엠) 국내 양극재 업계가 하이니켈 삼원계 중심의 사업구조에서 벗어나 리튬인산철(LFP) 양극재 사업 확대에 속도를 내고 있다. 전기차...",
+   "url": "https://n.news.naver.com/mnews/article/018/0006430006",
+   "impact": "중립",
+   "auto": true
   },
   {
-   "date": "2026-12-24",
-   "time": "18:05",
-   "title": "주식대차거래 잔고증가 상위종목(코스피)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A3%BC%EC%8B%9D%EB%8C%80%EC%B0%A8%EA%B1%B0%EB%9E%98%20%EC%9E%94%EA%B3%A0%EC%A6%9D%EA%B0%80%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
-   "impact": "중립",
+   "date": "2026-12-22",
+   "time": null,
+   "title": "주식소각결정",
+   "source": "DART 공시",
+   "summary": "포스코퓨처엠",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800798",
+   "impact": "긍정",
    "auto": true,
-   "kind": "뉴스"
+   "kind": "공시"
   },
   {
-   "date": "2026-12-24",
-   "time": "15:21",
-   "title": "포스코, ‘함께 자라는 교실’ 사례집 발간",
-   "source": "딜사이트",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%8F%AC%EC%8A%A4%EC%BD%94%2C%20%E2%80%98%ED%95%A8%EA%BB%98%20%EC%9E%90%EB%9D%BC%EB%8A%94%20%EA%B5%90%EC%8B%A4%E2%80%99%20%EC%82%AC%EB%A1%80%EC%A7%91%20%EB%B0%9C%EA%B0%84",
+   "date": "2026-12-22",
+   "time": null,
+   "title": "공정거래자율준수프로그램운영현황(안내공시)",
+   "source": "DART 공시",
+   "summary": "포스코퓨처엠",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800789",
    "impact": "중립",
    "auto": true,
-   "kind": "뉴스"
+   "kind": "공시"
   },
   {
-   "date": "2026-12-24",
-   "time": "13:57",
-   "title": "[30대 기업 결산] [포스코] '에너지' 강조한 장인화, 재편 전략 절반 성공…철강 회복 관건",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B30%EB%8C%80%20%EA%B8%B0%EC%97%85%20%EA%B2%B0%EC%82%B0%5D%20%5B%ED%8F%AC%EC%8A%A4%EC%BD%94%5D%20%27%EC%97%90%EB%84%88%EC%A7%80%27%20%EA%B0%95%EC%A1%B0%ED%95%9C%20%EC%9E%A5%EC%9D%B8%ED%99%94%2C%20%EC%9E%AC%ED%8E%B8%20%EC%A0%84%EB%9E%B5%20%EC%A0%88%EB%B0%98%20%EC%84%B1%EA%B3%B5%E2%80%A6%EC%B2%A0%EA%B0%95%20%ED%9A%8C%EB%B3%B5%20%EA%B4%80%EA%B1%B4",
+   "date": "2026-12-22",
+   "time": null,
+   "title": "특수관계인에대한증여",
+   "source": "DART 공시",
+   "summary": "포스코퓨처엠",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000578",
    "impact": "중립",
    "auto": true,
-   "kind": "뉴스"
+   "kind": "공시"
   },
   {
-   "date": "2026-12-24",
-   "time": "11:25",
-   "title": "배터리 셀·양극재 ‘메이드 인 코리아’…내년 LFP 공급망 구축 원년",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B0%B0%ED%84%B0%EB%A6%AC%20%EC%85%80%C2%B7%EC%96%91%EA%B7%B9%EC%9E%AC%20%E2%80%98%EB%A9%94%EC%9D%B4%EB%93%9C%20%EC%9D%B8%20%EC%BD%94%EB%A6%AC%EC%95%84%E2%80%99%E2%80%A6%EB%82%B4%EB%85%84%20LFP%20%EA%B3%B5%EA%B8%89%EB%A7%9D%20%EA%B5%AC%EC%B6%95%20%EC%9B%90%EB%85%84",
+   "date": "2026-12-22",
+   "time": "20:02",
+   "title": "특정국 의존 LFP 공급망 흔든다…포스코퓨처엠, 양산 승부수",
+   "source": "한경비즈니스",
+   "summary": "중국 등 특정국에 집중된 리튬인산철(LFP) 양극재 공급망에 대응해 포스코퓨처엠이 대체 공급자로 나섰다. 국내 첫 LFP 양극재 양산품 출하를 시작으로 국내 배터리 3사 공급을 확대하고 북미 에너지저장장치(ESS) 시장 공략에 속도를 낸다....",
+   "url": "https://n.news.naver.com/mnews/article/050/0000114817",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
+   "auto": true
   }
  ],
  "code": "003670",
@@ -1172,14 +1170,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-26",
-   1838.0,
-   168.0,
-   -1685.0,
-   163700.0,
-   0.09269999999999999
-  ],
   [
    "2026-11-27",
    95855.0,
@@ -1331,6 +1321,14 @@
    8699.0,
    173500.0,
    0.095
+  ],
+  [
+   "2026-12-24",
+   22861.0,
+   -96933.0,
+   75170.0,
+   168600.0,
+   0.09519999999999999
   ]
  ],
  "tracked": true

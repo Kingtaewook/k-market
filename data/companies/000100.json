@@ -998,17 +998,17 @@
   ],
   [
    "2026-12-24",
-   73800.0
+   74000.0
   ]
  ],
  "price": {
-  "close": 73800.0,
-  "r1m": -0.03780964797913955,
-  "r3m": -0.002702702702702675,
-  "pos52": 0.17288801571709234,
+  "close": 74000.0,
+  "r1m": -0.03520208604954367,
+  "r3m": 0.0,
+  "pos52": 0.17681728880157171,
   "hi52": 115900.0,
   "lo52": 65000.0,
-  "vol20": 223464.85,
+  "vol20": 223650.65,
   "last_date": "2026-12-24"
  },
  "quarters": [
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 54328.0,
-  "per": 25.36,
+  "market_cap_eok": 54476.0,
+  "per": 25.43,
   "pbr": 2.31,
   "dividend_yield": 0.008,
   "roe": 0.10220000000000001,
   "debt_ratio": 0.3369,
   "op_margin": 0.055,
-  "cns_per": 36.59,
+  "cns_per": 36.69,
   "cns_eps": 2017.0,
   "target": 117500.0,
   "recomm": 4.0
@@ -1075,70 +1075,54 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-24",
-   "time": "18:46",
-   "title": "탈모·피부약 바르기 쉽게… 제약사들 '편의성' 경쟁",
-   "source": "파이낸셜",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%83%88%EB%AA%A8%C2%B7%ED%94%BC%EB%B6%80%EC%95%BD%20%EB%B0%94%EB%A5%B4%EA%B8%B0%20%EC%89%BD%EA%B2%8C%E2%80%A6%20%EC%A0%9C%EC%95%BD%EC%82%AC%EB%93%A4%20%27%ED%8E%B8%EC%9D%98%EC%84%B1%27%20%EA%B2%BD%EC%9F%81",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "18:05",
-   "title": "주식대차거래 체결 상위종목(코스피)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A3%BC%EC%8B%9D%EB%8C%80%EC%B0%A8%EA%B1%B0%EB%9E%98%20%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "15:27",
-   "title": "바르는 약도, 먹는 약도...제약업계 '사용 편의성'에 승부수",
-   "source": "파이낸셜",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B0%94%EB%A5%B4%EB%8A%94%20%EC%95%BD%EB%8F%84%2C%20%EB%A8%B9%EB%8A%94%20%EC%95%BD%EB%8F%84...%EC%A0%9C%EC%95%BD%EC%97%85%EA%B3%84%20%27%EC%82%AC%EC%9A%A9%20%ED%8E%B8%EC%9D%98%EC%84%B1%27%EC%97%90%20%EC%8A%B9%EB%B6%80%EC%88%98",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "13:05",
-   "title": "30% 커진 기미약 시장, 제약사 새 격전지로…동아·태극 양강 깨지나",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=30%25%20%EC%BB%A4%EC%A7%84%20%EA%B8%B0%EB%AF%B8%EC%95%BD%20%EC%8B%9C%EC%9E%A5%2C%20%EC%A0%9C%EC%95%BD%EC%82%AC%20%EC%83%88%20%EA%B2%A9%EC%A0%84%EC%A7%80%EB%A1%9C%E2%80%A6%EB%8F%99%EC%95%84%C2%B7%ED%83%9C%EA%B7%B9%20%EC%96%91%EA%B0%95%20%EA%B9%A8%EC%A7%80%EB%82%98",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
    "date": "2026-12-23",
-   "time": "19:00",
-   "title": "“기저귀에 기술과 배려를 담다”…저출생에도 진화하는 유한킴벌리[그 회사 어때]",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%9C%EA%B8%B0%EC%A0%80%EA%B7%80%EC%97%90%20%EA%B8%B0%EC%88%A0%EA%B3%BC%20%EB%B0%B0%EB%A0%A4%EB%A5%BC%20%EB%8B%B4%EB%8B%A4%E2%80%9D%E2%80%A6%EC%A0%80%EC%B6%9C%EC%83%9D%EC%97%90%EB%8F%84%20%EC%A7%84%ED%99%94%ED%95%98%EB%8A%94%20%EC%9C%A0%ED%95%9C%ED%82%B4%EB%B2%8C%EB%A6%AC%5B%EA%B7%B8%20%ED%9A%8C%EC%82%AC%20%EC%96%B4%EB%95%8C%5D",
+   "time": "11:04",
+   "title": "유한양행, '비컴플 런' 야광팔찌 기획 제품…야간 러너 공략",
+   "source": "뉴스1",
+   "summary": "유한양행(000100)이 러닝 전용 영양 보충 음료에 야광팔찌를 결합한 기획 제품을 선보이며 겨울철 야간 러닝을 즐기는 소비자 공략에 나섰다. 유한양행은 '비컴플 런'에 야광팔찌를 함께 담은 기획 제품을 전국 CU 편의점에서 단독 판매한다고 23일...",
+   "url": "https://n.news.naver.com/mnews/article/421/0009361128",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
+   "auto": true
   },
   {
-   "date": "2026-12-23",
-   "time": "14:39",
-   "title": "유한양행, '비컴플 런' 야광팔찌 기획 세트 출시…CU 단독 판매",
-   "source": "컨슈머타임스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9C%A0%ED%95%9C%EC%96%91%ED%96%89%2C%20%27%EB%B9%84%EC%BB%B4%ED%94%8C%20%EB%9F%B0%27%20%EC%95%BC%EA%B4%91%ED%8C%94%EC%B0%8C%20%EA%B8%B0%ED%9A%8D%20%EC%84%B8%ED%8A%B8%20%EC%B6%9C%EC%8B%9C%E2%80%A6CU%20%EB%8B%A8%EB%8F%85%20%ED%8C%90%EB%A7%A4",
+   "date": "2026-12-22",
+   "time": "08:36",
+   "title": "렉라자 급여 변수는 ‘리브리반트 약값’…퀘벡, 한 달 보류 후 등재",
+   "source": "이데일리",
+   "summary": "이 기사는 2026년12월20일 08시35분에 팜이데일리 프리미엄 콘텐츠로 선공개 되었습니다. 유한양행(000100)의 폐암 치료제 렉라자(성분명 레이저티닙)와 병용하는 얀센의 리브리반트(아미반타맙)가 피하주사(SC) 제형으로 출시되면서 투여 편의성이...",
+   "url": "https://n.news.naver.com/mnews/article/018/0006429038",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
+   "auto": true
+  },
+  {
+   "date": "2026-12-22",
+   "time": "04:00",
+   "title": "제약사 연말인사… '장수 CEO' 명맥 잇나",
+   "source": "머니투데이",
+   "summary": "유한양행과 한미약품의 수장교체가 연말 제약업계 인사의 화두로 떠오른 가운데 종근당과 대웅제약은 기존 대표의 장기 경영체제 지속여부에 관심이 쏠린다. 내년 3월 임기가 만료되는 김영주 종근당 대표와 이창재 대웅제약 대표 모두 연임에...",
+   "url": "https://n.news.naver.com/mnews/article/008/0005458482",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-21",
+   "time": "15:58",
+   "title": "유한·한미 수장 교체 속 종근당·대웅 '최장수 CEO' 탄생 여부 눈길",
+   "source": "머니투데이",
+   "summary": "유한양행과 한미약품의 수장 교체가 연말 제약업계 인사 화두로 떠오른 가운데 종근당과 대웅제약은 기존 대표의 장기 경영체제 지속 여부에 관심이 쏠린다. 내년 3월 임기가 만료되는 김영주 종근당 대표와 이창재 대웅제약 대표 모두 연임에...",
+   "url": "https://n.news.naver.com/mnews/article/008/0005458291",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-21",
+   "time": "15:32",
+   "title": "수의계 성지된 유한양행…전국 수의사 모이는 학술 교류의 장 주목",
+   "source": "뉴스1",
+   "summary": "최서윤 동물문화전문기자 = 유한양행이 수의계의 성지로 떠오르고 있다. 동물용의약품과 반려동물 관련 제품을 공급하는 것은 물론 수의사와 동물보건사의 학술 교류의 장으로 주목받고 있어서다. 21일 수의계에 따르면 서울 동작구에 위치한...",
+   "url": "https://n.news.naver.com/mnews/article/421/0009357209",
+   "impact": "중립",
+   "auto": true
   }
  ],
  "code": "000100",
@@ -1178,14 +1162,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-26",
-   646.0,
-   6468.0,
-   -7348.0,
-   82300.0,
-   0.21600000000000003
-  ],
   [
    "2026-11-27",
    9193.0,
@@ -1337,6 +1313,14 @@
    7047.0,
    75500.0,
    0.20980000000000001
+  ],
+  [
+   "2026-12-24",
+   -31567.0,
+   -50687.0,
+   81029.0,
+   74000.0,
+   0.2094
   ]
  ],
  "tracked": true

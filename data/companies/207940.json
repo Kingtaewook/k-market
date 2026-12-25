@@ -1008,7 +1008,7 @@
   "pos52": 0.3358873755026141,
   "hi52": 1971704.0,
   "lo52": 1150000.0,
-  "vol20": 64042.2,
+  "vol20": 64053.05,
   "last_date": "2026-12-24"
  },
  "quarters": [
@@ -1074,70 +1074,25 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-24",
-   "time": "15:51",
-   "title": "코스피, 기관 1.5조 순매수 전환에 상승 지켜…코스닥은 하락 반전",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EA%B8%B0%EA%B4%80%201.5%EC%A1%B0%20%EC%88%9C%EB%A7%A4%EC%88%98%20%EC%A0%84%ED%99%98%EC%97%90%20%EC%83%81%EC%8A%B9%20%EC%A7%80%EC%BC%9C%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%20%ED%95%98%EB%9D%BD%20%EB%B0%98%EC%A0%84",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "15:50",
-   "title": "코스피, 강보합으로 마감…코스닥은 하락 전환",
-   "source": "아시아 경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EA%B0%95%EB%B3%B4%ED%95%A9%EC%9C%BC%EB%A1%9C%20%EB%A7%88%EA%B0%90%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%20%ED%95%98%EB%9D%BD%20%EC%A0%84%ED%99%98",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "15:42",
-   "title": "코스피, 기관 1.5조원 매수에 상승 마감…코스닥은 하락",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EA%B8%B0%EA%B4%80%201.5%EC%A1%B0%EC%9B%90%20%EB%A7%A4%EC%88%98%EC%97%90%20%EC%83%81%EC%8A%B9%20%EB%A7%88%EA%B0%90%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%20%ED%95%98%EB%9D%BD",
+   "date": "2026-12-25",
+   "time": "10:00",
+   "title": "[미리 보는 2027]바이오 투자 나침반…삼성·셀트 대형사가 채운다",
+   "source": "비즈워치",
+   "summary": "삼성바이오로직스와 셀트리온 등 국내 제약·바이오기업 100여곳이 내년 1월 열리는 글로벌 헬스케어 투자 행사 'JP모건 헬스케어 콘퍼런스(JPMHC)'에 참가한다. 국내 주요 기업들이 대거 메인 발표사로 나설 예정인 만큼 한국 기업의 위상이 한층...",
+   "url": "https://n.news.naver.com/mnews/article/648/0000053797",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
+   "auto": true
   },
   {
-   "date": "2026-12-24",
-   "time": "13:51",
-   "title": "코스피, 성탄절 앞두고 반등 힘 빠져…외국인 5000억 ‘팔자’",
-   "source": "이데일리",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%84%B1%ED%83%84%EC%A0%88%20%EC%95%9E%EB%91%90%EA%B3%A0%20%EB%B0%98%EB%93%B1%20%ED%9E%98%20%EB%B9%A0%EC%A0%B8%E2%80%A6%EC%99%B8%EA%B5%AD%EC%9D%B8%205000%EC%96%B5%20%E2%80%98%ED%8C%94%EC%9E%90%E2%80%99",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "11:11",
-   "title": "[신년사 점검] [삼성바이오로직스] 존 림 대표, '3대 축 확장' 성과…수주잔고는 뒷걸음질",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%8B%A0%EB%85%84%EC%82%AC%20%EC%A0%90%EA%B2%80%5D%20%5B%EC%82%BC%EC%84%B1%EB%B0%94%EC%9D%B4%EC%98%A4%EB%A1%9C%EC%A7%81%EC%8A%A4%5D%20%EC%A1%B4%20%EB%A6%BC%20%EB%8C%80%ED%91%9C%2C%20%273%EB%8C%80%20%EC%B6%95%20%ED%99%95%EC%9E%A5%27%20%EC%84%B1%EA%B3%BC%E2%80%A6%EC%88%98%EC%A3%BC%EC%9E%94%EA%B3%A0%EB%8A%94%20%EB%92%B7%EA%B1%B8%EC%9D%8C%EC%A7%88",
+   "date": "2026-12-23",
+   "time": null,
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "source": "DART 공시",
+   "summary": "삼성바이오로직스",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800003",
    "impact": "긍정",
    "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "11:01",
-   "title": "\"산타 왔다\" 美반도체주 반등 선물 '툭'…훈훈한 코스피, 상승세 타려면",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%22%EC%82%B0%ED%83%80%20%EC%99%94%EB%8B%A4%22%20%E7%BE%8E%EB%B0%98%EB%8F%84%EC%B2%B4%EC%A3%BC%20%EB%B0%98%EB%93%B1%20%EC%84%A0%EB%AC%BC%20%27%ED%88%AD%27%E2%80%A6%ED%9B%88%ED%9B%88%ED%95%9C%20%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%83%81%EC%8A%B9%EC%84%B8%20%ED%83%80%EB%A0%A4%EB%A9%B4",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
+   "kind": "공시"
   }
  ],
  "code": "207940",
@@ -1153,14 +1108,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-26",
-   -3131.0,
-   10313.0,
-   -7019.0,
-   1342000.0,
-   0.125
-  ],
   [
    "2026-11-27",
    -456.0,
@@ -1312,6 +1259,14 @@
    -8741.0,
    1437000.0,
    0.1245
+  ],
+  [
+   "2026-12-24",
+   2638.0,
+   -2004.0,
+   -766.0,
+   1426000.0,
+   0.1246
   ]
  ],
  "tracked": true

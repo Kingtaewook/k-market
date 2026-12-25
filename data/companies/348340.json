@@ -998,17 +998,17 @@
   ],
   [
    "2026-12-24",
-   19220.0
+   19260.0
   ]
  ],
  "price": {
-  "close": 19220.0,
-  "r1m": 0.29340511440107675,
-  "r3m": -0.0461538461538461,
-  "pos52": 0.08817085082231198,
+  "close": 19260.0,
+  "r1m": 0.29609690444145365,
+  "r3m": -0.04416873449131509,
+  "pos52": 0.08869881998891264,
   "hi52": 88302.0,
   "lo52": 12540.0,
-  "vol20": 504337.05,
+  "vol20": 505574.7,
   "last_date": "2026-12-24"
  },
  "quarters": [
@@ -1059,8 +1059,8 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 4499.0,
-  "pbr": 4.33,
+  "market_cap_eok": 4508.0,
+  "pbr": 4.34,
   "roe": -0.7293000000000001,
   "debt_ratio": 0.43119999999999997,
   "op_margin": -2.5228
@@ -1068,28 +1068,6 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
-  {
-   "date": "2026-12-24",
-   "time": "11:21",
-   "title": "뉴로메카(348340) 소폭 상승세 +3.04%",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%89%B4%EB%A1%9C%EB%A9%94%EC%B9%B4%28348340%29%20%EC%86%8C%ED%8F%AD%20%EC%83%81%EC%8A%B9%EC%84%B8%20%2B3.04%25",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "16:24",
-   "title": "美·中 각축장 뛰어든 K로봇…CES서 승부수",
-   "source": "이데일리",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E7%BE%8E%C2%B7%E4%B8%AD%20%EA%B0%81%EC%B6%95%EC%9E%A5%20%EB%9B%B0%EC%96%B4%EB%93%A0%20K%EB%A1%9C%EB%B4%87%E2%80%A6CES%EC%84%9C%20%EC%8A%B9%EB%B6%80%EC%88%98",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
   {
    "date": "2026-12-23",
    "time": "12:04",
@@ -1101,37 +1079,15 @@
    "auto": true
   },
   {
-   "date": "2026-12-23",
-   "time": "11:15",
-   "title": "삼성물산, 토스페이먼츠 손 잡았다…스마트빌딩에 결제기능 융합",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EB%AC%BC%EC%82%B0%2C%20%ED%86%A0%EC%8A%A4%ED%8E%98%EC%9D%B4%EB%A8%BC%EC%B8%A0%20%EC%86%90%20%EC%9E%A1%EC%95%98%EB%8B%A4%E2%80%A6%EC%8A%A4%EB%A7%88%ED%8A%B8%EB%B9%8C%EB%94%A9%EC%97%90%20%EA%B2%B0%EC%A0%9C%EA%B8%B0%EB%8A%A5%20%EC%9C%B5%ED%95%A9",
+   "date": "2026-12-22",
+   "time": null,
+   "title": "주식등의대량보유상황보고서(약식)",
+   "source": "DART 공시",
+   "summary": "삼성액티브자산운용",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000459",
    "impact": "중립",
    "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "10:16",
-   "title": "[장중수급포착] 뉴로메카, 외국인 5일 연속 순매수행진... 주가 +1.08%",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20%EB%89%B4%EB%A1%9C%EB%A9%94%EC%B9%B4%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%205%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%88%9C%EB%A7%A4%EC%88%98%ED%96%89%EC%A7%84...%20%EC%A3%BC%EA%B0%80%20%2B1.08%25",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "09:24",
-   "title": "뉴로메카, 자체 휴머노이드 '에이르'로 유럽 뚫었다…'CE 적합성 평가 완료'로 글로벌 진출",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%89%B4%EB%A1%9C%EB%A9%94%EC%B9%B4%2C%20%EC%9E%90%EC%B2%B4%20%ED%9C%B4%EB%A8%B8%EB%85%B8%EC%9D%B4%EB%93%9C%20%27%EC%97%90%EC%9D%B4%EB%A5%B4%27%EB%A1%9C%20%EC%9C%A0%EB%9F%BD%20%EB%9A%AB%EC%97%88%EB%8B%A4%E2%80%A6%27CE%20%EC%A0%81%ED%95%A9%EC%84%B1%20%ED%8F%89%EA%B0%80%20%EC%99%84%EB%A3%8C%27%EB%A1%9C%20%EA%B8%80%EB%A1%9C%EB%B2%8C%20%EC%A7%84%EC%B6%9C",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
+   "kind": "공시"
   }
  ],
  "code": "348340",
@@ -1153,14 +1109,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-26",
-   -49796.0,
-   41586.0,
-   8536.0,
-   15200.0,
-   0.0374
-  ],
   [
    "2026-11-27",
    53935.0,
@@ -1312,6 +1260,14 @@
    3019.0,
    18900.0,
    0.039599999999999996
+  ],
+  [
+   "2026-12-24",
+   45850.0,
+   -8483.0,
+   -37502.0,
+   19260.0,
+   0.0415
   ]
  ],
  "tracked": true

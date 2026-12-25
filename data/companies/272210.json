@@ -998,17 +998,17 @@
   ],
   [
    "2026-12-24",
-   70800.0
+   71000.0
   ]
  ],
  "price": {
-  "close": 70800.0,
-  "r1m": 0.529157667386609,
-  "r3m": -0.048387096774193505,
-  "pos52": 0.1931575196008553,
+  "close": 71000.0,
+  "r1m": 0.5334773218142548,
+  "r3m": -0.045698924731182755,
+  "pos52": 0.1945830363506771,
   "hi52": 184000.0,
   "lo52": 43700.0,
-  "vol20": 564974.75,
+  "vol20": 565596.9,
   "last_date": "2026-12-24"
  },
  "quarters": [
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 133755.0,
-  "per": 181.54,
-  "pbr": 3.23,
+  "market_cap_eok": 134133.0,
+  "per": 182.05,
+  "pbr": 3.24,
   "dividend_yield": 0.0070999999999999995,
   "roe": 0.0166,
   "debt_ratio": 1.4071,
   "op_margin": 0.1192,
-  "cns_per": 122.7,
+  "cns_per": 123.05,
   "cns_eps": 577.0,
   "target": 95600.0,
   "recomm": 3.88
@@ -1074,17 +1074,6 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
-  {
-   "date": "2026-12-24",
-   "time": "15:51",
-   "title": "[특징주] 방산주, 장중 강세보이다 상승분 반납 마감(종합)",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%8A%B9%EC%A7%95%EC%A3%BC%5D%20%EB%B0%A9%EC%82%B0%EC%A3%BC%2C%20%EC%9E%A5%EC%A4%91%20%EA%B0%95%EC%84%B8%EB%B3%B4%EC%9D%B4%EB%8B%A4%20%EC%83%81%EC%8A%B9%EB%B6%84%20%EB%B0%98%EB%82%A9%20%EB%A7%88%EA%B0%90%28%EC%A2%85%ED%95%A9%29",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
   {
    "date": "2026-12-24",
    "time": "10:53",
@@ -1096,47 +1085,56 @@
    "auto": true
   },
   {
-   "date": "2026-12-24",
-   "time": "10:35",
-   "title": "LIG D&A, 2179억 규모 해양정보함 핵심체계 개발 수주",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=LIG%20D%26A%2C%202179%EC%96%B5%20%EA%B7%9C%EB%AA%A8%20%ED%95%B4%EC%96%91%EC%A0%95%EB%B3%B4%ED%95%A8%20%ED%95%B5%EC%8B%AC%EC%B2%B4%EA%B3%84%20%EA%B0%9C%EB%B0%9C%20%EC%88%98%EC%A3%BC",
-   "impact": "긍정",
+   "date": "2026-12-23",
+   "time": null,
+   "title": "[기재정정]타법인주식및출자증권처분결정(종속회사의주요경영사항)",
+   "source": "DART 공시",
+   "summary": "한화시스템",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800545",
+   "impact": "중립",
    "auto": true,
-   "kind": "뉴스"
+   "kind": "공시"
   },
   {
-   "date": "2026-12-24",
-   "time": "10:24",
-   "title": "제주도-한화시스템, ‘우주산업 메가프로젝트’ 투자 협약 체결",
-   "source": "KBS",
-   "summary": "제주도는 어제(23일) 한화 제주우주센터에서 '5극 3특' 성장엔진 7대 패키지 지원과 연계한 '제주 우주산업 메가프로젝트' 투자 협약식을 개최했습니다. 이번 협약은 오는 2032년까지 5년간 1조 원대 민간 투자를 통해 위성 제조부터 관제와 데이터...",
-   "url": "https://n.news.naver.com/mnews/article/056/0012319787",
+   "date": "2026-12-23",
+   "time": null,
+   "title": "단일판매ㆍ공급계약체결",
+   "source": "DART 공시",
+   "summary": "한화시스템",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800388",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "18:02",
+   "title": "제주도-한화시스템, '제주 우주산업 메가프로젝트' 투자협약",
+   "source": "파이낸셜뉴스",
+   "summary": "제주특별자치도와 한화시스템이 정부의 '5극 3특' 국가균형발전 전략과 연계해 1조 원대 규모의 '제주 우주산업 메가프로젝트' 투자협약을 체결하고, 대한민국 민간 우주경제 거점 도약에 본격 나선다. 제주특별자치도는 23일 한화 제주우주센터에서...",
+   "url": "https://n.news.naver.com/mnews/article/014/0005623910",
    "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-12-24",
-   "time": "09:35",
-   "title": "[특징주] 대규모 계약 등에 방산주 강세",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%8A%B9%EC%A7%95%EC%A3%BC%5D%20%EB%8C%80%EA%B7%9C%EB%AA%A8%20%EA%B3%84%EC%95%BD%20%EB%93%B1%EC%97%90%20%EB%B0%A9%EC%82%B0%EC%A3%BC%20%EA%B0%95%EC%84%B8",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
+   "date": "2026-12-23",
+   "time": "17:26",
+   "title": "한화시스템, 1,653억 원 규모 레이저 대공무기 양산",
+   "source": "YTN",
+   "summary": "한화시스템이 지상 고정형 레이저 대공 무기 '천광'의 추가 생산에 나섭니다. 한화시스템은 2029년 말까지 방위사업청과 1,653억 원 규모의 레이저 대공 무기 추가 물량 양산 계약을 맺었다고 공시했습니다. 드론이나 무인기를 무력화할 목적으로...",
+   "url": "https://n.news.naver.com/mnews/article/052/0002451030",
+   "impact": "중립",
+   "auto": true
   },
   {
-   "date": "2026-12-24",
-   "time": "09:04",
-   "title": "LIG D&A, 연말 맞아 국가유공자·취약계층 지원",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=LIG%20D%26A%2C%20%EC%97%B0%EB%A7%90%20%EB%A7%9E%EC%95%84%20%EA%B5%AD%EA%B0%80%EC%9C%A0%EA%B3%B5%EC%9E%90%C2%B7%EC%B7%A8%EC%95%BD%EA%B3%84%EC%B8%B5%20%EC%A7%80%EC%9B%90",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
+   "date": "2026-12-23",
+   "time": "14:53",
+   "title": "한화시스템, 방위사업청과 1653억 규모 공급계약 체결",
+   "source": "헤럴드경제",
+   "summary": "한화시스템은 방위사업청과 레이저대공무기(Block-I) 추가물량 양산 계약을 체결했다고 23일 공시했다. 계약금액은 1652억7900만원으로 이는 2025년 매출 대비 4.51%에 해당하는 규모이다. 계약기간은 2029년 12월 31일까지다.",
+   "url": "https://n.news.naver.com/mnews/article/016/0002740982",
+   "impact": "긍정",
+   "auto": true
   }
  ],
  "code": "272210",
@@ -1182,14 +1180,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-26",
-   -82482.0,
-   195925.0,
-   -115204.0,
-   49200.0,
-   0.0973
-  ],
   [
    "2026-11-27",
    -57639.0,
@@ -1340,6 +1330,14 @@
    49860.0,
    -26383.0,
    71200.0,
+   0.09519999999999999
+  ],
+  [
+   "2026-12-24",
+   15970.0,
+   31326.0,
+   -33017.0,
+   71000.0,
    0.09519999999999999
   ]
  ],

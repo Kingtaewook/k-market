@@ -1008,7 +1008,7 @@
   "pos52": 0.2628398791540785,
   "hi52": 565000.0,
   "lo52": 234000.0,
-  "vol20": 282358.95,
+  "vol20": 282493.5,
   "last_date": "2026-12-24"
  },
  "quarters": [
@@ -1097,39 +1097,6 @@
   },
   {
    "date": "2026-12-24",
-   "time": "18:35",
-   "title": "24일, 거래소 외국인 순매도상위에 전기,전자 업종 7종목",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=24%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EB%8F%84%EC%83%81%EC%9C%84%EC%97%90%20%EC%A0%84%EA%B8%B0%2C%EC%A0%84%EC%9E%90%20%EC%97%85%EC%A2%85%207%EC%A2%85%EB%AA%A9",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "18:35",
-   "title": "24일, 거래소 기관 순매수상위에 전기,전자 업종 6종목",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=24%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EA%B8%B0%EA%B4%80%20%EC%88%9C%EB%A7%A4%EC%88%98%EC%83%81%EC%9C%84%EC%97%90%20%EC%A0%84%EA%B8%B0%2C%EC%A0%84%EC%9E%90%20%EC%97%85%EC%A2%85%206%EC%A2%85%EB%AA%A9",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "17:36",
-   "title": "삼성전자만 8000억 쓸어담았다…증권가 주목한 '큰손' 정체",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%EB%A7%8C%208000%EC%96%B5%20%EC%93%B8%EC%96%B4%EB%8B%B4%EC%95%98%EB%8B%A4%E2%80%A6%EC%A6%9D%EA%B6%8C%EA%B0%80%20%EC%A3%BC%EB%AA%A9%ED%95%9C%20%27%ED%81%B0%EC%86%90%27%20%EC%A0%95%EC%B2%B4",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
    "time": "17:13",
    "title": "삼성물산도 2.3조…삼성전자 평택 P5 마감공사만 5조 넘었다 [공시pick...",
    "source": "조세일보",
@@ -1137,6 +1104,27 @@
    "url": "https://n.news.naver.com/mnews/article/123/0002396913",
    "impact": "중립",
    "auto": true
+  },
+  {
+   "date": "2026-12-24",
+   "time": "16:14",
+   "title": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 24일)",
+   "source": "한국경제",
+   "summary": "주식시장삼성물산 등 5개 배당주 208억 담았다…여의도 ‘큰손’의 선택 연말 배당 시즌을 맞아 국내 액티브 상장지수펀드(ETF)의 투자자금이 주주환원 확대 기업으로 이동하고 있다. 국내 주식형 액티브 ETF 순자산 상위 30개의 포트폴리오를 분석한...",
+   "url": "https://n.news.naver.com/mnews/article/015/0005369492",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-22",
+   "time": null,
+   "title": "특수관계인과의보험거래",
+   "source": "DART 공시",
+   "summary": "삼성물산",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000617",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
   }
  ],
  "code": "028260",
@@ -1182,14 +1170,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-26",
-   -8685.0,
-   21587.0,
-   -12686.0,
-   245000.0,
-   0.3025
-  ],
   [
    "2026-11-27",
    18357.0,
@@ -1341,6 +1321,14 @@
    7387.0,
    321000.0,
    0.2978
+  ],
+  [
+   "2026-12-24",
+   -91971.0,
+   101389.0,
+   -8347.0,
+   321000.0,
+   0.29719999999999996
   ]
  ],
  "tracked": true

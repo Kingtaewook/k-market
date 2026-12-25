@@ -47,9 +47,9 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1259723.0,
-  "per": 4.94,
-  "cns_per": 3.47,
+  "market_cap_eok": 1262130.0,
+  "per": 4.95,
+  "cns_per": 3.48,
   "cns_eps": 45205.0,
   "pbr": 1.69,
   "dividend_yield": 0.0382,
@@ -287,7 +287,7 @@
  "name": "삼성전자우",
  "market": "KOSPI",
  "tracked": true,
- "as_of": "2026-12-25",
+ "as_of": "2026-12-24",
  "history": [
   [
    "2025-12-17",
@@ -1287,29 +1287,21 @@
   ],
   [
    "2026-12-24",
-   157000.0
+   157300.0
   ]
  ],
  "price": {
-  "close": 157000.0,
-  "r1m": 0.08275862068965512,
-  "r3m": -0.2927927927927928,
-  "pos52": 0.4514901712111604,
+  "close": 157300.0,
+  "r1m": 0.08482758620689657,
+  "r3m": -0.29144144144144146,
+  "pos52": 0.45339251743817377,
   "hi52": 243500.0,
   "lo52": 85800.0,
-  "vol20": 4089522.4,
+  "vol20": 4101357.3,
   "last_date": "2026-12-24"
  },
  "disclosures": [],
  "flows": [
-  [
-   "2026-11-26",
-   501496.0,
-   -32900.0,
-   -485402.0,
-   137000.0,
-   0.746
-  ],
   [
    "2026-11-27",
    150503.0,
@@ -1461,74 +1453,66 @@
    987445.0,
    155900.0,
    0.7399
+  ],
+  [
+   "2026-12-24",
+   -382477.0,
+   574740.0,
+   -257923.0,
+   157300.0,
+   0.7394
   ]
  ],
  "news": [
   {
    "date": "2026-12-24",
-   "time": "18:49",
-   "title": "삼성 휴머노이드, 美 안보규제 뚫었다",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%20%ED%9C%B4%EB%A8%B8%EB%85%B8%EC%9D%B4%EB%93%9C%2C%20%E7%BE%8E%20%EC%95%88%EB%B3%B4%EA%B7%9C%EC%A0%9C%20%EB%9A%AB%EC%97%88%EB%8B%A4",
+   "time": "17:37",
+   "title": "삼성전자만 8000억 쓸어담았다…증권가 주목한 '큰손' 정체",
+   "source": "한국경제",
+   "summary": "한국경제신문의 투자 전문 유료 플랫폼 '한경 프리미엄9'에 실린 기사입니다. 한경 프리미엄9(www.hankyung.com/premium9)을 구독하시면 더 많은 글로벌 투자 기사를 찾아볼 수 있습니다. 기관투자가가 이틀 새 삼성전자와 SK하이닉스 주식을...",
+   "url": "https://n.news.naver.com/mnews/article/015/0005369541",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
+   "auto": true
   },
   {
    "date": "2026-12-24",
-   "time": "18:35",
-   "title": "24일, 거래소 외국인 순매도상위에 전기,전자 업종 7종목",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=24%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EB%8F%84%EC%83%81%EC%9C%84%EC%97%90%20%EC%A0%84%EA%B8%B0%2C%EC%A0%84%EC%9E%90%20%EC%97%85%EC%A2%85%207%EC%A2%85%EB%AA%A9",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "18:35",
-   "title": "24일, 거래소 기관 순매수상위에 전기,전자 업종 6종목",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=24%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EA%B8%B0%EA%B4%80%20%EC%88%9C%EB%A7%A4%EC%88%98%EC%83%81%EC%9C%84%EC%97%90%20%EC%A0%84%EA%B8%B0%2C%EC%A0%84%EC%9E%90%20%EC%97%85%EC%A2%85%206%EC%A2%85%EB%AA%A9",
+   "time": "09:34",
+   "title": "코스피 5260선 '삼전닉스' 동반 상승…미중 무역휴전 연장[개장시황]",
+   "source": "뉴스1",
+   "summary": "미국과 중국이 무역휴전을 6개월 연장하기로 합의하면서 코스피가 5260선까지 올랐다. 반도체 공급망을 둘러싼 긴장이 완화되면서 삼성전자와 SK하이닉스도 동반 상승하고 있다. 24일 오전 코스피는 전 거래일 대비 38.08포인트(p)(0....",
+   "url": "https://n.news.naver.com/mnews/article/421/0009363167",
    "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
+   "auto": true
   },
   {
    "date": "2026-12-24",
-   "time": "18:16",
-   "title": "삼성, 中에 빗장 건 美 로봇시장 선점…‘반도체 무인팹’ 구축도 날개",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%2C%20%E4%B8%AD%EC%97%90%20%EB%B9%97%EC%9E%A5%20%EA%B1%B4%20%E7%BE%8E%20%EB%A1%9C%EB%B4%87%EC%8B%9C%EC%9E%A5%20%EC%84%A0%EC%A0%90%E2%80%A6%E2%80%98%EB%B0%98%EB%8F%84%EC%B2%B4%20%EB%AC%B4%EC%9D%B8%ED%8C%B9%E2%80%99%20%EA%B5%AC%EC%B6%95%EB%8F%84%20%EB%82%A0%EA%B0%9C",
+   "time": "09:27",
+   "title": "코스피, 외인 매도에도 1%대 상승…삼전·하이닉스 동반 강세",
+   "source": "더팩트",
+   "summary": "개인·기관 동반 순매수 코스닥도 0.30% 상승 코스피가 개인과 기관의 동반 매수세에 힘입어 장 초반 1% 넘게 상승하고 있다. 삼성전자와 SK하이닉스 등 반도체 대형주가 강세를 보이며 지수 상승을 견인하고 있다. 24일 한국거래소에...",
+   "url": "https://n.news.naver.com/mnews/article/629/0000564993",
    "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
+   "auto": true
   },
   {
    "date": "2026-12-24",
-   "time": "18:05",
-   "title": "주식대차거래 잔고감소 상위종목(코스피)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A3%BC%EC%8B%9D%EB%8C%80%EC%B0%A8%EA%B1%B0%EB%9E%98%20%EC%9E%94%EA%B3%A0%EA%B0%90%EC%86%8C%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
+   "time": "04:33",
+   "title": "배당-자사주 소각… 주주환원에 투자",
+   "source": "동아일보",
+   "summary": "삼성전자와 SK하이닉스 보통주를 편입하지 않은 국내 주식형 펀드가 출시 이후 매달 1000억 원 안팎의 자금을 끌어모으며 시장의 주목을 받고 있다. 올해 10월 6일 선보인 대신자산운용의 ‘대신 주주환원 고배당 펀드’ 이야기다. 국내 증시에서 대형...",
+   "url": "https://n.news.naver.com/mnews/article/020/0003772141",
+   "impact": "긍정",
+   "auto": true
   },
   {
-   "date": "2026-12-24",
-   "time": "18:05",
-   "title": "주식대차거래 상환 상위종목(코스피)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A3%BC%EC%8B%9D%EB%8C%80%EC%B0%A8%EA%B1%B0%EB%9E%98%20%EC%83%81%ED%99%98%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "date": "2026-12-23",
+   "time": "21:40",
+   "title": "‘난 겨우 0.7% 올랐는데?’ 똑같은 삼전 주식인 줄 알았더니…무려 ...",
+   "source": "헤럴드경제",
+   "summary": "삼성전자 우선주가 최근 한 달간 10% 오르며 보통주 상승률을 크게 웃돌았다. 올해 결산배당 확대와 대규모 자사주 매입·소각 기대감이 우선주 강세를 이끈 것으로 풀이된다. 23일 한국거래소에 따르면 최근 한 달간(11월 23일~12월 22일)...",
+   "url": "https://n.news.naver.com/mnews/article/016/0002741138",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
+   "auto": true
   }
  ]
 }

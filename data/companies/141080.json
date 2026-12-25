@@ -1008,7 +1008,7 @@
   "pos52": 0.08590870428125887,
   "hi52": 225000.0,
   "lo52": 48650.0,
-  "vol20": 348108.55,
+  "vol20": 348365.7,
   "last_date": "2026-12-24"
  },
  "quarters": [
@@ -1066,8 +1066,8 @@
   "op_margin": -3.4706,
   "target": 167500.0,
   "recomm": 4.0,
-  "cns_per": -11.76,
-  "cns_eps": -5427.0
+  "cns_per": -11.64,
+  "cns_eps": -5480.0
  },
  "source": "네이버 증권",
  "unit": "억원",
@@ -1084,59 +1084,45 @@
    "kind": "공시"
   },
   {
-   "date": "2026-12-24",
-   "time": "17:41",
-   "title": "(주)리가켐 바이오사이언스 (정정)투자판단 관련 주요경영사항(임상시험 계획 승인신청)(BCMA 항체약물 접합체(ADC) LCB43의 제 1a/1b상 임상시험 계획 승인 신청)",
-   "source": "코스닥 공시",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EB%A6%AC%EA%B0%80%EC%BC%90%20%EB%B0%94%EC%9D%B4%EC%98%A4%EC%82%AC%EC%9D%B4%EC%96%B8%EC%8A%A4%20%28%EC%A0%95%EC%A0%95%29%ED%88%AC%EC%9E%90%ED%8C%90%EB%8B%A8%20%EA%B4%80%EB%A0%A8%20%EC%A3%BC%EC%9A%94%EA%B2%BD%EC%98%81%EC%82%AC%ED%95%AD%28%EC%9E%84%EC%83%81%EC%8B%9C%ED%97%98%20%EA%B3%84%ED%9A%8D%20%EC%8A%B9%EC%9D%B8%EC%8B%A0%EC%B2%AD%29%28BCMA%20%ED%95%AD%EC%B2%B4%EC%95%BD%EB%AC%BC%20%EC%A0%91%ED%95%A9",
+   "date": "2026-12-21",
+   "time": null,
+   "title": "투자판단관련주요경영사항(임상시험계획승인신청) (BCMA 항체약물 접합체 (ADC) LCB43의 제 1a/1b상 임상시험의 미국 임상시험계획(IND) 승인 신청)",
+   "source": "DART 공시",
+   "summary": "리가켐바이오",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900434",
    "impact": "긍정",
    "auto": true,
-   "kind": "뉴스"
+   "kind": "공시"
   },
   {
-   "date": "2026-12-24",
-   "time": "17:10",
-   "title": "증시요약(10) - 기술적 분석 특징주 B(코스닥)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%8B%9C%EC%9A%94%EC%95%BD%2810%29%20-%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
+   "date": "2026-12-21",
+   "time": "15:52",
+   "title": "리가켐바이오, 다발성골수종 치료제 美 임상 1상 신청",
+   "source": "이데일리",
+   "summary": "리가켐바이오사이언스 회사 전경. (사진=리가켐바이오사이언스) 리가켐바이오(141080)가 다발성골수종 치료제로 개발 중인 항체-약물접합체(ADC) 후보물질 ‘LCB43’의 글로벌 임상에 나선다. 21일 금융감독원 전자공시시스템에 따르면...",
+   "url": "https://n.news.naver.com/mnews/article/018/0006428754",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
+   "auto": true
   },
   {
-   "date": "2026-12-24",
-   "time": "14:08",
-   "title": "오후장 기술적 분석 특징주 B(코스닥)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%ED%9B%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
+   "date": "2026-12-19",
+   "time": "08:32",
+   "title": "익수다, 자본잠식 1000억 돌파…리가켐바이오, 재기술이전 절실한 이...",
+   "source": "이데일리",
+   "summary": "이 기사는 2026년12월14일 08시30분에 팜이데일리 프리미엄 콘텐츠로 선공개 되었습니다. 리가켐바이오(141080) 영국 자회사 익수다 테라퓨틱스(이하 익수다)가 항체약물접합체(ADC) 신약 후보물질의 임상 성과를 잇따라 공개하면서 재기술이전...",
+   "url": "https://n.news.naver.com/mnews/article/018/0006427910",
+   "impact": "긍정",
+   "auto": true
   },
   {
-   "date": "2026-12-24",
-   "time": "12:08",
-   "title": "오전장 기술적 분석 특징주 B(코스닥)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EC%A0%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
+   "date": "2026-12-15",
+   "time": "14:02",
+   "title": "리가켐바이오 파트너사 익수다 “‘IKS03’ 임상 1상서 반응률 57%”",
+   "source": "이데일리",
+   "summary": "리가켐바이오의 영국 파트너사 익수다 테라퓨틱스는 미국 뉴올리언스에서 지난 12일부터 15일(현지시간)까지 열리는 ASH 2026에서 CD19 표적 ADC ‘IKS03’(LCB73)의 임상 1상 중간 결과를 발표했다. (사진=리가켐바이오) 리가켐바이오(141080)는 영국...",
+   "url": "https://n.news.naver.com/mnews/article/018/0006425677",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "08:42",
-   "title": "[리포트 브리핑]리가켐바이오, '기술력에 수익을 더해야 할 시간' 목표가 170,000원 - 미래에셋증권",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%A6%AC%ED%8F%AC%ED%8A%B8%20%EB%B8%8C%EB%A6%AC%ED%95%91%5D%EB%A6%AC%EA%B0%80%EC%BC%90%EB%B0%94%EC%9D%B4%EC%98%A4%2C%20%27%EA%B8%B0%EC%88%A0%EB%A0%A5%EC%97%90%20%EC%88%98%EC%9D%B5%EC%9D%84%20%EB%8D%94%ED%95%B4%EC%95%BC%20%ED%95%A0%20%EC%8B%9C%EA%B0%84%27%20%EB%AA%A9%ED%91%9C%EA%B0%80%20170%2C000%EC%9B%90%20-%20%EB%AF%B8%EB%9E%98%EC%97%90%EC%85%8B%EC%A6%9D%EA%B6%8C",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
+   "auto": true
   }
  ],
  "code": "141080",
@@ -1158,14 +1144,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-26",
-   -46366.0,
-   48760.0,
-   -2316.0,
-   57500.0,
-   0.1412
-  ],
   [
    "2026-11-27",
    -206882.0,
@@ -1317,6 +1295,14 @@
    36129.0,
    65800.0,
    0.1166
+  ],
+  [
+   "2026-12-24",
+   -8034.0,
+   1026.0,
+   7975.0,
+   63800.0,
+   0.1164
   ]
  ],
  "tracked": true

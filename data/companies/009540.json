@@ -1008,7 +1008,7 @@
   "pos52": 0.21557971014492755,
   "hi52": 488000.0,
   "lo52": 212000.0,
-  "vol20": 182742.2,
+  "vol20": 182772.15,
   "last_date": "2026-12-24"
  },
  "quarters": [
@@ -1097,17 +1097,6 @@
   },
   {
    "date": "2026-12-24",
-   "time": "15:25",
-   "title": "에이치디한국조선해양(주) (정정)유형자산 처분결정(자회사의 주요경영사항)",
-   "source": "거래소 공시",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%90%EC%9D%B4%EC%B9%98%EB%94%94%ED%95%9C%EA%B5%AD%EC%A1%B0%EC%84%A0%ED%95%B4%EC%96%91%28%EC%A3%BC%29%20%28%EC%A0%95%EC%A0%95%29%EC%9C%A0%ED%98%95%EC%9E%90%EC%82%B0%20%EC%B2%98%EB%B6%84%EA%B2%B0%EC%A0%95%28%EC%9E%90%ED%9A%8C%EC%82%AC%EC%9D%98%20%EC%A3%BC%EC%9A%94%EA%B2%BD%EC%98%81%EC%82%AC%ED%95%AD%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
    "time": "15:08",
    "title": "HD한국조선, 올해 수주 목표 넘었다",
    "source": "서울경제",
@@ -1117,26 +1106,15 @@
    "auto": true
   },
   {
-   "date": "2026-12-24",
-   "time": "11:39",
-   "title": "“해답 주는 리더보다 질문하는 리더 돼야”",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%9C%ED%95%B4%EB%8B%B5%20%EC%A3%BC%EB%8A%94%20%EB%A6%AC%EB%8D%94%EB%B3%B4%EB%8B%A4%20%EC%A7%88%EB%AC%B8%ED%95%98%EB%8A%94%20%EB%A6%AC%EB%8D%94%20%EB%8F%BC%EC%95%BC%E2%80%9D",
-   "impact": "중립",
+   "date": "2026-12-21",
+   "time": null,
+   "title": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+   "source": "DART 공시",
+   "summary": "HD한국조선해양",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800316",
+   "impact": "긍정",
    "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "08:50",
-   "title": "정기선 HD현대 회장 “AI 활용 넘어 일하는 방식 바꿔야”",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A0%95%EA%B8%B0%EC%84%A0%20HD%ED%98%84%EB%8C%80%20%ED%9A%8C%EC%9E%A5%20%E2%80%9CAI%20%ED%99%9C%EC%9A%A9%20%EB%84%98%EC%96%B4%20%EC%9D%BC%ED%95%98%EB%8A%94%20%EB%B0%A9%EC%8B%9D%20%EB%B0%94%EA%BF%94%EC%95%BC%E2%80%9D",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
+   "kind": "공시"
   }
  ],
  "code": "009540",
@@ -1158,14 +1136,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-26",
-   -1474.0,
-   7894.0,
-   -6099.0,
-   222500.0,
-   0.3358
-  ],
   [
    "2026-11-27",
    -18226.0,
@@ -1317,6 +1287,14 @@
    86.0,
    274500.0,
    0.3259
+  ],
+  [
+   "2026-12-24",
+   -12721.0,
+   7261.0,
+   5329.0,
+   271500.0,
+   0.3257
   ]
  ],
  "tracked": true

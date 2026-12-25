@@ -998,17 +998,17 @@
   ],
   [
    "2026-12-24",
-   536000.0
+   537000.0
   ]
  ],
  "price": {
-  "close": 536000.0,
-  "r1m": 0.18715393133997793,
-  "r3m": 0.23076923076923084,
-  "pos52": 0.34948604992657856,
+  "close": 537000.0,
+  "r1m": 0.18936877076411962,
+  "r3m": 0.23306544202066592,
+  "pos52": 0.3509544787077827,
   "hi52": 979000.0,
   "lo52": 298000.0,
-  "vol20": 250838.65,
+  "vol20": 251232.3,
   "last_date": "2026-12-24"
  },
  "quarters": [
@@ -1059,9 +1059,9 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 103983.0,
+  "market_cap_eok": 104177.0,
   "per": 7904.11,
-  "pbr": 79.47,
+  "pbr": 79.61,
   "roe": -0.0012,
   "debt_ratio": 0.08689999999999999,
   "op_margin": -0.1275,
@@ -1071,6 +1071,26 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-25",
+   "time": "11:01",
+   "title": "레인보우로보틱스, 美 안보 심사 조건부 통과…휴머노이드 수출길 열...",
+   "source": "서울경제",
+   "summary": "▲ AI 프리즘* 맞춤형 경제 브리핑 * 편집자 주: ‘AI PRISM’(Personalized Report & Insight Summarizing Media)은 한국언론진흥재단의 지원을 받아 개발한 ‘인공지능(AI) 기반 맞춤형 뉴스 추천 및 요약 서비스’입니다. 독자 유형별 맞춤 뉴",
+   "url": "https://n.news.naver.com/mnews/article/011/0004696554",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-25",
+   "time": "09:07",
+   "title": "레인보우로보틱스, 美 수출길 다시 열렸다…'RB-Y1' 조건부 승인 획득",
+   "source": "지디넷코리아",
+   "summary": "레인보우로보틱스가 미국 정부의 외국산 첨단 로봇 규제에 대한 조건부 승인을 획득했다. 모바일 휴머노이드의 미국 매출 확대에 다시 속도가 붙을 전망이다. 모바일 휴머노이드는 사람처럼 양팔을 갖춘 상체에 두 다리 대신 바퀴형 이동 플랫폼을...",
+   "url": "https://n.news.naver.com/mnews/article/092/0002450938",
+   "impact": "긍정",
+   "auto": true
+  },
   {
    "date": "2026-12-24",
    "time": "19:25",
@@ -1083,28 +1103,6 @@
   },
   {
    "date": "2026-12-24",
-   "time": "18:49",
-   "title": "삼성 휴머노이드, 美 안보규제 뚫었다",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%20%ED%9C%B4%EB%A8%B8%EB%85%B8%EC%9D%B4%EB%93%9C%2C%20%E7%BE%8E%20%EC%95%88%EB%B3%B4%EA%B7%9C%EC%A0%9C%20%EB%9A%AB%EC%97%88%EB%8B%A4",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "18:35",
-   "title": "24일, 외국인 코스닥에서 지니언스(+13.98%), 보로노이(-3.30%) 등 순매수",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=24%EC%9D%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EC%A7%80%EB%8B%88%EC%96%B8%EC%8A%A4%28%2B13.98%25%29%2C%20%EB%B3%B4%EB%A1%9C%EB%85%B8%EC%9D%B4%28-3.30%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EC%88%98",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
    "time": "17:45",
    "title": "삼성, 中에 빗장 건 美 로봇시장 선점…‘반도체 무인팹’ 구축도 날...",
    "source": "서울경제",
@@ -1112,28 +1110,6 @@
    "url": "https://n.news.naver.com/mnews/article/011/0004696429",
    "impact": "중립",
    "auto": true
-  },
-  {
-   "date": "2026-12-24",
-   "time": "17:07",
-   "title": "증시요약(2) - 코스닥 마감시황",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%8B%9C%EC%9A%94%EC%95%BD%282%29%20-%20%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EB%A7%88%EA%B0%90%EC%8B%9C%ED%99%A9",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "15:51",
-   "title": "코스피, 기관 1.5조 순매수 전환에 상승 지켜…코스닥은 하락 반전",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EA%B8%B0%EA%B4%80%201.5%EC%A1%B0%20%EC%88%9C%EB%A7%A4%EC%88%98%20%EC%A0%84%ED%99%98%EC%97%90%20%EC%83%81%EC%8A%B9%20%EC%A7%80%EC%BC%9C%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%20%ED%95%98%EB%9D%BD%20%EB%B0%98%EC%A0%84",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "277810",
@@ -1173,14 +1149,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-26",
-   -16922.0,
-   37765.0,
-   -20284.0,
-   481000.0,
-   0.0483
-  ],
   [
    "2026-11-27",
    10552.0,
@@ -1332,6 +1300,14 @@
    -8112.0,
    526000.0,
    0.0565
+  ],
+  [
+   "2026-12-24",
+   9390.0,
+   477.0,
+   -9676.0,
+   537000.0,
+   0.057
   ]
  ],
  "tracked": true

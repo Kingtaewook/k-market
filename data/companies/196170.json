@@ -998,17 +998,17 @@
   ],
   [
    "2026-12-24",
-   176300.0
+   176600.0
   ]
  ],
  "price": {
-  "close": 176300.0,
-  "r1m": 0.11441213653603044,
-  "r3m": -0.2990059642147117,
-  "pos52": 0.09350200361436317,
+  "close": 176600.0,
+  "r1m": 0.11630847029077107,
+  "r3m": -0.2978131212723658,
+  "pos52": 0.09468060029857783,
   "hi52": 407040.0,
   "lo52": 152500.0,
-  "vol20": 368881.25,
+  "vol20": 369693.45,
   "last_date": "2026-12-24"
  },
  "quarters": [
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 122828.0,
-  "per": 58.24,
-  "pbr": 22.76,
+  "market_cap_eok": 123037.0,
+  "per": 58.34,
+  "pbr": 22.8,
   "dividend_yield": 0.0016,
   "roe": 0.46299999999999997,
   "debt_ratio": 0.35719999999999996,
   "op_margin": 0.6586,
-  "cns_per": 44.8,
+  "cns_per": 44.88,
   "cns_eps": 3935.0,
   "target": 391667.0,
   "recomm": 4.0
@@ -1083,61 +1083,6 @@
    "url": "https://n.news.naver.com/mnews/article/119/0003170615",
    "impact": "중립",
    "auto": true
-  },
-  {
-   "date": "2026-12-24",
-   "time": "18:35",
-   "title": "24일, 기관 코스닥에서 제논(+185.63%), 루닛(-24.22%) 등 순매도",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=24%EC%9D%BC%2C%20%EA%B8%B0%EA%B4%80%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EC%A0%9C%EB%85%BC%28%2B185.63%25%29%2C%20%EB%A3%A8%EB%8B%9B%28-24.22%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EB%8F%84",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "18:35",
-   "title": "24일, 외국인 코스닥에서 지니언스(+13.98%), 보로노이(-3.30%) 등 순매수",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=24%EC%9D%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EC%A7%80%EB%8B%88%EC%96%B8%EC%8A%A4%28%2B13.98%25%29%2C%20%EB%B3%B4%EB%A1%9C%EB%85%B8%EC%9D%B4%28-3.30%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EC%88%98",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "17:10",
-   "title": "증시요약(10) - 기술적 분석 특징주 B(코스닥)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%8B%9C%EC%9A%94%EC%95%BD%2810%29%20-%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "17:07",
-   "title": "증시요약(2) - 코스닥 마감시황",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%8B%9C%EC%9A%94%EC%95%BD%282%29%20-%20%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EB%A7%88%EA%B0%90%EC%8B%9C%ED%99%A9",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "16:28",
-   "title": "기관 2.5조 매수에도 5300 앞에서 멈춘 코스피…28일 배당 막차",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B8%B0%EA%B4%80%202.5%EC%A1%B0%20%EB%A7%A4%EC%88%98%EC%97%90%EB%8F%84%205300%20%EC%95%9E%EC%97%90%EC%84%9C%20%EB%A9%88%EC%B6%98%20%EC%BD%94%EC%8A%A4%ED%94%BC%E2%80%A628%EC%9D%BC%20%EB%B0%B0%EB%8B%B9%20%EB%A7%89%EC%B0%A8",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "196170",
@@ -1177,14 +1122,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-26",
-   2182.0,
-   36107.0,
-   -39468.0,
-   171400.0,
-   0.1725
-  ],
   [
    "2026-11-27",
    -10322.0,
@@ -1336,6 +1273,14 @@
    -64410.0,
    181400.0,
    0.17079999999999998
+  ],
+  [
+   "2026-12-24",
+   24817.0,
+   -21852.0,
+   -2140.0,
+   176600.0,
+   0.17120000000000002
   ]
  ],
  "tracked": true

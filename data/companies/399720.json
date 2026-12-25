@@ -998,17 +998,17 @@
   ],
   [
    "2026-12-24",
-   34550.0
+   34500.0
   ]
  ],
  "price": {
-  "close": 34550.0,
-  "r1m": 0.11631663974151851,
-  "r3m": -0.2687830687830688,
-  "pos52": 0.15317667536988686,
+  "close": 34500.0,
+  "r1m": 0.1147011308562198,
+  "r3m": -0.2698412698412699,
+  "pos52": 0.15230635335073978,
   "hi52": 83200.0,
   "lo52": 25750.0,
-  "vol20": 167052.7,
+  "vol20": 167392.5,
   "last_date": "2026-12-24"
  },
  "quarters": [
@@ -1059,8 +1059,8 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 4097.0,
-  "pbr": 5.86,
+  "market_cap_eok": 4092.0,
+  "pbr": 5.85,
   "roe": -0.0014000000000000002,
   "debt_ratio": 1.1486,
   "op_margin": 0.1121
@@ -1068,39 +1068,6 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
-  {
-   "date": "2026-12-24",
-   "time": "09:04",
-   "title": "에이직랜드(445090) +2.78%, 사피엔반도체 +3.11%, 앤씨앤 +3.49%, 가온칩스 +3.32%, 세미파이브 +3.29%",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%90%EC%9D%B4%EC%A7%81%EB%9E%9C%EB%93%9C%28445090%29%20%2B2.78%25%2C%20%EC%82%AC%ED%94%BC%EC%97%94%EB%B0%98%EB%8F%84%EC%B2%B4%20%2B3.11%25%2C%20%EC%95%A4%EC%94%A8%EC%95%A4%20%2B3.49%25%2C%20%EA%B0%80%EC%98%A8%EC%B9%A9%EC%8A%A4%20%2B3.32%25",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "13:43",
-   "title": "(주)가온칩스 주주명부폐쇄기간 또는 기준일 설정",
-   "source": "코스닥 공시",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EA%B0%80%EC%98%A8%EC%B9%A9%EC%8A%A4%20%EC%A3%BC%EC%A3%BC%EB%AA%85%EB%B6%80%ED%8F%90%EC%87%84%EA%B8%B0%EA%B0%84%20%EB%98%90%EB%8A%94%20%EA%B8%B0%EC%A4%80%EC%9D%BC%20%EC%84%A4%EC%A0%95",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-14",
-   "time": "16:19",
-   "title": "가온칩스, 주식등의 대량보유자 소유주식수 변동",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B0%80%EC%98%A8%EC%B9%A9%EC%8A%A4%2C%20%EC%A3%BC%EC%8B%9D%EB%93%B1%EC%9D%98%20%EB%8C%80%EB%9F%89%EB%B3%B4%EC%9C%A0%EC%9E%90%20%EC%86%8C%EC%9C%A0%EC%A3%BC%EC%8B%9D%EC%88%98%20%EB%B3%80%EB%8F%99",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
   {
    "date": "2026-12-14",
    "time": "11:53",
@@ -1112,26 +1079,54 @@
    "auto": true
   },
   {
-   "date": "2026-12-14",
-   "time": "09:17",
-   "title": "가온칩스, 퓨리오사AI 3세대 AI 가속기 개발 참여…296억원",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B0%80%EC%98%A8%EC%B9%A9%EC%8A%A4%2C%20%ED%93%A8%EB%A6%AC%EC%98%A4%EC%82%ACAI%203%EC%84%B8%EB%8C%80%20AI%20%EA%B0%80%EC%86%8D%EA%B8%B0%20%EA%B0%9C%EB%B0%9C%20%EC%B0%B8%EC%97%AC%E2%80%A6296%EC%96%B5%EC%9B%90",
+   "date": "2026-12-10",
+   "time": "10:44",
+   "title": "수퍼게이트-KAI MOU 체결, “가온칩스와 항공우주·방산용 AI 반도체 개...",
+   "source": "한국경제TV",
+   "summary": "수퍼게이트(대표 심승필)는 한국항공우주산업(KAI), 가온칩스와 항공우주·방산용 AI 시스템반도체 개발 및 사업화 협력을 위한 업무협약(MOU)을 체결했다고 10일 밝혔다. 지난 9일 경기도 고양시 킨텍스에서 열린 협약식에는 심승필 수퍼게이트...",
+   "url": "https://n.news.naver.com/mnews/article/215/0001275691",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
+   "auto": true
   },
   {
-   "date": "2026-12-14",
-   "time": "09:03",
-   "title": "가온칩스, 퓨리오사AI 차세대 AI 반도체 개발 참여",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B0%80%EC%98%A8%EC%B9%A9%EC%8A%A4%2C%20%ED%93%A8%EB%A6%AC%EC%98%A4%EC%82%ACAI%20%EC%B0%A8%EC%84%B8%EB%8C%80%20AI%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EA%B0%9C%EB%B0%9C%20%EC%B0%B8%EC%97%AC",
+   "date": "2026-12-09",
+   "time": "19:33",
+   "title": "가온칩스, KAI·수퍼게이트와 항공우주·방산용 AI 반도체 개발",
+   "source": "전자신문",
+   "summary": "시스템반도체 디자인솔루션 기업 가온칩스(대표 정규동)는 전날 경기도 고양시 킨텍스에서 한국항공우주산업(KAI), 수퍼게이트(대표 심승필)와 항공우주·방산용 AI 시스템반도체 개발 협력을 위한 3자 업무협약(MOU)을 체결했다고 9일 밝혔다....",
+   "url": "https://n.news.naver.com/mnews/article/030/0003495184",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
+   "auto": true
+  },
+  {
+   "date": "2026-12-08",
+   "time": "08:47",
+   "title": "가온칩스, AI로 반도체 설계 업무 단축…1주일서 1시간으로",
+   "source": "아이뉴스24",
+   "summary": "반도체 디자인솔루션 기업 가온칩스가 인공지능(AI)을 활용해 일주일 걸리던 설계 검증 업무를 1시간으로 단축했다. 가온칩스는 사내 폐쇄망 기반 AI 에이전트 환경을 구축하고 약 2개월 전부터 설계 업무에 적용하고 있다고 8일 밝혔다. 가온칩스는...",
+   "url": "https://n.news.naver.com/mnews/article/031/0001081988",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-07",
+   "time": "10:53",
+   "title": "오늘의 메모[12월 8일]",
+   "source": "서울경제",
+   "summary": "▲일반공모유상청약=에이프로젠바이오로직스(003060) ▲일반공모유상청약=디티앤씨알오(383930) ▲보통주추가상장=가온칩스(399720)(주식매수선택권행사) 삼현(437730)(국내CB) ▲주권변경상장=동구바이오제약·휴마시스·디와이피엔에프...",
+   "url": "https://n.news.naver.com/mnews/article/011/0004690111",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-01",
+   "time": "08:31",
+   "title": "AI 칩, SW 연산 요구성능 20%만 뒷받침…“맞춤형 시스템반도체가 해법...",
+   "source": "매일경제",
+   "summary": "우정호 가온칩스 CSO 인터뷰 메모리 실적 온기 산업 전반 확산 안 돼 수요기업과 적용처 선제 기획해 양산을 피지컬 AI 등 수천만개 수요처 ‘정조준’ 단순 디자인하우스 넘어 AI시스템 설계로 메모리 호황에만 기대다가는 국내 반도체 산업에서...",
+   "url": "https://n.news.naver.com/mnews/article/009/0005771266",
+   "impact": "중립",
+   "auto": true
   }
  ],
  "code": "399720",
@@ -1171,14 +1166,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-26",
-   23394.0,
-   5325.0,
-   -28719.0,
-   30800.0,
-   0.0167
-  ],
   [
    "2026-11-27",
    38259.0,
@@ -1330,6 +1317,14 @@
    690.0,
    35000.0,
    0.0207
+  ],
+  [
+   "2026-12-24",
+   -13418.0,
+   44.0,
+   14358.0,
+   34500.0,
+   0.0195
   ]
  ],
  "tracked": true

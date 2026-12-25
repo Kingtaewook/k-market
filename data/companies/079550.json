@@ -998,17 +998,17 @@
   ],
   [
    "2026-12-24",
-   430500.0
+   429500.0
   ]
  ],
  "price": {
-  "close": 430500.0,
-  "r1m": 0.21610169491525433,
-  "r3m": -0.38412017167381973,
-  "pos52": 0.17959427207637232,
+  "close": 429500.0,
+  "r1m": 0.21327683615819204,
+  "r3m": -0.38555078683834043,
+  "pos52": 0.17840095465393796,
   "hi52": 1118000.0,
   "lo52": 280000.0,
-  "vol20": 128028.75,
+  "vol20": 128080.7,
   "last_date": "2026-12-24"
  },
  "quarters": [
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 94710.0,
-  "per": 42.56,
-  "pbr": 5.97,
+  "market_cap_eok": 94490.0,
+  "per": 42.47,
+  "pbr": 5.96,
   "dividend_yield": 0.0068000000000000005,
   "roe": 0.1491,
   "debt_ratio": 4.5409,
   "op_margin": 0.06309999999999999,
-  "cns_per": 35.3,
+  "cns_per": 35.21,
   "cns_eps": 12197.0,
   "target": 654000.0,
   "recomm": 4.0
@@ -1086,59 +1086,26 @@
    "kind": "공시"
   },
   {
-   "date": "2026-12-24",
-   "time": "18:30",
-   "title": "LIG D&A, 입찰 막은 방사청과 이달만 9000억 계약",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=LIG%20D%26A%2C%20%EC%9E%85%EC%B0%B0%20%EB%A7%89%EC%9D%80%20%EB%B0%A9%EC%82%AC%EC%B2%AD%EA%B3%BC%20%EC%9D%B4%EB%8B%AC%EB%A7%8C%209000%EC%96%B5%20%EA%B3%84%EC%95%BD",
+   "date": "2026-12-23",
+   "time": null,
+   "title": "기타경영사항(자율공시)",
+   "source": "DART 공시",
+   "summary": "LIG디펜스앤에어로스페이스",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800392",
    "impact": "중립",
    "auto": true,
-   "kind": "뉴스"
+   "kind": "공시"
   },
   {
-   "date": "2026-12-24",
-   "time": "15:55",
-   "title": "장중 주요 종목 공시",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9E%A5%EC%A4%91%20%EC%A3%BC%EC%9A%94%20%EC%A2%85%EB%AA%A9%20%EA%B3%B5%EC%8B%9C",
+   "date": "2026-12-23",
+   "time": null,
+   "title": "[기재정정]주요사항보고서(자본으로인정되는채무증권발행결정)",
+   "source": "DART 공시",
+   "summary": "LIG디펜스앤에어로스페이스",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000337",
    "impact": "중립",
    "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "15:32",
-   "title": "기업공시 [12월 24일]",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B8%B0%EC%97%85%EA%B3%B5%EC%8B%9C%20%5B12%EC%9B%94%2024%EC%9D%BC%5D",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "15:28",
-   "title": "LIG D&A, 해양정보함 장비개발·현궁 양산 등 3300억 수주",
-   "source": "파이낸셜",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=LIG%20D%26A%2C%20%ED%95%B4%EC%96%91%EC%A0%95%EB%B3%B4%ED%95%A8%20%EC%9E%A5%EB%B9%84%EA%B0%9C%EB%B0%9C%C2%B7%ED%98%84%EA%B6%81%20%EC%96%91%EC%82%B0%20%EB%93%B1%203300%EC%96%B5%20%EC%88%98%EC%A3%BC",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "11:38",
-   "title": "LIG D&A, 저소득 국가유공자·취약계층에 기부금",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=LIG%20D%26A%2C%20%EC%A0%80%EC%86%8C%EB%93%9D%20%EA%B5%AD%EA%B0%80%EC%9C%A0%EA%B3%B5%EC%9E%90%C2%B7%EC%B7%A8%EC%95%BD%EA%B3%84%EC%B8%B5%EC%97%90%20%EA%B8%B0%EB%B6%80%EA%B8%88",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
+   "kind": "공시"
   }
  ],
  "code": "079550",
@@ -1172,14 +1139,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-26",
-   5372.0,
-   -2258.0,
-   -3814.0,
-   391500.0,
-   0.2787
-  ],
   [
    "2026-11-27",
    14718.0,
@@ -1331,6 +1290,14 @@
    -3926.0,
    438500.0,
    0.28559999999999997
+  ],
+  [
+   "2026-12-24",
+   8531.0,
+   9821.0,
+   -18286.0,
+   429500.0,
+   0.28600000000000003
   ]
  ],
  "tracked": true

@@ -47,9 +47,9 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 24861.0,
-  "per": 28.86,
-  "cns_per": 23.48,
+  "market_cap_eok": 24893.0,
+  "per": 28.89,
+  "cns_per": 23.51,
   "cns_eps": 3275.0,
   "pbr": 1.58,
   "dividend_yield": 0.0069,
@@ -287,7 +287,7 @@
  "name": "NHN",
  "market": "KOSPI",
  "tracked": true,
- "as_of": "2026-12-25",
+ "as_of": "2026-12-24",
  "history": [
   [
    "2025-12-17",
@@ -1287,17 +1287,17 @@
   ],
   [
    "2026-12-24",
-   76900.0
+   77000.0
   ]
  ],
  "price": {
-  "close": 76900.0,
-  "r1m": 0.501953125,
-  "r3m": 0.3707664884135473,
-  "pos52": 0.799506984387839,
+  "close": 77000.0,
+  "r1m": 0.50390625,
+  "r3m": 0.37254901960784315,
+  "pos52": 0.8011503697617092,
   "hi52": 89100.0,
   "lo52": 28250.0,
-  "vol20": 218878.25,
+  "vol20": 219086.8,
   "last_date": "2026-12-24"
  },
  "disclosures": [
@@ -1333,14 +1333,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-26",
-   -15807.0,
-   17743.0,
-   1183.0,
-   53100.0,
-   0.1489
-  ],
   [
    "2026-11-27",
    -81726.0,
@@ -1492,53 +1484,17 @@
    -11978.0,
    73400.0,
    0.1382
+  ],
+  [
+   "2026-12-24",
+   -29702.0,
+   53269.0,
+   -23695.0,
+   77000.0,
+   0.1373
   ]
  ],
  "news": [
-  {
-   "date": "2026-12-24",
-   "time": "10:05",
-   "title": "코스피 상승률 상위 20종목(직전 30분 기준)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%83%81%EC%8A%B9%EB%A5%A0%20%EC%83%81%EC%9C%84%2020%EC%A2%85%EB%AA%A9%28%EC%A7%81%EC%A0%84%2030%EB%B6%84%20%EA%B8%B0%EC%A4%80%29",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "09:53",
-   "title": "NHN(181710) 소폭 상승세 +3.01%",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=NHN%28181710%29%20%EC%86%8C%ED%8F%AD%20%EC%83%81%EC%8A%B9%EC%84%B8%20%2B3.01%25",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "11:05",
-   "title": "코스피 하락률 상위 20종목(직전 30분 기준)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%ED%95%98%EB%9D%BD%EB%A5%A0%20%EC%83%81%EC%9C%84%2020%EC%A2%85%EB%AA%A9%28%EC%A7%81%EC%A0%84%2030%EB%B6%84%20%EA%B8%B0%EC%A4%80%29",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "09:28",
-   "title": "KB운용, RISE 코리아AI데이터센터 TOP10 ETF 출시",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=KB%EC%9A%B4%EC%9A%A9%2C%20RISE%20%EC%BD%94%EB%A6%AC%EC%95%84AI%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0%20TOP10%20ETF%20%EC%B6%9C%EC%8B%9C",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
   {
    "date": "2026-12-21",
    "time": "14:04",
@@ -1550,15 +1506,54 @@
    "auto": true
   },
   {
-   "date": "2026-12-21",
-   "time": "11:30",
-   "title": "[장중수급포착] NHN, 외국인/기관 동시 순매수… 주가 +11.93%",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20NHN%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8/%EA%B8%B0%EA%B4%80%20%EB%8F%99%EC%8B%9C%20%EC%88%9C%EB%A7%A4%EC%88%98%E2%80%A6%20%EC%A3%BC%EA%B0%80%20%2B11.93%25",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
+   "date": "2026-12-17",
+   "time": "16:20",
+   "title": "월 결제한도 100만원으로 높였더니… NHN·네오위즈 웹보드게임 결제...",
+   "source": "조선비즈",
+   "summary": "한게임 포커 23위→17위·피망 포커 88위→50위 결제 한도 상향 이후 이용자당 평균 결제액↑ “웹보드 게임, 낮은 마케팅 비용으로 고수익 창출” 모바일로 고스톱이나 포커, 바둑 등을 즐길 수 있는 웹보드 게임이 인기를 끌고 있다. 정부가 지난...",
+   "url": "https://n.news.naver.com/mnews/article/366/0001212405",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-16",
+   "time": "17:16",
+   "title": "NHN 日 계열사 해킹 일파만파…고객사 34곳 넘어 재위탁 피해까지",
+   "source": "서울경제",
+   "summary": "NHN클라우드의 광주 데이터센터 해킹 사고에 이어 NHN의 일본 클라우드 계열사에서도 고객사들의 정보 유출 피해가 확산하고 있다. 고객 신뢰에 타격을 입은 가운데 일부 고객사는 서비스 운영 환경을 다른 클라우드로 옮기기로 하는 등 사업에도...",
+   "url": "https://n.news.naver.com/mnews/article/011/0004693524",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-15",
+   "time": "16:42",
+   "title": "[NHN KCP 10년]㊤ 페이코 우군서 그룹 핵심 축…게임 넘은 결제",
+   "source": "블로터",
+   "summary": "페이코의 결제 시스템을 구축한 NHN KCP가 애플·벤츠 등 글로벌 기업의 국내 결제까지 맡으며 NHN의 외형 성장을 이끈 10년을 짚어봅니다. NHN의 성장을 이끄는 주축이 게임에서 결제로 옮겨왔다. 2014년 인수한 전자결제대행(PG) 계열사 NHN KCP가...",
+   "url": "https://n.news.naver.com/mnews/article/293/0000094814",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-15",
+   "time": "06:41",
+   "title": "클라우드 뚫리자 '해킹 도미노'…NHN發 기업 연쇄 피해 확산",
+   "source": "뉴스1",
+   "summary": "NHN클라우드 해킹 사고의 여파가 간편결제·통신·자동차 등 산업 전반으로 확산하고 있다. 기업의 정보기술(IT) 인프라 외부 위탁이 보편화하면서 클라우드 사업자 한 곳의 보안 사고가 다수 기업의 개인정보 유출로 이어지는 '해킹 도미노'가...",
+   "url": "https://n.news.naver.com/mnews/article/421/0009344838",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-13",
+   "time": "12:12",
+   "title": "페이코·기아샵부터 日 게임·야구단까지…NHN 해킹 후폭풍 확산",
+   "source": "뉴시스",
+   "summary": "NHN의 국내외 계열사에서 잇따라 발생한 해킹 사고의 후폭풍이 결제·통신·자동차·게임·스포츠 업계로 번지고 있다. 국내에서는 간편결제 서비스 페이코와 SK텔레콤의 쇼핑 서비스 '티딜', 기아의 공식 온라인 쇼핑몰 '기아샵'에서 개인정보가...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014380154",
+   "impact": "중립",
+   "auto": true
   }
  ]
 }

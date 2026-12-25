@@ -998,17 +998,17 @@
   ],
   [
    "2026-12-24",
-   54900.0
+   55000.0
   ]
  ],
  "price": {
-  "close": 54900.0,
-  "r1m": 0.3244873341375152,
-  "r3m": -0.3361547762998791,
-  "pos52": 0.1636904761904762,
+  "close": 55000.0,
+  "r1m": 0.32689987937273823,
+  "r3m": -0.33494558645707373,
+  "pos52": 0.16468253968253968,
   "hi52": 139200.0,
   "lo52": 38400.0,
-  "vol20": 2622103.85,
+  "vol20": 2627055.85,
   "last_date": "2026-12-24"
  },
  "quarters": [
@@ -1059,13 +1059,13 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 351668.0,
-  "per": 161.95,
-  "pbr": 4.71,
+  "market_cap_eok": 352309.0,
+  "per": 162.24,
+  "pbr": 4.72,
   "roe": 0.0287,
   "debt_ratio": 1.456,
   "op_margin": 0.0587,
-  "cns_per": 137.25,
+  "cns_per": 137.5,
   "cns_eps": 400.0,
   "target": 98733.0,
   "recomm": 4.0
@@ -1075,61 +1075,6 @@
  "news": [
   {
    "date": "2026-12-24",
-   "time": "18:35",
-   "title": "24일, 거래소 외국인 순매도상위에 전기,전자 업종 7종목",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=24%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EB%8F%84%EC%83%81%EC%9C%84%EC%97%90%20%EC%A0%84%EA%B8%B0%2C%EC%A0%84%EC%9E%90%20%EC%97%85%EC%A2%85%207%EC%A2%85%EB%AA%A9",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "15:03",
-   "title": "외국계 순매수,도 상위종목(코스피) 금액기준",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29%20%EA%B8%88%EC%95%A1%EA%B8%B0%EC%A4%80",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "15:03",
-   "title": "외국계 순매수,도 상위종목(코스피) 수량기준",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29%20%EC%88%98%EB%9F%89%EA%B8%B0%EC%A4%80",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "14:20",
-   "title": "1억원 이상 매도체결 상위 20 종목(코스피)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EB%8F%84%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "13:51",
-   "title": "코스피, 성탄절 앞두고 반등 힘 빠져…외국인 5000억 ‘팔자’",
-   "source": "이데일리",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%84%B1%ED%83%84%EC%A0%88%20%EC%95%9E%EB%91%90%EA%B3%A0%20%EB%B0%98%EB%93%B1%20%ED%9E%98%20%EB%B9%A0%EC%A0%B8%E2%80%A6%EC%99%B8%EA%B5%AD%EC%9D%B8%205000%EC%96%B5%20%E2%80%98%ED%8C%94%EC%9E%90%E2%80%99",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
    "time": "10:39",
    "title": "두산에너빌 가스터빈 ‘AI 전환’ 866억 원 지원",
    "source": "KBS",
@@ -1137,6 +1082,60 @@
    "url": "https://n.news.naver.com/mnews/article/056/0012319796",
    "impact": "중립",
    "auto": true
+  },
+  {
+   "date": "2026-12-23",
+   "time": null,
+   "title": "단일판매ㆍ공급계약체결",
+   "source": "DART 공시",
+   "summary": "두산에너빌리티",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800588",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-23",
+   "time": null,
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "source": "DART 공시",
+   "summary": "두산에너빌리티",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800550",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "18:24",
+   "title": "[인사] 두산그룹",
+   "source": "노컷뉴스",
+   "summary": "◇신규임원(상무) 승진 △두산에너빌리티 나승준",
+   "url": "https://n.news.naver.com/mnews/article/079/0004223464",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-22",
+   "time": null,
+   "title": "[기재정정]동일인등출자계열회사와의상품ㆍ용역거래",
+   "source": "DART 공시",
+   "summary": "두산에너빌리티",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000421",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-21",
+   "time": null,
+   "title": "동일인등출자계열회사와의상품ㆍ용역거래",
+   "source": "DART 공시",
+   "summary": "두산에너빌리티",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000372",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
   }
  ],
  "code": "034020",
@@ -1176,14 +1175,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-26",
-   300843.0,
-   21190.0,
-   -320862.0,
-   40600.0,
-   0.2231
-  ],
   [
    "2026-11-27",
    563487.0,
@@ -1335,6 +1326,14 @@
    -1419467.0,
    57200.0,
    0.2164
+  ],
+  [
+   "2026-12-24",
+   -489806.0,
+   118617.0,
+   351612.0,
+   55000.0,
+   0.21559999999999999
   ]
  ],
  "tracked": true

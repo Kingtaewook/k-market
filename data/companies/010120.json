@@ -998,17 +998,17 @@
   ],
   [
    "2026-12-24",
-   156100.0
+   155800.0
   ]
  ],
  "price": {
-  "close": 156100.0,
-  "r1m": 0.34106529209621983,
-  "r3m": -0.24589371980676333,
-  "pos52": 0.26979591836734695,
+  "close": 155800.0,
+  "r1m": 0.338487972508591,
+  "r3m": -0.2473429951690821,
+  "pos52": 0.26857142857142857,
   "hi52": 335000.0,
   "lo52": 90000.0,
-  "vol20": 723555.1,
+  "vol20": 724086.6,
   "last_date": "2026-12-24"
  },
  "quarters": [
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 234150.0,
-  "per": 50.5,
-  "pbr": 9.25,
+  "market_cap_eok": 233700.0,
+  "per": 50.4,
+  "pbr": 9.23,
   "dividend_yield": 0.0039000000000000003,
   "roe": 0.20670000000000002,
   "debt_ratio": 1.4561000000000002,
   "op_margin": 0.1244,
-  "cns_per": 41.86,
+  "cns_per": 41.78,
   "cns_eps": 3729.0,
   "target": 253895.0,
   "recomm": 4.0
@@ -1074,28 +1074,6 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
-  {
-   "date": "2026-12-24",
-   "time": "18:35",
-   "title": "24일, 거래소 외국인 순매수상위에 전기,전자 업종 4종목",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=24%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EC%88%98%EC%83%81%EC%9C%84%EC%97%90%20%EC%A0%84%EA%B8%B0%2C%EC%A0%84%EC%9E%90%20%EC%97%85%EC%A2%85%204%EC%A2%85%EB%AA%A9",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "18:11",
-   "title": "LS일렉, 내년 청주 공장 다크팩토리 전환 나선다",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=LS%EC%9D%BC%EB%A0%89%2C%20%EB%82%B4%EB%85%84%20%EC%B2%AD%EC%A3%BC%20%EA%B3%B5%EC%9E%A5%20%EB%8B%A4%ED%81%AC%ED%8C%A9%ED%86%A0%EB%A6%AC%20%EC%A0%84%ED%99%98%20%EB%82%98%EC%84%A0%EB%8B%A4",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
   {
    "date": "2026-12-23",
    "time": null,
@@ -1106,39 +1084,6 @@
    "impact": "긍정",
    "auto": true,
    "kind": "공시"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "16:51",
-   "title": "전력기기:PJM 용량 경매: 재확인된 전력 인프라 투자 필요성",
-   "source": "한국투자증권",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A0%84%EB%A0%A5%EA%B8%B0%EA%B8%B0%3APJM%20%EC%9A%A9%EB%9F%89%20%EA%B2%BD%EB%A7%A4%3A%20%EC%9E%AC%ED%99%95%EC%9D%B8%EB%90%9C%20%EC%A0%84%EB%A0%A5%20%EC%9D%B8%ED%94%84%EB%9D%BC%20%ED%88%AC%EC%9E%90%20%ED%95%84%EC%9A%94%EC%84%B1",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "15:45",
-   "title": "엘에스일렉트릭 주식회사 (정정)단일판매ㆍ공급계약체결",
-   "source": "거래소 공시",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%98%EC%97%90%EC%8A%A4%EC%9D%BC%EB%A0%89%ED%8A%B8%EB%A6%AD%20%EC%A3%BC%EC%8B%9D%ED%9A%8C%EC%82%AC%20%28%EC%A0%95%EC%A0%95%29%EB%8B%A8%EC%9D%BC%ED%8C%90%EB%A7%A4%E3%86%8D%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD%EC%B2%B4%EA%B2%B0",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "13:22",
-   "title": "변압기부터 초고압케이블까지…일진전기, 쌍두마차 송?변전 일감 3조 돌파",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B3%80%EC%95%95%EA%B8%B0%EB%B6%80%ED%84%B0%20%EC%B4%88%EA%B3%A0%EC%95%95%EC%BC%80%EC%9D%B4%EB%B8%94%EA%B9%8C%EC%A7%80%E2%80%A6%EC%9D%BC%EC%A7%84%EC%A0%84%EA%B8%B0%2C%20%EC%8C%8D%EB%91%90%EB%A7%88%EC%B0%A8%20%EC%86%A1%3F%EB%B3%80%EC%A0%84%20%EC%9D%BC%EA%B0%90%203%EC%A1%B0%20%EB%8F%8C%ED%8C%8C",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "010120",
@@ -1160,14 +1105,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-26",
-   -20063.0,
-   8493.0,
-   13386.0,
-   113000.0,
-   0.1862
-  ],
   [
    "2026-11-27",
    154045.0,
@@ -1319,6 +1256,14 @@
    -27150.0,
    156600.0,
    0.1855
+  ],
+  [
+   "2026-12-24",
+   29218.0,
+   22615.0,
+   -51448.0,
+   155800.0,
+   0.1857
   ]
  ],
  "tracked": true

@@ -998,17 +998,17 @@
   ],
   [
    "2026-12-24",
-   57600.0
+   57500.0
   ]
  ],
  "price": {
-  "close": 57600.0,
-  "r1m": 0.12062256809338523,
-  "r3m": -0.19327731092436973,
-  "pos52": 0.09863672814755413,
+  "close": 57500.0,
+  "r1m": 0.11867704280155644,
+  "r3m": -0.19467787114845936,
+  "pos52": 0.09783480352846832,
   "hi52": 170000.0,
   "lo52": 45300.0,
-  "vol20": 438422.45,
+  "vol20": 439332.95,
   "last_date": "2026-12-24"
  },
  "quarters": [
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 37336.0,
-  "pbr": 12.25,
+  "market_cap_eok": 37271.0,
+  "pbr": 12.23,
   "roe": -0.17010000000000003,
   "debt_ratio": 0.3385,
   "op_margin": -0.8287,
   "target": 65333.0,
   "recomm": 3.67,
-  "cns_per": -72.27,
+  "cns_per": -72.15,
   "cns_eps": -797.0
  },
  "source": "네이버 증권",
@@ -1083,59 +1083,24 @@
    "auto": true
   },
   {
-   "date": "2026-12-24",
-   "time": "14:27",
-   "title": "넥스트레이드, 내년 1분기 거래종목 630개로 확대…카카오 등 90개 편입",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%84%A5%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%93%9C%2C%20%EB%82%B4%EB%85%84%201%EB%B6%84%EA%B8%B0%20%EA%B1%B0%EB%9E%98%EC%A2%85%EB%AA%A9%20630%EA%B0%9C%EB%A1%9C%20%ED%99%95%EB%8C%80%E2%80%A6%EC%B9%B4%EC%B9%B4%EC%98%A4%20%EB%93%B1%2090%EA%B0%9C%20%ED%8E%B8%EC%9E%85",
+   "date": "2026-12-18",
+   "time": "17:36",
+   "title": "우리금융캐피탈, 두산로보틱스와 맞손…로봇 전용 금융상품 선봬",
+   "source": "SBS Biz",
+   "summary": "우리금융캐피탈이 두산로보틱스와 손잡고 기업의 로봇 도입에 따른 초기 투자 부담을 낮추기 위한 전용 금융상품을 선보입니다. 우리금융캐피탈은 어제(17일) 서울 역삼동 본사에서 두산로보틱스와 로봇 도입 금융 지원을 위한 업무협약을 체결했다고...",
+   "url": "https://n.news.naver.com/mnews/article/374/0000550262",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
+   "auto": true
   },
   {
-   "date": "2026-12-24",
-   "time": "14:07",
-   "title": "넥스트레이드, 내달 거래종목 630개로 확대…카카오 등 신규 편입",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%84%A5%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%93%9C%2C%20%EB%82%B4%EB%8B%AC%20%EA%B1%B0%EB%9E%98%EC%A2%85%EB%AA%A9%20630%EA%B0%9C%EB%A1%9C%20%ED%99%95%EB%8C%80%E2%80%A6%EC%B9%B4%EC%B9%B4%EC%98%A4%20%EB%93%B1%20%EC%8B%A0%EA%B7%9C%20%ED%8E%B8%EC%9E%85",
+   "date": "2026-12-14",
+   "time": "14:19",
+   "title": "\"두산로보틱스, 내년 추가 자금 조달 가능성\"…이유 봤더니",
+   "source": "한국경제TV",
+   "summary": "두산로보틱스가 이어지는 적자에 공모자금도 60% 넘게 집행해 내년에는 추가 자금 조달이 필요할 수 있다는 분석이 나왔다. 14일 유안타증권의 두산그룹 신용분석 보고서에 따르면 두산로보틱스는 2023년 상장으로 조달한 4212억원 가운데 올해 9월...",
+   "url": "https://n.news.naver.com/mnews/article/215/0001276108",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "11:35",
-   "title": "코스피 상승률 상위 20종목(직전 30분 기준)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%83%81%EC%8A%B9%EB%A5%A0%20%EC%83%81%EC%9C%84%2020%EC%A2%85%EB%AA%A9%28%EC%A7%81%EC%A0%84%2030%EB%B6%84%20%EA%B8%B0%EC%A4%80%29",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "08:30",
-   "title": "HT로보틱스, 휴머노이드 부품 공급 본격화…4분기 매출 50억 목표",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=HT%EB%A1%9C%EB%B3%B4%ED%8B%B1%EC%8A%A4%2C%20%ED%9C%B4%EB%A8%B8%EB%85%B8%EC%9D%B4%EB%93%9C%20%EB%B6%80%ED%92%88%20%EA%B3%B5%EA%B8%89%20%EB%B3%B8%EA%B2%A9%ED%99%94%E2%80%A64%EB%B6%84%EA%B8%B0%20%EB%A7%A4%EC%B6%9C%2050%EC%96%B5%20%EB%AA%A9%ED%91%9C",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "10:16",
-   "title": "[장중수급포착] 두산로보틱스, 외국인 5일 연속 순매수행진... 주가 +1.23%",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20%EB%91%90%EC%82%B0%EB%A1%9C%EB%B3%B4%ED%8B%B1%EC%8A%A4%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%205%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%88%9C%EB%A7%A4%EC%88%98%ED%96%89%EC%A7%84...%20%EC%A3%BC%EA%B0%80%20%2B1.23%25",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
+   "auto": true
   }
  ],
  "code": "454910",
@@ -1175,14 +1140,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-26",
-   -49896.0,
-   106888.0,
-   -57054.0,
-   52000.0,
-   0.044500000000000005
-  ],
   [
    "2026-11-27",
    32937.0,
@@ -1334,6 +1291,14 @@
    -10233.0,
    58000.0,
    0.0421
+  ],
+  [
+   "2026-12-24",
+   36411.0,
+   -35696.0,
+   4850.0,
+   57500.0,
+   0.042699999999999995
   ]
  ],
  "tracked": true

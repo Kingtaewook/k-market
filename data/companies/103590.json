@@ -998,17 +998,17 @@
   ],
   [
    "2026-12-24",
-   62400.0
+   62600.0
   ]
  ],
  "price": {
-  "close": 62400.0,
-  "r1m": 0.18406072106261862,
-  "r3m": -0.23716381418092913,
-  "pos52": 0.19831223628691982,
+  "close": 62600.0,
+  "r1m": 0.18785578747628073,
+  "r3m": -0.23471882640586794,
+  "pos52": 0.20018752930145337,
   "hi52": 147900.0,
   "lo52": 41250.0,
-  "vol20": 401474.25,
+  "vol20": 401758.1,
   "last_date": "2026-12-24"
  },
  "quarters": [
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 29756.0,
-  "per": 18.09,
-  "pbr": 4.25,
+  "market_cap_eok": 29851.0,
+  "per": 18.15,
+  "pbr": 4.26,
   "dividend_yield": 0.008,
   "roe": 0.2608,
   "debt_ratio": 1.4011000000000002,
   "op_margin": 0.10980000000000001,
-  "cns_per": 16.06,
+  "cns_per": 16.11,
   "cns_eps": 3885.0,
   "target": 112600.0,
   "recomm": 4.0
@@ -1083,61 +1083,6 @@
    "url": "https://n.news.naver.com/mnews/article/011/0004695875",
    "impact": "중립",
    "auto": true
-  },
-  {
-   "date": "2026-12-22",
-   "time": "11:00",
-   "title": "\"정부 믿고 수천억 투자했는데\"…호남 반도체에 발목 잡힌 '전선 업계'",
-   "source": "딜사이트",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%22%EC%A0%95%EB%B6%80%20%EB%AF%BF%EA%B3%A0%20%EC%88%98%EC%B2%9C%EC%96%B5%20%ED%88%AC%EC%9E%90%ED%96%88%EB%8A%94%EB%8D%B0%22%E2%80%A6%ED%98%B8%EB%82%A8%20%EB%B0%98%EB%8F%84%EC%B2%B4%EC%97%90%20%EB%B0%9C%EB%AA%A9%20%EC%9E%A1%ED%9E%8C%20%27%EC%A0%84%EC%84%A0%20%EC%97%85%EA%B3%84%27",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-17",
-   "time": "09:02",
-   "title": "일진전기(103590) +3.17%, LS +3.41%, 가온전선 +2.55%, LS에코에너지 +1.96%, 대한전선 +2.21%",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%BC%EC%A7%84%EC%A0%84%EA%B8%B0%28103590%29%20%2B3.17%25%2C%20LS%20%2B3.41%25%2C%20%EA%B0%80%EC%98%A8%EC%A0%84%EC%84%A0%20%2B2.55%25%2C%20LS%EC%97%90%EC%BD%94%EC%97%90%EB%84%88%EC%A7%80%20%2B1.96%25%2C",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "16:32",
-   "title": "일진전기, 주식등의 대량보유자 소유주식수 변동",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%BC%EC%A7%84%EC%A0%84%EA%B8%B0%2C%20%EC%A3%BC%EC%8B%9D%EB%93%B1%EC%9D%98%20%EB%8C%80%EB%9F%89%EB%B3%B4%EC%9C%A0%EC%9E%90%20%EC%86%8C%EC%9C%A0%EC%A3%BC%EC%8B%9D%EC%88%98%20%EB%B3%80%EB%8F%99",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "10:01",
-   "title": "일진전기(주) 주주명부폐쇄기간 또는 기준일 설정",
-   "source": "거래소 공시",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%BC%EC%A7%84%EC%A0%84%EA%B8%B0%28%EC%A3%BC%29%20%EC%A3%BC%EC%A3%BC%EB%AA%85%EB%B6%80%ED%8F%90%EC%87%84%EA%B8%B0%EA%B0%84%20%EB%98%90%EB%8A%94%20%EA%B8%B0%EC%A4%80%EC%9D%BC%20%EC%84%A4%EC%A0%95",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "08:00",
-   "title": "\"연 5.2%부터\" DSR무관하게 대출가능한 『씽크풀스탁론』",
-   "source": "딜사이트",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%22%EC%97%B0%205.2%25%EB%B6%80%ED%84%B0%22%20DSR%EB%AC%B4%EA%B4%80%ED%95%98%EA%B2%8C%20%EB%8C%80%EC%B6%9C%EA%B0%80%EB%8A%A5%ED%95%9C%20%E3%80%8E%EC%94%BD%ED%81%AC%ED%92%80%EC%8A%A4%ED%83%81%EB%A1%A0%E3%80%8F",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "103590",
@@ -1177,14 +1122,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-26",
-   9311.0,
-   7503.0,
-   -16729.0,
-   51000.0,
-   0.09449999999999999
-  ],
   [
    "2026-11-27",
    68798.0,
@@ -1336,6 +1273,14 @@
    -13626.0,
    63200.0,
    0.075
+  ],
+  [
+   "2026-12-24",
+   -12756.0,
+   3761.0,
+   8796.0,
+   62600.0,
+   0.0747
   ]
  ],
  "tracked": true
