@@ -3516,8 +3516,9 @@
     }
     return head + body;
   }
-  // ------------------------------------------------------------ 매매 루틴 (#/routine, 2026-12-25)
-  // 수급 매매 전략 보고서 요약 + 「돈·수·자·손」 당일 체크리스트·한 줄 복기 (이 기기에 날짜별 저장)
+  // ------------------------------------------------------------ 매매 루틴 (#/routine, 2026-12-25 · v49 2026-12-26)
+  // 수급 매매 전략 보고서 요약 + 「돈·수·자·손」·하루 시황 루틴(핸드레이크)·15:00~15:20 종가베팅(뉴하트) 체크리스트
+  // + 한 줄 복기 (이 기기에 날짜별 저장 — 기존 km-routine-v1 의 c 에 키만 더한다)
   const RT_KEY = "km-routine-v1";
   const RT_DAYS = ["일", "월", "화", "수", "목", "금", "토"];
   const RT_STEPS = [
@@ -3526,6 +3527,21 @@
     { k: "ja", s: "자", t: "자리가 아니면 안 산다", d: "급등 추격 금지 · 눌림목(5·10·20일선, 3선 B1~B3)에서 분할 진입" },
     { k: "son", s: "손", t: "들어가기 전에 나갈 선부터 긋는다", d: "기준봉 저가·지지선 이탈 손절 · 조건 없으면 쉬기" },
   ];
+  // v49 — 핸드레이크 하루 시황 루틴 (07:00 → 마감)
+  const RT_SIHWANG = [
+    { k: "si1", when: "07:00", t: "해외 스캔 (1~2분)", d: "인베스팅닷컴·키움 해외주식 — 빅테크·반도체·원전·바이오 + 나스닥 흐름" },
+    { k: "si2", when: "08:00", t: "전 시나리오", d: "장전뉴스(삼프로TV 등) 보고 오늘 주도 섹터 1~2개 시나리오 작성" },
+    { k: "si3", when: "장중", t: "장중 모니터링", d: "연합뉴스·핵심 텔레그램 1~2곳 속보 + 수급·프로그램만 확인" },
+    { k: "si4", when: "마감", t: "마감·주간 점검", d: "매매일지 핵심 1줄 + 마감 시황 교차검증 · 주간 테마 일정(CB·유상증자·정부 정책)" },
+  ];
+  // v49 — 뉴하트 15:00~15:20 종가베팅(종배) 체크
+  const RT_JONGBAE = [
+    { k: "jb1", t: "대장주 확인", d: "실시간 거래대금 1~2위 섹터 대장주인가? (2등주·신규주 배제)" },
+    { k: "jb2", t: "2회 돈 유입", d: "오전 급등 후 버티고, 오후에 거래대금이 재유입됐는가?" },
+    { k: "jb3", t: "신고가 · 비중 조절", d: "일봉 신고가 돌파면 비중↑, 아니면 비중↓ (미수·신용 금지)" },
+    { k: "jb4", t: "데드라인 · 익절 계획", d: "15:00~15:20 진입 · 다음날 돌파 추격 구간 +2~4% 익절 기준 설정" },
+  ];
+  const RT_COUNTS = { don: RT_STEPS.map((s) => s.k), sihwang: RT_SIHWANG.map((s) => s.k), jongbae: RT_JONGBAE.map((s) => s.k) };
   const rtDay = () => new Date(Date.now() + 9 * 3600000).toISOString().slice(0, 10);
   const rtFmtDay = (iso) => { const [y, m, d] = iso.split("-").map(Number); const w = RT_DAYS[new Date(Date.UTC(y, m - 1, d)).getUTCDay()]; return `${m}/${d} (${w})`; };
   function rtLoad() { try { const o = JSON.parse(localStorage.getItem(RT_KEY) || "{}"); return o && typeof o === "object" && !Array.isArray(o) ? o : {}; } catch { return {}; } }
@@ -3538,22 +3554,31 @@
     if (!days.length) return `<div class="rt-empty muted">아직 남긴 복기가 없어요. 오늘 한 줄부터 적어 보세요.</div>`;
     return `<div class="rt-recent">${days.map((k) => `<div class="rt-recent-row${k === rtDay() ? " today" : ""}"><span class="rt-recent-d num">${rtFmtDay(k)}${k === rtDay() ? " · 오늘" : ""}</span><p>${esc(all[k].memo)}</p></div>`).join("")}</div>`;
   }
+  // 체크 항목 한 줄 — don: 글자(돈·수·자·손) / when: 시간(07:00·08:00·장중·마감) / num: 번호(1~4)
+  function rtChecklist(list, checks, kind) {
+    return list.map((s, i) => {
+      const badge = kind === "when" ? `<span class="rt-time">${esc(s.when)}</span>` : `<span class="rt-letter">${kind === "don" ? esc(s.s) : i + 1}</span>`;
+      const title = kind === "don" ? `${i + 1}. ${esc(s.t)}` : esc(s.t);
+      return `<label class="rt-item${kind === "when" ? " rt-when" : ""}${checks[s.k] ? " done" : ""}" data-rt-item="${s.k}">
+        <input type="checkbox" data-rtc="${s.k}" ${checks[s.k] ? "checked" : ""} aria-label="${esc(s.t)} 확인">
+        <span class="rt-box" aria-hidden="true"></span>
+        ${badge}
+        <span class="rt-txt"><b>${title}</b><span>${esc(s.d)}</span></span>
+      </label>`;
+    }).join("");
+  }
   function pageRoutine() {
     const today = rtDay(), all = rtLoad(), rec = all[today] || { c: {}, memo: "" }, checks = rec.c || {};
-    const done = RT_STEPS.filter((s) => checks[s.k]).length;
-    const stepHtml = RT_STEPS.map((s, i) => `<label class="rt-item${checks[s.k] ? " done" : ""}" data-rt-item="${s.k}">
-        <input type="checkbox" data-rtc="${s.k}" ${checks[s.k] ? "checked" : ""} aria-label="${s.s} 확인">
-        <span class="rt-box" aria-hidden="true"></span>
-        <span class="rt-letter">${s.s}</span>
-        <span class="rt-txt"><b>${i + 1}. ${esc(s.t)}</b><span>${esc(s.d)}</span></span>
-      </label>`).join("");
+    const doneOf = (sec) => RT_COUNTS[sec].filter((k) => checks[k]).length;
+    const done = doneOf("don"), doneSi = doneOf("sihwang"), doneJb = doneOf("jongbae");
+    const stepHtml = rtChecklist(RT_STEPS, checks, "don");
     const acc = (title, sub, body) => `<details class="rt-acc"><summary><span>${title}</span>${sub ? `<span class="rt-acc-sub">${sub}</span>` : ""}</summary><div class="rt-acc-b">${body}</div></details>`;
     const fields = ["일자", "종가", "등락(대비)", "거래대금", "외국인", "기관계", "연기금등", "투신", "사모펀드", "개인"];
     const dimFields = ["금융투자", "기타금융", "은행", "내외국인", "거래량"];
     const memo = String(rec.memo || "");
-    return `<div class="page-head"><div><h1>매매 루틴</h1><p class="lede">「돈 · 수 · 자 · 손」 네 글자로 익히는 하루 매매 루틴. 급할 때도 이 순서대로만 확인해요.</p></div><span class="rt-date">${rtFmtDay(today)} 기준</span></div>
+    return `<div class="page-head"><div><h1>매매 루틴</h1><p class="lede">「돈 · 수 · 자 · 손」 수급 판단에 하루 <b>시황 루틴</b>과 <b>15:00~15:20 종가베팅</b> 체크를 더했어요. 급할 때도 이 순서대로만 확인해요.</p></div><span class="rt-date">${rtFmtDay(today)} 기준</span></div>
     <div class="card section" id="rt-check">
-      <div class="card-head"><div><h2>오늘의 「돈 · 수 · 자 · 손」 체크</h2><div class="muted" style="font-size:12.5px">장 시작 전·장중·마감 뒤에 한 번씩만 확인하고 체크하세요.</div></div><span class="rt-prog"><b class="num" data-rt-progress>${done} / 4</b></span></div>
+      <div class="card-head"><div><h2>오늘의 「돈 · 수 · 자 · 손」 체크</h2><div class="muted" style="font-size:12.5px">장 시작 전·장중·마감 뒤에 한 번씩만 확인하고 체크하세요.</div></div><span class="rt-prog"><b class="num" data-rt-progress="don">${done} / 4</b></span></div>
       <div class="rt-list">${stepHtml}</div>
       <div class="rt-memo-row" style="margin-top:12px"><span class="muted" id="rt-prog-note">${done === 4 ? "오늘 네 가지 모두 확인했어요. 이제 알림 온 가격만 보면 돼요." : done === 0 ? "위에서부터 하나씩 확인해 보세요." : "남은 항목을 하나씩 확인해 보세요."}</span><button class="btn sm" id="rt-reset" type="button">오늘 체크 초기화</button></div>
       <div class="rt-steps3">
@@ -3562,6 +3587,17 @@
         <div class="rt-step"><b>마감 10분</b><span>오늘 수급 체크 + 한 줄 복기 (원칙 지켰나?)</span></div>
       </div>
       <div class="rt-chant"><small>한 줄 암기</small>돈 없는 건 안 보고, 가짜 수급 거르고, 급등은 보내주고, 선 깨지면 나온다.</div>
+    </div>
+    <div class="card section" id="rt-sihwang">
+      <div class="card-head"><div><h2>시황 루틴</h2><div class="rt-sub">핸드레이크 · 07:00부터 마감까지 하루 네 번만 확인</div></div><span class="rt-prog"><b class="num" data-rt-progress="sihwang">${doneSi} / 4</b></span></div>
+      <div class="rt-list">${rtChecklist(RT_SIHWANG, checks, "when")}</div>
+      <div class="rt-foot"><p class="rt-src">영상 출처 · <a href="https://www.youtube.com/watch?v=rOkHKzJBdWE" target="_blank" rel="noopener noreferrer">핸드레이크 하루 시황 루틴</a></p><button class="btn sm" type="button" data-rt-reset="sihwang">오늘 초기화</button></div>
+    </div>
+    <div class="card section" id="rt-jongbae">
+      <div class="card-head"><div><h2>15:00~15:20 종가베팅 체크</h2><div class="rt-sub">뉴하트 · 타점보다 어떤 종목인지가 먼저</div></div><span class="rt-prog"><b class="num" data-rt-progress="jongbae">${doneJb} / 4</b></span></div>
+      <div class="rt-rule"><span class="rt-ban">3시 이전 금지</span><span>진입은 <b>15:00~15:20</b> · 특히 <b>15:19</b> 안에서만</span></div>
+      <div class="rt-list">${rtChecklist(RT_JONGBAE, checks, "num")}</div>
+      <div class="rt-foot"><p class="rt-src">영상 출처 · <a href="https://www.youtube.com/watch?v=k1LrbQq4kDE" target="_blank" rel="noopener noreferrer">뉴하트 종가베팅</a> · <a href="https://www.youtube.com/watch?v=VhXWiuRA87Q" target="_blank" rel="noopener noreferrer">파동 갈고리</a></p><button class="btn sm" type="button" data-rt-reset="jongbae">오늘 초기화</button></div>
     </div>
     <div class="card section" id="rt-memo-card">
       <div class="card-head"><div><h2>한 줄 복기</h2><div class="muted" style="font-size:12.5px">장 마감 뒤 오늘 원칙을 지켰는지 한 문장으로 남겨요. 날짜별로 이 기기에 저장돼요.</div></div></div>
@@ -3592,6 +3628,11 @@
       </div>
       <p class="rt-note">수급은 '방향과 신뢰도'를 거르는 필터지, 단독 진입 버튼이 아니에요. 기존 K-Market의 황금봉·3선 타점(B1~B3)과 겹칠 때만 비중을 싣는 게 가장 안전해요. 참고용 정보이며 매수·매도 권유가 아니에요.</p>
     </div>
+    <div class="card section" id="rt-ref">
+      <div class="card-head"><div><h2>참고 노트</h2><div class="rt-sub">영상에서 메모한 두 가지 · 눌러서 펼치기</div></div></div>
+      ${acc("혼마 · 종배 시간 확장", "NXT 19:50", `<ul><li><b>NXT(대체거래소) 19:50</b>과 <b>나스닥 선물</b>까지 확인하고 종배를 확정해요.</li><li>이유 없이 다음날 <b>동시호가 시장가 투매 금지</b> — 수익을 깎는 습관이에요.</li></ul><p class="rt-src">영상 출처 · <a href="https://www.youtube.com/watch?v=fNfdcKukETc" target="_blank" rel="noopener noreferrer">혼마 · 종가베팅 정형화</a></p>`)}
+      ${acc("핸드레이크 · 반등·눌림 참고", "4등분선 · 20엔벨로프", `<ul><li>하락장 초입은 <b>1칸 반등</b>, 과대낙폭은 <b>2칸 반등</b>에서 정리해요 (4등분선).</li><li>첫 <b>20엔벨로프 지지선</b>에서 분할 매수.</li><li>계좌 손실은 항상 <b>-20% 이내</b>로 관리해요.</li></ul><p class="rt-src">영상 출처 · <a href="https://www.youtube.com/watch?v=V8V85M_Y6DY" target="_blank" rel="noopener noreferrer">핸드레이크 눌림매매</a> · <a href="https://www.youtube.com/watch?v=rOkHKzJBdWE" target="_blank" rel="noopener noreferrer">하루 시황 루틴</a></p>`)}
+    </div>
     <div class="card section" id="rt-links">
       <div class="card-head"><h2>바로 가기</h2></div>
       <div class="rt-links">
@@ -3599,17 +3640,21 @@
         <a class="rt-link" href="#/entry"><b>타점</b><span>3선(B1~B3) 존 포착 미니 게이지</span><span class="rt-go">열기 →</span></a>
         <a class="rt-link" href="#/history"><b>알림 내역</b><span>5분봉 황금봉 시간순 기록</span><span class="rt-go">열기 →</span></a>
         <a class="rt-link" href="#/golden"><b>황금봉</b><span>일봉·60분·5분봉 황금봉</span><span class="rt-go">열기 →</span></a>
+        <a class="rt-link rt-link-wide" href="#/sim"><b>시뮬레이터</b><span>내일 3선·엔벨로프 가격 · 분할매수·손절·4등분선 손익 계산</span><span class="rt-go">열기 →</span></a>
       </div>
     </div>`;
   }
   function wireRoutine() {
+    const noteFor = (done) => (done === 4 ? "오늘 네 가지 모두 확인했어요. 이제 알림 온 가격만 보면 돼요." : done === 0 ? "위에서부터 하나씩 확인해 보세요." : "남은 항목을 하나씩 확인해 보세요.");
     const paint = () => {
       const all = rtLoad(), rec = all[rtDay()] || {}, checks = rec.c || {};
-      const done = RT_STEPS.filter((s) => checks[s.k]).length;
-      const bar = document.querySelector("[data-rt-progress]");
-      if (bar) { bar.textContent = `${done} / 4`; bar.closest(".rt-prog")?.classList.toggle("all", done === 4); }
+      Object.keys(RT_COUNTS).forEach((sec) => {
+        const keys = RT_COUNTS[sec], done = keys.filter((k) => checks[k]).length;
+        const bar = document.querySelector(`[data-rt-progress="${sec}"]`);
+        if (bar) { bar.textContent = `${done} / ${keys.length}`; bar.closest(".rt-prog")?.classList.toggle("all", done === keys.length); }
+      });
       const note = document.getElementById("rt-prog-note");
-      if (note) note.textContent = done === 4 ? "오늘 네 가지 모두 확인했어요. 이제 알림 온 가격만 보면 돼요." : done === 0 ? "위에서부터 하나씩 확인해 보세요." : "남은 항목을 하나씩 확인해 보세요.";
+      if (note) note.textContent = noteFor(RT_COUNTS.don.filter((k) => checks[k]).length);
     };
     document.querySelectorAll("[data-rtc]").forEach((el) => el.addEventListener("change", () => {
       const all = rtLoad(), day = rtDay(), rec = all[day] || { c: {}, memo: "" };
@@ -3618,12 +3663,19 @@
       el.closest(".rt-item")?.classList.toggle("done", el.checked);
       paint();
     }));
-    document.getElementById("rt-reset")?.addEventListener("click", () => {
+    // 섹션별 초기화 — 그 섹션 키만 지운다 (다른 체크·복기 메모는 그대로)
+    const resetSec = (sec) => {
+      const keys = RT_COUNTS[sec]; if (!keys) return;
       const all = rtLoad(), day = rtDay(), rec = all[day] || { c: {}, memo: "" };
-      rec.c = {}; all[day] = rec; rtSave(all);
-      document.querySelectorAll("[data-rtc]").forEach((el) => { el.checked = false; el.closest(".rt-item")?.classList.remove("done"); });
-      paint(); alertBox("오늘 체크를 초기화했어요. 복기 메모는 그대로 남아 있어요.");
-    });
+      rec.c = rec.c || {}; keys.forEach((k) => delete rec.c[k]);
+      if (rec.memo || Object.values(rec.c).some(Boolean)) all[day] = rec; else delete all[day];
+      rtSave(all);
+      document.querySelectorAll("[data-rtc]").forEach((el) => { if (keys.includes(el.dataset.rtc)) { el.checked = false; el.closest(".rt-item")?.classList.remove("done"); } });
+      paint();
+      alertBox(sec === "don" ? "오늘 체크를 초기화했어요. 복기 메모는 그대로 남아 있어요." : sec === "sihwang" ? "시황 루틴 체크를 초기화했어요." : "종가베팅 체크를 초기화했어요.");
+    };
+    document.getElementById("rt-reset")?.addEventListener("click", () => resetSec("don"));
+    document.querySelectorAll("[data-rt-reset]").forEach((b) => b.addEventListener("click", () => resetSec(b.dataset.rtReset)));
     const ta = document.getElementById("rt-memo"), st = document.getElementById("rt-memo-state"), cnt = document.getElementById("rt-memo-count");
     ta?.addEventListener("input", () => { if (cnt) cnt.textContent = String(ta.value.length); });
     const saveMemo = () => {
@@ -3638,6 +3690,230 @@
     document.getElementById("rt-memo-save")?.addEventListener("click", saveMemo);
     ta?.addEventListener("keydown", (e) => { if (e.key === "Enter" && (e.ctrlKey || e.metaKey)) { e.preventDefault(); saveMemo(); } });
     paint();
+  }
+  // ------------------------------------------------------------ 시뮬레이터 (#/sim, v49 2026-12-26)
+  // ① 내일 B1~B3·20 엔벨로프 가격(가정 종가) ② 분할매수 평단·손절·익절 ③ 4등분선 반등
+  // data/*.json 에는 일봉 5·10·20 종가 원본이 없어, 내일 이평선은 (오늘 이평선 × (N-1) + 가정 종가) / N 근사로 계산한다.
+  // 입력값은 이 기기에만 저장한다 (km-sim-v1 · km-routine-v1 과 분리).
+  const SIM_KEY = "km-sim-v1";
+  const SIM_W = { "3:3:4": [0.3, 0.3, 0.4], "5:5": [0.5, 0.5, 0], "100": [1, 0, 0] };
+  const SIM_SCN = [-10, -5, -3, 0, 3, 5, 10];
+  const SIM_DEF = { code: "", name: "", price: 0, ma5: 0, ma10: 0, ma20: 0, scn: 0, budget: 1000000, ratio: "3:3:4", b1: 0, b2: 0, b3: 0, high: 0, low: 0 };
+  // 처음 열었을 때 빈 입력칸 대신 보여 주는 예시 값 — 종목을 고르면 실제 값으로 바뀐다
+  const SIM_EX = { ...SIM_DEF, price: 10000, ma5: 9700, ma10: 9400, ma20: 9100, b1: 9700, b2: 9400, b3: 9100, high: 12000, low: 8000 };
+  let SIM = null;
+  const simN = (v) => { const n = typeof v === "number" ? v : parseFloat(String(v ?? "").replace(/,/g, "")); return isFinite(n) ? n : 0; };
+  function simLoad() {
+    try { const o = JSON.parse(localStorage.getItem(SIM_KEY) || "null"); return o && typeof o === "object" && !Array.isArray(o) ? { ...SIM_EX, ...o } : { ...SIM_EX }; } catch { return { ...SIM_EX }; }
+  }
+  const simGet = () => (SIM || (SIM = simLoad()));
+  const simSave = (s) => { try { localStorage.setItem(SIM_KEY, JSON.stringify(s)); } catch {} };
+  const simVal = (v) => (simN(v) > 0 ? String(simN(v)) : "");
+  const simAsOf = () => { const a = ENTRY && typeof ENTRY === "object" ? String(ENTRY.as_of || "") : ""; return a ? `${Number(a.slice(5, 7))}/${Number(a.slice(8, 10))} 기준` : ""; };
+
+  // 종목을 고르면 현재가·5/10/20일선(entry.json 일봉 이평선)·52주 고저가로 채운다
+  function simPickStock(code) {
+    const r = LMAP[code] || LIST.find((x) => x[1] === code) || [code, code, "", ""];
+    const p = priceOf(code), it = entryByCode()?.get(code) || null, m = it?.daily_ma || null;
+    const price = isNum(p.close) ? p.close : 0;
+    const s = simGet();
+    Object.assign(s, {
+      code, name: r[0], price,
+      ma5: isNum(m?.ma5) ? m.ma5 : 0, ma10: isNum(m?.ma10) ? m.ma10 : 0, ma20: isNum(m?.ma20) ? m.ma20 : 0,
+      b1: isNum(m?.ma5) ? m.ma5 : price, b2: isNum(m?.ma10) ? m.ma10 : Math.round(price * 0.97), b3: isNum(m?.ma20) ? m.ma20 : Math.round(price * 0.94),
+      high: isNum(p.hi52) ? p.hi52 : 0, low: isNum(p.lo52) ? p.lo52 : 0,
+    });
+    simSave(s);
+    return s;
+  }
+
+  function simCalc(s) {
+    const price = simN(s.price), scn = simN(s.scn), close = price > 0 ? price * (1 + scn / 100) : 0;
+    const ma = { b1: simN(s.ma5), b2: simN(s.ma10), b3: simN(s.ma20) };
+    const nb = { b1: ma.b1 > 0 && close > 0 ? (ma.b1 * 4 + close) / 5 : 0, b2: ma.b2 > 0 && close > 0 ? (ma.b2 * 9 + close) / 10 : 0, b3: ma.b3 > 0 && close > 0 ? (ma.b3 * 19 + close) / 20 : 0 };
+    nb.env = nb.b3 > 0 ? nb.b3 * 0.8 : 0;
+    const W = SIM_W[s.ratio] || SIM_W["3:3:4"], bud = Math.max(0, simN(s.budget));
+    let qty = 0, spend = 0;
+    const legs = [simN(s.b1), simN(s.b2), simN(s.b3)].map((p, i) => {
+      const q = W[i] > 0 && p > 0 ? Math.floor((bud * W[i]) / p) : 0, sp = q * p;
+      qty += q; spend += sp;
+      return { n: i + 1, w: W[i], p, q, sp };
+    });
+    return { price, scn, close, ma, nb, bud, W, legs, qty, spend, avg: qty > 0 ? spend / qty : 0, cash: bud - spend };
+  }
+
+  function simPriceHTML(c) {
+    if (!(c.close > 0)) return `<div class="sim-empty">종목을 고르거나 ‘기준 값 직접 입력’에 현재가를 넣으면 바로 계산돼요.</div>`;
+    const d = (v) => (v > 0 ? pct(v / c.price - 1, 1) : "–");
+    const row = (label, v, extra = "") => `<tr${extra}><td>${label}</td><td class="num r">${v > 0 ? `<b>${won(v)}원</b>` : "–"}</td><td class="num r ${v > 0 ? cls(v / c.price - 1) : ""}">${d(v)}</td></tr>`;
+    const missing = !(c.ma.b1 > 0 && c.ma.b2 > 0 && c.ma.b3 > 0);
+    const asof = simAsOf();
+    return `<table class="sim-t">
+      <thead><tr><th>내일 기준</th><th class="r">내일 값</th><th class="r">현재가 대비</th></tr></thead>
+      <tbody>
+        <tr><td>가정 종가 <span class="sim-sub">${c.scn > 0 ? "+" : ""}${c.scn}%</span></td><td class="num r"><b>${won(c.close)}원</b></td><td class="num r ${cls(c.scn / 100)}">${pct(c.scn / 100, 1)}</td></tr>
+        ${row("B1 · 5일선", c.nb.b1)}
+        ${row("B2 · 10일선", c.nb.b2)}
+        ${row("B3 · 20일선", c.nb.b3)}
+        ${row(`20 엔벨로프 <span class="sim-sub">B3×0.8</span>`, c.nb.env, ` class="sim-env"`)}
+      </tbody></table>
+      <p class="sim-base">오늘 기준 · 현재가 <b class="num">${won(c.price)}원</b> · 5일선 <b class="num">${c.ma.b1 > 0 ? won(c.ma.b1) : "–"}</b> · 10일선 <b class="num">${c.ma.b2 > 0 ? won(c.ma.b2) : "–"}</b> · 20일선 <b class="num">${c.ma.b3 > 0 ? won(c.ma.b3) : "–"}</b>${asof ? ` · 이평선 ${asof}` : ""}</p>
+      ${missing ? `<p class="sim-miss">이 종목은 5·10·20일선 자료가 없어요. 위 <b>기준 값 직접 입력</b>에 넣으면 3선·엔벨로프가 계산돼요.</p>` : ""}`;
+  }
+
+  function simResultHTML(c) {
+    const ok = c.qty > 0;
+    return `<div class="sim-stats">
+      <div class="sim-stat"><span>평단가</span><b class="num" data-sim-out="avg">${ok ? `${won(c.avg)}원` : "–"}</b></div>
+      <div class="sim-stat"><span>총 매수 수량</span><b class="num" data-sim-out="qty">${ok ? `${c.qty.toLocaleString("ko-KR")}주` : "–"}</b></div>
+      <div class="sim-stat"><span>실투입금</span><b class="num" data-sim-out="spend">${ok ? `${won(c.spend)}원` : "–"}</b></div>
+      <div class="sim-stat"><span>잔여 현금</span><b class="num" data-sim-out="cash">${ok ? `${won(c.cash)}원` : "–"}</b></div>
+    </div>
+    <div class="sim-legs">${c.legs.map((l) => `<span class="sim-leg${l.q > 0 ? "" : " off"}"><i>${l.n}차</i>${l.w > 0 ? `${Math.round(l.w * 100)}%` : "미사용"}${l.q > 0 ? ` · ${l.q}주` : " · 0주"}</span>`).join("")}</div>`;
+  }
+
+  function simExitHTML(c) {
+    const ok = c.qty > 0;
+    const tbl = (rows) => `<div class="table-wrap sim-tw"><table class="sim-t">
+      <thead><tr><th>기준</th><th class="r">가격</th><th class="r">손익(원)</th></tr></thead>
+      <tbody>${rows.map(([label, p]) => {
+        const px = c.avg * (1 + p / 100), pl = c.spend * (p / 100);
+        return `<tr><td>${label}</td><td class="num r">${ok ? `${won(px)}원` : "–"}</td><td class="num r ${ok ? (p < 0 ? "down" : "up") : ""}">${ok ? signWon(pl) : "–"}</td></tr>`;
+      }).join("")}</tbody></table></div>`;
+    return `<div class="sim-tables">
+      <div><h3 class="sim-h3">손절 시뮬레이션</h3>${tbl([["−5%", -5], [`−7% <span class="sim-sub">버저비터 익일</span>`, -7], [`−20% <span class="sim-sub">핸드레이크 상한</span>`, -20]])}</div>
+      <div><h3 class="sim-h3">목표 · 익절 시뮬레이션</h3>${tbl([[`+3% <span class="sim-sub">뉴하트 2~4%</span>`, 3], [`+10% <span class="sim-sub">버저비터 목표</span>`, 10], ["+20%", 20]])}</div>
+    </div>`;
+  }
+
+  function sim4qHTML(s, c) {
+    const hi = simN(s.high), lo = simN(s.low);
+    if (!(hi > 0 && lo > 0 && hi > lo)) return `<div class="sim-empty">고점·저점을 넣으면 1칸(25%)·2칸(50%) 반등 가격이 나와요.</div>`;
+    const rng = hi - lo, q1 = lo + rng * 0.25, q2 = lo + rng * 0.5, ok = c.qty > 0;
+    const r1 = ok ? q1 / c.avg - 1 : null, r2 = ok ? q2 / c.avg - 1 : null;
+    const p1 = ok ? q1 * c.qty - c.spend : null, p2 = ok ? q2 * c.qty - c.spend : null;
+    const row = (label, q, r, p) => `<tr><td>${label}</td><td class="num r"><b>${won(q)}원</b></td><td class="num r ${ok ? cls(r) : ""}">${ok ? pct(r, 1) : "–"}</td><td class="num r ${ok ? (p < 0 ? "down" : "up") : ""}">${ok ? signWon(p) : "–"}</td></tr>`;
+    return `<table class="sim-t sim-4qt">
+      <thead><tr><th>구간</th><th class="r">가격</th><th class="r">평단 대비</th><th class="r">손익(원)</th></tr></thead>
+      <tbody>
+        ${row(`1칸 반등 <span class="sim-sub">하락장 초입</span>`, q1, r1, p1)}
+        ${row(`2칸 중간 반등 <span class="sim-sub">과대낙폭</span>`, q2, r2, p2)}
+      </tbody></table>
+      <p class="sim-base">고점 ${won(hi)} − 저점 ${won(lo)} = ${won(rng)}원 · 4등분선은 저점에서 25%·50% 올라온 자리예요.</p>`;
+  }
+
+  function pageSim() {
+    const s = simGet(), c = simCalc(s);
+    const eitems = ENTRY && typeof ENTRY === "object" && Array.isArray(ENTRY.items) ? ENTRY.items : [];
+    const entPicks = [...eitems.filter((x) => x.status === "trigger"), ...eitems.filter((x) => x.status === "near")].slice(0, 3).map((x) => x.code);
+    const topPicks = Object.entries(ALL).filter(([, v]) => isNum(v.amount)).sort((a, b) => b[1].amount - a[1].amount).slice(0, 3).map(([code]) => code);
+    const pickChips = (codes) => codes.map((code) => `<button type="button" class="chip${code === s.code ? " on" : ""}" data-sim-pick="${code}">${esc(nameOf(code))}</button>`).join("");
+    const it = s.code ? entryByCode()?.get(s.code) || null : null;
+    const hasMaData = !!(it && it.daily_ma && isNum(it.daily_ma.ma5));
+    const p = s.code ? priceOf(s.code) : null;
+    const th = s.code ? themeOfCode(s.code) : [];
+    const selHtml = s.code ? `<div class="sim-selbar">
+        ${logoMark(s.code, s.name)}
+        <div class="sim-seln"><b>${esc(s.name)}</b><span class="num">${esc(s.code)}${LMAP[s.code]?.[2] ? ` · ${esc(LMAP[s.code][2])}` : ""}${th[0] ? ` · ${esc(th[0])}` : ""}</span></div>
+        <div class="sim-selp"><b class="num">${isNum(p?.close) ? `${won(p.close)}원` : "–"}</b><span class="num ${cls(p?.chg)}">${isNum(p?.chg) ? pct(p.chg, 2) : ""}</span></div>
+      </div>
+      <div class="sim-tags"><span class="badge ${hasMaData ? "acc" : ""}">${hasMaData ? `5·10·20일선 자동 채움${it?.status && EN_ST[it.status] ? ` · ${EN_ST[it.status]}` : ""}` : "3선 자료 없음 → 직접 입력"}</span>${isNum(p?.hi52) ? `<span class="badge">52주 최고 ${won(p.hi52)}원</span>` : ""}${isNum(p?.lo52) ? `<span class="badge">52주 최저 ${won(p.lo52)}원</span>` : ""}</div>`
+      : `<div class="sim-hint">아직 고른 종목이 없어요. 아래 칩을 누르거나 검색해서 고르면 예시 값이 실제 종목 값으로 바뀌어요.</div>`;
+    const manualOpen = !!s.code && !hasMaData;
+    const ratioChips = [["3:3:4", "3:3:4 기본"], ["5:5", "5:5"], ["100", "100%"]].map(([v, l]) => `<button type="button" class="chip${s.ratio === v ? " on" : ""}" data-sim-ratio="${v}">${l}</button>`).join("");
+    const budChips = [[500000, "50만"], [1000000, "100만"], [3000000, "300만"], [5000000, "500만"]].map(([v, l]) => `<button type="button" class="chip${simN(s.budget) === v ? " on" : ""}" data-sim-budget="${v}">${l}</button>`).join("");
+    const scnChips = SIM_SCN.map((v) => `<button type="button" class="chip${simN(s.scn) === v ? " on" : ""}" data-sim-scn="${v}">${v > 0 ? "+" : ""}${v}%</button>`).join("");
+    return `<div class="page-head"><div><h1>시뮬레이터</h1><p class="lede">내일 가정 종가로 <b>B1~B3·20 엔벨로프</b> 가격을 보고, <b>분할매수 평단·손절·익절</b>과 <b>4등분선 반등</b>을 미리 계산해요. 참고용 계산이며 매수·매도 권유가 아니에요.</p></div><div class="btn-row" style="margin-top:0"><a class="btn sm" href="#/routine">← 매매 루틴</a><a class="btn sm" href="#/entry">타점 →</a></div></div>
+    <div class="card section" id="sim-stock">
+      <div class="card-head"><div><h2>종목 선택</h2><div class="rt-sub">고르면 현재가·5/10/20일선·52주 고저가가 자동으로 채워져요. 자료가 없는 종목은 직접 입력.</div></div></div>
+      <div class="sim-search">${searchBox("simq", s.name).replace('type="search"', 'type="search" data-pick="1"')}</div>
+      <div class="sim-quick"><span class="sim-ql">타점 임박·발사</span>${pickChips(entPicks) || `<span class="muted" style="font-size:12px">불러오는 중…</span>`}</div>
+      <div class="sim-quick"><span class="sim-ql">거래대금 상위</span>${pickChips(topPicks)}</div>
+      <div id="sim-sel">${selHtml}</div>
+      <details class="rt-acc sim-manual" id="sim-manual"${manualOpen ? " open" : ""}>
+        <summary><span>기준 값 직접 입력</span><span class="rt-acc-sub">현재가 · 5일선 · 10일선 · 20일선</span></summary>
+        <div class="rt-acc-b">
+          <div class="sim-f4">
+            <label>현재가<input id="sim-price" type="number" inputmode="numeric" min="0" step="1" value="${simVal(s.price)}"></label>
+            <label>5일선<input id="sim-ma5" type="number" inputmode="numeric" min="0" step="1" value="${simVal(s.ma5)}"></label>
+            <label>10일선<input id="sim-ma10" type="number" inputmode="numeric" min="0" step="1" value="${simVal(s.ma10)}"></label>
+            <label>20일선<input id="sim-ma20" type="number" inputmode="numeric" min="0" step="1" value="${simVal(s.ma20)}"></label>
+          </div>
+          <p class="sim-base">다른 종목의 값도 여기에 넣으면 그 값으로 계산돼요. 입력하면 바로 저장돼요.</p>
+        </div>
+      </details>
+    </div>
+    <div class="card section" id="sim-next">
+      <div class="card-head"><div><h2>내일 엔벨로프 · B1~B3 가격</h2><div class="rt-sub">내일 종가를 가정해 3선과 20엔벨로프(ma20×0.8) 가격을 계산해요.</div></div></div>
+      <div class="sim-scn">
+        <div class="sim-chips">${scnChips}</div>
+        <label class="sim-scnin"><span>직접</span><input id="sim-scn-num" type="number" inputmode="decimal" step="0.5" value="${simN(s.scn)}" aria-label="내일 가정 등락률 (%)"><span>%</span></label>
+      </div>
+      <div class="sim-tw" id="sim-ptable">${simPriceHTML(c)}</div>
+      <p class="sim-note">※ 현재가·이평선은 기준 데이터 값이며, 내일 값은 N일 전 종가 미제공 시 평균값 근사치입니다. <b>내일 실제 주가를 예측하는 값이 아니에요.</b></p>
+    </div>
+    <div class="card section" id="sim-plan">
+      <div class="card-head"><div><h2>분할매수 · 손절 · 익절 계산기</h2><div class="rt-sub">금액이나 매수가를 바꾸면 평단·수량·손익이 바로 다시 계산돼요.</div></div></div>
+      <div class="sim-bud">
+        <label class="sim-budin"><span>총 투자금</span><span class="sim-wonin"><input id="sim-budget" type="number" inputmode="numeric" min="0" step="10000" value="${simN(s.budget)}"><em>원</em></span></label>
+        <div class="sim-chips">${budChips}</div>
+      </div>
+      <div class="sim-ratio"><span class="sim-lab">분할 비율</span><div class="sim-chips">${ratioChips}</div></div>
+      <div class="sim-f3">
+        <label>1차 매수가<input id="sim-b1" type="number" inputmode="numeric" min="0" step="1" value="${simVal(s.b1)}"></label>
+        <label>2차 매수가<input id="sim-b2" type="number" inputmode="numeric" min="0" step="1" value="${simVal(s.b2)}"></label>
+        <label>3차 매수가<input id="sim-b3" type="number" inputmode="numeric" min="0" step="1" value="${simVal(s.b3)}"></label>
+      </div>
+      <div class="sim-syncrow"><span class="muted">고른 종목의 3선(B1~B3)이 1·2·3차 매수가에 자동으로 들어와요. 직접 고쳐도 돼요.</span><button type="button" class="btn sm" id="sim-sync">5·10·20일선 → 매수가</button></div>
+      <div id="sim-result">${simResultHTML(c)}</div>
+      <div id="sim-exits">${simExitHTML(c)}</div>
+      <details class="rt-acc sim-4q" id="sim-4q">
+        <summary><span>4등분선 반등폭 계산</span><span class="rt-acc-sub">1칸 25% · 2칸 50%</span></summary>
+        <div class="rt-acc-b">
+          <div class="sim-f2">
+            <label>고점<input id="sim-high" type="number" inputmode="numeric" min="0" step="1" value="${simVal(s.high)}"></label>
+            <label>저점<input id="sim-low" type="number" inputmode="numeric" min="0" step="1" value="${simVal(s.low)}"></label>
+          </div>
+          <div class="sim-tw" id="sim-4q-out">${sim4qHTML(s, c)}</div>
+          <p class="sim-base">고점·저점은 종목을 고르면 52주 최고·최저로 채워져요. 직접 바꿔도 돼요.</p>
+        </div>
+      </details>
+      <p class="sim-note">수수료·세금·호가 단위는 반영하지 않았어요. 참고용 계산이며 <b>매수·매도 권유가 아니에요.</b></p>
+    </div>`;
+  }
+  function wireSim() {
+    wireSearch("simq");
+    const sq = document.getElementById("simq");
+    sq?.addEventListener("picked", (e) => { simPickStock(e.detail); rerender(); });
+    const s = simGet();
+    const recalc = () => {
+      const c = simCalc(s);
+      const pt = document.getElementById("sim-ptable"); if (pt) pt.innerHTML = simPriceHTML(c);
+      const rs = document.getElementById("sim-result"); if (rs) rs.innerHTML = simResultHTML(c);
+      const ex = document.getElementById("sim-exits"); if (ex) ex.innerHTML = simExitHTML(c);
+      const q4 = document.getElementById("sim-4q-out"); if (q4) q4.innerHTML = sim4qHTML(s, c);
+    };
+    const chips = () => {
+      document.querySelectorAll("[data-sim-scn]").forEach((b) => b.classList.toggle("on", simN(b.dataset.simScn) === simN(s.scn)));
+      document.querySelectorAll("[data-sim-budget]").forEach((b) => b.classList.toggle("on", simN(b.dataset.simBudget) === simN(s.budget)));
+      document.querySelectorAll("[data-sim-ratio]").forEach((b) => b.classList.toggle("on", b.dataset.simRatio === s.ratio));
+      document.querySelectorAll("[data-sim-pick]").forEach((b) => b.classList.toggle("on", b.dataset.simPick === s.code));
+    };
+    [["sim-price", "price"], ["sim-ma5", "ma5"], ["sim-ma10", "ma10"], ["sim-ma20", "ma20"], ["sim-b1", "b1"], ["sim-b2", "b2"], ["sim-b3", "b3"], ["sim-budget", "budget"], ["sim-high", "high"], ["sim-low", "low"], ["sim-scn-num", "scn"]].forEach(([id, key]) => {
+      const el = document.getElementById(id); if (!el) return;
+      el.addEventListener("input", () => { s[key] = simN(el.value); simSave(s); chips(); recalc(); });
+    });
+    document.querySelectorAll("[data-sim-scn]").forEach((b) => b.addEventListener("click", () => { s.scn = simN(b.dataset.simScn); const el = document.getElementById("sim-scn-num"); if (el) el.value = String(s.scn); simSave(s); chips(); recalc(); }));
+    document.querySelectorAll("[data-sim-budget]").forEach((b) => b.addEventListener("click", () => { s.budget = simN(b.dataset.simBudget); const el = document.getElementById("sim-budget"); if (el) el.value = String(s.budget); simSave(s); chips(); recalc(); }));
+    document.querySelectorAll("[data-sim-ratio]").forEach((b) => b.addEventListener("click", () => { s.ratio = b.dataset.simRatio; simSave(s); chips(); recalc(); }));
+    document.querySelectorAll("[data-sim-pick]").forEach((b) => b.addEventListener("click", () => { simPickStock(b.dataset.simPick); rerender(); }));
+    document.getElementById("sim-sync")?.addEventListener("click", () => {
+      const ma = [s.ma5, s.ma10, s.ma20].map(simN);
+      if (ma.some((v) => !(v > 0))) { alertBox("기준 값의 5·10·20일선을 먼저 입력해 주세요."); return; }
+      s.b1 = ma[0]; s.b2 = ma[1]; s.b3 = ma[2];
+      ["sim-b1", "sim-b2", "sim-b3"].forEach((id, i) => { const el = document.getElementById(id); if (el) el.value = String(ma[i]); });
+      simSave(s); recalc(); alertBox("5·10·20일선을 1·2·3차 매수가에 넣었어요.");
+    });
   }
   // 이용 안내 (면책·데이터 출처·개인정보) — 유사투자자문업 표시·광고 필수 기재사항 포함
   function pageTerms() {
@@ -3694,7 +3970,7 @@
       GOLDEN = false;
       loadGolden().then(() => rerender()).catch(() => { GOLDEN = "none"; });
     }
-    if ((page === "watch" || page === "entry") && ENTRY === null) {
+    if ((page === "watch" || page === "entry" || page === "sim") && ENTRY === null) {
       ENTRY = false;
       getJSON("entry.json").then((j) => { ENTRY = j || "none"; rerender(); });
     }
@@ -3711,6 +3987,7 @@
     else if (page === "golden") html = USER ? pageGolden() : gateCard("황금봉");
     else if (page === "entry") html = pageEntry();
     else if (page === "routine") html = pageRoutine();
+    else if (page === "sim") html = pageSim();
     else if (page === "watch") html = pageWatch();
     else if (page === "history") html = pageHistory();
     else if (page === "purple" || page === "signals") html = USER ? pagePurple() : gateCard("보라봉");
@@ -3727,6 +4004,7 @@
     if (page === "golden") wireGolden();
     if (page === "entry") wireEntry();
     if (page === "routine") wireRoutine();
+    if (page === "sim") wireSim();
     if (page === "watch") wireWatch();
     if (page === "history") wireHistory();
     if (page === "market") wireMarket();
