@@ -90,7 +90,7 @@
     const stale = age === null || age > 4;
     const upd = MK.updated_at ? MK.updated_at.slice(5, 16).replace("T", " ") : "자동 갱신 전";
     const lv = LIVE ? `${LIVE.session === "nxt" ? "NXT 마감" : "시세"} ${LIVE.updated_at.slice(11, 16)}` : null;
-    const rt = RT_ERR ? `<span title="${esc(RT_ERR)}">⚠️ 실시간 오류: ${esc(RT_ERR.slice(0, 40))}</span>` : RT_AT ? `<span>⚡실시간 ${new Date(new Date(RT_AT).getTime() + 9 * 3600000).toISOString().slice(11, 19)}</span>` : "";
+    const rt = RT_ERR ? `<span title="${esc(RT_ERR)}">실시간 오류: ${esc(RT_ERR.slice(0, 40))}</span>` : RT_AT ? `<span>실시간 ${new Date(new Date(RT_AT).getTime() + 9 * 3600000).toISOString().slice(11, 19)}</span>` : "";
     el.innerHTML = `<span class="dot ${stale ? "stale" : ""}"></span><span>기준 ${esc(MK.as_of || "–")}</span><span class="long">· ${lv ? esc(lv) : `갱신 ${esc(upd)}`}</span>${rt}`;
   }
   function staleBanner() {
@@ -339,7 +339,7 @@
     const sel = focus && T.find((t) => t.name === focus) ? focus : null;
     const list = sel ? T.filter((t) => t.name === sel) : T;
     return `${staleBanner()}
-    <div class="page-head"><div><h1>섹터·관심 테마</h1><p class="lede">매일 바뀌는 자동 섹터 순위, 내가 ☆로 등록한 관심 테마, 기본 추천 테마예요. <a href="#/themes" style="color:var(--accent)">← 전체 테마 모니터</a></p></div><a class="btn primary" href="#/sectors">🔍 섹터 검색기</a></div>
+    <div class="page-head"><div><h1>섹터·관심 테마</h1><p class="lede">매일 바뀌는 자동 섹터 순위, 내가 ☆로 등록한 관심 테마, 기본 추천 테마예요. <a href="#/themes" style="color:var(--accent)">← 전체 테마 모니터</a></p></div><a class="btn primary" href="#/sectors">섹터 검색기</a></div>
     ${sel ? "" : autoSectorCard()}
     ${sel ? "" : myThemesCard(false)}
     <h2 style="margin:18px 0 10px;font-size:17px">기본 추천 테마 <span class="muted" style="font-size:12.5px;font-weight:500">핵심 종목을 매일 자세히 분석하는 8개 테마</span></h2>
@@ -730,7 +730,7 @@
     const vt = [tagPER(f.per), tagPBR(f.pbr)].filter(Boolean);
     const heavy = vt.includes("부정");
     const cheap = vt.length === 2 && vt.every((t) => t === "긍정");
-    const signals = !CAN_SEE() ? (capTier ? `<span class="badge">${capTier}</span>` : "") + `<span class="badge">🔒 투자 신호는 회원 전용</span>` : [
+    const signals = !CAN_SEE() ? (capTier ? `<span class="badge">${capTier}</span>` : "") + `<span class="badge">투자 신호는 회원 전용</span>` : [
       capTier && `<span class="badge">${capTier}</span>`,
       isNum(f.op_margin) && (f.op_margin >= 0.15 ? `<span class="badge pos">고수익성</span>` : `<span class="badge">수익성 점검</span>`),
       opYoY !== null && (opYoY > 0 ? `<span class="badge pos">이익 모멘텀 ↑</span>` : `<span class="badge neg">이익 모멘텀 ↓</span>`),
@@ -1170,9 +1170,9 @@
     const rankCell = (r, v, d = 1) => `<td class="r num"><span class="${cls(v)}">${pct(v, d)}</span><div class="muted" style="font-size:11px">${r ? r + "위" : "–"}</div></td>`;
     return `<div class="card section" id="rank-all"><div class="card-head"><div><h2>테마 순위 종합</h2><div class="muted" style="font-size:12.5px">네이버 테마 ${N}개(5종목 이상) · 오늘·1주·1개월 순위를 한 번에 · ${esc(GROUPS.as_of || "")} 기준</div></div><a class="more" href="#/sectors">섹터 검색기 →</a></div>
       <div class="rank-sum">
-        <div><div class="mini-title">🔥 꾸준히 강한 테마 <span class="muted">오늘·1주·1개월 모두 상위 20%</span></div><div class="chips" style="margin:6px 0 0">${chipL(steady)}</div></div>
-        <div><div class="mini-title">🌱 반등 시작 <span class="muted">1개월은 약했는데 오늘 상위 20%</span></div><div class="chips" style="margin:6px 0 0">${chipL(rebound)}</div></div>
-        <div><div class="mini-title">🍂 힘 빠지는 테마 <span class="muted">1개월은 강했는데 오늘·1주 약세</span></div><div class="chips" style="margin:6px 0 0">${chipL(fading)}</div></div>
+        <div><div class="mini-title">꾸준히 강한 테마 <span class="muted">오늘·1주·1개월 모두 상위 20%</span></div><div class="chips" style="margin:6px 0 0">${chipL(steady)}</div></div>
+        <div><div class="mini-title">반등 시작 <span class="muted">1개월은 약했는데 오늘 상위 20%</span></div><div class="chips" style="margin:6px 0 0">${chipL(rebound)}</div></div>
+        <div><div class="mini-title">힘 빠지는 테마 <span class="muted">1개월은 강했는데 오늘·1주 약세</span></div><div class="chips" style="margin:6px 0 0">${chipL(fading)}</div></div>
       </div>
       <div class="table-wrap" style="margin-top:14px"><table><thead><tr><th>종합</th><th>테마</th><th class="r">강도</th><th class="r">오늘</th><th class="r">1주</th><th class="r">1개월</th><th>상승 비율</th><th>최근 뉴스</th></tr></thead><tbody>
         ${rows.slice(0, rankLimit).map((g, i) => { const br = g.rise + g.fall ? g.rise / (g.rise + g.fall) : 0;
@@ -1245,7 +1245,7 @@
   function disclosureCard(c) {
     const d = c.disclosures || [];
     if (!d.length) return "";
-    const tag = (x) => (!x.impact || x.impact === "중립" ? "" : posLocked(x.impact) ? `<span class="badge">🔒</span>` : impactBadge(x.impact));
+    const tag = (x) => (!x.impact || x.impact === "중립" ? "" : posLocked(x.impact) ? `<span class="badge">회원 전용</span>` : impactBadge(x.impact));
     return `<div class="card"><div class="card-head"><h2>최근 공시</h2><a class="more" href="https://dart.fss.or.kr/dsab007/main.do?textCrpNm=${encodeURIComponent(c.name || "")}" target="_blank" rel="noopener">DART ↗</a></div>
       <div class="news-list">${d.map((x) => `<div class="news-item">${x.url ? `<a class="t" style="font-weight:600" href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a>` : `<div class="t" style="font-weight:600">${esc(x.title)}</div>`}<div class="meta num">${tag(x)} ${esc(x.date)}${x.url ? " · DART 원문" : ""}</div></div>`).join("")}</div></div>`;
   }
@@ -1262,10 +1262,11 @@
       market: '<path d="M4 19V9M10 19V5M16 19v-7M22 19H2"/>',
       themes: '<circle cx="7" cy="7" r="3"/><circle cx="17" cy="7" r="3"/><circle cx="7" cy="17" r="3"/><circle cx="17" cy="17" r="3"/>',
       company: '<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>',
+      routine: '<path d="M9 6h11M9 12h11M9 18h11M4 6l1.5 1.5L8 5M4 12l1.5 1.5L8 11M4 18l1.5 1.5L8 17"/>',
       my: '<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/>',
       news: '<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9h10M7 13h10M7 17h6"/>',
     };
-    t.innerHTML = [["home", "#/", "홈"], ["market", "#/market", "시장"], ["themes", "#/themes", "테마"], ["news", "#/news", "뉴스"], ["company", "#/company", "종목"], ["my", "#/my", "내 투자"]]
+    t.innerHTML = [["home", "#/", "홈"], ["market", "#/market", "시장"], ["themes", "#/themes", "테마"], ["news", "#/news", "뉴스"], ["company", "#/company", "종목"], ["routine", "#/routine", "루틴"], ["my", "#/my", "내 투자"]]
       .map(([k, h, l]) => `<a href="${h}" data-page="${k}"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">${ic[k]}</svg><span>${l}</span></a>`).join("");
     document.body.appendChild(t);
   }
@@ -1275,7 +1276,7 @@
     const standalone = window.matchMedia("(display-mode: standalone)").matches || navigator.standalone;
     if (standalone) return "";
     const ios = /iphone|ipad|ipod/i.test(navigator.userAgent);
-    return `<div class="card section install"><div><b>📱 앱처럼 쓰기</b><div class="sub" style="font-size:13px;margin-top:2px">${ios ? "사파리 아래쪽 <b>공유 버튼 → 홈 화면에 추가</b>를 누르면 앱 아이콘으로 열려요." : "홈 화면에 설치하면 앱처럼 바로 열려요."}</div></div>${ios ? "" : `<button class="btn primary sm" id="install">설치</button>`}</div>`;
+    return `<div class="card section install"><div><b>앱처럼 쓰기</b><div class="sub" style="font-size:13px;margin-top:2px">${ios ? "사파리 아래쪽 <b>공유 버튼 → 홈 화면에 추가</b>를 누르면 앱 아이콘으로 열려요." : "홈 화면에 설치하면 앱처럼 바로 열려요."}</div></div>${ios ? "" : `<button class="btn primary sm" id="install">설치</button>`}</div>`;
   }
   function wireInstall() {
     document.getElementById("install")?.addEventListener("click", async () => {
@@ -1292,10 +1293,10 @@
   const mkState = { mkt: "전체", sort: "amount", dir: -1, limit: 30, group: null, quick: null };
   // 장중 골라보기: 상한가 도달 · 투자경고 · 급상승 · 거래대금 상위
   const QUICK = {
-    limit: { label: "🔥 상한가 도달", test: (r) => isNum(r.chg) && r.chg >= 0.295, sort: "chg" },
-    warn: { label: "⚠ 투자경고", test: (r) => (WARNS[r.code] || []).some((w) => /투자경고|투자위험/.test(w)), sort: "chg" },
-    surge: { label: "🚀 급상승 +10%↑", test: (r) => isNum(r.chg) && r.chg >= 0.1, sort: "chg" },
-    amount: { label: "💰 거래대금 상위", test: () => true, sort: "amount" },
+    limit: { label: "상한가 도달", test: (r) => isNum(r.chg) && r.chg >= 0.295, sort: "chg" },
+    warn: { label: "투자경고", test: (r) => (WARNS[r.code] || []).some((w) => /투자경고|투자위험/.test(w)), sort: "chg" },
+    surge: { label: "급상승 +10%↑", test: (r) => isNum(r.chg) && r.chg >= 0.1, sort: "chg" },
+    amount: { label: "거래대금 상위", test: () => true, sort: "amount" },
   };
   const SORTS = { amount: "거래대금", chg: "등락률", r1w: "1주", r1m: "1개월", r3m: "3개월", marcap: "시가총액", pos52: "52주 위치" };
   function marketRows() {
@@ -1448,7 +1449,7 @@
   const CAN_POS = () => PREVIEW() ? false : !APPROVAL() || IS_ADMIN() || (CAN_SEE() && (!PROFILE_OK || PROFILE?.can_positive === true || PROFILE?.can_positive === undefined));
   // 긍정·악재 뉴스는 관리자가 열어준 회원만 (보통 뉴스는 누구나)
   const posLocked = (imp) => (imp === "긍정" || imp === "주의" || imp === "부정") && !CAN_POS();
-  const posLockHTML = (imp) => `<span class="pos-lock">🔒 ${imp === "긍정" ? "긍정" : "악재"} 뉴스 가림 · 관리자에게 문의하세요</span>`;
+  const posLockHTML = (imp) => `<span class="pos-lock">${imp === "긍정" ? "긍정" : "악재"} 뉴스 가림 · 관리자에게 문의하세요</span>`;
   // 카카오 가입 후 추가 정보가 비었는지
   const NEEDS_INFO = () => APPROVAL() && USER && PROFILE_OK && PROFILE && !PROFILE.is_admin && (!PROFILE.phone || !PROFILE.agreed_at);
   let NOTIF = [];
@@ -1510,7 +1511,7 @@
   }
   // 종목 화면의 점수·재무 지표 가림막 (실제 숫자는 화면에 넣지 않음)
   function secretBox(title, h = 220) {
-    return `<div class="card secret-card"><div class="card-head"><h2>${esc(title)}</h2><span class="badge">🔒 회원 전용</span></div>
+    return `<div class="card secret-card"><div class="card-head"><h2>${esc(title)}</h2><span class="badge">회원 전용</span></div>
       <div class="secret" style="height:${h}px"><div class="secret-fake">${Array.from({ length: 6 }, (_, i) => `<i style="width:${90 - i * 9}%"></i>`).join("")}</div>
       <div class="secret-msg"><b>${USER ? (PROFILE?.status === "rejected" ? "승인되지 않은 계정이에요" : "관리자 승인 후 보여요") : "회원만 볼 수 있어요"}</b>
       ${USER ? "" : `<button class="btn primary sm" data-auth="signup">회원가입</button><button class="btn sm" data-auth="login">로그인</button>`}</div></div></div>`;
@@ -1520,14 +1521,14 @@
     if (!el) return;
     if (!SB) { el.innerHTML = ""; return; }
     el.innerHTML = USER
-      ? `${CAN_SIGNAL() ? `<a class="btn sm admin-btn" href="#/purple" title="보라봉">🟣<span class="lbl"> 보라봉</span></a>` : ""}<a class="btn sm admin-btn bell" href="#/alerts" title="알람">🔔${UNREAD() ? `<b class="dot num">${UNREAD()}</b>` : ""}</a>${IS_ADMIN() ? `<button class="btn sm admin-btn ${PREVIEW() ? "primary" : ""}" id="preview" title="회원 화면 미리보기">👁<span class="lbl"> ${PREVIEW() ? "회원 화면 보는 중" : "회원 화면"}</span></button>` : ""}${IS_ADMIN() ? `<a class="btn sm admin-btn ${PENDING_N ? "primary" : ""}" href="#/admin" title="회원 관리">👥<span class="lbl"> 회원 관리</span>${PENDING_N ? ` <b class="num">${PENDING_N}</b>` : ""}</a>` : ""}<a class="btn sm" href="#/my">내 투자</a><button class="btn sm ghost" id="logout" title="${esc(USER.email)}">로그아웃</button>`
+      ? `${CAN_SIGNAL() ? `<a class="btn sm admin-btn" href="#/purple" title="보라봉">보라봉</a>` : ""}<a class="btn sm admin-btn bell" href="#/alerts" title="알람">알람${UNREAD() ? `<b class="dot num">${UNREAD()}</b>` : ""}</a>${IS_ADMIN() ? `<button class="btn sm admin-btn ${PREVIEW() ? "primary" : ""}" id="preview" title="회원 화면 미리보기">${PREVIEW() ? "회원 화면 보는 중" : "회원 화면"}</button>` : ""}${IS_ADMIN() ? `<a class="btn sm admin-btn ${PENDING_N ? "primary" : ""}" href="#/admin" title="회원 관리">회원 관리${PENDING_N ? ` <b class="num">${PENDING_N}</b>` : ""}</a>` : ""}<a class="btn sm" href="#/my">내 투자</a><button class="btn sm ghost" id="logout" title="${esc(USER.email)}">로그아웃</button>`
       : `${APPROVAL() ? `<button class="btn sm" id="signup">회원가입</button>` : ""}<button class="btn sm primary" id="login">로그인</button>`;
     document.getElementById("signup")?.addEventListener("click", () => openAuth("signup"));
     document.getElementById("login")?.addEventListener("click", () => openAuth("login"));
     document.getElementById("logout")?.addEventListener("click", async () => { await SB.auth.signOut(); });
     document.getElementById("preview")?.addEventListener("click", () => {
       try { localStorage.setItem("km_preview", PREVIEW() ? "0" : "1"); } catch {}
-      alertBox(PREVIEW() ? "회원 화면으로 보는 중이에요 (긍정·악재 뉴스 가림). 👁를 다시 누르면 관리자 화면으로 돌아와요." : "관리자 화면으로 돌아왔어요");
+      alertBox(PREVIEW() ? "회원 화면으로 보는 중이에요 (긍정·악재 뉴스 가림). 상단 '회원 화면'을 다시 누르면 관리자 화면으로 돌아와요." : "관리자 화면으로 돌아왔어요");
       renderAuthButton(); rerender();
     });
   }
@@ -1565,7 +1566,7 @@
       const r = await SB.from("profiles").update({ name: fd.get("name").trim(), birth: fd.get("birth"), gender: fd.get("gender"), phone, agreed_at: new Date().toISOString() }).eq("id", USER.id);
       if (r.error) { out.textContent = /duplicate|unique/i.test(r.error.message) ? "이미 가입된 전화번호예요. 한 번호로 한 계정만 만들 수 있어요." : "저장하지 못했어요: " + r.error.message; return; }
       await loadProfile(); renderAuthButton();
-      m.querySelector(".modal").innerHTML = `<h2>가입 신청 완료 🎉</h2><p style="font-size:14px;line-height:1.7">관리자가 확인하고 승인하면 테마·뉴스·종목 점수가 열려요.<br>승인되면 🔔 알람으로 알려드려요.</p>
+      m.querySelector(".modal").innerHTML = `<h2>가입 신청 완료</h2><p style="font-size:14px;line-height:1.7">관리자가 확인하고 승인하면 테마·뉴스·종목 점수가 열려요.<br>승인되면 알람으로 알려드려요.</p>
         <button class="btn primary" style="width:100%;justify-content:center" onclick="this.closest('.modal-bg').remove()">확인</button>`;
       rerender();
     });
@@ -1678,7 +1679,7 @@
           options: { emailRedirectTo: location.origin + location.pathname, data: { name: info.name, birth: info.birth, gender: info.gender, phone: info.phone, agreed: true } } });
         if (r.error) { out.textContent = /Database error/i.test(r.error.message) ? "이미 가입된 전화번호예요. 한 번호로 한 계정만 만들 수 있어요." : authError(r.error.message); return; }
         m.innerHTML = `<div class="modal" role="dialog" aria-modal="true"><button class="modal-x" aria-label="닫기">×</button>
-          <h2>가입 신청 완료 🎉</h2>${steps(3)}
+          <h2>가입 신청 완료</h2>${steps(3)}
           <p style="font-size:14px;line-height:1.7">${r.data.session ? "" : `<b>① 메일함</b>에서 인증 링크를 눌러 주세요. (스팸함도 확인)<br>`}<b>${r.data.session ? "①" : "②"} 관리자 승인</b> 후 테마·뉴스·종목 점수가 열려요.<br>승인되면 같은 이메일·비밀번호로 로그인하면 돼요.</p>
           <button class="btn primary" style="width:100%;justify-content:center" onclick="this.closest('.modal-bg').remove()">확인</button></div>`;
       });
@@ -1753,21 +1754,21 @@
     return `<div class="page-head"><div><h1>내 투자</h1><p class="lede">보유 종목, 매매 기록, 매일 자동으로 쌓이는 투자 일지를 한곳에서.</p></div></div>
       <div class="card hero-login">
         <div class="grid g3">
-          <div><div class="hl-ico">📈</div><h3>포트폴리오</h3><p class="sub">평가금액·수익률·테마 비중을 실시간 시세로 계산해요.</p></div>
-          <div><div class="hl-ico">📝</div><h3>매매 일지</h3><p class="sub">사고판 이유와 메모를 남기고 나중에 결과와 비교해요.</p></div>
-          <div><div class="hl-ico">🗓️</div><h3>자동 일지</h3><p class="sub">장 마감 후 수익, 급등락, 뉴스가 매일 자동 기록돼요.</p></div>
+          <div><div class="hl-ico">01</div><h3>포트폴리오</h3><p class="sub">평가금액·수익률·테마 비중을 실시간 시세로 계산해요.</p></div>
+          <div><div class="hl-ico">02</div><h3>매매 일지</h3><p class="sub">사고판 이유와 메모를 남기고 나중에 결과와 비교해요.</p></div>
+          <div><div class="hl-ico">03</div><h3>자동 일지</h3><p class="sub">장 마감 후 수익, 급등락, 뉴스가 매일 자동 기록돼요.</p></div>
         </div>
         <div class="btn-row" style="justify-content:center;margin-top:24px"><button class="btn primary" data-auth="signup">무료로 시작하기</button><button class="btn" data-auth="login">로그인</button></div>
       </div>`;
   }
 
-  const adminBanner = () => (IS_ADMIN() && PENDING_N ? `<a class="banner section admin-banner" href="#/admin">👥 승인 대기 회원 <b>${PENDING_N}명</b> · 눌러서 승인하기 →</a>` : "");
+  const adminBanner = () => (IS_ADMIN() && PENDING_N ? `<a class="banner section admin-banner" href="#/admin">승인 대기 회원 <b>${PENDING_N}명</b> · 눌러서 승인하기 →</a>` : "");
   async function pageMy(tab) {
     if (!USER) return needLogin();
     let d;
     try { d = await loadMine(); } catch (e) { return `<div class="empty">내 데이터를 불러오지 못했어요: ${esc(e.message)}</div>`; }
     const head = `<div class="page-head"><div><h1>내 투자</h1><p class="lede">${esc(USER.email)}</p></div>
-      <div style="display:flex;gap:8px">${IS_ADMIN() ? `<a class="btn" href="#/admin">👥 회원 관리${PENDING_N ? ` <b class="num">${PENDING_N}</b>` : ""}</a>` : ""}<button class="btn primary" data-newtrade>+ 매매 기록</button></div></div>${adminBanner()}${myTabs(tab || "")}`;
+      <div style="display:flex;gap:8px">${IS_ADMIN() ? `<a class="btn" href="#/admin">회원 관리${PENDING_N ? ` <b class="num">${PENDING_N}</b>` : ""}</a>` : ""}<button class="btn primary" data-newtrade>+ 매매 기록</button></div></div>${adminBanner()}${myTabs(tab || "")}`;
     if (tab === "trades") return head + pageTrades(d);
     if (tab === "journal") return head + pageJournal(d);
     return head + pagePortfolio(d);
@@ -1821,7 +1822,7 @@
     return `<div class="card section"><div class="card-head"><div><h2>관심 종목</h2><div class="muted" style="font-size:12.5px">기업분석에서 ☆를 누르면 그때 현재가가 등록가로 저장돼요</div></div>
         <a class="more" href="#/watch">그룹·메모 보드 →</a>
         ${rs.length ? `<span class="num" style="font-size:13px">평균 <b class="${cls(rs.reduce((a, b) => a + b, 0) / rs.length)}">${pct(rs.reduce((a, b) => a + b, 0) / rs.length, 2)}</b> · 상승 ${rs.filter((x) => x > 0).length}/${rs.length}</span>` : ""}</div>
-      ${best.length > 1 ? `<div class="chips" style="margin:0 0 10px"><span class="chip">🏆 ${esc(best[0].w.name)} <b class="${cls(best[0].ret)}">${pct(best[0].ret, 1)}</b></span><span class="chip">🔻 ${esc(best[best.length - 1].w.name)} <b class="${cls(best[best.length - 1].ret)}">${pct(best[best.length - 1].ret, 1)}</b></span></div>` : ""}
+      ${best.length > 1 ? `<div class="chips" style="margin:0 0 10px"><span class="chip">상승 1위 ${esc(best[0].w.name)} <b class="${cls(best[0].ret)}">${pct(best[0].ret, 1)}</b></span><span class="chip">하락 1위 ${esc(best[best.length - 1].w.name)} <b class="${cls(best[best.length - 1].ret)}">${pct(best[best.length - 1].ret, 1)}</b></span></div>` : ""}
       ${d.watch.length ? `<div class="table-wrap"><table><thead><tr><th>종목</th><th>등록일</th><th class="r">등록가</th><th class="r">현재가</th><th class="r">등록 후 수익률</th><th class="r">오늘</th><th>52주 위치</th></tr></thead><tbody>
         ${rows.map(({ w, p, ret }) => `<tr class="link" data-go="#/company/${w.code}"><td><span class="stock-name">${esc(w.name)}</span><span class="code">${w.code}</span></td>
           <td class="num muted">${esc((w.created_at || "").slice(0, 10))}</td>
@@ -2040,7 +2041,7 @@
         <div class="nm">${esc(r.t.name)}</div>
         ${open ? `<div class="track"><div class="fill" style="width:${r.gs.score ?? 0}%"></div><div class="mid"></div></div>
         <div class="sc num">${r.gs.score ?? "–"}</div><div>${verdictBadge(r.gs.verdict)}</div>`
-        : `<div class="track locked-track"><span class="pos-lock">🔒 점수·시장 수준 가림 · 관리자에게 문의하세요</span></div><div class="sc num">🔒</div><div><span class="badge">🔒</span></div>`}
+        : `<div class="track locked-track"><span class="pos-lock">점수·시장 수준 가림 · 관리자에게 문의하세요</span></div><div class="sc num">–</div><div><span class="badge">회원 전용</span></div>`}
       </div>`).join("")}</div>`;
   }
   function myThemesCard(compact) {
@@ -2059,7 +2060,7 @@
   }
 
   // ------------------------------------------------------------ 알람 (회원은 읽고 지우기만)
-  const NICON = { notice: "📢", approval: "✅", move: "⚡", high: "🚀", news: "📰", perm: "🔓", signal: "🎯", diamond: "💎" };
+  const NICON = { notice: "공지", approval: "승인", move: "급등", high: "상승", news: "뉴스", perm: "권한", signal: "신호", diamond: "다이아" };
   // ---------- 눌림목 알림 (관리자가 켜 준 회원) — 휴대폰 푸시 켜기 + 오늘 후보
   const CAN_SIGNAL = () => !!(PROFILE && PROFILE.status === "approved" && (PROFILE.can_signal || PROFILE.is_admin));
   let PUSH_STATE = "unknown", SIGNAL_CAND = null;
@@ -2094,8 +2095,8 @@
     if (PUSH_STATE === "unknown") pushStatus().then(rerender);
     if (SIGNAL_CAND === null) { SIGNAL_CAND = []; SB.from("signal_cand").select("code,name,base,trend,inside,alerted_date").order("name").then((r) => { if (!r.error) { SIGNAL_CAND = r.data; rerender(); } }); }
     const st = { on: "이 기기에서 받는 중", off: "꺼져 있음", denied: "브라우저에서 알림이 막혀 있어요", unsupported: "이 브라우저는 지원 안 함", unknown: "확인 중…" }[PUSH_STATE];
-    return `<div class="card section signal-card"><div class="card-head"><div><h2>🎯 실시간 신호 알림</h2><div class="muted" style="font-size:12.5px">눌림목(60분봉 골든크로스 뒤 5선→10선 눌림) · 💎 5분봉 다이아몬드(봉 거래대금 90억↑ · +2%↑ · 거래량 2배↑) · 평일 09:00~15:30 · 참고용 정보</div></div>
-        ${PUSH_STATE === "on" ? `<button class="btn sm" id="push-off">끄기</button>` : `<button class="btn primary sm" id="push-on">📲 휴대폰 알림 켜기</button>`}</div>
+    return `<div class="card section signal-card"><div class="card-head"><div><h2>실시간 신호 알림</h2><div class="muted" style="font-size:12.5px">눌림목(60분봉 골든크로스 뒤 5선→10선 눌림) · 5분봉 다이아몬드(봉 거래대금 90억↑ · +2%↑ · 거래량 2배↑) · 평일 09:00~15:30 · 참고용 정보</div></div>
+        ${PUSH_STATE === "on" ? `<button class="btn sm" id="push-off">끄기</button>` : `<button class="btn primary sm" id="push-on">휴대폰 알림 켜기</button>`}</div>
       <p class="muted" style="font-size:12.5px;margin:0 0 8px">상태: <b>${st}</b>${/iPhone|iPad/.test(navigator.userAgent) ? " · 아이폰은 '홈 화면에 추가'한 앱에서만 받을 수 있어요" : ""}</p>
       ${SIGNAL_CAND?.length ? `<div class="chips">${SIGNAL_CAND.map((c) => `<a class="chip ${c.alerted_date ? "on" : ""}" href="#/company/${c.code}" title="기준봉 ${esc(c.base?.date || "")} · ${esc(c.trend || "")}">${esc(c.name)}${c.inside ? " ●" : ""}</a>`).join("")}</div>
         <div class="muted" style="font-size:11.5px;margin-top:6px">오늘 지켜보는 후보 ${SIGNAL_CAND.length}종목 · ● 지금 구간 안 · 진하게 = 오늘 알림 보냄 · 매일 16:05 갱신</div>` : `<div class="muted" style="font-size:12.5px">후보는 평일 16:05에 정해져요.</div>`}</div>`;
@@ -2104,9 +2105,9 @@
     const html = `<div class="page-head"><div><h1>알람</h1><p class="lede">관리자 공지와 관심종목 알람이 여기 쌓여요. 다 본 알람은 지울 수 있어요.</p></div>
       ${NOTIF.length ? `<button class="btn" id="al-clear">모두 지우기</button>` : ""}</div>
       <div class="btn-row" style="margin:-6px 0 14px"><a class="btn sm" href="#/history">5분봉 알림 내역 →</a><a class="btn sm" href="#/watch">관심종목 보드 →</a></div>
-      ${CAN_SIGNAL() ? `<a class="card section" href="#/purple" style="display:block"><b>🟣 보라봉 보기 →</b> <span class="muted" style="font-size:12.5px">20봉 안 보라봉 종목 · 매일 16:05 갱신</span></a>` : ""}
+      ${CAN_SIGNAL() ? `<a class="card section" href="#/purple" style="display:block"><b>보라봉 보기 →</b> <span class="muted" style="font-size:12.5px">20봉 안 보라봉 종목 · 매일 16:05 갱신</span></a>` : ""}
       ${!PROFILE_OK ? `<div class="empty">알람 저장소 준비 중이에요.</div>` : NOTIF.length ? `<div class="alist">${NOTIF.map((n) => `<div class="card aitem ${n.created_at > seenAt() ? "new" : ""}">
-        <span class="aic">${NICON[n.kind] || "🔔"}</span>
+        <span class="aic">${NICON[n.kind] || "알람"}</span>
         <div class="abody">${n.link ? `<a href="${esc(n.link)}" ${/^https?:/.test(n.link) ? 'target="_blank" rel="noopener"' : ""}><b>${esc(n.title)}</b></a>` : `<b>${esc(n.title)}</b>`}
           ${n.body ? `<p>${esc(n.body)}</p>` : ""}<span class="muted num">${esc(new Date(n.created_at).toLocaleString("ko-KR", { month: "numeric", day: "numeric", hour: "2-digit", minute: "2-digit" }))}</span></div>
         <button class="ax" data-del="${n.id}" aria-label="지우기">✕</button></div>`).join("")}</div>` : `<div class="empty">새 알람이 없어요.</div>`}`;
@@ -2137,7 +2138,7 @@
 
   // ------------------------------------------------------------ 신호 모음 (실시간 신호 알림 허용 회원 + 관리자)
   // 눌림목 · 💎 5분봉 다이아몬드 · 🥇 황금 다이아몬드(일봉)를 날짜·종류별로 정리. 휴대폰엔 "모였어요" 요약만 와요
-  const SIG_KIND = { diamond: ["💎", "5분봉 다이아몬드"], pullback: ["🎯", "눌림목"], golden: ["🥇", "황금 다이아몬드"] };
+  const SIG_KIND = { diamond: ["", "5분봉 다이아몬드"], pullback: ["", "눌림목"], golden: ["", "황금 다이아몬드"] };
   let SIGNALS = null, SIG_AT = 0;
   async function loadSignals(force) {
     if (!force && SIGNALS && Date.now() - SIG_AT < 60_000) return;
@@ -2199,8 +2200,8 @@
   // ------------------------------------------------------------ 🟡🟣 신호 카드 (황금봉 · 보라봉 공통 모양)
   // 토스증권처럼 한 줄에 [로고 · 종목명 · 신호 배지 · 포착 이유 1줄 · 오른쪽 지금 가격]
   const SIG_TF = { d: "일봉", 60: "60분", 5: "5분" };
-  const sigBadge = (tf) => (tf === "p" ? `<span class="sbadge purple">🟣 보라봉</span>`
-    : `<span class="sbadge gold">🟡 ${SIG_TF[tf] || ""} 황금봉</span>`);
+  const sigBadge = (tf) => (tf === "p" ? `<span class="sbadge purple">보라봉</span>`
+    : `<span class="sbadge gold">${SIG_TF[tf] || ""} 황금봉</span>`);
   const agoTag = (d) => (d === null || d === undefined ? "" : d === 0 ? "오늘" : d === 1 ? "어제" : `${d}일 전`);
   // 태그는 문자열 또는 { t: 글자, k: 클래스 } — 앞은 기본 톤, 뒤는 강조 종류
   const sigTag = (t) => (typeof t === "string" ? (t ? `<span class="sig-tag">${esc(t)}</span>` : "")
@@ -2425,13 +2426,19 @@
   const saveLocalWatch = (arr) => { try { localStorage.setItem(WATCH_LOCAL_KEY, JSON.stringify(arr)); } catch {} };
   const watchSource = () => (USER && CAN_SEE() ? (MYCACHE?.watch || []) : loadLocalWatch());
   const watchCodeSet = () => new Set(watchSource().map((w) => w.code));
-  const BOARD_DEF_NAMES = ["당일 주도주", "관심 종목"];
+  // 기본 3그룹 틀 (2026-12-25, 고민 제로): 처음부터 바로 쓰는 관심종목 관리 틀
+  const WATCH_TPL = [
+    { name: "1. 노리는 자리", sub: "3~5개 · 살 자리/손절선 메모" },
+    { name: "2. 관찰 중", sub: "5개 안쪽 · 눌림 기다리는 종목" },
+    { name: "3. 보유·복기", sub: "진입 종목 · 나올 선 체크" },
+  ];
+  const BOARD_DEF_NAMES = WATCH_TPL.map((g) => g.name);
   function loadBoard() {
     let b = null;
     try { b = JSON.parse(localStorage.getItem(BOARD_KEY_PREFIX + boardScope()) || "null"); } catch { b = null; }
     if (b && Array.isArray(b.groups) && Array.isArray(b.items)) { b.notes = b.notes || {}; return b; }
-    // 첫 사용자 기본 구조 — 실제 관심종목 저장 데이터는 건드리지 않고, 기본 구분선 두 개만 보여 준다
-    return { v: 1, groups: BOARD_DEF_NAMES.map((name, i) => ({ id: "g" + (i + 1), name })), items: BOARD_DEF_NAMES.map((_, i) => ({ type: "group", gid: "g" + (i + 1) })), notes: {} };
+    // 첫 사용자 기본 구조 — 실제 관심종목 저장 데이터는 건드리지 않고, 기본 구분선 세 개만 보여 준다
+    return { v: 1, groups: WATCH_TPL.map((g, i) => ({ id: "g" + (i + 1), name: g.name, sub: g.sub })), items: WATCH_TPL.map((_, i) => ({ type: "group", gid: "g" + (i + 1) })), notes: {} };
   }
   function saveBoard(b) { try { localStorage.setItem(BOARD_KEY_PREFIX + boardScope(), JSON.stringify(b)); } catch {} }
   function syncBoard(b) {
@@ -2474,10 +2481,22 @@
     else b.items.splice(B.start, A.end - B.start, ...a, ...c);
     saveBoard(b); return true;
   }
-  function boardAddGroup(name) {
+  function boardAddGroup(name, sub) {
     const b = boardNow(), id = "g" + Date.now().toString(36) + Math.random().toString(36).slice(2, 5);
-    b.groups.push({ id, name }); b.items.push({ type: "group", gid: id });
+    b.groups.push({ id, name, ...(sub ? { sub } : {}) }); b.items.push({ type: "group", gid: id });
     saveBoard(b); return id;
+  }
+  // 기본 3그룹 틀 중 빠진 그룹을 한 번에 추가 (이미 있는 이름은 건드리지 않는다)
+  function boardEnsureTemplate() {
+    const b = boardNow();
+    let added = 0;
+    WATCH_TPL.forEach((t) => {
+      if (b.groups.some((g) => g.name === t.name)) return;
+      const id = "g" + Date.now().toString(36) + added + Math.random().toString(36).slice(2, 4);
+      b.groups.push({ id, name: t.name, sub: t.sub }); b.items.push({ type: "group", gid: id }); added++;
+    });
+    if (added) saveBoard(b);
+    return added;
   }
   function boardRenameGroup(gid, name) { const b = boardNow(), g = b.groups.find((x) => x.id === gid); if (!g) return; g.name = name; saveBoard(b); }
   function boardDeleteGroup(gid) { const b = boardNow(); b.groups = b.groups.filter((g) => g.id !== gid); b.items = b.items.filter((it) => !(it.type === "group" && it.gid === gid)); saveBoard(b); }
@@ -2631,36 +2650,48 @@
   }
 
   // ---- 관심종목 보드 화면 (#/watch) ----
+  // 행 가독성 (2026-12-25): 종목명·등락률·신호 배지 핵심 1~2개를 앞세우고, 메모는 아래 회색 줄로
+  const WB_PRI = { "zone-hot": 0, gold: 1, zone: 2, purple: 3, amt: 4, "zone-soft": 5, hi: 6, "hi-soft": 7 };
   function pageWatch() {
     const b = boardNow(), secs = boardSections(b);
     const gsecs = secs.filter((s) => s.gid);
     const ws = watchSource(), n = ws.length;
     const hits = ws.filter((w) => watchSignalNow(w.code)).length;
     const wmap = new Map(ws.map((w) => [w.code, w]));
+    const tplMissing = WATCH_TPL.filter((t) => !b.groups.some((g) => g.name === t.name)).length;
     const rowHtml = (code) => {
       const w = wmap.get(code) || { code, name: nameOf(code) };
-      const p = priceOf(code), badges = watchBadges(code), note = (b.notes || {})[code] || "", hit = watchSignalNow(code);
+      const p = priceOf(code), note = (b.notes || {})[code] || "", hit = watchSignalNow(code), warns = warnBadge(code);
+      const all = watchBadges(code).map((x, i) => ({ ...x, i })).sort((a, c) => (WB_PRI[a.k] ?? 9) - (WB_PRI[c.k] ?? 9) || a.i - c.i);
+      const top = all.slice(0, hit ? 1 : 2), rest = all.slice(hit ? 1 : 2);
+      const badges = `${hit ? `<span class="wb-b hot" title="최근 거래일 황금봉 또는 타점 발사">신호 도달</span>` : ""}${top.map((x) => `<span class="wb-b ${x.k}" title="${esc(x.title || "")}">${esc(x.t)}</span>`).join("")}${rest.length ? `<span class="wb-b more" title="${esc(rest.map((x) => x.t).join(" · "))}">+${rest.length}</span>` : ""}`;
       return `<div class="wb-row${hit ? " hit" : ""}" data-code="${esc(code)}" tabindex="0" role="button" aria-label="${esc(w.name)} 요약 열기">
         <div class="wb-main">
           ${logoMark(code, w.name)}
           <div class="wb-nm">
-            <div class="wb-t"><b>${esc(w.name)}</b><span class="code num">${code}</span>${warnBadge(code)}${hit ? `<span class="wb-hit">신호 도달</span>` : ""}</div>
-            ${badges.length ? `<div class="wb-badges">${badges.map((x) => `<span class="wb-b ${x.k}" title="${esc(x.title || "")}">${esc(x.t)}</span>`).join("")}</div>` : ""}
-            ${note ? `<div class="wb-note" title="${esc(note)}">${esc(note)}</div>` : ""}
+            <div class="wb-t"><b>${esc(w.name)}</b><span class="code num">${code}</span></div>
+            ${badges ? `<div class="wb-badges">${badges}</div>` : ""}
           </div>
           <div class="wb-px"><b class="num">${won(p.close)}</b><span class="num ${cls(p.chg)}">${pct(p.chg, 2)}</span></div>
         </div>
-        <div class="wb-act">
-          <button type="button" class="wb-btn" data-wup="${code}" title="위로">↑</button>
-          <button type="button" class="wb-btn" data-wdown="${code}" title="아래로">↓</button>
-          <button type="button" class="wb-btn" data-wnote="${code}" title="메모 편집">메모</button>
-          <button type="button" class="wb-btn danger" data-wdel="${code}" title="관심 해제">✕</button>
+        ${note ? `<div class="wb-note" title="${esc(note)}">${esc(note)}</div>` : ""}
+        <div class="wb-foot">
+          ${warns ? `<div class="wb-warns">${warns}</div>` : `<span></span>`}
+          <div class="wb-act">
+            <button type="button" class="wb-btn" data-wup="${code}" title="위로" aria-label="위로">↑</button>
+            <button type="button" class="wb-btn" data-wdown="${code}" title="아래로" aria-label="아래로">↓</button>
+            <button type="button" class="wb-btn" data-wnote="${code}" title="메모 편집">메모</button>
+            <button type="button" class="wb-btn danger" data-wdel="${code}" title="관심 해제" aria-label="관심 해제">해제</button>
+          </div>
         </div>
       </div>`;
     };
-    const groupHtml = (sec, gi) => sec.gid ? `<section class="wb-group" data-gid="${esc(sec.gid)}">
+    const groupHtml = (sec, gi) => {
+      if (!sec.gid) return sec.stocks.length ? `<section class="wb-group wb-ungrouped"><div class="wb-gh"><div class="wb-ght"><h2>미분류</h2><span class="wb-gn num">${sec.stocks.length}</span></div></div>${sec.stocks.map(rowHtml).join("")}</section>` : "";
+      const g = b.groups.find((x) => x.id === sec.gid);
+      return `<section class="wb-group" data-gid="${esc(sec.gid)}">
         <div class="wb-gh">
-          <h2>${esc(sec.name)}</h2><span class="wb-gn num">${sec.stocks.length}</span>
+          <div class="wb-ght"><h2>${esc(sec.name)}</h2><span class="wb-gn num">${sec.stocks.length}</span>${g?.sub ? `<span class="wb-gsub">${esc(g.sub)}</span>` : ""}</div>
           <div class="wb-gact">
             <button type="button" class="wb-btn" data-gup="${esc(sec.gid)}" title="그룹 위로" ${gi === 0 ? "disabled" : ""}>↑</button>
             <button type="button" class="wb-btn" data-gdown="${esc(sec.gid)}" title="그룹 아래로" ${gi === gsecs.length - 1 ? "disabled" : ""}>↓</button>
@@ -2668,21 +2699,22 @@
             <button type="button" class="wb-btn danger" data-gdel="${esc(sec.gid)}" title="그룹 삭제 (종목은 남아요)">삭제</button>
           </div>
         </div>
-        ${sec.stocks.length ? sec.stocks.map(rowHtml).join("") : `<div class="wb-empty">이 그룹은 비어 있어요 — 종목의 ↑·↓로 옮겨 보세요.</div>`}
-      </section>` : (sec.stocks.length ? `<section class="wb-group wb-ungrouped"><div class="wb-gh"><h2>미분류</h2><span class="wb-gn num">${sec.stocks.length}</span></div>${sec.stocks.map(rowHtml).join("")}</section>` : "");
+        ${sec.stocks.length ? sec.stocks.map(rowHtml).join("") : `<div class="wb-empty">이 그룹은 비어 있어요 — 위 검색으로 종목을 추가하거나, 종목의 ↑·↓로 옮겨 보세요.</div>`}
+      </section>`;
+    };
     const scopeNote = USER && CAN_SEE()
-      ? "회원 계정 관심종목(Supabase)을 그대로 보여 줘요 · 그룹·메모는 이 브라우저에 저장"
+      ? "회원 계정 관심종목(Supabase)과 이어져요 · 그룹·메모는 이 브라우저에 저장"
       : "로그인 전에는 이 기기에만 저장돼요 · 로그인하면 계정 관심종목과 이어져요";
     return `${staleBanner()}
-    <div class="page-head"><div><h1>관심종목</h1><p class="lede">구분선(그룹)으로 나누고 순서를 바꾸며, 한 줄 메모와 신호 배지를 한 화면에서 봐요. <span class="muted">${scopeNote}</span></p></div>
-      <div class="btn-row" style="margin-top:0"><button class="btn sm primary" id="w-add-group">+ 그룹 추가</button><a class="btn sm" href="#/history">알림 내역 →</a></div></div>
+    <div class="page-head"><div><h1>관심종목</h1><p class="lede">그룹으로 나누고 순서를 바꾸며, 한 줄 메모와 신호 배지를 한눈에 봐요. <span class="muted">${scopeNote}</span></p></div>
+      <div class="btn-row" style="margin-top:0">${tplMissing ? `<button class="btn sm primary" id="w-tpl">기본 3그룹 틀 넣기</button>` : ""}<button class="btn sm${tplMissing ? "" : " primary"}" id="w-add-group">+ 그룹 추가</button><a class="btn sm" href="#/history">알림 내역 →</a></div></div>
     <div class="card section wb-tools">
       <div class="wb-stats"><span>관심 <b class="num">${n}</b>종목</span><span>신호 도달 <b class="num up">${hits}</b></span><span class="muted">${GOLDEN && typeof GOLDEN === "object" && GOLDEN.updated_at ? `황금봉 ${esc(String(GOLDEN.updated_at).slice(5, 16).replace("T", " "))} 기준` : "황금봉 자료 불러오는 중…"}</span></div>
+      <div class="wb-tip"><b>관리 팁</b><span>10개 안쪽 유지 · 3일 넘게 신호 없으면 정리 · 메모엔 살 자리와 손절선</span></div>
       <div class="wb-search">${searchBox("wq").replace('type="search"', 'type="search" data-pick="1"')}<button class="btn sm" id="w-add-pick">추가</button></div>
-      <div class="muted" style="font-size:12px">검색해서 종목을 추가하거나, 줄을 누르면 요약·메모를 편집할 수 있어요. ${GOLDEN === "none" ? "황금봉 자료가 없어 신호 배지는 다음 갱신 뒤 표시돼요." : ""}</div>
     </div>
     <div class="wb-board">${secs.length ? secs.map((s) => groupHtml(s, gsecs.findIndex((g) => g.gid === s.gid))).join("") : `<div class="card empty">아직 관심 종목이 없어요. 위 검색에서 종목을 추가해 보세요.</div>`}</div>
-    <p class="muted" style="font-size:11.5px;margin-top:12px">신호 배지: <b>황금봉</b> = data/golden.json 키움 수식 충족(5분·60분·일봉) · <b>타점 B1~B3</b> = entry.json 3선 지지선 터치/진입 · <b>1,000억↑</b> 당일 거래대금 · <b>52주 신고가</b> 돌파/근접 · <b>보라봉</b> 최근 20봉 안 · 경고는 warnings.json 기준 · <b>신호 도달</b> = 최근 거래일 황금봉 또는 타점 발사.<br>그룹·메모는 이 브라우저(localStorage)에 저장돼요 — Supabase watchlist 표에는 그룹·메모 칸이 없어 계정 간 자동 동기화는 아직 안 돼요.</p>`;
+    <details class="wb-help"><summary>신호 배지·저장 방법 안내</summary><p class="muted">신호 배지: <b>황금봉</b> = data/golden.json 키움 수식 충족(5분·60분·일봉) · <b>타점 B1~B3</b> = entry.json 3선 지지선 터치/진입 · <b>1,000억↑</b> 당일 거래대금 · <b>52주 신고가</b> 돌파/근접 · <b>보라봉</b> 최근 20봉 안 · 경고는 warnings.json 기준 · <b>신호 도달</b> = 최근 거래일 황금봉 또는 타점 발사.<br>그룹·메모는 이 브라우저(localStorage)에 저장돼요 — Supabase watchlist 표에는 그룹·메모 칸이 없어 계정 간 자동 동기화는 아직 안 돼요.${GOLDEN === "none" ? "<br>황금봉 자료가 없어 신호 배지는 다음 갱신 뒤 표시돼요." : ""}</p></details>`;
   }
   function openGroupDialog(gid) {
     closeModal();
@@ -2690,9 +2722,9 @@
     const m = document.createElement("div"); m.className = "modal-bg";
     m.innerHTML = `<div class="modal" role="dialog" aria-modal="true"><button class="modal-x" aria-label="닫기">×</button>
       <h2>${editing ? "그룹 이름 바꾸기" : "새 그룹 추가"}</h2>
-      <p class="sub" style="font-size:13px;margin:6px 0 12px">${editing ? "이 구분선 아래에 있는 종목들이 이 그룹에 속해요. 그룹을 지워도 종목은 사라지지 않아요." : "관심종목 사이에 넣을 구분선이에요. 예: 당일 주도주, 1일차, 2일차, 보유"}</p>
+      <p class="sub" style="font-size:13px;margin:6px 0 12px">${editing ? "이 구분선 아래에 있는 종목들이 이 그룹에 속해요. 그룹을 지워도 종목은 사라지지 않아요." : "관심종목 사이에 넣을 구분선이에요. 예: 1. 노리는 자리, 2. 관찰 중, 3. 보유·복기"}</p>
       <form id="gform" class="form">
-        <label>그룹 이름<input name="name" required maxlength="24" value="${esc(g?.name || "")}" placeholder="예: 2일차"></label>
+        <label>그룹 이름<input name="name" required maxlength="24" value="${esc(g?.name || "")}" placeholder="예: 1. 노리는 자리"></label>
         <div class="form-msg"></div>
         <button class="btn primary" type="submit" style="width:100%;justify-content:center">${editing ? "저장" : "추가"}</button>
         ${editing ? `<button class="btn ghost" type="button" id="gdel" style="width:100%;justify-content:center;color:var(--up)">그룹 삭제</button>` : ""}
@@ -2721,6 +2753,7 @@
     wq?.addEventListener("picked", (e) => doAdd(e.detail));
     document.getElementById("w-add-pick")?.addEventListener("click", () => { if (wq?.dataset.code) doAdd(wq.dataset.code); });
     document.getElementById("w-add-group")?.addEventListener("click", () => openGroupDialog(null));
+    document.getElementById("w-tpl")?.addEventListener("click", () => { const k = boardEnsureTemplate(); alertBox(k ? `기본 3그룹 틀을 넣었어요 (${k}개)` : "기본 3그룹이 이미 있어요"); rerender(); });
     document.querySelectorAll("[data-gup]").forEach((b) => b.addEventListener("click", () => { if (boardMoveGroup(b.dataset.gup, -1)) rerender(); }));
     document.querySelectorAll("[data-gdown]").forEach((b) => b.addEventListener("click", () => { if (boardMoveGroup(b.dataset.gdown, 1)) rerender(); }));
     document.querySelectorAll("[data-gren]").forEach((b) => b.addEventListener("click", () => openGroupDialog(b.dataset.gren)));
@@ -2807,7 +2840,7 @@
     const tags = [ h.n > 1 ? `${h.n}회` : "", h.thin ? "거래 적음" : "",
       m.amt1000 ? { t: "1,000억↑", k: "amt" } : "",
       m.flag === "break" ? { t: "52주 신고가 돌파", k: "hi" } : m.flag === "near" ? { t: "52주 신고가 근접", k: "hi-soft" } : "",
-      ...wl.map((w) => ({ t: `⚠ ${w}`, k: "alert" })),
+      ...wl.map((w) => ({ t: w, k: "alert" })),
       ...goldExcl(h).filter((x) => !wl.includes(x)).map((x) => ({ t: x, k: "alert" })) ].flat();
     const price = isNum(q.close) ? q.close : h.c;
     const vs = isNum(h.vs) ? h.vs : (h.c ? (price / h.c - 1) * 100 : null);
@@ -2871,11 +2904,11 @@
   }
 
   function pageGolden() {
-    if (!CAN_SIGNAL()) return `<div class="card empty" style="padding:28px">🟡 황금봉은 <b>관리자가 열어 준 회원</b>만 볼 수 있어요.</div>`;
+    if (!CAN_SIGNAL()) return `<div class="card empty" style="padding:28px">황금봉은 <b>관리자가 열어 준 회원</b>만 볼 수 있어요.</div>`;
     if (GOLDEN === null) { GOLDEN = false; loadGolden().then(rerender); }
     const o = goldOpt();
     if (o.pool?.purple && PURPLE === null) { PURPLE = false; loadPurple().then(rerender); }
-    const head = `<div class="page-head"><div><h1>🟡 황금봉</h1><p class="lede">거래량이 확 터지면서 봉이 강하게 오른 자리예요. 키움 「황금봉」 수식 그대로 — 일봉은 <b>거래량 6배 · 시가대비 +5%</b>, 60분·5분봉은 <b>3배 · +2%</b>. 종목 풀은 <b>🟣 보라봉 500억↑</b> 안에서 먼저 보여드려요.</p></div>
+    const head = `<div class="page-head"><div><h1>황금봉</h1><p class="lede">거래량이 확 터지면서 봉이 강하게 오른 자리예요. 키움 「황금봉」 수식 그대로 — 일봉은 <b>거래량 6배 · 시가대비 +5%</b>, 60분·5분봉은 <b>3배 · +2%</b>. 종목 풀은 <b>보라봉 500억↑</b> 안에서 먼저 보여드려요.</p></div>
       <div class="btn-row" style="margin-top:0"><a class="btn sm" href="#/history">알림 내역 →</a><a class="btn sm" href="#/entry">매수 타점 →</a><button class="btn sm" id="gold-refresh">새로고침</button></div></div>`;
     if (!GOLDEN) return head + `<div class="card empty">불러오는 중…</div>`;
     if (GOLDEN === "none" || !GOLDEN.rows) return head + `<div class="card empty">아직 황금봉 자료가 없어요. 장중·장 마감 뒤 자동으로 채워져요.</div>`;
@@ -2901,7 +2934,7 @@
       const vs = isNum(h.vs) ? h.vs : (h.c ? (now / h.c - 1) * 100 : null);
       const m = goldMeta(h), wl = goldWarns(h);
       const exExtra = o.excl === false ? goldExcl(h).filter((x) => !wl.includes(x)) : [];   // 제외를 끈 때만 스팩·점상 태그
-      const warnTags = (o.excl === false ? wl : wl.filter((w) => !GOLD_WARN_EXCL.includes(w))).map((w) => ({ t: `⚠ ${w}`, k: "alert" }));
+      const warnTags = (o.excl === false ? wl : wl.filter((w) => !GOLD_WARN_EXCL.includes(w))).map((w) => ({ t: w, k: "alert" }));
       const tags = [agoTag(h.days), h.n > 1 ? `${h.n}회` : "", h.thin ? "거래 적음" : "", h.tf === "d" && h.date === G.today && !G.closed ? "진행 중" : "",
         m.amt1000 ? { t: "1,000억↑", k: "amt" } : "",
         m.flag === "break" ? { t: "52주 신고가 돌파", k: "hi" } : m.flag === "near" ? { t: "52주 신고가 근접", k: "hi-soft" } : "",
@@ -2910,7 +2943,7 @@
         chg: isNum(vs) ? [pct(vs / 100, 1), cls(vs)] : null, tags });
     }).join("");
     const pill = (attr, val, label, on) => `<a class="chip ${on ? "on" : ""}" ${attr}="${val}" href="javascript:void 0">${label}</a>`;
-    const poolNote = pOn && !ps ? `<p class="muted" style="font-size:12px;margin:-2px 2px 8px">🟣 보라봉 자료를 불러오는 중이에요. 불러오는 동안은 보라봉 조건 없이 보여드려요.</p>` : "";
+    const poolNote = pOn && !ps ? `<p class="muted" style="font-size:12px;margin:-2px 2px 8px">보라봉 자료를 불러오는 중이에요. 불러오는 동안은 보라봉 조건 없이 보여드려요.</p>` : "";
     return head + `
       <div class="card section sig-sum">
         <div class="sig-cell"><span>일봉 황금봉</span><b class="num">${cnt.d}</b></div>
@@ -2920,7 +2953,7 @@
       </div>
       <div class="card section">
         <div class="sig-pills"><span class="sig-lab">종목 풀</span>
-          ${pill("data-gpool", "purple", `🟣 보라봉 500억↑${pOn ? ` <b class="num">${ps ? ps.size : "…"}</b>` : ""}`, pOn)}${pill("data-gpool", "amt", `💰 거래대금 상위 <b class="num">${asAll.size}</b>`, aOn)}${pill("data-gpool", "all", `전체 종목 ${allNoPool}`, !pOn && !aOn)}
+          ${pill("data-gpool", "purple", `보라봉 500억↑${pOn ? ` <b class="num">${ps ? ps.size : "…"}</b>` : ""}`, pOn)}${pill("data-gpool", "amt", `거래대금 상위 <b class="num">${asAll.size}</b>`, aOn)}${pill("data-gpool", "all", `전체 종목 ${allNoPool}`, !pOn && !aOn)}
         </div>
         ${poolNote}
         <div class="sig-pills">
@@ -2945,7 +2978,7 @@
         : `<div class="empty">${pOn || aOn ? "고른 종목 풀 안에는 지금 기준에 맞는 황금봉이 없어요. 종목 풀을 넓혀 보세요." : "지금 기준에 맞는 황금봉이 없어요."}</div>`}
         <p class="muted sig-note">일봉 = 거래량이 전일의 6배를 넘고 종가가 시가보다 5% 이상 오른 날 · 60분·5분봉 = 전 봉의 3배를 넘고 2% 이상 오른 봉 ·
           분봉은 네이버 1분봉을 묶어 계산하고 봉 시가는 그 봉 첫 1분 가격을 써요(1분 이내 오차). 오른쪽 숫자는 <b>신호 봉 종가 대비 지금</b>이에요.<br>
-          종목 풀: <b>🟣 보라봉</b> = 최근 20봉 안 보라봉(고가 +15% · 몸통 +9% · 폭 +15% · 거래대금 500억↑) 종목${pOn && PURPLE?.updated_at ? ` (${esc(String(PURPLE.updated_at).replace("T", " ").slice(0, 16))} 기준)` : ""} · <b>💰 거래대금 상위</b> = 오늘 거래대금 50위 안 또는 500억↑. 두 개를 같이 켜면 두 조건을 모두 맞는 종목만 보여요.<br>
+          종목 풀: <b>보라봉</b> = 최근 20봉 안 보라봉(고가 +15% · 몸통 +9% · 폭 +15% · 거래대금 500억↑) 종목${pOn && PURPLE?.updated_at ? ` (${esc(String(PURPLE.updated_at).replace("T", " ").slice(0, 16))} 기준)` : ""} · <b>거래대금 상위</b> = 오늘 거래대금 50위 안 또는 500억↑. 두 개를 같이 켜면 두 조건을 모두 맞는 종목만 보여요.<br>
           1순위 필터: <b>경고·스팩·점상 제외</b>(기본 켜짐) = 관리종목·거래정지·단기과열·투자경고·투자위험 지정, 종목명 스팩·SPAC, 점상한가(최근 일봉 시·고·저·종 같음 + 전일 대비 25%↑) 종목을 숨겨요. 투자주의는 제외하지 않고 배지로만 표시해요. · <b>1,000억↑</b> = 당일 거래대금 1,000억 원 이상 · <b>52주 신고가</b> = 52주 위치 99.5%↑ 또는 종가 ≥ 52주 고가(돌파), 95%↑(근접).<br>
           ${esc(String(G.updated_at || "").replace("T", " ").slice(0, 16))} 기준 · ${G.closed ? "장 마감 확정" : "장중(마지막 봉은 아직 움직여요)"} · 15분마다 갱신</p>
       </div>`;
@@ -2970,7 +3003,7 @@
   function signalHomeCard() {
     if (!CAN_SIGNAL()) return "";
     const g = GOLDEN && typeof GOLDEN === "object" ? GOLDEN : null;
-    const tile = (href, tf, n, sub) => `<a class="sig-tile" href="${href}"><span class="sbadge ${tf === "p" ? "purple" : "gold"}">${tf === "p" ? "🟣 보라봉" : `🟡 ${SIG_TF[tf]} 황금봉`}</span>
+    const tile = (href, tf, n, sub) => `<a class="sig-tile" href="${href}"><span class="sbadge ${tf === "p" ? "purple" : "gold"}">${tf === "p" ? "보라봉" : `${SIG_TF[tf]} 황금봉`}</span>
       <b class="num">${n ?? ""}</b><span class="muted">${sub}</span></a>`;
     return `<div class="card section"><div class="card-head"><div><h2>오늘의 신호</h2><div class="muted" style="font-size:12.5px">거래량이 터진 자리만 모았어요 · 키움 「황금봉」 수식 + 보라봉</div></div>
         <a class="more" href="#/golden">황금봉 →</a></div>
@@ -3038,7 +3071,7 @@
     const fb = it.first_gold_bar;
     const fbPos = fb ? (fb.pos === "above_all" ? "3선 위" : fb.pos === "in_band" ? "3선 안" : "3선 아래") : "";
     const goldLine = it.gold_count > 0 ? `<div class="en-goldc">60분봉 황금봉 <b>${it.gold_count}회</b> · 첫 출발 <b>${fb ? `${Number(fb.date.slice(5, 7))}/${Number(fb.date.slice(8, 10))} ${esc(fb.time)}` : "–"}</b>${fb ? ` · 당시 ${fbPos}` : ""}</div>` : "";
-    const warnTags = (o.excl === false ? meta.warns : meta.warns.filter((w) => !GOLD_WARN_EXCL.includes(w))).map((w) => `<span class="sig-tag alert">⚠ ${esc(w)}</span>`).join("");
+    const warnTags = (o.excl === false ? meta.warns : meta.warns.filter((w) => !GOLD_WARN_EXCL.includes(w))).map((w) => `<span class="sig-tag alert">${esc(w)}</span>`).join("");
     const extraTags = o.excl === false ? meta.excl.filter((x) => !meta.warns.includes(x)).map((x) => `<span class="sig-tag alert">${esc(x)}</span>`).join("") : "";
     const tags = `${warnTags}${extraTags}${meta.amt1000 ? `<span class="sig-tag amt">1,000억↑</span>` : ""}${meta.flag === "break" ? `<span class="sig-tag hi">52주 신고가 돌파</span>` : meta.flag === "near" ? `<span class="sig-tag hi-soft">52주 신고가 근접</span>` : ""}`;
     return `<div class="en-card" data-go="#/company/${it.code}" data-code="${it.code}">
@@ -3072,7 +3105,7 @@
       <tbody>${rows.map((it) => {
         const meta = entryMeta(it), z = zoneState(it);
         return `<tr data-go="#/company/${it.code}" data-code="${it.code}">
-          <td><div class="en-tcell">${logoMark(it.code, it.name)}<div><span class="stock-name">${esc(it.name)}</span><span class="code">${it.code}</span><div class="en-tsub">${entryBadge(it)}${meta.amt1000 ? `<span class="sig-tag amt">1,000억↑</span>` : ""}${meta.flag === "break" ? `<span class="sig-tag hi">52주 신고가 돌파</span>` : meta.flag === "near" ? `<span class="sig-tag hi-soft">52주 신고가 근접</span>` : ""}${meta.warns.map((w) => `<span class="sig-tag alert">⚠ ${esc(w)}</span>`).join("")}</div></div></div></td>
+          <td><div class="en-tcell">${logoMark(it.code, it.name)}<div><span class="stock-name">${esc(it.name)}</span><span class="code">${it.code}</span><div class="en-tsub">${entryBadge(it)}${meta.amt1000 ? `<span class="sig-tag amt">1,000억↑</span>` : ""}${meta.flag === "break" ? `<span class="sig-tag hi">52주 신고가 돌파</span>` : meta.flag === "near" ? `<span class="sig-tag hi-soft">52주 신고가 근접</span>` : ""}${meta.warns.map((w) => `<span class="sig-tag alert">${esc(w)}</span>`).join("")}</div></div></div></td>
           <td class="en-gcell">${zoneGauge(it)}</td>
           <td class="r num ${cls((it.rise || 0) / 100)}"><b>${pct((it.rise || 0) / 100, 2)}</b></td>
           <td class="r num">${meta.dayAmt != null ? bigWon(meta.dayAmt) : "–"}</td>
@@ -3181,10 +3214,10 @@
     } catch { return { ...PP_DEF }; }
   };
   function pagePurple() {
-    if (!CAN_SIGNAL()) return `<div class="card empty" style="padding:28px">🟣 보라봉은 <b>관리자가 열어 준 회원</b>만 볼 수 있어요.</div>`;
+    if (!CAN_SIGNAL()) return `<div class="card empty" style="padding:28px">보라봉은 <b>관리자가 열어 준 회원</b>만 볼 수 있어요.</div>`;
     if (PURPLE === null) { PURPLE = false; loadPurple().then(rerender); }
     const o = ppOpt();
-    const head = `<div class="page-head"><div><h1>🟣 보라봉</h1><p class="lede">최근 ${o.win}봉 안에 보라봉이 나온 종목이에요. 이 안에서 선점할 종목을 고르세요. 참고용 정보이며 매수·매도 권유가 아니에요.</p></div>
+    const head = `<div class="page-head"><div><h1>보라봉</h1><p class="lede">최근 ${o.win}봉 안에 보라봉이 나온 종목이에요. 이 안에서 선점할 종목을 고르세요. 참고용 정보이며 매수·매도 권유가 아니에요.</p></div>
       <button class="btn sm" id="pp-refresh">새로고침</button></div>`;
     if (!PURPLE) return head + `<div class="card empty">불러오는 중…</div>`;
     const ev = (PURPLE.events || []).filter((e) => e.ago !== null && e.ago !== undefined && e.ago < o.win && e.high_pct >= o.high && e.body_pct >= o.body && e.range_pct >= o.range && e.amt >= o.amt * 1e8);
@@ -3246,14 +3279,14 @@
   }
 
   async function pageSignals(kind, day) {
-    if (!CAN_SIGNAL()) return `<div class="card empty" style="padding:28px">🎯 실시간 신호는 <b>관리자가 열어 준 회원</b>만 볼 수 있어요.</div>`;
+    if (!CAN_SIGNAL()) return `<div class="card empty" style="padding:28px">실시간 신호는 <b>관리자가 열어 준 회원</b>만 볼 수 있어요.</div>`;
     await loadSignals();
     const K = SIG_KIND[kind] ? kind : "all";
     const days = [...new Set(SIGNALS.map((x) => x.date))].sort().reverse();
     const d = day && days.includes(day) ? day : days[0];
     const list = SIGNALS.filter((x) => x.date === d && (K === "all" || x.kind === K));
     const cnt = (k) => SIGNALS.filter((x) => x.date === d && (k === "all" || x.kind === k)).length;
-    const tabs = [["all", "전체"], ...Object.entries(SIG_KIND).map(([k, [ic, l]]) => [k, `${ic} ${l}`]), ["purple", "🟣 보라봉"], ["watch", "👀 눌림목 관찰 후보"]];
+    const tabs = [["all", "전체"], ...Object.entries(SIG_KIND).map(([k, [, l]]) => [k, l]), ["purple", "보라봉"], ["watch", "눌림목 관찰 후보"]];
     let body;
     if (kind === "purple") body = purpleBody();
     else if (kind === "watch") {
@@ -3268,12 +3301,12 @@
       body = list.length ? `<div class="table-wrap"><table><thead><tr><th>시각</th><th>신호</th><th>종목</th><th class="r">신호 가격</th><th class="r">지금</th><th class="r">신호 뒤</th><th>내용</th></tr></thead><tbody>
         ${list.map((x) => { const q = ALL[x.code] || {}, after = isNum(q.close) && x.price ? q.close / x.price - 1 : null, [ic, l] = SIG_KIND[x.kind] || ["", x.kind];
           return `<tr class="link" data-go="#/company/${x.code}"><td class="num muted">${x.kind === "golden" ? "장 마감" : esc(new Date(x.at).toLocaleTimeString("ko-KR", { hour: "2-digit", minute: "2-digit", hour12: false }))}</td>
-          <td><span class="badge">${ic} ${l}</span></td><td>${logoMark(x.code, x.name)}<span class="stock-name">${esc(x.name)}</span></td>
+          <td><span class="badge">${l}</span></td><td>${logoMark(x.code, x.name)}<span class="stock-name">${esc(x.name)}</span></td>
           <td class="r num">${won(x.price)}</td><td class="r num">${isNum(q.close) ? won(q.close) : ""} <span class="${cls(q.chg)}">${pct(q.chg, 2)}</span></td>
           <td class="r num ${cls(after)}"><b>${after === null ? "" : pct(after, 2)}</b></td><td style="font-size:12.5px">${sigDesc(x)}</td></tr>`; }).join("")}</tbody></table></div>`
         : `<div class="empty">${d ? "이 날은 이 종류 신호가 없어요." : "아직 쌓인 신호가 없어요. 평일 장중에 조건이 맞으면 여기에 모여요."}</div>`;
     }
-    return `<div class="page-head"><div><h1>🎯 신호</h1><p class="lede">조건에 맞은 종목이 종류별로 모여요. 휴대폰에는 "새 신호가 모였어요" 요약만 가요. 참고용 정보이며 매수·매도 권유가 아니에요.</p></div>
+    return `<div class="page-head"><div><h1>신호</h1><p class="lede">조건에 맞은 종목이 종류별로 모여요. 휴대폰에는 "새 신호가 모였어요" 요약만 가요. 참고용 정보이며 매수·매도 권유가 아니에요.</p></div>
         <button class="btn sm" id="sig-refresh">새로고침</button></div>
       ${signalCard()}
       <div class="seg" style="display:flex;flex-wrap:wrap;gap:4px">${tabs.map(([k, l]) => `<a class="${(kind === "watch" || kind === "purple" ? kind : K) === k ? "on" : ""}" href="#/signals/${k}${k !== "watch" && k !== "purple" && d ? "/" + d : ""}" style="padding:6px 10px">${l}${k !== "watch" && k !== "purple" ? ` <b class="num">${cnt(k)}</b>` : ""}</a>`).join("")}</div>
@@ -3291,7 +3324,7 @@
     const age = (b) => { if (!b) return ""; const d = new Date(b), n = new Date(); let a = n.getFullYear() - d.getFullYear(); if (n < new Date(n.getFullYear(), d.getMonth(), d.getDate())) a--; return `만 ${a}세`; };
     const list = by(adminTab);
     ADMIN_MEMBERS = all;
-    const notice = `<details class="card section notice-box"><summary><b>📢 알람 보내기</b> <span class="muted" style="font-size:12.5px">승인된 회원 ${by("approved").filter((p) => !p.is_admin).length}명</span></summary>
+    const notice = `<details class="card section notice-box"><summary><b>알람 보내기</b> <span class="muted" style="font-size:12.5px">승인된 회원 ${by("approved").filter((p) => !p.is_admin).length}명</span></summary>
       <form id="nform" class="form" style="margin-top:12px">
         <label>받는 사람<select name="to"><option value="all">승인된 회원 전체</option>${by("approved").filter((p) => !p.is_admin).map((p) => `<option value="${p.id}">${esc(p.name || p.email)}</option>`).join("")}</select></label>
         <label>제목<input name="title" required maxlength="80" placeholder="예: 오늘 반도체 테마 주목"></label>
@@ -3305,13 +3338,13 @@
         <div class="mhead"><b>${esc(p.name || "(이름 없음)")}</b>${p.is_admin ? `<span class="badge acc">관리자</span>` : ""}${p.provider === "kakao" ? `<span class="badge kakao-badge">카카오 인증</span>` : `<span class="badge">이메일</span>`}${!p.is_admin && (!p.phone || !p.agreed_at) ? `<span class="badge warn">정보 미입력</span>` : ""}<span class="muted num" style="margin-left:auto;font-size:12px">${esc((p.created_at || "").slice(0, 10))} 가입</span></div>
         <div class="minfo num">
           <span>${p.birth ? `${esc(p.birth)} (${age(p.birth)})` : "생년월일 없음"}</span><span>${esc(p.gender || "성별 없음")}</span>
-          ${p.phone ? `<a href="tel:${esc(p.phone)}">📞 ${esc(p.phone)}</a><a href="sms:${esc(p.phone)}">💬 문자</a>` : `<span class="muted">전화번호 없음</span>`}
+          ${p.phone ? `<a href="tel:${esc(p.phone)}">전화 ${esc(p.phone)}</a><a href="sms:${esc(p.phone)}">문자</a>` : `<span class="muted">전화번호 없음</span>`}
           <span class="muted">${esc(p.email || "")}</span></div>
         ${p.is_admin ? "" : `<div class="mact">
-          ${p.status !== "approved" ? `<button class="btn primary sm" data-set="approved" data-id="${p.id}">✅ 승인</button>` : `<button class="btn sm" data-set="pending" data-id="${p.id}">승인 취소</button>`}
+          ${p.status !== "approved" ? `<button class="btn primary sm" data-set="approved" data-id="${p.id}">승인</button>` : `<button class="btn sm" data-set="pending" data-id="${p.id}">승인 취소</button>`}
           ${p.status !== "rejected" ? `<button class="btn sm" data-set="rejected" data-id="${p.id}">거절</button>` : `<button class="btn sm" data-set="pending" data-id="${p.id}">대기로 되돌리기</button>`}</div>
           ${p.status === "approved" ? `<label class="pos-toggle"><input type="checkbox" data-pos="${p.id}" ${p.can_positive ? "checked" : ""}> 긍정·악재 뉴스 · 관심 테마 점수 보기 허용</label>
-            <label class="pos-toggle"><input type="checkbox" data-sig="${p.id}" ${p.can_signal ? "checked" : ""}> 🟣 보라봉 보기 허용</label>` : ""}`}
+            <label class="pos-toggle"><input type="checkbox" data-sig="${p.id}" ${p.can_signal ? "checked" : ""}> 보라봉 보기 허용</label>` : ""}`}
       </div>`).join("")}</div>` : `<div class="empty">${adminTab === "pending" ? "승인 대기 중인 회원이 없어요." : "없어요."}</div>`}
       <p class="muted" style="font-size:12px;margin-top:12px">회원을 완전히 삭제하려면 Supabase → Authentication → Users 에서 삭제하세요 (회원 정보도 함께 지워져요).</p>`;
   }
@@ -3321,7 +3354,7 @@
       c.disabled = true;
       const r = await SB.from("profiles").update({ can_signal: c.checked }).eq("id", c.dataset.sig);
       if (r.error) { alertBox("변경하지 못했어요: " + r.error.message); c.checked = !c.checked; c.disabled = false; return; }
-      if (c.checked) await sendNotif([c.dataset.sig], "perm", "🟣 보라봉이 열렸어요", "위쪽 🟣 보라봉 버튼에서 20봉 안 보라봉 종목을 볼 수 있어요.", "#/purple");
+      if (c.checked) await sendNotif([c.dataset.sig], "perm", "보라봉이 열렸어요", "상단 보라봉 버튼에서 20봉 안 보라봉 종목을 볼 수 있어요.", "#/purple");
       alertBox(c.checked ? "보라봉을 열어줬어요" : "보라봉을 닫았어요"); c.disabled = false;
     }));
     document.querySelectorAll("[data-pos]").forEach((c) => c.addEventListener("change", async () => {
@@ -3338,7 +3371,7 @@
       if (!ids.length) { out.textContent = "보낼 승인 회원이 없어요."; return; }
       out.textContent = "보내는 중…";
       const r = await sendNotif(ids, "notice", fd.get("title").trim(), fd.get("body").trim(), fd.get("link").trim());
-      out.textContent = r.error ? "보내지 못했어요: " + r.error.message : `${ids.length}명에게 보냈어요 ✅`;
+      out.textContent = r.error ? "보내지 못했어요: " + r.error.message : `${ids.length}명에게 보냈어요`;
       if (!r.error) e.target.reset();
     });
     document.querySelectorAll("[data-atab]").forEach((b) => b.addEventListener("click", () => { adminTab = b.dataset.atab; rerender(); }));
@@ -3348,7 +3381,7 @@
       b.disabled = true;
       const r = await SB.from("profiles").update({ status: st, approved_at: st === "approved" ? new Date().toISOString() : null }).eq("id", b.dataset.id);
       if (r.error) { alertBox("변경하지 못했어요: " + r.error.message); b.disabled = false; return; }
-      if (st === "approved") await sendNotif([b.dataset.id], "approval", "가입이 승인됐어요 🎉", "이제 테마·섹터·뉴스·종목 점수를 모두 볼 수 있어요.", "#/themes");
+      if (st === "approved") await sendNotif([b.dataset.id], "approval", "가입이 승인됐어요", "이제 테마·섹터·뉴스·종목 점수를 모두 볼 수 있어요.", "#/themes");
       alertBox(st === "approved" ? "승인했어요" : st === "rejected" ? "거절했어요" : "대기로 바꿨어요");
       rerender();
     }));
@@ -3357,7 +3390,7 @@
   // ------------------------------------------------------------ 라우터
   let WARNS = {};
   // 투자주의·경고·위험, 거래정지, 단기과열, 관리종목 표시 (한국투자증권 시장경고 정보, 매일 갱신)
-  const warnBadge = (code) => (WARNS[code] || []).map((w) => `<span class="wbadge ${/위험|정지|관리/.test(w) ? "hi" : /경고/.test(w) ? "mid" : "lo"}" title="한국거래소 지정">⚠ ${esc(w)}</span>`).join("");
+  const warnBadge = (code) => (WARNS[code] || []).map((w) => `<span class="wbadge ${/위험|정지|관리/.test(w) ? "hi" : /경고/.test(w) ? "mid" : "lo"}" title="한국거래소 지정">${esc(w)}</span>`).join("");
   let ALLMETA = {}, LIVE = null, IDX_AT = null, IDX = null, SERIES = null, FX = null, FLASH = {}, SERVER_TS = null, TICK_TS = null;
   // 장중 15분 시세(data/live.json)를 전 종목 표에 덮어쓰기. 1주·1개월·3개월 수익률과 52주 위치는 가격 변화만큼 보정.
   function liveFix(o, close, chg, amount) {
@@ -3483,6 +3516,129 @@
     }
     return head + body;
   }
+  // ------------------------------------------------------------ 매매 루틴 (#/routine, 2026-12-25)
+  // 수급 매매 전략 보고서 요약 + 「돈·수·자·손」 당일 체크리스트·한 줄 복기 (이 기기에 날짜별 저장)
+  const RT_KEY = "km-routine-v1";
+  const RT_DAYS = ["일", "월", "화", "수", "목", "금", "토"];
+  const RT_STEPS = [
+    { k: "don", s: "돈", t: "돈이 몰린 종목만 본다", d: "거래대금 1,000억↑ (또는 평소 2배↑) · 관리·경고·스팩·점상은 제외" },
+    { k: "su", s: "수", t: "진짜 수급이 붙었는지 본다", d: "외국인 + 연기금·투신·사모펀드 · 금융투자 착시 제외 · 3~5일 연속 매집 1순위" },
+    { k: "ja", s: "자", t: "자리가 아니면 안 산다", d: "급등 추격 금지 · 눌림목(5·10·20일선, 3선 B1~B3)에서 분할 진입" },
+    { k: "son", s: "손", t: "들어가기 전에 나갈 선부터 긋는다", d: "기준봉 저가·지지선 이탈 손절 · 조건 없으면 쉬기" },
+  ];
+  const rtDay = () => new Date(Date.now() + 9 * 3600000).toISOString().slice(0, 10);
+  const rtFmtDay = (iso) => { const [y, m, d] = iso.split("-").map(Number); const w = RT_DAYS[new Date(Date.UTC(y, m - 1, d)).getUTCDay()]; return `${m}/${d} (${w})`; };
+  function rtLoad() { try { const o = JSON.parse(localStorage.getItem(RT_KEY) || "{}"); return o && typeof o === "object" && !Array.isArray(o) ? o : {}; } catch { return {}; } }
+  function rtSave(all) {
+    const keep = {}; Object.keys(all).sort().slice(-60).forEach((k) => (keep[k] = all[k]));
+    try { localStorage.setItem(RT_KEY, JSON.stringify(keep)); return true; } catch { return false; }
+  }
+  function rtRecentList(all) {
+    const days = Object.keys(all).filter((k) => String(all[k]?.memo || "").trim()).sort().reverse().slice(0, 8);
+    if (!days.length) return `<div class="rt-empty muted">아직 남긴 복기가 없어요. 오늘 한 줄부터 적어 보세요.</div>`;
+    return `<div class="rt-recent">${days.map((k) => `<div class="rt-recent-row${k === rtDay() ? " today" : ""}"><span class="rt-recent-d num">${rtFmtDay(k)}${k === rtDay() ? " · 오늘" : ""}</span><p>${esc(all[k].memo)}</p></div>`).join("")}</div>`;
+  }
+  function pageRoutine() {
+    const today = rtDay(), all = rtLoad(), rec = all[today] || { c: {}, memo: "" }, checks = rec.c || {};
+    const done = RT_STEPS.filter((s) => checks[s.k]).length;
+    const stepHtml = RT_STEPS.map((s, i) => `<label class="rt-item${checks[s.k] ? " done" : ""}" data-rt-item="${s.k}">
+        <input type="checkbox" data-rtc="${s.k}" ${checks[s.k] ? "checked" : ""} aria-label="${s.s} 확인">
+        <span class="rt-box" aria-hidden="true"></span>
+        <span class="rt-letter">${s.s}</span>
+        <span class="rt-txt"><b>${i + 1}. ${esc(s.t)}</b><span>${esc(s.d)}</span></span>
+      </label>`).join("");
+    const acc = (title, sub, body) => `<details class="rt-acc"><summary><span>${title}</span>${sub ? `<span class="rt-acc-sub">${sub}</span>` : ""}</summary><div class="rt-acc-b">${body}</div></details>`;
+    const fields = ["일자", "종가", "등락(대비)", "거래대금", "외국인", "기관계", "연기금등", "투신", "사모펀드", "개인"];
+    const dimFields = ["금융투자", "기타금융", "은행", "내외국인", "거래량"];
+    const memo = String(rec.memo || "");
+    return `<div class="page-head"><div><h1>매매 루틴</h1><p class="lede">「돈 · 수 · 자 · 손」 네 글자로 익히는 하루 매매 루틴. 급할 때도 이 순서대로만 확인해요.</p></div><span class="rt-date">${rtFmtDay(today)} 기준</span></div>
+    <div class="card section" id="rt-check">
+      <div class="card-head"><div><h2>오늘의 「돈 · 수 · 자 · 손」 체크</h2><div class="muted" style="font-size:12.5px">장 시작 전·장중·마감 뒤에 한 번씩만 확인하고 체크하세요.</div></div><span class="rt-prog"><b class="num" data-rt-progress>${done} / 4</b></span></div>
+      <div class="rt-list">${stepHtml}</div>
+      <div class="rt-memo-row" style="margin-top:12px"><span class="muted" id="rt-prog-note">${done === 4 ? "오늘 네 가지 모두 확인했어요. 이제 알림 온 가격만 보면 돼요." : done === 0 ? "위에서부터 하나씩 확인해 보세요." : "남은 항목을 하나씩 확인해 보세요."}</span><button class="btn sm" id="rt-reset" type="button">오늘 체크 초기화</button></div>
+      <div class="rt-steps3">
+        <div class="rt-step"><b>장전 5분</b><span>전날 관심종목 3개, 살 자리·손절선 적기</span></div>
+        <div class="rt-step"><b>장중</b><span>급해서 추격매수 금지, 알림 온 가격만 대응</span></div>
+        <div class="rt-step"><b>마감 10분</b><span>오늘 수급 체크 + 한 줄 복기 (원칙 지켰나?)</span></div>
+      </div>
+      <div class="rt-chant"><small>한 줄 암기</small>돈 없는 건 안 보고, 가짜 수급 거르고, 급등은 보내주고, 선 깨지면 나온다.</div>
+    </div>
+    <div class="card section" id="rt-memo-card">
+      <div class="card-head"><div><h2>한 줄 복기</h2><div class="muted" style="font-size:12.5px">장 마감 뒤 오늘 원칙을 지켰는지 한 문장으로 남겨요. 날짜별로 이 기기에 저장돼요.</div></div></div>
+      <div class="rt-memo-wrap">
+        <textarea class="rt-memo" id="rt-memo" rows="2" maxlength="200" placeholder="예: 급해서 추격할 뻔했지만, 손절선 먼저 적고 참았다.">${esc(memo)}</textarea>
+        <div class="rt-memo-row"><button class="btn primary sm" id="rt-memo-save" type="button">복기 저장</button><span class="muted"><span id="rt-memo-count">${memo.length}</span> / 200자</span><span class="muted" id="rt-memo-state">${memo ? "오늘 복기 저장됨" : "저장 전"}</span></div>
+      </div>
+      <div id="rt-recent">${rtRecentList(all)}</div>
+    </div>
+    <div class="card section" id="rt-strategy">
+      <div class="card-head"><div><h2>수급 매매 전략 보고서</h2><div class="muted" style="font-size:12.5px">진짜 수급 = <b>외국인 · 연기금등 · 투신 · 사모펀드</b> (금융투자 단타·차익거래 착시 제외, 기타법인은 자사주·오너 방어 참고)</div></div></div>
+      <div class="table-wrap rt-table"><table>
+        <thead><tr><th>전략</th><th>핵심 조건</th><th>노리는 구간</th></tr></thead>
+        <tbody>
+          <tr><td><b>① 쌍끌이 눌림</b></td><td>외인+기관 동시 매수, 개인 매도, 거래대금 2배↑</td><td>1~5일 스윙</td></tr>
+          <tr><td><b>② 연속 매집</b></td><td>연기금·투신·사모·외인 중 2곳 이상 3~5일 연속 순매수</td><td>1~4주 추세</td></tr>
+          <tr><td><b>③ 기타법인 방어</b></td><td>바닥권 자사주·대주주 순매수 (+ 외인·기관 매수 동반)</td><td>하방 지지</td></tr>
+          <tr><td><b>④ 수급 이탈 회피</b></td><td>외인·기관 매도 전환 + 개인 매수, 급등 추격</td><td>진입 금지·청산</td></tr>
+        </tbody>
+      </table></div>
+      <div style="margin-top:14px">
+        ${acc("① 쌍끌이 첫날 → 눌림 매매", "가장 무난", `<p>거래대금이 평소 2배 이상 터지며 <b>외국인과 기관계가 같이 사고 개인이 파는 날</b>을 '기준일'로 잡아요.</p><ul><li><b>필수 필터</b> — 기관계 합계가 아니라 <b>연기금·투신·사모펀드</b>가 실제 플러스인지 확인 (금융투자 혼자 산 날은 패스)</li><li><b>진입</b> — 당일 급등 추격 대신, 다음 1~3일 거래량이 줄며 <b>5일선·기준일 시가 부근</b>까지 눌릴 때 분할 진입</li><li><b>청산</b> — 기준일 <b>저가 이탈 시 손절</b>, 외인·기관 합산 매도 전환 시 분할 익절</li></ul>`)}
+        ${acc("② 연속 매집", "조용한 매집 → 돌파", `<p>주가 등락은 <b>-2%~+3%로 조용한데</b>, 연기금등·투신·사모펀드·외국인 중 <b>2곳 이상이 3~5거래일 연속 순매수</b>하는 종목이에요.</p><ul><li><b>장점</b> — 단발성 이슈가 아니라 중기 포지션 구축이라 변동성이 덜해요</li><li><b>진입</b> — 횡보 상단 돌파 or <b>10·20일선 지지</b> 확인 시</li><li><b>청산</b> — 주가가 못 오르는데 매집 주체가 <b>2일 연속 순매도</b>로 바뀌면 정리</li></ul>`)}
+        ${acc("③ 바닥권 기타법인 방어 체크", "자사주·대주주", `<p>하락 끝자락에서 <b>기타법인</b> 순매수가 며칠 연속 찍히면 회사나 오너가 <b>주가 하방을 방어</b>하는 신호로 봐요.</p><ul><li>단독 진입보다는 <b>외인·기관 매수가 붙기 시작할 때 함께</b> 봐요</li></ul>`)}
+        ${acc("④ 수급 이탈·역배열 회피 및 함정", "절대 들어가면 안 되는 자리", `<ul><li><b>급등일 추격</b> — +15~20% 이상 뛴 날 들어온 수급은 단타 물량 넘기기일 수 있어요</li><li><b>개인 독식</b> — 외인·기관이 파는데 개인만 강하게 받는 날은 물타기 금지 구간</li><li><b>거래대금 부족</b> — 금액이 너무 작으면 몇 억만 움직여도 수급이 왜곡돼요 (시총 대비 0.5~1%↑ or 거래대금 1,000억↑ 우선)</li></ul>`)}
+        ${acc("장 마감 뒤 30초 체크", "3가지만", `<ol style="margin:4px 0 0;padding-left:18px;display:grid;gap:4px"><li><b>누가 샀나</b> — 외인 + 연기금·투신·사모 동시 유입인가? (금융투자 제외)</li><li><b>얼마나 샀나</b> — 평소 거래대금 2배↑, 시총 대비 의미 있는 금액인가?</li><li><b>자리가 어디인가</b> — 급등 끝자락 말고, 횡보·눌림목 초입인가?</li></ol>`)}
+        ${acc("영웅문S 「종목투자자」 17개 필드 추천 배치", "앞쪽만 한눈에", `<p>앞쪽만 스크롤 없이 보이도록 이 순서로 둬요.</p><div class="rt-fields">${fields.map((f, i) => `<span class="rt-field"><i>${i + 1}</i>${f}</span>`).join("")}</div><p style="margin:6px 0 4px"><b>뒤로 빼거나 ×로 숨김</b></p><div class="rt-fields">${dimFields.map((f) => `<span class="rt-field dim">${f}</span>`).join("")}</div><p class="muted" style="font-size:12.5px;margin:0">기타법인은 자사주·오너 매수 확인할 때만 봐요.</p>`)}
+      </div>
+      <p class="rt-note">수급은 '방향과 신뢰도'를 거르는 필터지, 단독 진입 버튼이 아니에요. 기존 K-Market의 황금봉·3선 타점(B1~B3)과 겹칠 때만 비중을 싣는 게 가장 안전해요. 참고용 정보이며 매수·매도 권유가 아니에요.</p>
+    </div>
+    <div class="card section" id="rt-links">
+      <div class="card-head"><h2>바로 가기</h2></div>
+      <div class="rt-links">
+        <a class="rt-link" href="#/watch"><b>관심종목</b><span>그룹·메모·신호 배지 보드</span><span class="rt-go">열기 →</span></a>
+        <a class="rt-link" href="#/entry"><b>타점</b><span>3선(B1~B3) 존 포착 미니 게이지</span><span class="rt-go">열기 →</span></a>
+        <a class="rt-link" href="#/history"><b>알림 내역</b><span>5분봉 황금봉 시간순 기록</span><span class="rt-go">열기 →</span></a>
+        <a class="rt-link" href="#/golden"><b>황금봉</b><span>일봉·60분·5분봉 황금봉</span><span class="rt-go">열기 →</span></a>
+      </div>
+    </div>`;
+  }
+  function wireRoutine() {
+    const paint = () => {
+      const all = rtLoad(), rec = all[rtDay()] || {}, checks = rec.c || {};
+      const done = RT_STEPS.filter((s) => checks[s.k]).length;
+      const bar = document.querySelector("[data-rt-progress]");
+      if (bar) { bar.textContent = `${done} / 4`; bar.closest(".rt-prog")?.classList.toggle("all", done === 4); }
+      const note = document.getElementById("rt-prog-note");
+      if (note) note.textContent = done === 4 ? "오늘 네 가지 모두 확인했어요. 이제 알림 온 가격만 보면 돼요." : done === 0 ? "위에서부터 하나씩 확인해 보세요." : "남은 항목을 하나씩 확인해 보세요.";
+    };
+    document.querySelectorAll("[data-rtc]").forEach((el) => el.addEventListener("change", () => {
+      const all = rtLoad(), day = rtDay(), rec = all[day] || { c: {}, memo: "" };
+      rec.c = rec.c || {}; rec.c[el.dataset.rtc] = el.checked;
+      all[day] = rec; rtSave(all);
+      el.closest(".rt-item")?.classList.toggle("done", el.checked);
+      paint();
+    }));
+    document.getElementById("rt-reset")?.addEventListener("click", () => {
+      const all = rtLoad(), day = rtDay(), rec = all[day] || { c: {}, memo: "" };
+      rec.c = {}; all[day] = rec; rtSave(all);
+      document.querySelectorAll("[data-rtc]").forEach((el) => { el.checked = false; el.closest(".rt-item")?.classList.remove("done"); });
+      paint(); alertBox("오늘 체크를 초기화했어요. 복기 메모는 그대로 남아 있어요.");
+    });
+    const ta = document.getElementById("rt-memo"), st = document.getElementById("rt-memo-state"), cnt = document.getElementById("rt-memo-count");
+    ta?.addEventListener("input", () => { if (cnt) cnt.textContent = String(ta.value.length); });
+    const saveMemo = () => {
+      const all = rtLoad(), day = rtDay(), rec = all[day] || { c: {} };
+      rec.c = rec.c || {}; rec.memo = (ta?.value || "").trim().slice(0, 200);
+      if (rec.memo || Object.values(rec.c).some(Boolean)) all[day] = rec; else delete all[day];
+      const ok = rtSave(all);
+      if (st) st.textContent = ok ? (rec.memo ? "저장됨 · 날짜별로 이 기기에 남아요" : "오늘 복기를 비웠어요") : "저장하지 못했어요 (브라우저 저장 공간 확인)";
+      const box = document.getElementById("rt-recent"); if (box) box.innerHTML = rtRecentList(rtLoad());
+      if (ta) ta.value = rec.memo; if (cnt) cnt.textContent = String(rec.memo.length);
+    };
+    document.getElementById("rt-memo-save")?.addEventListener("click", saveMemo);
+    ta?.addEventListener("keydown", (e) => { if (e.key === "Enter" && (e.ctrlKey || e.metaKey)) { e.preventDefault(); saveMemo(); } });
+    paint();
+  }
   // 이용 안내 (면책·데이터 출처·개인정보) — 유사투자자문업 표시·광고 필수 기재사항 포함
   function pageTerms() {
     const no = window.KM_CONFIG?.advisorNo;
@@ -3554,6 +3710,7 @@
     else if (page === "alerts") html = USER ? pageAlerts() : gateCard("알람");
     else if (page === "golden") html = USER ? pageGolden() : gateCard("황금봉");
     else if (page === "entry") html = pageEntry();
+    else if (page === "routine") html = pageRoutine();
     else if (page === "watch") html = pageWatch();
     else if (page === "history") html = pageHistory();
     else if (page === "purple" || page === "signals") html = USER ? pagePurple() : gateCard("보라봉");
@@ -3569,6 +3726,7 @@
     if (page === "purple" || page === "signals") wirePP();
     if (page === "golden") wireGolden();
     if (page === "entry") wireEntry();
+    if (page === "routine") wireRoutine();
     if (page === "watch") wireWatch();
     if (page === "history") wireHistory();
     if (page === "market") wireMarket();
@@ -3820,7 +3978,7 @@
     const item = (n, v) => (v && isNum(v.close) ? `<span class="tk"><b>${n}</b> <span class="num">${idxFmt(v.close)}</span> <span class="num ${cls(v.chg)}">${pct(v.chg, 2)}</span></span>` : "");
     const fxItem = FX && isNum(FX.rate) ? `<span class="tk"><b>달러 환율</b> <span class="num">${FX.rate.toLocaleString("ko-KR", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</span>${isNum(FX.chg) ? ` <span class="num ${cls(FX.chg)}">${pct(FX.chg, 2)}</span>` : ""}</span>` : "";
     t.innerHTML = `${item("코스피", k)}${item("코스닥", q)}${fxItem}${b ? `<span class="tk"><b>상승</b> <span class="num up">${(b.up || 0).toLocaleString()}</span> <b>하락</b> <span class="num down">${(b.down || 0).toLocaleString()}</span></span>` : ""}
-      <span class="tk muted">${LIVE ? `${LIVE.session === "nxt" ? "NXT · " : ""}시세 ${esc(LIVE.updated_at.slice(11, 16))}` : esc(MK.as_of || "")}${RT_AT ? " · ⚡실시간" : ""}</span>`;
+      <span class="tk muted">${LIVE ? `${LIVE.session === "nxt" ? "NXT · " : ""}시세 ${esc(LIVE.updated_at.slice(11, 16))}` : esc(MK.as_of || "")}${RT_AT ? " · 실시간" : ""}</span>`;
     document.body.classList.add("has-ticker");
   }
   // 한국투자증권 실시간 시세 (Supabase Edge Function 'kis-quote'를 거쳐서, 승인 회원만)
@@ -3850,7 +4008,7 @@
     codes = [...new Set(codes)].slice(0, 30);
     if (!codes.length) return rtPill(page === "company" ? "실시간: 종목을 골라 주세요" : "");
     if (!TOKEN) return quiet("실시간: 로그인 정보 확인 중…");
-    if (!RT_AT && !RT_ERR) quiet("⏳ 실시간 연결 중…");
+    if (!RT_AT && !RT_ERR) quiet("실시간 연결 중…");
     RT_LAST = Date.now();
     try {
       // supabase-js 의 invoke 대신 직접 호출 (라이브러리 잠금으로 멈추는 일 방지) + 8초 넘으면 포기
@@ -3860,7 +4018,7 @@
       const data = await res.json().catch(() => null), error = res.ok ? null : { message: `${res.status}` };
       if (error || !data?.quotes) {
         const msg = data?.error ? `${res.status} ${data.error}` : error?.message || "응답 없음";
-        RT_ERR = String(msg).slice(0, 200); console.warn("[kis-quote]", RT_ERR); renderStatus(); rtPill("⚠️ 실시간 오류: " + RT_ERR.slice(0, 60), true); return;
+        RT_ERR = String(msg).slice(0, 200); console.warn("[kis-quote]", RT_ERR); renderStatus(); rtPill("실시간 오류: " + RT_ERR.slice(0, 60), true); return;
       }
       let changed = false;
       for (const [c, q] of Object.entries(data.quotes)) {
@@ -3869,9 +4027,9 @@
         if (isNum(before) && before !== q.close) { changed = true; FLASH[c] = q.close > before ? 1 : -1; }
       }
       RT_AT = data.at; RT_ERR = null; renderStatus();
-      rtPill(`⚡${nxt ? "NXT " : ""}실시간 ${new Date(Date.now() + 9 * 3600000).toISOString().slice(11, 19)}`);
+      rtPill(`${nxt ? "NXT " : ""}실시간 ${new Date(Date.now() + 9 * 3600000).toISOString().slice(11, 19)}`);
       if (changed && safeToRerender()) rerender(); else { FLASH = {}; renderDock(); }
-    } catch (e) { RT_ERR = e?.name === "AbortError" ? "응답이 8초 넘게 없음" : String(e?.message || e).slice(0, 200); renderStatus(); rtPill("⚠️ 실시간 오류: " + RT_ERR.slice(0, 60), true); }
+    } catch (e) { RT_ERR = e?.name === "AbortError" ? "응답이 8초 넘게 없음" : String(e?.message || e).slice(0, 200); renderStatus(); rtPill("실시간 오류: " + RT_ERR.slice(0, 60), true); }
   }
   let RT_AT = null, RT_ERR = null, TOKEN = null;
   init();
