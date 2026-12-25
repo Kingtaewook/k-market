@@ -17,6 +17,13 @@
 
 저장: data/golden.json (화면이 읽음) · golden_result.json (실행 기록, 아티팩트용)
        종목·시간봉마다 '가장 최근 황금봉 한 줄'만 남기고, 그 안에서 몇 번 나왔는지(n)를 함께 남긴다.
+
+1순위 필터 (2026-12-25) — 줄마다 아래 필드를 더 붙인다(기존 필드는 그대로, 화면에서 기본 제외 토글로 숨김)
+  warn      data/warnings.json 의 지정(관리종목·투자경고·투자위험·단기과열·거래정지·투자주의 …)
+  excl      제외 사유 — 경고 중 관리종목·거래정지·단기과열·투자경고·투자위험 + 스팩 + 점상 (투자주의는 표시만)
+  spac      종목명에 스팩·SPAC 포함 · jeomsang 최근 일봉이 점상한가(시=고=저=종, 전일 대비 +25%↑)
+  day_amt   당일(최근 거래일) 거래대금 (원) · day_amt_src live|market_all · amt1000 ≥ 1,000억 원
+  pos52 52주 위치(0~1) · hi52 52주 고가(원) · hi52_flag "break"(돌파, pos52≥0.995 또는 종가≥hi52) | "near"(근접, ≥0.95) | null
 실행: python scripts/screen_golden.py                # 장중에도 돌 수 있음(오늘 봉은 미완성 표시)
       G_MODE=close python scripts/screen_golden.py   # 장 마감 뒤: 일봉 확정
 
@@ -65,6 +72,16 @@ F_PAMT = float(os.environ.get("G_FAST_PAMT", "500"))       # 보라봉: 거래�
 F_TOP = int(os.environ.get("G_FAST_TOP", "50"))            # 오늘 거래대금 상위 몇 종목까지
 F_AMT = float(os.environ.get("G_FAST_AMT", "500"))         # 오늘 거래대금 하한(억)
 F_FALLBACK = int(os.environ.get("G_FAST_FALLBACK", "100"))  # 보라봉·장중 시세가 없을 때: 거래대금 상위 몇 종목
+
+# ---------------------------------------------------------------- 1순위 필터 (2026-12-25)
+# 「거·신·황」 1순위 3종: 경고 종목 제외 · 스팩·점상 제외 · 1,000억↑ / 52주 신고가 표시
+WARN_EXCL = ("관리종목", "거래정지", "단기과열", "투자경고", "투자위험")   # excl 에 넣는 경고 지정
+WARN_TAG_ONLY = ("투자주의",)                                              # warn 에만 남기고 제외하지 않음
+AMT_1000 = 1_000 * 100_000_000          # 1,000억 원 (day_amt 는 원 단위)
+HI52_BREAK = 0.995                      # 52주 신고가 돌파: pos52 ≥ 0.995 또는 종가 ≥ hi52
+HI52_NEAR = 0.95                        # 52주 신고가 근접: pos52 ≥ 0.95
+JEOM_CHG = 0.25                         # 점상한가: 전일 종가 대비 +25% 이상 (상한가 +30% 잠금을 보수적으로)
+SPAC_RE = re.compile(r"스팩|spac", re.I)
 
 
 # ---------------------------------------------------------------- 1분봉 → 5분·60분봉
@@ -135,7 +152,8 @@ def golden(bars_, tf):
 def run(row):
     name, code = row[0], row[1]
     out = {"code": code, "name": name, "d": None, "h60": None, "m5": None,
-           "last_close": None, "last_date": None, "nbars5": 0, "nbars60": 0, "days": [], "daysd": [], "err": []}
+           "last_close": None, "last_date": None, "nbars5": 0, "nbars60": 0, "days": [], "daysd": [], "err": [],
+           "jeomsang": False, "jeom_date": None}
     try:
         rows = [r for r in history(code, days=DAYS) if r.get("close")]
         if len(rows) >= 3:
@@ -144,6 +162,7 @@ def run(row):
             out["d"] = golden(db, "d")
             out["last_close"], out["last_date"] = rows[-1]["close"], rows[-1]["date"]
             out["daysd"] = [r["date"] for r in rows[-WINDOW["d"]:]]
+            out["jeomsang"], out["jeom_date"] = jeomsang_of(rows)
     except Exception as e:  # noqa: BLE001
         out["err"].append(f"일봉 {str(e)[:40]}")
     try:
@@ -240,6 +259,133 @@ def merge_fast(out, base, pool):
     return restate(d)
 
 
+# ---------------------------------------------------------------- 1순위 필터 (2026-12-25)
+def jeomsang_of(rows):
+    """최근 거래일 일봉이 점상한가인지 — 시가=고가=저가=종가 이고 전일 종가 대비 +25% 이상.
+
+    거래가 없어 시·고·저·종이 같은 봉(전일과 같은 값)은 상승률 조건에서 걸러진다.
+    분봉의 1틱 횡보 봉은 여기서 보지 않는다(일봉만).
+    """
+    if not rows or len(rows) < 2:
+        return False, None
+    last, prev = rows[-1], rows[-2]
+    try:
+        o, h, l, c = (float(last[k]) for k in ("open", "high", "low", "close"))
+        pc = float(prev["close"])
+    except (KeyError, TypeError, ValueError):
+        return False, None
+    if o > 0 and o == h == l == c and pc > 0 and (c / pc - 1) >= JEOM_CHG:
+        return True, last.get("date")
+    return False, None
+
+
+def _finite(v):
+    if isinstance(v, bool) or not isinstance(v, (int, float)):
+        return None
+    f = float(v)
+    return f if f == f and abs(f) != float("inf") else None
+
+
+def filter_context():
+    """1순위 필터에 쓸 자료 — 경고 지정 · 전 종목 시세(52주 위치·거래대금) · 장중 시세 · 상장 목록."""
+    wd = load(DATA / "warnings.json", {}) or {}
+    ma = load(DATA / "market_all.json", {}) or {}
+    lv = load(DATA / "live.json", {}) or {}
+    listing = load(DATA / "stocks.json", []) or []
+    fields = [str(f) for f in (ma.get("fields") or [])]
+    return {
+        "warn": wd.get("w") or {}, "warn_as_of": wd.get("as_of"),
+        "ma": ma.get("rows") or {}, "ma_idx": {f: i for i, f in enumerate(fields)}, "ma_as_of": ma.get("as_of"),
+        "live": lv,
+        "spac": {str(r[1]) for r in listing if len(r) > 1 and SPAC_RE.search(str(r[0] or ""))},
+    }
+
+
+def attach_filters(doc, ctx):
+    """golden.json 문서의 모든 줄에 1순위 필터 필드를 붙인다 (기존 필드는 그대로 둔다).
+
+    warn      그 종목에 지정된 경고 배열 (없으면 []) — 투자주의 포함
+    excl      제외 사유: 경고 중 WARN_EXCL + "스팩" + "점상"  (투자주의는 넣지 않음)
+    spac      종목명에 스팩·SPAC 포함 여부 · jeomsang 최근 거래일 일봉이 점상한가
+    day_amt   당일(최근 거래일) 거래대금 — 원 단위. 장중(live.json session=regular)은 live, 그 밖에는 market_all
+    day_amt_src  "live" | "market_all" · amt1000  day_amt ≥ 1,000억 원
+    pos52 52주 위치(0~1) · hi52 52주 고가(원) · hi52_flag "break" | "near" | None
+    """
+    rows = doc.get("rows") or []
+    ctx = ctx or {}
+    live = ctx.get("live") or {}
+    lv_rows = live.get("rows") or {}
+    days = {str(doc.get("today") or ""), str(doc.get("last_day") or "")}
+    # 장중 누적 거래대금은 session=regular 일 때만 그날 전체 누적값이다 (session=nxt 는 NXT 시간외만)
+    live_ok = live.get("session") == "regular" and str(live.get("date") or "") in days
+    ma, mi = ctx.get("ma") or {}, ctx.get("ma_idx") or {}
+    ia, ip, ih, ic = mi.get("amount"), mi.get("pos52"), mi.get("hi52"), mi.get("close")
+    warns, spacs = ctx.get("warn") or {}, ctx.get("spac") or set()
+
+    def ma_val(v, i):
+        return _finite(v[i]) if (i is not None and isinstance(v, list) and i < len(v)) else None
+
+    for h in rows:
+        code = str(h.get("code") or "")
+        w = [str(x) for x in (warns.get(code) or [])]
+        h["warn"] = w
+        h["spac"] = code in spacs or bool(SPAC_RE.search(str(h.get("name") or "")))
+        h["jeomsang"] = bool(h.get("jeomsang"))
+        excl = [x for x in w if x in WARN_EXCL]
+        if h["spac"]:
+            excl.append("스팩")
+        if h["jeomsang"]:
+            excl.append("점상")
+        h["excl"] = excl
+
+        day_amt, src = None, None
+        lv = lv_rows.get(code)
+        if live_ok and isinstance(lv, list) and len(lv) > 2 and _finite(lv[2]) is not None:
+            day_amt, src = _finite(lv[2]), "live"
+        else:
+            amt = ma_val(ma.get(code), ia)
+            if amt is not None:
+                day_amt, src = amt, "market_all"
+            elif isinstance(lv, list) and len(lv) > 2 and _finite(lv[2]) is not None:
+                day_amt, src = _finite(lv[2]), "live"
+        h["day_amt"] = round(day_amt) if day_amt is not None else None
+        h["day_amt_src"] = src
+        h["amt1000"] = day_amt is not None and day_amt >= AMT_1000
+
+        v = ma.get(code)
+        pos, hi, close = ma_val(v, ip), ma_val(v, ih), ma_val(v, ic)
+        h["pos52"] = round(pos, 4) if pos is not None else None
+        h["hi52"] = hi
+        flag = None
+        if (pos is not None and pos >= HI52_BREAK) or (close is not None and hi is not None and hi > 0 and close >= hi):
+            flag = "break"
+        elif pos is not None and pos >= HI52_NEAR:
+            flag = "near"
+        h["hi52_flag"] = flag
+
+    doc["filters"] = {
+        "warn_excl": list(WARN_EXCL), "warn_tag_only": list(WARN_TAG_ONLY),
+        "spac": "종목명에 스팩 또는 SPAC(대소문자 무관)",
+        "jeomsang": f"최근 거래일 일봉 시가=고가=저가=종가 이고 전일 종가 대비 +{int(JEOM_CHG * 100)}% 이상",
+        "amt1000": AMT_1000, "day_amt_unit": "원",
+        "hi52_break": HI52_BREAK, "hi52_near": HI52_NEAR,
+    }
+    doc["filter_as_of"] = {"warnings": ctx.get("warn_as_of"), "market_all": ctx.get("ma_as_of"), "live": live.get("date")}
+    return doc
+
+
+def filter_summary(rows):
+    """로그용 1순위 필터 집계 — 사유별 줄 수."""
+    kinds = ("관리종목", "거래정지", "단기과열", "투자경고", "투자위험", "스팩", "점상")
+    out = {k: sum(1 for h in rows if k in (h.get("excl") or [])) for k in kinds}
+    out["제외"] = sum(1 for h in rows if h.get("excl"))
+    out["투자주의"] = sum(1 for h in rows if "투자주의" in (h.get("warn") or []))
+    out["1000억↑"] = sum(1 for h in rows if h.get("amt1000"))
+    out["52주돌파"] = sum(1 for h in rows if h.get("hi52_flag") == "break")
+    out["52주근접"] = sum(1 for h in rows if h.get("hi52_flag") == "near")
+    return out
+
+
 # ---------------------------------------------------------------- 화면용 한 줄 요약
 def money(v):
     if v >= 1e8:
@@ -267,6 +413,7 @@ def flat(res):
         h["code"], h["name"] = res["code"], res["name"]
         h["date"] = h["bar"] if tf == "d" else f"{h['bar'][:4]}-{h['bar'][4:6]}-{h['bar'][6:8]}"
         h["thin"] = h["amt"] < 1e8          # 봉 거래대금 1억 미만 = 거래가 얇음(화면에 표시)
+        h["jeomsang"] = bool(res.get("jeomsang"))   # 최근 거래일 일봉이 점상한가 → attach_filters 가 excl 에 넣음
         d = h["bar"] if tf == "d" else h["bar"][:8]   # 며칠 전 봉인지 (0 = 마지막 거래일)
         h["days"] = (len(days) - 1 - days.index(d)) if d in days else None
         if now and h["c"]:
@@ -331,6 +478,11 @@ def main():
     if FAST:
         out["fast"] = {"pool": len(pool), **(pinfo or {})}
 
+    # 1순위 필터 — 경고·스팩·점상(제외) · 1,000억↑ · 52주 신고가 (기존 필드는 그대로 두고 필드만 더한다)
+    fctx = filter_context()
+    attach_filters(out, fctx)
+    print("1순위 필터(고속 풀) — " + " · ".join(f"{k} {v}" for k, v in filter_summary(out["rows"]).items()))
+
     # 회원용 기존 값 — 고속 모드에서 보라봉/거래대금 풀 밖 종목을 지우지 않으려고 먼저 읽는다
     save_member, base_member = G_MEMBER, None
     if FAST and G_MEMBER:
@@ -344,9 +496,11 @@ def main():
     file_out = out
     if FAST:
         file_out = merge_fast(out, load(DATA / "golden.json", None), pool)
+        attach_filters(file_out, fctx)          # 그대로 둔 옛 줄에도 필드를 붙인다 (다 없던 줄은 기본값으로)
         if file_out.get("kept") is not None:
             print(f"[고속] 병합 — 고속 {len(out['rows'])}줄 + 그대로 둔 {file_out['kept']}줄 = {len(file_out['rows'])}줄 "
                   f"(마지막 전 종목 스캔 {file_out.get('full_at')})")
+            print("1순위 필터(병합) — " + " · ".join(f"{k} {v}" for k, v in filter_summary(file_out["rows"]).items()))
     blob = json.dumps(file_out, ensure_ascii=False, separators=(",", ":"))
     if G_FILE:
         DATA.mkdir(parents=True, exist_ok=True)
@@ -359,6 +513,7 @@ def main():
         try:
             import member_store
             mem_out = merge_fast(out, base_member, pool) if FAST else out
+            attach_filters(mem_out, fctx)
             if FAST and mem_out.get("kept") is not None:
                 print(f"[회원 전용] 고속 병합 — 고속 {len(out['rows'])}줄 + 그대로 둔 {mem_out['kept']}줄 = {len(mem_out['rows'])}줄")
             member_store.put("golden", mem_out)

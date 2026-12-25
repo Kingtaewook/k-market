@@ -2192,11 +2192,14 @@
   const sigBadge = (tf) => (tf === "p" ? `<span class="sbadge purple">🟣 보라봉</span>`
     : `<span class="sbadge gold">🟡 ${SIG_TF[tf] || ""} 황금봉</span>`);
   const agoTag = (d) => (d === null || d === undefined ? "" : d === 0 ? "오늘" : d === 1 ? "어제" : `${d}일 전`);
+  // 태그는 문자열 또는 { t: 글자, k: 클래스 } — 앞은 기본 톤, 뒤는 강조 종류
+  const sigTag = (t) => (typeof t === "string" ? (t ? `<span class="sig-tag">${esc(t)}</span>` : "")
+    : (t && t.t ? `<span class="sig-tag ${t.k || ""}">${esc(t.t)}</span>` : ""));
   function sigRow({ code, name, tf, why, price, chg, tags = [] }) {
     return `<a class="sig-row" href="#/company/${code}">
       ${logoMark(code, name)}
       <div class="sig-b">
-        <div class="sig-t"><b>${esc(name)}</b>${sigBadge(tf)}${tags.filter(Boolean).map((t) => `<span class="sig-tag">${esc(t)}</span>`).join("")}</div>
+        <div class="sig-t"><b>${esc(name)}</b>${sigBadge(tf)}${tags.filter(Boolean).map(sigTag).join("")}</div>
         <div class="sig-w">${why}</div>
       </div>
       <div class="sig-r" title="신호 봉 종가 대비 지금"><b class="num">${price}</b><span class="num ${chg?.[1] || "muted"}">${chg?.[0] || ""}</span></div>
@@ -2207,10 +2210,37 @@
   // 일봉  V > V(1)×6.0 and C > O×1.05     → 거래량 6배 넘게 터지고 +5% 이상 오른 날
   // 60분·5분  V > V(1)×3.0 and C > O×1.02  → 거래량 3배 넘게 터지고 +2% 이상 오른 봉
   // 자료: 로그인 회원은 Supabase member_data 'golden'(장중 15분마다), 아니면 data/golden.json(장 마감 스냅샷)
+  // 1순위 필터 (2026-12-25) — golden.json 줄의 excl·warn·day_amt·amt1000·hi52_flag 를 읽고,
+  //   아직 그 필드가 없는 옛 자료는 같은 뜻을 화면에 있는 자료(WARNS·ALL)로 대신 계산한다.
+  const GOLD_WARN_EXCL = ["관리종목", "거래정지", "단기과열", "투자경고", "투자위험"];
+  const GOLD_AMT1000 = 1000e8, GOLD_HI52_BREAK = 0.995, GOLD_HI52_NEAR = 0.95;
+  const GOLD_SPAC_RE = /스팩|SPAC/i;
+  const goldWarns = (h) => (Array.isArray(h.warn) ? h.warn : (WARNS[h.code] || []));
+  const goldExcl = (h) => {
+    if (Array.isArray(h.excl)) return h.excl;
+    const out = goldWarns(h).filter((w) => GOLD_WARN_EXCL.includes(w));
+    if (h.spac === true || GOLD_SPAC_RE.test(h.name || "")) out.push("스팩");
+    if (h.jeomsang === true) out.push("점상");
+    return out;
+  };
+  const goldMeta = (h) => {
+    const q = ALL[h.code] || {};
+    const dayAmt = isNum(h.day_amt) ? h.day_amt : (isNum(q.amount) ? q.amount : null);
+    const pos = isNum(h.pos52) ? h.pos52 : (isNum(q.pos52) ? q.pos52 : null);
+    const hi = isNum(h.hi52) ? h.hi52 : (isNum(q.hi52) ? q.hi52 : null);
+    const close = isNum(q.close) ? q.close : null;
+    let flag = null;
+    if ("hi52_flag" in h) flag = h.hi52_flag || null;
+    else if ((pos != null && pos >= GOLD_HI52_BREAK) || (close != null && hi != null && close >= hi)) flag = "break";
+    else if (pos != null && pos >= GOLD_HI52_NEAR) flag = "near";
+    const amt1000 = isNum(h.day_amt) ? h.amt1000 === true : (dayAmt != null && dayAmt >= GOLD_AMT1000);
+    return { dayAmt, amt1000, pos, hi, flag };
+  };
   let GOLDEN = null, GOLDEN_PUB = null, GOLDEN_AT = 0;
   const GOLD_DEF = { d: [6.0, 5.0], 60: [3.0, 2.0], 5: [3.0, 2.0] };
   // pool: 종목 풀 — purple(🟣 보라봉 500억↑ 20봉 안) 과 amt(💰 장중 거래대금 상위) 를 각각 켜고 꾸면 교집합, 둘 다 끄면 전체 종목
-  const GOLD_OPT = { tf: "all", sort: "recent", min: 0, loose: false, pool: { purple: true, amt: false } };
+  // excl: 경고·스팩·점상 제외(기본 ON) · amt1000: 당일 거래대금 1,000억↑ · hi52: 52주 신고가(돌파+근접)
+  const GOLD_OPT = { tf: "all", sort: "recent", min: 0, loose: false, pool: { purple: true, amt: false }, excl: true, amt1000: false, hi52: false };
   const goldOpt = () => {
     try {
       const o = { ...GOLD_OPT, ...JSON.parse(localStorage.getItem("km-golden") || "{}") };
@@ -2270,11 +2300,14 @@
     return (GOLDEN?.rows || []).filter((h) => (o.tf === "all" || h.tf === o.tf)
       && (!pset || pset.has(h.code))
       && (o.loose ? h.vx >= lv.vx && h.rise >= lv.rise : (GOLD_DEF[h.tf] && h.vx >= GOLD_DEF[h.tf][0] && h.rise >= GOLD_DEF[h.tf][1]))
-      && (!o.min || h.amt >= o.min * 1e8));
+      && (!o.min || h.amt >= o.min * 1e8)
+      && (o.excl === false || goldExcl(h).length === 0)
+      && (!o.amt1000 || goldMeta(h).amt1000)
+      && (!o.hi52 || goldMeta(h).flag != null));
   }
-  const goldWhy = (h) => {
+  const goldWhy = (h, m) => {
     const b = h.bar || "", when = h.tf === "d" ? `${+b.slice(5, 7)}/${+b.slice(8, 10)} 일봉` : `${+b.slice(4, 6)}/${+b.slice(6, 8)} ${b.slice(8, 10)}:${b.slice(10, 12)} 봉`;
-    return `${when} · 거래량 <b>${h.vx.toFixed(1)}배</b> · 시가→종가 <b class="up">+${h.rise.toFixed(1)}%</b> · 거래대금 ${bigWon(h.amt)}`;
+    return `${when} · 거래량 <b>${h.vx.toFixed(1)}배</b> · 시가→종가 <b class="up">+${h.rise.toFixed(1)}%</b> · 봉 거래대금 ${bigWon(h.amt)}${m && isNum(m.dayAmt) ? ` · 당일 ${bigWon(m.dayAmt)}` : ""}`;
   };
 
   // 오른쪽 패널 「오늘 황금봉 TOP 5」 — 오늘(days=0) 키움 수식 황금봉 중 거래가 얇지 않은(thin 아님) 종목을
@@ -2287,7 +2320,7 @@
     const def = G.def || {};
     const rows = G.rows.filter((h) => {
       const d = GOLD_DEF[h.tf] || (def[h.tf] && [def[h.tf].vx, def[h.tf].rise]);
-      return d && h.days === 0 && !h.thin && h.vx >= d[0] && h.rise >= d[1];
+      return d && h.days === 0 && !h.thin && h.vx >= d[0] && h.rise >= d[1] && goldExcl(h).length === 0;
     }).sort((a, b) => b.vx - a.vx);
     const seen = new Set(), top = [];
     for (const h of rows) {
@@ -2391,14 +2424,25 @@
     const all = goldRows(o, pool);
     const tot = goldRows({ ...o, tf: "all" }, pool).length;
     const allNoPool = goldRows({ ...o, tf: "all" }, null).length;
+    // 1순위 필터 칩 숫자 — 제외 토글을 끈 상태에서 가려지는 줄 수 / 지금 보이는 줄 중 1,000억↑·52주 신고가 수
+    const keptFirst = goldRows({ ...o, amt1000: false, hi52: false }, pool);
+    const nExcl = goldRows({ ...o, excl: false, amt1000: false, hi52: false }, pool).filter((h) => goldExcl(h).length > 0).length;
+    const nAmt1000 = keptFirst.filter((h) => goldMeta(h).amt1000).length;
+    const nHi52 = keptFirst.filter((h) => goldMeta(h).flag != null).length;
     const fresh = all.filter((h) => h.days === 0).length;
     const rows = all.slice().sort({ recent: (a, b) => (a.days ?? 99) - (b.days ?? 99) || a.ago - b.ago || b.vx - a.vx, vx: (a, b) => b.vx - a.vx, amt: (a, b) => b.amt - a.amt }[o.sort]);
     const list = rows.slice(0, 200).map((h) => {
       const q = ALL[h.code] || {}, now = isNum(q.close) ? q.close : h.c;
       const vs = isNum(h.vs) ? h.vs : (h.c ? (now / h.c - 1) * 100 : null);
-      return sigRow({ code: h.code, name: h.name, tf: h.tf, why: goldWhy(h), price: won(now),
-        chg: isNum(vs) ? [pct(vs / 100, 1), cls(vs)] : null,
-        tags: [agoTag(h.days), h.n > 1 ? `${h.n}회` : "", h.thin ? "거래 적음" : "", h.tf === "d" && h.date === G.today && !G.closed ? "진행 중" : ""] });
+      const m = goldMeta(h), wl = goldWarns(h);
+      const exExtra = o.excl === false ? goldExcl(h).filter((x) => !wl.includes(x)) : [];   // 제외를 끈 때만 스팩·점상 태그
+      const warnTags = (o.excl === false ? wl : wl.filter((w) => !GOLD_WARN_EXCL.includes(w))).map((w) => ({ t: `⚠ ${w}`, k: "alert" }));
+      const tags = [agoTag(h.days), h.n > 1 ? `${h.n}회` : "", h.thin ? "거래 적음" : "", h.tf === "d" && h.date === G.today && !G.closed ? "진행 중" : "",
+        m.amt1000 ? { t: "1,000억↑", k: "amt" } : "",
+        m.flag === "break" ? { t: "52주 신고가 돌파", k: "hi" } : m.flag === "near" ? { t: "52주 신고가 근접", k: "hi-soft" } : "",
+        ...warnTags, ...exExtra.map((x) => ({ t: x, k: "alert" }))].flat();
+      return sigRow({ code: h.code, name: h.name, tf: h.tf, why: goldWhy(h, m), price: won(now),
+        chg: isNum(vs) ? [pct(vs / 100, 1), cls(vs)] : null, tags });
     }).join("");
     const pill = (attr, val, label, on) => `<a class="chip ${on ? "on" : ""}" ${attr}="${val}" href="javascript:void 0">${label}</a>`;
     const poolNote = pOn && !ps ? `<p class="muted" style="font-size:12px;margin:-2px 2px 8px">🟣 보라봉 자료를 불러오는 중이에요. 불러오는 동안은 보라봉 조건 없이 보여드려요.</p>` : "";
@@ -2424,6 +2468,9 @@
         <div class="sig-pills sm"><span class="sig-lab">봉 거래대금</span>
           ${[[0, "전체"], [1, "1억↑"], [5, "5억↑"]].map(([v, l]) => pill("data-gmin", v, l, o.min === v)).join("")}
         </div>
+        <div class="sig-pills sm"><span class="sig-lab">1순위 필터</span>
+          ${pill("data-gexcl", "1", `경고·스팩·점상 제외 <b class="num">${nExcl}</b>`, o.excl !== false)}${pill("data-gamt1000", "1", `1,000억↑ <b class="num">${nAmt1000}</b>`, !!o.amt1000)}${pill("data-ghi52", "1", `52주 신고가 <b class="num">${nHi52}</b>`, !!o.hi52)}
+        </div>
         <div class="sig-pills sm" style="margin-bottom:0"><span class="sig-lab">정렬</span>
           ${[["recent", "최근"], ["vx", "거래량 배수"], ["amt", "거래대금"]].map(([k, l]) => pill("data-gsort", k, l, o.sort === k)).join("")}
         </div>
@@ -2434,6 +2481,7 @@
         <p class="muted sig-note">일봉 = 거래량이 전일의 6배를 넘고 종가가 시가보다 5% 이상 오른 날 · 60분·5분봉 = 전 봉의 3배를 넘고 2% 이상 오른 봉 ·
           분봉은 네이버 1분봉을 묶어 계산하고 봉 시가는 그 봉 첫 1분 가격을 써요(1분 이내 오차). 오른쪽 숫자는 <b>신호 봉 종가 대비 지금</b>이에요.<br>
           종목 풀: <b>🟣 보라봉</b> = 최근 20봉 안 보라봉(고가 +15% · 몸통 +9% · 폭 +15% · 거래대금 500억↑) 종목${pOn && PURPLE?.updated_at ? ` (${esc(String(PURPLE.updated_at).replace("T", " ").slice(0, 16))} 기준)` : ""} · <b>💰 거래대금 상위</b> = 오늘 거래대금 50위 안 또는 500억↑. 두 개를 같이 켜면 두 조건을 모두 맞는 종목만 보여요.<br>
+          1순위 필터: <b>경고·스팩·점상 제외</b>(기본 켜짐) = 관리종목·거래정지·단기과열·투자경고·투자위험 지정, 종목명 스팩·SPAC, 점상한가(최근 일봉 시·고·저·종 같음 + 전일 대비 25%↑) 종목을 숨겨요. 투자주의는 제외하지 않고 배지로만 표시해요. · <b>1,000억↑</b> = 당일 거래대금 1,000억 원 이상 · <b>52주 신고가</b> = 52주 위치 99.5%↑ 또는 종가 ≥ 52주 고가(돌파), 95%↑(근접).<br>
           ${esc(String(G.updated_at || "").replace("T", " ").slice(0, 16))} 기준 · ${G.closed ? "장 마감 확정" : "장중(마지막 봉은 아직 움직여요)"} · 15분마다 갱신</p>
       </div>`;
   }
@@ -2447,6 +2495,9 @@
     document.querySelectorAll("[data-gloose]").forEach((a) => a.addEventListener("click", () => goldSet({ loose: a.dataset.gloose === "1" })));
     document.querySelectorAll("[data-gmin]").forEach((a) => a.addEventListener("click", () => goldSet({ min: +a.dataset.gmin })));
     document.querySelectorAll("[data-gsort]").forEach((a) => a.addEventListener("click", () => goldSet({ sort: a.dataset.gsort })));
+    document.querySelectorAll("[data-gexcl]").forEach((a) => a.addEventListener("click", () => goldSet({ excl: goldOpt().excl === false })));
+    document.querySelectorAll("[data-gamt1000]").forEach((a) => a.addEventListener("click", () => goldSet({ amt1000: !goldOpt().amt1000 })));
+    document.querySelectorAll("[data-ghi52]").forEach((a) => a.addEventListener("click", () => goldSet({ hi52: !goldOpt().hi52 })));
     document.getElementById("gold-refresh")?.addEventListener("click", () => { GOLDEN = null; GOLDEN_PUB = null; rerender(); });
   }
 

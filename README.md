@@ -66,6 +66,19 @@ GitHub 자동 실행은 붐비면 몇 분 늦어질 수 있습니다.
 - 장중 15분마다(시세 갱신과 함께) 회원 전용 값(Supabase `member_data` id=`golden`)을 새로 쓰고, 장 마감 뒤 `data/golden.json` 공개 스냅샷을 커밋합니다.
 - 따로 돌려 보려면: `python scripts/screen_golden.py` 또는 Actions 의 `황금봉 신호 검색 (일봉·60분봉·5분봉)` → Run workflow.
 - **장중 5분마다**는 ⚡ 고속 스캔(`G_FAST=1 G_MODE=intraday G_FILE=0`, Actions `⚡ 황금봉 고속 스캔 (장중 5분마다)` / `golden-fast.yml`)이 좁힌 종목만 다시 보고, 고속 풀 밖 종목 줄은 기존 결과 그대로 둡니다. Supabase `kis-market` 이 :10·:15·:25·:30·:40·:45·:55·:00 에 불러 줍니다(15분 `live` 와 겹치지 않게).
+- **1순위 필터 (`거·신·황` · 2026-12-25)** — `golden.json` 의 모든 줄에 아래 필드를 더합니다(기존 필드는 그대로). 화면에서는 **기본 ON 「경고·스팩·점상 제외」** 로 숨기고, 끄면 경고 배지와 함께 보입니다.
+
+  | 필드 | 뜻 |
+  |---|---|
+  | `warn` | `data/warnings.json` 의 그 종목 지정 배열 (`관리종목`·`투자경고`·`투자위험`·`단기과열`·`거래정지`·`투자주의` …) |
+  | `excl` | 제외 사유 배열 — 경고 중 `관리종목`·`거래정지`·`단기과열`·`투자경고`·`투자위험` + `스팩` + `점상` (**`투자주의` 는 표시만, 제외 안 함**) |
+  | `spac` | 종목명에 `스팩` 또는 `SPAC`(대소문자 무관) 포함 |
+  | `jeomsang` | 최근 거래일 일봉이 점상한가 — 시가=고가=저가=종가 이고 전일 종가 대비 **+25% 이상** (안 오른 무거래 봉·장중 상한가 터치는 아님) |
+  | `day_amt` · `day_amt_src` | 당일(최근 거래일) 거래대금 **원 단위** · 장중(`live.json` `session=regular`)은 `live`, 그 밖(시간외 `nxt`·장 마감)은 `market_all.json` |
+  | `amt1000` | `day_amt ≥ 1,000억 원` |
+  | `pos52` · `hi52` · `hi52_flag` | 52주 위치(0~1) · 52주 고가(원) · `"break"`(돌파: `pos52 ≥ 0.995` 또는 종가 ≥ `hi52`) / `"near"`(근접: `pos52 ≥ 0.95`) / `null` |
+
+  화면에는 `1,000억↑`·`52주 신고가`(돌파/근접 배지) 원터치 필터가 있고, 문서 최상단 `filters`·`filter_as_of` 에 기준값과 기준일(warnings·market_all·live)을 남깁니다. 단위 테스트: `python scripts/test_golden_filters.py`.
 
 ## 섹터 검색기 (`#/sectors`)
 
@@ -105,7 +118,8 @@ GitHub 자동 실행은 붐비면 몇 분 늦어질 수 있습니다.
 | `data/market_news.json` | 뉴스 종합 — 국내시황 · 글로벌·미국 · 경제·금리 · 주요속보 (자동 생성, 08:20 · 15:47 · 장중 15분마다) |
 | `scripts/market_news.py` | 뉴스 종합 수집기 (네이버 증권 공개 뉴스 API · 키 불필요) |
 | `data/golden.json` | 🟡 황금봉 신호 (일봉·60분·5분 · 장 마감 스냅샷) |
-| `scripts/screen_golden.py` | 황금봉 검색기 (키움 수식) |
+| `scripts/screen_golden.py` | 황금봉 검색기 (키움 수식) + 1순위 필터 필드 |
+| `scripts/test_golden_filters.py` | 1순위 필터 단위 테스트 (합성 자료) |
 | `data/stocks.json` | 전체 상장 종목 목록 |
 | `scripts/update_data.py` | 수집 스크립트 |
 

@@ -983,6 +983,15 @@ footer a { color: var(--accent); }
 .sig-t > b { font-size: 15px; font-weight: 800; letter-spacing: -.02em; }
 .sig-tag { font-size: 11.5px; font-weight: 700; color: var(--ink-3); background: var(--surface-2); border-radius: 999px; padding: 2px 8px; white-space: nowrap; }
 .sig-tag:empty { display: none; }
+/* 1순위 필터 배지 (2026-12-25): 1,000억↑ · 52주 신고가 · 경고 지정 */
+.sig-tag.amt { background: var(--accent-soft); color: var(--accent); }
+.sig-tag.hi { background: #fff5db; color: #8a5a00; }
+.sig-tag.hi-soft { background: transparent; color: #8a5a00; box-shadow: inset 0 0 0 1px color-mix(in srgb, #8a5a00 35%, transparent); }
+.sig-tag.alert { background: var(--up-soft); color: var(--up); }
+@media (prefers-color-scheme: dark) {
+  .sig-tag.hi { background: #3a2c0c; color: #ffd071; }
+  .sig-tag.hi-soft { color: #ffd071; box-shadow: inset 0 0 0 1px color-mix(in srgb, #ffd071 30%, transparent); }
+}
 .sig-w { font-size: 12.5px; color: var(--ink-2); line-height: 1.45; }
 .sig-w b { font-weight: 800; color: var(--ink); }
 .sig-w b.up { color: var(--up); }
