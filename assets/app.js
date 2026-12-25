@@ -301,6 +301,7 @@
     ${heatmapCard()}
     ${leadersCard()}
     ${entryHomeBanner()}
+    ${watchHomeCard()}
     ${signalHomeCard()}
     <div class="grid g-main section">
       ${rankingCard()}
@@ -1704,7 +1705,7 @@
     : /already registered/i.test(m) ? "이미 가입된 이메일이에요. 로그인해 주세요."
     : /Password should be/i.test(m) ? "비밀번호는 6자 이상이어야 해요."
     : /rate limit/i.test(m) ? "요청이 많아요. 잠시 뒤 다시 시도해 주세요." : m;
-  function closeModal() { document.querySelectorAll(".modal-bg").forEach((x) => x.remove()); }
+  function closeModal() { document.querySelectorAll(".modal-bg, .ws-bg").forEach((x) => x.remove()); document.body.classList.remove("no-scroll"); }
 
   // ------------------------------------------------------------ 내 투자 데이터
   async function loadMine(force) {
@@ -1818,6 +1819,7 @@
     const rs = rows.map((r) => r.ret).filter(isNum);
     const best = rows.filter((r) => isNum(r.ret)).sort((a, b) => b.ret - a.ret);
     return `<div class="card section"><div class="card-head"><div><h2>관심 종목</h2><div class="muted" style="font-size:12.5px">기업분석에서 ☆를 누르면 그때 현재가가 등록가로 저장돼요</div></div>
+        <a class="more" href="#/watch">그룹·메모 보드 →</a>
         ${rs.length ? `<span class="num" style="font-size:13px">평균 <b class="${cls(rs.reduce((a, b) => a + b, 0) / rs.length)}">${pct(rs.reduce((a, b) => a + b, 0) / rs.length, 2)}</b> · 상승 ${rs.filter((x) => x > 0).length}/${rs.length}</span>` : ""}</div>
       ${best.length > 1 ? `<div class="chips" style="margin:0 0 10px"><span class="chip">🏆 ${esc(best[0].w.name)} <b class="${cls(best[0].ret)}">${pct(best[0].ret, 1)}</b></span><span class="chip">🔻 ${esc(best[best.length - 1].w.name)} <b class="${cls(best[best.length - 1].ret)}">${pct(best[best.length - 1].ret, 1)}</b></span></div>` : ""}
       ${d.watch.length ? `<div class="table-wrap"><table><thead><tr><th>종목</th><th>등록일</th><th class="r">등록가</th><th class="r">현재가</th><th class="r">등록 후 수익률</th><th class="r">오늘</th><th>52주 위치</th></tr></thead><tbody>
@@ -1950,8 +1952,15 @@
   }
   // 관심 종목 넣기/빼기 → 바뀐 뒤 상태(true=관심) 돌려줌, 실패하면 null
   async function toggleWatch(code, name) {
-    if (!USER) { openAuth("login"); return null; }
-    if (!CAN_SEE()) { alertBox("관심 종목은 승인된 회원만 쓸 수 있어요"); return null; }
+    if (!USER || !CAN_SEE()) {
+      // 로그인 전에도 이 기기(localStorage)에 관심종목을 담아 둘 수 있어요 — 관심종목 보드(#/watch)에서 그대로 보임
+      const arr = loadLocalWatch(), on = arr.some((w) => w.code === code);
+      if (on) saveLocalWatch(arr.filter((w) => w.code !== code));
+      else { const px = priceOf(code).close; arr.unshift({ code, name: name || nameOf(code), price: isNum(px) ? px : null, created_at: new Date().toISOString() }); saveLocalWatch(arr); }
+      if (!on) alertBox(`관심 종목에 추가했어요 · 등록가 ${won(priceOf(code).close)}원 (이 기기에 저장)`);
+      renderDock();
+      return !on;
+    }
     try { await loadMine(); } catch { alertBox("관심 종목을 불러오지 못했어요"); return null; }
     const on = MYCACHE.watch.some((w) => w.code === code);
     let r;
@@ -2094,6 +2103,7 @@
   function pageAlerts() {
     const html = `<div class="page-head"><div><h1>알람</h1><p class="lede">관리자 공지와 관심종목 알람이 여기 쌓여요. 다 본 알람은 지울 수 있어요.</p></div>
       ${NOTIF.length ? `<button class="btn" id="al-clear">모두 지우기</button>` : ""}</div>
+      <div class="btn-row" style="margin:-6px 0 14px"><a class="btn sm" href="#/history">5분봉 알림 내역 →</a><a class="btn sm" href="#/watch">관심종목 보드 →</a></div>
       ${CAN_SIGNAL() ? `<a class="card section" href="#/purple" style="display:block"><b>🟣 보라봉 보기 →</b> <span class="muted" style="font-size:12.5px">20봉 안 보라봉 종목 · 매일 16:05 갱신</span></a>` : ""}
       ${!PROFILE_OK ? `<div class="empty">알람 저장소 준비 중이에요.</div>` : NOTIF.length ? `<div class="alist">${NOTIF.map((n) => `<div class="card aitem ${n.created_at > seenAt() ? "new" : ""}">
         <span class="aic">${NICON[n.kind] || "🔔"}</span>
@@ -2405,13 +2415,468 @@
     return `<span class="btrace" title="${esc(tip)}">보라봉 <b class="num">${esc(when)}</b></span>`;
   }
 
+  // ------------------------------------------------------------ 티마 1~2단계 (2026-12-25) · 관심종목 보드 · 존 게이지 · 5분봉 알림 내역
+  // 관심종목: 종목 코드·등록가·등록일은 기존 저장소(Supabase watchlist 또는 이 기기 localStorage)를 그대로 쓰고,
+  //   그룹(구분선) 순서·종목 순서·한 줄 메모는 이 브라우저(localStorage, 사용자별)에 저장한다.
+  const WATCH_LOCAL_KEY = "km_watch_local_v1";
+  const BOARD_KEY_PREFIX = "km_watch_board_v1:";
+  const boardScope = () => (USER && CAN_SEE() ? USER.id : "guest");
+  const loadLocalWatch = () => { try { const a = JSON.parse(localStorage.getItem(WATCH_LOCAL_KEY) || "[]"); return Array.isArray(a) ? a : []; } catch { return []; } };
+  const saveLocalWatch = (arr) => { try { localStorage.setItem(WATCH_LOCAL_KEY, JSON.stringify(arr)); } catch {} };
+  const watchSource = () => (USER && CAN_SEE() ? (MYCACHE?.watch || []) : loadLocalWatch());
+  const watchCodeSet = () => new Set(watchSource().map((w) => w.code));
+  const BOARD_DEF_NAMES = ["당일 주도주", "관심 종목"];
+  function loadBoard() {
+    let b = null;
+    try { b = JSON.parse(localStorage.getItem(BOARD_KEY_PREFIX + boardScope()) || "null"); } catch { b = null; }
+    if (b && Array.isArray(b.groups) && Array.isArray(b.items)) { b.notes = b.notes || {}; return b; }
+    // 첫 사용자 기본 구조 — 실제 관심종목 저장 데이터는 건드리지 않고, 기본 구분선 두 개만 보여 준다
+    return { v: 1, groups: BOARD_DEF_NAMES.map((name, i) => ({ id: "g" + (i + 1), name })), items: BOARD_DEF_NAMES.map((_, i) => ({ type: "group", gid: "g" + (i + 1) })), notes: {} };
+  }
+  function saveBoard(b) { try { localStorage.setItem(BOARD_KEY_PREFIX + boardScope(), JSON.stringify(b)); } catch {} }
+  function syncBoard(b) {
+    const codes = watchSource().map((w) => w.code);
+    const set = new Set(codes), gids = new Set(b.groups.map((g) => g.id)), seen = new Set();
+    b.items = b.items.filter((it) => (it.type === "group" ? gids.has(it.gid) : set.has(it.code)))
+      .filter((it) => { if (it.type !== "stock") return true; if (seen.has(it.code)) return false; seen.add(it.code); return true; });
+    codes.filter((c) => !seen.has(c)).forEach((c) => b.items.push({ type: "stock", code: c }));
+    return b;
+  }
+  function boardNow() { return syncBoard(loadBoard()); }
+  function boardSections(b) {
+    const out = []; let cur = { gid: null, name: "미분류", stocks: [] };
+    for (const it of b.items) {
+      if (it.type === "group") {
+        if (cur.gid !== null || cur.stocks.length) out.push(cur);
+        cur = { gid: it.gid, name: b.groups.find((g) => g.id === it.gid)?.name || "그룹", stocks: [] };
+      } else cur.stocks.push(it.code);
+    }
+    if (cur.gid !== null || cur.stocks.length) out.push(cur);
+    return out;
+  }
+  function boardMoveStock(code, dir) {
+    const b = boardNow(), i = b.items.findIndex((it) => it.type === "stock" && it.code === code), j = i + dir;
+    if (i < 0 || j < 0 || j >= b.items.length) return false;
+    [b.items[i], b.items[j]] = [b.items[j], b.items[i]];
+    saveBoard(b); return true;
+  }
+  function boardMoveGroup(gid, dir) {
+    const b = boardNow(), blocks = [];
+    for (let i = 0; i < b.items.length;) {
+      if (b.items[i].type === "group") { const start = i, id = b.items[i].gid; i++; while (i < b.items.length && b.items[i].type !== "group") i++; blocks.push({ gid: id, start, end: i }); }
+      else i++;
+    }
+    const k = blocks.findIndex((x) => x.gid === gid), t = k + dir;
+    if (k < 0 || t < 0 || t >= blocks.length) return false;
+    const A = blocks[k], B = blocks[t];
+    const a = b.items.slice(A.start, A.end), c = b.items.slice(B.start, B.end);
+    if (dir > 0) b.items.splice(A.start, B.end - A.start, ...c, ...a);
+    else b.items.splice(B.start, A.end - B.start, ...a, ...c);
+    saveBoard(b); return true;
+  }
+  function boardAddGroup(name) {
+    const b = boardNow(), id = "g" + Date.now().toString(36) + Math.random().toString(36).slice(2, 5);
+    b.groups.push({ id, name }); b.items.push({ type: "group", gid: id });
+    saveBoard(b); return id;
+  }
+  function boardRenameGroup(gid, name) { const b = boardNow(), g = b.groups.find((x) => x.id === gid); if (!g) return; g.name = name; saveBoard(b); }
+  function boardDeleteGroup(gid) { const b = boardNow(); b.groups = b.groups.filter((g) => g.id !== gid); b.items = b.items.filter((it) => !(it.type === "group" && it.gid === gid)); saveBoard(b); }
+  function setBoardNote(code, text) {
+    const b = boardNow(), t = String(text || "").trim().slice(0, 200);
+    if (t) b.notes[code] = t; else delete b.notes[code];
+    saveBoard(b);
+  }
+  async function addWatchAny(code, name) {
+    if (USER && CAN_SEE()) { if (!watchCodeSet().has(code)) await toggleWatch(code, name || nameOf(code)); return; }
+    const arr = loadLocalWatch(); if (arr.some((w) => w.code === code)) return;
+    const p = priceOf(code).close;
+    arr.unshift({ code, name: name || nameOf(code), price: isNum(p) ? p : null, created_at: new Date().toISOString() });
+    saveLocalWatch(arr);
+  }
+  async function delWatchAny(code) {
+    if (USER && CAN_SEE()) { if (watchCodeSet().has(code)) await toggleWatch(code, nameOf(code)); return; }
+    saveLocalWatch(loadLocalWatch().filter((w) => w.code !== code));
+  }
+
+  // ---- 존(Zone) 포착 미니 게이지 — 3선 지지 구간(B1 ma5 · B2 ma10 · B3 ma20) · 저항선 · 현재가 빨간 점 ----
+  const ZONE_TOL = 0.005, ZONE_NEAR = 0.03;
+  function zoneLines(it) {
+    const m = it?.daily_ma || {};
+    return [["B1", "ma5", m.ma5], ["B2", "ma10", m.ma10], ["B3", "ma20", m.ma20]]
+      .filter((x) => isNum(x[2])).map(([k, mk, v]) => ({ k, mk, v }));
+  }
+  function zoneState(it) {
+    const lines = zoneLines(it), p = it?.price;
+    if (!lines.length || !isNum(p)) return { state: "none" };
+    const top = Math.max(...lines.map((x) => x.v)), bottom = Math.min(...lines.map((x) => x.v));
+    if (p <= top * (1 + ZONE_TOL)) return { state: "reached", levels: lines.filter((x) => p <= x.v * (1 + ZONE_TOL)).map((x) => x.k), lines, top, bottom };
+    const gap = p / top - 1;
+    return { state: gap <= ZONE_NEAR ? "near" : "wait", gap, lines, top, bottom };
+  }
+  function zoneBadgeText(z) {
+    if (z.state === "reached") { const L = z.levels; return L.length >= 3 ? "도달 B1~B3" : `도달 ${L.join("·")}`; }
+    if (z.state === "near") return `임박 +${(z.gap * 100).toFixed(1)}%`;
+    if (z.state === "wait") return `대기 +${(z.gap * 100).toFixed(1)}%`;
+    return "";
+  }
+  function zoneBadge(z) {
+    if (z.state === "none") return "";
+    const tip = z.state === "reached" ? "3선(B1 ma5 · B2 ma10 · B3 ma20) 지지선 터치/진입" : "3선 상단(존) 위 3% 안 근접";
+    return `<span class="zst ${esc(z.state)}" title="${tip}">${esc(zoneBadgeText(z))}</span>`;
+  }
+  function zoneResistance(it, z) {
+    const p = it?.price, g = it?.gold_bar;
+    if (isNum(g?.high) && g.high > p * 1.001) return { v: g.high, label: "60분 황금봉 고가" };
+    if (isNum(z?.top) && z.top > p * 1.001) return { v: z.top, label: "3선 상단" };
+    return null;
+  }
+  function zoneGauge(it) {
+    const z = zoneState(it);
+    if (z.state === "none") return `<div class="zg zg-none muted">3선 데이터 없음</div>`;
+    const res = zoneResistance(it, z), p = it.price;
+    const vals = [p, ...z.lines.map((x) => x.v), ...(res ? [res.v] : [])];
+    let lo = Math.min(...vals), hi = Math.max(...vals);
+    const pad = (hi - lo) * 0.08 || Math.abs(hi) * 0.02 || 1;
+    lo -= pad; hi += pad;
+    const pos = (v) => Math.max(0, Math.min(100, ((v - lo) / (hi - lo)) * 100));
+    const bandL = pos(z.bottom), bandR = pos(z.top);
+    const ticks = z.lines.map((x) => `<i class="zg-tick" data-zk="${x.k}" style="left:${pos(x.v).toFixed(2)}%" title="${x.k} ${x.mk} ${won(x.v)}원"></i>`).join("");
+    const resEl = res ? `<i class="zg-res" data-zres="1" style="left:${pos(res.v).toFixed(2)}%" title="저항 · ${esc(res.label)} ${won(res.v)}원"></i>` : "";
+    return `<div class="zg" data-zstate="${z.state}" data-zlevels="${z.levels ? z.levels.join(",") : ""}" data-zprice="${p}">
+      <div class="zg-track" role="img" aria-label="3선 지지 구간 ${zoneBadgeText(z)} · 현재가 ${won(p)}원">
+        <span class="zg-band" style="left:${bandL.toFixed(2)}%;width:${Math.max(1.5, bandR - bandL).toFixed(2)}%"></span>
+        ${ticks}${resEl}
+        <i class="zg-dot" style="left:${pos(p).toFixed(2)}%" title="현재가 ${won(p)}원"></i>
+      </div>
+      <div class="zg-legend num">
+        ${z.lines.map((x) => `<span data-zl="${x.k}"><em>${x.k}</em> ${won(x.v)}</span>`).join("")}
+        ${res ? `<span class="zg-rl"><em>저항</em> ${won(res.v)}</span>` : `<span class="zg-rl muted"><em>저항</em> –</span>`}
+      </div>
+    </div>`;
+  }
+
+  // ---- 종목별 황금봉(키움 수식 충족)·타점·보라봉·1순위 배지 ----
+  let GOLD_BY_CODE = null, GOLD_BY_SRC = null;
+  function goldByCode() {
+    const G = GOLDEN && typeof GOLDEN === "object" && Array.isArray(GOLDEN.rows) ? GOLDEN : null;
+    if (!G) return null;
+    if (GOLD_BY_SRC === G && GOLD_BY_CODE) return GOLD_BY_CODE;
+    const m = new Map();
+    for (const h of G.rows) {
+      const d = GOLD_DEF[h.tf];
+      if (!d || !(h.vx >= d[0] && h.rise >= d[1])) continue;
+      let e = m.get(h.code); if (!e) { e = { tf: {}, today: [], rows: [] }; m.set(h.code, e); }
+      e.rows.push(h);
+      const cur = e.tf[h.tf];
+      if (!cur || (h.days ?? 99) < (cur.days ?? 99) || ((h.days ?? 99) === (cur.days ?? 99) && String(h.bar || "") > String(cur.bar || ""))) e.tf[h.tf] = h;
+      if (h.days === 0) e.today.push(h);
+    }
+    GOLD_BY_SRC = G; GOLD_BY_CODE = m; return m;
+  }
+  let ENTRY_MAP_SRC = null, ENTRY_MAP = null;
+  function entryByCode() {
+    if (!ENTRY || ENTRY === "none" || !Array.isArray(ENTRY.items)) return null;
+    if (ENTRY_MAP_SRC === ENTRY && ENTRY_MAP) return ENTRY_MAP;
+    const m = new Map(); for (const it of ENTRY.items) m.set(it.code, it);
+    ENTRY_MAP_SRC = ENTRY; ENTRY_MAP = m; return m;
+  }
+  // 1순위 필터용 종목 메타 — golden.json 줄의 excl·amt1000·hi52_flag 우선, 없으면 지금 자료(ALL·WARNS)로 같은 뜻을 계산
+  function codeFirstMeta(code) {
+    const q = ALL[code] || {}, g = goldByCode()?.get(code)?.rows || [];
+    const dayAmt = g.find((h) => isNum(h.day_amt))?.day_amt ?? (isNum(q.amount) ? q.amount : null);
+    const pos = g.find((h) => isNum(h.pos52))?.pos52 ?? (isNum(q.pos52) ? q.pos52 : null);
+    const hi = g.find((h) => isNum(h.hi52))?.hi52 ?? (isNum(q.hi52) ? q.hi52 : null);
+    const close = isNum(q.close) ? q.close : null;
+    let flag = g.find((h) => h.hi52_flag)?.hi52_flag || null;
+    if (!flag) {
+      if ((pos != null && pos >= GOLD_HI52_BREAK) || (close != null && hi != null && hi > 0 && close >= hi)) flag = "break";
+      else if (pos != null && pos >= GOLD_HI52_NEAR) flag = "near";
+    }
+    const amt1000 = g.some((h) => h.amt1000 === true) || (dayAmt != null && dayAmt >= GOLD_AMT1000);
+    return { dayAmt, amt1000, pos, hi, flag };
+  }
+  function entryMeta(it) {
+    const w = WARNS[it.code] || [], excl = w.filter((x) => GOLD_WARN_EXCL.includes(x));
+    if (GOLD_SPAC_RE.test(it.name || "")) excl.push("스팩");
+    if ((goldByCode()?.get(it.code)?.rows || []).some((h) => h.jeomsang === true)) excl.push("점상");
+    const fm = codeFirstMeta(it.code);
+    return { warns: w, excl: [...new Set(excl)], dayAmt: fm.dayAmt != null ? fm.dayAmt : null, amt1000: fm.amt1000, pos52: fm.pos, hi52: fm.hi, flag: fm.flag };
+  }
+  function watchSignalNow(code) {
+    const ge = goldByCode()?.get(code);
+    if (ge && ge.today.length) return true;
+    const ent = entryByCode()?.get(code);
+    return !!(ent && ent.status === "trigger");
+  }
+  function watchBadges(code) {
+    const out = [];
+    const ge = goldByCode()?.get(code);
+    if (ge) for (const tf of ["5", "60", "d"]) {
+      const h = ge.tf[tf]; if (!h) continue;
+      out.push({ t: `황금봉 ${SIG_TF[tf]}`, k: "gold", title: `${goldBarLabel(h)} · 거래량 ${h.vx.toFixed(1)}배 · +${h.rise.toFixed(1)}% · 봉 거래대금 ${bigWon(h.amt)}${h.days === 0 ? " · 최근 거래일" : ""}` });
+    }
+    const ent = entryByCode()?.get(code);
+    if (ent && ent.status !== "broken") {
+      const z = zoneState(ent);
+      if (z.state === "reached") out.push({ t: z.levels.length >= 3 ? "타점 B1~B3" : `타점 ${z.levels.join("·")}`, k: "zone", title: `60분봉 매수 타점 후보 · ${zoneBadgeText(z)} · ${ent.reason || ""}` });
+      else if (z.state === "near") out.push({ t: "타점 임박", k: "zone-soft", title: `60분봉 매수 타점 임박 · 3선 상단 +${(z.gap * 100).toFixed(1)}%` });
+      if (ent.status === "trigger") out.push({ t: "타점 발사", k: "zone-hot", title: "60분봉 매수 타점 발사 — RSI·스토캐스틱·MACD 조건 동시 충족" });
+    }
+    const bm = boraTraceMap(); if (bm && bm.has(code)) out.push({ t: "보라봉", k: "purple", title: "최근 20봉 안 일봉 보라봉" });
+    const fm = codeFirstMeta(code);
+    if (fm.amt1000) out.push({ t: "1,000억↑", k: "amt", title: `당일 거래대금 1,000억↑ (${bigWon(fm.dayAmt)})` });
+    if (fm.flag === "break") out.push({ t: "52주 신고가 돌파", k: "hi", title: `52주 위치 ${Math.round((fm.pos ?? 0) * 100)}%` });
+    else if (fm.flag === "near") out.push({ t: "52주 신고가 근접", k: "hi-soft", title: `52주 위치 ${Math.round((fm.pos ?? 0) * 100)}%` });
+    return out;
+  }
+
+  // ---- 관심종목 보드 화면 (#/watch) ----
+  function pageWatch() {
+    const b = boardNow(), secs = boardSections(b);
+    const gsecs = secs.filter((s) => s.gid);
+    const ws = watchSource(), n = ws.length;
+    const hits = ws.filter((w) => watchSignalNow(w.code)).length;
+    const wmap = new Map(ws.map((w) => [w.code, w]));
+    const rowHtml = (code) => {
+      const w = wmap.get(code) || { code, name: nameOf(code) };
+      const p = priceOf(code), badges = watchBadges(code), note = (b.notes || {})[code] || "", hit = watchSignalNow(code);
+      return `<div class="wb-row${hit ? " hit" : ""}" data-code="${esc(code)}" tabindex="0" role="button" aria-label="${esc(w.name)} 요약 열기">
+        <div class="wb-main">
+          ${logoMark(code, w.name)}
+          <div class="wb-nm">
+            <div class="wb-t"><b>${esc(w.name)}</b><span class="code num">${code}</span>${warnBadge(code)}${hit ? `<span class="wb-hit">신호 도달</span>` : ""}</div>
+            ${badges.length ? `<div class="wb-badges">${badges.map((x) => `<span class="wb-b ${x.k}" title="${esc(x.title || "")}">${esc(x.t)}</span>`).join("")}</div>` : ""}
+            ${note ? `<div class="wb-note" title="${esc(note)}">${esc(note)}</div>` : ""}
+          </div>
+          <div class="wb-px"><b class="num">${won(p.close)}</b><span class="num ${cls(p.chg)}">${pct(p.chg, 2)}</span></div>
+        </div>
+        <div class="wb-act">
+          <button type="button" class="wb-btn" data-wup="${code}" title="위로">↑</button>
+          <button type="button" class="wb-btn" data-wdown="${code}" title="아래로">↓</button>
+          <button type="button" class="wb-btn" data-wnote="${code}" title="메모 편집">메모</button>
+          <button type="button" class="wb-btn danger" data-wdel="${code}" title="관심 해제">✕</button>
+        </div>
+      </div>`;
+    };
+    const groupHtml = (sec, gi) => sec.gid ? `<section class="wb-group" data-gid="${esc(sec.gid)}">
+        <div class="wb-gh">
+          <h2>${esc(sec.name)}</h2><span class="wb-gn num">${sec.stocks.length}</span>
+          <div class="wb-gact">
+            <button type="button" class="wb-btn" data-gup="${esc(sec.gid)}" title="그룹 위로" ${gi === 0 ? "disabled" : ""}>↑</button>
+            <button type="button" class="wb-btn" data-gdown="${esc(sec.gid)}" title="그룹 아래로" ${gi === gsecs.length - 1 ? "disabled" : ""}>↓</button>
+            <button type="button" class="wb-btn" data-gren="${esc(sec.gid)}" title="이름 수정">이름</button>
+            <button type="button" class="wb-btn danger" data-gdel="${esc(sec.gid)}" title="그룹 삭제 (종목은 남아요)">삭제</button>
+          </div>
+        </div>
+        ${sec.stocks.length ? sec.stocks.map(rowHtml).join("") : `<div class="wb-empty">이 그룹은 비어 있어요 — 종목의 ↑·↓로 옮겨 보세요.</div>`}
+      </section>` : (sec.stocks.length ? `<section class="wb-group wb-ungrouped"><div class="wb-gh"><h2>미분류</h2><span class="wb-gn num">${sec.stocks.length}</span></div>${sec.stocks.map(rowHtml).join("")}</section>` : "");
+    const scopeNote = USER && CAN_SEE()
+      ? "회원 계정 관심종목(Supabase)을 그대로 보여 줘요 · 그룹·메모는 이 브라우저에 저장"
+      : "로그인 전에는 이 기기에만 저장돼요 · 로그인하면 계정 관심종목과 이어져요";
+    return `${staleBanner()}
+    <div class="page-head"><div><h1>관심종목</h1><p class="lede">구분선(그룹)으로 나누고 순서를 바꾸며, 한 줄 메모와 신호 배지를 한 화면에서 봐요. <span class="muted">${scopeNote}</span></p></div>
+      <div class="btn-row" style="margin-top:0"><button class="btn sm primary" id="w-add-group">+ 그룹 추가</button><a class="btn sm" href="#/history">알림 내역 →</a></div></div>
+    <div class="card section wb-tools">
+      <div class="wb-stats"><span>관심 <b class="num">${n}</b>종목</span><span>신호 도달 <b class="num up">${hits}</b></span><span class="muted">${GOLDEN && typeof GOLDEN === "object" && GOLDEN.updated_at ? `황금봉 ${esc(String(GOLDEN.updated_at).slice(5, 16).replace("T", " "))} 기준` : "황금봉 자료 불러오는 중…"}</span></div>
+      <div class="wb-search">${searchBox("wq").replace('type="search"', 'type="search" data-pick="1"')}<button class="btn sm" id="w-add-pick">추가</button></div>
+      <div class="muted" style="font-size:12px">검색해서 종목을 추가하거나, 줄을 누르면 요약·메모를 편집할 수 있어요. ${GOLDEN === "none" ? "황금봉 자료가 없어 신호 배지는 다음 갱신 뒤 표시돼요." : ""}</div>
+    </div>
+    <div class="wb-board">${secs.length ? secs.map((s) => groupHtml(s, gsecs.findIndex((g) => g.gid === s.gid))).join("") : `<div class="card empty">아직 관심 종목이 없어요. 위 검색에서 종목을 추가해 보세요.</div>`}</div>
+    <p class="muted" style="font-size:11.5px;margin-top:12px">신호 배지: <b>황금봉</b> = data/golden.json 키움 수식 충족(5분·60분·일봉) · <b>타점 B1~B3</b> = entry.json 3선 지지선 터치/진입 · <b>1,000억↑</b> 당일 거래대금 · <b>52주 신고가</b> 돌파/근접 · <b>보라봉</b> 최근 20봉 안 · 경고는 warnings.json 기준 · <b>신호 도달</b> = 최근 거래일 황금봉 또는 타점 발사.<br>그룹·메모는 이 브라우저(localStorage)에 저장돼요 — Supabase watchlist 표에는 그룹·메모 칸이 없어 계정 간 자동 동기화는 아직 안 돼요.</p>`;
+  }
+  function openGroupDialog(gid) {
+    closeModal();
+    const editing = !!gid, g = editing ? boardNow().groups.find((x) => x.id === gid) : null;
+    const m = document.createElement("div"); m.className = "modal-bg";
+    m.innerHTML = `<div class="modal" role="dialog" aria-modal="true"><button class="modal-x" aria-label="닫기">×</button>
+      <h2>${editing ? "그룹 이름 바꾸기" : "새 그룹 추가"}</h2>
+      <p class="sub" style="font-size:13px;margin:6px 0 12px">${editing ? "이 구분선 아래에 있는 종목들이 이 그룹에 속해요. 그룹을 지워도 종목은 사라지지 않아요." : "관심종목 사이에 넣을 구분선이에요. 예: 당일 주도주, 1일차, 2일차, 보유"}</p>
+      <form id="gform" class="form">
+        <label>그룹 이름<input name="name" required maxlength="24" value="${esc(g?.name || "")}" placeholder="예: 2일차"></label>
+        <div class="form-msg"></div>
+        <button class="btn primary" type="submit" style="width:100%;justify-content:center">${editing ? "저장" : "추가"}</button>
+        ${editing ? `<button class="btn ghost" type="button" id="gdel" style="width:100%;justify-content:center;color:var(--up)">그룹 삭제</button>` : ""}
+      </form></div>`;
+    document.body.appendChild(m);
+    document.body.classList.add("no-scroll");
+    m.addEventListener("click", (e) => { if (e.target === m || e.target.closest(".modal-x")) closeModal(); });
+    m.querySelector("input")?.focus();
+    m.querySelector("#gform").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const name = String(new FormData(e.target).get("name") || "").trim();
+      if (!name) return;
+      if (editing) boardRenameGroup(gid, name); else boardAddGroup(name);
+      closeModal(); rerender();
+    });
+    const del = m.querySelector("#gdel");
+    if (del) del.addEventListener("click", () => {
+      if (del.dataset.confirm !== "1") { del.dataset.confirm = "1"; del.textContent = "정말 삭제할까요? (종목은 남아요)"; return; }
+      boardDeleteGroup(gid); closeModal(); rerender();
+    });
+  }
+  function wireWatch() {
+    wireSearch("wq");
+    const wq = document.getElementById("wq");
+    const doAdd = async (code) => { const r = LIST.find((x) => x[1] === code); if (!r) return; await addWatchAny(code, r[0]); rerender(); };
+    wq?.addEventListener("picked", (e) => doAdd(e.detail));
+    document.getElementById("w-add-pick")?.addEventListener("click", () => { if (wq?.dataset.code) doAdd(wq.dataset.code); });
+    document.getElementById("w-add-group")?.addEventListener("click", () => openGroupDialog(null));
+    document.querySelectorAll("[data-gup]").forEach((b) => b.addEventListener("click", () => { if (boardMoveGroup(b.dataset.gup, -1)) rerender(); }));
+    document.querySelectorAll("[data-gdown]").forEach((b) => b.addEventListener("click", () => { if (boardMoveGroup(b.dataset.gdown, 1)) rerender(); }));
+    document.querySelectorAll("[data-gren]").forEach((b) => b.addEventListener("click", () => openGroupDialog(b.dataset.gren)));
+    document.querySelectorAll("[data-gdel]").forEach((b) => b.addEventListener("click", () => openGroupDialog(b.dataset.gdel)));
+    document.querySelectorAll("[data-wup]").forEach((b) => b.addEventListener("click", (e) => { e.stopPropagation(); if (boardMoveStock(b.dataset.wup, -1)) rerender(); }));
+    document.querySelectorAll("[data-wdown]").forEach((b) => b.addEventListener("click", (e) => { e.stopPropagation(); if (boardMoveStock(b.dataset.wdown, 1)) rerender(); }));
+    document.querySelectorAll("[data-wdel]").forEach((b) => b.addEventListener("click", async (e) => { e.stopPropagation(); await delWatchAny(b.dataset.wdel); rerender(); }));
+    document.querySelectorAll("[data-wnote]").forEach((b) => b.addEventListener("click", (e) => { e.stopPropagation(); openStockSheet(b.dataset.wnote, true); }));
+    document.querySelectorAll(".wb-row").forEach((row) => {
+      row.addEventListener("click", (e) => { if (!e.target.closest("button")) openStockSheet(row.dataset.code); });
+      row.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openStockSheet(row.dataset.code); } });
+    });
+  }
+
+  // ---- 종목 요약 바텀시트 (시세·52주 위치·메모 편집·외부 차트 링크) ----
+  function stockFacts(code) {
+    const p = priceOf(code), close = isNum(p.close) ? p.close : null, chg = isNum(p.chg) ? p.chg : null;
+    const prev = close != null && chg != null && (1 + chg) > 0 ? close / (1 + chg) : null;
+    return { close, chg, prev, amount: isNum(p.amount) ? p.amount : null, marcap: isNum(p.marcap) ? p.marcap : null, pos52: isNum(p.pos52) ? p.pos52 : null, hi52: isNum(p.hi52) ? p.hi52 : null, lo52: isNum(p.lo52) ? p.lo52 : null };
+  }
+  function openStockSheet(code, focusMemo) {
+    closeModal();
+    const name = nameOf(code), f = stockFacts(code), b = boardNow(), note = (b.notes || {})[code] || "";
+    const ws = watchSource().find((w) => w.code === code), inWatch = !!ws;
+    const ent = entryByCode()?.get(code), z = ent ? zoneState(ent) : { state: "none" };
+    const m = document.createElement("div"); m.className = "ws-bg";
+    m.innerHTML = `<div class="ws" role="dialog" aria-modal="true" aria-labelledby="ws-title">
+      <div class="ws-grab" aria-hidden="true"></div>
+      <div class="ws-head"><div><div class="wb-t"><h2 id="ws-title">${esc(name)}</h2><span class="code num">${code}</span>${warnBadge(code)}</div>
+        ${ws && isNum(ws.price) ? `<div class="muted" style="font-size:12px">등록가 ${won(ws.price)}원 · ${esc(String(ws.created_at || "").slice(0, 10))}</div>` : ""}</div>
+        <button class="modal-x" aria-label="닫기">×</button></div>
+      <div class="ws-body">
+        <div class="ws-price"><b class="num">${won(f.close)}<span class="unit">원</span></b><span class="num ${cls(f.chg)}">${pct(f.chg, 2)}</span></div>
+        ${ent && z.state !== "none" ? `<div class="ws-zone"><div class="ws-zone-h"><span class="zst ${esc(z.state)}">${esc(zoneBadgeText(z))}</span><span class="muted">${esc(ent.reason || "")}</span></div>${zoneGauge(ent)}</div>` : ""}
+        <dl class="ws-kv">
+          <div><dt>전일 종가</dt><dd class="num">${f.prev != null ? `${won(f.prev)}원 <small class="muted">등락률로 계산</small>` : "–"}</dd></div>
+          <div><dt>시가 / 고가 / 저가</dt><dd class="num muted">– · – · – <small>장중 시·고·저는 제공 데이터에 없어요</small></dd></div>
+          <div><dt>시가총액</dt><dd class="num">${cap(f.marcap)}</dd></div>
+          <div><dt>당일 거래대금</dt><dd class="num">${bigWon(f.amount)}</dd></div>
+          <div><dt>52주 위치</dt><dd>${f.pos52 != null ? `${pos52(f.pos52)} <small class="muted num">${f.lo52 != null ? won(f.lo52) : "–"} ~ ${f.hi52 != null ? won(f.hi52) : "–"}원</small>` : "–"}</dd></div>
+          <div><dt>소속 테마</dt><dd>${themeOfCode(code).slice(0, 3).map((t) => `<span class="badge">${esc(t)}</span>`).join(" ") || esc(entryTheme(code))}</dd></div>
+        </dl>
+        <div class="ws-memo">
+          <label for="ws-memo-in">한 줄 메모</label>
+          <textarea id="ws-memo-in" maxlength="200" rows="2" placeholder="예: AI 반도체 · 기준봉 12/24 · 20일선 확인">${esc(note)}</textarea>
+          <div class="ws-memo-act"><span class="muted" style="font-size:11.5px">이 브라우저에 저장 (이 기기 전용)</span><button class="btn sm primary" id="ws-memo-save">메모 저장</button></div>
+        </div>
+        <div class="ws-links">
+          <a class="btn sm" href="https://finance.naver.com/item/main.naver?code=${code}" target="_blank" rel="noopener">네이버증권 ↗</a>
+          <a class="btn sm" href="https://tossinvest.com/stocks/A${code}" target="_blank" rel="noopener">토스증권 ↗</a>
+          <a class="btn sm" href="#/company/${code}" data-ws-go>기업분석 →</a>
+          ${inWatch ? "" : `<button class="btn sm primary" id="ws-add">★ 관심종목 추가</button>`}
+        </div>
+        <p class="muted" style="font-size:11.5px;margin:0">시세 기준 ${esc(ALLMETA.as_of || MK.as_of || "")} · 참고용 정보이며 매수·매도 권유가 아니에요.</p>
+      </div></div>`;
+    document.body.appendChild(m);
+    document.body.classList.add("no-scroll");
+    m.addEventListener("click", (e) => { if (e.target === m || e.target.closest(".modal-x") || e.target.closest("[data-ws-go]")) closeModal(); });
+    m.querySelector("#ws-memo-save").addEventListener("click", () => {
+      setBoardNote(code, m.querySelector("#ws-memo-in").value);
+      const btn = m.querySelector("#ws-memo-save"); btn.textContent = "저장됨 ✓"; setTimeout(() => { if (btn.isConnected) btn.textContent = "메모 저장"; }, 1400);
+      if (location.hash.startsWith("#/watch")) rerender();
+    });
+    m.querySelector("#ws-add")?.addEventListener("click", async () => { await addWatchAny(code, name); closeModal(); rerender(); });
+    if (focusMemo) setTimeout(() => m.querySelector("#ws-memo-in")?.focus(), 50);
+  }
+
+  // ---- 5분봉 알림 내역함 (#/history) ----
+  let HIST_DATE = null;
+  function histOpt() { try { return { onlyWatch: false, excl: true, ...JSON.parse(localStorage.getItem("km-history") || "{}") }; } catch { return { onlyWatch: false, excl: true }; } }
+  function histSet(patch) { try { localStorage.setItem("km-history", JSON.stringify({ ...histOpt(), ...patch })); } catch {} rerender(); }
+  function histData() {
+    const G = GOLDEN && typeof GOLDEN === "object" ? GOLDEN : null;
+    if (!G || !Array.isArray(G.rows)) return null;
+    const d5 = GOLD_DEF["5"] || [3.0, 2.0];
+    const rows = G.rows.filter((h) => h.tf === "5" && h.vx >= d5[0] && h.rise >= d5[1]);
+    const dates = [...new Set(rows.map((h) => h.date))].filter(Boolean).sort().reverse();
+    const date = dates.includes(HIST_DATE) ? HIST_DATE : (dates[0] || null);
+    const day = rows.filter((h) => h.date === date);
+    return { G, rows, dates, date, day };
+  }
+  function histRow(h) {
+    const q = ALL[h.code] || {}, m = goldMeta(h), wl = goldWarns(h);
+    const tags = [ h.n > 1 ? `${h.n}회` : "", h.thin ? "거래 적음" : "",
+      m.amt1000 ? { t: "1,000억↑", k: "amt" } : "",
+      m.flag === "break" ? { t: "52주 신고가 돌파", k: "hi" } : m.flag === "near" ? { t: "52주 신고가 근접", k: "hi-soft" } : "",
+      ...wl.map((w) => ({ t: `⚠ ${w}`, k: "alert" })),
+      ...goldExcl(h).filter((x) => !wl.includes(x)).map((x) => ({ t: x, k: "alert" })) ].flat();
+    const price = isNum(q.close) ? q.close : h.c;
+    const vs = isNum(h.vs) ? h.vs : (h.c ? (price / h.c - 1) * 100 : null);
+    const why = `봉 종가 <b>${won(h.c)}</b> · 거래량 <b>${h.vx.toFixed(1)}배</b> · 시가→종가 <b class="up">+${h.rise.toFixed(1)}%</b> · 봉 거래대금 ${bigWon(h.amt)}${isNum(m.dayAmt) ? ` · 당일 ${bigWon(m.dayAmt)}` : ""}${isNum(vs) ? ` · 봉 종가 대비 <b class="${cls(vs)}">${pct(vs / 100, 1)}</b>` : ""}`;
+    const chg = isNum(q.chg) ? [pct(q.chg, 1), cls(q.chg)] : (isNum(vs) ? [pct(vs / 100, 1), cls(vs)] : null);
+    return sigRow({ code: h.code, name: h.name, tf: "5", why, price: won(price), chg, tags });
+  }
+  function pageHistory() {
+    const head = `<div class="page-head"><div><h1>5분봉 알림 내역</h1><p class="lede">키움 「황금봉」 수식(<b>거래량 3배↑ · 시가→종가 +2%↑</b>)으로 잡힌 5분봉 신호를 <b>시간순</b>으로 모아 그날 흐름을 복기해요. 최근 거래일 스냅샷 자료예요.</p></div>
+      <div class="btn-row" style="margin-top:0"><a class="btn sm" href="#/golden">황금봉 →</a><a class="btn sm" href="#/watch">관심종목 →</a><button class="btn sm" id="hist-refresh">새로고침</button></div></div>`;
+    if (!GOLDEN) return head + `<div class="card empty">불러오는 중…</div>`;
+    if (GOLDEN === "none" || !GOLDEN.rows) return head + `<div class="card empty">아직 황금봉 자료가 없어요. 장중·장 마감 뒤 자동으로 채워져요.</div>`;
+    const H = histData();
+    if (!H || !H.day.length) return head + `<div class="card section"><div class="empty">5분봉 황금봉 신호가 아직 없어요.</div></div>`;
+    const o = histOpt(), wset = watchCodeSet();
+    const isExcl = (h) => goldExcl(h).length > 0;
+    const main = H.day.filter((h) => (!o.excl || !isExcl(h)) && (!o.onlyWatch || wset.has(h.code)));
+    const exclRows = H.day.filter((h) => isExcl(h) && (!o.onlyWatch || wset.has(h.code)));
+    const watchHits = H.day.filter((h) => wset.has(h.code) && (!o.excl || !isExcl(h))).length;
+    const nExcl = H.day.filter(isExcl).length;
+    const groups = (arr) => {
+      const m = new Map(); arr.forEach((h) => { const t = String(h.bar || "").slice(8, 12); if (!m.has(t)) m.set(t, []); m.get(t).push(h); });
+      return [...m.entries()].sort((a, b) => a[0].localeCompare(b[0])).map(([t, rows]) => `<div class="hist-group"><div class="hist-time"><b class="num">${t.slice(0, 2)}:${t.slice(2, 4)}</b><span class="num muted">${rows.length}종목</span></div><div class="sig-list">${rows.slice().sort((a, b) => (b.vx || 0) - (a.vx || 0)).map(histRow).join("")}</div></div>`).join("");
+    };
+    const chip = (attr, v, label, on) => `<a class="chip ${on ? "on" : ""}" ${attr}="${v}" href="javascript:void 0">${label}</a>`;
+    return head + `
+      <div class="card section hist-sum">
+        <div class="sig-cell"><span>${esc(String(H.date).slice(5).replace("-", "/"))} 5분봉 신호</span><b class="num">${H.day.length}</b></div>
+        <div class="sig-cell"><span>종목</span><b class="num">${new Set(H.day.map((h) => h.code)).size}</b></div>
+        <div class="sig-cell"><span>관심종목 도달</span><b class="num up">${watchHits}</b></div>
+        <div class="sig-cell"><span>경고·스팩·점상 제외</span><b class="num">${nExcl}</b></div>
+      </div>
+      <div class="card section">
+        <div class="sig-pills"><span class="sig-lab">날짜</span>${H.dates.slice(0, 6).map((d) => chip("data-hdate", d, `${+d.slice(5, 7)}/${+d.slice(8, 10)} <b class="num">${H.rows.filter((h) => h.date === d).length}</b>`, d === H.date)).join("")}</div>
+        <div class="sig-pills sm"><span class="sig-lab">보기</span>
+          ${chip("data-honly", "1", `관심종목만 <b class="num">${wset.size}</b>`, o.onlyWatch)}
+          ${chip("data-hexcl", "1", `경고·스팩·점상 제외 <b class="num">${nExcl}</b>`, o.excl !== false)}
+        </div>
+        <p class="muted" style="font-size:12px;margin:4px 0 0">관심종목 = ${USER && CAN_SEE() ? "계정 관심종목" : "이 기기 관심종목"} · ${o.excl !== false ? "제외 종목은 아래에 따로 모았어요" : "제외 종목도 함께 표시 중"}</p>
+      </div>
+      <div class="card section hist-body">
+        ${main.length ? `<div class="hist-tl">${groups(main)}</div>` : `<div class="empty">${o.onlyWatch && wset.size === 0 ? "관심종목이 없어요. <a href=\"#/watch\" style=\"color:var(--accent)\">관심종목 보드</a>에서 종목을 추가해 보세요." : "조건에 맞는 5분봉 신호가 없어요."}</div>`}
+        ${o.excl !== false && exclRows.length ? `<details class="sig-detail hist-excl"><summary>경고·스팩·점상 제외 종목 ${exclRows.length}</summary><div class="hist-tl" style="margin-top:8px">${groups(exclRows)}</div></details>` : ""}
+        <p class="muted sig-note">기준: data/golden.json 5분봉(최근 40봉 스캔) · ${esc(String(H.G.updated_at || "").replace("T", " ").slice(0, 16))} 기준 · 시간은 신호가 난 5분봉 시작 시각이에요. 같은 봉에 여러 종목이 잡히면 거래량 배수 높은 순.<br>휴대폰 알림은 5분 고속 스캔(보라봉·거래대금 상위 종목)에서만 울려요 — 이 내역은 전체 종목 스캔 스냅샷이라 알림보다 더 많은 종목이 보일 수 있어요.</p>
+      </div>`;
+  }
+  function wireHistory() {
+    document.querySelectorAll("[data-hdate]").forEach((a) => a.addEventListener("click", () => { HIST_DATE = a.dataset.hdate; rerender(); }));
+    document.querySelectorAll("[data-honly]").forEach((a) => a.addEventListener("click", () => histSet({ onlyWatch: !histOpt().onlyWatch })));
+    document.querySelectorAll("[data-hexcl]").forEach((a) => a.addEventListener("click", () => histSet({ excl: histOpt().excl === false })));
+    document.getElementById("hist-refresh")?.addEventListener("click", () => { delete cache["golden.json"]; GOLDEN = null; GOLDEN_PUB = null; rerender(); });
+  }
+  function watchHomeCard() {
+    const ws = watchSource(); let hits = 0;
+    if (GOLDEN && typeof GOLDEN === "object") ws.forEach((w) => { if (watchSignalNow(w.code)) hits++; });
+    const H = GOLDEN && typeof GOLDEN === "object" ? histData() : null;
+    return `<div class="grid g2 section wh-home">
+      <a class="card wh-tile" href="#/watch"><div class="wh-t"><span class="wh-k">관심종목 보드</span><span class="wh-go">→</span></div><b class="num">${ws.length}종목${hits ? ` <span class="wb-hit">신호 도달 ${hits}</span>` : ""}</b><span class="muted">그룹 구분선 · 순서 변경 · 한 줄 메모 · 신호 배지</span></a>
+      <a class="card wh-tile" href="#/history"><div class="wh-t"><span class="wh-k">5분봉 알림 내역</span><span class="wh-go">→</span></div><b class="num">${H && H.day.length ? `${H.day.length}건 <span class="muted" style="font-weight:600;font-size:12px">${esc(String(H.date).slice(5).replace("-", "/"))}</span>` : "시간순 복기"}</b><span class="muted">그날 잡힌 5분봉 황금봉을 시간순으로 · 관심종목만</span></a>
+    </div>`;
+  }
+
   function pageGolden() {
     if (!CAN_SIGNAL()) return `<div class="card empty" style="padding:28px">🟡 황금봉은 <b>관리자가 열어 준 회원</b>만 볼 수 있어요.</div>`;
     if (GOLDEN === null) { GOLDEN = false; loadGolden().then(rerender); }
     const o = goldOpt();
     if (o.pool?.purple && PURPLE === null) { PURPLE = false; loadPurple().then(rerender); }
     const head = `<div class="page-head"><div><h1>🟡 황금봉</h1><p class="lede">거래량이 확 터지면서 봉이 강하게 오른 자리예요. 키움 「황금봉」 수식 그대로 — 일봉은 <b>거래량 6배 · 시가대비 +5%</b>, 60분·5분봉은 <b>3배 · +2%</b>. 종목 풀은 <b>🟣 보라봉 500억↑</b> 안에서 먼저 보여드려요.</p></div>
-      <div class="btn-row" style="margin-top:0"><a class="btn sm" href="#/entry">매수 타점 →</a><button class="btn sm" id="gold-refresh">새로고침</button></div></div>`;
+      <div class="btn-row" style="margin-top:0"><a class="btn sm" href="#/history">알림 내역 →</a><a class="btn sm" href="#/entry">매수 타점 →</a><button class="btn sm" id="gold-refresh">새로고침</button></div></div>`;
     if (!GOLDEN) return head + `<div class="card empty">불러오는 중…</div>`;
     if (GOLDEN === "none" || !GOLDEN.rows) return head + `<div class="card empty">아직 황금봉 자료가 없어요. 장중·장 마감 뒤 자동으로 채워져요.</div>`;
     const G = GOLDEN;
@@ -2558,19 +3023,102 @@
   function entryHomeBanner() {
     return `<a class="card en-banner" href="#/entry"><b>60분봉 매수 타점</b><span class="muted">5·10·20선 안/위 황금봉(패턴 A) · 20일선 아래 과매도 반등(패턴 B)</span><span class="en-banner-go">보기 →</span></a>`;
   }
+  // 2단계 · 「존(Zone) 포착」 미니 게이지 보드 (2026-12-25 개편)
+  let entrySort = "default", entrySortDir = -1;
+  const ENTRY_OPT_DEF = { excl: true, amt1000: false, hi52: false };
+  const entryOpt = () => { try { return { ...ENTRY_OPT_DEF, ...JSON.parse(localStorage.getItem("km-entry-f") || "{}") }; } catch { return { ...ENTRY_OPT_DEF }; } };
+  const entrySet = (patch) => { try { localStorage.setItem("km-entry-f", JSON.stringify({ ...entryOpt(), ...patch })); } catch {} rerender(); };
+  function entryCards(it) {
+    const meta = entryMeta(it), z = zoneState(it), o = entryOpt();
+    const m = it.daily_ma || {}, r = it.rsi || {}, s = it.stoch || {}, mc = it.macd || {}, g = it.gold_bar;
+    const g6 = g ? `${Number(g.date.slice(5, 7))}/${Number(g.date.slice(8, 10))} ${esc(g.time)}` : "–";
+    const maWhere = m.below_ma20 ? "20일선 아래" : m.above_all ? "3선 위" : "3선 사이";
+    const cr = (v, ago) => (v ? (ago === 0 ? "골든 (이번 봉)" : `골든 ${ago}봉 전`) : "–");
+    const rsiNote = r.strict_hit ? "RSI 14 이하 엄격 충족" : r.touch ? `과매도(${ENTRY?.params?.rsi_oversold ?? 30} 이하) 터치` : "과매도 전";
+    const fb = it.first_gold_bar;
+    const fbPos = fb ? (fb.pos === "above_all" ? "3선 위" : fb.pos === "in_band" ? "3선 안" : "3선 아래") : "";
+    const goldLine = it.gold_count > 0 ? `<div class="en-goldc">60분봉 황금봉 <b>${it.gold_count}회</b> · 첫 출발 <b>${fb ? `${Number(fb.date.slice(5, 7))}/${Number(fb.date.slice(8, 10))} ${esc(fb.time)}` : "–"}</b>${fb ? ` · 당시 ${fbPos}` : ""}</div>` : "";
+    const warnTags = (o.excl === false ? meta.warns : meta.warns.filter((w) => !GOLD_WARN_EXCL.includes(w))).map((w) => `<span class="sig-tag alert">⚠ ${esc(w)}</span>`).join("");
+    const extraTags = o.excl === false ? meta.excl.filter((x) => !meta.warns.includes(x)).map((x) => `<span class="sig-tag alert">${esc(x)}</span>`).join("") : "";
+    const tags = `${warnTags}${extraTags}${meta.amt1000 ? `<span class="sig-tag amt">1,000억↑</span>` : ""}${meta.flag === "break" ? `<span class="sig-tag hi">52주 신고가 돌파</span>` : meta.flag === "near" ? `<span class="sig-tag hi-soft">52주 신고가 근접</span>` : ""}`;
+    return `<div class="en-card" data-go="#/company/${it.code}" data-code="${it.code}">
+      <div class="en-top">
+        ${logoMark(it.code, it.name)}
+        <div class="en-nm"><b>${esc(it.name)}</b><span class="num">${it.code}</span></div>
+        <div class="en-bd">${entryBadge(it)}${zoneBadge(z)}${tags}</div>
+        <div class="en-px"><b class="num">${won(it.price)}</b><span class="num ${cls((it.rise || 0) / 100)}">${pct((it.rise || 0) / 100, 2)}</span></div>
+      </div>
+      ${zoneGauge(it)}
+      <div class="en-mx">
+        <div class="en-mi"><span>60분봉 황금봉</span><b class="num">${g6}</b><em>${g ? `${times(g.vx)} · ${bigWon(g.amt)}` : "황금봉 없음 (패턴 B)"}</em></div>
+        <div class="en-mi"><span>일봉 5·10·20선</span><b>${maWhere}</b><em>5 ${won(m.ma5)} · 10 ${won(m.ma10)} · 20 ${won(m.ma20)}</em></div>
+        <div class="en-mi"><span>60분 RSI</span><b class="num">${isNum(r.value) ? r.value.toFixed(1) : "–"} <small>· 최근 5봉 최저 ${isNum(r.rsi_min) ? r.rsi_min.toFixed(1) : "–"}</small></b><em>${rsiNote}</em></div>
+        <div class="en-mi"><span>스토캐스틱 · MACD</span><b>스토 ${cr(s.recent, s.cross_ago)} · MACD ${cr(mc.recent, mc.cross_ago)}</b><em>K ${s.k ?? "–"} / D ${s.d ?? "–"} · MACD ${mc.macd ?? "–"} / 신호 ${mc.signal ?? "–"}</em></div>
+      </div>
+      ${goldLine}
+      <div class="en-why">${esc(it.reason || "")}</div>
+      <div class="en-foot">
+        <span class="en-amt">당일 거래대금 <b class="num">${meta.dayAmt != null ? bigWon(meta.dayAmt) : "–"}</b></span>
+        <span class="en-theme">${esc(entryTheme(it.code))}</span>
+        <button type="button" class="btn sm" data-sheet="${it.code}">요약</button>
+      </div>
+    </div>`;
+  }
+  function entryTheme(code) { return (CODE2THEMES[code] || [])[0]?.name || LMAP[code]?.[3] || "–"; }
+  function entryTable(rows) {
+    const th = (k, label) => `<th class="r sortable${entrySort === k ? " on" : ""}" data-esort="${k}">${label}${entrySort === k ? (entrySortDir === 1 ? " ▲" : " ▼") : ""}</th>`;
+    return `<div class="table-wrap"><table class="en-table">
+      <thead><tr><th class="sortable${entrySort === "name" ? " on" : ""}" data-esort="name">종목${entrySort === "name" ? (entrySortDir === 1 ? " ▲" : " ▼") : ""}</th><th>존 게이지 (B1 ma5 · B2 ma10 · B3 ma20 · 저항)</th>${th("rise", "상승률")}${th("amount", "거래대금")}${th("zone", "존 상태")}<th>테마</th><th>요약</th></tr></thead>
+      <tbody>${rows.map((it) => {
+        const meta = entryMeta(it), z = zoneState(it);
+        return `<tr data-go="#/company/${it.code}" data-code="${it.code}">
+          <td><div class="en-tcell">${logoMark(it.code, it.name)}<div><span class="stock-name">${esc(it.name)}</span><span class="code">${it.code}</span><div class="en-tsub">${entryBadge(it)}${meta.amt1000 ? `<span class="sig-tag amt">1,000억↑</span>` : ""}${meta.flag === "break" ? `<span class="sig-tag hi">52주 신고가 돌파</span>` : meta.flag === "near" ? `<span class="sig-tag hi-soft">52주 신고가 근접</span>` : ""}${meta.warns.map((w) => `<span class="sig-tag alert">⚠ ${esc(w)}</span>`).join("")}</div></div></div></td>
+          <td class="en-gcell">${zoneGauge(it)}</td>
+          <td class="r num ${cls((it.rise || 0) / 100)}"><b>${pct((it.rise || 0) / 100, 2)}</b></td>
+          <td class="r num">${meta.dayAmt != null ? bigWon(meta.dayAmt) : "–"}</td>
+          <td>${zoneBadge(z)}</td>
+          <td class="muted">${esc(entryTheme(it.code))}</td>
+          <td><button type="button" class="btn sm" data-sheet="${it.code}">요약</button></td>
+        </tr>`;
+      }).join("")}</tbody></table></div>`;
+  }
   function pageEntry() {
-    const head = `<div class="page-head"><div><h1>60분봉 매수 타점</h1><p class="lede">일봉 <b>5·10·20선</b>과 <b>60분봉 황금봉</b>, 60분봉 <b>RSI · 스토캐스틱 · MACD</b>가 만나는 자리를 두 패턴으로 모았어요. 참고용 정보이며 매수·매도 권유가 아니에요.</p></div>
-      <div class="btn-row" style="margin-top:0"><a class="btn sm" href="#/golden">황금봉 →</a><button class="btn sm" id="en-refresh">새로고침</button></div></div>`;
+    const head = `<div class="page-head"><div><h1>존(Zone) 포착 · 60분봉 매수 타점</h1><p class="lede">차트를 열기 전에 <b>3선 지지 구간(B1 ma5 · B2 ma10 · B3 ma20)</b>과 <b>현재가</b> 위치를 한 줄 미니 게이지로 보고, 60분봉 황금봉과 RSI·스토캐스틱·MACD가 만나는 자리를 찾아요. 참고용 정보이며 매수·매도 권유가 아니에요.</p></div>
+      <div class="btn-row" style="margin-top:0"><a class="btn sm" href="#/history">알림 내역 →</a><a class="btn sm" href="#/golden">황금봉 →</a><button class="btn sm" id="en-refresh">새로고침</button></div></div>`;
     if (ENTRY === null) { ENTRY = false; getJSON("entry.json").then((j) => { ENTRY = j || "none"; rerender(); }); }
     if (ENTRY === false) return head + `<div class="card empty">불러오는 중…</div>`;
     if (!ENTRY || ENTRY === "none" || !Array.isArray(ENTRY.items)) return head + `<div class="card empty">아직 타점 자료가 없어요. 장중·장 마감 뒤 자동으로 채워져요.</div>`;
-    const E = ENTRY, P = E.params || {}, C = E.counts || {}, items = E.items || [];
-    const A = C.A || {}, B = C.B || {};
+    const E = ENTRY, P = E.params || {}, items = E.items || [], o = entryOpt();
     const pat = entryPat, stat = entryStat;
-    const pc = pat === "all" ? { trigger: C.trigger || 0, near: C.near || 0, watching: C.watching || 0 } : (C[pat] || { trigger: 0, near: 0, watching: 0 });
+    const metaOf = new Map(items.map((it) => [it.code, entryMeta(it)]));
+    const passF = (it, opt = o) => { const m = metaOf.get(it.code); return (opt.excl === false || m.excl.length === 0) && (!opt.amt1000 || m.amt1000) && (!opt.hi52 || m.flag != null); };
     const inPat = (it) => pat === "all" || (it.pattern || "").includes(pat);
-    const rows = items.filter((it) => inPat(it) && (stat === "all" || it.status === stat));
-    const broken = items.filter((it) => it.status === "broken" && inPat(it));
+    const live = items.filter((it) => it.status !== "broken");
+    const firstKept = live.filter((it) => passF(it));
+    const patAll = firstKept.length, patA = firstKept.filter((it) => (it.pattern || "").includes("A")).length, patB = firstKept.filter((it) => (it.pattern || "").includes("B")).length;
+    const baseItems = live.filter(inPat);
+    const kept = baseItems.filter((it) => passF(it));
+    const nExcl = baseItems.filter((it) => metaOf.get(it.code).excl.length > 0).length;
+    const keptOff = baseItems.filter((it) => passF(it, { ...o, amt1000: false, hi52: false }));
+    const n1000 = keptOff.filter((it) => metaOf.get(it.code).amt1000).length;
+    const nHi = keptOff.filter((it) => metaOf.get(it.code).flag != null).length;
+    const pc = { trigger: kept.filter((it) => it.status === "trigger").length, near: kept.filter((it) => it.status === "near").length, watching: kept.filter((it) => it.status === "watching").length };
+    const rows = kept.filter((it) => stat === "all" || it.status === stat);
+    const broken = items.filter((it) => it.status === "broken" && inPat(it) && passF(it));
+    const zrank = { reached: 0, near: 1, wait: 2, none: 3 };
+    const ranked = rows.map((it) => ({ it, meta: metaOf.get(it.code), z: zoneState(it) }));
+    const cmp = {
+      rise: (a, b) => (a.it.rise || 0) - (b.it.rise || 0),
+      amount: (a, b) => (a.meta.dayAmt ?? -1) - (b.meta.dayAmt ?? -1),
+      zone: (a, b) => (zrank[a.z.state] ?? 3) - (zrank[b.z.state] ?? 3),
+      name: (a, b) => String(a.it.name).localeCompare(String(b.it.name), "ko"),
+    }[entrySort];
+    if (cmp) ranked.sort((a, b) => cmp(a, b) * entrySortDir);
+    const sortedRows = ranked.map((x) => x.it);
+    const zAll = { reached: 0, near: 0, wait: 0 };
+    kept.forEach((it) => { const st = zoneState(it).state; if (st in zAll) zAll[st]++; });
+    const avgRise = rows.length ? rows.reduce((a, it) => a + (it.rise || 0), 0) / rows.length / 100 : null;
+    const sumAmt = rows.reduce((a, it) => a + (metaOf.get(it.code).dayAmt || 0), 0);
     const chip = (attr, v, label, on) => `<a class="chip ${on ? "on" : ""}" ${attr}="${v}" href="javascript:void 0">${label}</a>`;
     const statCell = (k, label) => `<button type="button" class="en-cell ${k}${stat === k ? " on" : ""}" data-enstat="${k}" title="눌러서 이 상태만 보기"><span>${label}</span><b class="num">${pc[k] ?? 0}</b></button>`;
     return head + `
@@ -2578,20 +3126,28 @@
         <div class="en-rule">현재 파라미터 <b>RSI ${P.rsi_period}(${P.rsi_oversold}) · Stoch ${P.stoch_k},${P.stoch_slow_k},${P.stoch_slow_d} · MACD ${P.macd_fast},${P.macd_slow},${P.macd_signal}</b> — 1차 표준값 · 일봉 5·10·20선 기준 · 60분봉 황금봉(거래량 ${P.gold_vx}배 · 시가대비 +${P.gold_rise}%↑) 최근 ${P.valid_days}거래일</div>
         <div class="sig-pills">
           <span class="sig-lab">패턴</span>
-          ${chip("data-enpat", "all", `전체 <b class="num">${C.total ?? 0}</b>`, pat === "all")}
-          ${chip("data-enpat", "A", `패턴 A · 5·10·20선 안/위 황금봉 <b class="num">${A.total ?? 0}</b>`, pat === "A")}
-          ${chip("data-enpat", "B", `패턴 B · 20일선 아래 반등 <b class="num">${B.total ?? 0}</b>`, pat === "B")}
+          ${chip("data-enpat", "all", `전체 <b class="num">${patAll}</b>`, pat === "all")}
+          ${chip("data-enpat", "A", `패턴 A · 5·10·20선 안/위 황금봉 <b class="num">${patA}</b>`, pat === "A")}
+          ${chip("data-enpat", "B", `패턴 B · 20일선 아래 반등 <b class="num">${patB}</b>`, pat === "B")}
         </div>
         <div class="en-cells">${statCell("trigger", "타점 발사")}${statCell("near", "임박")}${statCell("watching", "관심 대기")}</div>
         <div class="sig-pills sm" style="margin:8px 0 0"><span class="sig-lab">상태</span>
           ${chip("data-enst", "all", `전체 ${(pc.trigger || 0) + (pc.near || 0) + (pc.watching || 0)}`, stat === "all")}
           ${chip("data-enst", "trigger", "타점", stat === "trigger")}${chip("data-enst", "near", "임박", stat === "near")}${chip("data-enst", "watching", "대기", stat === "watching")}
         </div>
+        <div class="sig-pills sm" style="margin-bottom:0"><span class="sig-lab">1순위 필터</span>
+          ${chip("data-eexcl", "1", `경고·스팩·점상 제외 <b class="num">${nExcl}</b>`, o.excl !== false)}
+          ${chip("data-eamt1000", "1", `1,000억↑ <b class="num">${n1000}</b>`, !!o.amt1000)}
+          ${chip("data-ehi52", "1", `52주 신고가 <b class="num">${nHi}</b>`, !!o.hi52)}
+        </div>
+        <div class="en-avgline"><span>존 <b class="num">도달 ${zAll.reached}</b> · <b class="num">임박 ${zAll.near}</b> · <b class="num">대기 ${zAll.wait}</b></span><span>평균 상승률 <b class="num ${cls(avgRise)}">${pct(avgRise, 2)}</b></span><span>당일 거래대금 합 <b class="num">${bigWon(sumAmt)}</b></span></div>
       </div>
-      <div class="card section">
-        ${rows.length ? `<div class="en-list">${rows.map(entryCard).join("")}</div>` : `<div class="empty">조건에 딱 맞는 매수 타점이 아직 없어요.</div>`}
-        ${broken.length ? `<details class="sig-detail"><summary>20일선 이탈로 제외된 종목 ${broken.length}</summary><div class="en-list" style="margin-top:10px">${broken.map(entryCard).join("")}</div></details>` : ""}
+      <div class="card section en-board">
+        ${rows.length ? `<div class="en-desktop">${entryTable(sortedRows)}</div><div class="en-mobile"><div class="en-list">${sortedRows.map(entryCards).join("")}</div></div>` : `<div class="empty">조건에 딱 맞는 매수 타점이 아직 없어요.</div>`}
+        ${broken.length ? `<details class="sig-detail"><summary>20일선 이탈로 제외된 종목 ${broken.length}</summary><div class="en-list" style="margin-top:10px">${broken.map(entryCards).join("")}</div></details>` : ""}
         <p class="muted sig-note">패턴 A = 일봉 5·10·20선 안/위에서 60분봉 황금봉이 뜬 뒤, 60분봉 RSI 과매도(최근 5봉 ≤ ${P.rsi_oversold})와 스토캐스틱·MACD 골든크로스가 오는 자리 · 패턴 B = 일봉 20일선 아래에서 같은 과매도 반등 신호가 오는 자리 · RSI ≤ ${P.rsi_strict} 엄격 조건 충족도 함께 표시해요.<br>
+          미니 게이지: <b>B1=ma5 · B2=ma10 · B3=ma20</b> 3선 지지 구간(옅은 띠)과 현재가(빨간 점)·저항선(점선, 60분 황금봉 고가 또는 3선 상단) 위치를 같은 눈금으로 그려요. <b>도달</b> = 현재가가 지지선을 터치/진입, <b>임박</b> = 3선 상단 위 3% 안, <b>대기</b> = 그보다 위.<br>
+          1순위 필터: <b>경고·스팩·점상 제외</b>(기본 켜짐) · <b>1,000억↑</b> 당일 거래대금 1,000억 원 이상 · <b>52주 신고가</b> 52주 위치 99.5%↑(돌파) 또는 95%↑(근접).<br>
           ${esc(String(E.as_of || "").replace("T", " ").slice(0, 16))} 기준 · ${E.closed ? "장 마감 확정" : "장중(마지막 봉은 아직 움직여요)"} · 후보 ${E.pool?.total ?? "–"}종목 중 ${E.scanned ?? "–"}종목 스캔 · 자동 갱신(45분 쿨다운)</p>
       </div>`;
   }
@@ -2599,7 +3155,16 @@
     document.querySelectorAll("[data-enpat]").forEach((a) => a.addEventListener("click", () => { entryPat = a.dataset.enpat; rerender(); }));
     document.querySelectorAll("[data-enst]").forEach((a) => a.addEventListener("click", () => { entryStat = a.dataset.enst; rerender(); }));
     document.querySelectorAll("button[data-enstat]").forEach((b) => b.addEventListener("click", () => { entryStat = entryStat === b.dataset.enstat ? "all" : b.dataset.enstat; rerender(); }));
-    document.getElementById("en-refresh")?.addEventListener("click", () => { delete cache["entry.json"]; ENTRY = null; rerender(); });
+    document.querySelectorAll("[data-eexcl]").forEach((a) => a.addEventListener("click", () => entrySet({ excl: entryOpt().excl === false })));
+    document.querySelectorAll("[data-eamt1000]").forEach((a) => a.addEventListener("click", () => entrySet({ amt1000: !entryOpt().amt1000 })));
+    document.querySelectorAll("[data-ehi52]").forEach((a) => a.addEventListener("click", () => entrySet({ hi52: !entryOpt().hi52 })));
+    document.querySelectorAll("[data-esort]").forEach((th) => th.addEventListener("click", () => {
+      const k = th.dataset.esort;
+      if (entrySort === k) entrySortDir *= -1; else { entrySort = k; entrySortDir = (k === "name" || k === "zone") ? 1 : -1; }
+      rerender();
+    }));
+    document.querySelectorAll("[data-sheet]").forEach((b) => b.addEventListener("click", (e) => { e.stopPropagation(); openStockSheet(b.dataset.sheet); }));
+    document.getElementById("en-refresh")?.addEventListener("click", () => { delete cache["entry.json"]; ENTRY = null; ENTRY_MAP = null; GOLDEN = null; GOLDEN_PUB = null; rerender(); });
   }
 
   // ------------------------------------------------------------ 🟣 보라봉 (12/10 태욱 전략: 20봉 안 보라봉 종목에서 선점)
@@ -2968,6 +3533,16 @@
       loadPurple().then(() => rerender()).catch(() => {});
     }
     if ((page === "sectors" || page === "themes") && !GNEWS) GNEWS = (await getJSON("group_news.json")) || { g: {} };
+    // 관심종목 보드 · 알림 내역 · 존 보드도 황금봉(golden.json)과 타점(entry.json) 자료를 쓴다
+    if ((page === "watch" || page === "history" || page === "entry") && GOLDEN === null) {
+      GOLDEN = false;
+      loadGolden().then(() => rerender()).catch(() => { GOLDEN = "none"; });
+    }
+    if ((page === "watch" || page === "entry") && ENTRY === null) {
+      ENTRY = false;
+      getJSON("entry.json").then((j) => { ENTRY = j || "none"; rerender(); });
+    }
+    if (page === "watch" && USER && CAN_SEE() && !MYCACHE) await loadMine().catch(() => {});
     if ((page === "themes" || page === "sectors" || page === "market") && USER && CAN_SEE() && !MYCACHE) await loadMine().catch(() => {});
     if (!window.__kmKeepScroll) FLASH = {};
     if (page === "themes") html = pageThemes(parts[1]);
@@ -2979,6 +3554,8 @@
     else if (page === "alerts") html = USER ? pageAlerts() : gateCard("알람");
     else if (page === "golden") html = USER ? pageGolden() : gateCard("황금봉");
     else if (page === "entry") html = pageEntry();
+    else if (page === "watch") html = pageWatch();
+    else if (page === "history") html = pageHistory();
     else if (page === "purple" || page === "signals") html = USER ? pagePurple() : gateCard("보라봉");
     else if (page === "my") html = await pageMy(parts[1]);
     else if (page === "terms") html = pageTerms();
@@ -2992,6 +3569,8 @@
     if (page === "purple" || page === "signals") wirePP();
     if (page === "golden") wireGolden();
     if (page === "entry") wireEntry();
+    if (page === "watch") wireWatch();
+    if (page === "history") wireHistory();
     if (page === "market") wireMarket();
     if (page === "sectors" && !parts[1]) wireSectors();
     document.getElementById("tstar")?.addEventListener("click", (e) => toggleTheme(e.currentTarget).then(rerender));

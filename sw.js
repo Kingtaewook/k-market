@@ -1,6 +1,6 @@
 // 앱 껍데기는 캐시, 데이터는 항상 네트워크 우선 (오프라인이면 마지막 데이터)
-const CACHE = "kmarket-v46";
-const SHELL = ["./", "index.html", "assets/style.css?v=46", "assets/app.js?v=46", "assets/config.js?v=46", "manifest.webmanifest", "assets/icon-192.png"];
+const CACHE = "kmarket-v47";
+const SHELL = ["./", "index.html", "assets/style.css?v=47", "assets/app.js?v=47", "assets/config.js?v=47", "manifest.webmanifest", "assets/icon-192.png"];
 self.addEventListener("install", (e) => {
   // 설치할 때는 HTTP 캐시를 건너뛰고(reload) 새 껍데기를 담는다 — 배포 직후 옛 파일이 새 캐시에 들어가는 일 방지
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL.map((u) => new Request(u, { cache: "reload" })))).then(() => self.skipWaiting()));
