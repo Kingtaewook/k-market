@@ -287,7 +287,7 @@
  "name": "삼성전자우",
  "market": "KOSPI",
  "tracked": true,
- "as_of": "2026-12-24",
+ "as_of": "2026-12-28",
  "history": [
   [
    "2025-12-17",
@@ -1465,54 +1465,70 @@
  ],
  "news": [
   {
-   "date": "2026-12-24",
-   "time": "17:37",
-   "title": "삼성전자만 8000억 쓸어담았다…증권가 주목한 '큰손' 정체",
-   "source": "한국경제",
-   "summary": "한국경제신문의 투자 전문 유료 플랫폼 '한경 프리미엄9'에 실린 기사입니다. 한경 프리미엄9(www.hankyung.com/premium9)을 구독하시면 더 많은 글로벌 투자 기사를 찾아볼 수 있습니다. 기관투자가가 이틀 새 삼성전자와 SK하이닉스 주식을...",
-   "url": "https://n.news.naver.com/mnews/article/015/0005369541",
+   "date": "2026-12-28",
+   "time": "08:19",
+   "title": "iM證 “로봇 기대감에 자동차주 급반등…CES 관전 포인트는 현대모비스”",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=iM%E8%AD%89%20%E2%80%9C%EB%A1%9C%EB%B4%87%20%EA%B8%B0%EB%8C%80%EA%B0%90%EC%97%90%20%EC%9E%90%EB%8F%99%EC%B0%A8%EC%A3%BC%20%EA%B8%89%EB%B0%98%EB%93%B1%E2%80%A6CES%20%EA%B4%80%EC%A0%84%20%ED%8F%AC%EC%9D%B8%ED%8A%B8%EB%8A%94%20%ED%98%84%EB%8C%80%EB%AA%A8%EB%B9%84%EC%8A%A4%E2%80%9D",
    "impact": "중립",
-   "auto": true
+   "auto": true,
+   "kind": "뉴스"
   },
   {
-   "date": "2026-12-24",
-   "time": "09:34",
-   "title": "코스피 5260선 '삼전닉스' 동반 상승…미중 무역휴전 연장[개장시황]",
-   "source": "뉴스1",
-   "summary": "미국과 중국이 무역휴전을 6개월 연장하기로 합의하면서 코스피가 5260선까지 올랐다. 반도체 공급망을 둘러싼 긴장이 완화되면서 삼성전자와 SK하이닉스도 동반 상승하고 있다. 24일 오전 코스피는 전 거래일 대비 38.08포인트(p)(0....",
-   "url": "https://n.news.naver.com/mnews/article/421/0009363167",
-   "impact": "긍정",
-   "auto": true
-  },
-  {
-   "date": "2026-12-24",
-   "time": "09:27",
-   "title": "코스피, 외인 매도에도 1%대 상승…삼전·하이닉스 동반 강세",
-   "source": "더팩트",
-   "summary": "개인·기관 동반 순매수 코스닥도 0.30% 상승 코스피가 개인과 기관의 동반 매수세에 힘입어 장 초반 1% 넘게 상승하고 있다. 삼성전자와 SK하이닉스 등 반도체 대형주가 강세를 보이며 지수 상승을 견인하고 있다. 24일 한국거래소에...",
-   "url": "https://n.news.naver.com/mnews/article/629/0000564993",
-   "impact": "긍정",
-   "auto": true
-  },
-  {
-   "date": "2026-12-24",
-   "time": "04:33",
-   "title": "배당-자사주 소각… 주주환원에 투자",
-   "source": "동아일보",
-   "summary": "삼성전자와 SK하이닉스 보통주를 편입하지 않은 국내 주식형 펀드가 출시 이후 매달 1000억 원 안팎의 자금을 끌어모으며 시장의 주목을 받고 있다. 올해 10월 6일 선보인 대신자산운용의 ‘대신 주주환원 고배당 펀드’ 이야기다. 국내 증시에서 대형...",
-   "url": "https://n.news.naver.com/mnews/article/020/0003772141",
-   "impact": "긍정",
-   "auto": true
-  },
-  {
-   "date": "2026-12-23",
-   "time": "21:40",
-   "title": "‘난 겨우 0.7% 올랐는데?’ 똑같은 삼전 주식인 줄 알았더니…무려 ...",
-   "source": "헤럴드경제",
-   "summary": "삼성전자 우선주가 최근 한 달간 10% 오르며 보통주 상승률을 크게 웃돌았다. 올해 결산배당 확대와 대규모 자사주 매입·소각 기대감이 우선주 강세를 이끈 것으로 풀이된다. 23일 한국거래소에 따르면 최근 한 달간(11월 23일~12월 22일)...",
-   "url": "https://n.news.naver.com/mnews/article/016/0002741138",
+   "date": "2026-12-28",
+   "time": "08:19",
+   "title": "삼성전자, 새해 '삼세페' 진행…스마트폰까지 최대 700만원 혜택",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%2C%20%EC%83%88%ED%95%B4%20%27%EC%82%BC%EC%84%B8%ED%8E%98%27%20%EC%A7%84%ED%96%89%E2%80%A6%EC%8A%A4%EB%A7%88%ED%8A%B8%ED%8F%B0%EA%B9%8C%EC%A7%80%20%EC%B5%9C%EB%8C%80%20700%EB%A7%8C%EC%9B%90%20%ED%98%9C%ED%83%9D",
    "impact": "중립",
-   "auto": true
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "08:15",
+   "title": "이재용, 내달 2일 삼성 사장단 신년 만찬…경영전략 논의",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EC%9E%AC%EC%9A%A9%2C%20%EB%82%B4%EB%8B%AC%202%EC%9D%BC%20%EC%82%BC%EC%84%B1%20%EC%82%AC%EC%9E%A5%EB%8B%A8%20%EC%8B%A0%EB%85%84%20%EB%A7%8C%EC%B0%AC%E2%80%A6%EA%B2%BD%EC%98%81%EC%A0%84%EB%9E%B5%20%EB%85%BC%EC%9D%98",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "08:08",
+   "title": "[2026 재계결산②] SK, 하이닉스 초호황\u001a에너지 계열사는 재편",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B2026%20%EC%9E%AC%EA%B3%84%EA%B2%B0%EC%82%B0%E2%91%A1%5D%20SK%2C%20%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%20%EC%B4%88%ED%98%B8%ED%99%A9%1A%EC%97%90%EB%84%88%EC%A7%80%20%EA%B3%84%EC%97%B4%EC%82%AC%EB%8A%94%20%EC%9E%AC%ED%8E%B8",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "08:06",
+   "title": "[마켓뷰] '배당\u001a대주주 지정 회피' 수급 혼재…코스피 향방은",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%A7%88%EC%BC%93%EB%B7%B0%5D%20%27%EB%B0%B0%EB%8B%B9%1A%EB%8C%80%EC%A3%BC%EC%A3%BC%20%EC%A7%80%EC%A0%95%20%ED%9A%8C%ED%94%BC%27%20%EC%88%98%EA%B8%89%20%ED%98%BC%EC%9E%AC%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%20%ED%96%A5%EB%B0%A9%EC%9D%80",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "08:06",
+   "title": "[증시키워드] 삼성전자 배당 막차 오늘?SK하이닉스 실적 전망에 주목",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%A6%9D%EC%8B%9C%ED%82%A4%EC%9B%8C%EB%93%9C%5D%20%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EB%B0%B0%EB%8B%B9%20%EB%A7%89%EC%B0%A8%20%EC%98%A4%EB%8A%98%3FSK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%20%EC%8B%A4%EC%A0%81%20%EC%A0%84%EB%A7%9D%EC%97%90%20%EC%A3%BC%EB%AA%A9",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
   }
  ]
 }

@@ -1075,54 +1075,69 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-25",
-   "time": "15:31",
-   "title": "[단독] 삼성이 만든 휴머노이드, CES서 K팝 아이돌과 손발 맞춘다",
-   "source": "매일경제",
-   "summary": "현대차는 코르티스…삼성은? 하이브·이수만의 A2O 접촉 로봇 ‘데뷔곡’ 놓고 고심 안무가 초빙해 로봇 지도학습 삼성전자가 야심 차게 준비한 휴머노이드(인간형) 로봇의 ‘데뷔곡’은 누구의 노래일까. 삼성전자가 내년 1월 미국...",
-   "url": "https://n.news.naver.com/mnews/article/009/0005782710",
+   "date": "2026-12-28",
+   "time": "08:19",
+   "title": "iM證 “로봇 기대감에 자동차주 급반등…CES 관전 포인트는 현대모비스”",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=iM%E8%AD%89%20%E2%80%9C%EB%A1%9C%EB%B4%87%20%EA%B8%B0%EB%8C%80%EA%B0%90%EC%97%90%20%EC%9E%90%EB%8F%99%EC%B0%A8%EC%A3%BC%20%EA%B8%89%EB%B0%98%EB%93%B1%E2%80%A6CES%20%EA%B4%80%EC%A0%84%20%ED%8F%AC%EC%9D%B8%ED%8A%B8%EB%8A%94%20%ED%98%84%EB%8C%80%EB%AA%A8%EB%B9%84%EC%8A%A4%E2%80%9D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "08:19",
+   "title": "삼성전자, 새해 '삼세페' 진행…스마트폰까지 최대 700만원 혜택",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%2C%20%EC%83%88%ED%95%B4%20%27%EC%82%BC%EC%84%B8%ED%8E%98%27%20%EC%A7%84%ED%96%89%E2%80%A6%EC%8A%A4%EB%A7%88%ED%8A%B8%ED%8F%B0%EA%B9%8C%EC%A7%80%20%EC%B5%9C%EB%8C%80%20700%EB%A7%8C%EC%9B%90%20%ED%98%9C%ED%83%9D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "08:15",
+   "title": "이재용, 내달 2일 삼성 사장단 신년 만찬…경영전략 논의",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EC%9E%AC%EC%9A%A9%2C%20%EB%82%B4%EB%8B%AC%202%EC%9D%BC%20%EC%82%BC%EC%84%B1%20%EC%82%AC%EC%9E%A5%EB%8B%A8%20%EC%8B%A0%EB%85%84%20%EB%A7%8C%EC%B0%AC%E2%80%A6%EA%B2%BD%EC%98%81%EC%A0%84%EB%9E%B5%20%EB%85%BC%EC%9D%98",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "08:08",
+   "title": "[2026 재계결산②] SK, 하이닉스 초호황\u001a에너지 계열사는 재편",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B2026%20%EC%9E%AC%EA%B3%84%EA%B2%B0%EC%82%B0%E2%91%A1%5D%20SK%2C%20%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%20%EC%B4%88%ED%98%B8%ED%99%A9%1A%EC%97%90%EB%84%88%EC%A7%80%20%EA%B3%84%EC%97%B4%EC%82%AC%EB%8A%94%20%EC%9E%AC%ED%8E%B8",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "08:06",
+   "title": "[마켓뷰] '배당·대주주 지정 회피' 수급 혼재…코스피 향방은",
+   "source": "연합뉴스",
+   "summary": "삼성전자 등 12월 결산법인 배당 받으려면 오늘까지 매수해야 대주주 지정 회피 위한 마지막 매도일…지수 상·하방 압력 혼재 대중 반도체 수출통제 강화법 발효 가능성…\"관련 악재는 선반영\" (서울=연합뉴스) 곽윤아 기자 = 올해 증시 폐장까지 단...",
+   "url": "https://n.news.naver.com/mnews/article/001/0016522399",
    "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-12-25",
-   "time": "15:01",
-   "title": "AI 반도체로 돈 벌더니…삼성전자, 남는 돈 굴려 이자만 7조 불렸다",
-   "source": "전자신문",
-   "summary": "장기금융상품에 34조 넘게 투입 국내기업 회사채 발행액보다 많아 만기 1년 초과하는 금융상품으로 여유 현금 운용해 추가수익 확보 삼성전자가 반도체 호황으로 확보한 막대한 현금을 금융시장에 투입하고 있다. 올해 1~9월 만기 1년 초과...",
-   "url": "https://n.news.naver.com/mnews/article/030/0003500738",
+   "date": "2026-12-28",
+   "time": "08:06",
+   "title": "[증시키워드] 삼성전자 배당 막차 오늘?SK하이닉스 실적 전망에 주목",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%A6%9D%EC%8B%9C%ED%82%A4%EC%9B%8C%EB%93%9C%5D%20%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EB%B0%B0%EB%8B%B9%20%EB%A7%89%EC%B0%A8%20%EC%98%A4%EB%8A%98%3FSK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%20%EC%8B%A4%EC%A0%81%20%EC%A0%84%EB%A7%9D%EC%97%90%20%EC%A3%BC%EB%AA%A9",
    "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-25",
-   "time": "13:01",
-   "title": "“삼전 배당 받으려면 월요일이 마지막”…연말 배당주 투자법[이런국...",
-   "source": "서울경제",
-   "summary": "삼성전자의 올해 결산배당을 받으려는 투자자들에게 남은 거래일은 단 하루다. 크리스마스 연휴가 끝나는 28일까지 주식을 사들여야 내년 배당금을 받을 수 있다. 다만 배당 절차 개선으로 배당금을 먼저 결정한 뒤 배당받을 주주를 확정하는...",
-   "url": "https://n.news.naver.com/mnews/article/011/0004696561",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-25",
-   "time": "11:53",
-   "title": "‘7만전자·20만닉스’ 전망했던 이주완 \"삼성·SK 실적, 2분기부터 꺾...",
-   "source": "이데일리",
-   "summary": "지난 10월 삼성전자와 SK하이닉스의 적정 주가를 각각 7만원과 20만원으로 제시했던 이주완 인더스트리 애널리스트가 두 회사의 영업이익이 내년 2분기부터 분기별로 감소할 수 있다고 전망했다. 메모리 가격 상승에 힘입어 개선된 실적이 가격...",
-   "url": "https://n.news.naver.com/mnews/article/018/0006430895",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-25",
-   "time": "11:20",
-   "title": "삼전닉스 주춤할 때 날았다…'한 달 새 79%' 질주한 종목",
-   "source": "한국경제TV",
-   "summary": "현대차그룹 주요 계열사 주가가 로봇·자율주행 등 미래 신사업에 대한 기대감에 힘입어 연말 증시에서 동반 강세를 보이고 있다. 반도체주에 집중됐던 투자자금이 다른 업종으로 분산되는 가운데 내년 초 세계 최대 가전·정보기술(IT) 전시회 'CES...",
-   "url": "https://n.news.naver.com/mnews/article/215/0001277495",
-   "impact": "긍정",
-   "auto": true
+   "auto": true,
+   "kind": "뉴스"
   }
  ],
  "code": "005930",

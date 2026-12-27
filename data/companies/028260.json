@@ -1075,56 +1075,70 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-25",
-   "time": "06:01",
-   "title": "美 땅 사서 아파트 짓고 임대까지… 매각 차익도 노리는 건설사들",
-   "source": "조선비즈",
-   "summary": "대우, 뉴저지 540가구 개발 추진 반도, LA 262가구 내년 1월 준공 삼성물산은 日 기업과 인프라 협력 국내 건설사들이 미국에서 직접 땅을 사 아파트를 짓고 임대·매각까지 맡는 부동산 개발사업에 잇따라 나서고 있다. 일본에선 현지 기업과 손잡고...",
-   "url": "https://n.news.naver.com/mnews/article/366/0001213998",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-24",
-   "time": null,
-   "title": "단일판매ㆍ공급계약체결",
-   "source": "DART 공시",
-   "summary": "삼성물산",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800810",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "17:13",
-   "title": "삼성물산도 2.3조…삼성전자 평택 P5 마감공사만 5조 넘었다 [공시pick...",
-   "source": "조세일보",
-   "summary": "삼성물산이 삼성전자의 차세대 반도체 생산기지인 평택캠퍼스 5공장(P5)의 마감공사를 2조원 넘는 규모로 수행한다. 삼성물산은 삼성전자와 2조3154억원 규모의 '평택캠퍼스 P5 FAB1 Ph1 마감공사' 변경계약을 체결했다고 24일 공시했다....",
-   "url": "https://n.news.naver.com/mnews/article/123/0002396913",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-24",
-   "time": "16:14",
-   "title": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 24일)",
-   "source": "한국경제",
-   "summary": "주식시장삼성물산 등 5개 배당주 208억 담았다…여의도 ‘큰손’의 선택 연말 배당 시즌을 맞아 국내 액티브 상장지수펀드(ETF)의 투자자금이 주주환원 확대 기업으로 이동하고 있다. 국내 주식형 액티브 ETF 순자산 상위 30개의 포트폴리오를 분석한...",
-   "url": "https://n.news.naver.com/mnews/article/015/0005369492",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-22",
-   "time": null,
-   "title": "특수관계인과의보험거래",
-   "source": "DART 공시",
-   "summary": "삼성물산",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000617",
+   "date": "2026-12-28",
+   "time": "08:15",
+   "title": "이재용, 내달 2일 삼성 사장단 신년 만찬…경영전략 논의",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EC%9E%AC%EC%9A%A9%2C%20%EB%82%B4%EB%8B%AC%202%EC%9D%BC%20%EC%82%BC%EC%84%B1%20%EC%82%AC%EC%9E%A5%EB%8B%A8%20%EC%8B%A0%EB%85%84%20%EB%A7%8C%EC%B0%AC%E2%80%A6%EA%B2%BD%EC%98%81%EC%A0%84%EB%9E%B5%20%EB%85%BC%EC%9D%98",
    "impact": "중립",
    "auto": true,
-   "kind": "공시"
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "08:00",
+   "title": "서울 정비사업 91% 수의계약…공정위, 건설사 담합 겨눈 칼끝",
+   "source": "딜사이트",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%84%9C%EC%9A%B8%20%EC%A0%95%EB%B9%84%EC%82%AC%EC%97%85%2091%25%20%EC%88%98%EC%9D%98%EA%B3%84%EC%95%BD%E2%80%A6%EA%B3%B5%EC%A0%95%EC%9C%84%2C%20%EA%B1%B4%EC%84%A4%EC%82%AC%20%EB%8B%B4%ED%95%A9%20%EA%B2%A8%EB%88%88%20%EC%B9%BC%EB%81%9D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "07:32",
+   "title": "이재용, 새해 이튿날 사장단 만찬 소집…신년 경영메시지 주목",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EC%9E%AC%EC%9A%A9%2C%20%EC%83%88%ED%95%B4%20%EC%9D%B4%ED%8A%BF%EB%82%A0%20%EC%82%AC%EC%9E%A5%EB%8B%A8%20%EB%A7%8C%EC%B0%AC%20%EC%86%8C%EC%A7%91%E2%80%A6%EC%8B%A0%EB%85%84%20%EA%B2%BD%EC%98%81%EB%A9%94%EC%8B%9C%EC%A7%80%20%EC%A3%BC%EB%AA%A9",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "07:00",
+   "title": "[전일 주요공시] 삼성물산ㆍLIG디펜스앤에어로스페이스ㆍGS건설 등",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%A0%84%EC%9D%BC%20%EC%A3%BC%EC%9A%94%EA%B3%B5%EC%8B%9C%5D%20%EC%82%BC%EC%84%B1%EB%AC%BC%EC%82%B0%E3%86%8DLIG%EB%94%94%ED%8E%9C%EC%8A%A4%EC%95%A4%EC%97%90%EC%96%B4%EB%A1%9C%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4%E3%86%8DGS%EA%B1%B4%EC%84%A4%20%EB%93%B1",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "05:00",
+   "title": "반포·방배·흑석·노량진…내년 서울 핵심지 분양 잇따라",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B0%98%ED%8F%AC%C2%B7%EB%B0%A9%EB%B0%B0%C2%B7%ED%9D%91%EC%84%9D%C2%B7%EB%85%B8%EB%9F%89%EC%A7%84%E2%80%A6%EB%82%B4%EB%85%84%20%EC%84%9C%EC%9A%B8%20%ED%95%B5%EC%8B%AC%EC%A7%80%20%EB%B6%84%EC%96%91%20%EC%9E%87%EB%94%B0%EB%9D%BC",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-27",
+   "time": "14:06",
+   "title": "이재용, 1월2일 사장단 만찬…새해 사업 방향 점검",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EC%9E%AC%EC%9A%A9%2C%201%EC%9B%942%EC%9D%BC%20%EC%82%AC%EC%9E%A5%EB%8B%A8%20%EB%A7%8C%EC%B0%AC%E2%80%A6%EC%83%88%ED%95%B4%20%EC%82%AC%EC%97%85%20%EB%B0%A9%ED%96%A5%20%EC%A0%90%EA%B2%80",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
   }
  ],
  "code": "028260",
@@ -1137,36 +1151,6 @@
    "title": "단일판매ㆍ공급계약체결",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800810",
    "impact": "긍정"
-  },
-  {
-   "date": "2026-12-22",
-   "title": "특수관계인과의보험거래",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000617",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-12-22",
-   "title": "특수관계인과의보험거래",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000614",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-12-22",
-   "title": "특수관계인과의보험거래",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000604",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-12-22",
-   "title": "특수관계인과의보험거래",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000596",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-12-22",
-   "title": "[기재정정]특수관계인과의보험거래",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000590",
-   "impact": "중립"
   }
  ],
  "flows": [

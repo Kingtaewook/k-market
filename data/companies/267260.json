@@ -1075,14 +1075,69 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-22",
-   "time": "08:21",
-   "title": "NH證 \"HD현대일렉트릭, 성장성·밸류에이션 매력…업종 최선호\"",
-   "source": "뉴시스",
-   "summary": "NH투자증권은 22일 HD현대일렉트릭에 대해 단기 실적 부진에도 초고압 변압기 증설과 미국 내 재생에너지 투자 확대에 따른 중장기 성장이 기대된다고 분석했다. 투자의견은 '매수', 목표가는 101만원을 유지했다. 이민재 NH투자증권 연구원은...",
-   "url": "https://n.news.naver.com/mnews/article/003/0014398243",
+   "date": "2026-12-27",
+   "time": "14:36",
+   "title": "美, 중국산 전력기기 규제 추진…K전력기기, 현지 생산 확대로 경쟁력...",
+   "source": "이데일리",
+   "summary": "HD현대일렉트릭이 지난 8월 미국 앨라배마주에 위치한 북미 생산법인에서 1000번째 변압기 생산기념 행사를 열었다. (사진=HD현대일렉트릭) 미국 정부가 국가안보를 이유로 중국산 전력기기에 대한 규제 강화에 나서면서 국내 전력기기 업계의 현지...",
+   "url": "https://n.news.naver.com/mnews/article/018/0006431237",
    "impact": "중립",
    "auto": true
+  },
+  {
+   "date": "2026-12-26",
+   "time": "07:10",
+   "title": "올해 신용등급 상향 우위에도 곳곳서 '경고음'…기업 신용도 희비",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%AC%ED%95%B4%20%EC%8B%A0%EC%9A%A9%EB%93%B1%EA%B8%89%20%EC%83%81%ED%96%A5%20%EC%9A%B0%EC%9C%84%EC%97%90%EB%8F%84%20%EA%B3%B3%EA%B3%B3%EC%84%9C%20%27%EA%B2%BD%EA%B3%A0%EC%9D%8C%27%E2%80%A6%EA%B8%B0%EC%97%85%20%EC%8B%A0%EC%9A%A9%EB%8F%84%20%ED%9D%AC%EB%B9%84",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "16:01",
+   "title": "미국, 외국산 전력기기 안보 심사…HD현대일렉 현지 생산 속도",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%AF%B8%EA%B5%AD%2C%20%EC%99%B8%EA%B5%AD%EC%82%B0%20%EC%A0%84%EB%A0%A5%EA%B8%B0%EA%B8%B0%20%EC%95%88%EB%B3%B4%20%EC%8B%AC%EC%82%AC%E2%80%A6HD%ED%98%84%EB%8C%80%EC%9D%BC%EB%A0%89%20%ED%98%84%EC%A7%80%20%EC%83%9D%EC%82%B0%20%EC%86%8D%EB%8F%84",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "11:39",
+   "title": "“해답 주는 리더보다 질문하는 리더 돼야”",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%9C%ED%95%B4%EB%8B%B5%20%EC%A3%BC%EB%8A%94%20%EB%A6%AC%EB%8D%94%EB%B3%B4%EB%8B%A4%20%EC%A7%88%EB%AC%B8%ED%95%98%EB%8A%94%20%EB%A6%AC%EB%8D%94%20%EB%8F%BC%EC%95%BC%E2%80%9D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "10:38",
+   "title": "오전장 기술적 분석 특징주 B(코스피)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EC%A0%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "08:50",
+   "title": "정기선 HD현대 회장 “AI 활용 넘어 일하는 방식 바꿔야”",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A0%95%EA%B8%B0%EC%84%A0%20HD%ED%98%84%EB%8C%80%20%ED%9A%8C%EC%9E%A5%20%E2%80%9CAI%20%ED%99%9C%EC%9A%A9%20%EB%84%98%EC%96%B4%20%EC%9D%BC%ED%95%98%EB%8A%94%20%EB%B0%A9%EC%8B%9D%20%EB%B0%94%EA%BF%94%EC%95%BC%E2%80%9D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
   }
  ],
  "code": "267260",

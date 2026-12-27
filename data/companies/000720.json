@@ -1075,65 +1075,69 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-25",
-   "time": "07:54",
-   "title": "[르포]\"열었는데 못 본다고?\"…미리 가본 '디에이치 반포124'",
-   "source": "비즈워치",
-   "summary": "지난 17일 오전. 지하철 7호선 논현역 5번 출구로 나와 몇 걸음 걸으면 현대건설 최상위(하이엔드) 주거 브랜드 '디에이치(THE H)'가 새겨진 4층 규모 건물이 보인다. 검정색 인테리어로 연출된 입구에 들어서자 전상근 작가와 현대건설이...",
-   "url": "https://n.news.naver.com/mnews/article/648/0000053794",
+   "date": "2026-12-28",
+   "time": "08:00",
+   "title": "서울 정비사업 91% 수의계약…공정위, 건설사 담합 겨눈 칼끝",
+   "source": "딜사이트",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%84%9C%EC%9A%B8%20%EC%A0%95%EB%B9%84%EC%82%AC%EC%97%85%2091%25%20%EC%88%98%EC%9D%98%EA%B3%84%EC%95%BD%E2%80%A6%EA%B3%B5%EC%A0%95%EC%9C%84%2C%20%EA%B1%B4%EC%84%A4%EC%82%AC%20%EB%8B%B4%ED%95%A9%20%EA%B2%A8%EB%88%88%20%EC%B9%BC%EB%81%9D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "05:00",
+   "title": "삼전·SK하닉 부진에 가려진 상승장…코스피 10종목 중 7종목 올랐다",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%A0%84%C2%B7SK%ED%95%98%EB%8B%89%20%EB%B6%80%EC%A7%84%EC%97%90%20%EA%B0%80%EB%A0%A4%EC%A7%84%20%EC%83%81%EC%8A%B9%EC%9E%A5%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%2010%EC%A2%85%EB%AA%A9%20%EC%A4%91%207%EC%A2%85%EB%AA%A9%20%EC%98%AC%EB%9E%90%EB%8B%A4",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-27",
+   "time": "19:18",
+   "title": "디에이치 반포124, 내년 1월4일부터 청약",
+   "source": "경향신문",
+   "summary": "현대건설이 서울 서초구 ‘디에이치 반포124’ 분양에 앞서 브랜드 갤러리 ‘디에이치 하우스’의 문을 연다. 디에이치 반포124는 반포주공1단지 1·2·4주구를 재건축하는 단지다. 갤러리는 디에이치 브랜드 철학을 느낄 수 있게 구성됐다. 반포...",
+   "url": "https://n.news.naver.com/mnews/article/032/0003491482",
    "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-12-24",
-   "time": null,
-   "title": "[기재정정]단일판매ㆍ공급계약체결",
-   "source": "DART 공시",
-   "summary": "현대건설",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800912",
+   "date": "2026-12-27",
+   "time": "17:00",
+   "title": "파푸아서 5조 잭팟 터뜨린 K건설?내년에도 초대형 LNG 수주 기대감",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%8C%8C%ED%91%B8%EC%95%84%EC%84%9C%205%EC%A1%B0%20%EC%9E%AD%ED%8C%9F%20%ED%84%B0%EB%9C%A8%EB%A6%B0%20K%EA%B1%B4%EC%84%A4%3F%EB%82%B4%EB%85%84%EC%97%90%EB%8F%84%20%EC%B4%88%EB%8C%80%ED%98%95%20LNG%20%EC%88%98%EC%A3%BC%20%EA%B8%B0%EB%8C%80%EA%B0%90",
    "impact": "긍정",
    "auto": true,
-   "kind": "공시"
+   "kind": "뉴스"
   },
   {
-   "date": "2026-12-24",
-   "time": "20:07",
-   "title": "‘국평 33억’ 디에이치 반포124, 내년 1월 청약…25일 갤러리 개관",
-   "source": "데일리안",
-   "summary": "분양가상한제 적용 단지 중 역대 최고 분양가를 기록한 서울 서초구 ‘디에이치 반포124’가 내년 1월 청약에 돌입한다. 24일 현대건설은 오는 25일 디에이치 반포124 갤러리를 개관하고 본격적인 분양에 나선다고 밝혔다. 청약은 내년 1월...",
-   "url": "https://n.news.naver.com/mnews/article/119/0003170608",
+   "date": "2026-12-27",
+   "time": "09:45",
+   "title": "부동산 34억원 있어야 상위 1%…1년새 4억 높아져",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B6%80%EB%8F%99%EC%82%B0%2034%EC%96%B5%EC%9B%90%20%EC%9E%88%EC%96%B4%EC%95%BC%20%EC%83%81%EC%9C%84%201%25%E2%80%A61%EB%85%84%EC%83%88%204%EC%96%B5%20%EB%86%92%EC%95%84%EC%A0%B8",
    "impact": "중립",
-   "auto": true
+   "auto": true,
+   "kind": "뉴스"
   },
   {
-   "date": "2026-12-24",
-   "time": "17:30",
-   "title": "현대건설, 토목 사업 손익 일시적 감소…GTX 보강비 변수",
-   "source": "블로터",
-   "summary": "현대건설이 콜롬비아와 싱가포르 등 해외 토목 사업장에서 발생한 추가 비용을 실적에 반영했다. 올해 3분기까지 토목 부문의 계약수익과 원가 추정치 변경에 따른 손익 감소액은 2643억원으로 전년 동기의 4.3배에 달했다. 다만 수익성이 낮은...",
-   "url": "https://n.news.naver.com/mnews/article/293/0000095381",
+   "date": "2026-12-27",
+   "time": "07:10",
+   "title": "10곳 중 7곳, 7년도 못 버티는데…내년 창업 80년 맞는 기업들 어디?[중기+]",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=10%EA%B3%B3%20%EC%A4%91%207%EA%B3%B3%2C%207%EB%85%84%EB%8F%84%20%EB%AA%BB%20%EB%B2%84%ED%8B%B0%EB%8A%94%EB%8D%B0%E2%80%A6%EB%82%B4%EB%85%84%20%EC%B0%BD%EC%97%85%2080%EB%85%84%20%EB%A7%9E%EB%8A%94%20%EA%B8%B0%EC%97%85%EB%93%A4%20%EC%96%B4%EB%94%94%3F%5B%EC%A4%91%EA%B8%B0%2B%5D",
    "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-24",
-   "time": "17:23",
-   "title": "디에이치 반포124 분양 … 견본주택 성탄절에 개관",
-   "source": "매일경제",
-   "summary": "1월 5~6일 1순위 청약 현대건설이 성탄절인 25일 '디에이치 반포124' 갤러리를 개관하고 본격적인 분양에 나선다. 디에이치 반포124는 서울 서초구 반포동 810 일대 반포주공1단지 1·2·4주구를 재건축하는 단지다. 지하 5층~지상 최고 35층, 50개 동, 총...",
-   "url": "https://n.news.naver.com/mnews/article/009/0005782484",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-24",
-   "time": "11:49",
-   "title": "파인테크닉스, 현대건설과 잠실주경기장 리노베이션 스포츠 조명 공급...",
-   "source": "전자신문",
-   "summary": "파인테크닉스(대표 심철구)는 현대건설과 잠실주경기장 리노베이션 공사에 스포츠조명 공급 계약을 체결했다고 24일 밝혔다. 잠실야구장은 새로 돔구장으로 재탄생하기 위해 지난 10월말 경기를 끝으로 운영을 마쳤으며, 돔구장 건립 기간 동안...",
-   "url": "https://n.news.naver.com/mnews/article/030/0003500478",
-   "impact": "중립",
-   "auto": true
+   "auto": true,
+   "kind": "뉴스"
   }
  ],
  "code": "000720",
@@ -1152,30 +1156,6 @@
    "title": "[기재정정]단일판매ㆍ공급계약체결",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800897",
    "impact": "긍정"
-  },
-  {
-   "date": "2026-12-21",
-   "title": "중대재해발생",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800826",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-12-21",
-   "title": "특수관계인에대한부동산임대",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000338",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-12-21",
-   "title": "특수관계인으로부터부동산임차",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000335",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-12-21",
-   "title": "특수관계인에대한출자",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000332",
-   "impact": "중립"
   }
  ],
  "flows": [

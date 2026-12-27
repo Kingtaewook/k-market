@@ -1074,6 +1074,60 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-27",
+   "time": "06:30",
+   "title": "일감 넘치는 조선·적자 쌓이는 석화…한 달 새 갈린 신용등급, 내년에도 ‘냉온탕’ [비즈360]",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%BC%EA%B0%90%20%EB%84%98%EC%B9%98%EB%8A%94%20%EC%A1%B0%EC%84%A0%C2%B7%EC%A0%81%EC%9E%90%20%EC%8C%93%EC%9D%B4%EB%8A%94%20%EC%84%9D%ED%99%94%E2%80%A6%ED%95%9C%20%EB%8B%AC%20%EC%83%88%20%EA%B0%88%EB%A6%B0%20%EC%8B%A0%EC%9A%A9%EB%93%B1%EA%B8%89%2C%20%EB%82%B4%EB%85%84%EC%97%90%EB%8F%84%20%E2%80%98%EB%83%89%EC%98%A8%ED%83%95%E2%80%99%20%5B%EB%B9%84%EC%A6%88360%5D",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-26",
+   "time": "06:58",
+   "title": "내빙선 넘어 수리조선·기자재까지…해진공, 북극항로 금융지원 늘린다",
+   "source": "파이낸셜",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%82%B4%EB%B9%99%EC%84%A0%20%EB%84%98%EC%96%B4%20%EC%88%98%EB%A6%AC%EC%A1%B0%EC%84%A0%C2%B7%EA%B8%B0%EC%9E%90%EC%9E%AC%EA%B9%8C%EC%A7%80%E2%80%A6%ED%95%B4%EC%A7%84%EA%B3%B5%2C%20%EB%B6%81%EA%B7%B9%ED%95%AD%EB%A1%9C%20%EA%B8%88%EC%9C%B5%EC%A7%80%EC%9B%90%20%EB%8A%98%EB%A6%B0%EB%8B%A4",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-26",
+   "time": "06:00",
+   "title": "[임재섭의 파워게임] 부활한 삼성重 한화오션…서로의 안방 넘본다",
+   "source": "디지털타임스",
+   "summary": "삼성중공업이 올해 한화오션을 제치고 3년 만에 국내 조선 3사 수주액 2위에 오를 가능성이 커지고 있다. 올해가 얼마남지 않은 현 시점까지 경남 거제의 두 맞수 중 선박 수주로 더 많은 액수를 가져간 쪽은 삼성중공업이다. 올 들어 이달...",
+   "url": "https://n.news.naver.com/mnews/article/029/0003066254",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-25",
+   "time": "07:50",
+   "title": "K조선 수주 호황인데 긴장 늦출 수 없는 이유는",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=K%EC%A1%B0%EC%84%A0%20%EC%88%98%EC%A3%BC%20%ED%98%B8%ED%99%A9%EC%9D%B8%EB%8D%B0%20%EA%B8%B4%EC%9E%A5%20%EB%8A%A6%EC%B6%9C%20%EC%88%98%20%EC%97%86%EB%8A%94%20%EC%9D%B4%EC%9C%A0%EB%8A%94",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "11:27",
+   "title": "“가격 인상” vs “최소 동결”…철강·조선, 후판값 놓고 줄다리기",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%9C%EA%B0%80%EA%B2%A9%20%EC%9D%B8%EC%83%81%E2%80%9D%20vs%20%E2%80%9C%EC%B5%9C%EC%86%8C%20%EB%8F%99%EA%B2%B0%E2%80%9D%E2%80%A6%EC%B2%A0%EA%B0%95%C2%B7%EC%A1%B0%EC%84%A0%2C%20%ED%9B%84%ED%8C%90%EA%B0%92%20%EB%86%93%EA%B3%A0%20%EC%A4%84%EB%8B%A4%EB%A6%AC%EA%B8%B0",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-24",
    "time": "10:28",
    "title": "고양시 ‘AI 허브’ 유치 위해 한국항공대·딥엑스·삼성중공업과 맞...",
@@ -1081,56 +1135,6 @@
    "summary": "AI 기술 실증·전문인력 양성 협력 국제 네트워크 활용 공동사업 추진 경기 고양시가 한국항공대·딥엑스·삼성중공업과 손잡고 글로벌 AI(인공지능) 허브 유치에 나섰다. 24일 고양시에 따르면 전날 성남시 판교 딥엑스 본사에서 ‘글로벌 AI 허브...",
    "url": "https://n.news.naver.com/mnews/article/009/0005782195",
    "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-23",
-   "time": "17:20",
-   "title": "삼성중공업, 14년 만에 순현금 전환…이익 성장 '순풍' 탄다",
-   "source": "블로터",
-   "summary": "삼성중공업이 14년 만에 순현금 체제로 전환하는 등 현금 축적에 속도를 내고 있다. 고부가가치 선박과 해양플랜트의 매출 비중이 확대되면서 현금창출력이 높아진 결과다. 차입금 상환 부담을 덜어낸 삼성중공업이 자사주 소각에 이어 배당...",
-   "url": "https://n.news.naver.com/mnews/article/293/0000095314",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-23",
-   "time": "08:49",
-   "title": "유진증권, 삼성중공업 목표가↓…\"조선업종 큰폭 조정 영향\"",
-   "source": "연합뉴스",
-   "summary": "유진투자증권은 23일 삼성중공업에 대해 \"최근 상선 시황 및 중국 조선소 점유율 확대에 대한 시장 우려로 조선 업종이 전반적으로 큰 폭의 조정을 받고 있다\"며 목표주가를 기존 4만1천원에서 2만7천원으로 하향조정했다. 투자의견 '매수'는...",
-   "url": "https://n.news.naver.com/mnews/article/001/0016515503",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-22",
-   "time": "18:08",
-   "title": "한화오션 \"FLNG 독보적 기술 보유, 자료 받을 이유 없어\"",
-   "source": "머니투데이",
-   "summary": "중대범죄수사청의 기술 유출 의혹 수사를 받고 있는 한화오션이 \"삼성중공업에서 재직하던 기술직원들로부터 FLNG(부유식 액화천연가스 생산설비) 관련 기술자료를 받은 사실이 없다\"고 22일 밝혔다. 한화오션은 이날 입장문을 통해 \"이미 FLNG 관련...",
-   "url": "https://n.news.naver.com/mnews/article/008/0005459083",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-22",
-   "time": "16:46",
-   "title": "중수청, 한화오션 본사 등 압수수색…'직원 기술 유출' 의혹 수사(종합...",
-   "source": "뉴시스",
-   "summary": "중대범죄수사청이 삼성중공업 출신 직원들의 기술 유출 의혹 관련 한화오션에 대한 강제수사에 나섰다. 22일 법조계에 따르면 서울중수청 첨단수사국(국장 김동율)은 이날 오전 경남 거제 소재 한화오션 본사 및 서울 중구 한화오션 공정기술개발팀...",
-   "url": "https://n.news.naver.com/mnews/article/003/0014400494",
-   "impact": "주의",
-   "auto": true
-  },
-  {
-   "date": "2026-12-22",
-   "time": "16:08",
-   "title": "중수청, 한화오션 압수수색…삼성중공업 기술 유출 혐의",
-   "source": "매경이코노미",
-   "summary": "거제 본사·서울 사무실 대상 LNG 생산설비 설계도면 유출 의혹 중수청 첫 기술유출 강제 수사 한화오션 “관련 기술자료 받은 적 없어” 중대범죄수사청(중수청)이 한화오션 본사와 사무실을 압수수색했다. 삼성중공업 출신 직원들이 한화오션으로...",
-   "url": "https://n.news.naver.com/mnews/article/024/0000110516",
-   "impact": "주의",
    "auto": true
   }
  ],

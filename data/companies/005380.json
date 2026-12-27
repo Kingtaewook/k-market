@@ -287,7 +287,7 @@
  "name": "현대차",
  "market": "KOSPI",
  "tracked": true,
- "as_of": "2026-12-24",
+ "as_of": "2026-12-28",
  "history": [
   [
    "2025-12-17",
@@ -1472,64 +1472,68 @@
  ],
  "news": [
   {
-   "date": "2026-12-25",
-   "time": "13:27",
-   "title": "로봇산업 기대감에…현대차 주가 20% ‘껑충’ [이주의 Bull기둥]",
-   "source": "매일경제",
-   "summary": "이번주 4거래일 연속 상승 ‘아틀라스’ 영상 공개로 미래산업 기대감 높아져 로봇과 자율주행과 같은 미래 사업에 대한 기대감에 현대차 주가가 치솟고 있다. 정의선 현대자동차그룹 회장이 내달 초 미국 라스베이거스에서 열리는 CES에 참석하는...",
-   "url": "https://n.news.naver.com/mnews/article/009/0005782660",
-   "impact": "긍정",
-   "auto": true
-  },
-  {
-   "date": "2026-12-25",
-   "time": "11:20",
-   "title": "삼전닉스 주춤할 때 날았다…'한 달 새 79%' 질주한 종목",
-   "source": "한국경제TV",
-   "summary": "현대차그룹 주요 계열사 주가가 로봇·자율주행 등 미래 신사업에 대한 기대감에 힘입어 연말 증시에서 동반 강세를 보이고 있다. 반도체주에 집중됐던 투자자금이 다른 업종으로 분산되는 가운데 내년 초 세계 최대 가전·정보기술(IT) 전시회 'CES...",
-   "url": "https://n.news.naver.com/mnews/article/215/0001277495",
-   "impact": "긍정",
-   "auto": true
-  },
-  {
-   "date": "2026-12-25",
-   "time": "09:51",
-   "title": "현대차 전기차 브랜드 '아이오닉', 전략형 모델로 글로벌 시장 공략",
-   "source": "한국일보",
-   "summary": "현대차가 주요 시장에서 전기차 브랜드 '아이오닉'의 전략형 모델을 잇따라 출시하며 점유율 확장에 나섰다. 권역별 수요에 맞춘 전동화 신차 라인업으로 글로벌 판매량을 끌어 올린다는 계획이다. 25일 업계에 따르면 현대차는 중국을 제외한...",
-   "url": "https://n.news.naver.com/mnews/article/469/0000973593",
+   "date": "2026-12-28",
+   "time": "08:19",
+   "title": "iM證 “로봇 기대감에 자동차주 급반등…CES 관전 포인트는 현대모비스”",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=iM%E8%AD%89%20%E2%80%9C%EB%A1%9C%EB%B4%87%20%EA%B8%B0%EB%8C%80%EA%B0%90%EC%97%90%20%EC%9E%90%EB%8F%99%EC%B0%A8%EC%A3%BC%20%EA%B8%89%EB%B0%98%EB%93%B1%E2%80%A6CES%20%EA%B4%80%EC%A0%84%20%ED%8F%AC%EC%9D%B8%ED%8A%B8%EB%8A%94%20%ED%98%84%EB%8C%80%EB%AA%A8%EB%B9%84%EC%8A%A4%E2%80%9D",
    "impact": "중립",
-   "auto": true
+   "auto": true,
+   "kind": "뉴스"
   },
   {
-   "date": "2026-12-25",
-   "time": "09:01",
-   "title": "中이 꽉 잡고 있는데…삼성·현대차 '로봇 동맹' 기대감 솔솔 [강경주...",
-   "source": "한국경제",
-   "summary": "삼성그룹과 현대차그룹이 휴머노이드 로봇을 무대로 미래 산업 동맹을 확대할 것이란 전망이 증권가에서 나왔다. 반도체·배터리·전자부품부터 로봇 구동장치와 제조 기술까지 양 그룹의 역량을 결합하면 중국이 장악한 로봇 공급망을 대체할...",
-   "url": "https://n.news.naver.com/mnews/article/015/0005369703",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-25",
-   "time": "07:07",
-   "title": "[주末머니]\"운전대 잡을 일 없겠네\" CES 2027 휩쓸 로보택시, 현대차 성...",
+   "date": "2026-12-28",
+   "time": "08:15",
+   "title": "엠티알, 전기 통학버스 '키디온' 1호차 인도",
    "source": "아시아경제",
-   "summary": "내년 세계 최대 전자·IT 전시회 CES 2027에서 로봇과 함께 자율주행 상용화가 자동차 산업의 핵심 화두로 떠오를 전망이다. 로보택시 시장을 둘러싼 글로벌 완성차와 빅테크(대형 정보기술 기업) 간 주도권 경쟁도 본격화할 것으로 보인다. CES 2027...",
-   "url": "https://n.news.naver.com/mnews/article/277/0005860977",
+   "summary": "모트렉스 그룹의 엠티알이 국내 최초로 현대차 스타리아 EV 기반의 15인승 전기 어린이통학차량 '키디온' 1호차를 계약 고객에게 인도했다. 키디온은 84kWh 대용량 배터리와 최고출력 160kW, 최대토크 350Nm의 전기모터를 탑재해 정숙하고 부드러운...",
+   "url": "https://n.news.naver.com/mnews/article/277/0005861311",
    "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-12-25",
-   "time": "07:00",
-   "title": "78만원 페라리 트리 장식부터 0원 현대차 눈 마을까지 [메리 인더스트...",
-   "source": "데일리안",
-   "summary": "손가락만 한 초록색 크리스마스트리가 빨간 끈에 매달려 있다. 크기는 7㎝, 가격은 77만8650원이다. 트리 한 그루가 아니라 트리에 다는 장식 하나의 값이다. 파는 곳은 이탈리아 슈퍼카 브랜드 페라리다. 부드러운 양가죽으로 트리 모양을 만들고...",
-   "url": "https://n.news.naver.com/mnews/article/119/0003170631",
+   "date": "2026-12-28",
+   "time": "08:08",
+   "title": "[2026 재계결산③] 현대차, 본업은 '방어'…미래는 '공격'",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B2026%20%EC%9E%AC%EA%B3%84%EA%B2%B0%EC%82%B0%E2%91%A2%5D%20%ED%98%84%EB%8C%80%EC%B0%A8%2C%20%EB%B3%B8%EC%97%85%EC%9D%80%20%27%EB%B0%A9%EC%96%B4%27%E2%80%A6%EB%AF%B8%EB%9E%98%EB%8A%94%20%27%EA%B3%B5%EA%B2%A9%27",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "08:06",
+   "title": "기보·현대차·기아·기업은행, 협력사에 1000억원 규모 금융지원",
+   "source": "헤럴드경제",
+   "summary": "현대차·기아 특별출연금 60억원 재원으로 협약보증 협력사당 최대 40억원 운전자금 지원 1000억원 상생예금 별도 예치…대출금리 감면 [헤럴드경제=홍석희 기자] 기술보증기금이 현대자동차·기아·IBK기업은행과 손잡고 자동차산업 협력사의...",
+   "url": "https://n.news.naver.com/mnews/article/016/0002742065",
    "impact": "중립",
    "auto": true
+  },
+  {
+   "date": "2026-12-28",
+   "time": "08:06",
+   "title": "[증시키워드] 삼성전자 배당 막차 오늘?SK하이닉스 실적 전망에 주목",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%A6%9D%EC%8B%9C%ED%82%A4%EC%9B%8C%EB%93%9C%5D%20%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EB%B0%B0%EB%8B%B9%20%EB%A7%89%EC%B0%A8%20%EC%98%A4%EB%8A%98%3FSK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%20%EC%8B%A4%EC%A0%81%20%EC%A0%84%EB%A7%9D%EC%97%90%20%EC%A3%BC%EB%AA%A9",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "07:00",
+   "title": "현대차·삼성 CES 로봇대전 앞두고…테슬라까지 위협하는 클로드·GPT",
+   "source": "인베스트조선",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%98%84%EB%8C%80%EC%B0%A8%C2%B7%EC%82%BC%EC%84%B1%20CES%20%EB%A1%9C%EB%B4%87%EB%8C%80%EC%A0%84%20%EC%95%9E%EB%91%90%EA%B3%A0%E2%80%A6%ED%85%8C%EC%8A%AC%EB%9D%BC%EA%B9%8C%EC%A7%80%20%EC%9C%84%ED%98%91%ED%95%98%EB%8A%94%20%ED%81%B4%EB%A1%9C%EB%93%9C%C2%B7GPT",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
   }
  ]
 }

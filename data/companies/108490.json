@@ -1073,6 +1073,60 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-28",
+   "time": "08:19",
+   "title": "iM證 “로봇 기대감에 자동차주 급반등…CES 관전 포인트는 현대모비스”",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=iM%E8%AD%89%20%E2%80%9C%EB%A1%9C%EB%B4%87%20%EA%B8%B0%EB%8C%80%EA%B0%90%EC%97%90%20%EC%9E%90%EB%8F%99%EC%B0%A8%EC%A3%BC%20%EA%B8%89%EB%B0%98%EB%93%B1%E2%80%A6CES%20%EA%B4%80%EC%A0%84%20%ED%8F%AC%EC%9D%B8%ED%8A%B8%EB%8A%94%20%ED%98%84%EB%8C%80%EB%AA%A8%EB%B9%84%EC%8A%A4%E2%80%9D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "08:14",
+   "title": "\"로보티즈, 테슬라 휴머노이드 양산 수혜…기업가치 10조 이상\"-하나",
+   "source": "한국경제",
+   "summary": "하나증권은 28일 로보티즈에 대해 내년 우즈베키스탄 공장 가동을 계기로 휴머노이드용 액추에이터 사업이 본격 성장할 것으로 전망했다. 글로벌 휴머노이드 양산 경쟁이 본격화하면서 국내 최대 수준의 생산능력이 경쟁력으로 부상할 것이란...",
+   "url": "https://n.news.naver.com/mnews/article/015/0005370275",
+   "impact": "긍정",
+   "auto": true
+  },
+  {
+   "date": "2026-12-28",
+   "time": "07:59",
+   "title": "로보티즈, 테슬라,피규어AI 등 휴머노이드 로봇 양산 '수혜'…\"기업가치 최소 10조 이상\"",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%A1%9C%EB%B3%B4%ED%8B%B0%EC%A6%88%2C%20%ED%85%8C%EC%8A%AC%EB%9D%BC%2C%ED%94%BC%EA%B7%9C%EC%96%B4AI%20%EB%93%B1%20%ED%9C%B4%EB%A8%B8%EB%85%B8%EC%9D%B4%EB%93%9C%20%EB%A1%9C%EB%B4%87%20%EC%96%91%EC%82%B0%20%27%EC%88%98%ED%98%9C%27%E2%80%A6%22%EA%B8%B0%EC%97%85%EA%B0%80%EC%B9%98%20%EC%B5%9C%EC%86%8C%2010%EC%A1%B0%20%EC%9D%B4%EC%83%81%22",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "07:53",
+   "title": "하나증권 “로보티즈, 휴머노이드 양산 시대 최대 수혜 기대…시총 10.7조 가능”",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%98%EB%82%98%EC%A6%9D%EA%B6%8C%20%E2%80%9C%EB%A1%9C%EB%B3%B4%ED%8B%B0%EC%A6%88%2C%20%ED%9C%B4%EB%A8%B8%EB%85%B8%EC%9D%B4%EB%93%9C%20%EC%96%91%EC%82%B0%20%EC%8B%9C%EB%8C%80%20%EC%B5%9C%EB%8C%80%20%EC%88%98%ED%98%9C%20%EA%B8%B0%EB%8C%80%E2%80%A6%EC%8B%9C%EC%B4%9D%2010.7%EC%A1%B0%20%EA%B0%80%EB%8A%A5%E2%80%9D",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-25",
+   "time": "19:40",
+   "title": "“산타할아버지, 코스피 말고 코스닥 오셨네요”…성탄절 이후 10년 중 8번 상승 [투자360]",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%9C%EC%82%B0%ED%83%80%ED%95%A0%EC%95%84%EB%B2%84%EC%A7%80%2C%20%EC%BD%94%EC%8A%A4%ED%94%BC%20%EB%A7%90%EA%B3%A0%20%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EC%98%A4%EC%85%A8%EB%84%A4%EC%9A%94%E2%80%9D%E2%80%A6%EC%84%B1%ED%83%84%EC%A0%88%20%EC%9D%B4%ED%9B%84%2010%EB%85%84%20%EC%A4%91%208%EB%B2%88%20%EC%83%81%EC%8A%B9%20%5B%ED%88%AC%EC%9E%90360%5D",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-24",
    "time": "18:35",
    "title": "24일, 외국인 코스닥에서 지니언스(+13.98%), 보로노이(-3.30%) 등 순매수",
@@ -1080,60 +1134,6 @@
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=24%EC%9D%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EC%A7%80%EB%8B%88%EC%96%B8%EC%8A%A4%28%2B13.98%25%29%2C%20%EB%B3%B4%EB%A1%9C%EB%85%B8%EC%9D%B4%28-3.30%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EC%88%98",
    "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "15:51",
-   "title": "코스피, 기관 1.5조 순매수 전환에 상승 지켜…코스닥은 하락 반전",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EA%B8%B0%EA%B4%80%201.5%EC%A1%B0%20%EC%88%9C%EB%A7%A4%EC%88%98%20%EC%A0%84%ED%99%98%EC%97%90%20%EC%83%81%EC%8A%B9%20%EC%A7%80%EC%BC%9C%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%20%ED%95%98%EB%9D%BD%20%EB%B0%98%EC%A0%84",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "15:50",
-   "title": "코스피, 강보합으로 마감…코스닥은 하락 전환",
-   "source": "아시아 경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EA%B0%95%EB%B3%B4%ED%95%A9%EC%9C%BC%EB%A1%9C%20%EB%A7%88%EA%B0%90%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%20%ED%95%98%EB%9D%BD%20%EC%A0%84%ED%99%98",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "14:44",
-   "title": "카카오·두산로보틱스 합류…넥스트레이드, 새해 630종목 거래",
-   "source": "더팩트",
-   "summary": "90개 편입·58개 제외…거래 대상 32개 순증 루닛·로보티즈 빠져…거래량 한도 반영 카카오와 두산로보틱스가 내년 1분기 넥스트레이드 거래 대상에 포함된다. 루닛과 로보티즈 등은 빠지지만, 전체 거래 종목은 올해 4분기보다 32개 늘어난다....",
-   "url": "https://n.news.naver.com/mnews/article/629/0000565188",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-24",
-   "time": "14:27",
-   "title": "넥스트레이드, 내년 1분기 거래종목 630개로 확대…카카오 등 90개 편입",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%84%A5%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%93%9C%2C%20%EB%82%B4%EB%85%84%201%EB%B6%84%EA%B8%B0%20%EA%B1%B0%EB%9E%98%EC%A2%85%EB%AA%A9%20630%EA%B0%9C%EB%A1%9C%20%ED%99%95%EB%8C%80%E2%80%A6%EC%B9%B4%EC%B9%B4%EC%98%A4%20%EB%93%B1%2090%EA%B0%9C%20%ED%8E%B8%EC%9E%85",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "09:00",
-   "title": "\"머리 다음은 팔다리\"…6년 뒤 1290조 시장 열린다 [피지컬AI 증시 밸류체인 대해부 上]",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%22%EB%A8%B8%EB%A6%AC%20%EB%8B%A4%EC%9D%8C%EC%9D%80%20%ED%8C%94%EB%8B%A4%EB%A6%AC%22%E2%80%A66%EB%85%84%20%EB%92%A4%201290%EC%A1%B0%20%EC%8B%9C%EC%9E%A5%20%EC%97%B4%EB%A6%B0%EB%8B%A4%20%5B%ED%94%BC%EC%A7%80%EC%BB%ACAI%20%EC%A6%9D%EC%8B%9C%20%EB%B0%B8%EB%A5%98%EC%B2%B4%EC%9D%B8%20%EB%8C%80%ED%95%B4%EB%B6%80%20%E4%B8%8A%5D",
-   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   }
