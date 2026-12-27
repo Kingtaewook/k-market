@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>K-Market</title>
   <meta name="description" content="관심 섹터·테마 모멘텀, 기업분석, 테마 뉴스를 매일 자동으로 정리하는 대시보드">
-  <meta name="theme-color" content="#1f3a5f">
+  <meta name="theme-color" content="#08111E">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231f3a5f'/%3E%3Cpath d='M7 21l6-6 4 4 8-9' stroke='white' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
@@ -13,31 +13,24 @@
   <meta name="apple-mobile-web-app-title" content="K-Market">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-  <link rel="stylesheet" href="assets/style.css?v=50">
+  <link rel="stylesheet" href="assets/style.css?v=51">
 </head>
 <body>
   <header class="topbar">
     <div class="topbar-inner">
       <a class="brand" href="#/"><span class="brand-mark">K</span><span class="name">K-Market</span></a>
-      <nav class="nav">
-        <a href="#/" data-page="home">홈</a>
-        <a href="#/market" data-page="market">시장</a>
-        <a href="#/themes" data-page="themes">테마</a>
-        <a href="#/sectors" data-page="sectors">섹터 검색</a>
-        <a href="#/company" data-page="company">기업분석</a>
-        <a href="#/news" data-page="news">뉴스</a>
-        <a href="#/brief" data-page="brief">정리</a>
-        <a href="#/golden" data-page="golden">황금봉</a>
-        <a href="#/entry" data-page="entry">타점</a>
-        <a href="#/routine" data-page="routine">매매 루틴</a>
-        <a href="#/sim" data-page="sim">시뮬레이터</a>
-        <a href="#/watch" data-page="watch">관심</a>
-        <a href="#/history" data-page="history">내역</a>
-        <a href="#/purple" data-page="purple">보라봉</a>
-        <a href="#/my" data-page="my">내 투자</a>
+      <nav class="nav main-nav" aria-label="주요 메뉴">
+        <a href="#/" data-group="today">오늘</a>
+        <a href="#/watch" data-group="watch">감시</a>
+        <a href="#/routine" data-group="review">복기</a>
       </nav>
-      <div class="status" id="status"></div>
-      <div class="auth" id="auth"></div>
+      <div class="top-tools">
+        <div class="status" id="status"></div>
+        <a class="tool-ic" href="#/search" title="검색" aria-label="검색"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></a>
+        <a class="tool-ic" href="#/history" title="알림 내역" aria-label="알림 내역"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 8-3 8h18s-3-1-3-8"/><path d="M13.7 20a2 2 0 0 1-3.4 0"/></svg></a>
+        <a class="tool-ic" href="#/my" title="내 투자" aria-label="내 투자"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg></a>
+        <div class="auth" id="auth"></div>
+      </div>
     </div>
   </header>
   <main id="app"><div class="empty">불러오는 중…</div></main>
@@ -47,7 +40,7 @@
   </footer>
   <!--INLINE_DATA-->
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
-  <script src="assets/config.js?v=50"></script>
-  <script src="assets/app.js?v=50"></script>
+  <script src="assets/config.js?v=51"></script>
+  <script src="assets/app.js?v=51"></script>
 </body>
 </html>
