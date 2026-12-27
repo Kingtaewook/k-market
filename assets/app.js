@@ -4884,5 +4884,44 @@
     } catch (e) { RT_ERR = e?.name === "AbortError" ? "응답이 8초 넘게 없음" : String(e?.message || e).slice(0, 200); renderStatus(); rtPill("실시간 오류: " + RT_ERR.slice(0, 60), true); }
   }
   let RT_AT = null, RT_ERR = null, TOKEN = null;
+
+  // ------------------------------------------------------------ v52 스플래시(대문): 세션 첫 진입 1회 2초 업데이트 바
+  function initSplash() {
+    const el = document.getElementById("km-splash");
+    if (!el) return;
+    let seen = false;
+    try { seen = sessionStorage.getItem("km-splash-seen") === "1"; } catch (e) {}
+    if (seen) { el.remove(); return; }
+    const bar = el.querySelector(".km-sp-bar");
+    const fill = el.querySelector(".km-sp-bar i");
+    const status = document.getElementById("km-sp-status");
+    const DUR = 2000;
+    let start = null, raf = 0, done = false;
+    const markSeen = () => { try { sessionStorage.setItem("km-splash-seen", "1"); } catch (e) {} };
+    const finish = () => {
+      if (done) return;
+      done = true; markSeen();
+      if (raf) cancelAnimationFrame(raf);
+      if (fill) fill.style.width = "100%";
+      if (bar) bar.setAttribute("aria-valuenow", "100");
+      el.classList.add("is-out");
+      setTimeout(() => el.remove(), 380);
+    };
+    const tick = (now) => {
+      if (done) return;
+      if (start === null) start = now;
+      const p = Math.min(1, (now - start) / DUR);
+      const pct = Math.round(p * 100);
+      if (fill) fill.style.width = pct + "%";
+      if (bar) bar.setAttribute("aria-valuenow", String(pct));
+      if (status && p >= 0.8) status.textContent = "거의 다 됐어요!";
+      if (p >= 1) { finish(); return; }
+      raf = requestAnimationFrame(tick);
+    };
+    raf = requestAnimationFrame(tick);
+    el.addEventListener("click", finish);
+    el.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " " || e.key === "Escape") { e.preventDefault(); finish(); } });
+  }
+  initSplash();
   init();
 })();

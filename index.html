@@ -14,8 +14,32 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
   <link rel="stylesheet" href="assets/style.css?v=52">
+  <style>
+    /* v52 스플래시(대문) 첫 페인트 보장 — 본 스타일은 assets/style.css 에 있다 */
+    #km-splash { position: fixed; inset: 0; z-index: 9999; background: #F6F3EC; }
+    html.km-splash-seen #km-splash { display: none; }
+  </style>
+  <script>try { if (sessionStorage.getItem("km-splash-seen") === "1") document.documentElement.classList.add("km-splash-seen"); } catch (e) {}</script>
 </head>
 <body>
+  <div id="km-splash" class="km-splash" role="status" aria-live="polite" tabindex="0" aria-label="K-Market 시작 화면 · 탭하면 건너뛰기">
+    <div class="km-sp-stage">
+      <picture class="km-sp-art" aria-hidden="true">
+        <source srcset="assets/splash-ivory.webp" type="image/webp">
+        <img src="assets/splash-ivory.jpg" alt="" decoding="async">
+      </picture>
+      <div class="km-sp-copy">
+        <p class="km-sp-sub">행복한 연말에도</p>
+        <p class="km-sp-main">오늘도 <b>K-Market</b></p>
+      </div>
+      <div class="km-sp-foot">
+        <div class="km-sp-brand"><span class="km-sp-k">K</span><span class="km-sp-name">K-Market</span></div>
+        <div class="km-sp-bar" id="km-sp-bar" role="progressbar" aria-label="업데이트 진행" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div>
+        <p class="km-sp-status" id="km-sp-status">최신 데이터를 준비하고 있어요...</p>
+        <p class="km-sp-tag">고민 없이 고르는 오늘의 후보 3개</p>
+      </div>
+    </div>
+  </div>
   <header class="topbar">
     <div class="topbar-inner">
       <a class="brand" href="#/"><span class="brand-mark">K</span><span class="name">K-Market</span></a>
