@@ -1086,12 +1086,14 @@ footer a { color: var(--accent); }
 /* ---------- v7 (2026-12-23): 60분봉 매수 타점 (#/entry) ---------- */
 .en-rule { font-size: 12.5px; color: var(--ink-2); line-height: 1.55; margin-bottom: 10px; }
 .en-rule b { color: var(--ink); font-weight: 800; }
-.en-cells { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin: 4px 0 0; }
+.en-cells { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin: 4px 0 0; }
 .en-cell { display: grid; gap: 2px; text-align: left; padding: 12px 14px; border-radius: 14px; border: 1px solid transparent; background: var(--surface-2); cursor: pointer; }
 .en-cell span { font-size: 12px; color: var(--ink-3); font-weight: 700; }
 .en-cell b { font-size: 23px; font-weight: 800; letter-spacing: -.03em; line-height: 1.2; }
 .en-cell.trigger b { color: var(--up); }
 .en-cell.near b { color: var(--warn); }
+.en-cell.observe b { color: var(--down); }
+.en-cell.broken b { color: var(--up); }
 .en-cell.on { border-color: var(--ink); background: var(--surface); box-shadow: var(--shadow); }
 .en-list { display: grid; gap: 8px; }
 .en-card { display: grid; gap: 10px; padding: 14px; border-radius: 16px; background: var(--surface); border: 1px solid var(--line); transition: border-color .15s, background .15s; }
@@ -1105,11 +1107,15 @@ footer a { color: var(--accent); }
 .en-st.trigger { background: var(--up-soft); color: var(--up); }
 .en-st.near { background: var(--warn-soft); color: var(--warn); }
 .en-st.watching { background: var(--surface-2); color: var(--ink-2); }
-.en-st.broken { background: var(--surface-2); color: var(--ink-3); }
+.en-st.broken { background: var(--up-soft); color: var(--up); }
+.en-st.observe { background: var(--down-soft); color: var(--down); }
 .en-tag { display: inline-flex; align-items: center; font-size: 11.5px; font-weight: 700; padding: 3px 9px; border-radius: 999px; white-space: nowrap; background: var(--surface-2); color: var(--ink-2); }
 .en-tag.above { background: #fff5db; color: #8a5a00; }
 .en-tag.in { background: var(--accent-soft); color: var(--accent); }
 .en-tag.below { background: var(--down-soft); color: var(--down); }
+.en-tag.sync { background: var(--good-soft); color: var(--good); }
+.en-tag.seq { background: var(--warn-soft); color: var(--warn); }
+.en-tag.strict { background: var(--accent-soft); color: var(--accent); }
 @media (prefers-color-scheme: dark) { .en-tag.above { background: #3a2c0c; color: #ffd071; } }
 .en-px { margin-left: auto; text-align: right; display: grid; gap: 1px; min-width: 76px; }
 .en-px b { font-size: 15.5px; font-weight: 800; letter-spacing: -.02em; }
@@ -1177,6 +1183,8 @@ body.no-scroll { overflow: hidden; }
 .wb-b.zone, .wb-b.amt { background: var(--accent-soft); color: var(--accent); }
 .wb-b.zone-soft { background: var(--warn-soft); color: var(--warn); }
 .wb-b.zone-hot { background: var(--up-soft); color: var(--up); }
+.wb-b.zone-out { background: var(--up-soft); color: var(--up); }
+.wb-b.b-obs { background: var(--down-soft); color: var(--down); }
 .wb-b.hi { background: #fff5db; color: #8a5a00; }
 .wb-b.hi-soft { background: transparent; color: #8a5a00; box-shadow: inset 0 0 0 1px color-mix(in srgb, #8a5a00 35%, transparent); }
 @media (prefers-color-scheme: dark) {
@@ -1248,6 +1256,8 @@ body.no-scroll { overflow: hidden; }
 .zst.reached { background: var(--accent-soft); color: var(--accent); }
 .zst.near { background: var(--warn-soft); color: var(--warn); }
 .zst.wait { background: var(--surface-2); color: var(--ink-3); }
+/* v50 (2026-12-27): 하단 이탈(below) 경고 배지 — 붉은 계열 */
+.zst.below { background: var(--up-soft); color: var(--up); }
 
 /* 타점 보드 (#/entry) */
 .en-card { cursor: pointer; }

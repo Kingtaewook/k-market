@@ -21,6 +21,18 @@
 
 두 패턴에 모두 해당하면 pattern = "AB".
 
+■ v50 (2026-12-27) — A/B 독립 상태 · 교차 구분 · 엄격 조건 분리
+  - a_state : 패턴 A 독립 상태 ("trigger" | "near" | "watching" | "broken" | "none").
+              60분 확정 종가(last_close)가 일봉 20일선(ma20)을 하향 이탈하면 B 조건 성립 여부와 무관하게
+              a_broken = True · a_state = "broken" 을 유지한다 (B 가 A 이탈 기록을 덮어쓰지 않는다).
+  - b_state : 패턴 B 독립 상태 ("trigger" | "near" | "watching" | "none"). 20일선 아래 과매도 반등 관찰 목록.
+  - pattern_states = {"A": a_state, "B": b_state}
+  - cross_mode : 스토캐스틱과 MACD 가 같은 60분 확정봉(cross_ago == 0)에서 동시 상향 교차 → "sync",
+                 1~2봉(cross_within) 차이 → "seq", 그 외 → "none".
+  - strict_trigger : rsi.strict_hit(최근 rsi_touch_bars 봉 안 RSI(rsi_period) ≤ rsi_strict) 이고
+                     cross_mode == "sync" 일 때만 True. (rsi_period 14 와 rsi_strict_threshold 14 를 구분해 저장)
+  - 기존 키(status · broken · pattern · patterns · rsi · stoch · macd · reason)는 그대로 유지한다.
+
 숫자를 바꿀 때는 아래 PARAMS 만 고치면 된다 (영웅문 수식 숫자가 오면 1줄씩 교체).
 저장: data/entry.json  (화면 #/entry 가 읽음)
 실행: python scripts/screen_entry.py                 # 실제 스캔 → data/entry.json
@@ -154,6 +166,53 @@ def last_golden_cross(a, b, lookback=10):
     return None
 
 
+def judge_cross(stoch_ago, macd_ago, cross_within=None):
+    """(v50) 스토캐스틱·MACD 상향 교차 구분.
+    sync = 같은 60분 확정봉(cross_ago == 0)에서 둘 다 상향 교차 · seq = 1~N봉 차이 · none = 교차 없음/범위 밖."""
+    w = PARAMS["cross_within"] if cross_within is None else cross_within
+    if stoch_ago is None or macd_ago is None:
+        return "none"
+    if stoch_ago > w or macd_ago > w:
+        return "none"
+    if stoch_ago == 0 and macd_ago == 0:
+        return "sync"
+    if abs(stoch_ago - macd_ago) <= w:
+        return "seq"
+    return "none"
+
+
+def judge_states(is_a, below_ma20, a_broken, rsi_touch, rsi_strict_hit,
+                 cross_mode, stoch_recent, macd_recent):
+    """(v50) A(추세 눌림)·B(과매도 반등) 상태를 서로 독립적으로 판정한다.
+    - A: 60분 확정 종가가 20일선 아래로 이탈(a_broken)하면 B 조건과 무관하게 a_state='broken' 유지.
+    - B: 20일선 아래 과매도 반등 관찰 목록 — A 상태를 덮어쓰지 않는다.
+    - strict_trigger: RSI ≤ rsi_strict(strict_hit) 이고 같은 봉 동시 교차(sync)일 때만 True.
+    """
+    both_cross = cross_mode != "none"
+    if is_a:
+        if a_broken:
+            a_state = "broken"
+        elif rsi_touch and both_cross:
+            a_state = "trigger"
+        elif rsi_touch or stoch_recent or macd_recent:
+            a_state = "near"
+        else:
+            a_state = "watching"
+    else:
+        a_state = "none"
+    if below_ma20:
+        if rsi_touch and both_cross:
+            b_state = "trigger"
+        elif rsi_touch:
+            b_state = "near"
+        else:
+            b_state = "watching"
+    else:
+        b_state = "none"
+    strict_trigger = bool(rsi_strict_hit and cross_mode == "sync")
+    return a_state, b_state, strict_trigger
+
+
 # ---------------------------------------------------------------- 네이버 1분봉 → 60분봉
 def minutes_60(code):
     """네이버 1분봉(fchart) → [(YYYYMMDDHHMM, 종가, 그 분 거래량)] · 정규장 09:00~15:30만.
@@ -249,7 +308,8 @@ def analyze(pair):
     macd_ago = last_golden_cross(macd, signal, PARAMS["cross_lookback"])
     stoch_recent = stoch_ago is not None and stoch_ago <= PARAMS["cross_within"]
     macd_recent = macd_ago is not None and macd_ago <= PARAMS["cross_within"]
-    both_cross = stoch_recent and macd_recent and abs(stoch_ago - macd_ago) <= PARAMS["cross_within"]
+    cross_mode = judge_cross(stoch_ago, macd_ago)          # (v50) sync / seq / none
+    both_cross = cross_mode != "none"
 
     # ---- 1단계 · 60분봉 황금봉 (최근 valid_days 거래일 · valid_bars 봉 안)
     #      모든 황금봉을 gold_bars 에 누적(gold_count · first_gold_bar)하고,
@@ -303,24 +363,24 @@ def analyze(pair):
     if qual:
         gold = {k: v for k, v in qual[-1].items() if k != "qualifies"}   # 가장 최근 적격(3선 위/3선 안) 황금봉
 
-    # ---- 패턴 판정
+    # ---- 패턴 판정 (v50 — A/B 독립 상태 · 교차 구분 · 엄격 조건 분리)
     is_a = gold is not None
     is_b = below_ma20 and rsi_touch
-    broken = is_a and last60 < ma20          # 이후 60분봉 종가가 일봉 20일선 아래로 이탈
-    if is_b:
-        status = "trigger" if both_cross else "near"
-    elif is_a and broken:
-        status = "broken"
-    elif is_a:
-        if rsi_touch and both_cross:
-            status = "trigger"
-        elif rsi_touch or stoch_recent or macd_recent:
-            status = "near"
-        else:
-            status = "watching"
-    else:
+    a_broken = bool(is_a and last60 < ma20)   # 60분 확정 종가가 일봉 20일선 아래로 이탈
+    a_state, b_state, strict_trigger = judge_states(
+        is_a, below_ma20, a_broken, rsi_touch, rsi_strict_hit, cross_mode, stoch_recent, macd_recent)
+    if not (is_a or is_b):
         r["skip"] = "패턴 A·B 모두 아님"
         return r
+    # legacy status — 하위 호환: A 이탈은 B 조건이 있어도 'broken'(B 가 A 이탈을 덮어쓰지 않는다)
+    if a_state == "broken":
+        status = "broken"
+    elif a_state != "none":
+        status = a_state
+    elif b_state in ("trigger", "near"):
+        status = b_state
+    else:
+        status = "watching"
     pattern = "AB" if (is_a and is_b) else ("A" if is_a else "B")
 
     # ---- 현재가 · 등락률
@@ -330,36 +390,49 @@ def analyze(pair):
     else:
         rise_today = (dcl[-1] / dcl[-2] - 1) * 100 if len(dcl) > 1 else 0.0
 
-    # ---- 한 줄 설명
+    # ---- 한 줄 설명 (v50 — A/B 독립 상태 · 교차 구분 · 엄격 조건)
     when = f"{int(gold['date'][5:7])}/{int(gold['date'][8:10])} {gold['time']}" if gold else ""
-    if pattern == "A":
-        head = f"60분봉 황금봉({when}) {gold['band']}에서 발생"
-    elif pattern == "B":
-        head = f"일봉 20일선 아래 · 60분봉 RSI {rsi_min:.1f} 과매도 터치"
-    else:
+    if is_a and is_b:
         head = f"일봉 20일선 아래 · 60분봉 황금봉({when}) {gold['band']} · RSI {rsi_min:.1f} 과매도 터치"
+    elif is_a:
+        head = f"60분봉 황금봉({when}) {gold['band']}에서 발생"
+    else:
+        head = f"일봉 20일선 아래 · 60분봉 RSI {rsi_min:.1f} 과매도 터치"
     cross_note = []
     if stoch_recent:
         cross_note.append(f"스토캐스틱 골든{' (이번 봉)' if stoch_ago == 0 else f' {stoch_ago}봉 전'}")
     if macd_recent:
         cross_note.append(f"MACD 골든{' (이번 봉)' if macd_ago == 0 else f' {macd_ago}봉 전'}")
-    if status == "trigger":
-        tail = " · ".join(cross_note) + " 동시 → 매수 타점"
-    elif status == "near":
-        bits = []
-        if pattern == "A" and rsi_touch:
-            bits.append(f"RSI {rsi_min:.1f} 과매도 터치")
-        bits += cross_note
-        if not bits:
-            bits.append("과매도 터치 후 반등 대기")
-        tail = " · ".join(bits) + " → 발사 임박"
-    elif status == "watching":
-        tail = "RSI 과매도·골든크로스 대기"
-    else:
-        tail = "이후 60분봉 종가가 일봉 20일선 아래로 이탈 → 제외"
-    if rsi_strict_hit and status in ("trigger", "near"):
-        tail += " (RSI ≤ 14 엄격 충족)"
-    reason = f"{head} · {tail}"
+    cross_txt = " · ".join(cross_note)
+    if cross_mode == "sync":
+        cross_txt = (cross_txt + " → 동시 교차").strip()
+    elif cross_mode == "seq":
+        cross_txt = (cross_txt + " → 순차 교차").strip()
+    parts = []
+    if is_a:
+        if a_state == "broken":
+            parts.append("60분 확정 종가가 일봉 20일선 아래로 이탈 → A 추세 눌림 후보 제외")
+        elif a_state == "trigger":
+            parts.append(f"{cross_txt} → A 매수 타점" + (" (엄격 충족)" if strict_trigger else " (일반 조건)"))
+        elif a_state == "near":
+            bits = []
+            if rsi_touch:
+                bits.append(f"RSI {rsi_min:.1f} 과매도 터치")
+            if cross_txt:
+                bits.append(cross_txt)
+            if not bits:
+                bits.append("과매도 터치 후 반등 대기")
+            parts.append(" · ".join(bits) + " → A 발사 임박")
+        else:
+            parts.append("A 대기 — RSI 과매도·골든크로스 대기")
+    if b_state != "none":
+        if b_state == "trigger":
+            parts.append("B 과매도 반등 관찰" + (f" — {cross_txt} → 반등 신호(관찰)" if cross_txt else ""))
+        elif b_state == "near":
+            parts.append(f"B 과매도 반등 관찰 — RSI {rsi_min:.1f} 과매도 터치" if rsi_min is not None else "B 과매도 반등 관찰")
+        else:
+            parts.append("B 관찰 대기 — 일봉 20일선 아래 · 60분 RSI 과매도 터치 대기")
+    reason = f"{head} · " + " · ".join(parts)
 
     item = {
         "code": code, "name": name,
@@ -368,7 +441,13 @@ def analyze(pair):
         "status": status,
         "pattern": pattern,
         "patterns": [p for p in ("A", "B") if p in pattern],
-        "broken": broken if status == "broken" else False,
+        "a_state": a_state,
+        "b_state": b_state,
+        "a_broken": a_broken,
+        "pattern_states": {"A": a_state, "B": b_state},
+        "cross_mode": cross_mode,
+        "strict_trigger": strict_trigger,
+        "broken": a_broken,
         "gold_bar": gold,
         "gold_count": gold_count,
         "first_gold_bar": first_gold_bar,
@@ -379,7 +458,9 @@ def analyze(pair):
         "rsi": {"value": round(rsi_now, 1) if rsi_now is not None else None,
                 "rsi_min": round(rsi_min, 1) if rsi_min is not None else None,
                 "prev": round(rsi_prev, 1) if rsi_prev is not None else None,
-                "touch": rsi_touch, "strict_hit": rsi_strict_hit},
+                "touch": rsi_touch, "strict_hit": rsi_strict_hit,
+                "period": PARAMS["rsi_period"], "strict_threshold": PARAMS["rsi_strict"],
+                "touch_bars": PARAMS["rsi_touch_bars"]},
         "stoch": {"k": round(slowk[-1], 1) if slowk[-1] is not None else None,
                   "d": round(slowd[-1], 1) if slowd[-1] is not None else None,
                   "cross_ago": stoch_ago, "recent": stoch_recent},
@@ -444,11 +525,23 @@ def count_all(items):
     a_items = [x for x in items if "A" in x["pattern"]]
     b_items = [x for x in items if "B" in x["pattern"]]
     ca, cb = _count(a_items), _count(b_items)
+    a_states = {"trigger": 0, "near": 0, "watching": 0, "broken": 0, "none": 0}
+    b_states = {"trigger": 0, "near": 0, "watching": 0, "none": 0}
+    for x in items:
+        a_states[x.get("a_state", "none")] = a_states.get(x.get("a_state", "none"), 0) + 1
+        b_states[x.get("b_state", "none")] = b_states.get(x.get("b_state", "none"), 0) + 1
     return {
         "watching": tot["watching"], "near": tot["near"], "trigger": tot["trigger"], "broken": tot["broken"],
         "total": tot["trigger"] + tot["near"] + tot["watching"],
         "A": {"total": ca["trigger"] + ca["near"] + ca["watching"], **ca},
         "B": {"total": cb["trigger"] + cb["near"] + cb["watching"], **cb},
+        "A_broken": a_states["broken"],
+        "B_only": sum(1 for x in items if x.get("pattern") == "B"),
+        "B_observe": b_states["trigger"] + b_states["near"],
+        "below_ma20": sum(1 for x in items if (x.get("daily_ma") or {}).get("below_ma20")),
+        "strict_trigger": sum(1 for x in items if x.get("strict_trigger")),
+        "cross_mode": {m: sum(1 for x in items if x.get("cross_mode") == m) for m in ("sync", "seq", "none")},
+        "states": {"A": a_states, "B": b_states},
     }
 
 
@@ -489,7 +582,8 @@ def run_scan(now=None, save_file=True):
     print(f"[타점] 결과 — 활성 {counts['total']}종목 · 타점(trigger) {counts['trigger']} · 임박(near) {counts['near']}"
           f" · 대기(watching) {counts['watching']} · 제외(broken) {counts['broken']}"
           f" | 패턴 A {counts['A']['total']} (타점 {counts['A']['trigger']}·임박 {counts['A']['near']}·대기 {counts['A']['watching']}·제외 {counts['A']['broken']})"
-          f" · 패턴 B {counts['B']['total']} (타점 {counts['B']['trigger']}·임박 {counts['B']['near']})"
+          f" · A 이탈 {counts['A_broken']} · 패턴 B {counts['B']['total']} (타점 {counts['B']['trigger']}·임박 {counts['B']['near']}·관찰 {counts['B_observe']}·B단독 {counts['B_only']})"
+          f" · 엄격 충족 {counts['strict_trigger']} · 교차 동시 {counts['cross_mode']['sync']}/순차 {counts['cross_mode']['seq']}"
           f" · 오류 {len(errs)} · {time.time() - t0:.0f}초")
     for it in items:
         if it["status"] in ("trigger", "near"):
