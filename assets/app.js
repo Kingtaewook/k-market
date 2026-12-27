@@ -156,7 +156,7 @@
   const moodTone = (s) => (s >= 60 ? "hot" : s >= 40 ? "mid" : "cold");
 
   function gaugeSvg(score) {
-    const seg = [["#3b82f6", 0, 20], ["#93b8f5", 20, 40], ["#c9ccd4", 40, 60], ["#f5a3a3", 60, 80], ["#e5484d", 80, 100]];
+    const seg = [["#2E64A5", 0, 20], ["#6E9BCB", 20, 40], ["#C9C2B4", 40, 60], ["#E39A9A", 60, 80], ["#D14B4B", 80, 100]];
     const P = (v, r) => { const a = Math.PI * (1 - v / 100); return [100 + r * Math.cos(a), 100 - r * Math.sin(a)]; };
     const arc = (a, b) => { const [x1, y1] = P(a + 0.8, 80), [x2, y2] = P(b - 0.8, 80); return `M${x1.toFixed(1)} ${y1.toFixed(1)}A80 80 0 0 1 ${x2.toFixed(1)} ${y2.toFixed(1)}`; };
     const [nx, ny] = P(score ?? 50, 62);
@@ -2810,7 +2810,7 @@
         <label>그룹 이름<input name="name" required maxlength="24" value="${esc(g?.name || "")}" placeholder="예: 1. 노리는 자리"></label>
         <div class="form-msg"></div>
         <button class="btn primary" type="submit" style="width:100%;justify-content:center">${editing ? "저장" : "추가"}</button>
-        ${editing ? `<button class="btn ghost" type="button" id="gdel" style="width:100%;justify-content:center;color:var(--up)">그룹 삭제</button>` : ""}
+        ${editing ? `<button class="btn ghost" type="button" id="gdel" style="width:100%;justify-content:center;color:var(--up-ink)">그룹 삭제</button>` : ""}
       </form></div>`;
     document.body.appendChild(m);
     document.body.classList.add("no-scroll");
@@ -3270,7 +3270,7 @@
           ${chip("data-eamt1000", "1", `1,000억↑ <b class="num">${n1000}</b>`, !!o.amt1000)}
           ${chip("data-ehi52", "1", `52주 신고가 <b class="num">${nHi}</b>`, !!o.hi52)}
         </div>
-        <div class="en-avgline"><span>존 <b class="num">도달 ${zAll.reached}</b> · <b class="num">근접 ${zAll.near}</b> · <b class="num">대기 ${zAll.wait}</b> · <b class="num" style="color:var(--up)">이탈 ${zAll.below}</b></span><span>평균 상승률 <b class="num ${cls(avgRise)}">${pct(avgRise, 2)}</b></span><span>당일 거래대금 합 <b class="num">${bigWon(sumAmt)}</b></span></div>
+        <div class="en-avgline"><span>존 <b class="num">도달 ${zAll.reached}</b> · <b class="num">근접 ${zAll.near}</b> · <b class="num">대기 ${zAll.wait}</b> · <b class="num" style="color:var(--up-ink)">이탈 ${zAll.below}</b></span><span>평균 상승률 <b class="num ${cls(avgRise)}">${pct(avgRise, 2)}</b></span><span>당일 거래대금 합 <b class="num">${bigWon(sumAmt)}</b></span></div>
       </div>
       ${banDetailHtml(parts[1] === "ban")}
       <div class="card section en-board">
@@ -3342,7 +3342,7 @@
     return head + `
       <div class="card section sig-sum">
         <div class="sig-cell"><span>편입 종목</span><b class="num">${rows.length}</b></div>
-        <div class="sig-cell"><span>오늘 새로 편입</span><b class="num" style="color:#8b5cf6">${fresh}</b></div>
+        <div class="sig-cell"><span>오늘 새로 편입</span><b class="num" style="color:var(--purple-ink)">${fresh}</b></div>
         <div class="sig-cell"><span>곧 이탈 (${o.win - 2}~${o.win - 1}봉)</span><b class="num">${leaving}</b></div>
         <div class="sig-cell"><span>기간</span><b class="num">${o.win}봉</b></div>
       </div>
