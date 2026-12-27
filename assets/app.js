@@ -4885,7 +4885,7 @@
   }
   let RT_AT = null, RT_ERR = null, TOKEN = null;
 
-  // ------------------------------------------------------------ v52 스플래시(대문): 세션 첫 진입 1회 2초 업데이트 바
+  // ------------------------------------------------------------ v52 스플래시(대문): 세션 첫 진입 1회 2초 업데이트 바 (v53: 정중앙 3단 flex + 화면 크기 보정)
   function initSplash() {
     const el = document.getElementById("km-splash");
     if (!el) return;
@@ -4897,10 +4897,23 @@
     const status = document.getElementById("km-sp-status");
     const DUR = 2000;
     let start = null, raf = 0, done = false;
+    // v53: 일부 Android 인앱 브라우저에서 position:fixed 상자가 문서 폭·높이로 늘어나 스플래시가 오른쪽·아래로
+    // 밀리는 문제 방어 — 실제로 보이는 창 크기(innerWidth/innerHeight)로 스플래시 상자를 맞춘다.
+    const fit = () => {
+      if (done) return;
+      const w = Math.round(window.innerWidth || 0), h = Math.round(window.innerHeight || 0);
+      if (w > 0) el.style.width = w + "px";
+      if (h > 0) el.style.height = h + "px";
+    };
+    fit();
+    window.addEventListener("resize", fit);
+    window.addEventListener("orientationchange", fit);
     const markSeen = () => { try { sessionStorage.setItem("km-splash-seen", "1"); } catch (e) {} };
     const finish = () => {
       if (done) return;
       done = true; markSeen();
+      window.removeEventListener("resize", fit);
+      window.removeEventListener("orientationchange", fit);
       if (raf) cancelAnimationFrame(raf);
       if (fill) fill.style.width = "100%";
       if (bar) bar.setAttribute("aria-valuenow", "100");

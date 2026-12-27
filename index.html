@@ -13,31 +13,51 @@
   <meta name="apple-mobile-web-app-title" content="K-Market">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-  <link rel="stylesheet" href="assets/style.css?v=52">
+  <link rel="stylesheet" href="assets/style.css?v=53">
   <style>
-    /* v52 스플래시(대문) 첫 페인트 보장 — 본 스타일은 assets/style.css 에 있다 */
-    #km-splash { position: fixed; inset: 0; z-index: 9999; background: #F6F3EC; }
+    /* v53 스플래시(대문) — 첫 페인트부터 정확히 그려지도록 전체 스타일을 여기에 둔다.
+       assets/style.css 의 같은 블록과 내용을 똑같이 유지한다. (Android 인앱 브라우저에서
+       position:fixed 상자가 문서 폭·높이로 늘어나도 화면 밖으로 밀리지 않게 100vw/100dvh + max-width:100%) */
+    html { max-width: 100%; overflow-x: hidden; }
+    body { max-width: 100%; }
+    @supports (overflow-x: clip) { body { overflow-x: clip; } }
+    .km-splash { position: fixed; top: 0; left: 0; z-index: 9999; width: 100vw; max-width: 100%; height: 100vh; height: 100dvh; box-sizing: border-box; margin: 0; background: #F7F3E9; overflow: hidden; display: flex; flex-direction: column; align-items: center; justify-content: space-between; gap: 16px; padding: max(48px, 10dvh) 24px max(48px, calc(32px + env(safe-area-inset-bottom))); text-align: center; cursor: pointer; opacity: 1; transition: opacity .35s ease; -webkit-tap-highlight-color: transparent; }
+    .km-splash.is-out { opacity: 0; pointer-events: none; }
     html.km-splash-seen #km-splash { display: none; }
+    .km-sp-copy { flex: 0 0 auto; position: static; width: 100%; max-width: 100%; margin: 0 auto; }
+    .km-sp-sub { margin: 0 0 8px; font-size: 18px; font-weight: 500; color: #64615A; letter-spacing: -.02em; line-height: 1.3; }
+    .km-sp-main { margin: 0; font-size: 38px; font-weight: 900; letter-spacing: -.04em; color: #1F2428; line-height: 1.12; }
+    .km-sp-main b { color: #1B6B63; font-weight: 900; }
+    .km-sp-art { flex: 0 1 auto; display: flex; align-items: center; justify-content: center; width: 100%; max-width: 100%; min-height: 0; margin: 0 auto; }
+    .km-sp-art img { display: block; width: auto; height: auto; max-width: min(82%, 320px); max-height: 44dvh; object-fit: contain; object-position: center; margin: 0 auto; user-select: none; -webkit-user-drag: none; -webkit-mask-image: radial-gradient(ellipse 68% 68% at 50% 50%, #000 58%, transparent 100%); mask-image: radial-gradient(ellipse 68% 68% at 50% 50%, #000 58%, transparent 100%); }
+    .km-sp-foot { flex: 0 0 auto; position: static; width: 100%; max-width: 100%; margin: 0 auto; padding: 0; display: flex; flex-direction: column; align-items: center; gap: 10px; }
+    .km-sp-brand { display: inline-flex; align-items: center; gap: 8px; }
+    .km-sp-k { width: 24px; height: 24px; border-radius: 7px; background: #1B6B63; color: #FFFDF9; display: grid; place-items: center; font-size: 13px; font-weight: 800; }
+    .km-sp-name { font-size: 16px; font-weight: 800; color: #4A4741; letter-spacing: -.02em; }
+    .km-sp-bar { position: relative; width: min(220px, 68%); height: 6px; border-radius: 999px; background: rgba(27, 107, 99, .16); overflow: hidden; }
+    .km-sp-bar i { position: absolute; left: 0; top: 0; bottom: 0; width: 0%; border-radius: 999px; background: #1B6B63; transition: width .12s linear; }
+    .km-sp-status { margin: 0; font-size: 12.5px; font-weight: 600; color: #64615A; letter-spacing: -.01em; min-height: 1.3em; }
+    .km-sp-tag { margin: 0; font-size: 11px; font-weight: 500; color: #878277; }
+    @media (max-width: 420px) { .km-sp-main { font-size: 34px; } .km-sp-sub { font-size: 17px; } }
+    @media (prefers-reduced-motion: reduce) { .km-splash { transition: none; } .km-sp-bar i { transition: none; } }
   </style>
   <script>try { if (sessionStorage.getItem("km-splash-seen") === "1") document.documentElement.classList.add("km-splash-seen"); } catch (e) {}</script>
 </head>
 <body>
   <div id="km-splash" class="km-splash" role="status" aria-live="polite" tabindex="0" aria-label="K-Market 시작 화면 · 탭하면 건너뛰기">
-    <div class="km-sp-stage">
-      <picture class="km-sp-art" aria-hidden="true">
-        <source srcset="assets/splash-ivory.webp" type="image/webp">
-        <img src="assets/splash-ivory.jpg" alt="" decoding="async">
-      </picture>
-      <div class="km-sp-copy">
-        <p class="km-sp-sub">행복한 연말에도</p>
-        <p class="km-sp-main">오늘도 <b>K-Market</b></p>
-      </div>
-      <div class="km-sp-foot">
-        <div class="km-sp-brand"><span class="km-sp-k">K</span><span class="km-sp-name">K-Market</span></div>
-        <div class="km-sp-bar" id="km-sp-bar" role="progressbar" aria-label="업데이트 진행" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div>
-        <p class="km-sp-status" id="km-sp-status">최신 데이터를 준비하고 있어요...</p>
-        <p class="km-sp-tag">고민 없이 고르는 오늘의 후보 3개</p>
-      </div>
+    <div class="km-sp-copy">
+      <p class="km-sp-sub">행복한 연말에도</p>
+      <p class="km-sp-main">오늘도 <b>K-Market</b></p>
+    </div>
+    <picture class="km-sp-art" aria-hidden="true">
+      <source srcset="assets/splash-art-v53.webp?v=53" type="image/webp">
+      <img src="assets/splash-art-v53.jpg?v=53" width="560" height="560" alt="" decoding="async">
+    </picture>
+    <div class="km-sp-foot">
+      <div class="km-sp-brand"><span class="km-sp-k">K</span><span class="km-sp-name">K-Market</span></div>
+      <div class="km-sp-bar" id="km-sp-bar" role="progressbar" aria-label="업데이트 진행" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div>
+      <p class="km-sp-status" id="km-sp-status">최신 데이터를 준비하고 있어요...</p>
+      <p class="km-sp-tag">고민 없이 고르는 오늘의 후보 3개</p>
     </div>
   </div>
   <header class="topbar">
@@ -64,7 +84,7 @@
   </footer>
   <!--INLINE_DATA-->
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
-  <script src="assets/config.js?v=52"></script>
-  <script src="assets/app.js?v=52"></script>
+  <script src="assets/config.js?v=53"></script>
+  <script src="assets/app.js?v=53"></script>
 </body>
 </html>
