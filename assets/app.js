@@ -24,6 +24,10 @@
   // ------------------------------------------------------------ 포맷
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const isNum = (v) => typeof v === "number" && isFinite(v);
+  // v57: KRX 종목코드 — 숫자 6자리 + 영문 혼합 신형 코드(페스카로 0015S0 · 우선주 00680K 등). 첫 글자는 숫자.
+  const STOCK_CODE_RE = /^[0-9][0-9A-Z]{5}$/;
+  const isStockCode = (c) => STOCK_CODE_RE.test(String(c ?? "").trim().toUpperCase());
+  const normCode = (c) => String(c ?? "").trim().toUpperCase();
   const won = (v) => (isNum(v) ? Math.round(v).toLocaleString("ko-KR") : "–");
   const pct = (v, d = 1, sign = true) => { if (!isNum(v)) return "–"; const t = (v * 100).toFixed(d); const z = Number(t) === 0; return `${sign && v > 0 && !z ? "+" : ""}${z ? (0).toFixed(d) : t}%`; };
   const cls = (v) => (isNum(v) ? (v > 0 ? "up" : v < 0 ? "down" : "") : "");
@@ -550,7 +554,7 @@
       const starts = [], has = [], cho = isCho(q);
       for (const r of LIST) {
         const n = r[0].toLowerCase(), key = cho ? choOf(r[0]) : n;
-        if (key.startsWith(q) || r[1].startsWith(q)) starts.push(r);
+        if (key.startsWith(q) || r[1].toLowerCase().startsWith(q)) starts.push(r);  // v57: 영문 혼합 코드 소문자 입력도 허용
         else if (key.includes(q)) has.push(r);
         if (starts.length >= 12) break;
       }
@@ -715,7 +719,7 @@
   let chartRange = "1Y";
   async function pageCompany(code) {
     const codes = trackedCodes();
-    code = code || codes[0];
+    code = normCode(code) || codes[0];
     if (!LMAP[code] && !MK.stocks[code]) return `<div class="empty">종목코드 ${esc(code)} 를 찾지 못했습니다.</div>`;
     if (!codes.includes(code)) codes.unshift(code);
     const c = (await getJSON(`companies/${code}.json`)) || { code, name: nameOf(code), market: LMAP[code]?.[2] };
@@ -4604,7 +4608,102 @@
       ${rejFold}
       ${recFold}
       <p class="pb-note">상태와 별도로 <b>모의 기록</b>은 미체결 · 보유 · 목표 · 손실 · 기간 종료 · 미결로 구분해요. 실제 체결가·손실은 모의값과 다를 수 있고, 매수·매도 비용·세금 근거값이 없어 <b>비용 미반영</b>으로 표시합니다. 추가매수·신용·자동주문은 없습니다. 참고용 정보이며 매수·매도 권유가 아니에요.</p>
+    </section>` + pullbackCompareCard(PB);
+  }
+
+  // ---- v57 (2026-12-29): 비교군(+12% · 500억↑ · 근사) · 장중 포착 이력 / 현재 조건 유지 ----
+  // 메인 5·10일선 눌림 후보군과 완전히 분리된 data/pullback.json compare_group · capture_log 를 그린다.
+  const pcHm = (iso) => { const s = String(iso || ""); const m = s.match(/T(\d{2}:\d{2})/); return m ? `${s.slice(5, 10).replace("-", "/")} ${m[1]}` : "–"; };
+  function pullbackCompareCard(PB) {
+    const C = PB && typeof PB === "object" ? PB.compare_group : null;
+    if (!C || typeof C !== "object") return "";
+    const cc = C.counts || {}, cands = C.candidates || [], excl = C.excluded || [], miss = C.missing || [];
+    const recs = C.records || [], recByKey = {};
+    recs.forEach((r) => { recByKey[r.key] = r; });
+    const item = (c) => {
+      const st = c.status || "waiting";
+      const lv = c.levels;
+      const rec = c.record_key ? (c.record || recByKey[c.record_key]) : null;
+      const P = (c.phase || {}).P, Q = (c.phase || {}).Q, R = (c.phase || {}).R;
+      const rr = c.risk_recheck || {};
+      const riskTxt = rr.ok === false || rr.ok == null ? "확인 불가" : ((rr.excl || []).length ? `제외 ${esc(rr.excl.join("·"))}` : "통과 (경고·스팩·점상 없음)");
+      const q = (b) => `O ${won(b.o)} / H ${won(b.h)} / L ${won(b.l)} / C ${won(b.c)}`;
+      return `<div class="pb-item pc-item st-${esc(st)}" data-pb-code="${esc(c.code)}" data-group="compare">
+        <div class="pb-top">
+          ${logoMark(c.code, c.name)}
+          <div class="pb-nm"><b>${esc(c.name)}</b><span class="code num">${esc(c.code)}</span><span class="pc-tag">${esc(c.label || "근사")}</span></div>
+          <span class="pb-status s-${esc(st)}">${esc(c.status_label || PB_STLABEL[st] || st)}</span>
+          ${rec ? `<span class="pb-rec rec-${esc(PB_RECCLS[rec.status] || "pending")}">모의 기록 · ${esc(rec.status)}</span>` : ""}
+          <a class="pb-co" href="#/company/${esc(c.code)}">차트 ›</a>
+        </div>
+        <p class="pc-cond num">등락률 <b>${isNum(c.chg) ? (c.chg > 0 ? "+" : "") + c.chg.toFixed(2) + "%" : "–"}</b> · 거래대금 <b>${esc(bigWon(c.amt))}</b> <span class="muted">· ${esc(c.exchange || "KRX")} 정규장 · 시세 기준 ${esc(pcHm(c.quote_ts))}</span></p>
+        <p class="pb-reason">${esc(c.status_text || "")}</p>
+        ${c.detail ? `<p class="pb-detail">${esc(c.detail)}</p>` : ""}
+        <div class="pb-tiles">
+          <div class="pb-tile"><span>손절선 S</span><b class="num">${lv && isNum(lv.S) ? won(lv.S) : "–"}</b></div>
+          <div class="pb-tile main"><span>모의 진입가 E</span><b class="num">${lv && isNum(lv.E) ? won(lv.E) : "–"}</b></div>
+          <div class="pb-tile"><span>전날 종가 · 목표 T</span><b class="num">${won(c.T)}</b></div>
+        </div>
+        <details class="pb-ev"><summary>근거 보기 · B1/B2/B3 · 시세 기준 시각 · 데이터 상태</summary>
+          <dl class="pb-dl">
+            <div><dt>비교 조건</dt><dd>${esc(c.wide_reason || "")}</dd></div>
+            <div><dt>정규장 종가 T</dt><dd class="num">${won(c.T)}원</dd></div>
+            <div><dt>5일선 B1</dt><dd class="num">${won(c.B1)}원</dd></div>
+            <div><dt>10일선 B2</dt><dd class="num">${won(c.B2)}원</dd></div>
+            <div><dt>20일선 B3</dt><dd class="num">${won(c.B3)}원</dd></div>
+            <div><dt>위험 재확인</dt><dd>${riskTxt}</dd></div>
+            <div><dt>시세 기준 시각</dt><dd class="num">${esc(String(c.quote_ts || "–").replace("T", " ").slice(0, 16))} <span class="muted">· ${esc(c.source || "")}</span></dd></div>
+            <div><dt>조회 시각</dt><dd class="num">${esc(String(c.polled_at || "–").replace("T", " ").slice(0, 16))} <span class="muted">(주기적 조회 — 시세 기준 시각과 구분)</span></dd></div>
+            <div><dt>데이터 상태</dt><dd>${c.data_status === "missing_data" ? "자료 부족 (missing_data) — 조건 미달과 구분" : "정상 (ok)"}</dd></div>
+            ${P ? `<div><dt>P 눌림 봉</dt><dd class="num">${esc(pbHm(P.ts))} · ${q(P)}</dd></div>` : ""}
+            ${Q ? `<div><dt>Q 반등 봉</dt><dd class="num">${esc(pbHm(Q.ts))} · ${q(Q)}</dd></div>` : ""}
+            ${R ? `<div><dt>R 되돌림 봉</dt><dd class="num">${esc(pbHm(R.ts))} · ${q(R)}</dd></div>` : ""}
+            ${rec ? `<div><dt>모의 기록</dt><dd>${esc(rec.status)}${rec.exit_reason ? " — " + esc(rec.exit_reason) : ""} · ${esc(rec.fees || "비용 미반영")}${isNum(rec.pnl_pct) ? ` · 수익률 ${rec.pnl_pct > 0 ? "+" : ""}${rec.pnl_pct}%` : ""}</dd></div>` : ""}
+          </dl>
+        </details>
+      </div>`;
+    };
+    const exclFold = excl.length ? `<details class="pb-fold" id="pc-excluded"><summary>위험 지정 제외 <b class="num">${excl.length}</b></summary>
+      <div class="pb-rejlist">${excl.map((r) => `<div class="pb-rejrow"><div class="pb-rejh"><b>${esc(r.name)}</b><span class="code num">${esc(r.code)}</span><span class="pb-rejrs">${esc(r.reason || "")}</span></div><div class="pb-rejd">${esc(r.detail || "")}</div><div class="pb-rejm num">등락률 ${isNum(r.chg) ? (r.chg > 0 ? "+" : "") + r.chg.toFixed(2) + "%" : "–"} · 거래대금 ${esc(bigWon(r.amt))}</div></div>`).join("")}</div></details>` : "";
+    const missFold = miss.length ? `<details class="pb-fold" id="pc-missing"><summary>자료 부족 <b class="num">${miss.length}</b> <span class="muted">(조건 미달과 구분)</span></summary>
+      <div class="pb-rejlist">${miss.map((r) => `<div class="pb-rejrow"><div class="pb-rejh"><b>${esc(r.name)}</b><span class="code num">${esc(r.code)}</span><span class="pb-rejrs">${esc(r.reason || "자료 부족")}</span></div><div class="pb-rejd">${esc(r.detail || "")}</div></div>`).join("")}</div></details>` : "";
+    const cmpRecFold = recs.length ? `<details class="pb-fold" id="pc-records"><summary>비교군 모의 기록 <b class="num">${recs.length}</b>건 · 미체결·보유·목표·손실·기간 종료·미결 (별도 기록)</summary>
+      <div class="pb-reclist">${recs.slice().reverse().map((r) => `<div class="pb-recrow"><b>${esc(r.name)}</b> <span class="code num">${esc(r.code)}</span> <span class="pb-rec rec-${esc(PB_RECCLS[r.status] || "pending")}">${esc(r.status)}</span> <span>${esc(r.exit_reason || "체결 후 보유")}</span> <span class="muted num">E ${won(r.E)} · S ${won(r.S)} · T ${won(r.T)} · ${esc(r.entry_date || "")}${isNum(r.pnl_pct) ? ` · ${r.pnl_pct > 0 ? "+" : ""}${r.pnl_pct}%` : ""} · ${esc(r.fees || "비용 미반영")}</span></div>`).join("")}</div>
+      <p class="muted pb-recnote">${esc((C.stats || {}).note || "모의값 — 비용 미반영 · 수익성 미검증")}</p></details>` : "";
+    const cmpHtml = `<section class="card section pb-card pc-card" id="pb-compare">
+      <div class="card-head pb-head"><div><h2>비교군: +12% · 500억↑ <span class="pc-approx">근사</span></h2>
+        <p class="pb-lede">기존 <b>5·10일선 눌림</b> 메인 후보군과 <b>완전히 분리</b>된 넓은 비교군입니다. 위험 필터(경고·스팩·점상)와 다음 거래일 확정 60분봉 P→Q→R 규칙은 메인과 같습니다. <b>근사 · 복기 우선순위용 — 매수 신호 아님</b></p></div>
+        ${C.d_date ? `<span class="pb-date num">D ${esc(C.d_date)} → D+1 ${esc(C.d_next || "–")}</span>` : ""}</div>
+      <div class="pb-sum"><span>후보 <b class="num">${cands.length}개</b></span><span>위험 제외 <b class="num">${excl.length}</b></span><span>조건 미달 <b class="num">${cc.below ?? 0}</b></span><span>자료 부족 <b class="num">${(cc.candidates_missing_data || 0) + (cc.missing_quote || 0)}</b></span><span class="muted num">${esc(pcHm(C.quote_ts))} 시세 기준 (${esc(C.exchange || "KRX")}) · ${esc(pcHm(C.polled_at))} 조회</span></div>
+      ${cands.length ? cands.map(item).join("") : `<div class="empty sm">비교군 조건(등락률 +12%↑ · 거래대금 500억↑)을 채운 후보 <b>0개</b></div>`}
+      ${exclFold}
+      ${missFold}
+      ${cmpRecFold}
+      <p class="pb-note">${esc(C.note || "")}</p>
     </section>`;
+    // ---- 장중 포착 이력 / 현재 조건 유지 ----
+    const cap = PB.capture_log || {};
+    const capAll = Array.isArray(cap.entries) ? cap.entries : [];
+    const entries = capAll.filter((e) => e.d_date === C.d_date);
+    const activeN = entries.filter((e) => e.active).length;
+    const dayMeta = (cap.days || {})[C.d_date] || {};
+    const capRows = entries.slice().sort((a, b) => (Number(b.active) - Number(a.active)) || String(b.first_seen_at).localeCompare(String(a.first_seen_at))).map((e) => `<div class="cap-row ${e.active ? "is-active" : "is-left"}${e.data_status === "missing_data" ? " is-md" : ""}" data-pb-code="${esc(e.code)}">
+        <span class="cap-badge ${e.data_status === "missing_data" ? "md" : (e.active ? "on" : "off")}">${e.data_status === "missing_data" ? "자료 부족" : (e.active ? "현재 유지" : "포착 이력")}</span>
+        <b>${esc(e.name)}</b><span class="code num">${esc(e.code)}</span>
+        <span class="cap-meta num">시세 기준 ${esc(pcHm(e.first_seen_at))}${e.last_reentered_at ? ` · 재진입 ${esc(pcHm(e.last_reentered_at))}` : ""}${e.left_at ? ` · 이탈 ${esc(pcHm(e.left_at))}` : ""} · 조회 ${esc(pcHm(e.first_polled_at))}${e.data_status === "missing_data" ? " · 자료 부족" : ""}</span>
+      </div>`).join("");
+    const otherDays = Object.keys(cap.days || {}).filter((d) => d !== C.d_date).sort().reverse();
+    const otherLine = otherDays.length ? `<p class="muted cap-other">다른 날짜 장중 포착 기록: ${otherDays.slice(0, 3).map((d) => { const n = capAll.filter((e) => e.d_date === d); const a = n.filter((e) => e.active).length; return `${esc(d.slice(5).replace("-", "/"))} ${n.length}건 (유지 ${a})`; }).join(" · ")}</p>` : "";
+    const capHtml = `<section class="card section pb-card cap-card" id="pb-capture">
+      <div class="card-head pb-head"><div><h2>포착 이력 / 현재 유지</h2>
+        <p class="pb-lede"><b>현재 유지</b> = 지금도 +12% · 500억↑ 조건을 채우는 종목 · <b>포착 이력</b> = 조건을 채웠다가 이탈한 종목(키움 0156 자동삭제를 꺼 둔 창처럼 이력은 남김). <b>시세 기준 시각</b>(조건 충족·시세가 기준)과 <b>조회 시각</b>(주기적 확인)을 구분합니다.</p></div>
+        <span class="pb-date num">D ${esc(C.d_date)} · 현재 유지 ${activeN} / ${entries.length}</span></div>
+      <div class="pb-sum"><span>포착 항목 <b class="num">${entries.length}</b></span><span>현재 유지 <b class="num">${activeN}</b></span><span>이탈 <b class="num">${entries.length - activeN}</b></span><span class="muted num">시세 기준 ${esc(pcHm(dayMeta.quote_ts || C.quote_ts))} · 마지막 조회 ${esc(pcHm(dayMeta.polled_at || cap.polled_at))}</span></div>
+      ${capRows || `<div class="empty sm">포착 이력이 아직 없습니다 — 장중에 +12% · 500억↑ 조건을 채운 종목이 생기면 기록됩니다.</div>`}
+      ${otherLine}
+      <p class="pb-note">같은 시세 기준 시각으로 다시 조회하면 아무것도 바뀌지 않으며, 이탈 뒤 재진입하면 <b>최초 포착 시각(first_seen_at)</b>은 그대로 두고 <b>최근 재진입 시각(last_reentered_at)</b>만 갱신합니다. 자료가 없으면 이탈이 아니라 <b>자료 부족(data_status=missing_data)</b>으로 남깁니다. 기준 거래소는 ${esc(C.exchange || "KRX")} 정규장입니다.</p>
+    </section>`;
+    return cmpHtml + capHtml;
   }
   function wirePullback() {
     // 접힘 아코디언(details)은 브라우저 기본 동작 — 추가 이벤트 없음. (새로고침 버튼만 연결)
@@ -4689,7 +4788,7 @@
   async function route() {
     const parts = (location.hash || "#/").slice(2).split("/").map(decodeURIComponent);
     let page = parts[0] || "home";
-    if (page === "search") { if (parts[1]) { location.replace(`#/company/${parts[1]}`); return; } page = "market"; }
+    if (page === "search") { if (parts[1]) { location.replace(`#/company/${normCode(parts[1])}`); return; } page = "market"; }
     page = PAGE_ALIAS[page] || page;   // v51 별칭: #/sector→sectors · #/research→company · #/digest→brief
     const grp = groupOf(page);
     document.querySelectorAll(".nav a[data-group], .tabbar a[data-group]").forEach((a) => a.classList.toggle("active", !!grp && a.dataset.group === grp));
@@ -4784,7 +4883,7 @@
     if (page === "themes") wireThemes();
     if (page === "my") wireMy();
     if (page === "company") {
-      const code = parts[1] || trackedCodes()[0];
+      const code = normCode(parts[1]) || trackedCodes()[0];  // v57: 소문자 코드(#/company/0015s0)도 같은 종목으로
       if (parts[1]) pushRecent(code);
       const c = await getJSON(`companies/${code}.json`);
       wireChart(sliceHist(c, chartRange));
@@ -5049,7 +5148,7 @@
     if (Date.now() - RT_LAST < 3000) return; // 너무 잦은 호출 막기
     const nxt = hm < 540 || hm > 940; // 장 전(08:00~09:00)·장 후(15:40~20:00)는 NXT 가격
     let codes = [];
-    if (page === "company" && /^\d{6}$/.test(a1 || "")) codes = [a1];
+    if (page === "company" && isStockCode(a1 || "")) codes = [normCode(a1)];
     else if (page === "my" && MYCACHE) codes = [...MYCACHE.watch.map((w) => w.code), ...MYCACHE.trades.map((t) => t.code)];
     else if (page === "market") codes = visibleCodes();
     if (DOCK_ON() && MYCACHE) codes = codes.concat(MYCACHE.watch.map((w) => w.code));

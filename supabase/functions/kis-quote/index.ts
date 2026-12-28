@@ -50,7 +50,8 @@ Deno.serve(async (req) => {
     // 2) 요청 정리
     const body = await req.json().catch(() => ({}));
     const market = body.market === "NX" ? "NX" : "J";
-    const codes = [...new Set((body.codes || []).map(String).filter((c: string) => /^\d{6}$/.test(c)))].slice(0, 30) as string[];
+    // v57: 숫자 6자리 + 영문 혼합 KRX 코드(0015S0 · 00680K 등). 첫 글자는 숫자, 나머지 5자리는 숫자/영문 대문자
+    const codes = [...new Set((body.codes || []).map((c: unknown) => String(c).trim().toUpperCase()).filter((c: string) => /^[0-9][0-9A-Z]{5}$/.test(c)))].slice(0, 30) as string[];
     if (!codes.length) return json({ quotes: {} });
     const key = market + codes.sort().join(",") + "|" + String(body.ccnl || "");
     if (memQuotes && memQuotes.key === key && Date.now() - memQuotes.at < 5000) return json(memQuotes.body);
@@ -71,8 +72,8 @@ Deno.serve(async (req) => {
     }
     // 4) (선택) 종목 화면: 최근 체결 30건 중 500만원 이상 큰 체결 (매수/매도는 직전 체결가와 비교한 틱 규칙으로 추정)
     let big: unknown[] | undefined;
-    const cc = String(body.ccnl || "");
-    if (/^\d{6}$/.test(cc)) {
+    const cc = String(body.ccnl || "").trim().toUpperCase();
+    if (/^[0-9][0-9A-Z]{5}$/.test(cc)) {
       try {
         const r2 = await fetch(`${KIS}/uapi/domestic-stock/v1/quotations/inquire-ccnl?${new URLSearchParams({ FID_COND_MRKT_DIV_CODE: market, FID_INPUT_ISCD: cc })}`, {
           headers: { authorization: `Bearer ${token}`, appkey: Deno.env.get("KIS_APP_KEY")!, appsecret: Deno.env.get("KIS_APP_SECRET")!, tr_id: "FHKST01010300", custtype: "P", "content-type": "application/json; charset=utf-8" },

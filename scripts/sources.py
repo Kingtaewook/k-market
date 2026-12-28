@@ -14,10 +14,15 @@ from __future__ import annotations
 import datetime as dt
 import os
 import re
+import sys
 import time
+from pathlib import Path
 from urllib.parse import quote
 
 import requests
+
+sys.path.insert(0, str(Path(__file__).parent))
+from codes import is_stock_code  # noqa: E402  (v57: 영문 혼합 종목코드 0015S0 등)
 
 KIS = "https://openapi.koreainvestment.com:9443"
 DART = "https://opendart.fss.or.kr/api"
@@ -68,7 +73,7 @@ def dart_recent(days=5, max_pages=20):
                 break
             for d in j.get("list") or []:
                 code = (d.get("stock_code") or "").strip()
-                if not re.fullmatch(r"\d{6}", code):
+                if not is_stock_code(code):  # v57: 숫자 6자리 전용 → KRX 6자리 영숫자(0015S0·00680K)
                     continue
                 title = re.sub(r"\s+", " ", d.get("report_nm", "")).strip()
                 dd = d.get("rcept_dt", "")
@@ -188,7 +193,7 @@ def kis_news(classify, code="", pages=1):
             if not it["title"]:
                 continue
             for c in ([code] if code else codes):
-                if re.fullmatch(r"\d{6}", c or ""):
+                if is_stock_code(c or ""):  # v57: 숫자 6자리 전용 → KRX 6자리 영숫자(0015S0·00680K)
                     out.setdefault(c, []).append(it)
         if not more:
             break

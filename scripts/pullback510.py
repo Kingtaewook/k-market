@@ -60,6 +60,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from update_data import DATA, KST, get, load, save  # noqa: E402
 from review import is_trading  # noqa: E402
+from codes import is_stock_code, normalize_code  # noqa: E402  (v57: 영문 혼합 종목코드 0015S0 등)
 
 OUT = DATA / "pullback.json"
 TITLE = "5·10일선 눌림 | K-Market 모의"
@@ -94,6 +95,20 @@ PARAMS = {
 }
 
 STATUS_LABEL = PARAMS["status_labels"]
+
+# ---------------------------------------------------------------- v57 (2026-12-29): 비교군 + 장중 포착 이력
+# 메인 후보군(5·10일선 눌림)은 절대 건드리지 않고, +12%·500억↑ 조건만 따로 모은 **비교군**을 별도 그룹으로 둔다.
+# 원본 캡처(S봉·124)는 수동 대조 자료 — 두 창 동시 표시는 복기 우선순위 용도로만 보고 매수 신호로 쓰지 않는다.
+WIDE_KEY = "wide_12_500"
+WIDE_TITLE = "비교군: +12% · 500억↑ (근사)"
+WIDE_LABEL = "근사"
+WIDE_CHG_MIN = 12.0               # 등락률 +12% 이상 (%)
+WIDE_AMT_MIN = 50_000_000_000     # 당일 거래대금 500억 원 이상
+WIDE_NOTE = ("원본 캡처(S봉·124)는 수동 대조 자료입니다. 이 비교군은 K-Market 정규장 저장값에 등락률 +12% · "
+             "당일 거래대금 500억 원 조건만 적용한 근사 후보이며, 두 창 동시 표시는 복기 우선순위 용도로만 씁니다 "
+             "— 매수 신호가 아니고 매수 알림·자동주문과 연결되지 않습니다.")
+CAPTURE_KEEP_DAYS = 10            # 장중 포착 이력 보관 거래일(달력일) 수
+WIDE_GROUP_LABEL = {"match": "조건 충족", "below": "조건 미달", "missing_data": "자료 부족"}
 
 # 상태 문구 (지시서 §6 그대로)
 TXT_WAIT = "5일선과 10일선 사이에서 마감한 음봉을 기다립니다."
@@ -327,6 +342,353 @@ def build_d_candidates(leaders, prev_closes_by_code, weekly_by_code, now=None):
     return {"d_date": d_date, "d_next": d_next, "candidates": candidates, "rejected": rejected,
             "near": {"count": len(near_rows), "rows": near_rows}, "counts": counts,
             "leaders_source_ts": source_ts}
+
+
+# ================================================================ v57 비교군 (+12% · 500억↑) · 장중 포착 이력
+def _name_map(stocks):
+    """data/stocks.json([[이름, 코드, 시장, 업종], ...]) → {코드: 이름} (v57: 영문 혼합 코드 포함)"""
+    out = {}
+    for r in stocks or []:
+        if isinstance(r, (list, tuple)) and len(r) >= 2:
+            c = normalize_code(r[1])
+            if is_stock_code(c):
+                out[c] = str(r[0])
+    return out
+
+
+def regular_quotes(d_date, live_doc=None, market_all_doc=None):
+    """D 날짜의 **정규장(KRX)** 저장값 → ({code: {close, chg, amt, exchange, quote_ts, source}}, meta).
+
+    - live.json 이 그 날짜의 정규장(session == "regular")이면 우선 쓴다 (KIS 멀티종목 시세 15:35·15:47).
+    - 20:12 NXT 마감 뒤처럼 live.json 이 NXT 면 정규장 조건에 쓰지 않고,
+      market_all.json(as_of == d_date)의 정규장 일봉 종가·등락률·거래대금을 쓴다.
+    - chg 는 비율(0.2639 = +26.39%), amt 는 원.
+    """
+    live_doc = live_doc or {}
+    market_all_doc = market_all_doc or {}
+    out = {}
+    if live_doc.get("date") == d_date and live_doc.get("session") == "regular" and live_doc.get("rows"):
+        ts = live_doc.get("updated_at")
+        src = f"data/live.json · 정규장 시세 ({live_doc.get('source') or 'KIS/네이버'})"
+        for code, v in (live_doc.get("rows") or {}).items():
+            c = normalize_code(code)
+            if not is_stock_code(c) or not isinstance(v, (list, tuple)) or len(v) < 3:
+                continue
+            out[c] = {"close": _num(v[0]), "chg": _num(v[1]), "amt": _num(v[2]),
+                      "exchange": "KRX", "quote_ts": ts, "source": src}
+        if out:
+            return out, {"kind": "live_regular", "exchange": "KRX", "source": src, "quote_ts": ts, "rows": len(out)}
+    if market_all_doc.get("as_of") == d_date and market_all_doc.get("rows"):
+        fields = market_all_doc.get("fields") or []
+        try:
+            ic, ih, ia = fields.index("close"), fields.index("chg"), fields.index("amount")
+        except ValueError:
+            ic = ih = ia = None
+        ts = f"{d_date}T15:30:00+09:00"
+        src = "data/market_all.json · 정규장 일봉 종가"
+        if ic is not None:
+            for code, v in (market_all_doc.get("rows") or {}).items():
+                c = normalize_code(code)
+                if not is_stock_code(c) or not isinstance(v, (list, tuple)) or len(v) <= max(ic, ih, ia):
+                    continue
+                out[c] = {"close": _num(v[ic]), "chg": _num(v[ih]), "amt": _num(v[ia]),
+                          "exchange": "KRX", "quote_ts": ts, "source": src}
+    if out:
+        return out, {"kind": "market_all", "exchange": "KRX", "source": src, "quote_ts": ts, "rows": len(out)}
+    return {}, {"kind": "none", "exchange": None, "source": None, "quote_ts": None, "rows": 0}
+
+
+def classify_wide_quote(q):
+    """비교군 조건 판정 → ('match' | 'below' | 'missing_data', 사유).
+    자료(등락률·거래대금)가 없으면 '조건 미달'이 아니라 '자료 부족(missing_data)'으로 구분한다."""
+    chg = _num((q or {}).get("chg"))
+    amt = _num((q or {}).get("amt"))
+    if chg is None or amt is None:
+        return "missing_data", "등락률 또는 거래대금 자료 없음"
+    if chg * 100.0 >= WIDE_CHG_MIN and amt >= WIDE_AMT_MIN:
+        return "match", None
+    bits = []
+    if chg * 100.0 < WIDE_CHG_MIN:
+        bits.append(f"등락률 {chg * 100:+.2f}% < +{WIDE_CHG_MIN:g}%")
+    if amt < WIDE_AMT_MIN:
+        bits.append(f"거래대금 {amt / 1e8:,.0f}억 < {WIDE_AMT_MIN / 1e8:,.0f}억")
+    return "below", " · ".join(bits)
+
+
+def build_wide_group(quotes, d_date, d_next, prev_by_code=None, name_of=None, warnings_doc=None,
+                     jeom_today=None, now=None, quote_meta=None, old_records=None, polled_at=None):
+    """비교군(+12% · 500억↑ · 근사) 순수 함수 — 네트워크 없음.
+    메인 5·10일선 눌림 후보군과 완전히 분리된 dict 를 만든다(메인 후보·탈락·근접은 건드리지 않는다).
+    동일한 위험 필터(screen_leaders.exclusions → excl 빈 배열)와 같은 T·B1·B2·B3 로 D+1 P→Q→R 판정을 받는다."""
+    now = now_kst(now)
+    polled_at = polled_at or now.isoformat(timespec="seconds")
+    quote_meta = quote_meta or {}
+    quotes = quotes or {}
+    names = name_of or {}
+    warns = (warnings_doc or {}).get("w") or {}
+    ok_src = bool(warns)
+    try:
+        import screen_leaders
+        excl_fn = screen_leaders.exclusions
+    except Exception:  # noqa: BLE001
+        excl_fn = None
+
+    matched, below, missing = [], 0, []
+    for code, q in sorted(quotes.items()):
+        st, why = classify_wide_quote(q)
+        if st == "match":
+            matched.append((code, q))
+        elif st == "below":
+            below += 1
+        else:
+            missing.append({"code": code, "name": names.get(code, code), "data_status": "missing_data",
+                            "reason": "자료 부족", "detail": why})
+
+    candidates, excluded = [], []
+    for code, q in matched:
+        name = names.get(code) or code
+        chg = _num(q.get("chg")) or 0.0
+        amt = _num(q.get("amt")) or 0.0
+        T = _num(q.get("close"))
+        excl, wl = [], []
+        if ok_src and excl_fn is not None:
+            wl = list(warns.get(code) or [])
+            excl = excl_fn(code, name, warns, jeom_today or set())
+        rr = {"checked_at": polled_at, "ok": True if ok_src else None, "excl": excl, "warnings": wl,
+              "source": f"data/warnings.json updated_at {(warnings_doc or {}).get('updated_at')} · as_of {(warnings_doc or {}).get('as_of')}"}
+        item = {
+            "code": code, "name": name, "group": WIDE_KEY, "approx": True, "label": WIDE_LABEL,
+            "d_date": d_date, "d_next": d_next,
+            "T": T, "close": T, "amt": int(round(amt)), "chg": round(chg * 100, 2), "chg_ratio": chg,
+            "exchange": q.get("exchange") or "KRX", "quote_ts": q.get("quote_ts"), "polled_at": polled_at,
+            "source": q.get("source"), "source_ts": q.get("quote_ts"), "risk_recheck": rr,
+            "wide_reason": f"등락률 {chg * 100:+.2f}% ≥ +{WIDE_CHG_MIN:g}% · 거래대금 {amt / 1e8:,.0f}억 ≥ {WIDE_AMT_MIN / 1e8:,.0f}억",
+        }
+        if excl:
+            item.update({"reason": "위험 지정 제외", "detail": " · ".join(excl),
+                         "status": "excluded", "status_label": STATUS_LABEL["excluded"],
+                         "status_text": "위험 지정 종목(" + "·".join(excl) + ")으로 비교군에서 제외합니다."})
+            excluded.append(item)
+            continue
+        mas = daily_mas((prev_by_code or {}).get(code), T)
+        if mas is None:
+            item.update({"B1": None, "B2": None, "B3": None, "data_status": "missing_data",
+                         "status": "insufficient", "status_label": STATUS_LABEL["insufficient"],
+                         "status_text": TXT_INSUFF,
+                         "detail": "일봉 20개 미만으로 5·10·20일선을 계산할 수 없습니다 (자료 부족).",
+                         "checks": {"chg": True, "amt": True, "daily_ma": False, "risk": bool(ok_src)}})
+        else:
+            item.update({"B1": mas["B1"], "B2": mas["B2"], "B3": mas["B3"], "data_status": "ok",
+                         "reason": f"등락률 +{WIDE_CHG_MIN:g}%↑ · 거래대금 {WIDE_AMT_MIN / 1e8:,.0f}억↑ · 위험 필터 통과 (근사)",
+                         "checks": {"chg": True, "amt": True, "daily_ma": True, "risk": bool(ok_src)}})
+        candidates.append(item)
+
+    candidates.sort(key=lambda x: -(x.get("amt") or 0))
+    excluded.sort(key=lambda x: -(x.get("amt") or 0))
+    n_ok = sum(1 for c in candidates if c.get("data_status") == "ok")
+    n_md = sum(1 for c in candidates if c.get("data_status") == "missing_data")
+    return {
+        "key": WIDE_KEY, "title": WIDE_TITLE, "label": WIDE_LABEL, "approx": True,
+        "d_date": d_date, "d_next": d_next,
+        "params": {"chg_min_pct": WIDE_CHG_MIN, "amt_min": WIDE_AMT_MIN, "rr_min": RR_MIN, "hold_days": HOLD_DAYS,
+                   "ma": [5, 10, 20], "bar_slots": list(FULL_SLOTS), "short_slot": SHORT_SLOT,
+                   "risk_excl": WARN_EXCL, "fees": "비용 미반영", "label": WIDE_LABEL},
+        "note": WIDE_NOTE, "disclaimer": DISCLAIMER,
+        "exchange": quote_meta.get("exchange") or "KRX",
+        "quote_ts": quote_meta.get("quote_ts"), "polled_at": polled_at,
+        "source": {"quotes": {"kind": quote_meta.get("kind"), "file": quote_meta.get("source"),
+                              "quote_ts": quote_meta.get("quote_ts"), "rows": quote_meta.get("rows")},
+                   "daily": {"via": "네이버 siseJson 일봉 (D 이전 종가)", "ts": polled_at},
+                   "note": "정규장(KRX) 저장값 기준 · 원본 캡처(S봉·124)는 수동 대조 자료"},
+        "counts": {"universe": len(quotes), "matched": len(matched), "risk_excluded": len(excluded),
+                   "candidates": len(candidates), "candidates_ok": n_ok, "candidates_missing_data": n_md,
+                   "below": below, "missing_quote": len(missing)},
+        "status_counts": {},
+        "candidates": candidates, "excluded": excluded, "missing": missing[:50],
+        "records": list(old_records or []), "stats": {},
+    }
+
+
+def _build_compare_group(d_date, d_next, now, daily_fetcher=None, live_doc=None, market_all_doc=None,
+                         warnings_doc=None, stocks=None, jeom_today=None, old_records=None):
+    """비교군 생성 — D 정규장 저장값에서 +12%·500억↑ 종목만 골라 일봉 이전 종가로 B1·B2·B3 를 계산."""
+    now = now_kst(now)
+    quotes, meta = regular_quotes(
+        d_date,
+        live_doc if live_doc is not None else (load(DATA / "live.json", {}) or {}),
+        market_all_doc if market_all_doc is not None else (load(DATA / "market_all.json", {}) or {}))
+    names = _name_map(stocks if stocks is not None else (load(DATA / "stocks.json", []) or []))
+    fetcher = daily_fetcher or fetch_daily_prev_closes
+    matched = [c for c, q in quotes.items() if classify_wide_quote(q)[0] == "match"]
+    prev = {}
+    if matched:
+        with ThreadPoolExecutor(max_workers=6) as ex:
+            for c, p in zip(matched, ex.map(lambda c: fetcher(c, d_date), matched)):
+                prev[c] = p
+    return build_wide_group(
+        quotes, d_date, d_next, prev_by_code=prev, name_of=names,
+        warnings_doc=(warnings_doc if warnings_doc is not None else (load(DATA / "warnings.json", {}) or {})),
+        jeom_today=jeom_today, now=now, quote_meta=meta, old_records=old_records,
+        polled_at=now.isoformat(timespec="seconds"))
+
+
+def capture_observations(quotes, name_of=None):
+    """정규장 시세 → 포착 이력 병합용 (matches, missing)."""
+    names = name_of or {}
+    matches, missing = [], []
+    for code, q in sorted((quotes or {}).items()):
+        st, _ = classify_wide_quote(q)
+        nm = names.get(code) or code
+        if st == "match":
+            matches.append({"code": code, "name": nm, "close": q.get("close"), "chg": q.get("chg"),
+                            "amt": q.get("amt"), "quote_ts": q.get("quote_ts")})
+        elif st == "missing_data":
+            missing.append({"code": code, "name": nm, "quote_ts": q.get("quote_ts")})
+    return matches, missing
+
+
+def merge_capture_log(entries, d_date, polled_at, matches, group=WIDE_KEY, exchange="KRX",
+                      missing=None, quote_ts_now=None):
+    """장중 포착 이력 vs 현재 조건 유지 — 순수 병합 함수.
+
+    - 한 항목(id = group:d_date:code) 안에서 first_seen_at(시세 기준 시각)과 first_polled_at(조회 시각)을 따로 둔다.
+    - 최초 포착 시각(first_seen_at)은 반복 조회·재진입에도 **절대 덮어쓰지 않는다**.
+    - 유지 → 이탈: active=False · left_at=시세 기준 시각 · event 'left'
+    - 이탈 → 재진입: active=True · left_at=None · last_reentered_at=시세 기준 시각 · event 'reentered'
+    - 같은 시세 기준 시각(quote_ts)으로 반복 조회하면 변화가 없다(멱등).
+    - 시세·거래대금을 확인하지 못한 종목(자료 부족)은 active 를 바꾸지 않고 data_status='missing_data' 로 둔다.
+    """
+    ts_now = quote_ts_now or (matches[0].get("quote_ts") if matches else None) or polled_at
+    by_key = {(e.get("group"), e.get("d_date"), e.get("code")): e for e in entries}
+    m_codes = set()
+    for m in matches or []:
+        code = normalize_code(m.get("code"))
+        if not is_stock_code(code):
+            continue
+        m_codes.add(code)
+        qts = m.get("quote_ts") or ts_now
+        key = (group, d_date, code)
+        snap = {"close": _num(m.get("close")), "amt": _num(m.get("amt")),
+                "chg": round((_num(m.get("chg")) or 0.0) * 100, 2) if _num(m.get("chg")) is not None else None}
+        e = by_key.get(key)
+        if e is None:
+            e = {"id": f"{group}:{d_date}:{code}", "group": group, "code": code, "name": m.get("name") or code,
+                 "d_date": d_date, "exchange": exchange, "active": True, "data_status": "ok",
+                 "first_seen_at": qts, "first_polled_at": polled_at,
+                 "last_quote_ts": qts, "last_polled_at": polled_at,
+                 "last_reentered_at": None, "left_at": None, "snapshot": snap,
+                 "events": [{"kind": "entered", "at": qts, "polled_at": polled_at}]}
+            entries.append(e)
+            by_key[key] = e
+        elif not e.get("active"):
+            e["name"] = m.get("name") or e.get("name")
+            e["active"] = True
+            e["left_at"] = None
+            e["last_reentered_at"] = qts
+            e["data_status"] = "ok"
+            e["last_quote_ts"] = qts
+            e["last_polled_at"] = polled_at
+            e["snapshot"] = snap
+            e.setdefault("events", []).append({"kind": "reentered", "at": qts, "polled_at": polled_at})
+        else:
+            e["name"] = m.get("name") or e.get("name")
+            if e.get("data_status") != "ok":
+                e["data_status"] = "ok"
+            if qts != e.get("last_quote_ts"):
+                e["last_quote_ts"] = max(str(e.get("last_quote_ts") or ""), str(qts))
+            if polled_at != e.get("last_polled_at"):
+                e["last_polled_at"] = polled_at
+            e["snapshot"] = snap
+
+    # 자료 부족 — 이전에 포착된 항목 중 이번 조회에서 시세/거래대금을 확인하지 못한 종목(조건 미달로 치지 않는다)
+    for m in missing or []:
+        code = normalize_code(m.get("code"))
+        e = by_key.get((group, d_date, code))
+        if e is None:
+            continue
+        qts = m.get("quote_ts") or ts_now
+        if e.get("data_status") != "missing_data":
+            e["data_status"] = "missing_data"
+            e.setdefault("events", []).append({"kind": "missing_data", "at": qts, "polled_at": polled_at})
+        if polled_at != e.get("last_polled_at"):
+            e["last_polled_at"] = polled_at
+        if e.get("active") and qts:
+            e["last_quote_ts"] = max(str(e.get("last_quote_ts") or ""), str(qts))
+
+    missing_codes = {normalize_code(x.get("code")) for x in (missing or [])}
+    for e in entries:
+        if e.get("group") != group or e.get("d_date") != d_date:
+            continue
+        code = e.get("code")
+        if code in m_codes or code in missing_codes:
+            continue
+        if not e.get("active"):
+            continue
+        if ts_now and e.get("last_quote_ts") == ts_now:
+            continue  # 같은 시세 기준 시각으로 반복 조회 → 변화 없음(멱등)
+        e["active"] = False
+        e["left_at"] = ts_now
+        e["last_polled_at"] = polled_at
+        if ts_now:
+            e["last_quote_ts"] = max(str(e.get("last_quote_ts") or ""), str(ts_now))
+        e.setdefault("events", []).append({"kind": "left", "at": ts_now, "polled_at": polled_at})
+    return entries
+
+
+def _prune_capture(entries, keep_days=CAPTURE_KEEP_DAYS):
+    days = sorted({e.get("d_date") for e in entries if e.get("d_date")})
+    if len(days) <= keep_days:
+        return entries
+    keep = set(days[-keep_days:])
+    return [e for e in entries if e.get("d_date") in keep]
+
+
+def _update_capture(doc, now, live_doc=None, market_all_doc=None, stocks=None):
+    """정규장 저장값이 있으면 +12%·500억↑ 조건 충족 변화를 capture_log 에 기록한다.
+
+    대상 날짜 = 오늘(장중 포착 기록) + doc["d_date"](고정된 D — v57 첫 스캔이면 마감 저장값으로 씨앗 기록).
+    날짜별로 그 날의 마지막 시세 기준 시각(quote_ts)보다 오래된 자료로는 다시 계산하지 않는다.
+    """
+    now = now_kst(now)
+    today = now.date().isoformat()
+    live_doc = live_doc if live_doc is not None else (load(DATA / "live.json", {}) or {})
+    market_all_doc = market_all_doc if market_all_doc is not None else (load(DATA / "market_all.json", {}) or {})
+    names = _name_map(stocks if stocks is not None else (load(DATA / "stocks.json", []) or []))
+    prev_log = doc.get("capture_log") or {}
+    entries = list(prev_log.get("entries") or [])
+    days = dict(prev_log.get("days") or {})
+    targets = [today] + ([doc["d_date"]] if doc.get("d_date") and doc.get("d_date") != today else [])
+    changed = False
+    for d in targets:
+        quotes, meta = regular_quotes(d, live_doc, market_all_doc)
+        if not quotes or meta.get("kind") == "none":
+            continue
+        qts = meta.get("quote_ts")
+        prev_q = (days.get(d) or {}).get("quote_ts")
+        if prev_q and qts and str(qts) < str(prev_q):
+            continue  # 더 오래된 시세 기준 시각으로는 다시 계산하지 않는다
+        matches, missing = capture_observations(quotes, names)
+        qcodes = set(quotes.keys())
+        for e in entries:
+            if e.get("group") == WIDE_KEY and e.get("d_date") == d and e.get("active") and e.get("code") not in qcodes:
+                missing.append({"code": e["code"], "name": e.get("name"), "quote_ts": qts})
+        entries = merge_capture_log(entries, d, now.isoformat(timespec="seconds"), matches,
+                                    group=WIDE_KEY, exchange="KRX", missing=missing, quote_ts_now=qts)
+        days[d] = {"quote_ts": qts, "polled_at": now.isoformat(timespec="seconds"), "source": meta.get("source")}
+        changed = True
+    if not changed:
+        return False
+    entries = _prune_capture(entries)
+    day_keys = sorted(days)
+    days = {k: days[k] for k in day_keys[-CAPTURE_KEEP_DAYS:]}
+    last_day = max(days) if days else today
+    log = {"version": 1, "group": WIDE_KEY, "exchange": "KRX", "d_date": last_day,
+           "quote_ts": days.get(last_day, {}).get("quote_ts"),
+           "polled_at": days.get(last_day, {}).get("polled_at"),
+           "source": days.get(last_day, {}).get("source"),
+           "days": days, "entries": entries}
+    doc["capture_log"] = log
+    return True
 
 
 # ================================================================ 1분봉 → 60분봉 (실제 OHLC)
@@ -781,7 +1143,9 @@ def load_weekly(code, d_date):
 
 
 # ================================================================ 문서 조립 · 갱신
-def _new_d_doc(leaders, now, old_records=None, daily_fetcher=None):
+def _new_d_doc(leaders, now, old_records=None, daily_fetcher=None, old_compare_records=None,
+               capture_log=None, jeom_today=None, live_doc=None, market_all_doc=None,
+               warnings_doc=None, stocks=None):
     daily_fetcher = daily_fetcher or fetch_daily_prev_closes
     d_date = str(leaders.get("as_of"))
     brk = [r for r in (leaders.get("rows") or [])
@@ -821,7 +1185,14 @@ def _new_d_doc(leaders, now, old_records=None, daily_fetcher=None):
         },
     }
     # 위험 지정 재확인 상태 초기값 (D+1 에 다시 갱신)
-    _recheck_risk(doc, load(DATA / "warnings.json", {}) or {}, None, now)
+    _recheck_risk(doc, warnings_doc if warnings_doc is not None else (load(DATA / "warnings.json", {}) or {}), None, now)
+    # v57: 비교군(+12% · 500억↑ · 근사) — 메인 후보군과 별도 그룹. 같은 위험 필터 · 같은 D+1 P→Q→R 규칙.
+    doc["compare_group"] = _build_compare_group(
+        built["d_date"], built["d_next"], now, daily_fetcher=daily_fetcher, live_doc=live_doc,
+        market_all_doc=market_all_doc, warnings_doc=warnings_doc, stocks=stocks, jeom_today=jeom_today,
+        old_records=old_compare_records)
+    # v57: 장중 포착 이력(capture_log)는 새 D 에도 그대로 이어 간다.
+    doc["capture_log"] = capture_log if capture_log is not None else {"version": 1, "entries": []}
     return doc
 
 
@@ -833,17 +1204,21 @@ def _recheck_risk(doc, warnings_doc, jeom_today, now):
         screen_leaders = None
     warns = (warnings_doc or {}).get("w") or {}
     ok_src = bool(warns)
-    for c in doc.get("candidates") or []:
-        excl, wl = [], []
-        if ok_src and screen_leaders is not None:
-            wl = list(warns.get(str(c["code"])) or [])
-            excl = screen_leaders.exclusions(str(c["code"]), c.get("name"), warns, jeom_today or set())
-        c["risk_recheck"] = {
-            "checked_at": now.isoformat(timespec="seconds"),
-            "ok": True if ok_src else None,
-            "excl": excl, "warnings": wl,
-            "source": f"data/warnings.json updated_at {warnings_doc.get('updated_at')} · as_of {warnings_doc.get('as_of')}",
-        }
+    groups = [doc.get("candidates") or []]
+    if isinstance(doc.get("compare_group"), dict):
+        groups.append(doc["compare_group"].get("candidates") or [])
+    for grp in groups:
+        for c in grp:
+            excl, wl = [], []
+            if ok_src and screen_leaders is not None:
+                wl = list(warns.get(str(c["code"])) or [])
+                excl = screen_leaders.exclusions(str(c["code"]), c.get("name"), warns, jeom_today or set())
+            c["risk_recheck"] = {
+                "checked_at": now.isoformat(timespec="seconds"),
+                "ok": True if ok_src else None,
+                "excl": excl, "warnings": wl,
+                "source": f"data/warnings.json updated_at {warnings_doc.get('updated_at')} · as_of {warnings_doc.get('as_of')}",
+            }
 
 
 def _upsert_record(records, rec):
@@ -878,12 +1253,24 @@ def _apply_candidate_result(cand, res, records, now):
 
 def _update_candidates(doc, now, records, get_bars):
     """현재 D 후보들의 D+1 상태를 갱신."""
-    d_next = doc.get("d_next")
+    _update_candidate_list(doc.get("candidates") or [], doc.get("d_next"), now, records, get_bars)
+
+
+def _update_candidate_list(cands, d_next, now, records, get_bars):
+    """후보 목록의 D+1 상태를 갱신 (메인 후보군·비교군 공통 — 같은 P→Q→R 규칙)."""
     if not d_next:
         return
     today = now.date().isoformat()
-    for cand in doc.get("candidates") or []:
+    for cand in cands:
         rr = cand.get("risk_recheck") or {}
+        if cand.get("data_status") == "missing_data":
+            # 자료 부족(등락률·거래대금·일봉 없음)은 '조건 미달'과 구분해 판정을 보류한다.
+            cand.update({"status": "insufficient", "status_label": STATUS_LABEL["insufficient"],
+                         "status_text": TXT_INSUFF,
+                         "detail": cand.get("detail") or "일봉 20개 미만으로 5·10·20일선을 계산할 수 없습니다 (자료 부족).",
+                         "levels": None, "phase": {"P": None, "Q": None, "R": None},
+                         "evaluated_at": now.isoformat(timespec="seconds")})
+            continue
         if rr.get("ok") is None:
             cand.update({"status": "insufficient", "status_label": STATUS_LABEL["insufficient"],
                          "status_text": TXT_INSUFF, "detail": "위험 지정 자료(warnings.json)가 없어 판정을 보류합니다.",
@@ -974,6 +1361,25 @@ def _finalize(doc, records, now):
     doc["counts"] = counts
 
 
+def _finalize_compare(cmp, now):
+    """비교군 요약 — 메인 후보군 counts·stats 는 건드리지 않는다 (별도 dict)."""
+    sc = {k: 0 for k in STATUS_LABEL}
+    for c in cmp.get("candidates") or []:
+        sc[c.get("status", "waiting")] = sc.get(c.get("status", "waiting"), 0) + 1
+    cmp["status_counts"] = sc
+    st = _stats(cmp.get("records") or [])
+    cmp["stats"] = st
+    counts = dict(cmp.get("counts") or {})
+    counts.update({
+        "candidates": len(cmp.get("candidates") or []),
+        "records": len(cmp.get("records") or []),
+        "records_open": st["counts"]["보유"] + st["counts"]["미결"],
+    })
+    cmp["counts"] = counts
+    cmp["updated_at"] = now.isoformat(timespec="seconds")
+    return cmp
+
+
 # ================================================================ 스캔 · 자동 실행
 def latest_complete_bar_start(now):
     """오늘 완성된 정규장 60분봉 중 가장 늦게 시작한 봉의 시작 시각(ISO). 없으면 None.
@@ -1032,6 +1438,9 @@ def scan(now=None, fetch_minutes=None, daily_fetcher=None, save_file=True):
     records = list(doc.get("records") or [])
     warnings_doc = load(DATA / "warnings.json", {}) or {}
     golden_doc = load(DATA / "golden.json", {}) or {}
+    live_doc = load(DATA / "live.json", {}) or {}
+    market_all_doc = load(DATA / "market_all.json", {}) or {}
+    stocks = load(DATA / "stocks.json", []) or []
     try:
         import screen_leaders
         jeom_today = screen_leaders.daily_golden_traces(golden_doc)[1]
@@ -1051,23 +1460,51 @@ def scan(now=None, fetch_minutes=None, daily_fetcher=None, save_file=True):
     # 1) 기존 후보의 D+1 상태를 먼저 마무리 (새 D 로 넘어가기 전에 오늘 봉까지 반영)
     if doc.get("d_date") and doc.get("candidates") is not None:
         _update_candidates(doc, now, records, get_bars)
+        if isinstance(doc.get("compare_group"), dict) and doc["compare_group"].get("d_next"):
+            cmp0 = doc["compare_group"]
+            cmp0["records"] = list(cmp0.get("records") or [])
+            _update_candidate_list(cmp0.get("candidates") or [], cmp0.get("d_next"), now, cmp0["records"], get_bars)
 
     # 2) leaders.json 에 새 D 가 있으면 명단 새로 고정 (D 고정값을 다른 날 자료로 덮어쓰지 않는다)
     ld_date = str(leaders.get("as_of") or "")
     if ld_date and ld_date != doc.get("d_date") and ld_date > str(doc.get("d_date") or "") \
             and _should_accept_new_d(ld_date, now):
-        doc = _new_d_doc(leaders, now, old_records=records, daily_fetcher=daily_fetcher)
+        old_cmp = doc.get("compare_group") if isinstance(doc.get("compare_group"), dict) else {}
+        doc = _new_d_doc(leaders, now, old_records=records, daily_fetcher=daily_fetcher,
+                         old_compare_records=old_cmp.get("records"), capture_log=doc.get("capture_log"),
+                         jeom_today=jeom_today, live_doc=live_doc, market_all_doc=market_all_doc,
+                         warnings_doc=warnings_doc, stocks=stocks)
 
-    # 3) 현재 후보 상태 · 위험 재확인
+    # 3) 현재 후보 상태 · 위험 재확인 (메인 후보군 + v57 비교군 — 서로 분리된 목록·기록)
     if doc.get("d_date"):
         _recheck_risk(doc, warnings_doc, jeom_today, now)
         _update_candidates(doc, now, records, get_bars)
+        cmp = doc.get("compare_group")
+        if not isinstance(cmp, dict) or cmp.get("d_date") != doc.get("d_date"):
+            # v57 이전 저장본이거나 비교군이 비어 있으면 현재 D 의 정규장 저장값으로 채운다 (메인 후보군은 그대로)
+            doc["compare_group"] = _build_compare_group(
+                doc["d_date"], doc.get("d_next"), now, daily_fetcher=daily_fetcher, live_doc=live_doc,
+                market_all_doc=market_all_doc, warnings_doc=warnings_doc, stocks=stocks, jeom_today=jeom_today,
+                old_records=(cmp.get("records") if isinstance(cmp, dict) else None))
+            cmp = doc["compare_group"]
+        cmp["records"] = list(cmp.get("records") or [])
+        _update_candidate_list(cmp.get("candidates") or [], cmp.get("d_next"), now, cmp["records"], get_bars)
 
-    # 4) 보유·미결 기록 종료 감시
+    # 4) 보유·미결 기록 종료 감시 (메인 · 비교군 각자의 기록 목록에서 따로)
     _update_active_records(records, now, get_bars)
+    if isinstance(doc.get("compare_group"), dict):
+        _update_active_records(doc["compare_group"].get("records") or [], now, get_bars)
+
+    # 4-b) v57 장중 포착 이력 vs 현재 조건 유지 — 오늘 정규장 저장값이 있으면 갱신
+    try:
+        _update_capture(doc, now, live_doc=live_doc, market_all_doc=market_all_doc, stocks=stocks)
+    except Exception as e:  # noqa: BLE001
+        print(f"  [눌림510] 포착 이력 갱신 건너뜀: {str(e)[:120]}")
 
     doc["bar_marker"] = latest_complete_bar_start(now)
     _finalize(doc, records, now)
+    if isinstance(doc.get("compare_group"), dict):
+        _finalize_compare(doc["compare_group"], now)
     if save_file:
         save(OUT, doc, compact=True)
     return doc
@@ -1113,6 +1550,22 @@ def _report(doc):
     st = doc.get("stats") or {}
     if st.get("records_total"):
         print(f"  모의 기록 {st.get('records_total')}건 {st.get('counts')} · 비용 미반영 · 수익성 미검증")
+    cmp = doc.get("compare_group") or {}
+    if isinstance(cmp, dict) and cmp:
+        cc = cmp.get("counts") or {}
+        print(f"  [비교군 · 근사] {cmp.get('title')} · 후보 {cc.get('candidates', 0)} (자료 부족 {cc.get('candidates_missing_data', 0)}) · "
+              f"위험 제외 {cc.get('risk_excluded', 0)} · 조건 미달 {cc.get('below', 0)} · 시세 {cmp.get('quote_ts')} ({cmp.get('exchange')}) · 조회 {cmp.get('polled_at')}")
+        for x in cmp.get("candidates") or []:
+            lv = x.get("levels") or {}
+            chg = x.get("chg")
+            print(f"   [{x.get('status_label')}] {x.get('name')}({x.get('code')}) "
+                  + (f"{chg:+.2f}% · 거래대금 {(x.get('amt') or 0) / 1e8:,.0f}억 · " if chg is not None else "")
+                  + f"data {x.get('data_status')}" + (f" · E {lv.get('E'):,} S {lv.get('S'):,}" if lv else "")
+                  + f" — {x.get('status_text')}")
+    cap = doc.get("capture_log") or {}
+    if isinstance(cap, dict) and cap.get("entries"):
+        act = sum(1 for e in cap["entries"] if e.get("d_date") == cap.get("d_date") and e.get("active"))
+        print(f"  [포착 이력] {cap.get('d_date')} 항목 {len(cap['entries'])} · 현재 유지 {act} · 시세 기준 {cap.get('quote_ts')} · 조회 {cap.get('polled_at')}")
     print(f"  저장: {OUT.relative_to(DATA.parent)}")
 
 

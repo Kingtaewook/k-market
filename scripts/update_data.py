@@ -24,6 +24,7 @@ import requests
 
 sys.path.insert(0, str(Path(__file__).parent))
 from scoring import compute_themes, momentum  # noqa: E402
+from codes import code_bucket, is_stock_code, prepare_code  # noqa: E402
 import sources  # noqa: E402
 
 # 다른 출처(DART 공시·한국투자증권 뉴스)에서 모은 종목별 항목 — main() 에서 채움, news() 가 합쳐서 돌려줌
@@ -396,7 +397,7 @@ def fetch_groups(kind):
                 p += 1
         except Exception as e:
             print(f"  [{kind}] {gr['name']} 소속 종목 실패: {e}")
-        gr["codes"] = [c for c in codes if c.isdigit()]
+        gr["codes"] = [c for c in codes if is_stock_code(c)]  # v57: 영문 혼합 코드(0015S0) 포함
         return gr
 
     with ThreadPoolExecutor(6) as ex:
@@ -415,15 +416,15 @@ def load_listing():
         df = fdr.StockListing("KRX")
         rows = []
         for _, r in df.iterrows():
-            code = str(r["Code"]).zfill(6)
-            if not code.isdigit():
+            code = prepare_code(r["Code"])  # v57: 숫자 6자리 + 영문 혼합 KRX 코드(0015S0·00680K 등)
+            if not is_stock_code(code):
                 continue
             rows.append([str(r["Name"]), code, str(r["Market"]), old_sector.get(code, "")])
             snap[code] = {"close": num(r.get("Close")), "chg": (num(r.get("ChagesRatio")) or 0) / 100,
                           "amount": num(r.get("Amount")), "marcap": (num(r.get("Marcap")) or 0) / 1e8}
         try:
             desc = fdr.StockListing("KRX-DESC")
-            sec = {str(r["Code"]).zfill(6): str(r.get("Sector") or "") for _, r in desc.iterrows()}
+            sec = {prepare_code(r["Code"]): str(r.get("Sector") or "") for _, r in desc.iterrows()}
             for row in rows:
                 row[3] = sec.get(row[1], row[3]) if sec.get(row[1], "nan") != "nan" else row[3]
         except Exception as e:
@@ -849,7 +850,8 @@ def main():
 
     # ---- 나머지 종목 재무: 평일마다 1/5씩 돌아가며 (1주일에 전 종목 한 바퀴)
     if not morning and now.weekday() < 5:
-        bucket = [r for r in listing if int(r[1]) % 5 == now.weekday() and r[1] not in watch]
+        # v57: 영문 혼합 코드는 int() 가 실패하므로 code_bucket (숫자 코드는 기존 int(code) % 5 와 동일)
+        bucket = [r for r in listing if code_bucket(r[1]) == now.weekday() and r[1] not in watch]
         print(f"재무 순환 수집: {len(bucket)}개 (그룹 {now.weekday()})")
         from concurrent.futures import ThreadPoolExecutor
 

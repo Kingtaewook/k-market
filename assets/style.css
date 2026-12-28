@@ -2151,3 +2151,28 @@ body { max-width: 100%; }
   .pb-dl > div { grid-template-columns: 88px minmax(0, 1fr); font-size: 12px; }
   .pb-co { font-size: 11.5px; }
 }
+
+/* ==============================================================   v57 (2026-12-29): 비교군(+12% · 500억↑ · 근사) · 장중 포착 이력
+   — v52 아이보리·딥 틸 토큰 그대로, 이모지 없이 */
+.pc-card { border-top: 3px solid var(--accent); }
+.pc-approx { display: inline-block; margin-left: 4px; padding: 1px 8px; border-radius: 999px; background: var(--warn-soft); color: var(--warn-ink); font-size: 11px; font-weight: 800; letter-spacing: 0; vertical-align: 2px; }
+.pc-tag { display: inline-block; padding: 1px 6px; border-radius: 999px; background: var(--warn-soft); color: var(--warn-ink); font-size: 10.5px; font-weight: 800; white-space: nowrap; }
+.pc-cond { margin: 0; font-size: 12.5px; color: var(--ink-2); line-height: 1.5; }
+.pc-cond b { color: var(--ink); font-weight: 800; }
+.pc-cond .muted { font-weight: 500; font-size: 11.5px; }
+.cap-card { border-top: 3px solid var(--line); }
+.cap-row { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; padding: 8px 2px; font-size: 12.5px; }
+.cap-row + .cap-row { border-top: 1px solid var(--line); }
+.cap-row b { font-size: 14px; font-weight: 800; }
+.cap-row .code { font-size: 11.5px; color: var(--ink-3); }
+.cap-meta { flex-basis: 100%; font-size: 11.5px; color: var(--ink-3); line-height: 1.5; }
+.cap-badge { display: inline-flex; align-items: center; padding: 2px 9px; border-radius: 999px; font-size: 11.5px; font-weight: 800; white-space: nowrap; }
+.cap-badge.on { background: var(--good-soft); color: var(--good); }
+.cap-badge.off { background: var(--surface-2); color: var(--ink-2); box-shadow: inset 0 0 0 1px var(--line); }
+.cap-badge.md { background: var(--warn-soft); color: var(--warn-ink); }
+.cap-row.is-md .cap-meta { color: var(--warn-ink); }
+.cap-other { margin: 10px 2px 0; font-size: 11.5px; }
+@media (max-width: 700px) {
+  .pc-cond { font-size: 12px; }
+  .cap-meta { font-size: 11px; }
+}

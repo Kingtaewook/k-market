@@ -293,7 +293,8 @@ Deno.serve(async (req) => {
     const full = force || hm % 5 === 0 || prev.date !== date;
     if (!full) return json({ ok: true, tick: true, fx: fx?.rate ?? null });
     const list: unknown[][] = await (await fetch(STOCKS_URL, { cache: "no-store" })).json();
-    const codes = list.map((r) => String(r[1])).filter((c) => /^\d{6}$/.test(c));
+    // v57: 숫자 6자리 + 영문 혼합 KRX 코드(페스카로 0015S0 · 우선주 00680K 등) — 첫 글자는 숫자
+    const codes = list.map((r) => String(r[1]).trim().toUpperCase()).filter((c) => /^[0-9][0-9A-Z]{5}$/.test(c));
     // 넥스트레이드는 일부 종목만 거래 → 안 오는 종목은 같은 날 직전 값 유지
     const rows: Record<string, (number | null)[]> = prev.date === date && nxt ? { ...(prev.rows || {}) } : {};
     const chunks: string[][] = [];

@@ -94,7 +94,7 @@ GitHub 자동 실행은 붐비면 몇 분 늦어질 수 있습니다.
 - 점수 = 4가지 조건 동시 충족 수(0~4). 기본 보기는 **「추천 · 1,000억↑ 2+」**(1,000억↑ 이면서 2개+ 충족)이고, `전체` · `2개+ 동시` · `슈팅` · `1,000억↑` · `보이벤토` · `초입 눌림` 칩으로 바꿔 볼 수 있습니다(선택은 `km-leaders-v1` 에 저장).
 - 정렬은 **점수 높은 순 → 1,000억↑ 우선 → 거래대금 큰 순**. 종목 줄에 점수 배지(`3/4`)와 충족 태그를 붙이고, 경고·스팩·점상 제외(1순위 필터)는 기본 ON 입니다.
 - 결과는 `data/leaders.json` — `scripts/screen_leaders.py` 가 계산하고, 장 마감 황금봉 검색(`scripts/screen_golden.py`, `G_MODE=close`)이 `golden.json` 을 저장한 뒤 같은 실행에서 이어 돈다(`G_LEADERS=0` 으로 끔). 단위 테스트: `python scripts/test_leaders_v55.py` · 스모크: `scripts/test_leaders_v55.js`.
-- 알려진 한계: 영문이 섞인 신형 종목코드(예: 페스카로 `0015S0`)는 `stocks.json` 생성 단계가 숫자 6자리 코드만 받아 수집 목록에 없어 포착되지 않습니다.
+- ~~알려진 한계: 영문이 섞인 신형 종목코드(예: 페스카로 `0015S0`)는 `stocks.json` 생성 단계가 숫자 6자리 코드만 받아 수집 목록에 없어 포착되지 않습니다.~~ → **v57(2026-12-29)에서 수정** — `scripts/codes.py` 의 `is_stock_code`(`^[0-9][0-9A-Z]{5}$`)로 109개 영문 혼합 코드를 수용.
 
 ## 5·10일선 눌림 | K-Market 모의 (v56 · 2026-12-29 · 감시 → 타점)
 
@@ -108,7 +108,15 @@ GitHub 자동 실행은 붐비면 몇 분 늦어질 수 있습니다.
 - **모의 기록**: 미체결 · 보유 · 목표 · 손실 · 기간 종료(진입일 포함 3거래일 정규장 종가) · 미결. 진입봉은 L≤S → 손실, L>S & C≥T 일 때만 진입봉 목표 인정. 이후 봉은 시가 갭하락/갭상승 → 시가 손실 / T 제한, 봉 안은 1분봉으로 순서 확인 후 같으면 S 우선. 중복 키 `{code}_{D_date}_{P_ts}_{Q_ts}_{R_ts}`.
 - **자동 실행**: 장중 `scripts/live_update.py` → `pullback510.collect_and_save_if_stale(now)` (45분 쿨다운, 단 60분봉 마감 정시+2분 뒤 새 봉이 아직 안 찍혔으면 쿨다운 무시), 장 마감 `scripts/update_data.py`(close) · `scripts/screen_golden.py`(close, leaders 저장 뒤) → `force=True`. 모두 try/except 로 기존 시세·황금봉·뉴스 갱신을 막지 않습니다(`G_PULLBACK=0` 으로 끔).
 - 결과는 `data/pullback.json` — `scripts/pullback510.py`. 단위 테스트: `python scripts/test_pullback.py` · 스모크: `scripts/test_pullback_v56.js`.
-- 알려진 한계: 영문 혼합 코드(예: 페스카로 `0015S0`)는 종목 목록에 없어 포착되지 않음 · 수익성 미검증 · 매수·매도 비용/세금 근거값 없어 `비용 미반영`.
+- ~~알려진 한계: 영문 혼합 코드(예: 페스카로 `0015S0`)는 종목 목록에 없어 포착되지 않음~~ → **v57(2026-12-29)에서 수정** · 수익성 미검증 · 매수·매도 비용/세금 근거값 없어 `비용 미반영`.
+
+## v57 (2026-12-29) — 영문 혼합 종목코드 · 비교군(+12%·500억↑) · 장중 포착 이력
+
+- **영문 혼합 종목코드**: KRX 신형 코드(페스카로 `0015S0`, 우선주 `00680K`·`03473K` 등)를 `scripts/codes.py` 의 `is_stock_code`(`^[0-9][0-9A-Z]{5}$` — 첫 글자 숫자, 나머지 5자리 숫자/영문 대문자)로 받는다. 이전 `\d{6}`/`isdigit()` 필터에 막혀 목록·시세·저장·검색에서 빠져 있던 **109종목**(2026-12-28 FinanceDataReader `StockListing("KRX")` 2,883개 중)이 들어왔다. 수정: `scripts/update_data.py`(목록·테마 코드·재무 순환 `code_bucket`), `scripts/sources.py`(DART 공시·KIS 뉴스), `assets/app.js`(종목 라우트·검색 소문자 코드·실시간 시세), `supabase/functions/kis-market`·`kis-quote`(소스만; Edge Function 재배포 필요). `0015S0` 실측: 네이버 siseJson 일봉·fchart 주봉/분봉·모바일 분봉 OHLC·marketValue 모두 정상(12/28 종가 13,220원 +26.39%, 거래대금 1,122억).
+- **비교군 `+12% · 500억↑ (근사)`**: `data/pullback.json` 의 `compare_group`(키 `wide_12_500`). 기존 5·10일선 눌림 메인 후보군(`candidates`/`rejected`/`near`/`records`)과 완전히 분리. D 정규장(KRX) 저장값(`live.json` 정규장 → 없으면 `market_all.json` 일봉 종가; NXT 시세는 쓰지 않음)에서 `등락률 ≥ +12% · 거래대금 ≥ 500억 원` → 같은 위험 필터(`screen_leaders.exclusions` → `excl` 빈 배열) → 같은 D+1 확정 60분봉 P→Q→R 규칙 · 별도 `records`/`stats`(미체결·미결·비용 미반영). 모든 계산에 `근사` 라벨. 2026-12-28 실측: 조건 충족 7(안랩 투자경고 제외 → **후보 6** — KH바텍·LS에코에너지·페스카로·GC메디아이·프로티나·마크로젠) · 조건 미달 2,768 · 메인 후보 1(미래에셋벤처투자) 변동 없음.
+- **장중 포착 이력 vs 현재 조건 유지**: `data/pullback.json` 의 `capture_log` — 항목마다 `first_seen_at`(시세 기준 시각) / `first_polled_at`(조회 시각) / `last_reentered_at` / `left_at` / `active` / `exchange`(KRX) / `data_status`(`ok`·`missing_data`). 최초 포착 시각은 다시 쓰지 않음, 이탈 후 재진입은 `last_reentered_at` 만 갱신, 같은 시세 기준 시각 반복 조회는 멱등, 자료가 없으면 이탈이 아니라 `missing_data`(조건 미달과 구분).
+- 화면 `#/entry`: `#pb-card` 아래 `#pb-compare`(비교군 — 근사 배지·후보 수·위험 제외·조건 미달·자료 부족) · `#pb-capture`(포착 이력/현재 유지 배지 · 시세 기준 시각 vs 조회 시각). 버전 v57(`?v=57` · `kmarket-v57`).
+- 테스트: `python scripts/test_v57.py` · 기존 `test_pullback.py`·`test_golden_filters.py`·`test_leaders_v55.py`·`test_entry_v50.py`·`test_pullback_v56.js`·`test_leaders_v55.js`.
 
 ## 섹터 검색기 (`#/sectors`)
 
@@ -163,10 +171,12 @@ GitHub 자동 실행은 붐비면 몇 분 늦어질 수 있습니다.
 | `data/leaders.json` | 주도주 근사 필터 (유추 기반 · 4조건 점수 0~4 · 장 마감 스냅샷) |
 | `scripts/screen_leaders.py` | 주도주 근사 필터 계산기 (+ 볼린저 20일·2배) |
 | `scripts/test_leaders_v55.py` · `test_leaders_v55.js` | 주도주 근사 필터 단위·스모크 테스트 |
-| `data/pullback.json` | 5·10일선 눌림 | K-Market 모의 — D 후보·탈락·근접·D+1 판정·모의 기록 (v56) |
+| `data/pullback.json` | 5·10일선 눌림 | K-Market 모의 — D 후보·탈락·근접·D+1 판정·모의 기록(v56) + `compare_group` 비교군 · `capture_log` 포착 이력(v57) |
 | `scripts/pullback510.py` | 5·10일선 눌림 모의 계산기 (D 명단 고정 · D+1 P→Q→R · 종료 감시) |
 | `scripts/test_pullback.py` · `test_pullback_v56.js` | 5·10일선 눌림 모의 단위·스모크 테스트 |
 | `data/stocks.json` | 전체 상장 종목 목록 |
+| `scripts/codes.py` | KRX 종목코드 검증 (숫자 6자리 + 영문 혼합 0015S0·00680K, v57) |
+| `scripts/test_v57.py` | v57 단위·정합성 테스트 (영문 코드·비교군·포착 이력) |
 | `scripts/update_data.py` | 수집 스크립트 |
 
 ## 계산 방식
