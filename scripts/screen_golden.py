@@ -520,6 +520,18 @@ def main():
         except Exception as e:  # noqa: BLE001
             print(f"[회원 전용 golden 저장] 실패: {e}")
 
+    # 주도주 근사 필터 (v55, 2026-12-28) — 장 마감 확정본(data/golden.json)을 저장한 뒤에만 다시 계산한다.
+    #   황금봉 검색과 같은 실행(close·full)에서 이어 돌아 별도 워크플로 없이 매일 갱신된다.
+    #   실패해도 황금봉 저장은 그대로 둔다. (G_LEADERS=0 으로 끌 수 있다)
+    if G_FILE and MODE == "close" and not FAST and os.environ.get("G_LEADERS", "1") == "1":
+        try:
+            import screen_leaders
+            doc = screen_leaders.build(fetch=True)
+            screen_leaders.save(doc)
+            screen_leaders.report(doc)
+        except Exception as e:  # noqa: BLE001
+            print(f"[주도주 근사 필터] 건너뜀(오류): {str(e)[:160]}")
+
 
 
 if __name__ == "__main__":

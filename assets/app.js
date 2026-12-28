@@ -297,6 +297,7 @@
     const latest = (auto.length ? auto : curated).slice(0, 5);
     return `${staleBanner()}${adminBanner()}
     ${homeTopHtml()}
+    ${leaderApproxCard()}
     ${indexCards()}
     ${briefCard()}
     ${heatmapCard()}
@@ -4425,6 +4426,85 @@
     </section>`;
   }
 
+  // ---- v55 (2026-12-28): 주도주 근사 필터 (유추 기반) — data/leaders.json ----
+  // 음봉의달인 「오늘의 주도주 검색식」 5일치 캡처 흐름에서 유추한 4가지 근사 조건과 동시 충족 점수(0~4)를 보여 준다.
+  // 공식 수식이 아니라 근사치다 — 계산은 scripts/screen_leaders.py 가 장 마감 뒤 data/leaders.json 으로 만든다.
+  //   슈팅(등락률 +12%↑ & 거래대금 500억↑) · 1,000억↑(당일 거래대금) · 보이벤토(최근 일봉 황금봉 흔적 + 볼린저 20일·2배 상단 돌파/근접)
+  //   · 초입 눌림(등락률 +5~15% & 거래대금 500억↑ 또는 60분봉 타점 도달/근접)
+  // 기본 보기(v55.1, 18:53 선택): 「추천 · 1,000억↑ 2+」 — 1,000억↑ 이면서 2개+ 충족 종목. 다른 칩으로 자유롭게 바꿔 볼 수 있다.
+  let LEADERS = null, leaderLimit = 30;
+  const LD_FILTERS = [["rec", "추천 (1,000억↑·2+)"], ["all", "전체"], ["two", "2개+ 동시"], ["shoot", "슈팅"], ["big", "1,000억↑"], ["buyvent", "보이벤토"], ["early", "초입 눌림"]];
+  const LD_TAG = {
+    shoot: { t: "슈팅", tip: "당일 등락률 +12%↑ & 당일 거래대금 500억↑" },
+    big: { t: "1,000억↑", tip: "당일 거래대금 1,000억↑" },
+    buyvent: { t: "보이벤토", tip: "최근 20거래일 일봉 황금봉 흔적 + 볼린저밴드(20일·2배) 상단 돌파 또는 3% 안 근접" },
+    early: { t: "초입 눌림", tip: "등락률 +5~15% & 거래대금 500억↑ 또는 60분봉 타점(3선 구간) 도달/근접" },
+  };
+  const LD_DEF = { f: "rec", excl: true };
+  const leaderOpt = () => { try { return { ...LD_DEF, ...JSON.parse(localStorage.getItem("km-leaders-v1") || "{}") }; } catch { return { ...LD_DEF }; } };
+  const leaderSet = (patch) => { try { localStorage.setItem("km-leaders-v1", JSON.stringify({ ...leaderOpt(), ...patch })); } catch {} leaderLimit = 30; rerender(); };
+  function leaderMatch(r, f) {
+    if (f === "all") return true;
+    if (f === "two") return r.score >= 2;
+    if (f === "rec") return (r.c || []).includes("big") && r.score >= 2;
+    return (r.c || []).includes(f);
+  }
+  function leaderWhy(r) {
+    const bits = [];
+    const chg = isNum(r.chg) ? `${r.chg > 0 ? "+" : ""}${r.chg.toFixed(2)}%` : "–";
+    bits.push(`등락률 ${chg} · 거래대금 ${bigWon(r.amt)}`);
+    if (r.gd) bits.push(`일봉 황금봉 ${r.gd.days === 0 ? "오늘" : `${r.gd.days}일 전`} ${Number(r.gd.vx).toFixed(1)}배`);
+    if (r.bb) bits.push(r.bb.gap >= 0 ? `볼린저 상단 +${(r.bb.gap * 100).toFixed(1)}% 돌파` : `볼린저 상단 ${(r.bb.gap * 100).toFixed(1)}% 근접`);
+    if ((r.early_src || []).includes("entry:reached")) bits.push("60분봉 타점 구간 도달");
+    else if ((r.early_src || []).includes("entry:near")) bits.push("60분봉 타점 근접");
+    return bits.join(" · ");
+  }
+  function leaderApproxCard() {
+    const head = `<div class="card-head"><div><h2>주도주 근사 필터 <span class="ld-basis">유추 기반</span></h2>
+      <div class="ld-sub">캡처 흐름을 바탕으로 만든 근사 기준이며 실제 외부 수식과는 다를 수 있습니다.</div></div>
+      ${LEADERS && typeof LEADERS === "object" && LEADERS.as_of ? `<span class="ld-date num">${esc(LEADERS.as_of)} 기준</span>` : ""}</div>`;
+    const L = LEADERS;
+    if (!L || L === false) return `<section class="card section ld-card" id="leader-card">${head}<div class="empty sm">불러오는 중…</div></section>`;
+    if (L === "none" || !Array.isArray(L.rows)) return `<section class="card section ld-card" id="leader-card">${head}<div class="empty sm">주도주 근사 필터 자료를 불러오지 못했어요. 장 마감 뒤 자동 갱신돼요.</div></section>`;
+    const o = leaderOpt(), rows = L.rows;
+    const kept = rows.filter((r) => o.excl === false || !(r.excl || []).length);
+    const nExcl = rows.length - kept.length;
+    const cnt = {}; LD_FILTERS.forEach(([k]) => { cnt[k] = kept.filter((r) => leaderMatch(r, k)).length; });
+    const hit = kept.filter((r) => leaderMatch(r, o.f));
+    const shown = hit.slice(0, leaderLimit);
+    const chip = (k, label, n, on) => `<a class="chip ${on ? "on" : ""}" data-ldf="${k}" href="javascript:void 0">${label} <b class="num">${n}</b></a>`;
+    const list = shown.map((r) => {
+      const q = ALL[r.code] || {}, px = isNum(q.close) ? q.close : r.close;
+      const chg = isNum(r.chg) ? r.chg : null;
+      const exclTags = (r.excl || []).map((x) => `<span class="ld-tag excl">제외 ${esc(x)}</span>`).join("");
+      return `<a class="ld-row${(r.excl || []).length ? " is-excl" : ""}" href="#/company/${esc(r.code)}" data-code="${esc(r.code)}">
+        ${logoMark(r.code, r.name)}
+        <div class="ld-b">
+          <div class="ld-t"><b>${esc(r.name)}</b><span class="ld-code num">${esc(r.code)}</span><span class="ld-score s${Math.max(0, Math.min(4, r.score))}" title="4가지 근사 조건 중 ${r.score}개 동시 충족">${r.score}/4</span>${(r.c || []).map((k) => `<span class="ld-tag ${esc(k)}" title="${esc(LD_TAG[k]?.tip || "")}">${esc(LD_TAG[k]?.t || k)}</span>`).join("")}${exclTags}</div>
+          <div class="ld-why">${esc(leaderWhy(r))}</div>
+        </div>
+        <div class="ld-r"><b class="num">${won(px)}</b><span class="num ${cls(isNum(chg) ? chg / 100 : null)}">${isNum(chg) ? `${chg > 0 ? "+" : ""}${chg.toFixed(2)}%` : "–"}</span></div>
+      </a>`;
+    }).join("");
+    const note = L.disclaimer ? esc(L.disclaimer) : "캡처 흐름을 바탕으로 만든 근사 기준이며 실제 외부 수식과는 다를 수 있습니다.";
+    return `<section class="card section ld-card" id="leader-card">
+      ${head}
+      <div class="sig-pills ld-pills"><span class="sig-lab">보기</span>${LD_FILTERS.map(([k, l]) => chip(k, l, cnt[k], o.f === k)).join("")}</div>
+      <div class="sig-pills sm ld-pills2"><span class="sig-lab">1순위 필터</span>
+        <a class="chip ${o.excl !== false ? "on" : ""}" data-ldexcl="1" href="javascript:void 0">경고·스팩·점상 제외 <b class="num">${nExcl}</b></a>
+      </div>
+      ${hit.length ? `<div class="ld-list">${list}</div>` : `<div class="empty sm">지금 이 기준에 맞는 종목이 없어요. 다른 칩을 눌러 보세요.</div>`}
+      ${hit.length > shown.length ? `<button type="button" class="btn sm ld-more" data-ldmore="1">더 보기 (남은 ${hit.length - shown.length}종목)</button>` : ""}
+      <p class="ld-note"><b>근사 기준</b> 슈팅 = 등락률 +12%↑ & 거래대금 500억↑ · 1,000억↑ = 당일 거래대금 1,000억↑ · 보이벤토 = 최근 20거래일 일봉 황금봉 흔적 + 볼린저밴드(20일·2배) 상단 돌파/3% 근접(일봉 시계열이 있는 종목만) · 초입 눌림 = 등락률 +5~15% & 거래대금 500억↑ 또는 60분봉 타점 구간 도달/근접.
+        점수는 4가지 조건 중 동시 충족 수(0~4)이고 <b>점수 높은 순 → 1,000억↑ 우선 → 거래대금 큰 순</b>으로 정렬해요. ${note} 참고용 정보이며 매수·매도 권유가 아니에요.</p>
+    </section>`;
+  }
+  function wireLeaders() {
+    document.querySelectorAll("[data-ldf]").forEach((a) => a.addEventListener("click", (e) => { e.preventDefault(); leaderSet({ f: a.dataset.ldf }); }));
+    document.querySelectorAll("[data-ldexcl]").forEach((a) => a.addEventListener("click", (e) => { e.preventDefault(); leaderSet({ excl: leaderOpt().excl === false }); }));
+    document.querySelector("[data-ldmore]")?.addEventListener("click", () => { leaderLimit += 30; rerender(); });
+  }
+
   // ---- 화면 조합: 오늘(홈) · 감시 · 복기 상단 ----
   function homeTopHtml() {
     const cands = topCandidates(3), sel = tcSelCode(), info = tcInfo(sel);
@@ -4539,6 +4619,11 @@
       ENTRY = false;
       getJSON("entry.json").then((j) => { ENTRY = j || "none"; rerender(); });
     }
+    // v55: 주도주 근사 필터 자료(홈 화면) — scripts/screen_leaders.py 가 장 마감 뒤 만든다
+    if (page === "home" && LEADERS === null) {
+      LEADERS = false;
+      getJSON("leaders.json").then((j) => { LEADERS = j || "none"; rerender(); });
+    }
     // v51: 오늘의 후보·선택 종목의 실제 종가 시계열(companies/*.json history·history_w)을 미니 스파크라인용으로 미리 읽어 둔다 (코드당 1회)
     if (ENTRY && typeof ENTRY === "object" && (page === "home" || page === "watch" || page === "routine" || page === "entry")) {
       const codes = new Set(topCandidates(3).map((c) => c.it.code));
@@ -4569,7 +4654,7 @@
     else html = pageHome();
     $app.innerHTML = subnavHtml(page) + html;
     wireSearch("home-q"); wireSearch("q"); wireSearch("cq"); wireInstall(); wireGate();
-    wireV51();
+    wireV51(); wireLeaders();
     if (page === "admin") wireAdmin();
     if (page === "alerts" && USER) wireAlerts();
     document.getElementById("sig-refresh")?.addEventListener("click", async () => { await loadSignals(true); SIGNAL_CAND = null; PURPLE = null; rerender(); });

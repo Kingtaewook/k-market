@@ -2006,3 +2006,46 @@ body { max-width: 100%; }
 .km-sp-tag { margin: 0; font-size: 11px; font-weight: 500; color: #878277; }
 @media (max-width: 420px) { .km-sp-main { font-size: 34px; } .km-sp-sub { font-size: 17px; } }
 @media (prefers-reduced-motion: reduce) { .km-splash { transition: none; } .km-sp-bar i { transition: none; } }
+
+/* ==============================================================   v55 (2026-12-28): 주도주 근사 필터 (유추 기반) — 홈 화면
+   — 음봉의달인 「오늘의 주도주 검색식」 5일치 캡처 흐름에서 유추한 4가지 근사 조건 + 동시 충족 점수(0~4)
+   — v52 아이보리·딥 틸 토큰 그대로 */
+.ld-card { padding: 18px 20px 16px; }
+.ld-basis { display: inline-block; margin-left: 6px; padding: 2px 8px; border-radius: 999px; background: var(--accent-soft); color: var(--accent-ink); font-size: 11px; font-weight: 800; letter-spacing: 0; vertical-align: 2px; }
+.ld-sub { margin-top: 3px; font-size: 12px; color: var(--ink-3); line-height: 1.5; }
+.ld-date { font-size: 12px; font-weight: 700; color: var(--ink-3); white-space: nowrap; align-self: flex-start; }
+.ld-pills { margin-bottom: 6px; }
+.ld-pills2 { margin-bottom: 10px; }
+.ld-list { display: grid; }
+.ld-row { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 11px; align-items: center; padding: 10px 6px; border-radius: 12px; border-top: 1px solid var(--line); }
+.ld-row:first-child { border-top: 0; }
+.ld-row:hover { background: var(--surface-2); }
+.ld-row.is-excl { opacity: .72; }
+.ld-b { min-width: 0; display: grid; gap: 3px; }
+.ld-t { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 6px; min-width: 0; }
+.ld-t b { font-size: 14.5px; font-weight: 800; letter-spacing: -.02em; color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+.ld-code { font-size: 11.5px; color: var(--ink-3); font-weight: 600; }
+.ld-score { display: inline-flex; align-items: center; justify-content: center; min-width: 34px; padding: 2px 7px; border-radius: 8px; font-size: 12px; font-weight: 800; font-variant-numeric: tabular-nums; background: var(--surface-2); color: var(--ink-2); box-shadow: inset 0 0 0 1px var(--line); }
+.ld-score.s4, .ld-score.s3 { background: var(--accent); color: #FFFDF9; box-shadow: none; }
+.ld-score.s2 { background: var(--accent-soft); color: var(--accent-ink); box-shadow: none; }
+.ld-tag { display: inline-flex; align-items: center; padding: 2px 7px; border-radius: 999px; font-size: 11px; font-weight: 700; white-space: nowrap; background: var(--surface-2); color: var(--ink-2); }
+.ld-tag.shoot { background: var(--up-soft); color: var(--up-ink); }
+.ld-tag.big { background: var(--accent-soft); color: var(--accent-ink); }
+.ld-tag.buyvent { background: var(--purple-soft); color: var(--purple-ink); }
+.ld-tag.early { background: var(--warn-soft); color: var(--warn-ink); }
+.ld-tag.excl { background: var(--up-soft); color: var(--up-ink); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--up) 30%, transparent); }
+.ld-why { font-size: 12px; color: var(--ink-2); line-height: 1.45; word-break: keep-all; }
+.ld-r { display: grid; text-align: right; gap: 0; }
+.ld-r b { font-size: 14.5px; font-weight: 800; letter-spacing: -.01em; }
+.ld-r span { font-size: 12px; font-weight: 700; }
+.ld-more { width: 100%; justify-content: center; margin-top: 8px; }
+.ld-note { margin: 12px 2px 0; font-size: 11.5px; line-height: 1.6; color: var(--ink-3); }
+.ld-note b { color: var(--ink-2); }
+@media (max-width: 700px) {
+  .ld-card { padding: 14px 13px 12px; }
+  .ld-date { font-size: 11px; }
+  .ld-row { gap: 8px; padding: 10px 2px; }
+  .ld-tag { font-size: 10.5px; padding: 2px 6px; }
+  .ld-r b { font-size: 13.5px; }
+  .ld-r span { font-size: 11.5px; }
+}
