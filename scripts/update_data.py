@@ -930,6 +930,13 @@ def main():
             screen_entry.collect_and_save_if_stale(now, force=True)
         except Exception as e:
             print(f"  [타점] 건너뜀(전체 갱신은 정상): {e}")
+        # ---- 5·10일선 눌림 | K-Market 모의 (v56) — D+1 마지막(15:00~15:30 짧은 봉 포함) 상태를 장 마감 뒤 확정.
+        #      새 D 명단은 이어 도는 screen_golden(close) 이 leaders.json 저장 뒤 다시 만든다.
+        try:
+            import pullback510
+            pullback510.collect_and_save_if_stale(now, force=True)
+        except Exception as e:
+            print(f"  [눌림510] 건너뜀(전체 갱신은 정상): {e}")
 
     if not morning:
         dates = [s.get("last_date") for s in stocks.values() if s.get("last_date")]

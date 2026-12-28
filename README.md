@@ -35,7 +35,7 @@ GitHub Pages로 무료 호스팅되고, GitHub Actions가 평일 16:20(KST)에 �
 | 09:05 ~ 15:35 (15분마다) | 전 종목 시세 → `data/live.json` (사이트는 5분마다 새 값 확인) + 🟡 황금봉(60분·5분) 검색 + 뉴스 종합·주요속보(마지막 수집 후 13분 지나면 새로 수집) |
 | 09:10 ~ 15:30 (5분마다 · 15분 주기와 안 겹치는 :10·:15·:25·:30·:40·:45·:55·:00) | ⚡ 황금봉 고속 스캔 — 🟣 보라봉 500억↑ ∪ 💰 거래대금 상위 50/500억↑ 종목만 다시 봄 (풀 밖 종목 줄은 그대로) |
 | 11:02 | 10초 브리핑 스냅샷 |
-| 15:47 | 장 마감 후 전체 갱신(시세·재무·뉴스·일지·알람) + 브리핑 + 🟡 일봉 황금봉 확정 → `data/golden.json` + 주도주 근사 필터 → `data/leaders.json` (v55) |
+| 15:47 | 장 마감 후 전체 갱신(시세·재무·뉴스·일지·알람) + 브리핑 + 🟡 일봉 황금봉 확정 → `data/golden.json` + 주도주 근사 필터 → `data/leaders.json` (v55) + 5·10일선 눌림 모의 → `data/pullback.json` (v56) |
 | 16:05 | 🟣 보라봉(최근 60거래일) 저장 |
 | 20:12 | 넥스트레이드(NXT) 마감 가격 + 브리핑 — 한국투자증권 키 필요 |
 
@@ -96,6 +96,20 @@ GitHub 자동 실행은 붐비면 몇 분 늦어질 수 있습니다.
 - 결과는 `data/leaders.json` — `scripts/screen_leaders.py` 가 계산하고, 장 마감 황금봉 검색(`scripts/screen_golden.py`, `G_MODE=close`)이 `golden.json` 을 저장한 뒤 같은 실행에서 이어 돈다(`G_LEADERS=0` 으로 끔). 단위 테스트: `python scripts/test_leaders_v55.py` · 스모크: `scripts/test_leaders_v55.js`.
 - 알려진 한계: 영문이 섞인 신형 종목코드(예: 페스카로 `0015S0`)는 `stocks.json` 생성 단계가 숫자 6자리 코드만 받아 수집 목록에 없어 포착되지 않습니다.
 
+## 5·10일선 눌림 | K-Market 모의 (v56 · 2026-12-29 · 감시 → 타점)
+
+전날(D) 강했던 종목을 골라 다음 거래일(D+1) 정규장 60분봉 세 개(P 눌림 → Q 반등 확인 → R 되돌림 한 번)로 모의 기록을 남기는 **검증용 규칙**입니다. 실제 주문·추가매수·신용·자동주문 없음. **보이벤토·주봉 핫핑크·128 원식은 미확인 · 수익성 미검증 · 비용 미반영.**
+
+- **D 명단 고정** (장 마감 뒤): `data/leaders.json` 에서 `excl` 빈 배열 · `buyvent` · 일봉 황금봉 흔적 `gd` · `bb.state == "break"`(볼린저 상단 이상 마감) · 거래대금 **500억↑** → D 정규장 종가 T 로 SMA5(B1)·SMA10(B2)·SMA20(B3) → `T > B1 > B2 > B3` → 완료 주만으로 5주선 상승(최소 6개 완료 주, 진행 중인 주 제외).
+- 통과 종목은 `candidates`, `break & 500억↑` 인데 정배열·5주선에서 떨어진 종목은 `rejected`, 볼린저 상단 3% 안(`near`)은 `near` 요약으로 접어 둡니다(화면 「탈락 사유 보기」).
+- **D+1 60분봉 P→Q→R** (실제 OHLC): 네이버 증권 모바일 분봉 API(`api.stock.naver.com/chart/domestic/item/{code}/minute`)의 실제 시·고·저·종을 씁니다(`ohlc_quality="actual"`). fchart 1분봉은 `f[1]·f[2]·f[3]` 이 모두 `null` 이라 종가만 있어 예비 경로에서 `approx`(근사)로만 두고 판정·통계에서 뺍니다.
+- 60분봉은 09:00~14:00 시작 봉(정규장 온전한 60분)만 P·Q·R 에 쓰고, 15:00~15:30 짧은 봉은 종료 감시에만 씁니다. 각 봉에 `start_ts`·`end_ts`·`is_complete`를 기록해 **14:22 에 14:00 봉을 쓰는 일을 막습니다**.
+- 규칙: 진입 전 완성봉 종가 < B2 → 제외 · **P** 첫 C<O & B2≤C≤B1 (E=P.high, S=P.low) · **Q** 다음 봉 C>O & C>E & L>S & H<T & (T−E)≥2(E−S) · **R** 다음 봉 하나만 E≤O<T & L<E 이면 E 에 가상 1주 (딱 닿으면 미체결).
+- **모의 기록**: 미체결 · 보유 · 목표 · 손실 · 기간 종료(진입일 포함 3거래일 정규장 종가) · 미결. 진입봉은 L≤S → 손실, L>S & C≥T 일 때만 진입봉 목표 인정. 이후 봉은 시가 갭하락/갭상승 → 시가 손실 / T 제한, 봉 안은 1분봉으로 순서 확인 후 같으면 S 우선. 중복 키 `{code}_{D_date}_{P_ts}_{Q_ts}_{R_ts}`.
+- **자동 실행**: 장중 `scripts/live_update.py` → `pullback510.collect_and_save_if_stale(now)` (45분 쿨다운, 단 60분봉 마감 정시+2분 뒤 새 봉이 아직 안 찍혔으면 쿨다운 무시), 장 마감 `scripts/update_data.py`(close) · `scripts/screen_golden.py`(close, leaders 저장 뒤) → `force=True`. 모두 try/except 로 기존 시세·황금봉·뉴스 갱신을 막지 않습니다(`G_PULLBACK=0` 으로 끔).
+- 결과는 `data/pullback.json` — `scripts/pullback510.py`. 단위 테스트: `python scripts/test_pullback.py` · 스모크: `scripts/test_pullback_v56.js`.
+- 알려진 한계: 영문 혼합 코드(예: 페스카로 `0015S0`)는 종목 목록에 없어 포착되지 않음 · 수익성 미검증 · 매수·매도 비용/세금 근거값 없어 `비용 미반영`.
+
 ## 섹터 검색기 (`#/sectors`)
 
 - 네이버 테마(약 265개)·업종(약 79개)과 소속 종목을 평일 16:20에 새로 받아옵니다 → `data/groups.json`
@@ -149,6 +163,9 @@ GitHub 자동 실행은 붐비면 몇 분 늦어질 수 있습니다.
 | `data/leaders.json` | 주도주 근사 필터 (유추 기반 · 4조건 점수 0~4 · 장 마감 스냅샷) |
 | `scripts/screen_leaders.py` | 주도주 근사 필터 계산기 (+ 볼린저 20일·2배) |
 | `scripts/test_leaders_v55.py` · `test_leaders_v55.js` | 주도주 근사 필터 단위·스모크 테스트 |
+| `data/pullback.json` | 5·10일선 눌림 | K-Market 모의 — D 후보·탈락·근접·D+1 판정·모의 기록 (v56) |
+| `scripts/pullback510.py` | 5·10일선 눌림 모의 계산기 (D 명단 고정 · D+1 P→Q→R · 종료 감시) |
+| `scripts/test_pullback.py` · `test_pullback_v56.js` | 5·10일선 눌림 모의 단위·스모크 테스트 |
 | `data/stocks.json` | 전체 상장 종목 목록 |
 | `scripts/update_data.py` | 수집 스크립트 |
 

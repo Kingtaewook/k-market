@@ -3104,6 +3104,7 @@
   //   패턴 A: 일봉 5·10·20선 "안/위"에서 60분봉 황금봉 → 60분봉 RSI 과매도 + 스토캐스틱·MACD 골든크로스
   //   패턴 B: 일봉 20일선 "아래"에서 60분봉 RSI 과매도 + 반등 골든크로스
   let ENTRY = null, entryPat = "all", entryStat = "all";
+  let PULLBACK = null;   // v56: 「5·10일선 눌림 | K-Market 모의」 data/pullback.json
   const EN_ST = { trigger: "타점", near: "임박", watching: "대기", broken: "A 이탈", observe: "B 관찰" };
   function entryBadge(it) {
     const v = entryView(it);
@@ -3212,8 +3213,10 @@
     const head = `<div class="page-head"><div><h1>존(Zone) 포착 · 60분봉 매수 타점</h1><p class="lede">차트를 열기 전에 <b>3선 지지 구간(B1 ma5 · B2 ma10 · B3 ma20)</b>과 <b>현재가</b> 위치를 한 줄 미니 게이지로 보고, 60분봉 황금봉과 RSI·스토캐스틱·MACD가 만나는 자리를 찾아요. 참고용 정보이며 매수·매도 권유가 아니에요.</p></div>
       <div class="btn-row" style="margin-top:0"><a class="btn sm" href="#/history">알림 내역 →</a><a class="btn sm" href="#/golden">황금봉 →</a><button class="btn sm" id="en-refresh">새로고침</button></div></div>`;
     if (ENTRY === null) { ENTRY = false; getJSON("entry.json").then((j) => { ENTRY = j || "none"; rerender(); }); }
-    if (ENTRY === false) return head + `<div class="card empty">불러오는 중…</div>`;
-    if (!ENTRY || ENTRY === "none" || !Array.isArray(ENTRY.items)) return head + `<div class="card empty">아직 타점 자료가 없어요. 장중·장 마감 뒤 자동으로 채워져요.</div>`;
+    if (PULLBACK === null) { PULLBACK = false; getJSON("pullback.json").then((j) => { PULLBACK = j || "none"; rerender(); }); }
+    const pbHtml = pullbackCard();
+    if (ENTRY === false) return head + pbHtml + `<div class="card empty">불러오는 중…</div>`;
+    if (!ENTRY || ENTRY === "none" || !Array.isArray(ENTRY.items)) return head + pbHtml + `<div class="card empty">아직 타점 자료가 없어요. 장중·장 마감 뒤 자동으로 채워져요.</div>`;
     const E = ENTRY, P = E.params || {}, items = E.items || [], o = entryOpt();
     const pat = entryPat, stat = entryStat;
     const metaOf = new Map(items.map((it) => [it.code, entryMeta(it)]));
@@ -3251,7 +3254,7 @@
     const sumAmt = rows.reduce((a, it) => a + (metaOf.get(it.code).dayAmt || 0), 0);
     const chip = (attr, v, label, on) => `<a class="chip ${on ? "on" : ""}" ${attr}="${v}" href="javascript:void 0">${label}</a>`;
     const statCell = (k, label) => `<button type="button" class="en-cell ${k}${stat === k ? " on" : ""}" data-enstat="${k}" title="눌러서 이 상태만 보기"><span>${label}</span><b class="num">${pc[k] ?? 0}</b></button>`;
-    return head + `
+    return head + pbHtml + `
       <div class="card section en-sum">
         <div class="en-rule">현재 파라미터 <b>RSI ${P.rsi_period}(${P.rsi_oversold}) · Stoch ${P.stoch_k},${P.stoch_slow_k},${P.stoch_slow_d} · MACD ${P.macd_fast},${P.macd_slow},${P.macd_signal}</b> — 1차 표준값 · 일봉 5·10·20선 기준 · 60분봉 황금봉(거래량 ${P.gold_vx}배 · 시가대비 +${P.gold_rise}%↑) 최근 ${P.valid_days}거래일</div>
         <div class="sig-pills">
@@ -4464,8 +4467,9 @@
       <div class="ld-sub">캡처 흐름을 바탕으로 만든 근사 기준이며 실제 외부 수식과는 다를 수 있습니다.</div></div>
       ${LEADERS && typeof LEADERS === "object" && LEADERS.as_of ? `<span class="ld-date num">${esc(LEADERS.as_of)} 기준</span>` : ""}</div>`;
     const L = LEADERS;
-    if (!L || L === false) return `<section class="card section ld-card" id="leader-card">${head}<div class="empty sm">불러오는 중…</div></section>`;
-    if (L === "none" || !Array.isArray(L.rows)) return `<section class="card section ld-card" id="leader-card">${head}<div class="empty sm">주도주 근사 필터 자료를 불러오지 못했어요. 장 마감 뒤 자동 갱신돼요.</div></section>`;
+    const pbBanner = pullbackBanner();
+    if (!L || L === false) return `<section class="card section ld-card" id="leader-card">${head}${pbBanner}<div class="empty sm">불러오는 중…</div></section>`;
+    if (L === "none" || !Array.isArray(L.rows)) return `<section class="card section ld-card" id="leader-card">${head}${pbBanner}<div class="empty sm">주도주 근사 필터 자료를 불러오지 못했어요. 장 마감 뒤 자동 갱신돼요.</div></section>`;
     const o = leaderOpt(), rows = L.rows;
     const kept = rows.filter((r) => o.excl === false || !(r.excl || []).length);
     const nExcl = rows.length - kept.length;
@@ -4489,6 +4493,7 @@
     const note = L.disclaimer ? esc(L.disclaimer) : "캡처 흐름을 바탕으로 만든 근사 기준이며 실제 외부 수식과는 다를 수 있습니다.";
     return `<section class="card section ld-card" id="leader-card">
       ${head}
+      ${pbBanner}
       <div class="sig-pills ld-pills"><span class="sig-lab">보기</span>${LD_FILTERS.map(([k, l]) => chip(k, l, cnt[k], o.f === k)).join("")}</div>
       <div class="sig-pills sm ld-pills2"><span class="sig-lab">1순위 필터</span>
         <a class="chip ${o.excl !== false ? "on" : ""}" data-ldexcl="1" href="javascript:void 0">경고·스팩·점상 제외 <b class="num">${nExcl}</b></a>
@@ -4503,6 +4508,107 @@
     document.querySelectorAll("[data-ldf]").forEach((a) => a.addEventListener("click", (e) => { e.preventDefault(); leaderSet({ f: a.dataset.ldf }); }));
     document.querySelectorAll("[data-ldexcl]").forEach((a) => a.addEventListener("click", (e) => { e.preventDefault(); leaderSet({ excl: leaderOpt().excl === false }); }));
     document.querySelector("[data-ldmore]")?.addEventListener("click", () => { leaderLimit += 30; rerender(); });
+  }
+
+  // ---- v56 (2026-12-29): 「5·10일선 눌림 | K-Market 모의」 — data/pullback.json ----
+  // scripts/pullback510.py 가 장 마감 뒤 D 후보(소수)를 고정하고, D+1 정규장 60분봉 P→Q→R 을 실제 OHLC 로 판정한다.
+  // 보이벤토·주봉 핫핑크·128 원식 미확인 · 수익성 미검증 · 실제 주문/추가매수/신용/자동주문 미지원.
+  const PB_STLABEL = { waiting: "대기", confirm: "반등 확인", excluded: "제외", insufficient: "자료 부족", review: "과거 복기" };
+  const PB_RECCLS = { "미체결": "miss", "보유": "hold", "목표": "target", "손실": "loss", "기간 종료": "period", "미결": "pending" };
+  const pbHm = (iso) => { const m = String(iso || "").match(/T(\d{2}:\d{2})/); return m ? m[1] : "–"; };
+  function pullbackBanner() {
+    const PB = PULLBACK;
+    const title = `<div class="pb-b-title"><b>5·10일선 눌림 | K-Market 모의</b></div>`;
+    if (PB === null || PB === false) return `<a class="card pb-banner" id="pb-banner" href="#/entry">${title}<span class="pb-b-go">불러오는 중…</span></a>`;
+    if (PB === "none" || !PB.counts) return `<a class="card pb-banner" id="pb-banner" href="#/entry">${title}<span class="pb-b-go">자료 없음 · 감시 → 타점 →</span></a>`;
+    const c = PB.counts || {};
+    return `<a class="card pb-banner" id="pb-banner" href="#/entry">
+      ${title}
+      <div class="pb-b-nums">
+        <span>통과 후보 <b class="num">${c.candidates ?? 0}개</b></span>
+        <span>근접 보류 <b class="num">${c.near ?? 0}개</b></span>
+        <span class="pb-b-d num">D ${esc(PB.d_date || "–")} → D+1 ${esc(PB.d_next || "–")}</span>
+      </div>
+      <span class="pb-b-go">감시 → 타점에서 보기 →</span>
+      <span class="pb-b-note">수익성 미검증 · 실제 주문/추가매수/신용 미지원</span>
+    </a>`;
+  }
+  function pullbackCard() {
+    const PB = PULLBACK;
+    const head = `<div class="card-head pb-head"><div><h2>5·10일선 눌림 | K-Market 모의</h2>
+      <p class="pb-lede">전날 강했던 종목이 쉬었다가 다시 힘을 내는지 봅니다. <b>보이벤토·주봉 핫핑크·128 원식 미확인 · 수익성 미검증 · 실제 주문/추가매수/신용/자동주문 미지원</b></p></div>
+      ${PB && typeof PB === "object" && PB.d_date ? `<span class="pb-date num">D ${esc(PB.d_date)} → D+1 ${esc(PB.d_next || "–")}</span>` : ""}</div>`;
+    if (PB === null || PB === false) return `<section class="card section pb-card" id="pb-card">${head}<div class="empty sm">불러오는 중…</div></section>`;
+    if (PB === "none" || !Array.isArray(PB.candidates)) return `<section class="card section pb-card" id="pb-card">${head}<div class="empty sm">5·10일선 눌림 모의 자료를 불러오지 못했어요. 장 마감 뒤 자동으로 채워져요.</div></section>`;
+    const cands = PB.candidates, rej = PB.rejected || [], near = PB.near || { count: 0, rows: [] };
+    const recs = PB.records || [], recByKey = {};
+    recs.forEach((r) => { recByKey[r.key] = r; });
+    const tile = (label, val, main) => `<div class="pb-tile${main ? " main" : ""}"><span>${label}</span><b class="num">${val}</b></div>`;
+    const item = (c) => {
+      const st = c.status || "waiting";
+      const lv = c.levels;
+      const rec = c.record_key ? (c.record || recByKey[c.record_key]) : null;
+      const P = (c.phase || {}).P, Q = (c.phase || {}).Q, R = (c.phase || {}).R;
+      const rr = c.risk_recheck || {};
+      const riskTxt = rr.ok === false || rr.ok == null ? "확인 불가" : ((rr.excl || []).length ? `제외 ${esc(rr.excl.join("·"))}` : "통과 (경고·스팩·점상 없음)");
+      const q = (b) => `O ${won(b.o)} / H ${won(b.h)} / L ${won(b.l)} / C ${won(b.c)}`;
+      return `<div class="pb-item st-${esc(st)}" data-pb-code="${esc(c.code)}">
+        <div class="pb-top">
+          ${logoMark(c.code, c.name)}
+          <div class="pb-nm"><b>${esc(c.name)}</b><span class="code num">${esc(c.code)}</span></div>
+          <span class="pb-status s-${esc(st)}">${esc(c.status_label || PB_STLABEL[st] || st)}</span>
+          ${rec ? `<span class="pb-rec rec-${esc(PB_RECCLS[rec.status] || "pending")}">모의 기록 · ${esc(rec.status)}</span>` : ""}
+          <a class="pb-co" href="#/company/${esc(c.code)}">차트 ›</a>
+        </div>
+        <p class="pb-reason">${esc(c.status_text || "")}</p>
+        ${c.detail ? `<p class="pb-detail">${esc(c.detail)}</p>` : ""}
+        <div class="pb-tiles">
+          ${tile("손절선 S", lv && isNum(lv.S) ? won(lv.S) : "–")}
+          ${tile("모의 진입가 E", lv && isNum(lv.E) ? won(lv.E) : "–", true)}
+          ${tile("전날 종가 · 목표 T", won(c.T))}
+        </div>
+        <div class="pb-rr">${lv && isNum(lv.E) && isNum(lv.S) ? `예상 이익폭 <b class="num">${won(lv.gain)}원</b> ÷ 예상 손실폭 <b class="num">${won(lv.loss)}원</b> = <b class="num">${Number(lv.rr).toFixed(2)}배</b> <span class="muted">· 비용 차감 전</span>` : `다음 확인 구간 <b class="num">${won(c.B2)}원</b>(10일선) ~ <b class="num">${won(c.B1)}원</b>(5일선) 사이에서 마감한 음봉을 기다립니다.`}</div>
+        <details class="pb-ev"><summary>근거 보기 · B1/B2/B3 · 5주선 · 거래대금 · 데이터 품질</summary>
+          <dl class="pb-dl">
+            <div><dt>D 날짜</dt><dd class="num">${esc(c.d_date || "–")} → D+1 ${esc(c.d_next || PB.d_next || "–")}</dd></div>
+            <div><dt>정규장 종가 T</dt><dd class="num">${won(c.T)}원</dd></div>
+            <div><dt>5일선 B1</dt><dd class="num">${won(c.B1)}원</dd></div>
+            <div><dt>10일선 B2</dt><dd class="num">${won(c.B2)}원</dd></div>
+            <div><dt>20일선 B3</dt><dd class="num">${won(c.B3)}원</dd></div>
+            <div><dt>5주선</dt><dd class="num">${won(c.w5_prev)} → ${won(c.w5_curr)}원 <span class="muted">(${esc(c.w5_prev_date || "–")} → ${esc(c.w5_curr_date || "–")} 완료 주)</span></dd></div>
+            <div><dt>거래대금</dt><dd class="num">${esc(bigWon(c.amt))} <span class="muted">(500억 원 이상)</span></dd></div>
+            <div><dt>일봉 기준</dt><dd>일봉 종가 SMA 5·10·20 고정 (60분봉 이평 아님)</dd></div>
+            <div><dt>위험 재확인</dt><dd>${riskTxt} <span class="muted">${esc(rr.source || "")}</span></dd></div>
+            <div><dt>데이터 품질</dt><dd>${c.data_quality === "actual" ? "실제 OHLC (네이버 1분봉 시·고·저)" : c.data_quality === "approx" ? "근사 데이터 (1분 종가)" : "–"}</dd></div>
+            <div><dt>원천 시각</dt><dd class="num">${esc(String(c.source_ts || "–").replace("T", " ").slice(0, 16))} <span class="muted">· ${esc(c.bars_source || "data/leaders.json · 정규장 종가")}</span></dd></div>
+            ${P ? `<div><dt>P 눌림 봉</dt><dd class="num">${esc(pbHm(P.ts))} · ${q(P)}</dd></div>` : ""}
+            ${Q ? `<div><dt>Q 반등 봉</dt><dd class="num">${esc(pbHm(Q.ts))} · ${q(Q)}</dd></div>` : ""}
+            ${R ? `<div><dt>R 되돌림 봉</dt><dd class="num">${esc(pbHm(R.ts))} · ${q(R)}</dd></div>` : ""}
+            ${rec ? `<div><dt>모의 기록</dt><dd>${esc(rec.status)}${rec.exit_reason ? " — " + esc(rec.exit_reason) : ""} · ${esc(rec.fees || "비용 미반영")}${isNum(rec.pnl_pct) ? ` · 수익률 ${rec.pnl_pct > 0 ? "+" : ""}${rec.pnl_pct}%` : ""}</dd></div>` : ""}
+          </dl>
+        </details>
+      </div>`;
+    };
+    const rejFold = (rej.length || near.count) ? `<details class="pb-fold" id="pb-rejected"><summary>탈락 사유 보기 <b class="num">${rej.length}</b> · 근접 보류(near) <b class="num">${near.count}</b></summary>
+      ${rej.length ? `<div class="pb-rejlist">${rej.map((r) => `<div class="pb-rejrow"><div class="pb-rejh"><b>${esc(r.name)}</b><span class="code num">${esc(r.code)}</span><span class="pb-rejrs">${esc(r.reason || "")}</span></div><div class="pb-rejd">${esc(r.detail || "")}</div><div class="pb-rejm num">T ${won(r.T)} · 5일선 ${won(r.B1)} · 10일선 ${won(r.B2)} · 20일선 ${won(r.B3)} · 5주선 ${won(r.w5_prev)} → ${won(r.w5_curr)} · 거래대금 ${esc(bigWon(r.amt))}</div></div>`).join("")}</div>` : ""}
+      ${near.count ? `<div class="pb-near"><div class="pb-near-h">상단 근접(near) 보류 <b class="num">${near.count}</b> — 볼린저 상단 3% 안에서 마감해 예비로 분리</div><div class="pb-nearlist">${(near.rows || []).map((r) => `<span class="pb-nearchip">${esc(r.name)} <span class="muted num">${esc(r.code)}</span></span>`).join("")}</div></div>` : ""}
+    </details>` : "";
+    const recFold = recs.length ? `<details class="pb-fold" id="pb-records"><summary>모의 기록 <b class="num">${recs.length}</b>건 · 미체결·보유·목표·손실·기간 종료·미결</summary>
+      <div class="pb-reclist">${recs.slice().reverse().map((r) => `<div class="pb-recrow"><b>${esc(r.name)}</b> <span class="code num">${esc(r.code)}</span> <span class="pb-rec rec-${esc(PB_RECCLS[r.status] || "pending")}">${esc(r.status)}</span> <span>${esc(r.exit_reason || "체결 후 보유")}</span> <span class="muted num">E ${won(r.E)} · S ${won(r.S)} · T ${won(r.T)} · ${esc(r.entry_date || "")}${isNum(r.pnl_pct) ? ` · ${r.pnl_pct > 0 ? "+" : ""}${r.pnl_pct}%` : ""} · ${esc(r.fees || "비용 미반영")}</span></div>`).join("")}</div>
+      <p class="muted pb-recnote">${esc((PB.stats || {}).note || "모의값 — 비용 미반영 · 수익성 미검증")}</p>
+    </details>` : "";
+    return `<section class="card section pb-card" id="pb-card">
+      ${head}
+      <div class="pb-sum"><span>통과 후보 <b class="num">${cands.length}개</b></span><span>탈락 <b class="num">${rej.length}</b></span><span>근접 보류 <b class="num">${near.count}</b></span><span class="muted num">${esc(PB.updated_at || "").replace("T", " ").slice(5, 16)} 갱신</span></div>
+      ${cands.length ? cands.map(item).join("") : `<div class="empty sm">통과 후보 <b>0개</b> — 다음 거래일 명단이 나오면 여기에 표시됩니다.</div>`}
+      ${rejFold}
+      ${recFold}
+      <p class="pb-note">상태와 별도로 <b>모의 기록</b>은 미체결 · 보유 · 목표 · 손실 · 기간 종료 · 미결로 구분해요. 실제 체결가·손실은 모의값과 다를 수 있고, 매수·매도 비용·세금 근거값이 없어 <b>비용 미반영</b>으로 표시합니다. 추가매수·신용·자동주문은 없습니다. 참고용 정보이며 매수·매도 권유가 아니에요.</p>
+    </section>`;
+  }
+  function wirePullback() {
+    // 접힘 아코디언(details)은 브라우저 기본 동작 — 추가 이벤트 없음. (새로고침 버튼만 연결)
+    document.getElementById("pb-refresh")?.addEventListener("click", () => { delete cache["pullback.json"]; PULLBACK = null; rerender(); });
   }
 
   // ---- 화면 조합: 오늘(홈) · 감시 · 복기 상단 ----
@@ -4624,6 +4730,11 @@
       LEADERS = false;
       getJSON("leaders.json").then((j) => { LEADERS = j || "none"; rerender(); });
     }
+    // v56: 「5·10일선 눌림 | K-Market 모의」 — 홈(주도주 근사 필터 요약 배너) · 감시→타점 섹션
+    if ((page === "home" || page === "entry") && PULLBACK === null) {
+      PULLBACK = false;
+      getJSON("pullback.json").then((j) => { PULLBACK = j || "none"; rerender(); });
+    }
     // v51: 오늘의 후보·선택 종목의 실제 종가 시계열(companies/*.json history·history_w)을 미니 스파크라인용으로 미리 읽어 둔다 (코드당 1회)
     if (ENTRY && typeof ENTRY === "object" && (page === "home" || page === "watch" || page === "routine" || page === "entry")) {
       const codes = new Set(topCandidates(3).map((c) => c.it.code));
@@ -4654,7 +4765,7 @@
     else html = pageHome();
     $app.innerHTML = subnavHtml(page) + html;
     wireSearch("home-q"); wireSearch("q"); wireSearch("cq"); wireInstall(); wireGate();
-    wireV51(); wireLeaders();
+    wireV51(); wireLeaders(); wirePullback();
     if (page === "admin") wireAdmin();
     if (page === "alerts" && USER) wireAlerts();
     document.getElementById("sig-refresh")?.addEventListener("click", async () => { await loadSignals(true); SIGNAL_CAND = null; PURPLE = null; rerender(); });

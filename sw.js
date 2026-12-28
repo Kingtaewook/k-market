@@ -1,6 +1,6 @@
 // 앱 껍데기는 캐시, 데이터는 항상 네트워크 우선 (오프라인이면 마지막 데이터)
-const CACHE = "kmarket-v55";
-const SHELL = ["./", "index.html", "assets/style.css?v=55", "assets/app.js?v=55", "assets/config.js?v=55", "manifest.webmanifest?v=55", "assets/icon-192.png?v=55", "assets/icon-512.png?v=55", "assets/icon-maskable-512.png?v=55", "assets/apple-touch-icon.png?v=55", "assets/splash-art-v53.webp?v=55", "assets/splash-art-v53.jpg?v=55"];
+const CACHE = "kmarket-v56";
+const SHELL = ["./", "index.html", "assets/style.css?v=56", "assets/app.js?v=56", "assets/config.js?v=56", "manifest.webmanifest?v=56", "assets/icon-192.png?v=56", "assets/icon-512.png?v=56", "assets/icon-maskable-512.png?v=56", "assets/apple-touch-icon.png?v=56", "assets/splash-art-v53.webp?v=56", "assets/splash-art-v53.jpg?v=56"];
 self.addEventListener("install", (e) => {
   // 설치할 때는 HTTP 캐시를 건너뛰고(reload) 새 껍데기를 담는다 — 배포 직후 옛 파일이 새 캐시에 들어가는 일 방지
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL.map((u) => new Request(u, { cache: "reload" })))).then(() => self.skipWaiting()));
@@ -26,7 +26,7 @@ self.addEventListener("push", (e) => {
   let d = {};
   try { d = e.data.json(); } catch { d = { title: "K-Market", body: e.data ? e.data.text() : "" }; }
   e.waitUntil(self.registration.showNotification(d.title || "K-Market", {
-    body: d.body || "", icon: "assets/icon-192.png?v=55", badge: "assets/icon-192.png?v=55", tag: d.tag || d.title, data: { url: d.url || "#/alerts" },
+    body: d.body || "", icon: "assets/icon-192.png?v=56", badge: "assets/icon-192.png?v=56", tag: d.tag || d.title, data: { url: d.url || "#/alerts" },
   }));
 });
 self.addEventListener("notificationclick", (e) => {

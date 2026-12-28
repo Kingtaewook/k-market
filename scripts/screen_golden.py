@@ -531,6 +531,14 @@ def main():
             screen_leaders.report(doc)
         except Exception as e:  # noqa: BLE001
             print(f"[주도주 근사 필터] 건너뜀(오류): {str(e)[:160]}")
+        # 5·10일선 눌림 | K-Market 모의 (v56) — leaders.json 저장 뒤 새 D 명단을 고정하고, 어제 D+1 기록을 마무리한다.
+        #   실패해도 황금봉·주도주 저장은 그대로. (G_PULLBACK=0 으로 끌 수 있다)
+        if os.environ.get("G_PULLBACK", "1") == "1":
+            try:
+                import pullback510
+                pullback510.collect_and_save_if_stale(dt.datetime.now(KST), force=True)
+            except Exception as e:  # noqa: BLE001
+                print(f"[눌림510] 건너뜀(오류): {str(e)[:160]}")
 
 
 

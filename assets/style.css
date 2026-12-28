@@ -2049,3 +2049,105 @@ body { max-width: 100%; }
   .ld-r b { font-size: 13.5px; }
   .ld-r span { font-size: 11.5px; }
 }
+
+/* ==============================================================   v56 (2026-12-29): 「5·10일선 눌림 | K-Market 모의」
+   — 홈(주도주 근사 필터) 요약 배너 + 감시→타점 섹션
+   — 첫 화면은 상태·이유·다음 확인 가격(E/S/T/손익비)만 크게, 근거·탈락 사유·모의 기록은 접어서 본다.
+   — v52 아이보리·딥 틸 토큰 그대로, 이모지 없이 */
+.pb-banner { display: grid; gap: 4px; padding: 12px 14px; margin: 10px 0 4px; border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 12px; background: var(--surface); color: var(--ink); }
+.pb-banner:hover { background: var(--accent-soft); }
+.pb-b-title { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.pb-b-title b { font-size: 14px; font-weight: 800; letter-spacing: -.02em; color: var(--ink); }
+.pb-mock { display: inline-block; padding: 1px 7px; border-radius: 999px; background: var(--warn-soft); color: var(--warn-ink); font-size: 10.5px; font-weight: 800; letter-spacing: 0; vertical-align: 1px; }
+.pb-b-nums { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; font-size: 13px; color: var(--ink-2); }
+.pb-b-nums b { font-size: 15px; font-weight: 800; color: var(--accent-ink); }
+.pb-b-d { font-size: 11.5px; color: var(--ink-3); font-weight: 600; }
+.pb-b-go { font-size: 12.5px; font-weight: 800; color: var(--accent-ink); }
+.pb-b-note { font-size: 11px; color: var(--ink-3); }
+
+.pb-card { padding: 18px 20px 16px; }
+.pb-head h2 { font-size: 18px; font-weight: 800; letter-spacing: -.02em; }
+.pb-lede { margin: 5px 0 0; font-size: 12px; line-height: 1.55; color: var(--ink-3); }
+.pb-lede b { color: var(--ink-2); font-weight: 700; }
+.pb-date { font-size: 12px; font-weight: 700; color: var(--ink-3); white-space: nowrap; align-self: flex-start; }
+.pb-sum { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: baseline; padding: 8px 12px; margin: 8px 0 10px; border-radius: 10px; background: var(--surface-2); font-size: 12.5px; color: var(--ink-2); }
+.pb-sum b { color: var(--ink); font-weight: 800; }
+.pb-item { border: 1px solid var(--line); border-radius: 14px; padding: 13px 14px 12px; background: var(--surface); display: grid; gap: 8px; }
+.pb-item + .pb-item { margin-top: 10px; }
+.pb-item.st-waiting { border-left: 4px solid var(--accent); }
+.pb-item.st-confirm { border-left: 4px solid var(--up); }
+.pb-item.st-excluded { border-left: 4px solid var(--ink-3); }
+.pb-item.st-insufficient { border-left: 4px solid var(--warn); }
+.pb-item.st-review { border-left: 4px solid var(--link); }
+.pb-top { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.pb-nm { display: flex; align-items: baseline; gap: 5px; min-width: 0; }
+.pb-nm b { font-size: 16px; font-weight: 800; letter-spacing: -.02em; }
+.pb-nm .code { font-size: 11.5px; color: var(--ink-3); }
+.pb-status { display: inline-flex; align-items: center; padding: 2px 9px; border-radius: 999px; font-size: 12px; font-weight: 800; white-space: nowrap; }
+.pb-status.s-waiting { background: var(--accent-soft); color: var(--accent-ink); }
+.pb-status.s-confirm { background: var(--up-soft); color: var(--up-ink); }
+.pb-status.s-excluded { background: var(--surface-2); color: var(--ink-2); box-shadow: inset 0 0 0 1px var(--line); }
+.pb-status.s-insufficient { background: var(--warn-soft); color: var(--warn-ink); }
+.pb-status.s-review { background: var(--down-soft); color: var(--down-ink); }
+.pb-rec { display: inline-flex; align-items: center; padding: 2px 9px; border-radius: 999px; font-size: 11.5px; font-weight: 800; white-space: nowrap; box-shadow: inset 0 0 0 1px var(--line); background: var(--surface-2); color: var(--ink-2); }
+.pb-rec.rec-hold { background: var(--accent-soft); color: var(--accent-ink); box-shadow: none; }
+.pb-rec.rec-target { background: var(--up-soft); color: var(--up-ink); box-shadow: none; }
+.pb-rec.rec-loss { background: var(--down-soft); color: var(--down-ink); box-shadow: none; }
+.pb-rec.rec-period { background: var(--warn-soft); color: var(--warn-ink); box-shadow: none; }
+.pb-rec.rec-miss, .pb-rec.rec-pending { background: var(--surface-2); color: var(--ink-2); }
+.pb-co { margin-left: auto; font-size: 12px; font-weight: 700; color: var(--link); white-space: nowrap; }
+.pb-reason { margin: 0; font-size: 15px; font-weight: 800; line-height: 1.45; color: var(--ink); letter-spacing: -.01em; }
+.pb-detail { margin: -4px 0 0; font-size: 12px; color: var(--ink-2); line-height: 1.5; }
+.pb-tiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.pb-tile { background: var(--surface-2); border-radius: 10px; padding: 9px 10px; display: grid; gap: 2px; min-width: 0; }
+.pb-tile span { font-size: 11px; color: var(--ink-3); font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.pb-tile b { font-size: 17px; font-weight: 800; letter-spacing: -.01em; color: var(--ink); white-space: nowrap; }
+.pb-tile.main { background: #173A36; }
+.pb-tile.main span { color: rgba(255, 253, 249, .72); }
+.pb-tile.main b { color: #FFFDF9; }
+.pb-rr { font-size: 12.5px; color: var(--ink-2); line-height: 1.5; margin: 0; }
+.pb-rr b { color: var(--ink); font-weight: 800; }
+.pb-ev, .pb-fold { border-top: 1px solid var(--line); padding-top: 8px; }
+.pb-ev summary, .pb-fold summary { cursor: pointer; font-size: 12.5px; font-weight: 800; color: var(--accent-ink); list-style: none; }
+.pb-ev summary::-webkit-details-marker, .pb-fold summary::-webkit-details-marker { display: none; }
+.pb-ev summary::before, .pb-fold summary::before { content: "▸ "; color: var(--ink-3); }
+.pb-ev[open] summary::before, .pb-fold[open] summary::before { content: "▾ "; }
+.pb-dl { display: grid; gap: 1px; margin: 8px 0 0; }
+.pb-dl > div { display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 8px; padding: 5px 2px; border-top: 1px dashed var(--line); font-size: 12.5px; }
+.pb-dl > div:first-child { border-top: 0; }
+.pb-dl dt { color: var(--ink-3); font-weight: 700; margin: 0; }
+.pb-dl dd { margin: 0; color: var(--ink); line-height: 1.5; word-break: break-word; }
+.pb-dl dd .muted { font-weight: 500; font-size: 11.5px; }
+.pb-fold { margin-top: 10px; }
+.pb-rejlist, .pb-reclist { display: grid; gap: 2px; margin-top: 8px; }
+.pb-rejrow { padding: 8px 2px; border-top: 1px solid var(--line); display: grid; gap: 2px; }
+.pb-rejrow:first-child { border-top: 0; }
+.pb-rejh { display: flex; align-items: baseline; gap: 6px; flex-wrap: wrap; }
+.pb-rejh b { font-size: 14px; font-weight: 800; }
+.pb-rejh .code { font-size: 11.5px; color: var(--ink-3); }
+.pb-rejrs { font-size: 12px; font-weight: 800; color: var(--warn-ink); }
+.pb-rejd { font-size: 13px; font-weight: 700; color: var(--ink); }
+.pb-rejm { font-size: 11.5px; color: var(--ink-3); line-height: 1.5; }
+.pb-near { margin-top: 10px; padding-top: 9px; border-top: 1px solid var(--line); }
+.pb-near-h { font-size: 12px; font-weight: 700; color: var(--ink-2); }
+.pb-near-h b { font-weight: 800; color: var(--ink); }
+.pb-nearlist { display: flex; flex-wrap: wrap; gap: 5px 6px; margin-top: 6px; }
+.pb-nearchip { display: inline-flex; align-items: center; gap: 4px; padding: 3px 8px; border-radius: 999px; background: var(--surface-2); font-size: 11.5px; font-weight: 600; color: var(--ink-2); }
+.pb-nearchip .num { font-size: 10.5px; }
+.pb-recrow { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; padding: 7px 2px; border-top: 1px solid var(--line); font-size: 12.5px; }
+.pb-recrow:first-child { border-top: 0; }
+.pb-recrow b { font-size: 13.5px; font-weight: 800; }
+.pb-recrow .code { font-size: 11px; color: var(--ink-3); }
+.pb-recnote { margin: 8px 0 0; font-size: 11.5px; line-height: 1.55; }
+.pb-note { margin: 12px 2px 0; font-size: 11.5px; line-height: 1.6; color: var(--ink-3); }
+.pb-note b { color: var(--ink-2); }
+@media (max-width: 700px) {
+  .pb-card { padding: 14px 13px 12px; }
+  .pb-head { flex-direction: column; gap: 4px; }
+  .pb-date { align-self: flex-start; font-size: 11px; }
+  .pb-tile b { font-size: 15px; }
+  .pb-tile span { font-size: 10.5px; }
+  .pb-reason { font-size: 14.5px; }
+  .pb-dl > div { grid-template-columns: 88px minmax(0, 1fr); font-size: 12px; }
+  .pb-co { font-size: 11.5px; }
+}

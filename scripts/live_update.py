@@ -229,6 +229,13 @@ def main():
         screen_entry.collect_and_save_if_stale(now)
     except Exception as e:
         print(f"[타점] 건너뜀(시세 갱신은 정상): {e}")
+    # 5·10일선 눌림 | K-Market 모의 (v56) — D 후보(소수)만 60분봉 확인.
+    # 정시+2분에 새 60분봉이 아직 안 찍혔으면 45분 쿨다운을 무시하고 즉시 스캔한다. 실패해도 시세 갱신은 그대로.
+    try:
+        import pullback510
+        pullback510.collect_and_save_if_stale(now)
+    except Exception as e:
+        print(f"[눌림510] 건너뜀(시세 갱신은 정상): {e}")
 
 
 if __name__ == "__main__":
