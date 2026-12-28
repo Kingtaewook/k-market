@@ -1075,6 +1075,49 @@
  "news": [
   {
    "date": "2026-12-28",
+   "time": "18:35",
+   "title": "28일, 기관 거래소에서 KODEX 레버리지(-4.78%), TIGER 배당커버드콜액티브(-2.54%) 등 순매도",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=28%EC%9D%BC%2C%20%EA%B8%B0%EA%B4%80%20%EA%B1%B0%EB%9E%98%EC%86%8C%EC%97%90%EC%84%9C%20KODEX%20%EB%A0%88%EB%B2%84%EB%A6%AC%EC%A7%80%28-4.78%25%29%2C%20TIGER%20%EB%B0%B0%EB%8B%B9%EC%BB%A4%EB%B2%84%EB%93%9C%EC%BD%9C%EC%95%A1%ED%8B%B0%EB%B8%8C%28-2.54%25%29%20%EB%93%B1%20",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "18:35",
+   "title": "28일, 거래소 외국인 순매수상위에 전기,전자 업종 6종목",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=28%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EC%88%98%EC%83%81%EC%9C%84%EC%97%90%20%EC%A0%84%EA%B8%B0%2C%EC%A0%84%EC%9E%90%20%EC%97%85%EC%A2%85%206%EC%A2%85%EB%AA%A9",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "17:28",
+   "title": "삼성SDI, 1.7조 적자 딛고 올해 흑자 전환 전망⋯ESS가 '효자'",
+   "source": "아이뉴스24",
+   "summary": "삼성SDI가 지난해 1조7000억원대 영업손실을 기록한 지 1년 만에 연간 흑자 전환에 성공할 전망이다. 전기차 시장의 성장세 둔화에 대응해 에너지저장장치(ESS)용 배터리 사업을 확대하고 인공지능(AI) 데이터센터 관련 고부가가치 제품 판매를...",
+   "url": "https://n.news.naver.com/mnews/article/031/0001087593",
+   "impact": "주의",
+   "auto": true
+  },
+  {
+   "date": "2026-12-28",
+   "time": "15:51",
+   "title": "코스피 외국인 순매수,도 상위20종목",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%8420%EC%A2%85%EB%AA%A9",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-28",
    "time": "10:55",
    "title": "1억원 이상 매수체결 상위 20 종목(코스피)",
    "source": "인포스탁",
@@ -1092,50 +1135,6 @@
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EB%B0%98%EB%8F%84%EC%B2%B4%EC%A3%BC%20%EC%95%BD%EC%84%B8%EC%97%90%205200%EC%84%A0%20%ED%95%98%ED%9A%8C%E2%80%A6%EC%99%B8%EA%B5%AD%EC%9D%B8%C2%B7%EA%B8%B0%EA%B4%80%20%EB%A7%A4%EC%88%98%EC%97%90%EB%8F%84%20%ED%95%98%EB%9D%BD",
    "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-28",
-   "time": "10:00",
-   "title": "[모닝 리포트] \"이차전지, 연말 계약 취소 우려 과도해 대형주 비중 확대 유효\"",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%AA%A8%EB%8B%9D%20%EB%A6%AC%ED%8F%AC%ED%8A%B8%5D%20%22%EC%9D%B4%EC%B0%A8%EC%A0%84%EC%A7%80%2C%20%EC%97%B0%EB%A7%90%20%EA%B3%84%EC%95%BD%20%EC%B7%A8%EC%86%8C%20%EC%9A%B0%EB%A0%A4%20%EA%B3%BC%EB%8F%84%ED%95%B4%20%EB%8C%80%ED%98%95%EC%A3%BC%20%EB%B9%84%EC%A4%91%20%ED%99%95%EB%8C%80%20%EC%9C%A0%ED%9A%A8%22",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-28",
-   "time": "09:08",
-   "title": "삼성SDI(006400) -2.34%, LG에너지솔루션 -1.03%, SK이노베이션 -0.98%",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1SDI%28006400%29%20-2.34%25%2C%20LG%EC%97%90%EB%84%88%EC%A7%80%EC%86%94%EB%A3%A8%EC%85%98%20-1.03%25%2C%20SK%EC%9D%B4%EB%85%B8%EB%B2%A0%EC%9D%B4%EC%85%98%20-0.98%25",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-28",
-   "time": "08:15",
-   "title": "이재용, 내달 2일 삼성 사장단 신년 만찬…경영전략 논의",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EC%9E%AC%EC%9A%A9%2C%20%EB%82%B4%EB%8B%AC%202%EC%9D%BC%20%EC%82%BC%EC%84%B1%20%EC%82%AC%EC%9E%A5%EB%8B%A8%20%EC%8B%A0%EB%85%84%20%EB%A7%8C%EC%B0%AC%E2%80%A6%EA%B2%BD%EC%98%81%EC%A0%84%EB%9E%B5%20%EB%85%BC%EC%9D%98",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-28",
-   "time": "07:32",
-   "title": "이재용, 새해 이튿날 사장단 만찬 소집…신년 경영메시지 주목",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EC%9E%AC%EC%9A%A9%2C%20%EC%83%88%ED%95%B4%20%EC%9D%B4%ED%8A%BF%EB%82%A0%20%EC%82%AC%EC%9E%A5%EB%8B%A8%20%EB%A7%8C%EC%B0%AC%20%EC%86%8C%EC%A7%91%E2%80%A6%EC%8B%A0%EB%85%84%20%EA%B2%BD%EC%98%81%EB%A9%94%EC%8B%9C%EC%A7%80%20%EC%A3%BC%EB%AA%A9",
-   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   }

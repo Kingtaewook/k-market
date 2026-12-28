@@ -1076,64 +1076,64 @@
  "news": [
   {
    "date": "2026-12-28",
-   "time": "13:30",
-   "title": "외국계 순매수,도 상위종목(코스피) 금액기준",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29%20%EA%B8%88%EC%95%A1%EA%B8%B0%EC%A4%80",
-   "impact": "긍정",
+   "time": null,
+   "title": "최대주주등소유주식변동신고서",
+   "source": "DART 공시",
+   "summary": "삼성물산",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800685",
+   "impact": "중립",
    "auto": true,
-   "kind": "뉴스"
+   "kind": "공시"
   },
   {
    "date": "2026-12-28",
-   "time": "11:25",
-   "title": "에버랜드 ‘먼작귀’ 겨울축제, 7일간 방문객 20% 증가",
-   "source": "헤럴드경제",
-   "summary": "삼성물산 리조트부문은 인기 캐릭터 ‘먼작귀(치이카와)’와 함께하는 겨울축제(사진) 개막 이후 일주일간 에버랜드 방문객이 전년 같은 기간보다 약 20% 늘었다고 28일 밝혔다. 에버랜드는 19일부터 먼작귀 지식재산(IP)과 협업한 겨울축제...",
-   "url": "https://n.news.naver.com/mnews/article/016/0002742282",
+   "time": "23:02",
+   "title": "치이카와 품은 에버랜드",
+   "source": "세계일보",
+   "summary": "삼성물산 에버랜드에 설치된 먼작귀(치이카와) 캐릭터 대형 조형물 앞에서 28일 관람객들이 기념사진을 찍고 있다. 삼성물산 리조트부문은 일본 웹툰 인기 캐릭터인 먼작귀와 컬래버레이션한 겨울축제를 통해 오픈 첫 주말 방문객이 전년 대비 약 20...",
+   "url": "https://n.news.naver.com/mnews/article/022/0004186452",
    "impact": "중립",
    "auto": true
   },
   {
    "date": "2026-12-28",
-   "time": "10:47",
-   "title": "호남에 첫 ‘래미안’ 들어서나… 광주 신가동 4718가구 재개발",
-   "source": "조선비즈",
-   "summary": "29일 삼성물산 시공사 선정 총회 철거 마치고도 3년째 착공 못 해 공사비 15.7% 올라 분담금 변수 광주 광산구 신가동에 4718가구 규모의 호남 첫 ‘래미안’ 아파트가 들어설 전망이다. 철거를 마치고도 3년째 첫 삽을 뜨지 못한 신가동 재개발...",
-   "url": "https://n.news.naver.com/mnews/article/366/0001214284",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-28",
-   "time": "09:21",
-   "title": "내일 배당락에 코스피 하락? 증권가 \"순환매에 대비할 때\"",
-   "source": "파이낸셜",
+   "time": "18:35",
+   "title": "28일, 거래소 외국인 순매도상위에 전기,전자 업종 4종목",
+   "source": "한국경제신문",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%82%B4%EC%9D%BC%20%EB%B0%B0%EB%8B%B9%EB%9D%BD%EC%97%90%20%EC%BD%94%EC%8A%A4%ED%94%BC%20%ED%95%98%EB%9D%BD%3F%20%EC%A6%9D%EA%B6%8C%EA%B0%80%20%22%EC%88%9C%ED%99%98%EB%A7%A4%EC%97%90%20%EB%8C%80%EB%B9%84%ED%95%A0%20%EB%95%8C%22",
+   "url": "https://search.naver.com/search.naver?where=news&query=28%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EB%8F%84%EC%83%81%EC%9C%84%EC%97%90%20%EC%A0%84%EA%B8%B0%2C%EC%A0%84%EC%9E%90%20%EC%97%85%EC%A2%85%204%EC%A2%85%EB%AA%A9",
    "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-28",
-   "time": "09:19",
-   "title": "외인·기관 ‘팔자’에 국내 증시 약보합?삼전·닉스 1%대↓",
-   "source": "이투데이",
+   "time": "18:35",
+   "title": "28일, 기관 거래소에서 SK하이닉스(-3.74%), 삼성전자(-2.72%) 등 순매수",
+   "source": "한국경제신문",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EC%9D%B8%C2%B7%EA%B8%B0%EA%B4%80%20%E2%80%98%ED%8C%94%EC%9E%90%E2%80%99%EC%97%90%20%EA%B5%AD%EB%82%B4%20%EC%A6%9D%EC%8B%9C%20%EC%95%BD%EB%B3%B4%ED%95%A9%3F%EC%82%BC%EC%A0%84%C2%B7%EB%8B%89%EC%8A%A4%201%25%EB%8C%80%E2%86%93",
-   "impact": "중립",
+   "url": "https://search.naver.com/search.naver?where=news&query=28%EC%9D%BC%2C%20%EA%B8%B0%EA%B4%80%20%EA%B1%B0%EB%9E%98%EC%86%8C%EC%97%90%EC%84%9C%20SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%28-3.74%25%29%2C%20%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%28-2.72%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EC%88%98",
+   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-28",
-   "time": "09:07",
-   "title": "대우건설(047040) -2.77%, GS건설 -2.59%, DL이앤씨 -0.98%, 삼성물산 -0.93%, IPARK현대산업개발 -0.73%",
-   "source": "인포스탁",
+   "time": "17:27",
+   "title": "hy·삼성물산 우수기업 선정",
+   "source": "한국경제",
+   "summary": "2026년 국가고객만족도(NCSI) 평가에서 우유·발효유 부문 29년 연속 1위를 차지한 hy는 소비자의 구매 편의를 높이는 데 집중하고 있다. 전국 1만1000여 명의 프레시 매니저 네트워크를 기반으로 한 사회공헌 활동도 확대하고 있다. 프레시 매니저는...",
+   "url": "https://n.news.naver.com/mnews/article/015/0005370519",
+   "impact": "긍정",
+   "auto": true
+  },
+  {
+   "date": "2026-12-28",
+   "time": "16:55",
+   "title": "\"내일이 두렵다\" 배당락일 기관 매물 와르르?...美 쿠바 공습 영향은",
+   "source": "머니투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%8C%80%EC%9A%B0%EA%B1%B4%EC%84%A4%28047040%29%20-2.77%25%2C%20GS%EA%B1%B4%EC%84%A4%20-2.59%25%2C%20DL%EC%9D%B4%EC%95%A4%EC%94%A8%20-0.98%25%2C%20%EC%82%BC%EC%84%B1%EB%AC%BC%EC%82%B0%20-0.93%25%2C",
+   "url": "https://search.naver.com/search.naver?where=news&query=%22%EB%82%B4%EC%9D%BC%EC%9D%B4%20%EB%91%90%EB%A0%B5%EB%8B%A4%22%20%EB%B0%B0%EB%8B%B9%EB%9D%BD%EC%9D%BC%20%EA%B8%B0%EA%B4%80%20%EB%A7%A4%EB%AC%BC%20%EC%99%80%EB%A5%B4%EB%A5%B4%3F...%E7%BE%8E%20%EC%BF%A0%EB%B0%94%20%EA%B3%B5%EC%8A%B5%20%EC%98%81%ED%96%A5%EC%9D%80",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
@@ -1144,6 +1144,12 @@
  "market": "KOSPI",
  "as_of": "2026-12-28",
  "disclosures": [
+  {
+   "date": "2026-12-28",
+   "title": "최대주주등소유주식변동신고서",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800685",
+   "impact": "중립"
+  },
   {
    "date": "2026-12-24",
    "title": "단일판매ㆍ공급계약체결",

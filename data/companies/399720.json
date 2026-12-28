@@ -1070,6 +1070,17 @@
  "news": [
   {
    "date": "2026-12-28",
+   "time": null,
+   "title": "주식등의대량보유상황보고서(일반)",
+   "source": "DART 공시",
+   "summary": "정규동",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000484",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-28",
    "time": "08:00",
    "title": "연말 폐장 앞둔 종목별 장세, 추가 투자 여력 확보하는 『씽크풀스탁론』",
    "source": "딜사이트",
@@ -1121,17 +1132,6 @@
    "url": "https://n.news.naver.com/mnews/article/030/0003496561",
    "impact": "중립",
    "auto": true
-  },
-  {
-   "date": "2026-12-14",
-   "time": "09:17",
-   "title": "가온칩스, 퓨리오사AI 3세대 AI 가속기 개발 참여…296억원",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B0%80%EC%98%A8%EC%B9%A9%EC%8A%A4%2C%20%ED%93%A8%EB%A6%AC%EC%98%A4%EC%82%ACAI%203%EC%84%B8%EB%8C%80%20AI%20%EA%B0%80%EC%86%8D%EA%B8%B0%20%EA%B0%9C%EB%B0%9C%20%EC%B0%B8%EC%97%AC%E2%80%A6296%EC%96%B5%EC%9B%90",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "399720",
@@ -1140,34 +1140,10 @@
  "as_of": "2026-12-28",
  "disclosures": [
   {
-   "date": "2026-12-15",
-   "title": "(주)가온칩스 주주명부폐쇄기간 또는 기준일 설정",
-   "id": 226989616
-  },
-  {
-   "date": "2026-12-10",
-   "title": "(주)가온칩스 (정정)단일판매ㆍ공급계약체결",
-   "id": 221106559
-  },
-  {
-   "date": "2026-12-03",
-   "title": "(주)가온칩스 추가상장(주식매수선택권행사)",
-   "id": 213362503
-  },
-  {
-   "date": "2026-10-08",
-   "title": "(주)가온칩스 단일판매ㆍ공급계약체결",
-   "id": 151278630
-  },
-  {
-   "date": "2026-10-02",
-   "title": "(주)가온칩스 자기주식취득 신탁계약 해지 결정",
-   "id": 147914481
-  },
-  {
-   "date": "2026-10-01",
-   "title": "(주)가온칩스 (정정)단일판매ㆍ공급계약체결",
-   "id": 146011783
+   "date": "2026-12-28",
+   "title": "주식등의대량보유상황보고서(일반)",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000484",
+   "impact": "중립"
   }
  ],
  "flows": [

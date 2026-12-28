@@ -1073,6 +1073,37 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-29",
+   "time": "07:00",
+   "title": "韓 가동 로봇 2026년 정점…HD현대·두산로보틱스 'AI 전환' 기회",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E9%9F%93%20%EA%B0%80%EB%8F%99%20%EB%A1%9C%EB%B4%87%202026%EB%85%84%20%EC%A0%95%EC%A0%90%E2%80%A6HD%ED%98%84%EB%8C%80%C2%B7%EB%91%90%EC%82%B0%EB%A1%9C%EB%B3%B4%ED%8B%B1%EC%8A%A4%20%27AI%20%EC%A0%84%ED%99%98%27%20%EA%B8%B0%ED%9A%8C",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "17:27",
+   "title": "\"연마도 AI가 알아서\"…에이전틱 샌딩 첫선",
+   "source": "매일경제",
+   "summary": "두산로보틱스, CES서 공개 엔비디아 로봇 솔루션 접목 두산로보틱스가 내년 1월 6~9일(현지시간) 미국 라스베이거스에서 열리는 'CES 2027'에서 엔비디아의 피지컬 인공지능(AI) 기술을 접목한 로봇 솔루션을 처음 선보인다. 숙련 엔지니어가 일일이...",
+   "url": "https://n.news.naver.com/mnews/article/009/0005783718",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-28",
+   "time": "17:21",
+   "title": "두산로보틱스, CES서 스스로 연마 작업하는 로봇 솔루션 첫 선",
+   "source": "이데일리",
+   "summary": "두산로보틱스가 엔비디아의 피지컬 인공지능(AI) 기술을 접목해 작업 대상 인식부터 작업 조건 설정, 품질 검증까지 스스로 수행하는 지능형 로봇 솔루션을 선보인다. 두산로보틱스가 CES 2027에서 엔비디아 쇼케이스(NVIDIA Showcase)에 참가해...",
+   "url": "https://n.news.naver.com/mnews/article/018/0006431812",
+   "impact": "중립",
+   "auto": true
+  },
+  {
    "date": "2026-12-28",
    "time": "15:48",
    "title": "두산로보틱스, CES서 '에이전틱 샌딩' 공개…엔비디아 피지컬 AI 접목",
@@ -1082,16 +1113,6 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-28",
-   "time": "15:13",
-   "title": "두산 연마 로봇, 엔비디아 AI 달고 CES 출격",
-   "source": "SBS Biz",
-   "summary": "두산로보틱스가 다음달 6∼9일 미국 라스베이거스에서 열리는 세계 최대 가전·IT 전시회 'CES 2027' 기간에 '엔비디아 쇼케이스'에 참가해 인공지능(AI) 에이전트 기반 로봇 설루션 '에이전틱 샌딩'(Agentic Sanding)을 처음 공개한다고 28일 밝혔습니다. 샌딩...",
-   "url": "https://n.news.naver.com/mnews/article/374/0000551672",
-   "impact": "중립",
-   "auto": true
   },
   {
    "date": "2026-12-28",
@@ -1111,27 +1132,6 @@
    "source": "머니투데이",
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%EB%91%90%EC%82%B0%EB%A1%9C%EB%B3%B4%ED%8B%B1%EC%8A%A4%2C%20CES%202027%EC%84%9C%20AI%20%EC%97%B0%EB%A7%88%20%EC%86%94%EB%A3%A8%EC%85%98%20%EA%B3%B5%EA%B0%9C",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-28",
-   "time": "14:35",
-   "title": "두산로보틱스, 엔비디아 손잡고 '자율 작업 로봇' 구현…CES서 첫 공개",
-   "source": "한경비즈니스",
-   "summary": "두산로보틱스가 엔비디아의 피지컬 AI 기술을 접목해 작업 대상 인식부터 연마 조건 설정, 품질 검증까지 스스로 수행하는 자율형 로봇 솔루션을 선보인다. 기존에 숙련 엔지니어가 담당하던 작업 조건 설정과 품질 관리까지 AI가 수행하는 것으로...",
-   "url": "https://n.news.naver.com/mnews/article/050/0000115005",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-28",
-   "time": "11:03",
-   "title": "두산로보틱스, 엔비디아 쇼케이스서 AI 연마 로봇 솔루션 공개한다",
-   "source": "컨슈머타임스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%91%90%EC%82%B0%EB%A1%9C%EB%B3%B4%ED%8B%B1%EC%8A%A4%2C%20%EC%97%94%EB%B9%84%EB%94%94%EC%95%84%20%EC%87%BC%EC%BC%80%EC%9D%B4%EC%8A%A4%EC%84%9C%20AI%20%EC%97%B0%EB%A7%88%20%EB%A1%9C%EB%B4%87%20%EC%86%94%EB%A3%A8%EC%85%98%20%EA%B3%B5%EA%B0%9C%ED%95%9C%EB%8B%A4",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"

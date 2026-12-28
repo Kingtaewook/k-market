@@ -287,7 +287,7 @@
  "name": "NHN",
  "market": "KOSPI",
  "tracked": true,
- "as_of": "2026-12-28",
+ "as_of": "2026-12-29",
  "history": [
   [
    "2025-12-18",
@@ -1497,6 +1497,17 @@
  "news": [
   {
    "date": "2026-12-28",
+   "time": "17:09",
+   "title": "국내 주요 클라우드 서비스 잇따른 보안 사고 발생...공공 클라우드 보안 비상",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B5%AD%EB%82%B4%20%EC%A3%BC%EC%9A%94%20%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C%20%EC%84%9C%EB%B9%84%EC%8A%A4%20%EC%9E%87%EB%94%B0%EB%A5%B8%20%EB%B3%B4%EC%95%88%20%EC%82%AC%EA%B3%A0%20%EB%B0%9C%EC%83%9D...%EA%B3%B5%EA%B3%B5%20%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C%20%EB%B3%B4%EC%95%88%20%EB%B9%84%EC%83%81",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-28",
    "time": "13:59",
    "title": "클라우드 잇단 해킹에 공공기관 불안…\"신원·접근관리 등 보안 강화해야\"",
    "source": "아시아 경제",
@@ -1546,17 +1557,6 @@
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%ED%95%98%EB%9D%BD%EB%A5%A0%20%EC%83%81%EC%9C%84%2020%EC%A2%85%EB%AA%A9%28%EC%A7%81%EC%A0%84%2030%EB%B6%84%20%EA%B8%B0%EC%A4%80%29",
    "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "09:28",
-   "title": "KB운용, RISE 코리아AI데이터센터 TOP10 ETF 출시",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=KB%EC%9A%B4%EC%9A%A9%2C%20RISE%20%EC%BD%94%EB%A6%AC%EC%95%84AI%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0%20TOP10%20ETF%20%EC%B6%9C%EC%8B%9C",
-   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   }

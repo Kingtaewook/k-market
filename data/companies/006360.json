@@ -1075,9 +1075,41 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-29",
+   "time": "05:40",
+   "title": "미분양 쌓인 지방…대형 건설사 공급 2년 새 최대 85% 급감",
+   "source": "뉴스1",
+   "summary": "대형 건설사들이 지방 주택사업 규모를 대폭 줄이고 있다. 현대건설과 현대엔지니어링의 지방 아파트 공급 물량은 2년 만에 80% 넘게 감소했다. 지방 부동산 경기 침체가 장기화하면서 미분양 위험을 최소화하기 위한 보수적인 사업 기조가...",
+   "url": "https://n.news.naver.com/mnews/article/421/0009369055",
+   "impact": "주의",
+   "auto": true
+  },
+  {
+   "date": "2026-12-28",
+   "time": "19:08",
+   "title": "코람코, 4조 춘천 AI 데이터센터 개발…NH·하나證 등 참여",
+   "source": "파이낸셜",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EB%9E%8C%EC%BD%94%2C%204%EC%A1%B0%20%EC%B6%98%EC%B2%9C%20AI%20%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0%20%EA%B0%9C%EB%B0%9C%E2%80%A6NH%C2%B7%ED%95%98%EB%82%98%E8%AD%89%20%EB%93%B1%20%EC%B0%B8%EC%97%AC",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "15:53",
+   "title": "코람코 컨소시엄, 4조 규모 춘천 AI데이터센터 개발한다 [시그널]",
+   "source": "서울경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EB%9E%8C%EC%BD%94%20%EC%BB%A8%EC%86%8C%EC%8B%9C%EC%97%84%2C%204%EC%A1%B0%20%EA%B7%9C%EB%AA%A8%20%EC%B6%98%EC%B2%9C%20AI%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0%20%EA%B0%9C%EB%B0%9C%ED%95%9C%EB%8B%A4%20%5B%EC%8B%9C%EA%B7%B8%EB%84%90%5D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-28",
    "time": "15:46",
-   "title": "역대급 정비사업 수주 따낸 GS건설…안전은 '경고등'",
+   "title": "역대급 정비사업 수주 따낸 GS건설…안전은 '숙제'",
    "source": "더팩트",
    "summary": "도시정비 수주 11조 돌파…창사 이래 최대 지난 24일 근로자 1명 자재에 깔려 사망 GS건설이 올해 도시정비사업에서 창사 이래 최대 실적을 기록한 가운데 현장 사망사고는 지속되고 있는 것으로 나타났다. 회사는 수주 규모가 커진 만큼 향후 현장...",
    "url": "https://n.news.naver.com/mnews/article/629/0000565782",
@@ -1104,38 +1136,6 @@
    "url": "https://n.news.naver.com/mnews/article/366/0001214391",
    "impact": "중립",
    "auto": true
-  },
-  {
-   "date": "2026-12-28",
-   "time": "14:05",
-   "title": "DK아시아 로열파크씨티, 12월 주거 커뮤니티 브랜드평판 1위 올라",
-   "source": "헤럴드경제",
-   "summary": "국내 주거 커뮤니티 브랜드평판 조사에서 DK아시아의 로열파크씨티가 1위를 차지했다. 롯데건설의 르엘과 대우건설의 푸르지오가 각각 2위와 3위에 이름을 올렸다. 한국기업평판연구소는 지난 11월 28일부터 12월 28일까지 국내 주거 커뮤니티...",
-   "url": "https://n.news.naver.com/mnews/article/016/0002742349",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-28",
-   "time": "09:07",
-   "title": "대우건설(047040) -2.77%, GS건설 -2.59%, DL이앤씨 -0.98%, 삼성물산 -0.93%, IPARK현대산업개발 -0.73%",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%8C%80%EC%9A%B0%EA%B1%B4%EC%84%A4%28047040%29%20-2.77%25%2C%20GS%EA%B1%B4%EC%84%A4%20-2.59%25%2C%20DL%EC%9D%B4%EC%95%A4%EC%94%A8%20-0.98%25%2C%20%EC%82%BC%EC%84%B1%EB%AC%BC%EC%82%B0%20-0.93%25%2C",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-28",
-   "time": "08:46",
-   "title": "코람코 컨소, 4조 규모 춘천 AI데이터센터 우선협상대상자 선정",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EB%9E%8C%EC%BD%94%20%EC%BB%A8%EC%86%8C%2C%204%EC%A1%B0%20%EA%B7%9C%EB%AA%A8%20%EC%B6%98%EC%B2%9C%20AI%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0%20%EC%9A%B0%EC%84%A0%ED%98%91%EC%83%81%EB%8C%80%EC%83%81%EC%9E%90%20%EC%84%A0%EC%A0%95",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "006360",

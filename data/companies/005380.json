@@ -287,7 +287,7 @@
  "name": "현대차",
  "market": "KOSPI",
  "tracked": true,
- "as_of": "2026-12-28",
+ "as_of": "2026-12-29",
  "history": [
   [
    "2025-12-18",
@@ -1472,64 +1472,66 @@
  ],
  "news": [
   {
-   "date": "2026-12-28",
-   "time": "15:49",
-   "title": "코스피, 개인 순매도에 2%대 급락…코스닥은 강보합",
-   "source": "아시아 경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EA%B0%9C%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EB%8F%84%EC%97%90%202%25%EB%8C%80%20%EA%B8%89%EB%9D%BD%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%20%EA%B0%95%EB%B3%B4%ED%95%A9",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-28",
-   "time": "15:49",
-   "title": "[단독] 현대차家 3세 신우진, 해비치 실장으로 재직…경영수업 본격화",
+   "date": "2026-12-29",
+   "time": "08:18",
+   "title": "中 전기차 캐나다 상륙…현대차·기아 '북미 방어선' 위협",
    "source": "뉴스핌",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%8B%A8%EB%8F%85%5D%20%ED%98%84%EB%8C%80%EC%B0%A8%E5%AE%B6%203%EC%84%B8%20%EC%8B%A0%EC%9A%B0%EC%A7%84%2C%20%ED%95%B4%EB%B9%84%EC%B9%98%20%EC%8B%A4%EC%9E%A5%EC%9C%BC%EB%A1%9C%20%EC%9E%AC%EC%A7%81%E2%80%A6%EA%B2%BD%EC%98%81%EC%88%98%EC%97%85%20%EB%B3%B8%EA%B2%A9%ED%99%94",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E4%B8%AD%20%EC%A0%84%EA%B8%B0%EC%B0%A8%20%EC%BA%90%EB%82%98%EB%8B%A4%20%EC%83%81%EB%A5%99%E2%80%A6%ED%98%84%EB%8C%80%EC%B0%A8%C2%B7%EA%B8%B0%EC%95%84%20%27%EB%B6%81%EB%AF%B8%20%EB%B0%A9%EC%96%B4%EC%84%A0%27%20%EC%9C%84%ED%98%91",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-28",
-   "time": "15:44",
-   "title": "[특징주] 연일 오르던 현대차그룹주, 실적우려속 동반 하락(종합)",
-   "source": "연합뉴스",
-   "summary": "세계 최대 가전·정보기술(IT) 전시회 'CES 2027' 개막을 앞두고 연일 강세를 보이던 현대차그룹주가 28일 동반 약세를 보였다. 이날 유가증권시장에서 현대차는 전장보다 4.75% 급락한 31만1천원으로 장을 마쳤다. 기아는 전장보다 2.33% 내린...",
-   "url": "https://n.news.naver.com/mnews/article/001/0016523794",
+   "date": "2026-12-29",
+   "time": "08:05",
+   "title": "다시 뛰는 전기차, 넓어진 선택지…2026 자동차업계 결산",
+   "source": "컨슈머타임스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%8B%A4%EC%8B%9C%20%EB%9B%B0%EB%8A%94%20%EC%A0%84%EA%B8%B0%EC%B0%A8%2C%20%EB%84%93%EC%96%B4%EC%A7%84%20%EC%84%A0%ED%83%9D%EC%A7%80%E2%80%A62026%20%EC%9E%90%EB%8F%99%EC%B0%A8%EC%97%85%EA%B3%84%20%EA%B2%B0%EC%82%B0",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "08:00",
+   "title": "현대모비스·트랜시스 새 수장, CES서 첫 행보…로봇·전동화 고객 넓힌다",
+   "source": "딜사이트",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%98%84%EB%8C%80%EB%AA%A8%EB%B9%84%EC%8A%A4%C2%B7%ED%8A%B8%EB%9E%9C%EC%8B%9C%EC%8A%A4%20%EC%83%88%20%EC%88%98%EC%9E%A5%2C%20CES%EC%84%9C%20%EC%B2%AB%20%ED%96%89%EB%B3%B4%E2%80%A6%EB%A1%9C%EB%B4%87%C2%B7%EC%A0%84%EB%8F%99%ED%99%94%20%EA%B3%A0%EA%B0%9D%20%EB%84%93%ED%9E%8C%EB%8B%A4",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "07:41",
+   "title": "[전날 애프터마켓] 대형주 추가 하락?SK하닉·현대차 5% 넘게 ‘뚝’",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%A0%84%EB%82%A0%20%EC%95%A0%ED%94%84%ED%84%B0%EB%A7%88%EC%BC%93%5D%20%EB%8C%80%ED%98%95%EC%A3%BC%20%EC%B6%94%EA%B0%80%20%ED%95%98%EB%9D%BD%3FSK%ED%95%98%EB%8B%89%C2%B7%ED%98%84%EB%8C%80%EC%B0%A8%205%25%20%EB%84%98%EA%B2%8C%20%E2%80%98%EB%9A%9D%E2%80%99",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "07:00",
+   "title": "실적 우려에 꺾인 현대차…반등 열쇠는 '로봇·SDV'",
+   "source": "뉴시스",
+   "summary": "'아틀라스 효과'를 타고 올랐던 현대차가 4분기 실적 부진 전망과 차익실현 매물에 밀려 하락하면서 내년 주가 향배에 관심이 쏠리고 있다. 29일 한국거래소에 따르면 전일 현대차는 1만5500원(4.75%) 내린 31만1000원에 거래를 마쳤다. 주가를...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014411144",
    "impact": "주의",
    "auto": true
   },
   {
-   "date": "2026-12-28",
-   "time": "15:28",
-   "title": "현대차, 박민우 사장 앞세워 AI 청사진 펼친다…'플레오스 27'에 빅테...",
-   "source": "뉴시스",
-   "summary": "현대자동차그룹이 내년 초 개발자 무대에서 자율주행과 피지컬 인공지능(AI) 전략을 공개한다. 글로벌 빅테크 출신 경영진이 전면에 배치돼 자율주행 기술 정체 우려 돌파에 나선다. 28일 업계에 따르면 현대차·기아와 포티투닷은 내년 2월 4일...",
-   "url": "https://n.news.naver.com/mnews/article/003/0014410261",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-28",
-   "time": "15:13",
-   "title": "연말 순매수 종목 대거 물갈이한 기관들…다시 담는 종목들 보니",
-   "source": "매일경제",
-   "summary": "이달 순매수 상위 20개 중 15개 교체 제약주서 발 빼고 현대차·삼성전기 담아 새해를 앞두고 국내 증시의 큰손인 기관의 투자 선호 종목에 변화가 감지되고 있어 투자자들의 이목을 끌고 있다. 이달 기관 순매수 상위 20개 종목 중 15개가 1~11월...",
-   "url": "https://n.news.naver.com/mnews/article/009/0005783588",
-   "impact": "긍정",
-   "auto": true
-  },
-  {
-   "date": "2026-12-28",
-   "time": "14:45",
-   "title": "깐깐해진 美 안전평가 뚫었다… 현대차그룹 18개 차종 수상 영예",
-   "source": "매일경제",
-   "summary": "현대차 7종 등 17개 모델 최고등급 전반적 평가기준 강화에도 최상위권 현대차그룹이 미국 고속도로 안전보험협회(IIHS)가 발표한 충돌 안전 평가 결과 글로벌 자동차 그룹 중 최다 선정 기록을 세웠다고 28일 밝혔다. 현대차그룹에 따르면...",
-   "url": "https://n.news.naver.com/mnews/article/009/0005783569",
+   "date": "2026-12-29",
+   "time": "06:05",
+   "title": "현대차, 美 충돌 안전평가 3년 연속 최다 수상",
+   "source": "세계일보",
+   "summary": "18개 차종 중 17종 ‘최고 등급’ 까다로워진 평가 기준에도 두각 전기·내연차 모두 안전성 합격점 현대자동차그룹이 미국의 대표적인 충돌 안전 평가에서 3년 연속 최다 수상 기록을 세우며 높은 안전성을 인정받았다. 현대차그룹은 28일...",
+   "url": "https://n.news.naver.com/mnews/article/022/0004186516",
    "impact": "중립",
    "auto": true
   }

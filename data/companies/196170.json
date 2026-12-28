@@ -1075,67 +1075,67 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-28",
-   "time": "14:20",
-   "title": "1억원 이상 매수체결 상위 20 종목(코스닥)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EC%88%98%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-28",
-   "time": "09:46",
-   "title": "코스피, 1% 안팎 하락세…코스닥은 상승 전환(종합)",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%201%25%20%EC%95%88%ED%8C%8E%20%ED%95%98%EB%9D%BD%EC%84%B8%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%20%EC%83%81%EC%8A%B9%20%EC%A0%84%ED%99%98%28%EC%A2%85%ED%95%A9%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-28",
-   "time": "09:05",
-   "title": "[AI MY 증시전망] 미 증시 훈풍에 반등 시도…연말 수급 공방 속 제한적 움직임",
+   "date": "2026-12-29",
+   "time": "08:19",
+   "title": "[AI MY 증시전망] 코스피, 반도체 부담에 눈치 보기…코스닥은 업종별 차별화",
    "source": "뉴스핌",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5BAI%20MY%20%EC%A6%9D%EC%8B%9C%EC%A0%84%EB%A7%9D%5D%20%EB%AF%B8%20%EC%A6%9D%EC%8B%9C%20%ED%9B%88%ED%92%8D%EC%97%90%20%EB%B0%98%EB%93%B1%20%EC%8B%9C%EB%8F%84%E2%80%A6%EC%97%B0%EB%A7%90%20%EC%88%98%EA%B8%89%20%EA%B3%B5%EB%B0%A9%20%EC%86%8D%20%EC%A0%9C%ED%95%9C%EC%A0%81%20%EC%9B%80%EC%A7%81%EC%9E%84",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5BAI%20MY%20%EC%A6%9D%EC%8B%9C%EC%A0%84%EB%A7%9D%5D%20%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EB%B6%80%EB%8B%B4%EC%97%90%20%EB%88%88%EC%B9%98%20%EB%B3%B4%EA%B8%B0%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%20%EC%97%85%EC%A2%85%EB%B3%84%20%EC%B0%A8%EB%B3%84%ED%99%94",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-28",
-   "time": "08:14",
-   "title": "'눈 주사' 부담 줄여라…국내 바이오업계, 황반변성 치료제 개발 경쟁",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%27%EB%88%88%20%EC%A3%BC%EC%82%AC%27%20%EB%B6%80%EB%8B%B4%20%EC%A4%84%EC%97%AC%EB%9D%BC%E2%80%A6%EA%B5%AD%EB%82%B4%20%EB%B0%94%EC%9D%B4%EC%98%A4%EC%97%85%EA%B3%84%2C%20%ED%99%A9%EB%B0%98%EB%B3%80%EC%84%B1%20%EC%B9%98%EB%A3%8C%EC%A0%9C%20%EA%B0%9C%EB%B0%9C%20%EA%B2%BD%EC%9F%81",
+   "time": null,
+   "title": "[기재정정]회사합병결정(종속회사의주요경영사항)",
+   "source": "DART 공시",
+   "summary": "알테오젠",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900746",
    "impact": "중립",
    "auto": true,
-   "kind": "뉴스"
+   "kind": "공시"
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-28",
+   "time": null,
+   "title": "[기재정정]주요사항보고서(회사합병결정)",
+   "source": "DART 공시",
+   "summary": "알테오젠",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000356",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-28",
+   "time": null,
+   "title": "[기재정정]증권신고서(합병)",
+   "source": "DART 공시",
+   "summary": "알테오젠",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000385",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-28",
    "time": "18:35",
-   "title": "24일, 기관 코스닥에서 제논(+185.63%), 루닛(-24.22%) 등 순매도",
+   "title": "28일, 코스닥 기관 순매수상위에 일반전기전자 업종 4종목",
    "source": "한국경제신문",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=24%EC%9D%BC%2C%20%EA%B8%B0%EA%B4%80%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EC%A0%9C%EB%85%BC%28%2B185.63%25%29%2C%20%EB%A3%A8%EB%8B%9B%28-24.22%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EB%8F%84",
-   "impact": "주의",
+   "url": "https://search.naver.com/search.naver?where=news&query=28%EC%9D%BC%2C%20%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EA%B8%B0%EA%B4%80%20%EC%88%9C%EB%A7%A4%EC%88%98%EC%83%81%EC%9C%84%EC%97%90%20%EC%9D%BC%EB%B0%98%EC%A0%84%EA%B8%B0%EC%A0%84%EC%9E%90%20%EC%97%85%EC%A2%85%204%EC%A2%85%EB%AA%A9",
+   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-28",
    "time": "18:35",
-   "title": "24일, 외국인 코스닥에서 지니언스(+13.98%), 보로노이(-3.30%) 등 순매수",
+   "title": "28일, 외국인 코스닥에서 안랩(+14.53%), 로보티즈(+7.91%) 등 순매수",
    "source": "한국경제신문",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=24%EC%9D%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EC%A7%80%EB%8B%88%EC%96%B8%EC%8A%A4%28%2B13.98%25%29%2C%20%EB%B3%B4%EB%A1%9C%EB%85%B8%EC%9D%B4%28-3.30%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EC%88%98",
+   "url": "https://search.naver.com/search.naver?where=news&query=28%EC%9D%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EC%95%88%EB%9E%A9%28%2B14.53%25%29%2C%20%EB%A1%9C%EB%B3%B4%ED%8B%B0%EC%A6%88%28%2B7.91%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EC%88%98",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
@@ -1147,34 +1147,22 @@
  "as_of": "2026-12-28",
  "disclosures": [
   {
-   "date": "2026-12-07",
-   "title": "(주)알테오젠 (정정)회사합병 결정(소규모합병)",
-   "id": 216846553
+   "date": "2026-12-28",
+   "title": "[기재정정]회사합병결정(종속회사의주요경영사항)",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900746",
+   "impact": "중립"
   },
   {
-   "date": "2026-11-27",
-   "title": "(주)알테오젠 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(상승)",
-   "id": 206007503
+   "date": "2026-12-28",
+   "title": "[기재정정]주요사항보고서(회사합병결정)",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000356",
+   "impact": "중립"
   },
   {
-   "date": "2026-11-26",
-   "title": "(주)알테오젠 투자판단 관련 주요경영사항(ALTB4 라이선스 계약 파트너사 MSD로부터 판매 마일스톤 수령 예정)",
-   "id": 203257828
-  },
-  {
-   "date": "2026-11-20",
-   "title": "(주)알테오젠 (정정)전환주식의 전환가액 조정",
-   "id": 197674029
-  },
-  {
-   "date": "2026-11-20",
-   "title": "(주)알테오젠 전환주식의 전환가액 조정",
-   "id": 197332527
-  },
-  {
-   "date": "2026-11-19",
-   "title": "(주)알테오젠 추가상장(주식매수선택권행사)",
-   "id": 195859913
+   "date": "2026-12-28",
+   "title": "[기재정정]증권신고서(합병)",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000385",
+   "impact": "중립"
   }
  ],
  "flows": [

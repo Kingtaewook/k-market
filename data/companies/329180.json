@@ -1076,13 +1076,24 @@
  "news": [
   {
    "date": "2026-12-28",
-   "time": "14:22",
-   "title": "100조 잠수함 시장, K-조선 새 성장 축 되나",
+   "time": "17:34",
+   "title": "선박 다음은 잠수함… K조선, 100조 시장 공략 나섰다",
    "source": "파이낸셜뉴스",
    "summary": "HD현대중공업과 한화오션이 잠수함을 앞세워 해양방산 수출 확대에 속도를 내고 있다. 상선 부문에서 두둑한 일감을 확보했지만 향후 선박 발주 둔화에 대비해 새로운 성장 축을 키우려는 것이다. HD현대중공업의 페루 잠수함 수출이 신호탄이 될...",
-   "url": "https://n.news.naver.com/mnews/article/014/0005625383",
+   "url": "https://n.news.naver.com/mnews/article/014/0005625531",
    "impact": "중립",
    "auto": true
+  },
+  {
+   "date": "2026-12-28",
+   "time": "14:20",
+   "title": "100조 잠수함 시장, K-조선 새 성장 축 되나",
+   "source": "파이낸셜",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=100%EC%A1%B0%20%EC%9E%A0%EC%88%98%ED%95%A8%20%EC%8B%9C%EC%9E%A5%2C%20K-%EC%A1%B0%EC%84%A0%20%EC%83%88%20%EC%84%B1%EC%9E%A5%20%EC%B6%95%20%EB%90%98%EB%82%98",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
   },
   {
    "date": "2026-12-28",
@@ -1123,17 +1134,6 @@
    "source": "뉴스핌",
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%22%EC%A4%91%EC%86%8C%20%EC%A1%B0%EC%84%A0%EC%82%AC%20%EC%82%B4%EB%A6%AC%EC%9E%90%22%E2%80%A6%EC%A0%95%EB%B6%80%2C%20%EC%9D%BC%EA%B0%90%20%EB%8A%98%EB%A6%AC%EA%B3%A0%20%EC%88%98%EC%B6%9C%EB%B3%B4%EC%A6%9D%201%EC%A1%B0%20%EC%A7%80%EC%9B%90",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-28",
-   "time": "10:15",
-   "title": "HD현대중공업·한화오션·HMM도 가세…부산 유엔해양총회 힘 보탠다",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=HD%ED%98%84%EB%8C%80%EC%A4%91%EA%B3%B5%EC%97%85%C2%B7%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98%C2%B7HMM%EB%8F%84%20%EA%B0%80%EC%84%B8%E2%80%A6%EB%B6%80%EC%82%B0%20%EC%9C%A0%EC%97%94%ED%95%B4%EC%96%91%EC%B4%9D%ED%9A%8C%20%ED%9E%98%20%EB%B3%B4%ED%83%A0%EB%8B%A4",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"

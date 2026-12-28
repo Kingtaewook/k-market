@@ -1071,11 +1071,33 @@
  "news": [
   {
    "date": "2026-12-28",
-   "time": "12:35",
-   "title": "신형 고속정 '참수리' 4척 진수",
+   "time": null,
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "source": "DART 공시",
+   "summary": "HJ중공업",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800724",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "17:23",
+   "title": "(주)에이치제이중공업 (정정)단일판매ㆍ공급계약체결",
+   "source": "거래소 공시",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EC%97%90%EC%9D%B4%EC%B9%98%EC%A0%9C%EC%9D%B4%EC%A4%91%EA%B3%B5%EC%97%85%20%28%EC%A0%95%EC%A0%95%29%EB%8B%A8%EC%9D%BC%ED%8C%90%EB%A7%A4%E3%86%8D%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD%EC%B2%B4%EA%B2%B0",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "16:19",
+   "title": "신형 참수리 고속정 5~8번함 진수식",
    "source": "뉴스1",
-   "summary": "= 해군과 방위사업청은 28일 오후 부산 영도 HJ중공업(097230) 조선소에서 국산 신형 참수리급 고속정(PKMR) 배치(Batch)-Ⅱ 5~8번함(참수리 236~239호) 진수식을 거행했다. 4척의 고속정은 내년 하반기에 순차적으로 해군에 인도될...",
-   "url": "https://n.news.naver.com/mnews/article/421/0009367764",
+   "summary": "= 28일 부산 영도 HJ중공업에서 신형 고속정(PKMR) Batch-Ⅱ 참수리-236·237·238·239호정의 진수식이 열리고 있다. 4척의 고속정은 내년 하반기에 순차적으로 해군에 인도될 예정이다. (해군 제공. 재판매 및 DB 금지) 2026.12.28/뉴스1",
+   "url": "https://n.news.naver.com/mnews/article/421/0009368432",
    "impact": "중립",
    "auto": true
   },
@@ -1092,17 +1114,6 @@
   },
   {
    "date": "2026-12-23",
-   "time": null,
-   "title": "[기재정정]단일판매ㆍ공급계약체결",
-   "source": "DART 공시",
-   "summary": "HJ중공업",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800827",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-12-23",
    "time": "18:31",
    "title": "\"협력사는 동반자\" HJ重, 상생으로 조선 경쟁력 높인다",
    "source": "파이낸셜뉴스",
@@ -1110,17 +1121,6 @@
    "url": "https://n.news.naver.com/mnews/article/014/0005623978",
    "impact": "중립",
    "auto": true
-  },
-  {
-   "date": "2026-12-23",
-   "time": "17:31",
-   "title": "(주)에이치제이중공업 (정정)단일판매ㆍ공급계약체결",
-   "source": "거래소 공시",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EC%97%90%EC%9D%B4%EC%B9%98%EC%A0%9C%EC%9D%B4%EC%A4%91%EA%B3%B5%EC%97%85%20%28%EC%A0%95%EC%A0%95%29%EB%8B%A8%EC%9D%BC%ED%8C%90%EB%A7%A4%E3%86%8D%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD%EC%B2%B4%EA%B2%B0",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
   },
   {
    "date": "2026-12-23",
@@ -1140,33 +1140,9 @@
  "as_of": "2026-12-28",
  "disclosures": [
   {
-   "date": "2026-12-23",
+   "date": "2026-12-28",
    "title": "[기재정정]단일판매ㆍ공급계약체결",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800827",
-   "impact": "긍정"
-  },
-  {
-   "date": "2026-12-23",
-   "title": "[기재정정]단일판매ㆍ공급계약체결",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800778",
-   "impact": "긍정"
-  },
-  {
-   "date": "2026-12-23",
-   "title": "[기재정정]단일판매ㆍ공급계약체결",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800772",
-   "impact": "긍정"
-  },
-  {
-   "date": "2026-12-23",
-   "title": "[기재정정]단일판매ㆍ공급계약체결",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800750",
-   "impact": "긍정"
-  },
-  {
-   "date": "2026-12-23",
-   "title": "단일판매ㆍ공급계약체결",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800150",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800724",
    "impact": "긍정"
   }
  ],
