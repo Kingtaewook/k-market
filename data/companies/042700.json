@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-17",
-   119900.0
-  ],
-  [
    "2025-12-18",
    116400.0
   ],
@@ -999,17 +995,21 @@
   [
    "2026-12-24",
    164600.0
+  ],
+  [
+   "2026-12-28",
+   158300.0
   ]
  ],
  "price": {
-  "close": 164600.0,
-  "r1m": 0.056482670089858855,
-  "r3m": -0.3226337448559671,
-  "pos52": 0.13127284812229978,
+  "close": 158300.0,
+  "r1m": -0.015547263681592094,
+  "r3m": -0.3206008583690987,
+  "pos52": 0.10557968593384565,
   "hi52": 426000.0,
-  "lo52": 125100.0,
-  "vol20": 634842.45,
-  "last_date": "2026-12-24"
+  "lo52": 126700.0,
+  "vol20": 621514.15,
+  "last_date": "2026-12-28"
  },
  "quarters": [
   {
@@ -1059,10 +1059,10 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 156884.0,
-  "per": 82.01,
-  "pbr": 19.98,
-  "dividend_yield": 0.0048,
+  "market_cap_eok": 150879.0,
+  "per": 78.87,
+  "pbr": 19.21,
+  "dividend_yield": 0.0049,
   "roe": 0.266,
   "debt_ratio": 0.1591,
   "op_margin": 0.5015999999999999,
@@ -1073,68 +1073,67 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-26",
-   "time": "12:00",
-   "title": "美 '中 반도체 수출규제'에 韓 긴장…산업부, 긴급 대응 나서",
-   "source": "뉴스핌",
+   "date": "2026-12-28",
+   "time": null,
+   "title": "기업설명회(IR)개최(안내공시)",
+   "source": "DART 공시",
+   "summary": "한미반도체",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800075",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "15:34",
+   "title": "한미반도체, 임직원 삼성생명 암보험 전액 지원",
+   "source": "지디넷코리아",
+   "summary": "한미반도체는 삼성생명과 '한미반도체 임직원 TOP단체암보험 전액 지원' 협약을 체결했다고 28일 밝혔다. 한미반도체는 \"삼성생명 TOP 단체암보험(삼성 단체보장보험 2602, 무배당)은 임직원이 암 진단과 치료 과정에서 겪을 수 있는 경제적 부담을...",
+   "url": "https://n.news.naver.com/mnews/article/092/0002451149",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-28",
+   "time": "14:41",
+   "title": "\"임직원 복리후생 진심\" 한미반도체, 암보험 전액 지원",
+   "source": "파이낸셜",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E7%BE%8E%20%27%E4%B8%AD%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%88%98%EC%B6%9C%EA%B7%9C%EC%A0%9C%27%EC%97%90%20%E9%9F%93%20%EA%B8%B4%EC%9E%A5%E2%80%A6%EC%82%B0%EC%97%85%EB%B6%80%2C%20%EA%B8%B4%EA%B8%89%20%EB%8C%80%EC%9D%91%20%EB%82%98%EC%84%9C",
+   "url": "https://search.naver.com/search.naver?where=news&query=%22%EC%9E%84%EC%A7%81%EC%9B%90%20%EB%B3%B5%EB%A6%AC%ED%9B%84%EC%83%9D%20%EC%A7%84%EC%8B%AC%22%20%ED%95%9C%EB%AF%B8%EB%B0%98%EB%8F%84%EC%B2%B4%2C%20%EC%95%94%EB%B3%B4%ED%97%98%20%EC%A0%84%EC%95%A1%20%EC%A7%80%EC%9B%90",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-26",
-   "time": "09:30",
-   "title": "\"20% 뛰었다\" 산타 찾아온 이 업종...반도체주는 울었다[김근희의 증시랩업]",
-   "source": "머니투데이",
+   "date": "2026-12-28",
+   "time": "14:30",
+   "title": "[IR일정] 한미반도체, Nomura@CES 2027",
+   "source": "IRGO",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%2220%25%20%EB%9B%B0%EC%97%88%EB%8B%A4%22%20%EC%82%B0%ED%83%80%20%EC%B0%BE%EC%95%84%EC%98%A8%20%EC%9D%B4%20%EC%97%85%EC%A2%85...%EB%B0%98%EB%8F%84%EC%B2%B4%EC%A3%BC%EB%8A%94%20%EC%9A%B8%EC%97%88%EB%8B%A4%5B%EA%B9%80%EA%B7%BC%ED%9D%AC%EC%9D%98%20%EC%A6%9D%EC%8B%9C%EB%9E%A9%EC%97%85%5D",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5BIR%EC%9D%BC%EC%A0%95%5D%20%ED%95%9C%EB%AF%B8%EB%B0%98%EB%8F%84%EC%B2%B4%2C%20Nomura%40CES%202027",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-23",
-   "time": "17:58",
-   "title": "동맹국 장비까지 묶는 미국, K소부장에 '불똥'",
-   "source": "머니투데이",
+   "date": "2026-12-28",
+   "time": "14:08",
+   "title": "오후장 기술적 분석 특징주 B(코스피)",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%8F%99%EB%A7%B9%EA%B5%AD%20%EC%9E%A5%EB%B9%84%EA%B9%8C%EC%A7%80%20%EB%AC%B6%EB%8A%94%20%EB%AF%B8%EA%B5%AD%2C%20K%EC%86%8C%EB%B6%80%EC%9E%A5%EC%97%90%20%27%EB%B6%88%EB%98%A5%27",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%ED%9B%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-23",
-   "time": "17:01",
-   "title": "장비 팔고도 수리 못하나…美 매치법에 K-장비사 '긴장'",
-   "source": "딜사이트",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9E%A5%EB%B9%84%20%ED%8C%94%EA%B3%A0%EB%8F%84%20%EC%88%98%EB%A6%AC%20%EB%AA%BB%ED%95%98%EB%82%98%E2%80%A6%E7%BE%8E%20%EB%A7%A4%EC%B9%98%EB%B2%95%EC%97%90%20K-%EC%9E%A5%EB%B9%84%EC%82%AC%20%27%EA%B8%B4%EC%9E%A5%27",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "14:28",
-   "title": "중국산 공습에 美 규제까지...K반도체장비 수출길 막히나",
-   "source": "이데일리",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A4%91%EA%B5%AD%EC%82%B0%20%EA%B3%B5%EC%8A%B5%EC%97%90%20%E7%BE%8E%20%EA%B7%9C%EC%A0%9C%EA%B9%8C%EC%A7%80...K%EB%B0%98%EB%8F%84%EC%B2%B4%EC%9E%A5%EB%B9%84%20%EC%88%98%EC%B6%9C%EA%B8%B8%20%EB%A7%89%ED%9E%88%EB%82%98",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "13:11",
-   "title": "코스피 2.21% 급락…외국인 13거래일 연속 순매도",
+   "date": "2026-12-28",
+   "time": "14:07",
+   "title": "한미반도체, 임직원에 삼성생명 암보험 전액 지원…최대 1.5억원",
    "source": "서울경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%202.21%25%20%EA%B8%89%EB%9D%BD%E2%80%A6%EC%99%B8%EA%B5%AD%EC%9D%B8%2013%EA%B1%B0%EB%9E%98%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%88%9C%EB%A7%A4%EB%8F%84",
-   "impact": "주의",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EB%AF%B8%EB%B0%98%EB%8F%84%EC%B2%B4%2C%20%EC%9E%84%EC%A7%81%EC%9B%90%EC%97%90%20%EC%82%BC%EC%84%B1%EC%83%9D%EB%AA%85%20%EC%95%94%EB%B3%B4%ED%97%98%20%EC%A0%84%EC%95%A1%20%EC%A7%80%EC%9B%90%E2%80%A6%EC%B5%9C%EB%8C%80%201.5%EC%96%B5%EC%9B%90",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1142,37 +1141,13 @@
  "code": "042700",
  "name": "한미반도체",
  "market": "KOSPI",
- "as_of": "2026-12-24",
+ "as_of": "2026-12-28",
  "disclosures": [
   {
-   "date": "2026-12-15",
-   "title": "한미반도체(주) 주주명부폐쇄기간 또는 기준일 설정",
-   "id": 226771838
-  },
-  {
-   "date": "2026-12-11",
-   "title": "한미반도체(주) 공매도 과열종목 지정(공매도 거래 금지 적용)",
-   "id": 224145770
-  },
-  {
-   "date": "2026-12-11",
-   "title": "한미반도체(주) 자기주식취득 신탁계약 체결 결정",
-   "id": 223129253
-  },
-  {
-   "date": "2026-12-11",
-   "title": "한미반도체(주) 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(하락)",
-   "id": 223113494
-  },
-  {
-   "date": "2026-12-10",
-   "title": "한미반도체(주) 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(상승)",
-   "id": 220652853
-  },
-  {
-   "date": "2026-12-03",
-   "title": "한미반도체(주) 기업설명회(IR) 개최(안내공시)",
-   "id": 212629648
+   "date": "2026-12-28",
+   "title": "기업설명회(IR)개최(안내공시)",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800075",
+   "impact": "중립"
   }
  ],
  "flows": [
@@ -1334,7 +1309,7 @@
    -29710.0,
    94818.0,
    164600.0,
-   0.0712
+   0.071
   ]
  ],
  "tracked": true

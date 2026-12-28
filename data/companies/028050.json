@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-17",
-   25200.0
-  ],
-  [
    "2025-12-18",
    24850.0
   ],
@@ -999,17 +995,21 @@
   [
    "2026-12-24",
    70900.0
+  ],
+  [
+   "2026-12-28",
+   69300.0
   ]
  ],
  "price": {
-  "close": 70900.0,
-  "r1m": 0.2245250431778929,
-  "r3m": 0.42943548387096775,
-  "pos52": 0.9427443237907206,
+  "close": 69300.0,
+  "r1m": 0.18259385665529004,
+  "r3m": 0.3887775551102204,
+  "pos52": 0.9111549851924975,
   "hi52": 73800.0,
   "lo52": 23150.0,
-  "vol20": 1738157.05,
-  "last_date": "2026-12-24"
+  "vol20": 1713390.65,
+  "last_date": "2026-12-28"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 138964.0,
-  "per": 18.8,
-  "pbr": 2.74,
-  "dividend_yield": 0.011000000000000001,
+  "market_cap_eok": 135828.0,
+  "per": 18.37,
+  "pbr": 2.68,
+  "dividend_yield": 0.0111,
   "roe": 0.1536,
   "debt_ratio": 1.2987,
   "op_margin": 0.172,
-  "cns_per": 15.92,
+  "cns_per": 15.56,
   "cns_eps": 4454.0,
   "target": 83182.0,
   "recomm": 4.0
@@ -1074,6 +1074,28 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-28",
+   "time": "14:08",
+   "title": "오후장 기술적 분석 특징주 B(코스피)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%ED%9B%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "10:38",
+   "title": "오전장 기술적 분석 특징주 B(코스피)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EC%A0%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-27",
    "time": "17:00",
@@ -1109,17 +1131,6 @@
   },
   {
    "date": "2026-12-24",
-   "time": "12:08",
-   "title": "오전장 기술적 분석 특징주 B(코스피)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EC%A0%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
    "time": "10:00",
    "title": "삼성E&A, 수주·주주환원 확대 기대…추가 리레이팅 가능-유안타",
    "source": "인포스탁",
@@ -1128,23 +1139,12 @@
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "09:02",
-   "title": "\"건설주, 내년에도 AI 인프라 수주 기대…원전주 비중 늘릴 때\"",
-   "source": "파이낸셜",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%22%EA%B1%B4%EC%84%A4%EC%A3%BC%2C%20%EB%82%B4%EB%85%84%EC%97%90%EB%8F%84%20AI%20%EC%9D%B8%ED%94%84%EB%9D%BC%20%EC%88%98%EC%A3%BC%20%EA%B8%B0%EB%8C%80%E2%80%A6%EC%9B%90%EC%A0%84%EC%A3%BC%20%EB%B9%84%EC%A4%91%20%EB%8A%98%EB%A6%B4%20%EB%95%8C%22",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "028050",
  "name": "삼성E&A",
  "market": "KOSPI",
- "as_of": "2026-12-24",
+ "as_of": "2026-12-28",
  "disclosures": [
   {
    "date": "2026-12-16",

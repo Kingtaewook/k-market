@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-17",
-   210500.0
-  ],
-  [
    "2025-12-18",
    195500.0
   ],
@@ -999,17 +995,21 @@
   [
    "2026-12-24",
    168600.0
+  ],
+  [
+   "2026-12-28",
+   169000.0
   ]
  ],
  "price": {
-  "close": 168600.0,
-  "r1m": 0.02305825242718451,
-  "r3m": -0.06644518272425248,
-  "pos52": 0.2916666666666667,
+  "close": 169000.0,
+  "r1m": -0.02985074626865669,
+  "r3m": -0.07447973713033951,
+  "pos52": 0.29383116883116883,
   "hi52": 299500.0,
   "lo52": 114700.0,
-  "vol20": 284539.5,
-  "last_date": "2026-12-24"
+  "vol20": 283962.0,
+  "last_date": "2026-12-28"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 149963.0,
-  "per": 335.19,
+  "market_cap_eok": 150319.0,
+  "per": 335.98,
   "pbr": 3.77,
   "dividend_yield": 0.0015,
   "roe": 0.0111,
   "debt_ratio": 1.0446,
   "op_margin": 0.0984,
-  "cns_per": 334.52,
+  "cns_per": 335.32,
   "cns_eps": 504.0,
   "target": 225150.0,
   "recomm": 3.8
@@ -1074,6 +1074,39 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-28",
+   "time": "14:00",
+   "title": "포스코인터 \"인니 가스전 2029년 생산, LNG 핵심 거점\"",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%8F%AC%EC%8A%A4%EC%BD%94%EC%9D%B8%ED%84%B0%20%22%EC%9D%B8%EB%8B%88%20%EA%B0%80%EC%8A%A4%EC%A0%84%202029%EB%85%84%20%EC%83%9D%EC%82%B0%2C%20LNG%20%ED%95%B5%EC%8B%AC%20%EA%B1%B0%EC%A0%90%22",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "13:11",
+   "title": "코스피, 장중 1%대 약세 지속…코스닥은 강세",
+   "source": "아시아 경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%EC%A4%91%201%25%EB%8C%80%20%EC%95%BD%EC%84%B8%20%EC%A7%80%EC%86%8D%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%20%EA%B0%95%EC%84%B8",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "10:06",
+   "title": "코스피, 장 초반 약세…코스닥은 상승 전환",
+   "source": "아시아 경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%20%EC%B4%88%EB%B0%98%20%EC%95%BD%EC%84%B8%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%20%EC%83%81%EC%8A%B9%20%EC%A0%84%ED%99%98",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-26",
    "time": "09:30",
@@ -1106,45 +1139,12 @@
    "impact": "주의",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "18:05",
-   "title": "주식대차거래 잔고증가 상위종목(코스피)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A3%BC%EC%8B%9D%EB%8C%80%EC%B0%A8%EA%B1%B0%EB%9E%98%20%EC%9E%94%EA%B3%A0%EC%A6%9D%EA%B0%80%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "15:21",
-   "title": "포스코, ‘함께 자라는 교실’ 사례집 발간",
-   "source": "딜사이트",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%8F%AC%EC%8A%A4%EC%BD%94%2C%20%E2%80%98%ED%95%A8%EA%BB%98%20%EC%9E%90%EB%9D%BC%EB%8A%94%20%EA%B5%90%EC%8B%A4%E2%80%99%20%EC%82%AC%EB%A1%80%EC%A7%91%20%EB%B0%9C%EA%B0%84",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "13:57",
-   "title": "[30대 기업 결산] [포스코] '에너지' 강조한 장인화, 재편 전략 절반 성공…철강 회복 관건",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B30%EB%8C%80%20%EA%B8%B0%EC%97%85%20%EA%B2%B0%EC%82%B0%5D%20%5B%ED%8F%AC%EC%8A%A4%EC%BD%94%5D%20%27%EC%97%90%EB%84%88%EC%A7%80%27%20%EA%B0%95%EC%A1%B0%ED%95%9C%20%EC%9E%A5%EC%9D%B8%ED%99%94%2C%20%EC%9E%AC%ED%8E%B8%20%EC%A0%84%EB%9E%B5%20%EC%A0%88%EB%B0%98%20%EC%84%B1%EA%B3%B5%E2%80%A6%EC%B2%A0%EA%B0%95%20%ED%9A%8C%EB%B3%B5%20%EA%B4%80%EA%B1%B4",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "003670",
  "name": "포스코퓨처엠",
  "market": "KOSPI",
- "as_of": "2026-12-24",
+ "as_of": "2026-12-28",
  "disclosures": [
   {
    "date": "2026-12-24",
@@ -1312,7 +1312,7 @@
    -96933.0,
    75170.0,
    168600.0,
-   0.09519999999999999
+   0.09480000000000001
   ]
  ],
  "tracked": true

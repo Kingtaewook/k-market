@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-17",
-   295000.0
-  ],
-  [
    "2025-12-18",
    277000.0
   ],
@@ -999,17 +995,21 @@
   [
    "2026-12-24",
    427000.0
+  ],
+  [
+   "2026-12-28",
+   420500.0
   ]
  ],
  "price": {
-  "close": 427000.0,
-  "r1m": -0.009280742459396807,
-  "r3m": -0.18042226487523993,
-  "pos52": 0.3620689655172414,
+  "close": 420500.0,
+  "r1m": -0.07071823204419891,
+  "r3m": -0.20359848484848486,
+  "pos52": 0.3480603448275862,
   "hi52": 723000.0,
   "lo52": 259000.0,
-  "vol20": 497902.15,
-  "last_date": "2026-12-24"
+  "vol20": 487246.9,
+  "last_date": "2026-12-28"
  },
  "quarters": [
   {
@@ -1059,13 +1059,13 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 329875.0,
-  "per": 59.47,
-  "pbr": 1.47,
+  "market_cap_eok": 324854.0,
+  "per": 58.57,
+  "pbr": 1.44,
   "roe": 0.026600000000000002,
   "debt_ratio": 0.6653,
   "op_margin": 0.087,
-  "cns_per": 40.34,
+  "cns_per": 39.72,
   "cns_eps": 10586.0,
   "target": 761762.0,
   "recomm": 3.95
@@ -1073,6 +1073,50 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-28",
+   "time": "10:55",
+   "title": "1억원 이상 매수체결 상위 20 종목(코스피)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EC%88%98%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "10:01",
+   "title": "코스피, 반도체주 약세에 5200선 하회…외국인·기관 매수에도 하락",
+   "source": "파이낸셜",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EB%B0%98%EB%8F%84%EC%B2%B4%EC%A3%BC%20%EC%95%BD%EC%84%B8%EC%97%90%205200%EC%84%A0%20%ED%95%98%ED%9A%8C%E2%80%A6%EC%99%B8%EA%B5%AD%EC%9D%B8%C2%B7%EA%B8%B0%EA%B4%80%20%EB%A7%A4%EC%88%98%EC%97%90%EB%8F%84%20%ED%95%98%EB%9D%BD",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "10:00",
+   "title": "[모닝 리포트] \"이차전지, 연말 계약 취소 우려 과도해 대형주 비중 확대 유효\"",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%AA%A8%EB%8B%9D%20%EB%A6%AC%ED%8F%AC%ED%8A%B8%5D%20%22%EC%9D%B4%EC%B0%A8%EC%A0%84%EC%A7%80%2C%20%EC%97%B0%EB%A7%90%20%EA%B3%84%EC%95%BD%20%EC%B7%A8%EC%86%8C%20%EC%9A%B0%EB%A0%A4%20%EA%B3%BC%EB%8F%84%ED%95%B4%20%EB%8C%80%ED%98%95%EC%A3%BC%20%EB%B9%84%EC%A4%91%20%ED%99%95%EB%8C%80%20%EC%9C%A0%ED%9A%A8%22",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "09:08",
+   "title": "삼성SDI(006400) -2.34%, LG에너지솔루션 -1.03%, SK이노베이션 -0.98%",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1SDI%28006400%29%20-2.34%25%2C%20LG%EC%97%90%EB%84%88%EC%A7%80%EC%86%94%EB%A3%A8%EC%85%98%20-1.03%25%2C%20SK%EC%9D%B4%EB%85%B8%EB%B2%A0%EC%9D%B4%EC%85%98%20-0.98%25",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-28",
    "time": "08:15",
@@ -1094,55 +1138,12 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-28",
-   "time": "06:30",
-   "title": "[CES 2027] 'AI 환상' 걷고 경제성 시험대…반도체·로봇·OLED 판도",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5BCES%202027%5D%20%27AI%20%ED%99%98%EC%83%81%27%20%EA%B1%B7%EA%B3%A0%20%EA%B2%BD%EC%A0%9C%EC%84%B1%20%EC%8B%9C%ED%97%98%EB%8C%80%E2%80%A6%EB%B0%98%EB%8F%84%EC%B2%B4%C2%B7%EB%A1%9C%EB%B4%87%C2%B7OLED%20%ED%8C%90%EB%8F%84",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-27",
-   "time": "14:06",
-   "title": "이재용, 1월2일 사장단 만찬…새해 사업 방향 점검",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EC%9E%AC%EC%9A%A9%2C%201%EC%9B%942%EC%9D%BC%20%EC%82%AC%EC%9E%A5%EB%8B%A8%20%EB%A7%8C%EC%B0%AC%E2%80%A6%EC%83%88%ED%95%B4%20%EC%82%AC%EC%97%85%20%EB%B0%A9%ED%96%A5%20%EC%A0%90%EA%B2%80",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-27",
-   "time": "10:39",
-   "title": "이재용 “삼성의 미래 성장 전략은”…내달 전 계열사 사장단 만찬 ‘주목’",
-   "source": "매일경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EC%9E%AC%EC%9A%A9%20%E2%80%9C%EC%82%BC%EC%84%B1%EC%9D%98%20%EB%AF%B8%EB%9E%98%20%EC%84%B1%EC%9E%A5%20%EC%A0%84%EB%9E%B5%EC%9D%80%E2%80%9D%E2%80%A6%EB%82%B4%EB%8B%AC%20%EC%A0%84%20%EA%B3%84%EC%97%B4%EC%82%AC%20%EC%82%AC%EC%9E%A5%EB%8B%A8%20%EB%A7%8C%EC%B0%AC%20%E2%80%98%EC%A3%BC%EB%AA%A9%E2%80%99",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-26",
-   "time": "18:33",
-   "title": "팰리세이드 이어 GV90…현대차 타는 이재용",
-   "source": "채널A",
-   "summary": "이재용, 현대차 최고급 SUV 구매 계약…재계 총수 1호 해당 차량, 삼성SDI 배터리 탑재 이재용-정의선, 막역한 사이로 알려져 인터뷰 자료의 저작권은 채널A에 있습니다. 전문 게재나 인터뷰 인용 보도 시, 아래와 같이 채널명과 정확한...",
-   "url": "https://n.news.naver.com/mnews/article/449/0000372006",
-   "impact": "중립",
-   "auto": true
   }
  ],
  "code": "006400",
  "name": "삼성SDI",
  "market": "KOSPI",
- "as_of": "2026-12-24",
+ "as_of": "2026-12-28",
  "disclosures": [
   {
    "date": "2026-12-14",

@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-17",
-   1736529.0
-  ],
-  [
    "2025-12-18",
    1724621.0
   ],
@@ -999,17 +995,21 @@
   [
    "2026-12-24",
    1426000.0
+  ],
+  [
+   "2026-12-28",
+   1464000.0
   ]
  ],
  "price": {
-  "close": 1426000.0,
-  "r1m": 0.10542635658914734,
-  "r3m": 0.046659277907855845,
-  "pos52": 0.3358873755026141,
+  "close": 1464000.0,
+  "r1m": 0.0868596881959911,
+  "r3m": 0.06140873008680492,
+  "pos52": 0.38213273879645226,
   "hi52": 1971704.0,
   "lo52": 1150000.0,
-  "vol20": 64053.05,
-  "last_date": "2026-12-24"
+  "vol20": 64888.65,
+  "last_date": "2026-12-28"
  },
  "quarters": [
   {
@@ -1059,13 +1059,13 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 692479.0,
-  "per": 38.76,
-  "pbr": 7.65,
+  "market_cap_eok": 710932.0,
+  "per": 39.79,
+  "pbr": 7.86,
   "roe": 0.1726,
   "debt_ratio": 0.4581,
   "op_margin": 0.42950000000000005,
-  "cns_per": 36.41,
+  "cns_per": 37.38,
   "cns_eps": 39168.0,
   "target": 1944444.0,
   "recomm": 4.0
@@ -1074,66 +1074,65 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-26",
-   "time": "06:00",
-   "title": "연 30% 성장하는 신약개발AI 시장…\"바이오\u001aAI시대, 韓에 기회\"",
-   "source": "연합뉴스",
+   "date": "2026-12-28",
+   "time": "13:11",
+   "title": "코스피, 장중 1%대 약세 지속…코스닥은 강세",
+   "source": "아시아 경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%B0%2030%25%20%EC%84%B1%EC%9E%A5%ED%95%98%EB%8A%94%20%EC%8B%A0%EC%95%BD%EA%B0%9C%EB%B0%9CAI%20%EC%8B%9C%EC%9E%A5%E2%80%A6%22%EB%B0%94%EC%9D%B4%EC%98%A4%1AAI%EC%8B%9C%EB%8C%80%2C%20%E9%9F%93%EC%97%90%20%EA%B8%B0%ED%9A%8C%22",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%EC%A4%91%201%25%EB%8C%80%20%EC%95%BD%EC%84%B8%20%EC%A7%80%EC%86%8D%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%20%EA%B0%95%EC%84%B8",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-25",
-   "time": "10:00",
-   "title": "[미리 보는 2027]바이오 투자 나침반…삼성·셀트 대형사가 채운다",
-   "source": "비즈워치",
-   "summary": "삼성바이오로직스와 셀트리온 등 국내 제약·바이오기업 100여곳이 내년 1월 열리는 글로벌 헬스케어 투자 행사 'JP모건 헬스케어 콘퍼런스(JPMHC)'에 참가한다. 국내 주요 기업들이 대거 메인 발표사로 나설 예정인 만큼 한국 기업의 위상이 한층...",
-   "url": "https://n.news.naver.com/mnews/article/648/0000053797",
+   "date": "2026-12-28",
+   "time": "13:01",
+   "title": "삼성바이오, 11년 연속 JPM 참가…노보·릴리 등과 나란히 발표",
+   "source": "중앙일보",
+   "summary": "삼성바이오로직스가 세계 최대 제약·바이오 투자 행사인 ‘JP모건 헬스케어 콘퍼런스(JPMHC)’에 11년 연속 참가한다. 삼성바이오로직스는 내년 1월 11~14일(현지시간) 미국 샌프란시스코에서 열리는 제45회 JPMHC에 참가한다고 28일 밝혔다. 이번...",
+   "url": "https://n.news.naver.com/mnews/article/025/0003575606",
    "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-12-24",
-   "time": "15:51",
-   "title": "코스피, 기관 1.5조 순매수 전환에 상승 지켜…코스닥은 하락 반전",
-   "source": "머니투데이",
+   "date": "2026-12-28",
+   "time": "12:01",
+   "title": "외국인 '팔자'에 코스피 1% 하락…삼전닉스 동반 약세",
+   "source": "한국경제신문",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EA%B8%B0%EA%B4%80%201.5%EC%A1%B0%20%EC%88%9C%EB%A7%A4%EC%88%98%20%EC%A0%84%ED%99%98%EC%97%90%20%EC%83%81%EC%8A%B9%20%EC%A7%80%EC%BC%9C%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%20%ED%95%98%EB%9D%BD%20%EB%B0%98%EC%A0%84",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "15:50",
-   "title": "코스피, 강보합으로 마감…코스닥은 하락 전환",
-   "source": "아시아 경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EA%B0%95%EB%B3%B4%ED%95%A9%EC%9C%BC%EB%A1%9C%20%EB%A7%88%EA%B0%90%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%20%ED%95%98%EB%9D%BD%20%EC%A0%84%ED%99%98",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EC%9D%B8%20%27%ED%8C%94%EC%9E%90%27%EC%97%90%20%EC%BD%94%EC%8A%A4%ED%94%BC%201%25%20%ED%95%98%EB%9D%BD%E2%80%A6%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4%20%EB%8F%99%EB%B0%98%20%EC%95%BD%EC%84%B8",
    "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-24",
-   "time": "15:42",
-   "title": "코스피, 기관 1.5조원 매수에 상승 마감…코스닥은 하락",
+   "date": "2026-12-28",
+   "time": "11:40",
+   "title": "삼성바이오로직스, 11년 연속 JPMHC 핵심 무대 선다…존 림 대표 '초격...",
+   "source": "전자신문",
+   "summary": "삼성바이오로직스는 새해 1월 11일부터 14일(현지시간)까지 미국 샌프란시스코에서 열리는 '2027 JP모건 헬스케어 콘퍼런스(JPMHC)'에 참가해 글로벌 위탁개발생산(CDMO) 경쟁력과 중장기 성장 비전을 제시한다고 28일 밝혔다. 2017년부터 11년 연속 주최...",
+   "url": "https://n.news.naver.com/mnews/article/030/0003501320",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-28",
+   "time": "11:20",
+   "title": "삼성바이오로직스, JP모간서 글로벌 성장 전략 공개",
    "source": "한국경제신문",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EA%B8%B0%EA%B4%80%201.5%EC%A1%B0%EC%9B%90%20%EB%A7%A4%EC%88%98%EC%97%90%20%EC%83%81%EC%8A%B9%20%EB%A7%88%EA%B0%90%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%20%ED%95%98%EB%9D%BD",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EB%B0%94%EC%9D%B4%EC%98%A4%EB%A1%9C%EC%A7%81%EC%8A%A4%2C%20JP%EB%AA%A8%EA%B0%84%EC%84%9C%20%EA%B8%80%EB%A1%9C%EB%B2%8C%20%EC%84%B1%EC%9E%A5%20%EC%A0%84%EB%9E%B5%20%EA%B3%B5%EA%B0%9C",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-24",
-   "time": "13:51",
-   "title": "코스피, 성탄절 앞두고 반등 힘 빠져…외국인 5000억 ‘팔자’",
-   "source": "이데일리",
+   "date": "2026-12-28",
+   "time": "11:17",
+   "title": "코스피, 장중 1% 안팎 하락세 지속…코스닥은 강세",
+   "source": "연합뉴스",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%84%B1%ED%83%84%EC%A0%88%20%EC%95%9E%EB%91%90%EA%B3%A0%20%EB%B0%98%EB%93%B1%20%ED%9E%98%20%EB%B9%A0%EC%A0%B8%E2%80%A6%EC%99%B8%EA%B5%AD%EC%9D%B8%205000%EC%96%B5%20%E2%80%98%ED%8C%94%EC%9E%90%E2%80%99",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%EC%A4%91%201%25%20%EC%95%88%ED%8C%8E%20%ED%95%98%EB%9D%BD%EC%84%B8%20%EC%A7%80%EC%86%8D%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%20%EA%B0%95%EC%84%B8",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
@@ -1142,7 +1141,7 @@
  "code": "207940",
  "name": "삼성바이오로직스",
  "market": "KOSPI",
- "as_of": "2026-12-24",
+ "as_of": "2026-12-28",
  "disclosures": [
   {
    "date": "2026-12-23",

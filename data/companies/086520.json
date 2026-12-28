@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-17",
-   103300.0
-  ],
-  [
    "2025-12-18",
    98400.0
   ],
@@ -999,17 +995,21 @@
   [
    "2026-12-24",
    68100.0
+  ],
+  [
+   "2026-12-28",
+   68400.0
   ]
  ],
  "price": {
-  "close": 68100.0,
-  "r1m": 0.011887072808320909,
-  "r3m": -0.14981273408239704,
-  "pos52": 0.06374807987711213,
+  "close": 68400.0,
+  "r1m": -0.0681198910081744,
+  "r3m": -0.15867158671586712,
+  "pos52": 0.06605222734254992,
   "hi52": 190000.0,
   "lo52": 59800.0,
-  "vol20": 624957.65,
-  "last_date": "2026-12-24"
+  "vol20": 582878.35,
+  "last_date": "2026-12-28"
  },
  "quarters": [
   {
@@ -1059,10 +1059,10 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 92464.0,
+  "market_cap_eok": 92871.0,
   "per": 70.85,
-  "pbr": 4.21,
-  "dividend_yield": 0.0021,
+  "pbr": 4.23,
+  "dividend_yield": 0.0022,
   "roe": -0.0074,
   "debt_ratio": 1.2105,
   "op_margin": 0.0138
@@ -1070,6 +1070,39 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-28",
+   "time": "11:17",
+   "title": "코스피, 장중 1% 안팎 하락세 지속…코스닥은 강세",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%EC%A4%91%201%25%20%EC%95%88%ED%8C%8E%20%ED%95%98%EB%9D%BD%EC%84%B8%20%EC%A7%80%EC%86%8D%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%20%EA%B0%95%EC%84%B8",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "10:00",
+   "title": "[모닝 리포트] \"이차전지, 연말 계약 취소 우려 과도해 대형주 비중 확대 유효\"",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%AA%A8%EB%8B%9D%20%EB%A6%AC%ED%8F%AC%ED%8A%B8%5D%20%22%EC%9D%B4%EC%B0%A8%EC%A0%84%EC%A7%80%2C%20%EC%97%B0%EB%A7%90%20%EA%B3%84%EC%95%BD%20%EC%B7%A8%EC%86%8C%20%EC%9A%B0%EB%A0%A4%20%EA%B3%BC%EB%8F%84%ED%95%B4%20%EB%8C%80%ED%98%95%EC%A3%BC%20%EB%B9%84%EC%A4%91%20%ED%99%95%EB%8C%80%20%EC%9C%A0%ED%9A%A8%22",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "09:46",
+   "title": "코스피, 1% 안팎 하락세…코스닥은 상승 전환(종합)",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%201%25%20%EC%95%88%ED%8C%8E%20%ED%95%98%EB%9D%BD%EC%84%B8%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%20%EC%83%81%EC%8A%B9%20%EC%A0%84%ED%99%98%28%EC%A2%85%ED%95%A9%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-27",
    "time": "13:54",
@@ -1101,45 +1134,12 @@
    "impact": "중립",
    "auto": true,
    "kind": "공시"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "18:35",
-   "title": "24일, 기관 코스닥에서 제논(+185.63%), 루닛(-24.22%) 등 순매도",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=24%EC%9D%BC%2C%20%EA%B8%B0%EA%B4%80%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EC%A0%9C%EB%85%BC%28%2B185.63%25%29%2C%20%EB%A3%A8%EB%8B%9B%28-24.22%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EB%8F%84",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "18:35",
-   "title": "24일, 외국인 코스닥에서 엔키화이트햇(+4.34%), 루닛(-24.22%) 등 순매도",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=24%EC%9D%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EC%97%94%ED%82%A4%ED%99%94%EC%9D%B4%ED%8A%B8%ED%96%87%28%2B4.34%25%29%2C%20%EB%A3%A8%EB%8B%9B%28-24.22%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EB%8F%84",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "16:28",
-   "title": "기관 2.5조 매수에도 5300 앞에서 멈춘 코스피…28일 배당 막차",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B8%B0%EA%B4%80%202.5%EC%A1%B0%20%EB%A7%A4%EC%88%98%EC%97%90%EB%8F%84%205300%20%EC%95%9E%EC%97%90%EC%84%9C%20%EB%A9%88%EC%B6%98%20%EC%BD%94%EC%8A%A4%ED%94%BC%E2%80%A628%EC%9D%BC%20%EB%B0%B0%EB%8B%B9%20%EB%A7%89%EC%B0%A8",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "086520",
  "name": "에코프로",
  "market": "KOSDAQ GLOBAL",
- "as_of": "2026-12-24",
+ "as_of": "2026-12-28",
  "disclosures": [
   {
    "date": "2026-12-24",
@@ -1313,7 +1313,7 @@
    -104784.0,
    170894.0,
    68100.0,
-   0.1754
+   0.175
   ]
  ],
  "tracked": true

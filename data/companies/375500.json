@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-17",
-   42800.0
-  ],
-  [
    "2025-12-18",
    42100.0
   ],
@@ -999,17 +995,21 @@
   [
    "2026-12-24",
    51600.0
+  ],
+  [
+   "2026-12-28",
+   49850.0
   ]
  ],
  "price": {
-  "close": 51600.0,
-  "r1m": 0.15955056179775284,
-  "r3m": -0.3637484586929717,
-  "pos52": 0.1821561338289963,
+  "close": 49850.0,
+  "r1m": 0.09440175631174541,
+  "r3m": -0.38683886838868387,
+  "pos52": 0.15613382899628253,
   "hi52": 106600.0,
   "lo52": 39350.0,
-  "vol20": 235962.95,
-  "last_date": "2026-12-24"
+  "vol20": 228884.4,
+  "last_date": "2026-12-28"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 19966.0,
-  "per": 4.73,
-  "pbr": 0.39,
-  "dividend_yield": 0.0173,
+  "market_cap_eok": 19289.0,
+  "per": 4.57,
+  "pbr": 0.38,
+  "dividend_yield": 0.0174,
   "roe": 0.0892,
   "debt_ratio": 0.7901,
   "op_margin": 0.0712,
-  "cns_per": 6.01,
+  "cns_per": 5.81,
   "cns_eps": 8587.0,
   "target": 81727.0,
   "recomm": 4.05
@@ -1076,74 +1076,86 @@
  "news": [
   {
    "date": "2026-12-28",
-   "time": "08:00",
-   "title": "서울 정비사업 91% 수의계약…공정위, 건설사 담합 겨눈 칼끝",
-   "source": "딜사이트",
+   "time": null,
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "source": "DART 공시",
+   "summary": "DL이앤씨",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800254",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-28",
+   "time": null,
+   "title": "단일판매ㆍ공급계약체결",
+   "source": "DART 공시",
+   "summary": "DL이앤씨",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800183",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "15:40",
+   "title": "DL이앤씨 노조, 이해욱 회장 ‘강요 혐의’ 고소… “직접 사과하고 ...",
+   "source": "세계일보",
+   "summary": "본사 앞 투쟁 결의 대회 후 서울 강서경찰서 고소장 제출 전국건설기업노동조합 DL이앤씨지부 조합원들이 28일 서울 강서구 마곡동 DL이앤씨 본사 앞에서 이해욱 DL그룹 회장의 직접 사과를 촉구하며 투쟁 결의 대회를 열고 있다.연합뉴스 이해욱...",
+   "url": "https://n.news.naver.com/mnews/article/022/0004186329",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-28",
+   "time": "15:35",
+   "title": "건설사 19곳 담합 배상금 합의 제동… 삼성중공업에 74억 반환 판결",
+   "source": "조선경제i",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%84%9C%EC%9A%B8%20%EC%A0%95%EB%B9%84%EC%82%AC%EC%97%85%2091%25%20%EC%88%98%EC%9D%98%EA%B3%84%EC%95%BD%E2%80%A6%EA%B3%B5%EC%A0%95%EC%9C%84%2C%20%EA%B1%B4%EC%84%A4%EC%82%AC%20%EB%8B%B4%ED%95%A9%20%EA%B2%A8%EB%88%88%20%EC%B9%BC%EB%81%9D",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B1%B4%EC%84%A4%EC%82%AC%2019%EA%B3%B3%20%EB%8B%B4%ED%95%A9%20%EB%B0%B0%EC%83%81%EA%B8%88%20%ED%95%A9%EC%9D%98%20%EC%A0%9C%EB%8F%99%E2%80%A6%20%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85%EC%97%90%2074%EC%96%B5%20%EB%B0%98%ED%99%98%20%ED%8C%90%EA%B2%B0",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-27",
-   "time": "19:19",
-   "title": "‘e편한세상 센텀 리버루체’ 536가구 공급",
-   "source": "경향신문",
-   "summary": "DL이앤씨가 부산 해운대구 반여동에 ‘e편한세상 센텀 리버루체’를 공급한다. e편한세상 센텀 리버루체는 반여4구역을 재건축하는 단지다. 지상 36층에 5개 동, 전용면적 47~84㎡ 536가구 규모로 조성된다. 이 중 259가구를 일반분양한다. 단지는...",
-   "url": "https://n.news.naver.com/mnews/article/032/0003491484",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-27",
-   "time": "08:05",
-   "title": "이해욱 DL 회장 ‘심야 소집’ 논란에 사과…노조 28일 고소",
+   "date": "2026-12-28",
+   "time": "15:26",
+   "title": "DL이앤씨 노조 “이사회 아닌 직원 앞에서 사과해야”?조직 쇄신안도 비판",
    "source": "이투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%ED%95%B4%EC%9A%B1%20DL%20%ED%9A%8C%EC%9E%A5%20%E2%80%98%EC%8B%AC%EC%95%BC%20%EC%86%8C%EC%A7%91%E2%80%99%20%EB%85%BC%EB%9E%80%EC%97%90%20%EC%82%AC%EA%B3%BC%E2%80%A6%EB%85%B8%EC%A1%B0%2028%EC%9D%BC%20%EA%B3%A0%EC%86%8C",
+   "url": "https://search.naver.com/search.naver?where=news&query=DL%EC%9D%B4%EC%95%A4%EC%94%A8%20%EB%85%B8%EC%A1%B0%20%E2%80%9C%EC%9D%B4%EC%82%AC%ED%9A%8C%20%EC%95%84%EB%8B%8C%20%EC%A7%81%EC%9B%90%20%EC%95%9E%EC%97%90%EC%84%9C%20%EC%82%AC%EA%B3%BC%ED%95%B4%EC%95%BC%E2%80%9D%3F%EC%A1%B0%EC%A7%81%20%EC%87%84%EC%8B%A0%EC%95%88%EB%8F%84%20%EB%B9%84%ED%8C%90",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-27",
-   "time": "07:30",
-   "title": "DL이앤씨, 김포 데이터센터 5744억 증액…플랜트 공백 메우나",
-   "source": "블로터",
-   "summary": "DL이앤씨가 4분기 김포 데이터센터 공사 계약금액을 5744억원 늘렸다. 인공지능(AI) 데이터센터로의 전환과 업무 범위 확대 등으로 추가 공사비가 반영되면서 전체 계약금액은 1조원을 넘어섰다. 3분기 플랜트 매출이 전년 동기보다 3059억원...",
-   "url": "https://n.news.naver.com/mnews/article/293/0000095423",
+   "date": "2026-12-28",
+   "time": "15:25",
+   "title": "DL이앤씨, 센텀·동래 생활권에 536가구 공급",
+   "source": "한국경제TV",
+   "summary": "DL이앤씨가 부산 해운대구 반여동 일원에 들어서는 ‘e편한세상 센텀 리버루체’의 주택전시관을 개관하고 본격적인 분양에 나선다고 28일 밝혔다. 반여4구역 주택재건축 정비사업을 통해 조성되는 이 단지는 지하 3층~지상 최고 36층, 5개 동...",
+   "url": "https://n.news.naver.com/mnews/article/215/0001277724",
    "impact": "중립",
    "auto": true
-  },
-  {
-   "date": "2026-12-26",
-   "time": "15:25",
-   "title": "“비싸게 분양하더니 이렇게 밖에 못 짓나요?”…10대 건설사 하자 봤더니",
-   "source": "매일경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%9C%EB%B9%84%EC%8B%B8%EA%B2%8C%20%EB%B6%84%EC%96%91%ED%95%98%EB%8D%94%EB%8B%88%20%EC%9D%B4%EB%A0%87%EA%B2%8C%20%EB%B0%96%EC%97%90%20%EB%AA%BB%20%EC%A7%93%EB%82%98%EC%9A%94%3F%E2%80%9D%E2%80%A610%EB%8C%80%20%EA%B1%B4%EC%84%A4%EC%82%AC%20%ED%95%98%EC%9E%90%20%EB%B4%A4%EB%8D%94%EB%8B%88",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-26",
-   "time": "08:00",
-   "title": "DL이앤씨 '아킬레스건' 된 플랜트사업…대표가 직접 챙긴다",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=DL%EC%9D%B4%EC%95%A4%EC%94%A8%20%27%EC%95%84%ED%82%AC%EB%A0%88%EC%8A%A4%EA%B1%B4%27%20%EB%90%9C%20%ED%94%8C%EB%9E%9C%ED%8A%B8%EC%82%AC%EC%97%85%E2%80%A6%EB%8C%80%ED%91%9C%EA%B0%80%20%EC%A7%81%EC%A0%91%20%EC%B1%99%EA%B8%B4%EB%8B%A4",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "375500",
  "name": "DL이앤씨",
  "market": "KOSPI",
- "as_of": "2026-12-24",
+ "as_of": "2026-12-28",
  "disclosures": [
+  {
+   "date": "2026-12-28",
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800254",
+   "impact": "긍정"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "단일판매ㆍ공급계약체결",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800183",
+   "impact": "긍정"
+  },
   {
    "date": "2026-12-24",
    "title": "특수관계인과의내부거래",
@@ -1167,18 +1179,6 @@
    "title": "독립이사의선임ㆍ해임또는중도퇴임에관한신고",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000651",
    "impact": "중립"
-  },
-  {
-   "date": "2026-12-24",
-   "title": "주요사항보고서(자기주식취득신탁계약해지결정)",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000538",
-   "impact": "주의"
-  },
-  {
-   "date": "2026-12-24",
-   "title": "[기재정정]단일판매ㆍ공급계약체결",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800691",
-   "impact": "긍정"
   }
  ],
  "flows": [
@@ -1340,7 +1340,7 @@
    19940.0,
    -14358.0,
    51600.0,
-   0.2444
+   0.2434
   ]
  ],
  "tracked": true

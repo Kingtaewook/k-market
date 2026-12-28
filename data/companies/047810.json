@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-17",
-   106700.0
-  ],
-  [
    "2025-12-18",
    109400.0
   ],
@@ -999,17 +995,21 @@
   [
    "2026-12-24",
    108300.0
+  ],
+  [
+   "2026-12-28",
+   106400.0
   ]
  ],
  "price": {
-  "close": 108300.0,
-  "r1m": 0.12344398340248963,
-  "r3m": -0.15654205607476634,
-  "pos52": 0.12418300653594772,
+  "close": 106400.0,
+  "r1m": 0.02801932367149762,
+  "r3m": -0.17262830482115088,
+  "pos52": 0.10866013071895425,
   "hi52": 215500.0,
   "lo52": 93100.0,
-  "vol20": 259756.3,
-  "last_date": "2026-12-24"
+  "vol20": 257770.15,
+  "last_date": "2026-12-28"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 105566.0,
-  "per": 66.44,
-  "pbr": 5.52,
+  "market_cap_eok": 103714.0,
+  "per": 65.28,
+  "pbr": 5.42,
   "dividend_yield": 0.0046,
   "roe": 0.086,
   "debt_ratio": 4.5624,
   "op_margin": 0.0746,
-  "cns_per": 52.34,
+  "cns_per": 51.43,
   "cns_eps": 2069.0,
   "target": 157000.0,
   "recomm": 4.0
@@ -1074,6 +1074,17 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-28",
+   "time": "14:00",
+   "title": "에어로케이, 청주~오비히로 노선 운항 재개…일본노선 확대",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%90%EC%96%B4%EB%A1%9C%EC%BC%80%EC%9D%B4%2C%20%EC%B2%AD%EC%A3%BC~%EC%98%A4%EB%B9%84%ED%9E%88%EB%A1%9C%20%EB%85%B8%EC%84%A0%20%EC%9A%B4%ED%95%AD%20%EC%9E%AC%EA%B0%9C%E2%80%A6%EC%9D%BC%EB%B3%B8%EB%85%B8%EC%84%A0%20%ED%99%95%EB%8C%80",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-26",
    "time": "09:30",
@@ -1127,23 +1138,12 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "08:26",
-   "title": "에어프레미아 신입 객실승무원, 첫 비행 앞두고 봉사활동",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%90%EC%96%B4%ED%94%84%EB%A0%88%EB%AF%B8%EC%95%84%20%EC%8B%A0%EC%9E%85%20%EA%B0%9D%EC%8B%A4%EC%8A%B9%EB%AC%B4%EC%9B%90%2C%20%EC%B2%AB%20%EB%B9%84%ED%96%89%20%EC%95%9E%EB%91%90%EA%B3%A0%20%EB%B4%89%EC%82%AC%ED%99%9C%EB%8F%99",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "047810",
  "name": "한국항공우주",
  "market": "KOSPI",
- "as_of": "2026-12-24",
+ "as_of": "2026-12-28",
  "disclosures": [
   {
    "date": "2026-12-24",

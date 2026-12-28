@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-17",
-   323939.0
-  ],
-  [
    "2025-12-18",
    331634.0
   ],
@@ -999,17 +995,21 @@
   [
    "2026-12-24",
    176600.0
+  ],
+  [
+   "2026-12-28",
+   173900.0
   ]
  ],
  "price": {
-  "close": 176600.0,
-  "r1m": 0.11630847029077107,
-  "r3m": -0.2978131212723658,
-  "pos52": 0.09468060029857783,
+  "close": 173900.0,
+  "r1m": -0.07549175970228605,
+  "r3m": -0.3071713147410359,
+  "pos52": 0.08407323014064587,
   "hi52": 407040.0,
   "lo52": 152500.0,
-  "vol20": 369693.45,
-  "last_date": "2026-12-24"
+  "vol20": 351367.2,
+  "last_date": "2026-12-28"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 123037.0,
-  "per": 58.34,
-  "pbr": 22.8,
+  "market_cap_eok": 121156.0,
+  "per": 57.45,
+  "pbr": 22.45,
   "dividend_yield": 0.0016,
   "roe": 0.46299999999999997,
   "debt_ratio": 0.35719999999999996,
   "op_margin": 0.6586,
-  "cns_per": 44.88,
+  "cns_per": 44.19,
   "cns_eps": 3935.0,
   "target": 391667.0,
   "recomm": 4.0
@@ -1074,6 +1074,39 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-28",
+   "time": "14:20",
+   "title": "1억원 이상 매수체결 상위 20 종목(코스닥)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EC%88%98%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "09:46",
+   "title": "코스피, 1% 안팎 하락세…코스닥은 상승 전환(종합)",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%201%25%20%EC%95%88%ED%8C%8E%20%ED%95%98%EB%9D%BD%EC%84%B8%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%20%EC%83%81%EC%8A%B9%20%EC%A0%84%ED%99%98%28%EC%A2%85%ED%95%A9%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "09:05",
+   "title": "[AI MY 증시전망] 미 증시 훈풍에 반등 시도…연말 수급 공방 속 제한적 움직임",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5BAI%20MY%20%EC%A6%9D%EC%8B%9C%EC%A0%84%EB%A7%9D%5D%20%EB%AF%B8%20%EC%A6%9D%EC%8B%9C%20%ED%9B%88%ED%92%8D%EC%97%90%20%EB%B0%98%EB%93%B1%20%EC%8B%9C%EB%8F%84%E2%80%A6%EC%97%B0%EB%A7%90%20%EC%88%98%EA%B8%89%20%EA%B3%B5%EB%B0%A9%20%EC%86%8D%20%EC%A0%9C%ED%95%9C%EC%A0%81%20%EC%9B%80%EC%A7%81%EC%9E%84",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-28",
    "time": "08:14",
@@ -1084,16 +1117,6 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "21:49",
-   "title": "알테오젠, 고농도 '아일리아' 시밀러 국제특허 출원",
-   "source": "데일리안",
-   "summary": "알테오젠이 망막질환 치료제 ‘아일리아® HD’ 바이오시밀러(복제약) 개발을 위한 국제특허를 출원했다. 24일 업계에 따르면 알테오젠은 아일리아 HD 바이오시밀러 개발을 위한 국제특허(PCT)를 출원했다. 이번에 출원한 제형 기술은 고농도에서도...",
-   "url": "https://n.news.naver.com/mnews/article/119/0003170615",
-   "impact": "중립",
-   "auto": true
   },
   {
    "date": "2026-12-24",
@@ -1116,34 +1139,12 @@
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "17:10",
-   "title": "증시요약(10) - 기술적 분석 특징주 B(코스닥)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%8B%9C%EC%9A%94%EC%95%BD%2810%29%20-%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "17:07",
-   "title": "증시요약(2) - 코스닥 마감시황",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%8B%9C%EC%9A%94%EC%95%BD%282%29%20-%20%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EB%A7%88%EA%B0%90%EC%8B%9C%ED%99%A9",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "196170",
  "name": "알테오젠",
  "market": "KOSDAQ GLOBAL",
- "as_of": "2026-12-24",
+ "as_of": "2026-12-28",
  "disclosures": [
   {
    "date": "2026-12-07",
@@ -1335,7 +1336,7 @@
    -21852.0,
    -2140.0,
    176600.0,
-   0.17120000000000002
+   0.1711
   ]
  ],
  "tracked": true

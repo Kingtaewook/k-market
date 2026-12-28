@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-17",
-   447000.0
-  ],
-  [
    "2025-12-18",
    434500.0
   ],
@@ -999,17 +995,21 @@
   [
    "2026-12-24",
    537000.0
+  ],
+  [
+   "2026-12-28",
+   539000.0
   ]
  ],
  "price": {
-  "close": 537000.0,
-  "r1m": 0.18936877076411962,
-  "r3m": 0.23306544202066592,
-  "pos52": 0.3509544787077827,
+  "close": 539000.0,
+  "r1m": 0.013157894736842035,
+  "r3m": 0.27573964497041414,
+  "pos52": 0.35389133627019087,
   "hi52": 979000.0,
   "lo52": 298000.0,
-  "vol20": 251232.3,
-  "last_date": "2026-12-24"
+  "vol20": 235556.1,
+  "last_date": "2026-12-28"
  },
  "quarters": [
   {
@@ -1059,9 +1059,9 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 104177.0,
+  "market_cap_eok": 104565.0,
   "per": 7904.11,
-  "pbr": 79.61,
+  "pbr": 79.91,
   "roe": -0.0012,
   "debt_ratio": 0.08689999999999999,
   "op_margin": -0.1275,
@@ -1072,64 +1072,67 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-27",
-   "time": "18:03",
-   "title": "삼전닉스 순매수 절반 ‘뚝’…안랩 등 보안주에 눈 돌렸다 [1% 고수의 선택]",
-   "source": "파이낸셜",
+   "date": "2026-12-28",
+   "time": "14:20",
+   "title": "1억원 이상 매도체결 상위 20 종목(코스닥)",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4%20%EC%88%9C%EB%A7%A4%EC%88%98%20%EC%A0%88%EB%B0%98%20%E2%80%98%EB%9A%9D%E2%80%99%E2%80%A6%EC%95%88%EB%9E%A9%20%EB%93%B1%20%EB%B3%B4%EC%95%88%EC%A3%BC%EC%97%90%20%EB%88%88%20%EB%8F%8C%EB%A0%B8%EB%8B%A4%20%5B1%25%20%EA%B3%A0%EC%88%98%EC%9D%98%20%EC%84%A0%ED%83%9D%5D",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EB%8F%84%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-25",
-   "time": "19:40",
-   "title": "“산타할아버지, 코스피 말고 코스닥 오셨네요”…성탄절 이후 10년 중 8번 상승 [투자360]",
+   "date": "2026-12-28",
+   "time": "13:02",
+   "title": "1억원 이상 매수체결 상위 20 종목(코스닥)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EC%88%98%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "11:21",
+   "title": "연말엔 코스피보다 코스닥…성탄절 이후 10번 중 8번 상승했다",
    "source": "헤럴드경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%9C%EC%82%B0%ED%83%80%ED%95%A0%EC%95%84%EB%B2%84%EC%A7%80%2C%20%EC%BD%94%EC%8A%A4%ED%94%BC%20%EB%A7%90%EA%B3%A0%20%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EC%98%A4%EC%85%A8%EB%84%A4%EC%9A%94%E2%80%9D%E2%80%A6%EC%84%B1%ED%83%84%EC%A0%88%20%EC%9D%B4%ED%9B%84%2010%EB%85%84%20%EC%A4%91%208%EB%B2%88%20%EC%83%81%EC%8A%B9%20%5B%ED%88%AC%EC%9E%90360%5D",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%B0%EB%A7%90%EC%97%94%20%EC%BD%94%EC%8A%A4%ED%94%BC%EB%B3%B4%EB%8B%A4%20%EC%BD%94%EC%8A%A4%EB%8B%A5%E2%80%A6%EC%84%B1%ED%83%84%EC%A0%88%20%EC%9D%B4%ED%9B%84%2010%EB%B2%88%20%EC%A4%91%208%EB%B2%88%20%EC%83%81%EC%8A%B9%ED%96%88%EB%8B%A4",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-25",
-   "time": "11:01",
-   "title": "레인보우로보틱스, 美 안보 심사 조건부 통과…휴머노이드 수출길 열...",
-   "source": "서울경제",
-   "summary": "▲ AI 프리즘* 맞춤형 경제 브리핑 * 편집자 주: ‘AI PRISM’(Personalized Report & Insight Summarizing Media)은 한국언론진흥재단의 지원을 받아 개발한 ‘인공지능(AI) 기반 맞춤형 뉴스 추천 및 요약 서비스’입니다. 독자 유형별 맞춤 뉴",
-   "url": "https://n.news.naver.com/mnews/article/011/0004696554",
+   "date": "2026-12-28",
+   "time": "11:17",
+   "title": "코스피, 장중 1% 안팎 하락세 지속…코스닥은 강세",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%EC%A4%91%201%25%20%EC%95%88%ED%8C%8E%20%ED%95%98%EB%9D%BD%EC%84%B8%20%EC%A7%80%EC%86%8D%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%20%EA%B0%95%EC%84%B8",
    "impact": "중립",
-   "auto": true
+   "auto": true,
+   "kind": "뉴스"
   },
   {
-   "date": "2026-12-25",
-   "time": "09:07",
-   "title": "레인보우로보틱스, 美 수출길 다시 열렸다…'RB-Y1' 조건부 승인 획득",
-   "source": "지디넷코리아",
-   "summary": "레인보우로보틱스가 미국 정부의 외국산 첨단 로봇 규제에 대한 조건부 승인을 획득했다. 모바일 휴머노이드의 미국 매출 확대에 다시 속도가 붙을 전망이다. 모바일 휴머노이드는 사람처럼 양팔을 갖춘 상체에 두 다리 대신 바퀴형 이동 플랫폼을...",
-   "url": "https://n.news.naver.com/mnews/article/092/0002450938",
+   "date": "2026-12-28",
+   "time": "10:15",
+   "title": "[장중수급포착] 레인보우로보틱스, 외국인 5일 연속 순매수행진... 주가 +1.49%",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20%EB%A0%88%EC%9D%B8%EB%B3%B4%EC%9A%B0%EB%A1%9C%EB%B3%B4%ED%8B%B1%EC%8A%A4%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%205%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%88%9C%EB%A7%A4%EC%88%98%ED%96%89%EC%A7%84...%20%EC%A3%BC%EA%B0%80%20%2B1.49%25",
    "impact": "긍정",
-   "auto": true
+   "auto": true,
+   "kind": "뉴스"
   },
   {
-   "date": "2026-12-24",
-   "time": "19:25",
-   "title": "삼성 로봇 美 안보장벽 넘었다…레인보우 'RB-Y1' 수출 재개 청신호",
-   "source": "조세일보",
-   "summary": "삼성전자의 로봇 자회사 레인보우로보틱스가 미국의 첨단 로봇 안보 규제에 가로막혔던 수출길을 다시 열었다. 주력 휴머노이드 로봇 'RB-Y1'이 미 국방부의 조건부 승인을 받으면서다. 24일 중국 경제매체 시나파이낸스에 따르면 미국 국방부는...",
-   "url": "https://n.news.naver.com/mnews/article/123/0002396925",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-24",
-   "time": "18:49",
-   "title": "삼성 휴머노이드, 美 안보규제 뚫었다",
+   "date": "2026-12-28",
+   "time": "10:14",
+   "title": "네이버?삼성?현대차 피지컬AI…촉각데이터 선점 경쟁",
    "source": "서울경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%20%ED%9C%B4%EB%A8%B8%EB%85%B8%EC%9D%B4%EB%93%9C%2C%20%E7%BE%8E%20%EC%95%88%EB%B3%B4%EA%B7%9C%EC%A0%9C%20%EB%9A%AB%EC%97%88%EB%8B%A4",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%84%A4%EC%9D%B4%EB%B2%84%3F%EC%82%BC%EC%84%B1%3F%ED%98%84%EB%8C%80%EC%B0%A8%20%ED%94%BC%EC%A7%80%EC%BB%ACAI%E2%80%A6%EC%B4%89%EA%B0%81%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EC%84%A0%EC%A0%90%20%EA%B2%BD%EC%9F%81",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
@@ -1138,7 +1141,7 @@
  "code": "277810",
  "name": "레인보우로보틱스",
  "market": "KOSDAQ",
- "as_of": "2026-12-24",
+ "as_of": "2026-12-28",
  "disclosures": [
   {
    "date": "2026-12-16",
@@ -1330,7 +1333,7 @@
    477.0,
    -9676.0,
    537000.0,
-   0.057
+   0.0574
   ]
  ],
  "tracked": true

@@ -1,0 +1,55 @@
+{
+ "quarters": [
+  {
+   "period": "2026.09",
+   "revenue": 67.0,
+   "op_income": -6.0,
+   "net_income": -7.0,
+   "op_margin": -0.0951,
+   "roe": null,
+   "debt_ratio": 1.9715
+  },
+  {
+   "period": "2025.12",
+   "revenue": 68.0,
+   "op_income": -1.0,
+   "net_income": -9.0,
+   "op_margin": -0.0077,
+   "roe": null,
+   "debt_ratio": -1.5968
+  },
+  {
+   "period": "2025.09",
+   "revenue": 67.0,
+   "op_income": 12.0,
+   "net_income": 59.0,
+   "op_margin": 0.1815,
+   "roe": null,
+   "debt_ratio": null
+  }
+ ],
+ "fundamentals": {
+  "market_cap_eok": 1263.0,
+  "per": 12.16,
+  "pbr": 13.52,
+  "debt_ratio": 1.9715,
+  "op_margin": -0.0951
+ },
+ "source": "네이버 증권",
+ "unit": "억원",
+ "history_w": [
+  [
+   "2026-12-24",
+   8660.0
+  ],
+  [
+   "2026-12-28",
+   8790.0
+  ]
+ ],
+ "code": "273940",
+ "name": "데스틴파워",
+ "market": "KOSDAQ",
+ "tracked": false,
+ "as_of": "2026-12-28"
+}

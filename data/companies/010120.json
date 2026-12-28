@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-17",
-   94800.0
-  ],
-  [
    "2025-12-18",
    92300.0
   ],
@@ -999,17 +995,21 @@
   [
    "2026-12-24",
    155800.0
+  ],
+  [
+   "2026-12-28",
+   153200.0
   ]
  ],
  "price": {
-  "close": 155800.0,
-  "r1m": 0.338487972508591,
-  "r3m": -0.2473429951690821,
-  "pos52": 0.26857142857142857,
+  "close": 153200.0,
+  "r1m": 0.26090534979423863,
+  "r3m": -0.24532019704433494,
+  "pos52": 0.25795918367346937,
   "hi52": 335000.0,
   "lo52": 90000.0,
-  "vol20": 724086.6,
-  "last_date": "2026-12-24"
+  "vol20": 715564.65,
+  "last_date": "2026-12-28"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 233700.0,
-  "per": 50.4,
-  "pbr": 9.23,
-  "dividend_yield": 0.0039000000000000003,
+  "market_cap_eok": 229800.0,
+  "per": 49.56,
+  "pbr": 9.08,
+  "dividend_yield": 0.0038,
   "roe": 0.20670000000000002,
   "debt_ratio": 1.4561000000000002,
   "op_margin": 0.1244,
-  "cns_per": 41.78,
+  "cns_per": 41.08,
   "cns_eps": 3729.0,
   "target": 253895.0,
   "recomm": 4.0
@@ -1076,13 +1076,36 @@
  "news": [
   {
    "date": "2026-12-28",
-   "time": "07:42",
+   "time": "13:39",
+   "title": "LS일렉트릭, 미국 블룸에너지와 'AI 전력 동맹'…수주 5억달러 돌파",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=LS%EC%9D%BC%EB%A0%89%ED%8A%B8%EB%A6%AD%2C%20%EB%AF%B8%EA%B5%AD%20%EB%B8%94%EB%A3%B8%EC%97%90%EB%84%88%EC%A7%80%EC%99%80%20%27AI%20%EC%A0%84%EB%A0%A5%20%EB%8F%99%EB%A7%B9%27%E2%80%A6%EC%88%98%EC%A3%BC%205%EC%96%B5%EB%8B%AC%EB%9F%AC%20%EB%8F%8C%ED%8C%8C",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "11:14",
+   "title": "LS일렉트릭, 송·배전 ‘쌍끌이’로 이익률 급등",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=LS%EC%9D%BC%EB%A0%89%ED%8A%B8%EB%A6%AD%2C%20%EC%86%A1%C2%B7%EB%B0%B0%EC%A0%84%20%E2%80%98%EC%8C%8D%EB%81%8C%EC%9D%B4%E2%80%99%EB%A1%9C%20%EC%9D%B4%EC%9D%B5%EB%A5%A0%20%EA%B8%89%EB%93%B1",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "07:41",
    "title": "블룸에너지 훈풍에 LS일렉도 뛴다…누적 수주 5억弗 ‘AI 전력 동맹’",
    "source": "서울경제",
-   "summary": "미국 연료전지 기업 블룸에너지의 주가가 강세를 보일 때마다 LS일렉트릭(LS ELECTRIC(010120)) 주가도 함께 오르고 있다. 블룸에너지로부터 따낸 누적 수주액이 5억 달러(약 6700억 원)를 넘어설 만큼 북미 인공지능(AI) 데이터센터 전력 인프라 시장에서...",
-   "url": "https://n.news.naver.com/mnews/article/011/0004696999",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B8%94%EB%A3%B8%EC%97%90%EB%84%88%EC%A7%80%20%ED%9B%88%ED%92%8D%EC%97%90%20LS%EC%9D%BC%EB%A0%89%EB%8F%84%20%EB%9B%B4%EB%8B%A4%E2%80%A6%EB%88%84%EC%A0%81%20%EC%88%98%EC%A3%BC%205%EC%96%B5%E5%BC%97%20%E2%80%98AI%20%EC%A0%84%EB%A0%A5%20%EB%8F%99%EB%A7%B9%E2%80%99",
    "impact": "긍정",
-   "auto": true
+   "auto": true,
+   "kind": "뉴스"
   },
   {
    "date": "2026-12-28",
@@ -1116,34 +1139,12 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-23",
-   "time": null,
-   "title": "[기재정정]단일판매ㆍ공급계약체결",
-   "source": "DART 공시",
-   "summary": "엘에스일렉트릭",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800475",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "16:51",
-   "title": "전력기기:PJM 용량 경매: 재확인된 전력 인프라 투자 필요성",
-   "source": "한국투자증권",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A0%84%EB%A0%A5%EA%B8%B0%EA%B8%B0%3APJM%20%EC%9A%A9%EB%9F%89%20%EA%B2%BD%EB%A7%A4%3A%20%EC%9E%AC%ED%99%95%EC%9D%B8%EB%90%9C%20%EC%A0%84%EB%A0%A5%20%EC%9D%B8%ED%94%84%EB%9D%BC%20%ED%88%AC%EC%9E%90%20%ED%95%84%EC%9A%94%EC%84%B1",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "010120",
  "name": "LS ELECTRIC",
  "market": "KOSPI",
- "as_of": "2026-12-24",
+ "as_of": "2026-12-28",
  "disclosures": [
   {
    "date": "2026-12-23",

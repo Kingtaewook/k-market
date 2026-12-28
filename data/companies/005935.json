@@ -47,12 +47,12 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1262130.0,
-  "per": 4.95,
-  "cns_per": 3.48,
+  "market_cap_eok": 1228430.0,
+  "per": 4.81,
+  "cns_per": 3.39,
   "cns_eps": 45205.0,
-  "pbr": 1.69,
-  "dividend_yield": 0.0382,
+  "pbr": 1.65,
+  "dividend_yield": 0.0377,
   "target": 460000.0,
   "recomm": 4.0,
   "roe": 0.4226,
@@ -289,10 +289,6 @@
  "tracked": true,
  "as_of": "2026-12-28",
  "history": [
-  [
-   "2025-12-17",
-   83900.0
-  ],
   [
    "2025-12-18",
    82700.0
@@ -1288,17 +1284,21 @@
   [
    "2026-12-24",
    157300.0
+  ],
+  [
+   "2026-12-28",
+   153100.0
   ]
  ],
  "price": {
-  "close": 157300.0,
-  "r1m": 0.08482758620689657,
-  "r3m": -0.29144144144144146,
-  "pos52": 0.45339251743817377,
+  "close": 153100.0,
+  "r1m": 0.052233676975945054,
+  "r3m": -0.2549878345498784,
+  "pos52": 0.4167741935483871,
   "hi52": 243500.0,
-  "lo52": 85800.0,
-  "vol20": 4101357.3,
-  "last_date": "2026-12-24"
+  "lo52": 88500.0,
+  "vol20": 4218099.75,
+  "last_date": "2026-12-28"
  },
  "disclosures": [],
  "flows": [
@@ -1466,66 +1466,66 @@
  "news": [
   {
    "date": "2026-12-28",
-   "time": "08:19",
-   "title": "iM證 “로봇 기대감에 자동차주 급반등…CES 관전 포인트는 현대모비스”",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=iM%E8%AD%89%20%E2%80%9C%EB%A1%9C%EB%B4%87%20%EA%B8%B0%EB%8C%80%EA%B0%90%EC%97%90%20%EC%9E%90%EB%8F%99%EC%B0%A8%EC%A3%BC%20%EA%B8%89%EB%B0%98%EB%93%B1%E2%80%A6CES%20%EA%B4%80%EC%A0%84%20%ED%8F%AC%EC%9D%B8%ED%8A%B8%EB%8A%94%20%ED%98%84%EB%8C%80%EB%AA%A8%EB%B9%84%EC%8A%A4%E2%80%9D",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-28",
-   "time": "08:19",
-   "title": "삼성전자, 새해 '삼세페' 진행…스마트폰까지 최대 700만원 혜택",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%2C%20%EC%83%88%ED%95%B4%20%27%EC%82%BC%EC%84%B8%ED%8E%98%27%20%EC%A7%84%ED%96%89%E2%80%A6%EC%8A%A4%EB%A7%88%ED%8A%B8%ED%8F%B0%EA%B9%8C%EC%A7%80%20%EC%B5%9C%EB%8C%80%20700%EB%A7%8C%EC%9B%90%20%ED%98%9C%ED%83%9D",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-28",
-   "time": "08:15",
-   "title": "이재용, 내달 2일 삼성 사장단 신년 만찬…경영전략 논의",
+   "time": "15:49",
+   "title": "[특징주] 삼전닉스, 미중 반도체 전운에 2",
    "source": "연합뉴스",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EC%9E%AC%EC%9A%A9%2C%20%EB%82%B4%EB%8B%AC%202%EC%9D%BC%20%EC%82%BC%EC%84%B1%20%EC%82%AC%EC%9E%A5%EB%8B%A8%20%EC%8B%A0%EB%85%84%20%EB%A7%8C%EC%B0%AC%E2%80%A6%EA%B2%BD%EC%98%81%EC%A0%84%EB%9E%B5%20%EB%85%BC%EC%9D%98",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%8A%B9%EC%A7%95%EC%A3%BC%5D%20%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4%2C%20%EB%AF%B8%EC%A4%91%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%A0%84%EC%9A%B4%EC%97%90%202",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-28",
-   "time": "08:08",
-   "title": "[2026 재계결산②] SK, 하이닉스 초호황\u001a에너지 계열사는 재편",
-   "source": "연합뉴스",
+   "time": "15:42",
+   "title": "삼성전자 \"700만원 쏜다\" 파격…갤럭시 폰도 싸게 판다",
+   "source": "한국경제신문",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B2026%20%EC%9E%AC%EA%B3%84%EA%B2%B0%EC%82%B0%E2%91%A1%5D%20SK%2C%20%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%20%EC%B4%88%ED%98%B8%ED%99%A9%1A%EC%97%90%EB%84%88%EC%A7%80%20%EA%B3%84%EC%97%B4%EC%82%AC%EB%8A%94%20%EC%9E%AC%ED%8E%B8",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%22700%EB%A7%8C%EC%9B%90%20%EC%8F%9C%EB%8B%A4%22%20%ED%8C%8C%EA%B2%A9%E2%80%A6%EA%B0%A4%EB%9F%AD%EC%8B%9C%20%ED%8F%B0%EB%8F%84%20%EC%8B%B8%EA%B2%8C%20%ED%8C%90%EB%8B%A4",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-28",
-   "time": "08:06",
-   "title": "[마켓뷰] '배당\u001a대주주 지정 회피' 수급 혼재…코스피 향방은",
-   "source": "연합뉴스",
+   "time": "15:41",
+   "title": "오늘의 인기검색 20종목",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%A7%88%EC%BC%93%EB%B7%B0%5D%20%27%EB%B0%B0%EB%8B%B9%1A%EB%8C%80%EC%A3%BC%EC%A3%BC%20%EC%A7%80%EC%A0%95%20%ED%9A%8C%ED%94%BC%27%20%EC%88%98%EA%B8%89%20%ED%98%BC%EC%9E%AC%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%20%ED%96%A5%EB%B0%A9%EC%9D%80",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EB%8A%98%EC%9D%98%20%EC%9D%B8%EA%B8%B0%EA%B2%80%EC%83%89%2020%EC%A2%85%EB%AA%A9",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-28",
-   "time": "08:06",
-   "title": "[증시키워드] 삼성전자 배당 막차 오늘?SK하이닉스 실적 전망에 주목",
-   "source": "이투데이",
+   "time": "15:39",
+   "title": "[단독] 삼성전자, '휘어지는 회전축' 로봇손 특허…작고 가벼워도 강한 힘",
+   "source": "이데일리",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%A6%9D%EC%8B%9C%ED%82%A4%EC%9B%8C%EB%93%9C%5D%20%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EB%B0%B0%EB%8B%B9%20%EB%A7%89%EC%B0%A8%20%EC%98%A4%EB%8A%98%3FSK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%20%EC%8B%A4%EC%A0%81%20%EC%A0%84%EB%A7%9D%EC%97%90%20%EC%A3%BC%EB%AA%A9",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%8B%A8%EB%8F%85%5D%20%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%2C%20%27%ED%9C%98%EC%96%B4%EC%A7%80%EB%8A%94%20%ED%9A%8C%EC%A0%84%EC%B6%95%27%20%EB%A1%9C%EB%B4%87%EC%86%90%20%ED%8A%B9%ED%97%88%E2%80%A6%EC%9E%91%EA%B3%A0%20%EA%B0%80%EB%B2%BC%EC%9B%8C%EB%8F%84%20%EA%B0%95%ED%95%9C%20%ED%9E%98",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "15:38",
+   "title": "삼성전자, 차세대 이미지센서 '아이소셀 HPU' 공개…中비보 첫 적용 유력",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%2C%20%EC%B0%A8%EC%84%B8%EB%8C%80%20%EC%9D%B4%EB%AF%B8%EC%A7%80%EC%84%BC%EC%84%9C%20%27%EC%95%84%EC%9D%B4%EC%86%8C%EC%85%80%20HPU%27%20%EA%B3%B5%EA%B0%9C%E2%80%A6%E4%B8%AD%EB%B9%84%EB%B3%B4%20%EC%B2%AB%20%EC%A0%81%EC%9A%A9%20%EC%9C%A0%EB%A0%A5",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "15:18",
+   "title": "[TOP's Pick] [전자·IT] 이원진 삼성전자 사장 \"에이전틱 AI, TV 역할 재정의\" 外",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5BTOP%27s%20Pick%5D%20%5B%EC%A0%84%EC%9E%90%C2%B7IT%5D%20%EC%9D%B4%EC%9B%90%EC%A7%84%20%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EC%82%AC%EC%9E%A5%20%22%EC%97%90%EC%9D%B4%EC%A0%84%ED%8B%B1%20AI%2C%20TV%20%EC%97%AD%ED%95%A0%20%EC%9E%AC%EC%A0%95%EC%9D%98%22%20%E5%A4%96",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"

@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-17",
-   243000.0
-  ],
-  [
    "2025-12-18",
    239500.0
   ],
@@ -999,17 +995,21 @@
   [
    "2026-12-24",
    321000.0
+  ],
+  [
+   "2026-12-28",
+   314500.0
   ]
  ],
  "price": {
-  "close": 321000.0,
-  "r1m": 0.25390625,
-  "r3m": -0.12890094979647215,
-  "pos52": 0.2628398791540785,
+  "close": 314500.0,
+  "r1m": 0.2142857142857142,
+  "r3m": -0.08972503617945005,
+  "pos52": 0.243202416918429,
   "hi52": 565000.0,
   "lo52": 234000.0,
-  "vol20": 282493.5,
-  "last_date": "2026-12-24"
+  "vol20": 288393.0,
+  "last_date": "2026-12-28"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 520558.0,
-  "per": 19.26,
-  "pbr": 0.6,
-  "dividend_yield": 0.0088,
+  "market_cap_eok": 510017.0,
+  "per": 18.87,
+  "pbr": 0.58,
+  "dividend_yield": 0.0087,
   "roe": 0.043,
   "debt_ratio": 0.45840000000000003,
   "op_margin": 0.09519999999999999,
-  "cns_per": 17.37,
+  "cns_per": 17.02,
   "cns_eps": 18478.0,
   "target": 479286.0,
   "recomm": 4.0
@@ -1076,66 +1076,64 @@
  "news": [
   {
    "date": "2026-12-28",
-   "time": "08:15",
-   "title": "이재용, 내달 2일 삼성 사장단 신년 만찬…경영전략 논의",
-   "source": "연합뉴스",
+   "time": "13:30",
+   "title": "외국계 순매수,도 상위종목(코스피) 금액기준",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EC%9E%AC%EC%9A%A9%2C%20%EB%82%B4%EB%8B%AC%202%EC%9D%BC%20%EC%82%BC%EC%84%B1%20%EC%82%AC%EC%9E%A5%EB%8B%A8%20%EC%8B%A0%EB%85%84%20%EB%A7%8C%EC%B0%AC%E2%80%A6%EA%B2%BD%EC%98%81%EC%A0%84%EB%9E%B5%20%EB%85%BC%EC%9D%98",
-   "impact": "중립",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29%20%EA%B8%88%EC%95%A1%EA%B8%B0%EC%A4%80",
+   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-28",
-   "time": "08:00",
-   "title": "서울 정비사업 91% 수의계약…공정위, 건설사 담합 겨눈 칼끝",
-   "source": "딜사이트",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%84%9C%EC%9A%B8%20%EC%A0%95%EB%B9%84%EC%82%AC%EC%97%85%2091%25%20%EC%88%98%EC%9D%98%EA%B3%84%EC%95%BD%E2%80%A6%EA%B3%B5%EC%A0%95%EC%9C%84%2C%20%EA%B1%B4%EC%84%A4%EC%82%AC%20%EB%8B%B4%ED%95%A9%20%EA%B2%A8%EB%88%88%20%EC%B9%BC%EB%81%9D",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-28",
-   "time": "07:32",
-   "title": "이재용, 새해 이튿날 사장단 만찬 소집…신년 경영메시지 주목",
+   "time": "11:25",
+   "title": "에버랜드 ‘먼작귀’ 겨울축제, 7일간 방문객 20% 증가",
    "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EC%9E%AC%EC%9A%A9%2C%20%EC%83%88%ED%95%B4%20%EC%9D%B4%ED%8A%BF%EB%82%A0%20%EC%82%AC%EC%9E%A5%EB%8B%A8%20%EB%A7%8C%EC%B0%AC%20%EC%86%8C%EC%A7%91%E2%80%A6%EC%8B%A0%EB%85%84%20%EA%B2%BD%EC%98%81%EB%A9%94%EC%8B%9C%EC%A7%80%20%EC%A3%BC%EB%AA%A9",
+   "summary": "삼성물산 리조트부문은 인기 캐릭터 ‘먼작귀(치이카와)’와 함께하는 겨울축제(사진) 개막 이후 일주일간 에버랜드 방문객이 전년 같은 기간보다 약 20% 늘었다고 28일 밝혔다. 에버랜드는 19일부터 먼작귀 지식재산(IP)과 협업한 겨울축제...",
+   "url": "https://n.news.naver.com/mnews/article/016/0002742282",
    "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-28",
+   "time": "10:47",
+   "title": "호남에 첫 ‘래미안’ 들어서나… 광주 신가동 4718가구 재개발",
+   "source": "조선비즈",
+   "summary": "29일 삼성물산 시공사 선정 총회 철거 마치고도 3년째 착공 못 해 공사비 15.7% 올라 분담금 변수 광주 광산구 신가동에 4718가구 규모의 호남 첫 ‘래미안’ 아파트가 들어설 전망이다. 철거를 마치고도 3년째 첫 삽을 뜨지 못한 신가동 재개발...",
+   "url": "https://n.news.naver.com/mnews/article/366/0001214284",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-28",
+   "time": "09:21",
+   "title": "내일 배당락에 코스피 하락? 증권가 \"순환매에 대비할 때\"",
+   "source": "파이낸셜",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%82%B4%EC%9D%BC%20%EB%B0%B0%EB%8B%B9%EB%9D%BD%EC%97%90%20%EC%BD%94%EC%8A%A4%ED%94%BC%20%ED%95%98%EB%9D%BD%3F%20%EC%A6%9D%EA%B6%8C%EA%B0%80%20%22%EC%88%9C%ED%99%98%EB%A7%A4%EC%97%90%20%EB%8C%80%EB%B9%84%ED%95%A0%20%EB%95%8C%22",
+   "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-28",
-   "time": "07:00",
-   "title": "[전일 주요공시] 삼성물산ㆍLIG디펜스앤에어로스페이스ㆍGS건설 등",
+   "time": "09:19",
+   "title": "외인·기관 ‘팔자’에 국내 증시 약보합?삼전·닉스 1%대↓",
    "source": "이투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%A0%84%EC%9D%BC%20%EC%A3%BC%EC%9A%94%EA%B3%B5%EC%8B%9C%5D%20%EC%82%BC%EC%84%B1%EB%AC%BC%EC%82%B0%E3%86%8DLIG%EB%94%94%ED%8E%9C%EC%8A%A4%EC%95%A4%EC%97%90%EC%96%B4%EB%A1%9C%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4%E3%86%8DGS%EA%B1%B4%EC%84%A4%20%EB%93%B1",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EC%9D%B8%C2%B7%EA%B8%B0%EA%B4%80%20%E2%80%98%ED%8C%94%EC%9E%90%E2%80%99%EC%97%90%20%EA%B5%AD%EB%82%B4%20%EC%A6%9D%EC%8B%9C%20%EC%95%BD%EB%B3%B4%ED%95%A9%3F%EC%82%BC%EC%A0%84%C2%B7%EB%8B%89%EC%8A%A4%201%25%EB%8C%80%E2%86%93",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-28",
-   "time": "05:00",
-   "title": "반포·방배·흑석·노량진…내년 서울 핵심지 분양 잇따라",
-   "source": "머니투데이",
+   "time": "09:07",
+   "title": "대우건설(047040) -2.77%, GS건설 -2.59%, DL이앤씨 -0.98%, 삼성물산 -0.93%, IPARK현대산업개발 -0.73%",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B0%98%ED%8F%AC%C2%B7%EB%B0%A9%EB%B0%B0%C2%B7%ED%9D%91%EC%84%9D%C2%B7%EB%85%B8%EB%9F%89%EC%A7%84%E2%80%A6%EB%82%B4%EB%85%84%20%EC%84%9C%EC%9A%B8%20%ED%95%B5%EC%8B%AC%EC%A7%80%20%EB%B6%84%EC%96%91%20%EC%9E%87%EB%94%B0%EB%9D%BC",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-27",
-   "time": "14:06",
-   "title": "이재용, 1월2일 사장단 만찬…새해 사업 방향 점검",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EC%9E%AC%EC%9A%A9%2C%201%EC%9B%942%EC%9D%BC%20%EC%82%AC%EC%9E%A5%EB%8B%A8%20%EB%A7%8C%EC%B0%AC%E2%80%A6%EC%83%88%ED%95%B4%20%EC%82%AC%EC%97%85%20%EB%B0%A9%ED%96%A5%20%EC%A0%90%EA%B2%80",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%8C%80%EC%9A%B0%EA%B1%B4%EC%84%A4%28047040%29%20-2.77%25%2C%20GS%EA%B1%B4%EC%84%A4%20-2.59%25%2C%20DL%EC%9D%B4%EC%95%A4%EC%94%A8%20-0.98%25%2C%20%EC%82%BC%EC%84%B1%EB%AC%BC%EC%82%B0%20-0.93%25%2C",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
@@ -1144,7 +1142,7 @@
  "code": "028260",
  "name": "삼성물산",
  "market": "KOSPI",
- "as_of": "2026-12-24",
+ "as_of": "2026-12-28",
  "disclosures": [
   {
    "date": "2026-12-24",

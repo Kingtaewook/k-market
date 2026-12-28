@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-17",
-   168600.0
-  ],
-  [
    "2025-12-18",
    167000.0
   ],
@@ -999,17 +995,21 @@
   [
    "2026-12-24",
    63800.0
+  ],
+  [
+   "2026-12-28",
+   66900.0
   ]
  ],
  "price": {
-  "close": 63800.0,
-  "r1m": 0.24124513618677046,
-  "r3m": -0.20941759603469645,
-  "pos52": 0.08590870428125887,
+  "close": 66900.0,
+  "r1m": -0.033236994219653204,
+  "r3m": -0.15743073047858946,
+  "pos52": 0.1034873830450808,
   "hi52": 225000.0,
   "lo52": 48650.0,
-  "vol20": 348365.7,
-  "last_date": "2026-12-24"
+  "vol20": 323300.4,
+  "last_date": "2026-12-28"
  },
  "quarters": [
   {
@@ -1059,19 +1059,63 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 23627.0,
-  "pbr": 3.01,
+  "market_cap_eok": 24775.0,
+  "pbr": 3.15,
   "roe": -0.3144,
   "debt_ratio": 0.1963,
   "op_margin": -3.4706,
   "target": 167500.0,
   "recomm": 4.0,
-  "cns_per": -11.64,
+  "cns_per": -12.21,
   "cns_eps": -5480.0
  },
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-28",
+   "time": "13:11",
+   "title": "코스피, 장중 1%대 약세 지속…코스닥은 강세",
+   "source": "아시아 경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%EC%A4%91%201%25%EB%8C%80%20%EC%95%BD%EC%84%B8%20%EC%A7%80%EC%86%8D%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%20%EA%B0%95%EC%84%B8",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "11:30",
+   "title": "[장중수급포착] 리가켐바이오, 외국인/기관 동시 순매수… 주가 +5.64%",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20%EB%A6%AC%EA%B0%80%EC%BC%90%EB%B0%94%EC%9D%B4%EC%98%A4%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8/%EA%B8%B0%EA%B4%80%20%EB%8F%99%EC%8B%9C%20%EC%88%9C%EB%A7%A4%EC%88%98%E2%80%A6%20%EC%A3%BC%EA%B0%80%20%2B5.64%25",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "10:06",
+   "title": "코스피, 장 초반 약세…코스닥은 상승 전환",
+   "source": "아시아 경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%20%EC%B4%88%EB%B0%98%20%EC%95%BD%EC%84%B8%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%20%EC%83%81%EC%8A%B9%20%EC%A0%84%ED%99%98",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "09:22",
+   "title": "리가켐바이오(141080) 소폭 상승세 +5.02%",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%A6%AC%EA%B0%80%EC%BC%90%EB%B0%94%EC%9D%B4%EC%98%A4%28141080%29%20%EC%86%8C%ED%8F%AD%20%EC%83%81%EC%8A%B9%EC%84%B8%20%2B5.02%25",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-24",
    "time": null,
@@ -1093,56 +1137,12 @@
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "17:10",
-   "title": "증시요약(10) - 기술적 분석 특징주 B(코스닥)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%8B%9C%EC%9A%94%EC%95%BD%2810%29%20-%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "14:08",
-   "title": "오후장 기술적 분석 특징주 B(코스닥)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%ED%9B%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "12:08",
-   "title": "오전장 기술적 분석 특징주 B(코스닥)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EC%A0%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "08:42",
-   "title": "[리포트 브리핑]리가켐바이오, '기술력에 수익을 더해야 할 시간' 목표가 170,000원 - 미래에셋증권",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%A6%AC%ED%8F%AC%ED%8A%B8%20%EB%B8%8C%EB%A6%AC%ED%95%91%5D%EB%A6%AC%EA%B0%80%EC%BC%90%EB%B0%94%EC%9D%B4%EC%98%A4%2C%20%27%EA%B8%B0%EC%88%A0%EB%A0%A5%EC%97%90%20%EC%88%98%EC%9D%B5%EC%9D%84%20%EB%8D%94%ED%95%B4%EC%95%BC%20%ED%95%A0%20%EC%8B%9C%EA%B0%84%27%20%EB%AA%A9%ED%91%9C%EA%B0%80%20170%2C000%EC%9B%90%20-%20%EB%AF%B8%EB%9E%98%EC%97%90%EC%85%8B%EC%A6%9D%EA%B6%8C",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "141080",
  "name": "리가켐바이오",
  "market": "KOSDAQ GLOBAL",
- "as_of": "2026-12-24",
+ "as_of": "2026-12-28",
  "disclosures": [
   {
    "date": "2026-12-24",

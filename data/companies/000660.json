@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-17",
-   551000.0
-  ],
-  [
    "2025-12-18",
    552000.0
   ],
@@ -999,17 +995,21 @@
   [
    "2026-12-24",
    1175000.0
+  ],
+  [
+   "2026-12-28",
+   1134000.0
   ]
  ],
  "price": {
-  "close": 1175000.0,
-  "r1m": 0.05570530098831994,
-  "r3m": -0.369296833064949,
-  "pos52": 0.24405506883604505,
+  "close": 1134000.0,
+  "r1m": 0.02070207020702064,
+  "r3m": -0.3560477001703578,
+  "pos52": 0.21549534292972058,
   "hi52": 2987000.0,
-  "lo52": 590000.0,
-  "vol20": 3346118.75,
-  "last_date": "2026-12-24"
+  "lo52": 625000.0,
+  "vol20": 3323440.75,
+  "last_date": "2026-12-28"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 8304889.0,
-  "per": 4.49,
-  "pbr": 2.71,
+  "market_cap_eok": 8015102.0,
+  "per": 4.33,
+  "pbr": 2.61,
   "dividend_yield": 0.0192,
   "roe": 0.9248999999999999,
   "debt_ratio": 0.2676,
   "op_margin": 0.7966,
-  "cns_per": 3.32,
+  "cns_per": 3.2,
   "cns_eps": 354185.0,
   "target": 2920952.0,
   "recomm": 4.0
@@ -1076,73 +1076,70 @@
  "news": [
   {
    "date": "2026-12-28",
-   "time": "08:16",
-   "title": "프리마켓부터 배당락·반도체 경계감…삼전 0.82%·SK하닉 1.27% 하락",
-   "source": "디지털타임스",
-   "summary": "올해 마지막 주간 거래일 프리마켓에서는 삼성전자와 SK하이닉스 등 반도체 대형주가 약세를 보이고 있다. 29일 배당락을 앞둔 수급 경계감과 미·중 반도체 갈등 우려가 맞물리며 장 초반 투자심리가 위축된 모습이다. 28일 넥스트레이드...",
-   "url": "https://n.news.naver.com/mnews/article/029/0003066469",
-   "impact": "주의",
-   "auto": true
-  },
-  {
-   "date": "2026-12-28",
-   "time": "08:14",
-   "title": "최태원 SK그룹 회장, AI 시대의 인프라 설계자…반도체 넘어 풀스택 승...",
-   "source": "한경비즈니스",
-   "summary": "최태원 SK그룹 회장이 14년 전에 내린 하이닉스 인수 결정이 인공지능(AI) 시대에 새로운 사업 기회로 이어지고 있다. 지난 2012년 시장의 우려에도 반도체 사업 진출을 결단한 뒤 장기 투자를 이어온 SK하이닉스는 고대역폭메모리(HBM)를...",
-   "url": "https://n.news.naver.com/mnews/article/050/0000114982",
+   "time": "15:43",
+   "title": "미 반도체 규제로 코스피 '흔들'…바이오로 순환매",
+   "source": "SBS Biz",
+   "summary": "크리스마스와 연말 휴장을 낀 3거래일의 짧은 거래를 시작한 코스피가 그 첫날부터 하락 마감했습니다. 삼전닉스 등 반도체 대장주들이 빠진 가운데 다른 업종으로 자금이 이동하는 순환매 장세도 나타났는데요. 자세한 마감 상황 알아보겠습니다....",
+   "url": "https://n.news.naver.com/mnews/article/374/0000551690",
    "impact": "중립",
    "auto": true
   },
   {
    "date": "2026-12-28",
-   "time": "08:08",
-   "title": "[2026 재계결산②] SK, 하이닉스 초호황\u001a에너지 계열사는 재편",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B2026%20%EC%9E%AC%EA%B3%84%EA%B2%B0%EC%82%B0%E2%91%A1%5D%20SK%2C%20%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%20%EC%B4%88%ED%98%B8%ED%99%A9%1A%EC%97%90%EB%84%88%EC%A7%80%20%EA%B3%84%EC%97%B4%EC%82%AC%EB%8A%94%20%EC%9E%AC%ED%8E%B8",
+   "time": "15:41",
+   "title": "‘삼전닉스 두 배’ 허용했다 후회한 한국···대만엔 왜 ‘TSMC 두 배...",
+   "source": "매일경제",
+   "summary": "반도체 대장주 쏠림 심한 두 나라 레버리지 ETF 놓고 정반대 선택 한국은 2배 ETF 14개 쏟아내고 금융위원장이 ‘공개 후회’할 때 대만은 증권사들이 대출 조여 막아 대만거래소“특정 종목 매도 압력과 시장 변동성 증폭 줄이기 위해 불허” 대만...",
+   "url": "https://n.news.naver.com/mnews/article/009/0005783609",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
+   "auto": true
   },
   {
    "date": "2026-12-28",
-   "time": "08:07",
-   "title": "SK하이닉스, HBM4E 8단 조기 양산…전력 효율 20% 이상 개선",
-   "source": "컨슈머타임스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%2C%20HBM4E%208%EB%8B%A8%20%EC%A1%B0%EA%B8%B0%20%EC%96%91%EC%82%B0%E2%80%A6%EC%A0%84%EB%A0%A5%20%ED%9A%A8%EC%9C%A8%2020%25%20%EC%9D%B4%EC%83%81%20%EA%B0%9C%EC%84%A0",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-28",
-   "time": "08:06",
-   "title": "[증시키워드] 삼성전자 배당 막차 오늘?SK하이닉스 실적 전망에 주목",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%A6%9D%EC%8B%9C%ED%82%A4%EC%9B%8C%EB%93%9C%5D%20%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EB%B0%B0%EB%8B%B9%20%EB%A7%89%EC%B0%A8%20%EC%98%A4%EB%8A%98%3FSK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%20%EC%8B%A4%EC%A0%81%20%EC%A0%84%EB%A7%9D%EC%97%90%20%EC%A3%BC%EB%AA%A9",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-28",
-   "time": "08:03",
-   "title": "SK하이닉스, 다운사이클 선반영에 주주환원 기대감까지…\"메모리 가격 하락해도 낙폭 제한적\"",
+   "time": "15:41",
+   "title": "오늘의 인기검색 20종목",
    "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%2C%20%EB%8B%A4%EC%9A%B4%EC%82%AC%EC%9D%B4%ED%81%B4%20%EC%84%A0%EB%B0%98%EC%98%81%EC%97%90%20%EC%A3%BC%EC%A3%BC%ED%99%98%EC%9B%90%20%EA%B8%B0%EB%8C%80%EA%B0%90%EA%B9%8C%EC%A7%80%E2%80%A6%22%EB%A9%94%EB%AA%A8%EB%A6%AC%20%EA%B0%80%EA%B2%A9%20%ED%95%98%EB%9D%BD%ED%95%B4%EB%8F%84%20%EB%82%99%ED%8F%AD%20%EC%A0%9C%ED%95%9C%EC%A0%81%22",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EB%8A%98%EC%9D%98%20%EC%9D%B8%EA%B8%B0%EA%B2%80%EC%83%89%2020%EC%A2%85%EB%AA%A9",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "15:39",
+   "title": "[속보] 코스피, 2.05% 내린 5,139선 마감",
+   "source": "YTN",
+   "summary": "코스피, 2.05% 내린 5,139선 마감 삼성전자, 2.72% 내린 17만8,700원 마감 SK하이닉스, 3.74% 내린 113만4천 원 마감 코스닥, 0.06% 오른 737선 마감 원·달러 환율 1.7원 오른 1,335.8원 (15:30 기준)",
+   "url": "https://n.news.naver.com/mnews/article/052/0002452919",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-28",
+   "time": "15:36",
+   "title": "삼전·닉스가 끌어올릴까…현대차증권, 내년 코스피 7500 전망",
+   "source": "파이낸셜뉴스",
+   "summary": "현대차증권이 내년 말 코스피 목표치를 기존 9000에서 7500으로 하향 조정했다. 다만 삼성전자와 SK하이닉스의 대규모 주주환원에 이어 외국인 매수세가 유입되면서 증시가 반등할 것이라는 전망은 유지했다. 김재승 현대차증권 연구원이 28일 공개한...",
+   "url": "https://n.news.naver.com/mnews/article/014/0005625464",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-28",
+   "time": "15:30",
+   "title": "브이엠, 454억 규모 반도체 제조장비 계약 체결",
+   "source": "이데일리",
+   "summary": "브이엠(089970)은 SK하이닉스(000660)와 453억 5000만원 규모의 반도체 제조장비 계약을 체결했다고 28일 공시했다. 이는 최근 매출액 대비 31.40%다.",
+   "url": "https://n.news.naver.com/mnews/article/018/0006431721",
+   "impact": "중립",
+   "auto": true
   }
  ],
  "code": "000660",
  "name": "SK하이닉스",
  "market": "KOSPI",
- "as_of": "2026-12-24",
+ "as_of": "2026-12-28",
  "disclosures": [
   {
    "date": "2026-12-24",
@@ -1340,7 +1337,7 @@
    386821.0,
    -255937.0,
    1175000.0,
-   0.4902
+   0.4903
   ]
  ],
  "tracked": true

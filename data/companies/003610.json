@@ -1,6 +1,15 @@
 {
  "quarters": [
   {
+   "period": "2026.09",
+   "revenue": 283.0,
+   "op_income": -5.0,
+   "net_income": -78.0,
+   "op_margin": -0.018500000000000003,
+   "roe": 0.0189,
+   "debt_ratio": 0.3453
+  },
+  {
    "period": "2026.06",
    "revenue": 315.0,
    "op_income": 16.0,
@@ -29,39 +38,26 @@
   },
   {
    "period": "2025.09",
-   "revenue": 342.0,
-   "op_income": 4.0,
+   "revenue": 281.0,
+   "op_income": 11.0,
    "net_income": 26.0,
-   "op_margin": 0.0106,
+   "op_margin": 0.0374,
    "roe": 0.0364,
    "debt_ratio": 0.2682
-  },
-  {
-   "period": "2025.06",
-   "revenue": 296.0,
-   "op_income": 10.0,
-   "net_income": -15.0,
-   "op_margin": 0.0342,
-   "roe": 0.0131,
-   "debt_ratio": 0.2704
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1972.0,
-  "per": 17.3,
-  "pbr": 1.03,
-  "roe": 0.0758,
-  "debt_ratio": 0.3712,
-  "op_margin": 0.050199999999999995,
-  "dividend_yield": 0.0521
+  "market_cap_eok": 2001.0,
+  "per": 67.72,
+  "pbr": 1.1,
+  "roe": 0.0189,
+  "debt_ratio": 0.3453,
+  "op_margin": -0.018500000000000003,
+  "dividend_yield": 0.050300000000000004
  },
  "source": "네이버 증권",
  "unit": "억원",
  "history_w": [
-  [
-   "2025-12-12",
-   5880.0
-  ],
   [
    "2025-12-19",
    5930.0
@@ -275,13 +271,17 @@
    6070.0
   ],
   [
-   "2026-12-21",
-   6140.0
+   "2026-12-24",
+   6310.0
+  ],
+  [
+   "2026-12-28",
+   6230.0
   ]
  ],
  "code": "003610",
  "name": "방림",
  "market": "KOSPI",
  "tracked": false,
- "as_of": "2026-12-21"
+ "as_of": "2026-12-28"
 }

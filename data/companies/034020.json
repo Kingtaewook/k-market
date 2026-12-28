@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-17",
-   75500.0
-  ],
-  [
    "2025-12-18",
    74500.0
   ],
@@ -999,17 +995,21 @@
   [
    "2026-12-24",
    55000.0
+  ],
+  [
+   "2026-12-28",
+   53300.0
   ]
  ],
  "price": {
-  "close": 55000.0,
-  "r1m": 0.32689987937273823,
-  "r3m": -0.33494558645707373,
-  "pos52": 0.16468253968253968,
+  "close": 53300.0,
+  "r1m": 0.20861678004535156,
+  "r3m": -0.342786683107275,
+  "pos52": 0.14781746031746032,
   "hi52": 139200.0,
   "lo52": 38400.0,
-  "vol20": 2627055.85,
-  "last_date": "2026-12-24"
+  "vol20": 2599153.15,
+  "last_date": "2026-12-28"
  },
  "quarters": [
   {
@@ -1059,13 +1059,13 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 352309.0,
-  "per": 162.24,
-  "pbr": 4.72,
+  "market_cap_eok": 341419.0,
+  "per": 157.23,
+  "pbr": 4.58,
   "roe": 0.0287,
   "debt_ratio": 1.456,
   "op_margin": 0.0587,
-  "cns_per": 137.5,
+  "cns_per": 133.25,
   "cns_eps": 400.0,
   "target": 98733.0,
   "recomm": 4.0
@@ -1075,65 +1075,67 @@
  "news": [
   {
    "date": "2026-12-28",
-   "time": "08:06",
-   "title": "[증시키워드] 삼성전자 배당 막차 오늘?SK하이닉스 실적 전망에 주목",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%A6%9D%EC%8B%9C%ED%82%A4%EC%9B%8C%EB%93%9C%5D%20%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EB%B0%B0%EB%8B%B9%20%EB%A7%89%EC%B0%A8%20%EC%98%A4%EB%8A%98%3FSK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%20%EC%8B%A4%EC%A0%81%20%EC%A0%84%EB%A7%9D%EC%97%90%20%EC%A3%BC%EB%AA%A9",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-28",
-   "time": "07:59",
-   "title": "대신證 “12차 전기본 원전 증설 규모 기대치 웃돌 가능성…두산에너빌리티·한전기술 주목”",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%8C%80%EC%8B%A0%E8%AD%89%20%E2%80%9C12%EC%B0%A8%20%EC%A0%84%EA%B8%B0%EB%B3%B8%20%EC%9B%90%EC%A0%84%20%EC%A6%9D%EC%84%A4%20%EA%B7%9C%EB%AA%A8%20%EA%B8%B0%EB%8C%80%EC%B9%98%20%EC%9B%83%EB%8F%8C%20%EA%B0%80%EB%8A%A5%EC%84%B1%E2%80%A6%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0%C2%B7%ED%95%9C%EC%A0%84%EA%B8%B0%EC%88%A0%20%EC%A3%BC%EB%AA%A9%E2%80%9D",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-28",
-   "time": "07:00",
-   "title": "美 데이터센터 전력 병목…SK·HD현대·현대건설·삼성물산, SMR 정조준",
+   "time": "14:20",
+   "title": "1억원 이상 매도체결 상위 20 종목(코스피)",
    "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E7%BE%8E%20%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0%20%EC%A0%84%EB%A0%A5%20%EB%B3%91%EB%AA%A9%E2%80%A6SK%C2%B7HD%ED%98%84%EB%8C%80%C2%B7%ED%98%84%EB%8C%80%EA%B1%B4%EC%84%A4%C2%B7%EC%82%BC%EC%84%B1%EB%AC%BC%EC%82%B0%2C%20SMR%20%EC%A0%95%EC%A1%B0%EC%A4%80",
+   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EB%8F%84%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-27",
-   "time": "08:00",
-   "title": "두산에너빌리티, 하이창원 지분 25% 1년여 만에 되찾은 이유",
-   "source": "블로터",
-   "summary": "두산에너빌리티가 하이창원의 채무불이행으로 대주단에 넘겼던 지분 25.74%를 1년여 만에 되찾았다. 액화수소 플랜트 설비 보전을 위해 운영자금을 지원하는 과정에서다. 기존 채권자 지위에 더해 주주 지위까지 회복한 만큼 향후 이해관계자 간 협의...",
-   "url": "https://n.news.naver.com/mnews/article/293/0000095424",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-26",
-   "time": "13:20",
-   "title": "고점서 60% '뚝'…증권가가 '최선호주' 고집하는 이 회사 [종목e슈]",
-   "source": "이데일리",
-   "summary": "원전 수주 지연과 가스터빈 수요 확대가 맞물리며 원전·발전 설비주를 바라보는 증권가의 시선이 엇갈리고 있다. 이런 흐름 속에서 두산에너빌리티(034020) 역시 3분기 누적 원자력 신규 수주가 연간 계획의 8% 수준에 머물며 목표주가...",
-   "url": "https://n.news.naver.com/mnews/article/018/0006431028",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-24",
-   "time": "18:35",
-   "title": "24일, 거래소 외국인 순매도상위에 전기,전자 업종 7종목",
-   "source": "한국경제신문",
+   "date": "2026-12-28",
+   "time": "14:18",
+   "title": "코스피, 반도체 투심 위축에 1.7% 하락…기관 1조원대 순매수[fn오후시황]",
+   "source": "파이낸셜",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=24%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EB%8F%84%EC%83%81%EC%9C%84%EC%97%90%20%EC%A0%84%EA%B8%B0%2C%EC%A0%84%EC%9E%90%20%EC%97%85%EC%A2%85%207%EC%A2%85%EB%AA%A9",
-   "impact": "주의",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%ED%88%AC%EC%8B%AC%20%EC%9C%84%EC%B6%95%EC%97%90%201.7%25%20%ED%95%98%EB%9D%BD%E2%80%A6%EA%B8%B0%EA%B4%80%201%EC%A1%B0%EC%9B%90%EB%8C%80%20%EC%88%9C%EB%A7%A4%EC%88%98%5Bfn%EC%98%A4%ED%9B%84%EC%8B%9C%ED%99%A9%5D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "14:11",
+   "title": "가스터빈 2031년 물량까지 예약…두산에너빌리티, 원전 수주 공백 메운다",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B0%80%EC%8A%A4%ED%84%B0%EB%B9%88%202031%EB%85%84%20%EB%AC%BC%EB%9F%89%EA%B9%8C%EC%A7%80%20%EC%98%88%EC%95%BD%E2%80%A6%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0%2C%20%EC%9B%90%EC%A0%84%20%EC%88%98%EC%A3%BC%20%EA%B3%B5%EB%B0%B1%20%EB%A9%94%EC%9A%B4%EB%8B%A4",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "14:00",
+   "title": "'한국형 SMR' 개발 주도 김한곤 단장, 과학기술훈장 웅비장",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%27%ED%95%9C%EA%B5%AD%ED%98%95%20SMR%27%20%EA%B0%9C%EB%B0%9C%20%EC%A3%BC%EB%8F%84%20%EA%B9%80%ED%95%9C%EA%B3%A4%20%EB%8B%A8%EC%9E%A5%2C%20%EA%B3%BC%ED%95%99%EA%B8%B0%EC%88%A0%ED%9B%88%EC%9E%A5%20%EC%9B%85%EB%B9%84%EC%9E%A5",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "13:11",
+   "title": "코스피, 장중 1%대 약세 지속…코스닥은 강세",
+   "source": "아시아 경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%9E%A5%EC%A4%91%201%25%EB%8C%80%20%EC%95%BD%EC%84%B8%20%EC%A7%80%EC%86%8D%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%20%EA%B0%95%EC%84%B8",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "10:10",
+   "title": "시장 역전의 기회, 이 정보 하나로 결정!!",
+   "source": "딜사이트",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%8B%9C%EC%9E%A5%20%EC%97%AD%EC%A0%84%EC%9D%98%20%EA%B8%B0%ED%9A%8C%2C%20%EC%9D%B4%20%EC%A0%95%EB%B3%B4%20%ED%95%98%EB%82%98%EB%A1%9C%20%EA%B2%B0%EC%A0%95%21%21",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1141,7 +1143,7 @@
  "code": "034020",
  "name": "두산에너빌리티",
  "market": "KOSPI",
- "as_of": "2026-12-24",
+ "as_of": "2026-12-28",
  "disclosures": [
   {
    "date": "2026-12-23",
@@ -1315,7 +1317,7 @@
    118617.0,
    351612.0,
    55000.0,
-   0.21559999999999999
+   0.215
   ]
  ],
  "tracked": true

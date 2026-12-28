@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-17",
-   519000.0
-  ],
-  [
    "2025-12-18",
    504000.0
   ],
@@ -999,17 +995,21 @@
   [
    "2026-12-24",
    277500.0
+  ],
+  [
+   "2026-12-28",
+   271500.0
   ]
  ],
  "price": {
-  "close": 277500.0,
-  "r1m": 0.14197530864197527,
-  "r3m": -0.375,
-  "pos52": 0.07932011331444759,
+  "close": 271500.0,
+  "r1m": 0.08600000000000008,
+  "r3m": -0.3815489749430524,
+  "pos52": 0.0679886685552408,
   "hi52": 765000.0,
   "lo52": 235500.0,
-  "vol20": 211224.7,
-  "last_date": "2026-12-24"
+  "vol20": 208987.15,
+  "last_date": "2026-12-28"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 291267.0,
-  "per": 11.63,
-  "pbr": 2.85,
-  "dividend_yield": 0.035699999999999996,
+  "market_cap_eok": 284970.0,
+  "per": 11.38,
+  "pbr": 2.79,
+  "dividend_yield": 0.0362,
   "roe": 0.2925,
   "debt_ratio": 1.7353999999999998,
   "op_margin": 0.1563,
-  "cns_per": 10.46,
+  "cns_per": 10.23,
   "cns_eps": 26531.0,
   "target": 562522.0,
   "recomm": 4.0
@@ -1075,73 +1075,74 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-27",
-   "time": "17:40",
-   "title": "HD현대중공업, 문화나눔 지원 대상 공익기여자로 확대",
-   "source": "데일리안",
-   "summary": "HD현대중공업과 HD현대1%나눔재단이 취약계층을 대상으로 진행해 온 문화나눔 사업을 지역사회 공익기여자로 확대한다. HD현대중공업은 HD현대1%나눔재단과 함께 지난 24~25일 HD아트센터에서 취약계층과 보훈가족, 소방공무원 등 400명을 대상으로...",
-   "url": "https://n.news.naver.com/mnews/article/119/0003170979",
+   "date": "2026-12-28",
+   "time": "14:22",
+   "title": "100조 잠수함 시장, K-조선 새 성장 축 되나",
+   "source": "파이낸셜뉴스",
+   "summary": "HD현대중공업과 한화오션이 잠수함을 앞세워 해양방산 수출 확대에 속도를 내고 있다. 상선 부문에서 두둑한 일감을 확보했지만 향후 선박 발주 둔화에 대비해 새로운 성장 축을 키우려는 것이다. HD현대중공업의 페루 잠수함 수출이 신호탄이 될...",
+   "url": "https://n.news.naver.com/mnews/article/014/0005625383",
    "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-12-27",
-   "time": "06:30",
-   "title": "일감 넘치는 조선·적자 쌓이는 석화…한 달 새 갈린 신용등급, 내년에도 ‘냉온탕’ [비즈360]",
+   "date": "2026-12-28",
+   "time": "14:00",
+   "title": "K조선 영토 확장…HD현대 인도·미국, 한화오션 잠수함 승부",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=K%EC%A1%B0%EC%84%A0%20%EC%98%81%ED%86%A0%20%ED%99%95%EC%9E%A5%E2%80%A6HD%ED%98%84%EB%8C%80%20%EC%9D%B8%EB%8F%84%C2%B7%EB%AF%B8%EA%B5%AD%2C%20%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98%20%EC%9E%A0%EC%88%98%ED%95%A8%20%EC%8A%B9%EB%B6%80",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "12:00",
+   "title": "부산 찾은 김정관, 조선업 일감 늘리고 AI 전환 '박차'",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B6%80%EC%82%B0%20%EC%B0%BE%EC%9D%80%20%EA%B9%80%EC%A0%95%EA%B4%80%2C%20%EC%A1%B0%EC%84%A0%EC%97%85%20%EC%9D%BC%EA%B0%90%20%EB%8A%98%EB%A6%AC%EA%B3%A0%20AI%20%EC%A0%84%ED%99%98%20%27%EB%B0%95%EC%B0%A8%27",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "11:22",
+   "title": "‘제조AI 전환’ 최고난도 조선업…50년 경력 명장이 전하는 당부",
+   "source": "한겨레",
+   "summary": "김병희(67) 대경중공업 대표는 HD현대중공업 조선사업부에서 50년을 근무하며 액화천연가스(LNG) 운반선 핵심부품 국산화를 이뤄낸 명장이다. 삼성중공업에서 44년간 선박전기분야 업무를 한 이민호(63) 진성하이텍 전무 역시 세계 최초로 로봇을...",
+   "url": "https://n.news.naver.com/mnews/article/028/0002838788",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-28",
+   "time": "11:00",
+   "title": "\"중소 조선사 살리자\"…정부, 일감 늘리고 수출보증 1조 지원",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%22%EC%A4%91%EC%86%8C%20%EC%A1%B0%EC%84%A0%EC%82%AC%20%EC%82%B4%EB%A6%AC%EC%9E%90%22%E2%80%A6%EC%A0%95%EB%B6%80%2C%20%EC%9D%BC%EA%B0%90%20%EB%8A%98%EB%A6%AC%EA%B3%A0%20%EC%88%98%EC%B6%9C%EB%B3%B4%EC%A6%9D%201%EC%A1%B0%20%EC%A7%80%EC%9B%90",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "10:15",
+   "title": "HD현대중공업·한화오션·HMM도 가세…부산 유엔해양총회 힘 보탠다",
    "source": "헤럴드경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%BC%EA%B0%90%20%EB%84%98%EC%B9%98%EB%8A%94%20%EC%A1%B0%EC%84%A0%C2%B7%EC%A0%81%EC%9E%90%20%EC%8C%93%EC%9D%B4%EB%8A%94%20%EC%84%9D%ED%99%94%E2%80%A6%ED%95%9C%20%EB%8B%AC%20%EC%83%88%20%EA%B0%88%EB%A6%B0%20%EC%8B%A0%EC%9A%A9%EB%93%B1%EA%B8%89%2C%20%EB%82%B4%EB%85%84%EC%97%90%EB%8F%84%20%E2%80%98%EB%83%89%EC%98%A8%ED%83%95%E2%80%99%20%5B%EB%B9%84%EC%A6%88360%5D",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-26",
-   "time": "07:10",
-   "title": "올해 신용등급 상향 우위에도 곳곳서 '경고음'…기업 신용도 희비",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%AC%ED%95%B4%20%EC%8B%A0%EC%9A%A9%EB%93%B1%EA%B8%89%20%EC%83%81%ED%96%A5%20%EC%9A%B0%EC%9C%84%EC%97%90%EB%8F%84%20%EA%B3%B3%EA%B3%B3%EC%84%9C%20%27%EA%B2%BD%EA%B3%A0%EC%9D%8C%27%E2%80%A6%EA%B8%B0%EC%97%85%20%EC%8B%A0%EC%9A%A9%EB%8F%84%20%ED%9D%AC%EB%B9%84",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-26",
-   "time": "06:58",
-   "title": "내빙선 넘어 수리조선·기자재까지…해진공, 북극항로 금융지원 늘린다",
-   "source": "파이낸셜",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%82%B4%EB%B9%99%EC%84%A0%20%EB%84%98%EC%96%B4%20%EC%88%98%EB%A6%AC%EC%A1%B0%EC%84%A0%C2%B7%EA%B8%B0%EC%9E%90%EC%9E%AC%EA%B9%8C%EC%A7%80%E2%80%A6%ED%95%B4%EC%A7%84%EA%B3%B5%2C%20%EB%B6%81%EA%B7%B9%ED%95%AD%EB%A1%9C%20%EA%B8%88%EC%9C%B5%EC%A7%80%EC%9B%90%20%EB%8A%98%EB%A6%B0%EB%8B%A4",
+   "url": "https://search.naver.com/search.naver?where=news&query=HD%ED%98%84%EB%8C%80%EC%A4%91%EA%B3%B5%EC%97%85%C2%B7%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98%C2%B7HMM%EB%8F%84%20%EA%B0%80%EC%84%B8%E2%80%A6%EB%B6%80%EC%82%B0%20%EC%9C%A0%EC%97%94%ED%95%B4%EC%96%91%EC%B4%9D%ED%9A%8C%20%ED%9E%98%20%EB%B3%B4%ED%83%A0%EB%8B%A4",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-25",
-   "time": "21:28",
-   "title": "현대중공업 군산조선소 매각…내년 3월 말로 돌연 연기",
-   "source": "KBS",
-   "summary": "HD현대중공업이 제이오션중공업에 올해 말까지 넘기기로 한 군산조선소 매각 일정이 내년 3월 말로 미뤄졌습니다. 현대중공업은 군산조선소 유형자산 처분 예정일을 당초 밝힌 이달 31일에서 내년 3월 31일로 변경한다고 정정 공시했습니다. 매각...",
-   "url": "https://n.news.naver.com/mnews/article/056/0012320560",
-   "impact": "주의",
-   "auto": true
-  },
-  {
-   "date": "2026-12-25",
-   "time": "09:01",
-   "title": "‘해양방산 50년’ HD현대重, 글로벌 함정 명가 도약 전략은[biz-플러스...",
-   "source": "서울경제",
-   "summary": "해양방산 사업 50주년을 맞은 HD현대중공업(329180)이 2035년까지 방산 매출 10조 원을 달성하고 글로벌 ‘함정 명가’로 도약하기 위한 방법론을 제시했다. △함정 건조 역량 고도화 △무인전력 개발 가속화 △특수목적선 사업 다각화 △글로벌...",
-   "url": "https://n.news.naver.com/mnews/article/011/0004696525",
-   "impact": "중립",
-   "auto": true
   }
  ],
  "code": "329180",
  "name": "HD현대중공업",
  "market": "KOSPI",
- "as_of": "2026-12-24",
+ "as_of": "2026-12-28",
  "disclosures": [
   {
    "date": "2026-12-24",
@@ -1309,7 +1310,7 @@
    9804.0,
    13760.0,
    277500.0,
-   0.1326
+   0.1323
   ]
  ],
  "tracked": true

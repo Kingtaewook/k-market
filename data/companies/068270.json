@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-17",
-   176335.0
-  ],
-  [
    "2025-12-18",
    173571.0
   ],
@@ -999,17 +995,21 @@
   [
    "2026-12-24",
    212000.0
+  ],
+  [
+   "2026-12-28",
+   222000.0
   ]
  ],
  "price": {
-  "close": 212000.0,
-  "r1m": 0.024154589371980784,
-  "r3m": 0.1903425042111173,
-  "pos52": 0.6625879322302586,
+  "close": 222000.0,
+  "r1m": 0.004524886877828038,
+  "r3m": 0.2478920741989883,
+  "pos52": 0.7864361438620826,
   "hi52": 239244.0,
   "lo52": 158500.0,
-  "vol20": 487681.85,
-  "last_date": "2026-12-24"
+  "vol20": 492240.65,
+  "last_date": "2026-12-28"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 492114.0,
-  "per": 38.15,
-  "pbr": 2.79,
-  "dividend_yield": 0.0033,
+  "market_cap_eok": 515327.0,
+  "per": 39.95,
+  "pbr": 2.92,
+  "dividend_yield": 0.0034000000000000002,
   "roe": 0.0776,
   "debt_ratio": 0.3118,
   "op_margin": 0.33340000000000003,
-  "cns_per": 37.04,
+  "cns_per": 38.79,
   "cns_eps": 5723.0,
   "target": 296316.0,
   "recomm": 4.0
@@ -1076,65 +1076,65 @@
  "news": [
   {
    "date": "2026-12-28",
-   "time": "07:00",
-   "title": "항암제 병용요법 뛰어든 K바이오…458조 고형암시장서 새 수요 발굴",
-   "source": "서울경제",
+   "time": "14:51",
+   "title": "셀트리온, 혈액암 치료제 ‘트룩시마’ 日 허가",
+   "source": "한국경제",
+   "summary": "셀트리온이 혈액암 치료제 ‘트룩시마’의 일본 판매허가를 획득했다. 일본에서 높은 시장점유율을 확보한 기존 항암제 2종에 이어 혈액암 치료제까지 제품군을 확대했다. 셀트리온은 일본 후생노동성으로부터 리툭시맙 바이오시밀러...",
+   "url": "https://n.news.naver.com/mnews/article/015/0005370397",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-28",
+   "time": "14:51",
+   "title": "셀트리온 '트룩시마', 일본 품목허가 획득…혈액암 라인업 확대",
+   "source": "컨슈머타임스",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%AD%EC%95%94%EC%A0%9C%20%EB%B3%91%EC%9A%A9%EC%9A%94%EB%B2%95%20%EB%9B%B0%EC%96%B4%EB%93%A0%20K%EB%B0%94%EC%9D%B4%EC%98%A4%E2%80%A6458%EC%A1%B0%20%EA%B3%A0%ED%98%95%EC%95%94%EC%8B%9C%EC%9E%A5%EC%84%9C%20%EC%83%88%20%EC%88%98%EC%9A%94%20%EB%B0%9C%EA%B5%B4",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%85%80%ED%8A%B8%EB%A6%AC%EC%98%A8%20%27%ED%8A%B8%EB%A3%A9%EC%8B%9C%EB%A7%88%27%2C%20%EC%9D%BC%EB%B3%B8%20%ED%92%88%EB%AA%A9%ED%97%88%EA%B0%80%20%ED%9A%8D%EB%93%9D%E2%80%A6%ED%98%88%EC%95%A1%EC%95%94%20%EB%9D%BC%EC%9D%B8%EC%97%85%20%ED%99%95%EB%8C%80",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-28",
-   "time": "07:00",
-   "title": "비만약 도입서 항암제 개발까지…中과 협력전선 넓히는 K바이오",
-   "source": "서울경제",
+   "time": "14:20",
+   "title": "1억원 이상 매수체결 상위 20 종목(코스피)",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B9%84%EB%A7%8C%EC%95%BD%20%EB%8F%84%EC%9E%85%EC%84%9C%20%ED%95%AD%EC%95%94%EC%A0%9C%20%EA%B0%9C%EB%B0%9C%EA%B9%8C%EC%A7%80%E2%80%A6%E4%B8%AD%EA%B3%BC%20%ED%98%91%EB%A0%A5%EC%A0%84%EC%84%A0%20%EB%84%93%ED%9E%88%EB%8A%94%20K%EB%B0%94%EC%9D%B4%EC%98%A4",
+   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EC%88%98%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-27",
-   "time": "17:38",
-   "title": "회장?부회장 첫 100명 돌파…재계 전면에 선 70년 이후 출생 오너",
-   "source": "서울경제",
+   "date": "2026-12-28",
+   "time": "14:18",
+   "title": "코스피, 반도체 투심 위축에 1.7% 하락…기관 1조원대 순매수[fn오후시황]",
+   "source": "파이낸셜",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%9A%8C%EC%9E%A5%3F%EB%B6%80%ED%9A%8C%EC%9E%A5%20%EC%B2%AB%20100%EB%AA%85%20%EB%8F%8C%ED%8C%8C%E2%80%A6%EC%9E%AC%EA%B3%84%20%EC%A0%84%EB%A9%B4%EC%97%90%20%EC%84%A0%2070%EB%85%84%20%EC%9D%B4%ED%9B%84%20%EC%B6%9C%EC%83%9D%20%EC%98%A4%EB%84%88",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-27",
-   "time": "17:01",
-   "title": "K바이오 유치 나선 中…삼성 전담반도 가동",
-   "source": "매일경제",
-   "summary": "베이징, 에피스 R&D센터 유치 법인 설립 행정절차 신속처리 쑤저우, 셀트리온과 MOU체결 오픈이노베이션 설립 등 지원 中, 글로벌 사업화 기회 노려 韓, 신약 후보물질 확보 속도 중국이 한국 바이오기업 모시기에 적극 나서고 있다. 중국 지방정부는...",
-   "url": "https://n.news.naver.com/mnews/article/009/0005783260",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-27",
-   "time": "06:00",
-   "title": "[마켓인사이트] 가시지 않는 美中 반도체 전운…코스피 향배는",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%A7%88%EC%BC%93%EC%9D%B8%EC%82%AC%EC%9D%B4%ED%8A%B8%5D%20%EA%B0%80%EC%8B%9C%EC%A7%80%20%EC%95%8A%EB%8A%94%20%E7%BE%8E%E4%B8%AD%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%A0%84%EC%9A%B4%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%20%ED%96%A5%EB%B0%B0%EB%8A%94",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%ED%88%AC%EC%8B%AC%20%EC%9C%84%EC%B6%95%EC%97%90%201.7%25%20%ED%95%98%EB%9D%BD%E2%80%A6%EA%B8%B0%EA%B4%80%201%EC%A1%B0%EC%9B%90%EB%8C%80%20%EC%88%9C%EB%A7%A4%EC%88%98%5Bfn%EC%98%A4%ED%9B%84%EC%8B%9C%ED%99%A9%5D",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-26",
-   "time": "08:00",
-   "title": "[겜플]NC 김택진의 '천하제일검' 박병무",
-   "source": "머니투데이",
+   "date": "2026-12-28",
+   "time": "14:08",
+   "title": "오후장 기술적 분석 특징주 A(코스피)",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EA%B2%9C%ED%94%8C%5DNC%20%EA%B9%80%ED%83%9D%EC%A7%84%EC%9D%98%20%27%EC%B2%9C%ED%95%98%EC%A0%9C%EC%9D%BC%EA%B2%80%27%20%EB%B0%95%EB%B3%91%EB%AC%B4",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%ED%9B%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20A%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "13:39",
+   "title": "셀트리온, 혈액암 치료제 '트룩시마' 日 허가…항암제 영토 확장",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%85%80%ED%8A%B8%EB%A6%AC%EC%98%A8%2C%20%ED%98%88%EC%95%A1%EC%95%94%20%EC%B9%98%EB%A3%8C%EC%A0%9C%20%27%ED%8A%B8%EB%A3%A9%EC%8B%9C%EB%A7%88%27%20%E6%97%A5%20%ED%97%88%EA%B0%80%E2%80%A6%ED%95%AD%EC%95%94%EC%A0%9C%20%EC%98%81%ED%86%A0%20%ED%99%95%EC%9E%A5",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
@@ -1143,7 +1143,7 @@
  "code": "068270",
  "name": "셀트리온",
  "market": "KOSPI",
- "as_of": "2026-12-24",
+ "as_of": "2026-12-28",
  "disclosures": [
   {
    "date": "2026-12-14",
@@ -1335,7 +1335,7 @@
    -26196.0,
    -13996.0,
    212000.0,
-   0.2639
+   0.263
   ]
  ],
  "tracked": true

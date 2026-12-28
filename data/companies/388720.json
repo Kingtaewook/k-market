@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-17",
-   87800.0
-  ],
-  [
    "2025-12-18",
    85900.0
   ],
@@ -999,17 +995,21 @@
   [
    "2026-12-24",
    60600.0
+  ],
+  [
+   "2026-12-28",
+   60800.0
   ]
  ],
  "price": {
-  "close": 60600.0,
-  "r1m": 0.015075376884422065,
-  "r3m": -0.12301013024602026,
-  "pos52": 0.0905587668593449,
+  "close": 60800.0,
+  "r1m": -0.08845577211394307,
+  "r3m": -0.1032448377581121,
+  "pos52": 0.09248554913294797,
   "hi52": 155000.0,
   "lo52": 51200.0,
-  "vol20": 30392.65,
-  "last_date": "2026-12-24"
+  "vol20": 28871.05,
+  "last_date": "2026-12-28"
  },
  "quarters": [
   {
@@ -1059,8 +1059,8 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 7139.0,
-  "pbr": 8.1,
+  "market_cap_eok": 7163.0,
+  "pbr": 8.13,
   "roe": -0.2671,
   "debt_ratio": 0.30879999999999996,
   "op_margin": -0.6246
@@ -1069,6 +1069,17 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-28",
+   "time": "09:26",
+   "title": "유일로보틱스(388720) 소폭 상승세 +3.13%, 3거래일 연속 상승",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9C%A0%EC%9D%BC%EB%A1%9C%EB%B3%B4%ED%8B%B1%EC%8A%A4%28388720%29%20%EC%86%8C%ED%8F%AD%20%EC%83%81%EC%8A%B9%EC%84%B8%20%2B3.13%25%2C%203%EA%B1%B0%EB%9E%98%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%83%81%EC%8A%B9",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-18",
    "time": "10:45",
    "title": "에스엠벡셀, 로봇의 '심장'에 도전…차세대 배터리 개발 순항",
@@ -1076,17 +1087,6 @@
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%90%EC%8A%A4%EC%97%A0%EB%B2%A1%EC%85%80%2C%20%EB%A1%9C%EB%B4%87%EC%9D%98%20%27%EC%8B%AC%EC%9E%A5%27%EC%97%90%20%EB%8F%84%EC%A0%84%E2%80%A6%EC%B0%A8%EC%84%B8%EB%8C%80%20%EB%B0%B0%ED%84%B0%EB%A6%AC%20%EA%B0%9C%EB%B0%9C%20%EC%88%9C%ED%95%AD",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "09:45",
-   "title": "유일로보틱스(388720) 소폭 상승세 +3.43%",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9C%A0%EC%9D%BC%EB%A1%9C%EB%B3%B4%ED%8B%B1%EC%8A%A4%28388720%29%20%EC%86%8C%ED%8F%AD%20%EC%83%81%EC%8A%B9%EC%84%B8%20%2B3.43%25",
-   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
@@ -1138,7 +1138,7 @@
  "code": "388720",
  "name": "유일로보틱스",
  "market": "KOSDAQ",
- "as_of": "2026-12-24",
+ "as_of": "2026-12-28",
  "disclosures": [
   {
    "date": "2026-12-09",
@@ -1330,7 +1330,7 @@
    -1246.0,
    -21.0,
    60600.0,
-   0.1558
+   0.156
   ]
  ],
  "tracked": true
