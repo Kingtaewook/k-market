@@ -2176,3 +2176,45 @@ body { max-width: 100%; }
   .pc-cond { font-size: 12px; }
   .cap-meta { font-size: 11px; }
 }
+
+/* ==============================================================   v58 (2026-12-30): 죠스바 (60분봉) · 5분봉 황금봉 확정 수식
+   — v52 아이보리·딥 틸 토큰 그대로, 이모지 없이 */
+.jb-list { display: grid; gap: 8px; }
+.jb-row { display: grid; gap: 6px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); transition: background .15s, border-color .15s; }
+.jb-row:hover { background: var(--surface-2); }
+.jb-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.jb-nm { display: flex; align-items: baseline; gap: 6px; min-width: 0; }
+.jb-nm b { font-size: 15.5px; font-weight: 800; letter-spacing: -.02em; color: var(--ink); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.jb-nm .code { font-size: 11.5px; color: var(--ink-3); }
+.jb-right { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+.jb-cur { font-size: 14.5px; font-weight: 800; color: var(--ink); }
+.jb-badge { display: inline-flex; align-items: center; padding: 2px 9px; border-radius: 999px; font-size: 11.5px; font-weight: 800; white-space: nowrap; }
+.jb-badge.st-above { background: var(--surface-2); color: var(--ink-2); box-shadow: inset 0 0 0 1px var(--line); }
+.jb-badge.st-near { background: var(--up-soft); color: var(--up-ink); }
+.jb-badge.st-js { background: var(--warn-soft); color: var(--warn-ink); }
+.jb-badge.st-sb { background: var(--accent-soft); color: var(--accent-ink); }
+.jb-badge.st-out, .jb-badge.st-none { background: var(--surface-2); color: var(--ink-3); }
+.jb-meta { font-size: 12px; color: var(--ink-2); line-height: 1.45; }
+.jb-meta b { color: var(--ink); font-weight: 800; }
+.jb-meta b.up { color: var(--up-ink); }
+.jb-meta b.down { color: var(--down-ink); }
+.jb-lv { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
+.jb-lv .lv { display: grid; gap: 1px; padding: 6px 8px; border-radius: 10px; background: var(--surface-2); min-width: 0; }
+.jb-lv .lv i { font-style: normal; font-size: 10.5px; font-weight: 700; color: var(--ink-3); white-space: nowrap; }
+.jb-lv .lv b { font-size: 13.5px; font-weight: 800; letter-spacing: -.01em; color: var(--ink); white-space: nowrap; }
+.jb-lv .lv-jaws { background: var(--accent-soft); }
+.jb-lv .lv-jaws i { color: var(--accent-ink); }
+.jb-lv .lv-jaws b { color: var(--accent-ink); }
+.jb-lv .lv-t10 { background: var(--up-soft); }
+.jb-lv .lv-t10 i { color: var(--up-ink); }
+.jb-lv .lv-t10 b { color: var(--up-ink); }
+.jb-excl { margin-top: 12px; }
+.jb-excl summary { cursor: pointer; font-size: 12.5px; font-weight: 800; color: var(--ink-2); }
+@media (max-width: 700px) {
+  .jb-row { padding: 11px 11px 10px; }
+  .jb-nm b { font-size: 15px; }
+  .jb-lv { gap: 4px; }
+  .jb-lv .lv { padding: 5px 6px; }
+  .jb-lv .lv b { font-size: 12.5px; }
+  .jb-lv .lv i { font-size: 10px; }
+}

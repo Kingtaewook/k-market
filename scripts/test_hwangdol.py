@@ -1,11 +1,11 @@
-"""황돌매 2단계(고가 돌파 · 저가 무효) · 5분 거래대금 50억 하한 단위 테스트 (v58, 2026-12-29)
+"""황돌매 2단계(고가 돌파 · 저가 무효) · 5분 확정 수식(2배 초과·+2~10%·90억 초과) 단위 테스트 (v58, 2026-12-29~30)
 
 실행: python scripts/test_hwangdol.py
 합성 자료만 쓴다(네트워크·저장소 파일 없음).
 
 - golden() — tf="5" 행의 봉 고가(h)·저가(l) 저장, 이후 봉의 고가 돌파(breakout) / 저가 이탈(invalid) 판정
 - breakout_state — 처음 일어난 사건만 · 같은 봉 양방향은 종가 방향 · 나중 일은 무시
-- AMT5_MIN = 5_000_000_000 — amt5_ok · hwangdol_rows · hwangdol_summary (경계값 포함)
+- AMT5_MIN = 9_000_000_000 (B > 90억) — amt5_ok · hit5 · hwangdol_rows · hwangdol_summary (경계값 포함)
 - excl 제외 · 영문 혼합 코드 0015S0 / 0091L0 / 0012G0 통과 · flat()·attach_filters() 호환
 """
 from __future__ import annotations
@@ -157,27 +157,33 @@ class AmtFloorTest(unittest.TestCase):
         return {"today": "2026-12-29", "last_day": "2026-12-29", "rows": [
             {"code": "0015S0", "name": "페스카로", "tf": "5", "bar": DAY + "0910", "vx": 3.16, "rise": 4.74,
              "amt": 10_000_000_000, "h": 14360, "l": 13480, "breakout": "breakout",
-             "breakout_at": DAY + "0915", "breakout_c": 14270, "breakout_amt": 6_000_000_000},
+             "breakout_at": DAY + "0915", "breakout_c": 14270, "breakout_amt": 9_500_000_000},   # 100억 · 돌파 95억
             {"code": "0091L0", "name": "엔키화이트햇", "tf": "5", "bar": DAY + "0900", "vx": 16.98, "rise": 4.12,
              "amt": 68_740_000_000, "h": 113600, "l": 109100, "breakout": "breakout",
              "breakout_at": DAY + "0905", "breakout_c": 117600, "breakout_amt": 40_000_000_000},
             {"code": "0012G0", "name": "다비오", "tf": "5", "bar": DAY + "1005", "vx": 3.39, "rise": 4.41,
-             "amt": 8_190_000_000, "h": 16860, "l": 16110, "breakout": "breakout",
-             "breakout_at": DAY + "1010", "breakout_c": 16720, "breakout_amt": 3_000_000_000},  # 돌파 봉 < 50억
+             "amt": 95_000_000_000, "h": 16860, "l": 16110, "breakout": "breakout",
+             "breakout_at": DAY + "1010", "breakout_c": 16720, "breakout_amt": 9_000_000_000},  # 돌파 봉 정확히 90억 → 초과 아님
             {"code": "273940", "name": "데스틴파워", "tf": "5", "bar": DAY + "1415", "vx": 4.66, "rise": 4.49,
-             "amt": 5_000_000_000, "h": 11170, "l": 10620, "breakout": None,
-             "breakout_at": None, "breakout_c": None, "breakout_amt": None},                 # 경계값 = 50억
+             "amt": 9_000_000_000, "h": 11170, "l": 10620, "breakout": None,
+             "breakout_at": None, "breakout_c": None, "breakout_amt": None},                 # 경계값 = 정확히 90억 → 초과 아님
             {"code": "356680", "name": "엑스게이트", "tf": "5", "bar": DAY + "1035", "vx": 10.27, "rise": 3.59,
-             "amt": 5_240_000_000, "h": 28850, "l": 27850, "breakout": "invalid",
+             "amt": 95_000_000_000, "h": 28850, "l": 27850, "breakout": "invalid",
              "breakout_at": DAY + "1050", "breakout_c": 27850, "breakout_amt": 1_420_000_000},
             {"code": "111111", "name": "미달종목", "tf": "5", "bar": DAY + "1000", "vx": 5.0, "rise": 3.0,
-             "amt": 4_999_999_999, "h": 1000, "l": 900, "breakout": None,
-             "breakout_at": None, "breakout_c": None, "breakout_amt": None},                 # 50억 미만
+             "amt": 8_999_999_999, "h": 1000, "l": 900, "breakout": None,
+             "breakout_at": None, "breakout_c": None, "breakout_amt": None},                 # 90억 미만
             {"code": "222222", "name": "제외종목", "tf": "5", "bar": DAY + "1000", "vx": 5.0, "rise": 3.0,
              "amt": 20_000_000_000, "h": 1000, "l": 900, "breakout": "breakout",
              "breakout_at": DAY + "1005", "breakout_c": 1100, "breakout_amt": 10_000_000_000},
-            {"code": "333333", "name": "약한종목", "tf": "5", "bar": DAY + "1000", "vx": 2.9, "rise": 3.0,
-             "amt": 20_000_000_000, "h": 1000, "l": 900},
+            {"code": "333333", "name": "배수경계", "tf": "5", "bar": DAY + "1000", "vx": 2.0, "rise": 3.0,
+             "amt": 20_000_000_000, "h": 1000, "l": 900},   # vx 정확히 2.0 → 2배 초과 아님
+            {"code": "333334", "name": "상승경계", "tf": "5", "bar": DAY + "1000", "vx": 2.01, "rise": 2.0,
+             "amt": 20_000_000_000, "h": 1000, "l": 900},   # rise 정확히 +2.0% → 초과 아님
+            {"code": "333335", "name": "캡경계", "tf": "5", "bar": DAY + "1000", "vx": 2.01, "rise": 10.0,
+             "amt": 20_000_000_000, "h": 1000, "l": 900},   # rise 정확히 +10.0% → 이하라 포함
+            {"code": "333336", "name": "캡초과", "tf": "5", "bar": DAY + "1000", "vx": 2.01, "rise": 10.01,
+             "amt": 20_000_000_000, "h": 1000, "l": 900},   # +10% 초과 → 상단 캡 탈락
             {"code": "444444", "name": "육십분종목", "tf": "60", "bar": DAY + "1000", "vx": 5.0, "rise": 3.0,
              "amt": 20_000_000_000, "h": 1000, "l": 900},
             {"code": "555555", "name": "일봉종목", "tf": "d", "bar": "2026-12-29", "vx": 7.0, "rise": 6.0,
@@ -190,18 +196,33 @@ class AmtFloorTest(unittest.TestCase):
         self.doc = sg.attach_filters(self.make_doc(), self.ctx)
         self.by = {h["code"]: h for h in self.doc["rows"]}
 
-    def test_amt5_min_constant_is_5e9(self):
-        self.assertEqual(sg.AMT5_MIN, 5_000_000_000)
+    def test_amt5_min_constant_is_9e9(self):
+        self.assertEqual(sg.AMT5_MIN, 9_000_000_000)
+        self.assertEqual(sg.CAP5, 10.0)
+        self.assertEqual(sg.DEF["5"], {"vx": 2.0, "rise": 2.0})
 
     def test_amt5_ok_flag_only_on_tf5_rows(self):
-        self.assertTrue(self.by["0015S0"]["amt5_ok"])
-        self.assertTrue(self.by["273940"]["amt5_ok"])          # 정확히 50억 → 포함
-        self.assertFalse(self.by["111111"]["amt5_ok"])         # 50억 미만
+        self.assertTrue(self.by["0015S0"]["amt5_ok"])          # 100억 > 90억
+        self.assertFalse(self.by["273940"]["amt5_ok"])         # 정확히 90억 → 초과 아님
+        self.assertFalse(self.by["111111"]["amt5_ok"])         # 90억 미만
         self.assertNotIn("amt5_ok", self.by["444444"])         # 60분봉에는 없음
         self.assertNotIn("amt5_ok", self.by["555555"])         # 일봉에는 없음
 
+    def test_amt5_b_is_b_in_eok_and_hit5_flags_formula(self):
+        self.assertEqual(self.by["0015S0"]["amt5_b"], 100.0)   # B = (((L+H+O+C)/4*V)/1e8) = 100억
+        self.assertTrue(self.by["0015S0"]["hit5"])
+        self.assertFalse(self.by["273940"]["hit5"])            # 90억 정확히 → 초과 아님
+        self.assertFalse(self.by["333333"]["hit5"])            # vx 2.0 → 초과 아님
+        self.assertFalse(self.by["333334"]["hit5"])            # rise 2.0 → 초과 아님
+        self.assertTrue(self.by["333335"]["hit5"])             # rise 10.0 → 이하라 포함
+        self.assertFalse(self.by["333336"]["hit5"])            # rise 10.01 → 캡 초과
+        self.assertNotIn("amt5_b", self.by["444444"])
+
     def test_doc_filters_records_amt5_min(self):
-        self.assertEqual(self.doc["filters"]["amt5_min"], 5_000_000_000)
+        self.assertEqual(self.doc["filters"]["amt5_min"], 9_000_000_000)
+        self.assertTrue(self.doc["filters"]["amt5_gt"])
+        g5 = self.doc["filters"]["golden5"]
+        self.assertEqual((g5["vx_gt"], g5["rise_gt"], g5["cap"], g5["amt_gt"]), (2.0, 2.0, 10.0, 9_000_000_000))
         self.assertIn("amt5_note", self.doc["filters"])
 
     def test_excl_filled_by_attach_filters(self):
@@ -210,7 +231,7 @@ class AmtFloorTest(unittest.TestCase):
 
     def test_hwangdol_rows_applies_strict_and_amt_floor_and_excl(self):
         got = {h["code"] for h in sg.hwangdol_rows(self.doc["rows"])}
-        self.assertEqual(got, {"0015S0", "0091L0", "0012G0", "273940", "356680"})
+        self.assertEqual(got, {"0015S0", "0091L0", "0012G0", "356680", "333335"})
 
     def test_hwangdol_rows_english_mixed_codes_pass(self):
         got = {h["code"] for h in sg.hwangdol_rows(self.doc["rows"])}
@@ -221,17 +242,22 @@ class AmtFloorTest(unittest.TestCase):
 
     def test_hwangdol_rows_amt_min_override(self):
         got = {h["code"] for h in sg.hwangdol_rows(self.doc["rows"], amt_min=0)}
-        self.assertIn("111111", got)                           # 하한을 끄면 50억 미만도 포함
+        self.assertIn("111111", got)                           # 하한을 끄면 90억 미만도 포함
+        self.assertIn("273940", got)                           # 정확히 90억도 포함
         self.assertNotIn("222222", got)                        # excl 제외는 그대로
-        self.assertNotIn("333333", got)                        # vx 미달은 그대로
+        self.assertNotIn("333333", got)                        # vx 2.0 미달은 그대로
+        self.assertNotIn("333336", got)                        # 캡 초과도 그대로
         self.assertNotIn("444444", got)                        # tf="5" 만
 
     def test_hwangdol_summary_counts(self):
         s = sg.hwangdol_summary(self.doc["rows"])
-        self.assertEqual(s["amt5_min"], 5_000_000_000)
-        self.assertEqual(s["strict"], 6)                       # excl 제외 · vx·rise 충족 tf=5: 0015S0·0091L0·0012G0·273940·356680·111111
-        self.assertEqual(s["strict_amt"], 5)                   # 위 중 50억↑ (111111 탈락)
-        self.assertEqual(s["breakout"], 2)                     # 0015S0(60억)·0091L0(400억) / 0012G0 은 돌파 봉 30억 < 50억
+        self.assertEqual(s["amt5_min"], 9_000_000_000)
+        self.assertTrue(s["amt5_gt"])
+        self.assertEqual(s["cap5"], 10.0)
+        # strict = excl 제외 · vx>2.0 · 2.0<rise<=10.0 (tf=5): 0015S0·0091L0·0012G0·273940·356680·111111·333335
+        self.assertEqual(s["strict"], 7)
+        self.assertEqual(s["strict_amt"], 5)                   # 위 중 90억 초과 (273940·111111 탈락)
+        self.assertEqual(s["breakout"], 2)                     # 0015S0(95억)·0091L0(400억) / 0012G0 은 돌파 봉 정확히 90억 → 초과 아님
         self.assertEqual(s["invalid"], 1)                      # 356680
         self.assertIn("note", s)
 

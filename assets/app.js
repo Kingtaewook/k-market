@@ -2220,9 +2220,11 @@
     </a>`;
   }
 
-  // ------------------------------------------------------------ 🟡 황금봉 (키움 수식 · 2026-12-16)
+  // ------------------------------------------------------------ 🟡 황금봉 (키움 수식 · 2026-12-16 → 5분봉 확정 수식 2026-12-30 v58)
   // 일봉  V > V(1)×6.0 and C > O×1.05     → 거래량 6배 넘게 터지고 +5% 이상 오른 날
-  // 60분·5분  V > V(1)×3.0 and C > O×1.02  → 거래량 3배 넘게 터지고 +2% 이상 오른 봉
+  // 60분  V > V(1)×3.0 and C > O×1.02     → 거래량 3배 넘게 터지고 +2% 이상 오른 봉
+  // 5분 (확정)  B = ((L+H+O+C)/4×V)/1e8 > 90 and C > O×1.02 and V > V(1)×2 and C <= O×1.10
+  //             → 거래대금 90억 초과 · +2% 초과 ~ +10% 이하 · 전 봉의 2배 초과 (golden.json 의 hit5 / amt5_b)
   // 자료: 로그인 회원은 Supabase member_data 'golden'(장중 15분마다), 아니면 data/golden.json(장 마감 스냅샷)
   // 1순위 필터 (2026-12-25) — golden.json 줄의 excl·warn·day_amt·amt1000·hi52_flag 를 읽고,
   //   아직 그 필드가 없는 옛 자료는 같은 뜻을 화면에 있는 자료(WARNS·ALL)로 대신 계산한다.
@@ -2251,7 +2253,21 @@
     return { dayAmt, amt1000, pos, hi, flag };
   };
   let GOLDEN = null, GOLDEN_PUB = null, GOLDEN_AT = 0;
-  const GOLD_DEF = { d: [6.0, 5.0], 60: [3.0, 2.0], 5: [3.0, 2.0] };
+  const GOLD_DEF = { d: [6.0, 5.0], 60: [3.0, 2.0], 5: [2.0, 2.0] };
+  // v58: 5분봉 확정 수식(2026-12-30) — 2.0배 초과 · +2% 초과 ~ +10% 이하 · 거래대금 90억 초과(B = ((L+H+O+C)/4×V)/1e8)
+  const GOLD5 = { vx: 2.0, rise: 2.0, cap: 10.0, amt: 9e9, eps: 1e-9 };
+  const goldStrict = (h) => {
+    if (!h) return false;
+    if (h.tf === "5") {
+      if (h.hit5 === true) return true;            // 스캐너가 반올림 전 값으로 판정한 결과 (golden.json)
+      if (h.hit5 === false) return false;
+      return isNum(h.vx) && isNum(h.rise) && isNum(h.amt)
+        && h.vx > GOLD5.vx + GOLD5.eps && h.rise > GOLD5.rise + GOLD5.eps
+        && h.rise <= GOLD5.cap + GOLD5.eps && h.amt > GOLD5.amt;
+    }
+    const d = GOLD_DEF[h.tf];
+    return !!(d && isNum(h.vx) && isNum(h.rise) && h.vx >= d[0] && h.rise >= d[1]);
+  };
   // pool: 종목 풀 — purple(🟣 보라봉 500억↑ 20봉 안) 과 amt(💰 장중 거래대금 상위) 를 각각 켜고 꾸면 교집합, 둘 다 끄면 전체 종목
   // excl: 경고·스팩·점상 제외(기본 ON) · amt1000: 당일 거래대금 1,000억↑ · hi52: 52주 신고가(돌파+근접)
   const GOLD_OPT = { tf: "all", sort: "recent", min: 0, loose: false, pool: { purple: true, amt: false }, excl: true, amt1000: false, hi52: false };
@@ -2313,7 +2329,7 @@
     const lv = GOLDEN?.loose || { vx: 2, rise: 1 };
     return (GOLDEN?.rows || []).filter((h) => (o.tf === "all" || h.tf === o.tf)
       && (!pset || pset.has(h.code))
-      && (o.loose ? h.vx >= lv.vx && h.rise >= lv.rise : (GOLD_DEF[h.tf] && h.vx >= GOLD_DEF[h.tf][0] && h.rise >= GOLD_DEF[h.tf][1]))
+      && (o.loose ? h.vx >= lv.vx && h.rise >= lv.rise : goldStrict(h))
       && (!o.min || h.amt >= o.min * 1e8)
       && (o.excl === false || goldExcl(h).length === 0)
       && (!o.amt1000 || goldMeta(h).amt1000)
@@ -2331,11 +2347,7 @@
     const G = GOLDEN;
     if (!G || typeof G !== "object" || !Array.isArray(G.rows)) return [];
     if (G.today && G.today !== kstDate()) return []; // 장 전·휴장일(자료가 전일 기준) 등 오늘 자료가 아직 없음
-    const def = G.def || {};
-    const rows = G.rows.filter((h) => {
-      const d = GOLD_DEF[h.tf] || (def[h.tf] && [def[h.tf].vx, def[h.tf].rise]);
-      return d && h.days === 0 && !h.thin && h.vx >= d[0] && h.rise >= d[1] && goldExcl(h).length === 0;
-    }).sort((a, b) => b.vx - a.vx);
+    const rows = G.rows.filter((h) => goldStrict(h) && h.days === 0 && !h.thin && goldExcl(h).length === 0).sort((a, b) => b.vx - a.vx);
     const seen = new Set(), top = [];
     for (const h of rows) {
       if (seen.has(h.code)) continue;
@@ -2352,9 +2364,8 @@
   };
 
   // 📈 종목 목록의 「황금봉 거래대금 흔적」 — golden.json(회원은 최신 member_data) 행을 종목코드별 한 줄로 추린다.
-  //   우선순위: 키움 엄격 기준(GOLD_DEF) 충족 행 중 가장 최근(같은 날이면 거래대금 큰 봉) → 없으면 전체 신호 중 가장 최근·거래대금 큰 행
+  //   우선순위: 키움 엄격 기준(goldStrict) 충족 행 중 가장 최근(같은 날이면 거래대금 큰 봉) → 없으면 전체 신호 중 가장 최근·거래대금 큰 행
   let GTRACE_SRC = null, GTRACE_MAP = null;
-  const goldStrict = (h) => { const d = GOLD_DEF[h.tf]; return !!(d && h.vx >= d[0] && h.rise >= d[1]); };
   const goldBetter = (a, b) => {
     const da = isNum(a.days) ? a.days : 99, db = isNum(b.days) ? b.days : 99;
     if (da !== db) return da < db;
@@ -2916,8 +2927,7 @@
   function histData() {
     const G = GOLDEN && typeof GOLDEN === "object" ? GOLDEN : null;
     if (!G || !Array.isArray(G.rows)) return null;
-    const d5 = GOLD_DEF["5"] || [3.0, 2.0];
-    const rows = G.rows.filter((h) => h.tf === "5" && h.vx >= d5[0] && h.rise >= d5[1]);
+    const rows = G.rows.filter((h) => h.tf === "5" && goldStrict(h));
     const dates = [...new Set(rows.map((h) => h.date))].filter(Boolean).sort().reverse();
     const date = dates.includes(HIST_DATE) ? HIST_DATE : (dates[0] || null);
     const day = rows.filter((h) => h.date === date);
@@ -2937,7 +2947,7 @@
     return sigRow({ code: h.code, name: h.name, tf: "5", why, price: won(price), chg, tags });
   }
   function pageHistory() {
-    const head = `<div class="page-head"><div><h1>5분봉 알림 내역</h1><p class="lede">키움 「황금봉」 수식(<b>거래량 3배↑ · 시가→종가 +2%↑</b>)으로 잡힌 5분봉 신호를 <b>시간순</b>으로 모아 그날 흐름을 복기해요. 최근 거래일 스냅샷 자료예요.</p></div>
+    const head = `<div class="page-head"><div><h1>5분봉 알림 내역</h1><p class="lede">키움 「황금봉」 5분봉 확정 수식(<b>거래량 2배 초과 · 시가→종가 +2% 초과~+10% 이하 · 거래대금 90억 초과</b>)으로 잡힌 5분봉 신호를 <b>시간순</b>으로 모아 그날 흐름을 복기해요. 최근 거래일 스냅샷 자료예요.</p></div>
       <div class="btn-row" style="margin-top:0"><a class="btn sm" href="#/golden">황금봉 →</a><a class="btn sm" href="#/watch">관심종목 →</a><button class="btn sm" id="hist-refresh">새로고침</button></div></div>`;
     if (!GOLDEN) return head + `<div class="card empty">불러오는 중…</div>`;
     if (GOLDEN === "none" || !GOLDEN.rows) return head + `<div class="card empty">아직 황금봉 자료가 없어요. 장중·장 마감 뒤 자동으로 채워져요.</div>`;
@@ -2991,12 +3001,85 @@
     </div>`;
   }
 
+  // ============================================================ v58 (2026-12-30): 죠스바 (60분봉 · data/jawsbar.json)
+  //  음달 「핵심전략」 확정 수식 — 전상(전일 상한가) 날의 고가 A · 저가 B 로 되돌림 자리:
+  //    죠 = A - (A-B)×0.236 · 스 = 0.382 · 바 = 0.50 · 매도 10% = 죠×1.10   (D = 상한가 다음 거래일부터 경과한 거래일 수 < 100)
+  let JAWS = null, jawsD = "all", jawsStatus = "all";
+  const JAWS_STATUS_CLASS = { "위": "above", "죠 근처": "near", "죠~스": "js", "스~바": "sb", "바 이탈": "out" };
+  const JAWS_STATUSES = ["위", "죠 근처", "죠~스", "스~바", "바 이탈"];
+  const jawsDMax = (k) => (k === "10" ? 10 : k === "30" ? 30 : k === "60" ? 60 : 999);
+  const jawsRow = (r) => {
+    const k = JAWS_STATUS_CLASS[r.status] || "none";
+    const md = String(r.up_date || "").slice(5).replace("-", "/");
+    const ex = (r.excl || []).map((x) => `<span class="sig-tag alert">${esc(x)}</span>`).join(" ");
+    const gap = isNum(r.gap_pct) ? `${r.gap_pct > 0 ? "+" : ""}${r.gap_pct.toFixed(1)}%` : "–";
+    const gapCls = !isNum(r.gap_pct) ? "muted" : r.gap_pct > 0 ? "up" : "down";
+    return `<a class="jb-row" href="#/company/${esc(r.code)}">
+      <div class="jb-top">
+        <span class="jb-nm"><b>${esc(r.name)}</b><span class="code num">${esc(r.code)}</span></span>
+        <span class="jb-right"><span class="jb-cur num">${won(r.cur)}</span><span class="jb-badge st-${k}">${esc(r.status || "–")}</span></span>
+      </div>
+      <div class="jb-meta num">상한가 <b>${esc(md)}</b> (+${esc(String(r.up_chg ?? "–"))}%) · <b>D+${r.D}</b>${r.D === 0 ? " <span class=\"muted\">(기준일 상한가)</span>" : ""} · 죠 대비 <b class="${gapCls}">${gap}</b> ${ex}</div>
+      <div class="jb-lv num">
+        <span class="lv lv-jaws"><i>죠</i><b>${won(r.jaws)}</b></span>
+        <span class="lv lv-s"><i>스</i><b>${won(r.s)}</b></span>
+        <span class="lv lv-bar"><i>바</i><b>${won(r.bar)}</b></span>
+        <span class="lv lv-t10"><i>매도+10%</i><b>${won(r.target10)}</b></span>
+      </div>
+    </a>`;
+  };
+  function pageJawsbar() {
+    const head = `<div class="page-head"><div><h1>죠스바 · 60분봉</h1><p class="lede">전일 <b>상한가</b>가 난 날의 고가(A)·저가(B)로 되돌림 자리를 계산해요. 60분봉 키움 수식 — <b>죠 23.6% · 스 38.2% · 바 50%</b>, <b>매도 +10% = 죠 × 1.10</b>. 상한가 다음 거래일부터 <b>100거래일 미만(D &lt; 100)</b>까지 유효해요.</p></div>
+      <div class="btn-row" style="margin-top:0"><a class="btn sm" href="#/entry">매수 타점 →</a><a class="btn sm" href="#/golden">황금봉 →</a><button class="btn sm" id="jb-refresh">새로고침</button></div></div>`;
+    if (JAWS === null) { JAWS = false; getJSON("jawsbar.json").then((j) => { JAWS = j || "none"; rerender(); }); }
+    if (!JAWS) return head + `<div class="card empty">불러오는 중…</div>`;
+    if (JAWS === "none" || !Array.isArray(JAWS.rows)) return head + `<div class="card empty">아직 죠스바 자료가 없어요. 장 마감 뒤 자동으로 채워져요.</div>`;
+    const J = JAWS, all = J.rows || [];
+    const kept = all.filter((r) => !(r.excl || []).length);
+    const excluded = all.filter((r) => (r.excl || []).length > 0);
+    const dmax = jawsDMax(jawsD);
+    const base = kept.filter((r) => jawsD === "all" || r.D <= dmax);
+    const shown = base.filter((r) => jawsStatus === "all" || r.status === jawsStatus);
+    const stCount = (s) => base.filter((r) => r.status === s).length;
+    const pill = (attr, val, label, on) => `<a class="chip ${on ? "on" : ""}" ${attr}="${val}" href="javascript:void 0">${label}</a>`;
+    const LIST_MAX = 120;
+    const nearPct = ((J.params?.near ?? 0.015) * 100).toFixed(1);
+    return head + `
+      <div class="card section sig-sum">
+        <div class="sig-cell"><span>죠스바 종목</span><b class="num">${kept.length}</b></div>
+        <div class="sig-cell"><span>D+10 이내</span><b class="num">${kept.filter((r) => r.D <= 10).length}</b></div>
+        <div class="sig-cell"><span>죠 근처·죠~스</span><b class="num" style="color:var(--accent-ink)">${kept.filter((r) => r.status === "죠 근처" || r.status === "죠~스").length}</b></div>
+        <div class="sig-cell"><span>경고·스팩 제외</span><b class="num">${excluded.length}</b></div>
+      </div>
+      <div class="card section">
+        <div class="sig-pills"><span class="sig-lab">D+일수</span>${[["all", "전체"], ["10", "D+10"], ["30", "D+30"], ["60", "D+60"]].map(([v, l]) => pill("data-jbd", v, `${l} <b class="num">${v === "all" ? kept.length : kept.filter((r) => r.D <= jawsDMax(v)).length}</b>`, jawsD === v)).join("")}</div>
+        <div class="sig-pills sm"><span class="sig-lab">현재가 위치</span>
+          ${pill("data-jbst", "all", `전체 <b class="num">${base.length}</b>`, jawsStatus === "all")}
+          ${JAWS_STATUSES.map((s) => pill("data-jbst", s, `${s} <b class="num">${stCount(s)}</b>`, jawsStatus === s)).join("")}
+        </div>
+        <p class="muted" style="font-size:12px;margin:4px 0 0">D+ = 상한가 다음 거래일부터 경과한 거래일 수 (기준일 상한가는 D+0, 다음 거래일 60분봉부터 수식이 걸려요) · 현재가 위치 밴드는 죠 ±${nearPct}%</p>
+      </div>
+      <div class="card section">
+        ${shown.length ? `<div class="jb-list">${shown.slice(0, LIST_MAX).map(jawsRow).join("")}</div>${shown.length > LIST_MAX ? `<p class="muted" style="font-size:12px;margin:10px 2px 0">${shown.length}종목 중 상위 ${LIST_MAX}종목만 보여요 · D·위치 필터로 좁혀 보세요</p>` : ""}`
+          : `<div class="empty">조건에 맞는 죠스바 종목이 없어요.</div>`}
+        ${excluded.length ? `<details class="sig-detail jb-excl"><summary>경고·스팩 제외 종목 ${excluded.length}</summary><div class="jb-list" style="margin-top:8px">${excluded.slice(0, 60).map(jawsRow).join("")}</div></details>` : ""}
+        <p class="muted sig-note">수식: A = 전상(전일 상한가) 날 고가, B = 그날 저가, D = 상한가 다음 거래일부터 경과한 거래일 수(&lt; 100) · 죠 = A − (A−B)×0.236 · 스 = 0.382 · 바 = 0.50 · 매도 +10% = 죠×1.10.<br>
+          전상은 전일 종가 대비 <b>+29.5% 이상</b>(KRX 상한가 근사)으로 보고, 일봉 고·저로 계산한 참고 가격이에요. 매수·매도 권유가 아니에요.<br>
+          ${esc(String(J.updated_at || "").replace("T", " ").slice(0, 16))} 갱신 · ${esc(J.as_of || "")} 기준 (장 마감 뒤 자동 갱신)</p>
+      </div>`;
+  }
+  function wireJawsbar() {
+    document.querySelectorAll("[data-jbd]").forEach((a) => a.addEventListener("click", () => { jawsD = a.dataset.jbd; jawsStatus = "all"; rerender(); }));
+    document.querySelectorAll("[data-jbst]").forEach((a) => a.addEventListener("click", () => { jawsStatus = a.dataset.jbst; rerender(); }));
+    document.getElementById("jb-refresh")?.addEventListener("click", () => { delete cache["jawsbar.json"]; JAWS = null; rerender(); });
+  }
+
   function pageGolden() {
     if (!CAN_SIGNAL()) return `<div class="card empty" style="padding:28px">황금봉은 <b>관리자가 열어 준 회원</b>만 볼 수 있어요.</div>`;
     if (GOLDEN === null) { GOLDEN = false; loadGolden().then(rerender); }
     const o = goldOpt();
     if (o.pool?.purple && PURPLE === null) { PURPLE = false; loadPurple().then(rerender); }
-    const head = `<div class="page-head"><div><h1>황금봉</h1><p class="lede">거래량이 확 터지면서 봉이 강하게 오른 자리예요. 키움 「황금봉」 수식 그대로 — 일봉은 <b>거래량 6배 · 시가대비 +5%</b>, 60분·5분봉은 <b>3배 · +2%</b>. 종목 풀은 <b>보라봉 500억↑</b> 안에서 먼저 보여드려요.</p></div>
+    const head = `<div class="page-head"><div><h1>황금봉</h1><p class="lede">거래량이 확 터지면서 봉이 강하게 오른 자리예요. 키움 「황금봉」 수식 그대로 — 일봉은 <b>거래량 6배 · 시가대비 +5%</b>, 60분봉은 <b>3배 · +2%</b>, 5분봉은 확정 수식 <b>2배 초과 · +2% 초과~+10% 이하 · 거래대금 90억 초과</b>. 종목 풀은 <b>보라봉 500억↑</b> 안에서 먼저 보여드려요.</p></div>
       <div class="btn-row" style="margin-top:0"><a class="btn sm" href="#/history">알림 내역 →</a><a class="btn sm" href="#/entry">매수 타점 →</a><button class="btn sm" id="gold-refresh">새로고침</button></div></div>`;
     if (!GOLDEN) return head + `<div class="card empty">불러오는 중…</div>`;
     if (GOLDEN === "none" || !GOLDEN.rows) return head + `<div class="card empty">아직 황금봉 자료가 없어요. 장중·장 마감 뒤 자동으로 채워져요.</div>`;
@@ -3064,7 +3147,7 @@
       <div class="card section">
         ${rows.length ? `<div class="sig-list">${list}</div>${rows.length > 200 ? `<p class="muted" style="font-size:12px;margin:10px 2px 0">${rows.length}종목 중 상위 200종목만 보여요 · 조건을 좁혀 보세요</p>` : ""}`
         : `<div class="empty">${pOn || aOn ? "고른 종목 풀 안에는 지금 기준에 맞는 황금봉이 없어요. 종목 풀을 넓혀 보세요." : "지금 기준에 맞는 황금봉이 없어요."}</div>`}
-        <p class="muted sig-note">일봉 = 거래량이 전일의 6배를 넘고 종가가 시가보다 5% 이상 오른 날 · 60분·5분봉 = 전 봉의 3배를 넘고 2% 이상 오른 봉 ·
+        <p class="muted sig-note">일봉 = 거래량이 전일의 6배를 넘고 종가가 시가보다 5% 이상 오른 날 · 60분봉 = 전 봉의 3배를 넘고 2% 이상 오른 봉 · 5분봉 = 확정 수식 전 봉의 2배 초과·+2% 초과~+10% 이하·거래대금 90억 초과(B=((L+H+O+C)/4×V)/1e8)&nbsp;·
           분봉은 네이버 1분봉을 묶어 계산하고 봉 시가는 그 봉 첫 1분 가격을 써요(1분 이내 오차). 오른쪽 숫자는 <b>신호 봉 종가 대비 지금</b>이에요.<br>
           종목 풀: <b>보라봉</b> = 최근 20봉 안 보라봉(고가 +15% · 몸통 +9% · 폭 +15% · 거래대금 500억↑) 종목${pOn && PURPLE?.updated_at ? ` (${esc(String(PURPLE.updated_at).replace("T", " ").slice(0, 16))} 기준)` : ""} · <b>거래대금 상위</b> = 오늘 거래대금 50위 안 또는 500억↑. 두 개를 같이 켜면 두 조건을 모두 맞는 종목만 보여요.<br>
           1순위 필터: <b>경고·스팩·점상 제외</b>(기본 켜짐) = 관리종목·거래정지·단기과열·투자경고·투자위험 지정, 종목명 스팩·SPAC, 점상한가(최근 일봉 시·고·저·종 같음 + 전일 대비 25%↑) 종목을 숨겨요. 투자주의는 제외하지 않고 배지로만 표시해요. · <b>1,000억↑</b> = 당일 거래대금 1,000억 원 이상 · <b>52주 신고가</b> = 52주 위치 99.5%↑ 또는 종가 ≥ 52주 고가(돌파), 95%↑(근접).<br>
@@ -3215,7 +3298,7 @@
   }
   function pageEntry(parts = []) {
     const head = `<div class="page-head"><div><h1>존(Zone) 포착 · 60분봉 매수 타점</h1><p class="lede">차트를 열기 전에 <b>3선 지지 구간(B1 ma5 · B2 ma10 · B3 ma20)</b>과 <b>현재가</b> 위치를 한 줄 미니 게이지로 보고, 60분봉 황금봉과 RSI·스토캐스틱·MACD가 만나는 자리를 찾아요. 참고용 정보이며 매수·매도 권유가 아니에요.</p></div>
-      <div class="btn-row" style="margin-top:0"><a class="btn sm" href="#/history">알림 내역 →</a><a class="btn sm" href="#/golden">황금봉 →</a><button class="btn sm" id="en-refresh">새로고침</button></div></div>`;
+      <div class="btn-row" style="margin-top:0"><a class="btn sm" href="#/history">알림 내역 →</a><a class="btn sm" href="#/jawsbar">죠스바 →</a><a class="btn sm" href="#/golden">황금봉 →</a><button class="btn sm" id="en-refresh">새로고침</button></div></div>`;
     if (ENTRY === null) { ENTRY = false; getJSON("entry.json").then((j) => { ENTRY = j || "none"; rerender(); }); }
     if (PULLBACK === null) { PULLBACK = false; getJSON("pullback.json").then((j) => { PULLBACK = j || "none"; rerender(); }); }
     const pbHtml = pullbackCard();
@@ -4058,17 +4141,17 @@
   const PAGE_ALIAS = { sector: "sectors", digest: "brief", research: "company" };
   const NAV_GROUPS = {
     today: [["home", "요약", "#/"], ["market", "시장", "#/market"], ["themes", "테마", "#/themes"], ["sectors", "섹터", "#/sector"], ["news", "뉴스", "#/news"], ["research", "기업분석", "#/research"]],
-    watch: [["watch", "관심", "#/watch"], ["entry", "타점", "#/entry"], ["golden", "황금봉", "#/golden"], ["purple", "보라봉", "#/purple"]],
+    watch: [["watch", "관심", "#/watch"], ["entry", "타점", "#/entry"], ["jawsbar", "죠스바", "#/jawsbar"], ["golden", "황금봉", "#/golden"], ["purple", "보라봉", "#/purple"]],
     review: [["routine", "매매 체크", "#/routine"], ["sim", "시뮬레이터", "#/sim"], ["history", "알림 내역", "#/history"], ["digest", "하루 정리", "#/digest"]],
   };
   const PAGE_GROUP = {
     home: "today", market: "today", themes: "today", sectors: "today", news: "today", company: "today", brief: "today",
-    watch: "watch", entry: "watch", golden: "watch", purple: "watch", signals: "watch",
+    watch: "watch", entry: "watch", jawsbar: "watch", golden: "watch", purple: "watch", signals: "watch",
     routine: "review", sim: "review", history: "review",
   };
   const PAGE_SUB = {
     home: "home", market: "market", themes: "themes", sectors: "sectors", news: "news", company: "research", brief: "digest",
-    watch: "watch", entry: "entry", golden: "golden", purple: "purple", signals: "purple",
+    watch: "watch", entry: "entry", jawsbar: "jawsbar", golden: "golden", purple: "purple", signals: "purple",
     routine: "routine", sim: "sim", history: "history",
   };
   const groupOf = (page) => PAGE_GROUP[page] || "";
@@ -4834,6 +4917,11 @@
       PULLBACK = false;
       getJSON("pullback.json").then((j) => { PULLBACK = j || "none"; rerender(); });
     }
+    // v58: 죠스바 (60분봉 · 전일 상한가 되돌림) — scripts/screen_jawsbar.py 가 장 마감 뒤 만든다
+    if (page === "jawsbar" && JAWS === null) {
+      JAWS = false;
+      getJSON("jawsbar.json").then((j) => { JAWS = j || "none"; rerender(); });
+    }
     // v51: 오늘의 후보·선택 종목의 실제 종가 시계열(companies/*.json history·history_w)을 미니 스파크라인용으로 미리 읽어 둔다 (코드당 1회)
     if (ENTRY && typeof ENTRY === "object" && (page === "home" || page === "watch" || page === "routine" || page === "entry")) {
       const codes = new Set(topCandidates(3).map((c) => c.it.code));
@@ -4853,6 +4941,7 @@
     else if (page === "alerts") html = USER ? pageAlerts() : gateCard("알람");
     else if (page === "golden") html = USER ? pageGolden() : gateCard("황금봉");
     else if (page === "entry") html = pageEntry(parts);
+    else if (page === "jawsbar") html = pageJawsbar();
     else if (page === "routine") html = pageRoutine();
     else if (page === "sim") html = pageSim();
     else if (page === "watch") html = pageWatch();
@@ -4871,6 +4960,7 @@
     if (page === "purple" || page === "signals") wirePP();
     if (page === "golden") wireGolden();
     if (page === "entry") wireEntry();
+    if (page === "jawsbar") wireJawsbar();
     if (page === "routine") wireRoutine();
     if (page === "sim") wireSim();
     if (page === "watch") wireWatch();

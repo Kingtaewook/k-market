@@ -4,10 +4,14 @@
     V > V(1) × (1 + V비율/100)   and   C > O × (1 + 상승률/100)
   [일봉 황금봉]   V비율 500 · 상승률 5  →  거래량이 전일의 6.0배 초과  and  종가 > 시가 × 1.05
   [60분봉 황금봉] V비율 200 · 상승률 2  →  거래량이 전 봉의 3.0배 초과  and  종가 > 시가 × 1.02
-  [5분봉 황금봉]  V비율 200 · 상승률 2  →  거래량이 전 봉의 3.0배 초과  and  종가 > 시가 × 1.02
+  [5분봉 황금봉]  확정 수식 (2026-12-30, 음달 「핵심전략」 #20834 — 위 공통식에서 바뀜)
+      B = (((L + H + O + C) / 4 * V) / 100000000);   // 억 원 단위 거래대금 근사 — amt(원) ÷ 1e8 = amt5_b
+      B > 90  and  C > O  and  C > O * 1.02  and  V > V(1) * 2  and  O * 1.10 >= C
+      [지표변수: 거래대금 90 · 상승 1.02 · 배수 2]
+      → 거래대금 90억 초과 · 시가 대비 +2% 초과 ~ +10% 이하 · 전 봉 대비 거래량 2배 초과
 
 화면에서 기준을 바꿔 볼 수 있게 느슨하게(거래량 2배·+1%) 모으고, 실제 배수·상승률을 함께 남긴다.
-화면 기본값은 위 수식 그대로(일봉 6.0배·+5%, 분봉 3.0배·+2%).
+화면 기본값은 위 수식 그대로(일봉 6.0배·+5%, 60분봉 3.0배·+2%, 5분봉 2배 초과·+2% 초과~+10% 이하·90억 초과).
 
 데이터
   · 일봉: 네이버 일봉(최근 150일) → 최근 20거래일 안의 일봉 황금봉
@@ -31,8 +35,11 @@
   h · l       봉 고가·저가(원) — 기존 1분봉 묶기 방식 그대로(1분 종가 기준, 1분 이내 오차)
   breakout    최신 5분봉 황금봉 뒤 처음 일어난 사건 — "breakout"(고가 > h) | "invalid"(저가 < l) | null
   breakout_at 사건이 난 봉 시각(YYYYMMDDHHMM) · breakout_c 그 봉 종가 · breakout_amt 그 봉 5분 거래대금(원)
-  amt5_ok     tf="5" 행의 봉 거래대금 ≥ AMT5_MIN(기본 50억 원)
-  AMT5_MIN    5분봉 거래대금 하한 기본 50억 원 — 알림(check.sh)과 같은 값, 바꾸려면 이 상수 하나만.
+  amt5_b      tf="5" 행의 키움 수식 B (억 원) = ((L+H+O+C)/4 × V) / 1e8 — 기존 amt(원)와 같은 식, 단위만 억 원
+  hit5        tf="5" 행이 확정 5분봉 수식(2배 초과 · +2% 초과 ~ +10% 이하 · 90억 초과)을 충족하는지 (반올림 전 값으로 판정)
+  amt5_ok     tf="5" 행의 봉 거래대금 > AMT5_MIN(기본 90억 원) — 키움 수식 B > 90
+  AMT5_MIN    기본 90억 원(환경변수 G_AMT5_MIN) — 알림(check.sh)과 같은 값, 바꾸려면 이 상수 하나만.
+  CAP5        5분봉 상단 캡 +10% (키움 수식 O(0) * 1.10 >= C)
   최상위 hwangdol — 황돌매 집계(strict · strict_amt · breakout · invalid)
 
 실행: python scripts/screen_golden.py                # 장중에도 돌 수 있음(오늘 봉은 미완성 표시)
@@ -62,7 +69,10 @@ sys.path.insert(0, str(Path(__file__).parent))
 from update_data import DATA, KST, get, history, load  # noqa: E402
 
 # 키움 수식의 기본값 (화면 기본 필터와 같은 값)
-DEF = {"d": {"vx": 6.0, "rise": 5.0}, "60": {"vx": 3.0, "rise": 2.0}, "5": {"vx": 3.0, "rise": 2.0}}
+#   5분봉은 2026-12-30 확정 수식: vx > 2.0(초과) · rise > 2.0(초과) · rise <= CAP5(10%) · amt > AMT5_MIN(90억 초과)
+DEF = {"d": {"vx": 6.0, "rise": 5.0}, "60": {"vx": 3.0, "rise": 2.0}, "5": {"vx": 2.0, "rise": 2.0}}
+CAP5 = 10.0                                                         # 5분봉 상단 캡: O(0) * 1.10 >= C → 시가 대비 +10% 이하
+EPS = 1e-9                                                          # 경계값 부동소수점 오차 방지 (1020/1000→2.0000000000000018 등)
 # 저장용 느슨한 기준 — 이보다 큰 것만 남겨 두고 화면에서 다시 거른다
 LOOSE = {"vx": float(os.environ.get("G_LOOSE_VX", "2.0")), "rise": float(os.environ.get("G_LOOSE_RISE", "1.0"))}
 # 시간봉마다 볼 최근 봉 수 (일봉은 거래일 수)
@@ -96,8 +106,9 @@ SPAC_RE = re.compile(r"스팩|spac", re.I)
 
 # ---------------------------------------------------------------- 황돌매 2단계 · 5분 거래대금 하한 (v58, 2026-12-29)
 # 음봉의달인 「황금봉 돌파 매매」 — 5분봉 황금봉이 확정된 뒤 그 봉 고가(h)를 이후 봉이 넘으면 돌파 확인,
-# 저가(l)를 깨면 무효. 5분봉 거래대금 하한은 기본 50억 원(분석 근거 50~100억) — 바꿀 때는 이 상수 하나만.
-AMT5_MIN = int(os.environ.get("G_AMT5_MIN", str(5_000_000_000)))   # 50억 원
+# 저가(l)를 깨면 무효. 5분봉 거래대금 하한은 확정 수식(2026-12-30) B > 거래대금 90 → 기본 90억 원,
+# 환경변수 G_AMT5_MIN 으로 바꿀 수 있다(알림 check.sh 의 MIN_AMT 와 같은 값).
+AMT5_MIN = int(os.environ.get("G_AMT5_MIN", str(9_000_000_000)))   # 90억 원 (키움 수식 B > 거래대금 90)
 
 
 # ---------------------------------------------------------------- 1분봉 → 5분·60분봉
@@ -142,10 +153,39 @@ def bars(mins, size):
     return [out[k] for k in order]
 
 
+def golden5_shape(vx, rise):
+    """5분봉 확정 수식(2026-12-30) 중 거래대금을 뺀 모양 — V > V(1)*2 (초과) · C > O*1.02 (초과) · C <= O*1.10 (이하).
+    C > O 는 C > O*1.02 에 들어 있다. 경계값은 부동소수점 오차(EPS)를 뺀 값으로 비교한다."""
+    return (vx is not None and rise is not None
+            and vx > DEF["5"]["vx"] + EPS and rise > DEF["5"]["rise"] + EPS and rise <= CAP5 + EPS)
+
+
+def golden5_hit(vx, rise, amt):
+    """5분봉 확정 수식 그대로 — golden5_shape and B > 거래대금 90억 (amt 는 원 단위: B = amt / 1e8).
+    반올림 전 값으로 판정한다."""
+    return golden5_shape(vx, rise) and amt is not None and amt > AMT5_MIN
+
+
+def strict_hit(h):
+    """행이 그 시간봉의 확정 키움 수식을 충족하는지.
+    일봉 6배 이상·+5% 이상 / 60분봉 3배 이상·+2% 이상 / 5분봉 2배 초과·+2% 초과~+10% 이하·거래대금 90억 초과."""
+    tf = h.get("tf")
+    if tf == "5":
+        if isinstance(h.get("hit5"), bool):        # 스캐너가 반올림 전 값으로 판정한 결과 (golden())
+            return h["hit5"]
+        return golden5_hit(_finite(h.get("vx")), _finite(h.get("rise")), _finite(h.get("amt")))
+    d = DEF.get(tf)
+    if not d:
+        return False
+    vx, rise = _finite(h.get("vx")), _finite(h.get("rise"))
+    return vx is not None and rise is not None and vx >= d["vx"] and rise >= d["rise"]
+
+
 def golden(bars_, tf):
     """황금봉 판정 — 최근 WINDOW[tf]봉 안에서 느슨한 기준을 넘은 봉을 모아
     가장 최근 봉 한 줄 + 그 안에서 몇 번 나왔는지(n)를 돌려준다.
-    봉 고가·저가(h·l)도 함께 남기고, 5분봉이면 그 뒤의 고가 돌파/저가 이탈(breakout)까지 붙인다."""
+    봉 고가·저가(h·l)도 함께 남기고, 5분봉이면 그 뒤의 고가 돌파/저가 이탈(breakout)과
+    키움 수식 B(억 원, amt5_b) · 확정 수식 충족(hit5)까지 붙인다."""
     hits, last, hit_i = [], len(bars_) - 1, None
     lo = max(1, last - WINDOW[tf] + 1)
     for i in range(lo, len(bars_)):
@@ -155,9 +195,13 @@ def golden(bars_, tf):
         vx = b["v"] / p["v"]
         rise = (b["c"] / b["o"] - 1) * 100
         if vx >= LOOSE["vx"] and rise >= LOOSE["rise"]:
-            hits.append({"bar": b["k"], "ago": last - i, "c": b["c"], "h": b["h"], "l": b["l"],
-                         "vx": round(vx, 2), "rise": round(rise, 2),
-                         "amt": round((b["o"] + b["h"] + b["l"] + b["c"]) / 4 * b["v"])})
+            amt_raw = (b["o"] + b["h"] + b["l"] + b["c"]) / 4 * b["v"]
+            hit = {"bar": b["k"], "ago": last - i, "c": b["c"], "h": b["h"], "l": b["l"],
+                   "vx": round(vx, 2), "rise": round(rise, 2), "amt": round(amt_raw)}
+            if tf == "5":
+                hit["amt5_b"] = round(amt_raw / 1e8, 2)      # 키움 수식 B (억 원) — amt(원) ÷ 1e8
+                hit["hit5"] = golden5_hit(vx, rise, amt_raw)  # 확정 5분봉 수식 (반올림 전 값)
+            hits.append(hit)
             hit_i = i
     if not hits:
         return None
@@ -274,8 +318,7 @@ def restate(d):
     """rows 로부터 줄 수·기준별 개수를 다시 센다 (병합한 결과용)."""
     rows = d.get("rows") or []
     d["counts"] = {tf: sum(1 for h in rows if h["tf"] == tf) for tf in ("d", "60", "5")}
-    d["strict"] = {tf: sum(1 for h in rows if h["tf"] == tf and h["vx"] >= DEF[tf]["vx"] and h["rise"] >= DEF[tf]["rise"])
-                   for tf in ("d", "60", "5")}
+    d["strict"] = {tf: sum(1 for h in rows if h["tf"] == tf and strict_hit(h)) for tf in ("d", "60", "5")}
     return d
 
 
@@ -398,10 +441,14 @@ def attach_filters(doc, ctx):
             flag = "near"
         h["hi52_flag"] = flag
 
-        # 5분봉 거래대금 하한(황돌매) — tf="5" 행에만 붙인다
+        # 5분봉 거래대금 하한(황돌매 · 확정 수식 2026-12-30) — tf="5" 행에만 붙인다
         if h.get("tf") == "5":
             a5 = _finite(h.get("amt"))
-            h["amt5_ok"] = a5 is not None and a5 >= AMT5_MIN
+            if _finite(h.get("amt5_b")) is None:
+                h["amt5_b"] = round(a5 / 1e8, 2) if a5 is not None else None   # 키움 수식 B (억 원)
+            if not isinstance(h.get("hit5"), bool):
+                h["hit5"] = golden5_hit(_finite(h.get("vx")), _finite(h.get("rise")), a5)
+            h["amt5_ok"] = a5 is not None and a5 > AMT5_MIN          # B > 90억 (확정 수식)
 
     doc["filters"] = {
         "warn_excl": list(WARN_EXCL), "warn_tag_only": list(WARN_TAG_ONLY),
@@ -409,7 +456,11 @@ def attach_filters(doc, ctx):
         "jeomsang": f"최근 거래일 일봉 시가=고가=저가=종가 이고 전일 종가 대비 +{int(JEOM_CHG * 100)}% 이상",
         "amt1000": AMT_1000, "day_amt_unit": "원",
         "hi52_break": HI52_BREAK, "hi52_near": HI52_NEAR,
-        "amt5_min": AMT5_MIN, "amt5_note": "5분봉 황금봉 거래대금 하한(황돌매) — tf=\"5\" 행의 amt5_ok",
+        "amt5_min": AMT5_MIN, "amt5_gt": True,
+        "golden5": {"vx_gt": DEF["5"]["vx"], "rise_gt": DEF["5"]["rise"], "cap": CAP5,
+                    "amt_gt": AMT5_MIN, "b_formula": "((L+H+O+C)/4*V)/100000000 (억 원)",
+                    "b_field": "amt5_b", "hit_field": "hit5"},
+        "amt5_note": "5분봉 확정 수식 — B(억)>90 · C>O*1.02 · V>V(1)*2 · O*1.10>=C · tf=\"5\" 행의 hit5/amt5_ok",
     }
     doc["filter_as_of"] = {"warnings": ctx.get("warn_as_of"), "market_all": ctx.get("ma_as_of"), "live": live.get("date")}
     return doc
@@ -424,44 +475,41 @@ def filter_summary(rows):
     out["1000억↑"] = sum(1 for h in rows if h.get("amt1000"))
     out["52주돌파"] = sum(1 for h in rows if h.get("hi52_flag") == "break")
     out["52주근접"] = sum(1 for h in rows if h.get("hi52_flag") == "near")
-    out["5분50억↑"] = sum(1 for h in rows if h.get("tf") == "5" and h.get("amt5_ok"))
+    out[f"5분{AMT5_MIN // 100_000_000}억↑"] = sum(1 for h in rows if h.get("tf") == "5" and h.get("amt5_ok"))
     return out
 
 
 def hwangdol_rows(rows, amt_min=None):
-    """황돌매 1차 후보 — tf="5" · vx≥3.0 · rise≥2.0 · excl 없음 · 봉 거래대금 ≥ amt_min(기본 AMT5_MIN).
-    알림(check.sh)의 1차 황금봉 기준과 같은 값(거래대금 하한까지)."""
+    """황돌매 1차 후보 — tf="5" 확정 수식(거래량 2배 초과 · +2% 초과 ~ +10% 이하) · excl 없음 ·
+    봉 거래대금 > amt_min(기본 AMT5_MIN = 90억). 알림(check.sh)의 1차 황금봉 기준과 같은 값."""
     m = AMT5_MIN if amt_min is None else amt_min
-    d5 = DEF["5"]
     out = []
     for h in rows:
-        if h.get("tf") != "5" or (h.get("vx") or 0) < d5["vx"] or (h.get("rise") or 0) < d5["rise"]:
+        if h.get("tf") != "5" or (h.get("excl") or []):
             continue
-        if h.get("excl"):
-            continue
-        if _finite(h.get("amt")) is None or h["amt"] < m:
+        vx, rise, amt = _finite(h.get("vx")), _finite(h.get("rise")), _finite(h.get("amt"))
+        if not golden5_shape(vx, rise) or amt is None or amt <= m:
             continue
         out.append(h)
     return out
 
 
 def hwangdol_summary(rows, amt_min=None):
-    """황돌매 집계 — 알림 기준과 같은 값.
-    strict     tf="5" · vx≥3.0 · rise≥2.0 · excl 없음 (거래대금 하한 전)
-    strict_amt 위 + 봉 거래대금 ≥ AMT5_MIN (50억)
-    breakout   strict_amt 중 이후 봉이 고가(h)를 넘은 행 중 돌파 봉 거래대금도 ≥ AMT5_MIN
+    """황돌매 집계 — 알림 기준과 같은 값 (확정 5분봉 수식 2026-12-30).
+    strict     tf="5" · vx > 2.0 · 2.0 < rise <= 10.0 · excl 없음 (거래대금 하한 전)
+    strict_amt 위 + 봉 거래대금 > AMT5_MIN (90억)  ← 확정 수식 전체
+    breakout   strict_amt 중 이후 봉이 고가(h)를 넘은 행 중 돌파 봉 거래대금도 > AMT5_MIN
     invalid    strict_amt 중 이후 봉이 저가(l)를 깬 행
     """
     m = AMT5_MIN if amt_min is None else amt_min
-    d5 = DEF["5"]
-    base = [h for h in rows if h.get("tf") == "5" and (h.get("vx") or 0) >= d5["vx"]
-            and (h.get("rise") or 0) >= d5["rise"] and not (h.get("excl") or [])]
-    liq = [h for h in base if (_finite(h.get("amt")) or 0) >= m]
-    brk = [h for h in liq if h.get("breakout") == "breakout" and (_finite(h.get("breakout_amt")) or 0) >= m]
+    base = [h for h in rows if h.get("tf") == "5" and not (h.get("excl") or [])
+            and golden5_shape(_finite(h.get("vx")), _finite(h.get("rise")))]
+    liq = [h for h in base if (_finite(h.get("amt")) or 0) > m]
+    brk = [h for h in liq if h.get("breakout") == "breakout" and (_finite(h.get("breakout_amt")) or 0) > m]
     inv = [h for h in liq if h.get("breakout") == "invalid"]
-    return {"amt5_min": m, "strict": len(base), "strict_amt": len(liq),
+    return {"amt5_min": m, "amt5_gt": True, "cap5": CAP5, "strict": len(base), "strict_amt": len(liq),
             "breakout": len(brk), "invalid": len(inv),
-            "note": "돌파=이후 5분봉 고가>황금봉 고가(h) · 무효=저가<황금봉 저가(l) · 돌파 확인은 돌파 봉 거래대금도 50억 이상"}
+            "note": f"돌파=이후 5분봉 고가>황금봉 고가(h) · 무효=저가<황금봉 저가(l) · 돌파 확인은 돌파 봉 거래대금도 {m // 100_000_000}억 초과"}
 
 
 # ---------------------------------------------------------------- 화면용 한 줄 요약
@@ -536,12 +584,14 @@ def main():
     print(f"마지막 거래일 {last_day} · {'확정' if closed else '장중(오늘 봉 미완성)'} · "
           f"느슨한 기준(V {LOOSE['vx']}배·+{LOOSE['rise']}%) {len(rows)}줄")
 
-    strict = {tf: [h for h in rows if h["tf"] == tf and h["vx"] >= DEF[tf]["vx"] and h["rise"] >= DEF[tf]["rise"]]
-              for tf in ("d", "60", "5")}
+    strict = {tf: [h for h in rows if h["tf"] == tf and strict_hit(h)] for tf in ("d", "60", "5")}
     print(f"키움 수식 그대로 — 일봉 {len(strict['d'])} · 60분봉 {len(strict['60'])} · 5분봉 {len(strict['5'])}종목")
-    for tf, label in (("d", "일봉 황금봉"), ("60", "60분봉 황금봉"), ("5", "5분봉 황금봉")):
+    conds = {"d": f"거래량 {DEF['d']['vx']}배↑ · 시가대비 +{DEF['d']['rise']}%↑",
+             "60": f"거래량 {DEF['60']['vx']}배↑ · 시가대비 +{DEF['60']['rise']}%↑",
+             "5": f"거래량 {DEF['5']['vx']}배 초과 · 시가대비 +{DEF['5']['rise']}% 초과~+{CAP5:g}% 이하 · 거래대금 {AMT5_MIN // 100_000_000}억 초과"}
+    for tf, label in (("d", "일봉 황금봉"), ("60", "60분봉 황금봉"), ("5", "5분봉 황금봉 (확정 수식)")):
         pick = sorted(strict[tf], key=lambda h: (h["ago"], -h["vx"]))
-        print(f"\n=== {label} (거래량 {DEF[tf]['vx']}배↑ · 시가대비 +{DEF[tf]['rise']}%↑) : {len(pick)}종목 ===")
+        print(f"\n=== {label} ({conds[tf]}) : {len(pick)}종목 ===")
         for h in pick[:20]:
             print(f"{h['name']}({h['code']}) {why(h)} · {h['ago']}봉 전 · 종가 {h['c']:,.0f}원"
                   + (f" (지금 {h['vs']:+.1f}%)" if h.get("vs") is not None else ""))
@@ -621,6 +671,17 @@ def main():
                 pullback510.collect_and_save_if_stale(dt.datetime.now(KST), force=True)
             except Exception as e:  # noqa: BLE001
                 print(f"[눌림510] 건너뜀(오류): {str(e)[:160]}")
+
+    # 죠스바 (60분봉 · 전일 상한가 되돌림, v58) — 장 마감 확정본 저장 뒤 같은 실행에서 이어 돌아 별도 워크플로 없이 매일 갱신된다.
+    #   (워크플로 YAML 에 새 step 을 넣지 않고 leaders·pullback 과 같은 방식으로 붙인다) 실패해도 황금봉 저장은 그대로. G_JAWSBAR=0 으로 끈다.
+    if G_FILE and MODE == "close" and not FAST and os.environ.get("G_JAWSBAR", "1") == "1":
+        try:
+            import screen_jawsbar
+            jdoc, jerrs = screen_jawsbar.build(fetch=True)
+            screen_jawsbar.save(jdoc)
+            screen_jawsbar.report(jdoc, jerrs)
+        except Exception as e:  # noqa: BLE001
+            print(f"[죠스바] 건너뜀(오류): {str(e)[:160]}")
 
 
 

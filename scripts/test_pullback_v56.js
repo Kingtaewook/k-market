@@ -75,8 +75,8 @@ async function waitFor(fn, tries = 100) {
   check(errors.length === 0, "홈 부팅 오류 없음: " + errors.join(" / "));
 
   // ---------- 0) 정적 확인: 버전 v56 · 모의 표기 ----------
-  check(/\?v=57/.test(html) && !/\?v=56/.test(html), "index.html ?v=57 적용");
-  check(/CACHE = "kmarket-v57"/.test(sw), "sw.js 캐시 이름 kmarket-v57");
+  check(/\?v=58/.test(html) && !/\?v=56/.test(html), "index.html ?v=58 적용");
+  check(/CACHE = "kmarket-v58"/.test(sw), "sw.js 캐시 이름 kmarket-v58");
   check(/5·10일선 눌림 \| K-Market 모의/.test(app), "이름 표기 「5·10일선 눌림 | K-Market 모의」");
   check(/보이벤토·주봉 핫핑크·128 원식 미확인/.test(app) && /수익성 미검증/.test(app), "미확인·수익성 미검증 문구");
   check(/추가매수\/신용\/자동주문 미지원/.test(app) && /비용 미반영/.test(app), "실제 주문/추가매수/신용 미지원 · 비용 미반영 문구");
