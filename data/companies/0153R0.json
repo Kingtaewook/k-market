@@ -1,0 +1,78 @@
+{
+ "quarters": [
+  {
+   "period": "2026.09",
+   "revenue": 496.0,
+   "op_income": 23.0,
+   "net_income": 21.0,
+   "op_margin": 0.046799999999999994,
+   "roe": null,
+   "debt_ratio": 1.4444
+  },
+  {
+   "period": "2025.12",
+   "revenue": 265.0,
+   "op_income": -12.0,
+   "net_income": -25.0,
+   "op_margin": -0.0446,
+   "roe": null,
+   "debt_ratio": 1.6384999999999998
+  },
+  {
+   "period": "2025.09",
+   "revenue": 278.0,
+   "op_income": -2.0,
+   "net_income": -16.0,
+   "op_margin": -0.0064,
+   "roe": null,
+   "debt_ratio": null
+  }
+ ],
+ "fundamentals": {
+  "market_cap_eok": 748.0,
+  "pbr": 1.67,
+  "debt_ratio": 1.4444,
+  "op_margin": 0.046799999999999994
+ },
+ "source": "네이버 증권",
+ "unit": "억원",
+ "history_w": [
+  [
+   "2026-11-13",
+   8530.0
+  ],
+  [
+   "2026-11-20",
+   5480.0
+  ],
+  [
+   "2026-11-27",
+   5700.0
+  ],
+  [
+   "2026-12-04",
+   5640.0
+  ],
+  [
+   "2026-12-11",
+   5520.0
+  ],
+  [
+   "2026-12-18",
+   6700.0
+  ],
+  [
+   "2026-12-24",
+   5890.0
+  ],
+  [
+   "2026-12-29",
+   6300.0
+  ]
+ ],
+ "code": "0153R0",
+ "name": "바로팜",
+ "market": "KOSDAQ",
+ "tracked": false,
+ "as_of": "2026-12-29"
+}

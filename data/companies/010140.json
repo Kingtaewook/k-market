@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-18",
-   23800.0
-  ],
-  [
    "2025-12-19",
    25400.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-28",
-   15170.0
+   15200.0
+  ],
+  [
+   "2026-12-29",
+   15840.0
   ]
  ],
  "price": {
-  "close": 15170.0,
-  "r1m": 0.037619699042407584,
-  "r3m": -0.24714640198511162,
-  "pos52": 0.07516040329972502,
+  "close": 15840.0,
+  "r1m": 0.08344733242134073,
+  "r3m": -0.1876923076923077,
+  "pos52": 0.10586617781851512,
   "hi52": 35350.0,
   "lo52": 13530.0,
-  "vol20": 3488653.9,
-  "last_date": "2026-12-28"
+  "vol20": 3319880.05,
+  "last_date": "2026-12-29"
  },
  "quarters": [
   {
@@ -1059,13 +1059,13 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 133496.0,
-  "per": 14.93,
-  "pbr": 3.1,
+  "market_cap_eok": 135279.0,
+  "per": 15.59,
+  "pbr": 3.24,
   "roe": 0.2187,
   "debt_ratio": 2.8879,
   "op_margin": 0.1074,
-  "cns_per": 12.17,
+  "cns_per": 12.7,
   "cns_eps": 1247.0,
   "target": 27957.0,
   "recomm": 4.0
@@ -1073,6 +1073,61 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-29",
+   "time": null,
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "source": "DART 공시",
+   "summary": "정영진",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000241",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "15:30",
+   "title": "韓 결국 LNG선 선두 자리 지켰지만…中 위협은 고민 [비즈360]",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E9%9F%93%20%EA%B2%B0%EA%B5%AD%20LNG%EC%84%A0%20%EC%84%A0%EB%91%90%20%EC%9E%90%EB%A6%AC%20%EC%A7%80%EC%BC%B0%EC%A7%80%EB%A7%8C%E2%80%A6%E4%B8%AD%20%EC%9C%84%ED%98%91%EC%9D%80%20%EA%B3%A0%EB%AF%BC%20%5B%EB%B9%84%EC%A6%88360%5D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "13:22",
+   "title": "삼성중공업, 임원ㆍ주요주주 특정증권등 소유주식수 변동",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85%2C%20%EC%9E%84%EC%9B%90%E3%86%8D%EC%A3%BC%EC%9A%94%EC%A3%BC%EC%A3%BC%20%ED%8A%B9%EC%A0%95%EC%A6%9D%EA%B6%8C%EB%93%B1%20%EC%86%8C%EC%9C%A0%EC%A3%BC%EC%8B%9D%EC%88%98%20%EB%B3%80%EB%8F%99",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "12:14",
+   "title": "삼성중공업(010140) 소폭 상승세 +3.56%",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85%28010140%29%20%EC%86%8C%ED%8F%AD%20%EC%83%81%EC%8A%B9%EC%84%B8%20%2B3.56%25",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "12:08",
+   "title": "오전장 기술적 분석 특징주 B(코스피)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EC%A0%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-28",
    "time": "18:35",
@@ -1083,107 +1138,21 @@
    "impact": "주의",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-28",
-   "time": "18:35",
-   "title": "28일, 거래소 외국인 순매수상위에 전기,전자 업종 6종목",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=28%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EC%88%98%EC%83%81%EC%9C%84%EC%97%90%20%EC%A0%84%EA%B8%B0%2C%EC%A0%84%EC%9E%90%20%EC%97%85%EC%A2%85%206%EC%A2%85%EB%AA%A9",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-28",
-   "time": "18:05",
-   "title": "주식대차거래 체결 상위종목(코스피)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A3%BC%EC%8B%9D%EB%8C%80%EC%B0%A8%EA%B1%B0%EB%9E%98%20%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-28",
-   "time": "16:01",
-   "title": "中 추격에 한화도 가세…삼성重 독주하던 FLNG 시장 흔들리나",
-   "source": "이데일리",
-   "summary": "삼성중공업이 건조한 세계 최대 규모 크기의 FLNG (사진=삼성중공업) 글로벌 부유식 액화천연가스 생산설비(FLNG) 시장을 둘러싼 수주 경쟁이 한층 치열해질 전망이다. 중국이 중소형을 넘어 초대형 FLNG 시장까지 넘보고 있는 데다 한화오션도...",
-   "url": "https://n.news.naver.com/mnews/article/018/0006431750",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-28",
-   "time": "15:49",
-   "title": "코스피, 개인 순매도에 2%대 급락…코스닥은 강보합",
-   "source": "아시아 경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EA%B0%9C%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EB%8F%84%EC%97%90%202%25%EB%8C%80%20%EA%B8%89%EB%9D%BD%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%20%EA%B0%95%EB%B3%B4%ED%95%A9",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-28",
-   "time": "15:35",
-   "title": "건설사 19곳 담합 배상금 합의 제동… 삼성중공업에 74억 반환 판결",
-   "source": "조선경제i",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B1%B4%EC%84%A4%EC%82%AC%2019%EA%B3%B3%20%EB%8B%B4%ED%95%A9%20%EB%B0%B0%EC%83%81%EA%B8%88%20%ED%95%A9%EC%9D%98%20%EC%A0%9C%EB%8F%99%E2%80%A6%20%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85%EC%97%90%2074%EC%96%B5%20%EB%B0%98%ED%99%98%20%ED%8C%90%EA%B2%B0",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "010140",
  "name": "삼성중공업",
  "market": "KOSPI",
- "as_of": "2026-12-28",
+ "as_of": "2026-12-29",
  "disclosures": [
   {
-   "date": "2026-12-23",
-   "title": "삼성중공업(주) 변경상장(주식소각)",
-   "id": 244247095
-  },
-  {
-   "date": "2026-12-15",
-   "title": "삼성중공업(주) 단일판매ㆍ공급계약체결",
-   "id": 226753780
-  },
-  {
-   "date": "2026-12-01",
-   "title": "삼성중공업(주) 단일판매ㆍ공급계약체결",
-   "id": 208880602
-  },
-  {
-   "date": "2026-11-30",
-   "title": "삼성중공업(주) 주식 소각 결정",
-   "id": 207706604
-  },
-  {
-   "date": "2026-11-16",
-   "title": "삼성중공업(주) 단일판매ㆍ공급계약체결",
-   "id": 191753715
-  },
-  {
-   "date": "2026-11-02",
-   "title": "삼성중공업(주) 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(상승)",
-   "id": 175963447
+   "date": "2026-12-29",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000241",
+   "impact": "중립"
   }
  ],
  "flows": [
-  [
-   "2026-11-27",
-   732481.0,
-   154848.0,
-   -874283.0,
-   14620.0,
-   0.2887
-  ],
   [
    "2026-11-30",
    -223521.0,
@@ -1335,6 +1304,14 @@
    470373.0,
    15900.0,
    0.28600000000000003
+  ],
+  [
+   "2026-12-28",
+   675018.0,
+   -713831.0,
+   460141.0,
+   15200.0,
+   0.2867
   ]
  ],
  "tracked": true

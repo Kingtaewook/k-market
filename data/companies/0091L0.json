@@ -1,0 +1,62 @@
+{
+ "quarters": [
+  {
+   "period": "2026.09",
+   "revenue": 50.0,
+   "op_income": 16.0,
+   "net_income": 11.0,
+   "op_margin": 0.318,
+   "roe": null,
+   "debt_ratio": 0.2843
+  },
+  {
+   "period": "2025.12",
+   "revenue": 83.0,
+   "op_income": 44.0,
+   "net_income": 0.0,
+   "op_margin": 0.5316,
+   "roe": null,
+   "debt_ratio": 0.8948999999999999
+  },
+  {
+   "period": "2025.09",
+   "revenue": 34.0,
+   "op_income": 8.0,
+   "net_income": 11.0,
+   "op_margin": 0.25170000000000003,
+   "roe": null,
+   "debt_ratio": null
+  }
+ ],
+ "fundamentals": {
+  "market_cap_eok": 11573.0,
+  "pbr": 66.63,
+  "debt_ratio": 0.2843,
+  "op_margin": 0.318
+ },
+ "source": "네이버 증권",
+ "unit": "억원",
+ "history_w": [
+  [
+   "2026-12-11",
+   55100.0
+  ],
+  [
+   "2026-12-18",
+   77800.0
+  ],
+  [
+   "2026-12-24",
+   99600.0
+  ],
+  [
+   "2026-12-29",
+   108900.0
+  ]
+ ],
+ "code": "0091L0",
+ "name": "엔키화이트햇",
+ "market": "KOSDAQ",
+ "tracked": false,
+ "as_of": "2026-12-29"
+}

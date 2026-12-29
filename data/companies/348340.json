@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-18",
-   18867.0
-  ],
-  [
    "2025-12-19",
    21090.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-28",
-   19390.0
+   19180.0
+  ],
+  [
+   "2026-12-29",
+   20250.0
   ]
  ],
  "price": {
-  "close": 19390.0,
-  "r1m": 0.12145748987854255,
-  "r3m": -0.040099009900990135,
-  "pos52": 0.09041471978036483,
+  "close": 20250.0,
+  "r1m": 0.17119722382880287,
+  "r3m": 0.0024752475247524774,
+  "pos52": 0.10176605686227924,
   "hi52": 88302.0,
   "lo52": 12540.0,
-  "vol20": 498831.75,
-  "last_date": "2026-12-28"
+  "vol20": 483909.85,
+  "last_date": "2026-12-29"
  },
  "quarters": [
   {
@@ -1059,8 +1059,8 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 4539.0,
-  "pbr": 4.37,
+  "market_cap_eok": 4752.0,
+  "pbr": 4.57,
   "roe": -0.7293000000000001,
   "debt_ratio": 0.43119999999999997,
   "op_margin": -2.5228
@@ -1068,6 +1068,49 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-29",
+   "time": "15:18",
+   "title": "뉴로메카, CES 2027서 양팔 휴머노이드 '에이르' 공개",
+   "source": "지디넷코리아",
+   "summary": "뉴로메카가 다음 달 초 미국 라스베이거스에서 열리는 'CES 2027'에 참가해 산업용 양팔 휴머노이드 '에이르(EIR)'와 자체 피지컬 AI 기술 'PSF(Physical Skill Foundation)'를 선보인다고 29일 밝혔다. 뉴로메카는 부품의 위치와 방향이 달라지는 제조...",
+   "url": "https://n.news.naver.com/mnews/article/092/0002451278",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-29",
+   "time": "11:05",
+   "title": "뉴로메카(348340) 소폭 상승세 +3.04%",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%89%B4%EB%A1%9C%EB%A9%94%EC%B9%B4%28348340%29%20%EC%86%8C%ED%8F%AD%20%EC%83%81%EC%8A%B9%EC%84%B8%20%2B3.04%25",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "09:29",
+   "title": "뉴로메카, CES 2027서 휴머노이드 공개…피지컬 AI 기술 시연",
+   "source": "이데일리",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%89%B4%EB%A1%9C%EB%A9%94%EC%B9%B4%2C%20CES%202027%EC%84%9C%20%ED%9C%B4%EB%A8%B8%EB%85%B8%EC%9D%B4%EB%93%9C%20%EA%B3%B5%EA%B0%9C%E2%80%A6%ED%94%BC%EC%A7%80%EC%BB%AC%20AI%20%EA%B8%B0%EC%88%A0%20%EC%8B%9C%EC%97%B0",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "09:13",
+   "title": "뉴로메카, CES 2027서 '휴머노이드 EIR' 피지컬 AI 기반 부품 취급 기술 공개",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%89%B4%EB%A1%9C%EB%A9%94%EC%B9%B4%2C%20CES%202027%EC%84%9C%20%27%ED%9C%B4%EB%A8%B8%EB%85%B8%EC%9D%B4%EB%93%9C%20EIR%27%20%ED%94%BC%EC%A7%80%EC%BB%AC%20AI%20%EA%B8%B0%EB%B0%98%20%EB%B6%80%ED%92%88%20%EC%B7%A8%EA%B8%89%20%EA%B8%B0%EC%88%A0%20%EA%B3%B5%EA%B0%9C",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-28",
    "time": "10:16",
@@ -1089,55 +1132,12 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-28",
-   "time": "09:12",
-   "title": "뉴로메카(348340) 소폭 상승세 +3.01%, 3거래일 연속 상승",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%89%B4%EB%A1%9C%EB%A9%94%EC%B9%B4%28348340%29%20%EC%86%8C%ED%8F%AD%20%EC%83%81%EC%8A%B9%EC%84%B8%20%2B3.01%25%2C%203%EA%B1%B0%EB%9E%98%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%83%81%EC%8A%B9",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "11:21",
-   "title": "뉴로메카(348340) 소폭 상승세 +3.04%",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%89%B4%EB%A1%9C%EB%A9%94%EC%B9%B4%28348340%29%20%EC%86%8C%ED%8F%AD%20%EC%83%81%EC%8A%B9%EC%84%B8%20%2B3.04%25",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "16:24",
-   "title": "美·中 각축장 뛰어든 K로봇…CES서 승부수",
-   "source": "이데일리",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E7%BE%8E%C2%B7%E4%B8%AD%20%EA%B0%81%EC%B6%95%EC%9E%A5%20%EB%9B%B0%EC%96%B4%EB%93%A0%20K%EB%A1%9C%EB%B4%87%E2%80%A6CES%EC%84%9C%20%EC%8A%B9%EB%B6%80%EC%88%98",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "12:04",
-   "title": "뉴로메카 휴머노이드 '에이르', CE 적합성 평가 완료…글로벌 상용화...",
-   "source": "전자신문",
-   "summary": "피지컬 AI 로봇 및 자동화 전문기업 뉴로메카는 자체 개발한 산업용 휴머노이드 로봇 '에이르(EIR)'의 CE 적합성 평가를 완료하고, 글로벌 시장 진출 및 산업용 휴머노이드 로봇의 상용화를 위한 기반을 마련했다고 23일 밝혔다. CE(Conformite Europeenne)...",
-   "url": "https://n.news.naver.com/mnews/article/030/0003500145",
-   "impact": "중립",
-   "auto": true
   }
  ],
  "code": "348340",
  "name": "뉴로메카",
  "market": "KOSDAQ",
- "as_of": "2026-12-28",
+ "as_of": "2026-12-29",
  "disclosures": [
   {
    "date": "2026-12-15",
@@ -1171,14 +1171,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-27",
-   53935.0,
-   55109.0,
-   -109676.0,
-   17290.0,
-   0.0405
-  ],
   [
    "2026-11-30",
    -98204.0,
@@ -1330,6 +1322,14 @@
    -37502.0,
    19260.0,
    0.0416
+  ],
+  [
+   "2026-12-28",
+   8403.0,
+   9757.0,
+   -14497.0,
+   19180.0,
+   0.042
   ]
  ],
  "tracked": true

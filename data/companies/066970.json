@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-18",
-   108500.0
-  ],
-  [
    "2025-12-19",
    107000.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-28",
-   66900.0
+   66600.0
+  ],
+  [
+   "2026-12-29",
+   73100.0
   ]
  ],
  "price": {
-  "close": 66900.0,
-  "r1m": -0.09103260869565222,
-  "r3m": -0.4157205240174673,
-  "pos52": 0.024676125848241828,
+  "close": 73100.0,
+  "r1m": -0.006793478260869512,
+  "r3m": -0.33666061705989114,
+  "pos52": 0.06292412091301666,
   "hi52": 225000.0,
   "lo52": 62900.0,
-  "vol20": 383110.65,
-  "last_date": "2026-12-28"
+  "vol20": 384564.25,
+  "last_date": "2026-12-29"
  },
  "quarters": [
   {
@@ -1059,12 +1059,12 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 27220.0,
-  "pbr": 3.55,
+  "market_cap_eok": 29743.0,
+  "pbr": 3.88,
   "roe": -0.4279,
   "debt_ratio": 3.7232,
   "op_margin": -0.030299999999999997,
-  "cns_per": -26.91,
+  "cns_per": -29.4,
   "cns_eps": -2486.0,
   "target": 159438.0,
   "recomm": 3.94
@@ -1073,76 +1073,83 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "time": null,
-   "title": "[첨부정정]주요사항보고서(전환사채권발행결정)",
+   "title": "불성실공시법인지정",
    "source": "DART 공시",
-   "summary": "엘앤에프",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000536",
+   "summary": "유가증권시장본부",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229800570",
    "impact": "주의",
    "auto": true,
    "kind": "공시"
   },
   {
-   "date": "2026-12-28",
-   "time": "09:40",
-   "title": "엘앤에프(066970) 소폭 상승세 +3.01%, 4거래일만에 반등",
+   "date": "2026-12-29",
+   "time": "15:37",
+   "title": "엘앤에프, 공시불이행으로 불성실공시법인 지정",
    "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%98%EC%95%A4%EC%97%90%ED%94%84%28066970%29%20%EC%86%8C%ED%8F%AD%20%EC%83%81%EC%8A%B9%EC%84%B8%20%2B3.01%25%2C%204%EA%B1%B0%EB%9E%98%EC%9D%BC%EB%A7%8C%EC%97%90%20%EB%B0%98%EB%93%B1",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%98%EC%95%A4%EC%97%90%ED%94%84%2C%20%EA%B3%B5%EC%8B%9C%EB%B6%88%EC%9D%B4%ED%96%89%EC%9C%BC%EB%A1%9C%20%EB%B6%88%EC%84%B1%EC%8B%A4%EA%B3%B5%EC%8B%9C%EB%B2%95%EC%9D%B8%20%EC%A7%80%EC%A0%95",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "15:36",
+   "title": "(주)엘앤에프 불성실공시법인지정",
+   "source": "거래소 공시",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EC%97%98%EC%95%A4%EC%97%90%ED%94%84%20%EB%B6%88%EC%84%B1%EC%8B%A4%EA%B3%B5%EC%8B%9C%EB%B2%95%EC%9D%B8%EC%A7%80%EC%A0%95",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "13:54",
+   "title": "(주)엘앤에프 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(상승)",
+   "source": "공시",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EC%97%98%EC%95%A4%EC%97%90%ED%94%84%20%EC%A3%BC%EC%8B%9D%EC%84%A0%EB%AC%BC%E3%86%8D%EC%A3%BC%EC%8B%9D%EC%98%B5%EC%85%98%202%EB%8B%A8%EA%B3%84%20%EA%B0%80%EA%B2%A9%EC%A0%9C%ED%95%9C%ED%8F%AD%20%ED%99%95%EB%8C%80%EC%9A%94%EA%B1%B4%20%EB%8F%84%EB%8B%AC%28%EC%83%81%EC%8A%B9%29",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-24",
-   "time": "11:25",
-   "title": "배터리 셀·양극재 ‘메이드 인 코리아’…내년 LFP 공급망 구축 원년",
-   "source": "헤럴드경제",
+   "date": "2026-12-29",
+   "time": "11:38",
+   "title": "중국이 장악한 LFP, 포스코퓨처엠·엘앤에프가 판 흔든다",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B0%B0%ED%84%B0%EB%A6%AC%20%EC%85%80%C2%B7%EC%96%91%EA%B7%B9%EC%9E%AC%20%E2%80%98%EB%A9%94%EC%9D%B4%EB%93%9C%20%EC%9D%B8%20%EC%BD%94%EB%A6%AC%EC%95%84%E2%80%99%E2%80%A6%EB%82%B4%EB%85%84%20LFP%20%EA%B3%B5%EA%B8%89%EB%A7%9D%20%EA%B5%AC%EC%B6%95%20%EC%9B%90%EB%85%84",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A4%91%EA%B5%AD%EC%9D%B4%20%EC%9E%A5%EC%95%85%ED%95%9C%20LFP%2C%20%ED%8F%AC%EC%8A%A4%EC%BD%94%ED%93%A8%EC%B2%98%EC%97%A0%C2%B7%EC%97%98%EC%95%A4%EC%97%90%ED%94%84%EA%B0%80%20%ED%8C%90%20%ED%9D%94%EB%93%A0%EB%8B%A4",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-23",
-   "time": "09:30",
-   "title": "한 발 빠른 주식 실시간정보! 텔레그램에서 평생 무료 공개!",
-   "source": "딜사이트",
+   "date": "2026-12-29",
+   "time": "10:17",
+   "title": "[장중수급포착] 엘앤에프, 외국인/기관 동시 순매수… 주가 +4.93%",
+   "source": "뉴스핌",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%20%EB%B0%9C%20%EB%B9%A0%EB%A5%B8%20%EC%A3%BC%EC%8B%9D%20%EC%8B%A4%EC%8B%9C%EA%B0%84%EC%A0%95%EB%B3%B4%21%20%ED%85%94%EB%A0%88%EA%B7%B8%EB%9E%A8%EC%97%90%EC%84%9C%20%ED%8F%89%EC%83%9D%20%EB%AC%B4%EB%A3%8C%20%EA%B3%B5%EA%B0%9C%21",
-   "impact": "중립",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20%EC%97%98%EC%95%A4%EC%97%90%ED%94%84%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8/%EA%B8%B0%EA%B4%80%20%EB%8F%99%EC%8B%9C%20%EC%88%9C%EB%A7%A4%EC%88%98%E2%80%A6%20%EC%A3%BC%EA%B0%80%20%2B4.93%25",
+   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "16:05",
-   "title": "(주)엘앤에프 (정정)자기 교환사채 만기전 취득 결정",
-   "source": "거래소 공시",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EC%97%98%EC%95%A4%EC%97%90%ED%94%84%20%28%EC%A0%95%EC%A0%95%29%EC%9E%90%EA%B8%B0%20%EA%B5%90%ED%99%98%EC%82%AC%EC%B1%84%20%EB%A7%8C%EA%B8%B0%EC%A0%84%20%EC%B7%A8%EB%93%9D%20%EA%B2%B0%EC%A0%95",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "16:01",
-   "title": "엘앤에프 주가 하락에 최대주주 새로닉스, 담보 주식 20만주 더 내줬다",
-   "source": "아시아경제",
-   "summary": "엘앤에프 주가 하락의 여파가 최대주주인 새로닉스의 재무 부담으로 이어지고 있다. 금융기관의 요구로 담보 주식을 추가 제공하면서 보유한 엘앤에프 주식의 약 60%가 담보로 잡힌 데다 단기간에 담보 비중을 낮추기도 어려운 상황이다. 22일...",
-   "url": "https://n.news.naver.com/mnews/article/277/0005859820",
-   "impact": "주의",
-   "auto": true
   }
  ],
  "code": "066970",
  "name": "엘앤에프",
  "market": "KOSPI",
- "as_of": "2026-12-28",
+ "as_of": "2026-12-29",
  "disclosures": [
+  {
+   "date": "2026-12-29",
+   "title": "불성실공시법인지정",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229800570",
+   "impact": "주의"
+  },
   {
    "date": "2026-12-28",
    "title": "[첨부정정]주요사항보고서(전환사채권발행결정)",
@@ -1151,14 +1158,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-27",
-   130291.0,
-   30505.0,
-   -161147.0,
-   73600.0,
-   0.1542
-  ],
   [
    "2026-11-30",
    -6749.0,
@@ -1310,6 +1309,14 @@
    113398.0,
    67000.0,
    0.1412
+  ],
+  [
+   "2026-12-28",
+   11581.0,
+   15890.0,
+   -19150.0,
+   66600.0,
+   0.1408
   ]
  ],
  "tracked": true

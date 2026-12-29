@@ -47,13 +47,13 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 1228430.0,
-  "per": 4.81,
-  "cns_per": 3.39,
-  "cns_eps": 45205.0,
-  "pbr": 1.65,
-  "dividend_yield": 0.0377,
-  "target": 460000.0,
+  "market_cap_eok": 1209976.0,
+  "per": 4.74,
+  "cns_per": 3.34,
+  "cns_eps": 45103.0,
+  "pbr": 1.62,
+  "dividend_yield": 0.038599999999999995,
+  "target": 456190.0,
   "recomm": 4.0,
   "roe": 0.4226,
   "debt_ratio": 0.2894,
@@ -289,10 +289,6 @@
  "tracked": true,
  "as_of": "2026-12-29",
  "history": [
-  [
-   "2025-12-18",
-   82700.0
-  ],
   [
    "2025-12-19",
    83300.0
@@ -1287,29 +1283,25 @@
   ],
   [
    "2026-12-28",
-   153100.0
+   153000.0
+  ],
+  [
+   "2026-12-29",
+   150600.0
   ]
  ],
  "price": {
-  "close": 153100.0,
-  "r1m": 0.052233676975945054,
-  "r3m": -0.2549878345498784,
-  "pos52": 0.4167741935483871,
+  "close": 150600.0,
+  "r1m": 0.035051546391752675,
+  "r3m": -0.2653658536585366,
+  "pos52": 0.40064516129032257,
   "hi52": 243500.0,
   "lo52": 88500.0,
-  "vol20": 4218099.75,
-  "last_date": "2026-12-28"
+  "vol20": 4155191.7,
+  "last_date": "2026-12-29"
  },
  "disclosures": [],
  "flows": [
-  [
-   "2026-11-27",
-   150503.0,
-   -3806.0,
-   -191137.0,
-   145500.0,
-   0.7461
-  ],
   [
    "2026-11-30",
    -33767.0,
@@ -1461,71 +1453,79 @@
    -257923.0,
    157300.0,
    0.7394
+  ],
+  [
+   "2026-12-28",
+   -674044.0,
+   266702.0,
+   454870.0,
+   153000.0,
+   0.7386
   ]
  ],
  "news": [
   {
    "date": "2026-12-29",
-   "time": "08:19",
-   "title": "[AI MY 증시전망] 코스피, 반도체 부담에 눈치 보기…코스닥은 업종별 차별화",
-   "source": "뉴스핌",
+   "time": "16:06",
+   "title": "코스피, 쿠바 공습,배당락 부담 딛고 '5200선 탈환'…코스닥 3.27%↑",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5BAI%20MY%20%EC%A6%9D%EC%8B%9C%EC%A0%84%EB%A7%9D%5D%20%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EB%B6%80%EB%8B%B4%EC%97%90%20%EB%88%88%EC%B9%98%20%EB%B3%B4%EA%B8%B0%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%20%EC%97%85%EC%A2%85%EB%B3%84%20%EC%B0%A8%EB%B3%84%ED%99%94",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%BF%A0%EB%B0%94%20%EA%B3%B5%EC%8A%B5%2C%EB%B0%B0%EB%8B%B9%EB%9D%BD%20%EB%B6%80%EB%8B%B4%20%EB%94%9B%EA%B3%A0%20%275200%EC%84%A0%20%ED%83%88%ED%99%98%27%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%203.27%25%E2%86%91",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-29",
-   "time": "08:15",
-   "title": "[마켓뷰] 미중 반도체 전운\u001a쿠바 공습…코스피 부담 키우나",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%A7%88%EC%BC%93%EB%B7%B0%5D%20%EB%AF%B8%EC%A4%91%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%A0%84%EC%9A%B4%1A%EC%BF%A0%EB%B0%94%20%EA%B3%B5%EC%8A%B5%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%20%EB%B6%80%EB%8B%B4%20%ED%82%A4%EC%9A%B0%EB%82%98",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-29",
-   "time": "08:08",
-   "title": "[오늘의 투자전략] 코스피 배당락에도 반등 전망…로봇·바이오·보안주 주목",
+   "time": "16:03",
+   "title": "美 쿠바 공습·반도체법 충격 제한적…코스피 1.9%·코스닥 3% 강세",
    "source": "이투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%98%A4%EB%8A%98%EC%9D%98%20%ED%88%AC%EC%9E%90%EC%A0%84%EB%9E%B5%5D%20%EC%BD%94%EC%8A%A4%ED%94%BC%20%EB%B0%B0%EB%8B%B9%EB%9D%BD%EC%97%90%EB%8F%84%20%EB%B0%98%EB%93%B1%20%EC%A0%84%EB%A7%9D%E2%80%A6%EB%A1%9C%EB%B4%87%C2%B7%EB%B0%94%EC%9D%B4%EC%98%A4%C2%B7%EB%B3%B4%EC%95%88%EC%A3%BC%20%EC%A3%BC%EB%AA%A9",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E7%BE%8E%20%EC%BF%A0%EB%B0%94%20%EA%B3%B5%EC%8A%B5%C2%B7%EB%B0%98%EB%8F%84%EC%B2%B4%EB%B2%95%20%EC%B6%A9%EA%B2%A9%20%EC%A0%9C%ED%95%9C%EC%A0%81%E2%80%A6%EC%BD%94%EC%8A%A4%ED%94%BC%201.9%25%C2%B7%EC%BD%94%EC%8A%A4%EB%8B%A5%203%25%20%EA%B0%95%EC%84%B8",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "16:01",
+   "title": "“개미가 끌어올렸다” 쿠바 공격도 배당락도 이겨내고 ‘5230선’ 회복 코스피 [투자360]",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%9C%EA%B0%9C%EB%AF%B8%EA%B0%80%20%EB%81%8C%EC%96%B4%EC%98%AC%EB%A0%B8%EB%8B%A4%E2%80%9D%20%EC%BF%A0%EB%B0%94%20%EA%B3%B5%EA%B2%A9%EB%8F%84%20%EB%B0%B0%EB%8B%B9%EB%9D%BD%EB%8F%84%20%EC%9D%B4%EA%B2%A8%EB%82%B4%EA%B3%A0%20%E2%80%985230%EC%84%A0%E2%80%99%20%ED%9A%8C%EB%B3%B5%20%EC%BD%94%EC%8A%A4%ED%94%BC%20%5B%ED%88%AC%EC%9E%90360%5D",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-29",
-   "time": "08:08",
-   "title": "[증시키워드] 삼성전자 오늘 배당락일?안랩 시총 100위 진입",
+   "time": "16:00",
+   "title": "코스피 2%ㆍ코스닥 3% 강세 마감?배당락·美 쿠바 공격에도 반등",
    "source": "이투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%A6%9D%EC%8B%9C%ED%82%A4%EC%9B%8C%EB%93%9C%5D%20%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EC%98%A4%EB%8A%98%20%EB%B0%B0%EB%8B%B9%EB%9D%BD%EC%9D%BC%3F%EC%95%88%EB%9E%A9%20%EC%8B%9C%EC%B4%9D%20100%EC%9C%84%20%EC%A7%84%EC%9E%85",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%202%25%E3%86%8D%EC%BD%94%EC%8A%A4%EB%8B%A5%203%25%20%EA%B0%95%EC%84%B8%20%EB%A7%88%EA%B0%90%3F%EB%B0%B0%EB%8B%B9%EB%9D%BD%C2%B7%E7%BE%8E%20%EC%BF%A0%EB%B0%94%20%EA%B3%B5%EA%B2%A9%EC%97%90%EB%8F%84%20%EB%B0%98%EB%93%B1",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "16:00",
+   "title": "삼성 ‘싸피’ 취업률 85.2%…정부, 내년 AI 직업훈련 확대한다",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%20%E2%80%98%EC%8B%B8%ED%94%BC%E2%80%99%20%EC%B7%A8%EC%97%85%EB%A5%A0%2085.2%25%E2%80%A6%EC%A0%95%EB%B6%80%2C%20%EB%82%B4%EB%85%84%20AI%20%EC%A7%81%EC%97%85%ED%9B%88%EB%A0%A8%20%ED%99%95%EB%8C%80%ED%95%9C%EB%8B%A4",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-29",
-   "time": "08:05",
-   "title": "실외기 한 대로 냉난방·온수…삼성 'EHS 올인원' 국내 출시",
-   "source": "컨슈머타임스",
+   "time": "15:58",
+   "title": "코스피, 반등하며 5200선 마감…코스닥은 3% 상승",
+   "source": "아시아 경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%8B%A4%EC%99%B8%EA%B8%B0%20%ED%95%9C%20%EB%8C%80%EB%A1%9C%20%EB%83%89%EB%82%9C%EB%B0%A9%C2%B7%EC%98%A8%EC%88%98%E2%80%A6%EC%82%BC%EC%84%B1%20%27EHS%20%EC%98%AC%EC%9D%B8%EC%9B%90%27%20%EA%B5%AD%EB%82%B4%20%EC%B6%9C%EC%8B%9C",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-29",
-   "time": "07:50",
-   "title": "삼성전자, 4Q 영업익 127조 '사상 최대' 전망…내년 매출 1천조 눈앞",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%2C%204Q%20%EC%98%81%EC%97%85%EC%9D%B5%20127%EC%A1%B0%20%27%EC%82%AC%EC%83%81%20%EC%B5%9C%EB%8C%80%27%20%EC%A0%84%EB%A7%9D%E2%80%A6%EB%82%B4%EB%85%84%20%EB%A7%A4%EC%B6%9C%201%EC%B2%9C%EC%A1%B0%20%EB%88%88%EC%95%9E",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EB%B0%98%EB%93%B1%ED%95%98%EB%A9%B0%205200%EC%84%A0%20%EB%A7%88%EA%B0%90%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%203%25%20%EC%83%81%EC%8A%B9",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"

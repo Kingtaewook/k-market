@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-18",
-   1812000.0
-  ],
-  [
    "2025-12-19",
    1850000.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-28",
-   2167000.0
+   2138000.0
+  ],
+  [
+   "2026-12-29",
+   2290000.0
   ]
  ],
  "price": {
-  "close": 2167000.0,
-  "r1m": 0.2672514619883042,
-  "r3m": -0.22162356321839083,
-  "pos52": 0.20842299415923762,
+  "close": 2290000.0,
+  "r1m": 0.3391812865497077,
+  "r3m": -0.18765519687832566,
+  "pos52": 0.24623424531201968,
   "hi52": 4742000.0,
   "lo52": 1489000.0,
-  "vol20": 50556.7,
-  "last_date": "2026-12-28"
+  "vol20": 48695.55,
+  "last_date": "2026-12-29"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 202063.0,
-  "per": 30.88,
-  "pbr": 7.48,
-  "dividend_yield": 0.0034000000000000002,
+  "market_cap_eok": 213532.0,
+  "per": 32.63,
+  "pbr": 7.91,
+  "dividend_yield": 0.0034999999999999996,
   "roe": 0.2683,
   "debt_ratio": 2.0894999999999997,
   "op_margin": 0.1399,
-  "cns_per": 26.41,
+  "cns_per": 27.91,
   "cns_eps": 82054.0,
   "target": 3370588.0,
   "recomm": 4.0
@@ -1074,6 +1074,60 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-29",
+   "time": "15:51",
+   "title": "코스피 외국인 순매수,도 상위20종목",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%8420%EC%A2%85%EB%AA%A9",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "14:08",
+   "title": "오후장 기술적 분석 특징주 A(코스피)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%ED%9B%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20A%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "12:08",
+   "title": "오전장 기술적 분석 특징주 A(코스피)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EC%A0%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20A%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "09:08",
+   "title": "한텍(098070) +6.02%, 에너토크 +4.20%, 디티앤씨 +3.59%, 대한전선 +2.46%, 효성중공업 +2.45%",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%85%8D%28098070%29%20%2B6.02%25%2C%20%EC%97%90%EB%84%88%ED%86%A0%ED%81%AC%20%2B4.20%25%2C%20%EB%94%94%ED%8B%B0%EC%95%A4%EC%94%A8%20%2B3.59%25%2C%20%EB%8C%80%ED%95%9C%EC%A0%84%EC%84%A0%20%2B2.46%25%2C%20%ED%9A%A8%EC%84%B1",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "09:01",
+   "title": "파업 풀고 협상 재개했지만…효성중공업 임단협 연내 타결 불투명",
+   "source": "지디넷코리아",
+   "summary": "효성중공업이 올해 임금 및 단체협약(임단협) 교섭에서 사업부문별 보상금을 기존 제시안보다 300만원씩 올렸으나 부문 간 보상 격차는 그대로 유지한 것으로 확인됐다. 노동조합은 기존 경영성과급에 이어 임단협 타결금까지 차등 지급하는...",
+   "url": "https://n.news.naver.com/mnews/article/092/0002451190",
+   "impact": "중립",
+   "auto": true
+  },
   {
    "date": "2026-12-29",
    "time": "07:07",
@@ -1084,66 +1138,12 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "10:21",
-   "title": "브로드컴 구매약정액 석 달 새 32% 급증…메모리 선점 경쟁 격화",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B8%8C%EB%A1%9C%EB%93%9C%EC%BB%B4%20%EA%B5%AC%EB%A7%A4%EC%95%BD%EC%A0%95%EC%95%A1%20%EC%84%9D%20%EB%8B%AC%20%EC%83%88%2032%25%20%EA%B8%89%EC%A6%9D%E2%80%A6%EB%A9%94%EB%AA%A8%EB%A6%AC%20%EC%84%A0%EC%A0%90%20%EA%B2%BD%EC%9F%81%20%EA%B2%A9%ED%99%94",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "10:21",
-   "title": "한은 세종 이전 추진…국가신용등급 하락 우려 확산",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EC%9D%80%20%EC%84%B8%EC%A2%85%20%EC%9D%B4%EC%A0%84%20%EC%B6%94%EC%A7%84%E2%80%A6%EA%B5%AD%EA%B0%80%EC%8B%A0%EC%9A%A9%EB%93%B1%EA%B8%89%20%ED%95%98%EB%9D%BD%20%EC%9A%B0%EB%A0%A4%20%ED%99%95%EC%82%B0",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "22:00",
-   "title": "\"내년 '만스피' 간다\" 반전 전망에…\"숫자 장사\" 개미들 분통 [분석+]",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%22%EB%82%B4%EB%85%84%20%27%EB%A7%8C%EC%8A%A4%ED%94%BC%27%20%EA%B0%84%EB%8B%A4%22%20%EB%B0%98%EC%A0%84%20%EC%A0%84%EB%A7%9D%EC%97%90%E2%80%A6%22%EC%88%AB%EC%9E%90%20%EC%9E%A5%EC%82%AC%22%20%EA%B0%9C%EB%AF%B8%EB%93%A4%20%EB%B6%84%ED%86%B5%20%5B%EB%B6%84%EC%84%9D%2B%5D",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "17:55",
-   "title": "효성 자회사 진흥기업, 경영권 매각에 장마감 후 10%대 급등 [이런국장...",
-   "source": "서울경제",
-   "summary": "코스피 상장사 진흥기업(002780)의 주가가 정규장 마감 이후 10% 넘게 뛰었다. 모회사인 효성중공업(298040)이 보유 지분 전량을 매각하기로 결정했다는 소식이 전해지면서 새 주인을 둘러싼 기대감이 주가를 밀어올린 것으로 풀이된다. 23일...",
-   "url": "https://n.news.naver.com/mnews/article/011/0004696037",
-   "impact": "긍정",
-   "auto": true
-  },
-  {
-   "date": "2026-12-23",
-   "time": "16:51",
-   "title": "전력기기:PJM 용량 경매: 재확인된 전력 인프라 투자 필요성",
-   "source": "한국투자증권",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A0%84%EB%A0%A5%EA%B8%B0%EA%B8%B0%3APJM%20%EC%9A%A9%EB%9F%89%20%EA%B2%BD%EB%A7%A4%3A%20%EC%9E%AC%ED%99%95%EC%9D%B8%EB%90%9C%20%EC%A0%84%EB%A0%A5%20%EC%9D%B8%ED%94%84%EB%9D%BC%20%ED%88%AC%EC%9E%90%20%ED%95%84%EC%9A%94%EC%84%B1",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "298040",
  "name": "효성중공업",
  "market": "KOSPI",
- "as_of": "2026-12-28",
+ "as_of": "2026-12-29",
  "disclosures": [
   {
    "date": "2026-12-22",
@@ -1177,14 +1177,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-27",
-   10619.0,
-   3121.0,
-   -13719.0,
-   1710000.0,
-   0.2531
-  ],
   [
    "2026-11-30",
    14272.0,
@@ -1336,6 +1328,14 @@
    2928.0,
    2193000.0,
    0.2591
+  ],
+  [
+   "2026-12-28",
+   2876.0,
+   -958.0,
+   -1685.0,
+   2138000.0,
+   0.2595
   ]
  ],
  "tracked": true

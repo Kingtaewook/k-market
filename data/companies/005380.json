@@ -47,12 +47,12 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 632781.0,
-  "per": 10.87,
-  "cns_per": 9.47,
-  "cns_eps": 32853.0,
-  "pbr": 0.7,
-  "dividend_yield": 0.030600000000000002,
+  "market_cap_eok": 646006.0,
+  "per": 11.09,
+  "cns_per": 9.67,
+  "cns_eps": 32842.0,
+  "pbr": 0.72,
+  "dividend_yield": 0.0322,
   "target": 473333.0,
   "recomm": 4.0,
   "roe": 0.0661,
@@ -289,10 +289,6 @@
  "tracked": true,
  "as_of": "2026-12-29",
  "history": [
-  [
-   "2025-12-18",
-   282500.0
-  ],
   [
    "2025-12-19",
    288500.0
@@ -1287,18 +1283,22 @@
   ],
   [
    "2026-12-28",
-   311000.0
+   307500.0
+  ],
+  [
+   "2026-12-29",
+   317500.0
   ]
  ],
  "price": {
-  "close": 311000.0,
-  "r1m": 0.14972273567467642,
-  "r3m": -0.12146892655367236,
-  "pos52": 0.12995391705069123,
+  "close": 317500.0,
+  "r1m": 0.17375231053604434,
+  "r3m": -0.09415121255349501,
+  "pos52": 0.14193548387096774,
   "hi52": 783000.0,
   "lo52": 240500.0,
-  "vol20": 728738.35,
-  "last_date": "2026-12-28"
+  "vol20": 724020.95,
+  "last_date": "2026-12-29"
  },
  "disclosures": [
   {
@@ -1309,14 +1309,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-27",
-   24158.0,
-   44362.0,
-   -66747.0,
-   270500.0,
-   0.2368
-  ],
   [
    "2026-11-30",
    49942.0,
@@ -1468,72 +1460,81 @@
    -76707.0,
    326000.0,
    0.2369
+  ],
+  [
+   "2026-12-28",
+   -15547.0,
+   71194.0,
+   -41163.0,
+   307500.0,
+   0.2366
   ]
  ],
  "news": [
   {
    "date": "2026-12-29",
-   "time": "08:18",
-   "title": "中 전기차 캐나다 상륙…현대차·기아 '북미 방어선' 위협",
-   "source": "뉴스핌",
+   "time": "16:01",
+   "title": "현대차그룹, 10대 시장 중 6곳서 중국에 밀려…\"2~3년이 고비다\"",
+   "source": "한국경제",
+   "summary": "현대자동차그룹이 세계 10대 자동차 시장 중 6곳에서 중국 자동차 업체에 밀리는 것으로 나타났다. 대부분 최근 1~2년 새 추월당했다. 100% 넘는 관세 장벽을 친 시장과 중국 브랜드가 아직 진출하지 않은 곳 등을 빼면 사실상 대부분...",
+   "url": "https://n.news.naver.com/mnews/article/015/0005370969",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-29",
+   "time": "16:01",
+   "title": "“개미가 끌어올렸다” 쿠바 공격도 배당락도 이겨내고 ‘5230선’ 회복 코스피 [투자360]",
+   "source": "헤럴드경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E4%B8%AD%20%EC%A0%84%EA%B8%B0%EC%B0%A8%20%EC%BA%90%EB%82%98%EB%8B%A4%20%EC%83%81%EB%A5%99%E2%80%A6%ED%98%84%EB%8C%80%EC%B0%A8%C2%B7%EA%B8%B0%EC%95%84%20%27%EB%B6%81%EB%AF%B8%20%EB%B0%A9%EC%96%B4%EC%84%A0%27%20%EC%9C%84%ED%98%91",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%9C%EA%B0%9C%EB%AF%B8%EA%B0%80%20%EB%81%8C%EC%96%B4%EC%98%AC%EB%A0%B8%EB%8B%A4%E2%80%9D%20%EC%BF%A0%EB%B0%94%20%EA%B3%B5%EA%B2%A9%EB%8F%84%20%EB%B0%B0%EB%8B%B9%EB%9D%BD%EB%8F%84%20%EC%9D%B4%EA%B2%A8%EB%82%B4%EA%B3%A0%20%E2%80%985230%EC%84%A0%E2%80%99%20%ED%9A%8C%EB%B3%B5%20%EC%BD%94%EC%8A%A4%ED%94%BC%20%5B%ED%88%AC%EC%9E%90360%5D",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-29",
-   "time": "08:05",
-   "title": "다시 뛰는 전기차, 넓어진 선택지…2026 자동차업계 결산",
-   "source": "컨슈머타임스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%8B%A4%EC%8B%9C%20%EB%9B%B0%EB%8A%94%20%EC%A0%84%EA%B8%B0%EC%B0%A8%2C%20%EB%84%93%EC%96%B4%EC%A7%84%20%EC%84%A0%ED%83%9D%EC%A7%80%E2%80%A62026%20%EC%9E%90%EB%8F%99%EC%B0%A8%EC%97%85%EA%B3%84%20%EA%B2%B0%EC%82%B0",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-29",
-   "time": "08:00",
-   "title": "현대모비스·트랜시스 새 수장, CES서 첫 행보…로봇·전동화 고객 넓힌다",
-   "source": "딜사이트",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%98%84%EB%8C%80%EB%AA%A8%EB%B9%84%EC%8A%A4%C2%B7%ED%8A%B8%EB%9E%9C%EC%8B%9C%EC%8A%A4%20%EC%83%88%20%EC%88%98%EC%9E%A5%2C%20CES%EC%84%9C%20%EC%B2%AB%20%ED%96%89%EB%B3%B4%E2%80%A6%EB%A1%9C%EB%B4%87%C2%B7%EC%A0%84%EB%8F%99%ED%99%94%20%EA%B3%A0%EA%B0%9D%20%EB%84%93%ED%9E%8C%EB%8B%A4",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-29",
-   "time": "07:41",
-   "title": "[전날 애프터마켓] 대형주 추가 하락?SK하닉·현대차 5% 넘게 ‘뚝’",
+   "time": "16:00",
+   "title": "코스피 2%ㆍ코스닥 3% 강세 마감?배당락·美 쿠바 공격에도 반등",
    "source": "이투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%A0%84%EB%82%A0%20%EC%95%A0%ED%94%84%ED%84%B0%EB%A7%88%EC%BC%93%5D%20%EB%8C%80%ED%98%95%EC%A3%BC%20%EC%B6%94%EA%B0%80%20%ED%95%98%EB%9D%BD%3FSK%ED%95%98%EB%8B%89%C2%B7%ED%98%84%EB%8C%80%EC%B0%A8%205%25%20%EB%84%98%EA%B2%8C%20%E2%80%98%EB%9A%9D%E2%80%99",
-   "impact": "주의",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%202%25%E3%86%8D%EC%BD%94%EC%8A%A4%EB%8B%A5%203%25%20%EA%B0%95%EC%84%B8%20%EB%A7%88%EA%B0%90%3F%EB%B0%B0%EB%8B%B9%EB%9D%BD%C2%B7%E7%BE%8E%20%EC%BF%A0%EB%B0%94%20%EA%B3%B5%EA%B2%A9%EC%97%90%EB%8F%84%20%EB%B0%98%EB%93%B1",
+   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-29",
-   "time": "07:00",
-   "title": "실적 우려에 꺾인 현대차…반등 열쇠는 '로봇·SDV'",
-   "source": "뉴시스",
-   "summary": "'아틀라스 효과'를 타고 올랐던 현대차가 4분기 실적 부진 전망과 차익실현 매물에 밀려 하락하면서 내년 주가 향배에 관심이 쏠리고 있다. 29일 한국거래소에 따르면 전일 현대차는 1만5500원(4.75%) 내린 31만1000원에 거래를 마쳤다. 주가를...",
-   "url": "https://n.news.naver.com/mnews/article/003/0014411144",
-   "impact": "주의",
-   "auto": true
+   "time": "15:57",
+   "title": "개인 매수에 5200 회복한 코스피…코스닥도 3%대↑",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B0%9C%EC%9D%B8%20%EB%A7%A4%EC%88%98%EC%97%90%205200%20%ED%9A%8C%EB%B3%B5%ED%95%9C%20%EC%BD%94%EC%8A%A4%ED%94%BC%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EB%8F%84%203%25%EB%8C%80%E2%86%91",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
   },
   {
    "date": "2026-12-29",
-   "time": "06:05",
-   "title": "현대차, 美 충돌 안전평가 3년 연속 최다 수상",
-   "source": "세계일보",
-   "summary": "18개 차종 중 17종 ‘최고 등급’ 까다로워진 평가 기준에도 두각 전기·내연차 모두 안전성 합격점 현대자동차그룹이 미국의 대표적인 충돌 안전 평가에서 3년 연속 최다 수상 기록을 세우며 높은 안전성을 인정받았다. 현대차그룹은 28일...",
-   "url": "https://n.news.naver.com/mnews/article/022/0004186516",
+   "time": "15:40",
+   "title": "“마약김밥은 길 안내, 음주단속 회피는 거절”…맥락으로 위험 요청 거른다",
+   "source": "서울경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%9C%EB%A7%88%EC%95%BD%EA%B9%80%EB%B0%A5%EC%9D%80%20%EA%B8%B8%20%EC%95%88%EB%82%B4%2C%20%EC%9D%8C%EC%A3%BC%EB%8B%A8%EC%86%8D%20%ED%9A%8C%ED%94%BC%EB%8A%94%20%EA%B1%B0%EC%A0%88%E2%80%9D%E2%80%A6%EB%A7%A5%EB%9D%BD%EC%9C%BC%EB%A1%9C%20%EC%9C%84%ED%97%98%20%EC%9A%94%EC%B2%AD%20%EA%B1%B0%EB%A5%B8%EB%8B%A4",
    "impact": "중립",
-   "auto": true
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "15:13",
+   "title": "11월 수출 95%가 폴스타…르노코리아, 신차 공백에 위탁생산 의존 심화",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=11%EC%9B%94%20%EC%88%98%EC%B6%9C%2095%25%EA%B0%80%20%ED%8F%B4%EC%8A%A4%ED%83%80%E2%80%A6%EB%A5%B4%EB%85%B8%EC%BD%94%EB%A6%AC%EC%95%84%2C%20%EC%8B%A0%EC%B0%A8%20%EA%B3%B5%EB%B0%B1%EC%97%90%20%EC%9C%84%ED%83%81%EC%83%9D%EC%82%B0%20%EC%9D%98%EC%A1%B4%20%EC%8B%AC%ED%99%94",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
   }
  ]
 }

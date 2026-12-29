@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-18",
-   114100.0
-  ],
-  [
    "2025-12-19",
    116400.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-28",
-   74500.0
+   75000.0
+  ],
+  [
+   "2026-12-29",
+   75600.0
   ]
  ],
  "price": {
-  "close": 74500.0,
-  "r1m": -0.10240963855421692,
-  "r3m": 0.0013440860215054862,
-  "pos52": 0.18664047151277013,
+  "close": 75600.0,
+  "r1m": -0.08915662650602407,
+  "r3m": 0.032786885245901676,
+  "pos52": 0.2082514734774067,
   "hi52": 115900.0,
   "lo52": 65000.0,
-  "vol20": 220714.05,
-  "last_date": "2026-12-28"
+  "vol20": 203721.3,
+  "last_date": "2026-12-29"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 54844.0,
-  "per": 25.6,
-  "pbr": 2.33,
+  "market_cap_eok": 55654.0,
+  "per": 25.98,
+  "pbr": 2.36,
   "dividend_yield": 0.008100000000000001,
   "roe": 0.10220000000000001,
   "debt_ratio": 0.3369,
   "op_margin": 0.055,
-  "cns_per": 36.94,
+  "cns_per": 37.48,
   "cns_eps": 2017.0,
   "target": 117500.0,
   "recomm": 4.0
@@ -1074,6 +1074,49 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-29",
+   "time": "15:54",
+   "title": "지아이이노, 유한양행에 3종 추가 LO…GI-301 연계 수익배분 구조",
+   "source": "블로터",
+   "summary": "지아이이노베이션이 알레르기 치료제 후보물질 3종의 개발·상업화 권리를 유한양행에 넘기면서도 후속 재라이선스 수익에 참여할 조건을 마련했다. GI-301과 신규 후보 3종을 함께 다른 제약사에 넘기면 지아이이노베이션은 네 자산에서...",
+   "url": "https://n.news.naver.com/mnews/article/293/0000095548",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-29",
+   "time": "11:39",
+   "title": "장명호 지아이이노베이션 대표 “약 두 개 효과를 하나로…차세대 알레르기 신약 도전”",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9E%A5%EB%AA%85%ED%98%B8%20%EC%A7%80%EC%95%84%EC%9D%B4%EC%9D%B4%EB%85%B8%EB%B2%A0%EC%9D%B4%EC%85%98%20%EB%8C%80%ED%91%9C%20%E2%80%9C%EC%95%BD%20%EB%91%90%20%EA%B0%9C%20%ED%9A%A8%EA%B3%BC%EB%A5%BC%20%ED%95%98%EB%82%98%EB%A1%9C%E2%80%A6%EC%B0%A8%EC%84%B8%EB%8C%80%20%EC%95%8C%EB%A0%88%EB%A5%B4%EA%B8%B0%20%EC%8B%A0%EC%95%BD%20%EB%8F%84%EC%A0%84%E2%80%9D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "10:24",
+   "title": "지아이이노베이션 유한양행에 알레르기 신약 3종 기술이전",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A7%80%EC%95%84%EC%9D%B4%EC%9D%B4%EB%85%B8%EB%B2%A0%EC%9D%B4%EC%85%98%20%EC%9C%A0%ED%95%9C%EC%96%91%ED%96%89%EC%97%90%20%EC%95%8C%EB%A0%88%EB%A5%B4%EA%B8%B0%20%EC%8B%A0%EC%95%BD%203%EC%A2%85%20%EA%B8%B0%EC%88%A0%EC%9D%B4%EC%A0%84",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "10:19",
+   "title": "유한양행, 알레르기 신약 키운다…5035억 기술도입",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9C%A0%ED%95%9C%EC%96%91%ED%96%89%2C%20%EC%95%8C%EB%A0%88%EB%A5%B4%EA%B8%B0%20%EC%8B%A0%EC%95%BD%20%ED%82%A4%EC%9A%B4%EB%8B%A4%E2%80%A65035%EC%96%B5%20%EA%B8%B0%EC%88%A0%EB%8F%84%EC%9E%85",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-28",
    "time": null,
@@ -1094,55 +1137,12 @@
    "url": "https://n.news.naver.com/mnews/article/031/0001087632",
    "impact": "중립",
    "auto": true
-  },
-  {
-   "date": "2026-12-28",
-   "time": "19:26",
-   "title": "지아이이노베이션, 유한양행에 알레르기치료제 후보 기술이전",
-   "source": "이데일리",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A7%80%EC%95%84%EC%9D%B4%EC%9D%B4%EB%85%B8%EB%B2%A0%EC%9D%B4%EC%85%98%2C%20%EC%9C%A0%ED%95%9C%EC%96%91%ED%96%89%EC%97%90%20%EC%95%8C%EB%A0%88%EB%A5%B4%EA%B8%B0%EC%B9%98%EB%A3%8C%EC%A0%9C%20%ED%9B%84%EB%B3%B4%20%EA%B8%B0%EC%88%A0%EC%9D%B4%EC%A0%84",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-28",
-   "time": "19:24",
-   "title": "지아이이노베이션, 유한양행에 5035억 규모 알레르기 신약 기술이전",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A7%80%EC%95%84%EC%9D%B4%EC%9D%B4%EB%85%B8%EB%B2%A0%EC%9D%B4%EC%85%98%2C%20%EC%9C%A0%ED%95%9C%EC%96%91%ED%96%89%EC%97%90%205035%EC%96%B5%20%EA%B7%9C%EB%AA%A8%20%EC%95%8C%EB%A0%88%EB%A5%B4%EA%B8%B0%20%EC%8B%A0%EC%95%BD%20%EA%B8%B0%EC%88%A0%EC%9D%B4%EC%A0%84",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-28",
-   "time": "19:21",
-   "title": "지아이이노베이션, 유한양행에 알레르기 신약 기술이전",
-   "source": "비즈워치",
-   "summary": "지아이이노베이션이 유한양행에 차세대 알레르기 치료제 후보물질 3종을 기술이전했다. 지난 2020년 양사가 1조4000억원 규모의 알레르기 치료제(GI-301) 기술이전 계약을 체결한 데 이어 6년 만이다. GI-301이 글로벌 임상 2상에 진입한 가운데...",
-   "url": "https://n.news.naver.com/mnews/article/648/0000053850",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-28",
-   "time": "19:15",
-   "title": "유한양행, 지아이이노베이션 알레르기 신약후보 3종 도입…총 5035억원 규모",
-   "source": "매일경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9C%A0%ED%95%9C%EC%96%91%ED%96%89%2C%20%EC%A7%80%EC%95%84%EC%9D%B4%EC%9D%B4%EB%85%B8%EB%B2%A0%EC%9D%B4%EC%85%98%20%EC%95%8C%EB%A0%88%EB%A5%B4%EA%B8%B0%20%EC%8B%A0%EC%95%BD%ED%9B%84%EB%B3%B4%203%EC%A2%85%20%EB%8F%84%EC%9E%85%E2%80%A6%EC%B4%9D%205035%EC%96%B5%EC%9B%90%20%EA%B7%9C%EB%AA%A8",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "000100",
  "name": "유한양행",
  "market": "KOSPI",
- "as_of": "2026-12-28",
+ "as_of": "2026-12-29",
  "disclosures": [
   {
    "date": "2026-12-28",
@@ -1152,14 +1152,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-27",
-   9193.0,
-   -14409.0,
-   7185.0,
-   83000.0,
-   0.2162
-  ],
   [
    "2026-11-30",
    -32322.0,
@@ -1311,6 +1303,14 @@
    81029.0,
    74000.0,
    0.2091
+  ],
+  [
+   "2026-12-28",
+   30200.0,
+   22208.0,
+   -51538.0,
+   75000.0,
+   0.20980000000000001
   ]
  ],
  "tracked": true

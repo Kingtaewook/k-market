@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-18",
-   173571.0
-  ],
-  [
    "2025-12-19",
    175859.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-28",
-   222000.0
+   219500.0
+  ],
+  [
+   "2026-12-29",
+   223500.0
   ]
  ],
  "price": {
-  "close": 222000.0,
-  "r1m": 0.004524886877828038,
-  "r3m": 0.2478920741989883,
-  "pos52": 0.7864361438620826,
+  "close": 223500.0,
+  "r1m": 0.011312217194570096,
+  "r3m": 0.24860335195530725,
+  "pos52": 0.8050133756068563,
   "hi52": 239244.0,
   "lo52": 158500.0,
-  "vol20": 492240.65,
-  "last_date": "2026-12-28"
+  "vol20": 480981.9,
+  "last_date": "2026-12-29"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 515327.0,
-  "per": 39.95,
-  "pbr": 2.92,
-  "dividend_yield": 0.0034000000000000002,
+  "market_cap_eok": 519969.0,
+  "per": 40.31,
+  "pbr": 2.94,
+  "dividend_yield": 0.0032,
   "roe": 0.0776,
   "debt_ratio": 0.3118,
   "op_margin": 0.33340000000000003,
-  "cns_per": 38.79,
+  "cns_per": 39.14,
   "cns_eps": 5723.0,
   "target": 296316.0,
   "recomm": 4.0
@@ -1076,73 +1076,74 @@
  "news": [
   {
    "date": "2026-12-29",
-   "time": "06:00",
-   "title": "내년 의약품\u001a의료기기 수출 증가폭 '절반'…\"국산화 등 필요\"",
-   "source": "연합뉴스",
+   "time": "16:01",
+   "title": "“개미가 끌어올렸다” 쿠바 공격도 배당락도 이겨내고 ‘5230선’ 회복 코스피 [투자360]",
+   "source": "헤럴드경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%82%B4%EB%85%84%20%EC%9D%98%EC%95%BD%ED%92%88%1A%EC%9D%98%EB%A3%8C%EA%B8%B0%EA%B8%B0%20%EC%88%98%EC%B6%9C%20%EC%A6%9D%EA%B0%80%ED%8F%AD%20%27%EC%A0%88%EB%B0%98%27%E2%80%A6%22%EA%B5%AD%EC%82%B0%ED%99%94%20%EB%93%B1%20%ED%95%84%EC%9A%94%22",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%9C%EA%B0%9C%EB%AF%B8%EA%B0%80%20%EB%81%8C%EC%96%B4%EC%98%AC%EB%A0%B8%EB%8B%A4%E2%80%9D%20%EC%BF%A0%EB%B0%94%20%EA%B3%B5%EA%B2%A9%EB%8F%84%20%EB%B0%B0%EB%8B%B9%EB%9D%BD%EB%8F%84%20%EC%9D%B4%EA%B2%A8%EB%82%B4%EA%B3%A0%20%E2%80%985230%EC%84%A0%E2%80%99%20%ED%9A%8C%EB%B3%B5%20%EC%BD%94%EC%8A%A4%ED%94%BC%20%5B%ED%88%AC%EC%9E%90360%5D",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-29",
-   "time": "05:00",
-   "title": "빅파마 약 만들던 셀트리온, ‘매출 5조’ 눈앞…운명 바꾼 한 수",
-   "source": "중앙일보",
-   "summary": "2002년 바다를 메운 허허벌판에 컨테이너 한 대가 놓였다. 지금의 인천 송도 셀트리온 부지다. 중고 가구로 채워진 가설 사무실에서 출발한 회사는 올해 연매출 5조원을 눈앞에 두고 있다. 28일 금융정보업체 에프앤가이드에 따르면 올해...",
-   "url": "https://n.news.naver.com/mnews/article/025/0003575810",
+   "time": "15:31",
+   "title": "셀트리온, 자가면역질환 신약 韓·美 임상 신청…신약 5종 개발 본격화",
+   "source": "매일경제",
+   "summary": "중증근무력증 치료제 개발 투여 간격 늘려 편의성 개선 항암제서 자가면역질환 확장 셀트리온이 자가면역질환 신약 후보물질의 임상을 한국과 미국에서 한다. 항체약물접합체(ADC)와 다중항체에 이어 자가면역질환 치료제로 신약 개발 영역을...",
+   "url": "https://n.news.naver.com/mnews/article/009/0005784147",
    "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-12-28",
-   "time": "18:35",
-   "title": "28일, 기관 거래소에서 SK하이닉스(-3.74%), 삼성전자(-2.72%) 등 순매수",
-   "source": "한국경제신문",
+   "date": "2026-12-29",
+   "time": "14:31",
+   "title": "KLPGA투어 2027시즌 역대 최대 규모..30개 대회에 총상금 368억 원",
+   "source": "헤럴드경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=28%EC%9D%BC%2C%20%EA%B8%B0%EA%B4%80%20%EA%B1%B0%EB%9E%98%EC%86%8C%EC%97%90%EC%84%9C%20SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%28-3.74%25%29%2C%20%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%28-2.72%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EC%88%98",
+   "url": "https://search.naver.com/search.naver?where=news&query=KLPGA%ED%88%AC%EC%96%B4%202027%EC%8B%9C%EC%A6%8C%20%EC%97%AD%EB%8C%80%20%EC%B5%9C%EB%8C%80%20%EA%B7%9C%EB%AA%A8..30%EA%B0%9C%20%EB%8C%80%ED%9A%8C%EC%97%90%20%EC%B4%9D%EC%83%81%EA%B8%88%20368%EC%96%B5%20%EC%9B%90",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-28",
-   "time": "18:35",
-   "title": "28일, 거래소 외국인 순매수상위에 전기,전자 업종 6종목",
-   "source": "한국경제신문",
+   "date": "2026-12-29",
+   "time": "14:11",
+   "title": "셀트리온, 'CT-P77' 한·미 IND 제출…신약 5종 임상 진입",
+   "source": "컨슈머타임스",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=28%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EC%88%98%EC%83%81%EC%9C%84%EC%97%90%20%EC%A0%84%EA%B8%B0%2C%EC%A0%84%EC%9E%90%20%EC%97%85%EC%A2%85%206%EC%A2%85%EB%AA%A9",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%85%80%ED%8A%B8%EB%A6%AC%EC%98%A8%2C%20%27CT-P77%27%20%ED%95%9C%C2%B7%EB%AF%B8%20IND%20%EC%A0%9C%EC%B6%9C%E2%80%A6%EC%8B%A0%EC%95%BD%205%EC%A2%85%20%EC%9E%84%EC%83%81%20%EC%A7%84%EC%9E%85",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "13:19",
+   "title": "KLPGA 2027시즌 30개 대회…총상금 368억원 역대 최대",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=KLPGA%202027%EC%8B%9C%EC%A6%8C%2030%EA%B0%9C%20%EB%8C%80%ED%9A%8C%E2%80%A6%EC%B4%9D%EC%83%81%EA%B8%88%20368%EC%96%B5%EC%9B%90%20%EC%97%AD%EB%8C%80%20%EC%B5%9C%EB%8C%80",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-28",
-   "time": "18:00",
-   "title": "'집 나간 외국인 1월까지 못 기다려'…돈 버는 개미는 달랐다",
-   "source": "한국경제신문",
+   "date": "2026-12-29",
+   "time": "13:02",
+   "title": "1억원 이상 매도체결 상위 20 종목(코스피)",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%27%EC%A7%91%20%EB%82%98%EA%B0%84%20%EC%99%B8%EA%B5%AD%EC%9D%B8%201%EC%9B%94%EA%B9%8C%EC%A7%80%20%EB%AA%BB%20%EA%B8%B0%EB%8B%A4%EB%A0%A4%27%E2%80%A6%EB%8F%88%20%EB%B2%84%EB%8A%94%20%EA%B0%9C%EB%AF%B8%EB%8A%94%20%EB%8B%AC%EB%9E%90%EB%8B%A4",
+   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EB%8F%84%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-28",
-   "time": "17:56",
-   "title": "고형암에 혈액암까지…셀트리온, 日 항암제시장 확장",
-   "source": "서울경제",
-   "summary": "셀트리온(068270)이 일본에서 유방암·대장암 등 고형암에 이어 혈액암까지 항암제 사업 영역을 확대한다. 기존 고형암 치료제로 확보한 시장 지배력을 바탕으로 현지 혈액암 치료제 시장 공략에 속도를 낼 방침이다. 셀트리온은 일본...",
-   "url": "https://n.news.naver.com/mnews/article/011/0004697271",
-   "impact": "중립",
-   "auto": true
   }
  ],
  "code": "068270",
  "name": "셀트리온",
  "market": "KOSPI",
- "as_of": "2026-12-28",
+ "as_of": "2026-12-29",
  "disclosures": [
   {
    "date": "2026-12-14",
@@ -1176,14 +1177,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-27",
-   36212.0,
-   27907.0,
-   -64545.0,
-   221000.0,
-   0.2581
-  ],
   [
    "2026-11-30",
    96479.0,
@@ -1335,6 +1328,14 @@
    -13996.0,
    212000.0,
    0.263
+  ],
+  [
+   "2026-12-28",
+   191464.0,
+   250559.0,
+   -424401.0,
+   219500.0,
+   0.2642
   ]
  ],
  "tracked": true
