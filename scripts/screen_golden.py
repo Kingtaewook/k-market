@@ -24,6 +24,17 @@
   spac      종목명에 스팩·SPAC 포함 · jeomsang 최근 일봉이 점상한가(시=고=저=종, 전일 대비 +25%↑)
   day_amt   당일(최근 거래일) 거래대금 (원) · day_amt_src live|market_all · amt1000 ≥ 1,000억 원
   pos52 52주 위치(0~1) · hi52 52주 고가(원) · hi52_flag "break"(돌파, pos52≥0.995 또는 종가≥hi52) | "near"(근접, ≥0.95) | null
+
+황돌매 2단계 · 5분 거래대금 하한 (v58 · 2026-12-29)
+  음봉의달인 「황금봉 돌파 매매」 — 5분봉 황금봉이 확정된 뒤 그 봉의 고가(h)를 이후 봉이 상향 돌파하면
+  '돌파 확인'(2차), 반대로 저가(l)를 깨면 무효.
+  h · l       봉 고가·저가(원) — 기존 1분봉 묶기 방식 그대로(1분 종가 기준, 1분 이내 오차)
+  breakout    최신 5분봉 황금봉 뒤 처음 일어난 사건 — "breakout"(고가 > h) | "invalid"(저가 < l) | null
+  breakout_at 사건이 난 봉 시각(YYYYMMDDHHMM) · breakout_c 그 봉 종가 · breakout_amt 그 봉 5분 거래대금(원)
+  amt5_ok     tf="5" 행의 봉 거래대금 ≥ AMT5_MIN(기본 50억 원)
+  AMT5_MIN    5분봉 거래대금 하한 기본 50억 원 — 알림(check.sh)과 같은 값, 바꾸려면 이 상수 하나만.
+  최상위 hwangdol — 황돌매 집계(strict · strict_amt · breakout · invalid)
+
 실행: python scripts/screen_golden.py                # 장중에도 돌 수 있음(오늘 봉은 미완성 표시)
       G_MODE=close python scripts/screen_golden.py   # 장 마감 뒤: 일봉 확정
 
@@ -83,6 +94,11 @@ HI52_NEAR = 0.95                        # 52주 신고가 근접: pos52 ≥ 0.95
 JEOM_CHG = 0.25                         # 점상한가: 전일 종가 대비 +25% 이상 (상한가 +30% 잠금을 보수적으로)
 SPAC_RE = re.compile(r"스팩|spac", re.I)
 
+# ---------------------------------------------------------------- 황돌매 2단계 · 5분 거래대금 하한 (v58, 2026-12-29)
+# 음봉의달인 「황금봉 돌파 매매」 — 5분봉 황금봉이 확정된 뒤 그 봉 고가(h)를 이후 봉이 넘으면 돌파 확인,
+# 저가(l)를 깨면 무효. 5분봉 거래대금 하한은 기본 50억 원(분석 근거 50~100억) — 바꿀 때는 이 상수 하나만.
+AMT5_MIN = int(os.environ.get("G_AMT5_MIN", str(5_000_000_000)))   # 50억 원
+
 
 # ---------------------------------------------------------------- 1분봉 → 5분·60분봉
 def minutes(code):
@@ -128,8 +144,9 @@ def bars(mins, size):
 
 def golden(bars_, tf):
     """황금봉 판정 — 최근 WINDOW[tf]봉 안에서 느슨한 기준을 넘은 봉을 모아
-    가장 최근 봉 한 줄 + 그 안에서 몇 번 나왔는지(n)를 돌려준다."""
-    hits, last = [], len(bars_) - 1
+    가장 최근 봉 한 줄 + 그 안에서 몇 번 나왔는지(n)를 돌려준다.
+    봉 고가·저가(h·l)도 함께 남기고, 5분봉이면 그 뒤의 고가 돌파/저가 이탈(breakout)까지 붙인다."""
+    hits, last, hit_i = [], len(bars_) - 1, None
     lo = max(1, last - WINDOW[tf] + 1)
     for i in range(lo, len(bars_)):
         b, p = bars_[i], bars_[i - 1]
@@ -138,14 +155,32 @@ def golden(bars_, tf):
         vx = b["v"] / p["v"]
         rise = (b["c"] / b["o"] - 1) * 100
         if vx >= LOOSE["vx"] and rise >= LOOSE["rise"]:
-            hits.append({"bar": b["k"], "ago": last - i, "c": b["c"],
+            hits.append({"bar": b["k"], "ago": last - i, "c": b["c"], "h": b["h"], "l": b["l"],
                          "vx": round(vx, 2), "rise": round(rise, 2),
                          "amt": round((b["o"] + b["h"] + b["l"] + b["c"]) / 4 * b["v"])})
+            hit_i = i
     if not hits:
         return None
     h = hits[-1]
     h.update({"tf": tf, "n": len(hits)})
+    if tf == "5":
+        h.update(breakout_state(bars_, hit_i, h["h"], h["l"]))
     return h
+
+
+def breakout_state(bars_, idx, hi, lo):
+    """5분봉 황금봉(bars_[idx]) 뒤의 봉을 차례로 보며 **처음** 일어난 사건을 판정한다.
+    돌파 = 이후 봉의 고가 > 황금봉 고가(hi)   ·   무효 = 이후 봉의 저가 < 황금봉 저가(lo)
+    같은 봉에서 둘 다면 종가가 hi 위일 때만 돌파, 아니면 무효. 아직 아무 일도 없으면 모두 None.
+    (돌파가 = hi · 무효가 = lo)"""
+    for b in bars_[idx + 1:]:
+        up, down = b["h"] > hi, b["l"] < lo
+        if not (up or down):
+            continue
+        state = "breakout" if (up and not down) or (up and down and b["c"] > hi) else "invalid"
+        amt = round((b["o"] + b["h"] + b["l"] + b["c"]) / 4 * b["v"])
+        return {"breakout": state, "breakout_at": b["k"], "breakout_c": b["c"], "breakout_amt": amt}
+    return {"breakout": None, "breakout_at": None, "breakout_c": None, "breakout_amt": None}
 
 
 # ---------------------------------------------------------------- 종목 하나
@@ -363,12 +398,18 @@ def attach_filters(doc, ctx):
             flag = "near"
         h["hi52_flag"] = flag
 
+        # 5분봉 거래대금 하한(황돌매) — tf="5" 행에만 붙인다
+        if h.get("tf") == "5":
+            a5 = _finite(h.get("amt"))
+            h["amt5_ok"] = a5 is not None and a5 >= AMT5_MIN
+
     doc["filters"] = {
         "warn_excl": list(WARN_EXCL), "warn_tag_only": list(WARN_TAG_ONLY),
         "spac": "종목명에 스팩 또는 SPAC(대소문자 무관)",
         "jeomsang": f"최근 거래일 일봉 시가=고가=저가=종가 이고 전일 종가 대비 +{int(JEOM_CHG * 100)}% 이상",
         "amt1000": AMT_1000, "day_amt_unit": "원",
         "hi52_break": HI52_BREAK, "hi52_near": HI52_NEAR,
+        "amt5_min": AMT5_MIN, "amt5_note": "5분봉 황금봉 거래대금 하한(황돌매) — tf=\"5\" 행의 amt5_ok",
     }
     doc["filter_as_of"] = {"warnings": ctx.get("warn_as_of"), "market_all": ctx.get("ma_as_of"), "live": live.get("date")}
     return doc
@@ -383,7 +424,44 @@ def filter_summary(rows):
     out["1000억↑"] = sum(1 for h in rows if h.get("amt1000"))
     out["52주돌파"] = sum(1 for h in rows if h.get("hi52_flag") == "break")
     out["52주근접"] = sum(1 for h in rows if h.get("hi52_flag") == "near")
+    out["5분50억↑"] = sum(1 for h in rows if h.get("tf") == "5" and h.get("amt5_ok"))
     return out
+
+
+def hwangdol_rows(rows, amt_min=None):
+    """황돌매 1차 후보 — tf="5" · vx≥3.0 · rise≥2.0 · excl 없음 · 봉 거래대금 ≥ amt_min(기본 AMT5_MIN).
+    알림(check.sh)의 1차 황금봉 기준과 같은 값(거래대금 하한까지)."""
+    m = AMT5_MIN if amt_min is None else amt_min
+    d5 = DEF["5"]
+    out = []
+    for h in rows:
+        if h.get("tf") != "5" or (h.get("vx") or 0) < d5["vx"] or (h.get("rise") or 0) < d5["rise"]:
+            continue
+        if h.get("excl"):
+            continue
+        if _finite(h.get("amt")) is None or h["amt"] < m:
+            continue
+        out.append(h)
+    return out
+
+
+def hwangdol_summary(rows, amt_min=None):
+    """황돌매 집계 — 알림 기준과 같은 값.
+    strict     tf="5" · vx≥3.0 · rise≥2.0 · excl 없음 (거래대금 하한 전)
+    strict_amt 위 + 봉 거래대금 ≥ AMT5_MIN (50억)
+    breakout   strict_amt 중 이후 봉이 고가(h)를 넘은 행 중 돌파 봉 거래대금도 ≥ AMT5_MIN
+    invalid    strict_amt 중 이후 봉이 저가(l)를 깬 행
+    """
+    m = AMT5_MIN if amt_min is None else amt_min
+    d5 = DEF["5"]
+    base = [h for h in rows if h.get("tf") == "5" and (h.get("vx") or 0) >= d5["vx"]
+            and (h.get("rise") or 0) >= d5["rise"] and not (h.get("excl") or [])]
+    liq = [h for h in base if (_finite(h.get("amt")) or 0) >= m]
+    brk = [h for h in liq if h.get("breakout") == "breakout" and (_finite(h.get("breakout_amt")) or 0) >= m]
+    inv = [h for h in liq if h.get("breakout") == "invalid"]
+    return {"amt5_min": m, "strict": len(base), "strict_amt": len(liq),
+            "breakout": len(brk), "invalid": len(inv),
+            "note": "돌파=이후 5분봉 고가>황금봉 고가(h) · 무효=저가<황금봉 저가(l) · 돌파 확인은 돌파 봉 거래대금도 50억 이상"}
 
 
 # ---------------------------------------------------------------- 화면용 한 줄 요약
@@ -481,7 +559,9 @@ def main():
     # 1순위 필터 — 경고·스팩·점상(제외) · 1,000억↑ · 52주 신고가 (기존 필드는 그대로 두고 필드만 더한다)
     fctx = filter_context()
     attach_filters(out, fctx)
+    out["hwangdol"] = hwangdol_summary(out["rows"])
     print("1순위 필터(고속 풀) — " + " · ".join(f"{k} {v}" for k, v in filter_summary(out["rows"]).items()))
+    print("황돌매 — " + " · ".join(f"{k} {v}" for k, v in out["hwangdol"].items() if k != "note"))
 
     # 회원용 기존 값 — 고속 모드에서 보라봉/거래대금 풀 밖 종목을 지우지 않으려고 먼저 읽는다
     save_member, base_member = G_MEMBER, None
@@ -497,6 +577,7 @@ def main():
     if FAST:
         file_out = merge_fast(out, load(DATA / "golden.json", None), pool)
         attach_filters(file_out, fctx)          # 그대로 둔 옛 줄에도 필드를 붙인다 (다 없던 줄은 기본값으로)
+        file_out["hwangdol"] = hwangdol_summary(file_out["rows"])
         if file_out.get("kept") is not None:
             print(f"[고속] 병합 — 고속 {len(out['rows'])}줄 + 그대로 둔 {file_out['kept']}줄 = {len(file_out['rows'])}줄 "
                   f"(마지막 전 종목 스캔 {file_out.get('full_at')})")
@@ -514,6 +595,7 @@ def main():
             import member_store
             mem_out = merge_fast(out, base_member, pool) if FAST else out
             attach_filters(mem_out, fctx)
+            mem_out["hwangdol"] = hwangdol_summary(mem_out["rows"])
             if FAST and mem_out.get("kept") is not None:
                 print(f"[회원 전용] 고속 병합 — 고속 {len(out['rows'])}줄 + 그대로 둔 {mem_out['kept']}줄 = {len(mem_out['rows'])}줄")
             member_store.put("golden", mem_out)

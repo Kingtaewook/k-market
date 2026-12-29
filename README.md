@@ -77,8 +77,12 @@ GitHub 자동 실행은 붐비면 몇 분 늦어질 수 있습니다.
   | `day_amt` · `day_amt_src` | 당일(최근 거래일) 거래대금 **원 단위** · 장중(`live.json` `session=regular`)은 `live`, 그 밖(시간외 `nxt`·장 마감)은 `market_all.json` |
   | `amt1000` | `day_amt ≥ 1,000억 원` |
   | `pos52` · `hi52` · `hi52_flag` | 52주 위치(0~1) · 52주 고가(원) · `"break"`(돌파: `pos52 ≥ 0.995` 또는 종가 ≥ `hi52`) / `"near"`(근접: `pos52 ≥ 0.95`) / `null` |
+  | `h` · `l` | 그 봉의 고가·저가(원). 분봉은 기존 1분봉 묶기 그대로 1분 종가 기준 근사(1분 이내 오차), 일봉은 실제 고·저 |
+  | `breakout` · `breakout_at` | (tf="5" 만) 최신 5분봉 황금봉 **뒤에** 처음 일어난 사건 — `"breakout"`(이후 봉의 고가 > `h`, 돌파가=`h`) / `"invalid"`(이후 봉의 저가 < `l`, 무효가=`l`) / `null`(아직 없음) · 그 사건이 난 봉 시각(YYYYMMDDHHMM). 같은 봉에서 둘 다면 종가가 `h` 위일 때만 돌파 |
+  | `breakout_c` · `breakout_amt` | 그 사건 봉의 종가(원) · 5분 거래대금(원) |
+  | `amt5_ok` | (tf="5" 만) 그 봉의 5분 거래대금 ≥ `AMT5_MIN`(기본 **50억 원** = `5_000_000_000`) — 황돌매 5분 거래대금 하한 |
 
-  화면에는 `1,000억↑`·`52주 신고가`(돌파/근접 배지) 원터치 필터가 있고, 문서 최상단 `filters`·`filter_as_of` 에 기준값과 기준일(warnings·market_all·live)을 남깁니다. 단위 테스트: `python scripts/test_golden_filters.py`.
+  화면에는 `1,000억↑`·`52주 신고가`(돌파/근접 배지) 원터치 필터가 있고, 문서 최상단 `filters`·`filter_as_of` 에 기준값과 기준일(warnings·market_all·live)을 남깁니다(`filters.amt5_min` = 50억). 문서 최상단 `hwangdol` 에 황돌매 집계(`strict` · `strict_amt` · `breakout` · `invalid`)를 남깁니다. 단위 테스트: `python scripts/test_golden_filters.py` · `python scripts/test_hwangdol.py`.
 
 ## 주도주 근사 필터 (유추 기반 · v55 2026-12-28 · 홈 화면)
 
@@ -109,6 +113,16 @@ GitHub 자동 실행은 붐비면 몇 분 늦어질 수 있습니다.
 - **자동 실행**: 장중 `scripts/live_update.py` → `pullback510.collect_and_save_if_stale(now)` (45분 쿨다운, 단 60분봉 마감 정시+2분 뒤 새 봉이 아직 안 찍혔으면 쿨다운 무시), 장 마감 `scripts/update_data.py`(close) · `scripts/screen_golden.py`(close, leaders 저장 뒤) → `force=True`. 모두 try/except 로 기존 시세·황금봉·뉴스 갱신을 막지 않습니다(`G_PULLBACK=0` 으로 끔).
 - 결과는 `data/pullback.json` — `scripts/pullback510.py`. 단위 테스트: `python scripts/test_pullback.py` · 스모크: `scripts/test_pullback_v56.js`.
 - ~~알려진 한계: 영문 혼합 코드(예: 페스카로 `0015S0`)는 종목 목록에 없어 포착되지 않음~~ → **v57(2026-12-29)에서 수정** · 수익성 미검증 · 매수·매도 비용/세금 근거값 없어 `비용 미반영`.
+
+## v58 (2026-12-29 · 스캐너·데이터) — 황돌매 2단계(고가 돌파 · 저가 무효) + 5분 거래대금 50억 하한
+
+음봉의달인 2026-12-29 라이브의 「황금봉 돌파 매매(황돌매)」를 K-Market 스캐너·데이터에 반영했습니다. **화면 UI 는 바꾸지 않고**(버전 v57 그대로) `data/golden.json` 필드와 스캐너 로직에만 더했으며, 휴대폰 알림은 5분 감시 스크립트(`scheduled-actions/⚡-k-market-5분-황금봉-알림`)가 이 필드를 읽어 보냅니다.
+
+- **봉 고가·저가 저장**: `scripts/screen_golden.py` 의 `golden()` 이 황금봉 줄마다 `h`(고가)·`l`(저가)를 남깁니다. 분봉은 기존 1분봉 묶기(1분 종가 기준, 1분 이내 오차) 그대로라 추가 외부 호출은 없습니다. 일봉은 실제 고·저.
+- **2단계 돌파 판정** `breakout_state(bars_, idx, hi, lo)`: 5분봉 황금봉이 확정된 **뒤의 봉**을 차례로 보며 **처음** 일어난 사건을 `breakout`(이후 봉 고가 > `h`, 돌파가=`h`) · `invalid`(이후 봉 저가 < `l`, 무효가=`l`) · `null` 로 기록. `breakout_at`(사건 봉 시각) · `breakout_c`(그 봉 종가) · `breakout_amt`(그 봉 5분 거래대금) 동봉. 같은 봉에서 둘 다면 종가가 `h` 위일 때만 돌파, 무효가 먼저면 뒤의 돌파는 보지 않습니다.
+- **5분 거래대금 하한** `AMT5_MIN = 5_000_000_000`(50억 원, 환경변수 `G_AMT5_MIN` 으로 덮어쓰기 가능) — 스캐너 상단 설정값 하나. `attach_filters()` 가 tf="5" 행에 `amt5_ok`(≥ 50억)를 붙이고, `filters.amt5_min` 에 값을 남깁니다. `hwangdol_rows(rows)` 가 알림과 같은 1차 기준(tf="5" · vx≥3.0 · rise≥2.0 · `excl` 없음 · `amt`≥50억), `hwangdol_summary(rows)` 가 집계(문서 최상단 `hwangdol`).
+- **2026-12-29 실측** (`data/golden.json` 16:17 장 마감 확정본의 오늘 5분봉 607줄): 50억 하한 전/후 — 느슨한 tf="5" 607 → **8** · 키움 수식(vx≥3.0·rise≥2.0) 102 → 1 · excl 제외 88 → **1**. 50억 이상 8줄: 키움 수식 충족은 데스틴파워(273940, 14:15 봉, 4.66배·+4.49%·66.2억) 1종목뿐이고, 나머지 7줄(서진시스템 206억·안랩 198.6억[투자경고 제외]·제논 99.4억·한화솔루션 87.4억·HD현대에너지솔루션 67.3억·한라캐스트 63.3억·인터엑스 60.6억)은 거래량 3배 또는 +2% 미달. 15:30 장중 스냅샷도 같은 결과(오늘 봉 33 → 8, excl 제외 5 → 1).
+- 테스트: `python scripts/test_hwangdol.py` (22) + 기존 `test_golden_filters.py` 17 · `test_v57.py` · `test_pullback.py` 46 · `test_entry_v50.py` 15 · `test_leaders_v55.py` 16.
 
 ## v57 (2026-12-29) — 영문 혼합 종목코드 · 비교군(+12%·500억↑) · 장중 포착 이력
 
@@ -168,6 +182,7 @@ GitHub 자동 실행은 붐비면 몇 분 늦어질 수 있습니다.
 | `data/golden.json` | 🟡 황금봉 신호 (일봉·60분·5분 · 장 마감 스냅샷) |
 | `scripts/screen_golden.py` | 황금봉 검색기 (키움 수식) + 1순위 필터 필드 |
 | `scripts/test_golden_filters.py` | 1순위 필터 단위 테스트 (합성 자료) |
+| `scripts/test_hwangdol.py` | 황돌매 2단계(고가 돌파·저가 무효) · 5분 거래대금 50억 하한 단위 테스트 (v58) |
 | `data/leaders.json` | 주도주 근사 필터 (유추 기반 · 4조건 점수 0~4 · 장 마감 스냅샷) |
 | `scripts/screen_leaders.py` | 주도주 근사 필터 계산기 (+ 볼린저 20일·2배) |
 | `scripts/test_leaders_v55.py` · `test_leaders_v55.js` | 주도주 근사 필터 단위·스모크 테스트 |
