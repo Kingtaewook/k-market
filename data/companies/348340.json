@@ -1091,6 +1091,16 @@
   },
   {
    "date": "2026-12-29",
+   "time": "10:47",
+   "title": "뉴로메카, CES 2027서 휴머노이드 부품 취급 기술 공개",
+   "source": "전자신문",
+   "summary": "뉴로메카가 새해 1월 6일부터 9일까지 미국 라스베이거스에서 열리는 'CES 2027'에 참가해 산업용 양팔 휴머노이드 '에이르(EIR)'와 자체 개발한 피지컬 인공지능(AI) 기술 'PSF(Physical Skill Foundation)'를 선보인다. 뉴로메카는 'KOREA M.AX ",
+   "url": "https://n.news.naver.com/mnews/article/030/0003501759",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-29",
    "time": "09:29",
    "title": "뉴로메카, CES 2027서 휴머노이드 공개…피지컬 AI 기술 시연",
    "source": "이데일리",
@@ -1119,17 +1129,6 @@
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20%EB%89%B4%EB%A1%9C%EB%A9%94%EC%B9%B4%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%207%EC%9D%BC%20%EC%97%B0%EC%86%8D%20%EC%88%9C%EB%A7%A4%EC%88%98%ED%96%89%EC%A7%84...%20%EC%A3%BC%EA%B0%80%20%2B4.58%25",
    "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-28",
-   "time": "09:28",
-   "title": "KH바텍(060720) +14.07%, 디아이씨 +10.00%, 로보티즈 +6.59%, 대동기어 +6.67%, 뉴로메카 +5.88%",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=KH%EB%B0%94%ED%85%8D%28060720%29%20%2B14.07%25%2C%20%EB%94%94%EC%95%84%EC%9D%B4%EC%94%A8%20%2B10.00%25%2C%20%EB%A1%9C%EB%B3%B4%ED%8B%B0%EC%A6%88%20%2B6.59%25%2C%20%EB%8C%80%EB%8F%99%EA%B8%B0%EC%96%B4%20%2B6.67%25",
-   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   }

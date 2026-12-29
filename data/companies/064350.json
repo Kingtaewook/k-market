@@ -1075,6 +1075,49 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-30",
+   "time": "07:10",
+   "title": "軍 로봇개 시장 열린다…현대로템·LIG D&A 선점 경쟁",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E8%BB%8D%20%EB%A1%9C%EB%B4%87%EA%B0%9C%20%EC%8B%9C%EC%9E%A5%20%EC%97%B4%EB%A6%B0%EB%8B%A4%E2%80%A6%ED%98%84%EB%8C%80%EB%A1%9C%ED%85%9C%C2%B7LIG%20D%26A%20%EC%84%A0%EC%A0%90%20%EA%B2%BD%EC%9F%81",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "06:02",
+   "title": "[2027 K-자동차, 성장의 해법] (完) AI 촉발 車원가 상승...현대차그룹 '피지컬 AI'로 돌파구 찾는다",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B2027%20K-%EC%9E%90%EB%8F%99%EC%B0%A8%2C%20%EC%84%B1%EC%9E%A5%EC%9D%98%20%ED%95%B4%EB%B2%95%5D%20%28%E5%AE%8C%29%20AI%20%EC%B4%89%EB%B0%9C%20%E8%BB%8A%EC%9B%90%EA%B0%80%20%EC%83%81%EC%8A%B9...%ED%98%84%EB%8C%80%EC%B0%A8%EA%B7%B8%EB%A3%B9%20%27%ED%94%BC%EC%A7%80%EC%BB%AC%20AI%27%EB%A1%9C%20%EB%8F%8C%ED%8C%8C%EA%B5%AC%20",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "00:03",
+   "title": "해병대도 K2 ‘흑표’ 탄다",
+   "source": "중앙일보",
+   "summary": "해병대가 국산 주력 전차인 K2 ‘흑표’(사진)를 처음 도입한다. K2는 그간 국내에선 육군만 운용해왔다. 현대로템은 지난 28일 방위사업청과 3729억원 규모의 해병대용 K2 전차 양산 계약을 체결했다고 29일 밝혔다. 2030년까지 납품을 마칠 예정이다....",
+   "url": "https://n.news.naver.com/mnews/article/025/0003576055",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-29",
+   "time": "16:45",
+   "title": "“자비스, 다음 표적은 어디야?”…K방산 ‘AI 참모’ 개발 경쟁에 박차",
+   "source": "매일경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%9C%EC%9E%90%EB%B9%84%EC%8A%A4%2C%20%EB%8B%A4%EC%9D%8C%20%ED%91%9C%EC%A0%81%EC%9D%80%20%EC%96%B4%EB%94%94%EC%95%BC%3F%E2%80%9D%E2%80%A6K%EB%B0%A9%EC%82%B0%20%E2%80%98AI%20%EC%B0%B8%EB%AA%A8%E2%80%99%20%EA%B0%9C%EB%B0%9C%20%EA%B2%BD%EC%9F%81%EC%97%90%20%EB%B0%95%EC%B0%A8",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-29",
    "time": "16:05",
    "title": "美 쿠바 공습 여파에 방산주 동반 급등…관련 ETF도 '껑충'(종합)",
@@ -1094,49 +1137,6 @@
    "url": "https://n.news.naver.com/mnews/article/020/0003773195",
    "impact": "중립",
    "auto": true
-  },
-  {
-   "date": "2026-12-29",
-   "time": "14:20",
-   "title": "美 쿠바 공습에 방산 ETF 급등세…상승률 1\u001a2위 차지",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E7%BE%8E%20%EC%BF%A0%EB%B0%94%20%EA%B3%B5%EC%8A%B5%EC%97%90%20%EB%B0%A9%EC%82%B0%20ETF%20%EA%B8%89%EB%93%B1%EC%84%B8%E2%80%A6%EC%83%81%EC%8A%B9%EB%A5%A0%201%1A2%EC%9C%84%20%EC%B0%A8%EC%A7%80",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-29",
-   "time": "14:00",
-   "title": "현대로템, 해병대 K2 전차 3729억 계약…2030년까지 납품",
-   "source": "컨슈머타임스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%98%84%EB%8C%80%EB%A1%9C%ED%85%9C%2C%20%ED%95%B4%EB%B3%91%EB%8C%80%20K2%20%EC%A0%84%EC%B0%A8%203729%EC%96%B5%20%EA%B3%84%EC%95%BD%E2%80%A62030%EB%85%84%EA%B9%8C%EC%A7%80%20%EB%82%A9%ED%92%88",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-29",
-   "time": "12:20",
-   "title": "해병대 첫 K2 전차 도입…현대로템, 3729억원 규모 사업 수주",
-   "source": "한경비즈니스",
-   "summary": "해병대가 창설 이후 처음으로 K2 전차를 도입하며 기갑전력 현대화에 나선다. 현대로템은 3729억원 규모의 해병대용 K2 전차 양산 사업을 수주하고 2030년까지 전량 공급하기로 했다. 해병대의 준4군 체제 개편과 독자적 작전수행 능력 강화에 맞춰...",
-   "url": "https://n.news.naver.com/mnews/article/050/0000115048",
-   "impact": "긍정",
-   "auto": true
-  },
-  {
-   "date": "2026-12-29",
-   "time": "12:17",
-   "title": "현대로템(064350) 소폭 상승세 +5.92%",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%98%84%EB%8C%80%EB%A1%9C%ED%85%9C%28064350%29%20%EC%86%8C%ED%8F%AD%20%EC%83%81%EC%8A%B9%EC%84%B8%20%2B5.92%25",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "064350",

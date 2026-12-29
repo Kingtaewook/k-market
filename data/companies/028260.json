@@ -1075,65 +1075,66 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-29",
-   "time": "11:48",
-   "title": "에버랜드 ‘스노우 버스터’",
-   "source": "문화일보",
-   "summary": "삼성물산 리조트부문 에버랜드가 28일 개장한 야외 눈썰매장 ‘스노우 버스터’ 레이싱 코스에서 어린이들이 썰매를 타고 있다. 삼성물산 제공",
-   "url": "https://n.news.naver.com/mnews/article/021/0002843280",
+   "date": "2026-12-30",
+   "time": null,
+   "title": "투자판단관련주요경영사항",
+   "source": "DART 공시",
+   "summary": "삼성물산",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800003",
    "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "08:04",
+   "title": "삼성물산, 2조 규모 광주 신가동 재개발 시공사 선정",
+   "source": "파이낸셜뉴스",
+   "summary": "삼성물산이 30일 광주 신가동 주택재개발정비사업의 시공사로 선정됐다고 공시했다. 공사 예정금액은 2조42억원으로 지난해 말 기준 연결 매출액의 4.92%에 해당하는 금액이다. 전남광주통합특별시 광산구 신가동 842-9번지 일원 공동주택과...",
+   "url": "https://n.news.naver.com/mnews/article/014/0005626378",
+   "impact": "긍정",
    "auto": true
   },
   {
-   "date": "2026-12-29",
-   "time": "11:26",
-   "title": "'미중 반도체 전운' 선반영? 코스피\u001a코스닥 1%대 강세",
-   "source": "연합뉴스",
+   "date": "2026-12-30",
+   "time": "07:37",
+   "title": "삼성물산(주) 투자판단 관련 주요경영사항",
+   "source": "거래소 공시",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%27%EB%AF%B8%EC%A4%91%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%A0%84%EC%9A%B4%27%20%EC%84%A0%EB%B0%98%EC%98%81%3F%20%EC%BD%94%EC%8A%A4%ED%94%BC%1A%EC%BD%94%EC%8A%A4%EB%8B%A5%201%25%EB%8C%80%20%EA%B0%95%EC%84%B8",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EB%AC%BC%EC%82%B0%28%EC%A3%BC%29%20%ED%88%AC%EC%9E%90%ED%8C%90%EB%8B%A8%20%EA%B4%80%EB%A0%A8%20%EC%A3%BC%EC%9A%94%EA%B2%BD%EC%98%81%EC%82%AC%ED%95%AD",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "18:35",
+   "title": "29일, 기관 거래소에서 SK하이닉스(+2.03%), 삼성전기(+0.44%) 등 순매도",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=29%EC%9D%BC%2C%20%EA%B8%B0%EA%B4%80%20%EA%B1%B0%EB%9E%98%EC%86%8C%EC%97%90%EC%84%9C%20SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%28%2B2.03%25%29%2C%20%EC%82%BC%EC%84%B1%EC%A0%84%EA%B8%B0%28%2B0.44%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EB%8F%84",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "18:35",
+   "title": "29일, 거래소 외국인 순매수상위에 전기,전자 업종 9종목",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=29%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EC%88%98%EC%83%81%EC%9C%84%EC%97%90%20%EC%A0%84%EA%B8%B0%2C%EC%A0%84%EC%9E%90%20%EC%97%85%EC%A2%85%209%EC%A2%85%EB%AA%A9",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-29",
-   "time": "10:29",
-   "title": "내년 주요 건설사 차입 만기 2.9조 도래…공모 조달은 '물음표'",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%82%B4%EB%85%84%20%EC%A3%BC%EC%9A%94%20%EA%B1%B4%EC%84%A4%EC%82%AC%20%EC%B0%A8%EC%9E%85%20%EB%A7%8C%EA%B8%B0%202.9%EC%A1%B0%20%EB%8F%84%EB%9E%98%E2%80%A6%EA%B3%B5%EB%AA%A8%20%EC%A1%B0%EB%8B%AC%EC%9D%80%20%27%EB%AC%BC%EC%9D%8C%ED%91%9C%27",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-29",
-   "time": "10:23",
-   "title": "에버랜드, 겨울 눈썰매장 '스노우 버스터' 순차 가동",
-   "source": "전자신문",
-   "summary": "삼성물산 리조트부문은 에버랜드 눈썰매장 '스노우 버스터'를 순차적으로 가동한다고 29일 밝혔다. 알파인 빌리지에 조성된 스노우 버스터는 눈썰매 체험과 어린이 전용 눈놀이터를 결합한 겨울철 대표 야외 시설이다. 올해는 28일 어린이 맞춤형 공간인...",
-   "url": "https://n.news.naver.com/mnews/article/030/0003501734",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-29",
-   "time": "10:04",
-   "title": "코스피, 1% 반등하며 5200선…삼전닉스도 강세",
-   "source": "아시아 경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%201%25%20%EB%B0%98%EB%93%B1%ED%95%98%EB%A9%B0%205200%EC%84%A0%E2%80%A6%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4%EB%8F%84%20%EA%B0%95%EC%84%B8",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-29",
-   "time": "09:51",
-   "title": "에버랜드, 눈썰매장 됐다…‘스노우 버스터’ 개장",
+   "time": "17:30",
+   "title": "고물가에도 100% 캐시미어 찾는다…200만원 넘는 코트는 왜 잘 팔릴까 [세모금]",
    "source": "헤럴드경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%90%EB%B2%84%EB%9E%9C%EB%93%9C%2C%20%EB%88%88%EC%8D%B0%EB%A7%A4%EC%9E%A5%20%EB%90%90%EB%8B%A4%E2%80%A6%E2%80%98%EC%8A%A4%EB%85%B8%EC%9A%B0%20%EB%B2%84%EC%8A%A4%ED%84%B0%E2%80%99%20%EA%B0%9C%EC%9E%A5",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B3%A0%EB%AC%BC%EA%B0%80%EC%97%90%EB%8F%84%20100%25%20%EC%BA%90%EC%8B%9C%EB%AF%B8%EC%96%B4%20%EC%B0%BE%EB%8A%94%EB%8B%A4%E2%80%A6200%EB%A7%8C%EC%9B%90%20%EB%84%98%EB%8A%94%20%EC%BD%94%ED%8A%B8%EB%8A%94%20%EC%99%9C%20%EC%9E%98%20%ED%8C%94%EB%A6%B4%EA%B9%8C%20%5B%EC%84%B8%EB%AA%A8%EA%B8%88%5D",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
@@ -1145,16 +1146,16 @@
  "as_of": "2026-12-29",
  "disclosures": [
   {
+   "date": "2026-12-30",
+   "title": "투자판단관련주요경영사항",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800003",
+   "impact": "중립"
+  },
+  {
    "date": "2026-12-28",
    "title": "최대주주등소유주식변동신고서",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800685",
    "impact": "중립"
-  },
-  {
-   "date": "2026-12-24",
-   "title": "단일판매ㆍ공급계약체결",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800810",
-   "impact": "긍정"
   }
  ],
  "flows": [

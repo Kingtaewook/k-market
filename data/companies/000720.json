@@ -1075,6 +1075,50 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-30",
+   "time": "07:25",
+   "title": "‘식빵 언니’ 김연경, 이제 예능황제…기안84 이후 두 번째 비연예인, 7년 만에 여성 대상",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%98%EC%8B%9D%EB%B9%B5%20%EC%96%B8%EB%8B%88%E2%80%99%20%EA%B9%80%EC%97%B0%EA%B2%BD%2C%20%EC%9D%B4%EC%A0%9C%20%EC%98%88%EB%8A%A5%ED%99%A9%EC%A0%9C%E2%80%A6%EA%B8%B0%EC%95%8884%20%EC%9D%B4%ED%9B%84%20%EB%91%90%20%EB%B2%88%EC%A7%B8%20%EB%B9%84%EC%97%B0%EC%98%88%EC%9D%B8%2C%207%EB%85%84%20%EB%A7%8C%EC%97%90%20%EC%97%AC%EC%84%B1%20%EB%8C%80%EC%83%81",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-29",
+   "time": null,
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "source": "DART 공시",
+   "summary": "현대건설",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229800823",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "16:49",
+   "title": "현대건설(주) (정정)단일판매ㆍ공급계약체결",
+   "source": "거래소 공시",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%98%84%EB%8C%80%EA%B1%B4%EC%84%A4%28%EC%A3%BC%29%20%28%EC%A0%95%EC%A0%95%29%EB%8B%A8%EC%9D%BC%ED%8C%90%EB%A7%A4%E3%86%8D%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD%EC%B2%B4%EA%B2%B0",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "16:22",
+   "title": "개미 5000억 ‘사자’에 코스피 5200선 회복…코스닥도 3%대 급등 [마켓시그널]",
+   "source": "서울경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B0%9C%EB%AF%B8%205000%EC%96%B5%20%E2%80%98%EC%82%AC%EC%9E%90%E2%80%99%EC%97%90%20%EC%BD%94%EC%8A%A4%ED%94%BC%205200%EC%84%A0%20%ED%9A%8C%EB%B3%B5%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EB%8F%84%203%25%EB%8C%80%20%EA%B8%89%EB%93%B1%20%5B%EB%A7%88%EC%BC%93%EC%8B%9C%EA%B7%B8%EB%84%90%5D",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-29",
    "time": "15:57",
    "title": "개인 매수에 5200 회복한 코스피…코스닥도 3%대↑",
@@ -1095,49 +1139,6 @@
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-29",
-   "time": "11:14",
-   "title": "[카드] 디에이치 반포124 갤러리, 크리스마스 연휴에도 구름인파",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%B9%B4%EB%93%9C%5D%20%EB%94%94%EC%97%90%EC%9D%B4%EC%B9%98%20%EB%B0%98%ED%8F%AC124%20%EA%B0%A4%EB%9F%AC%EB%A6%AC%2C%20%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4%20%EC%97%B0%ED%9C%B4%EC%97%90%EB%8F%84%20%EA%B5%AC%EB%A6%84%EC%9D%B8%ED%8C%8C",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-29",
-   "time": "10:29",
-   "title": "내년 주요 건설사 차입 만기 2.9조 도래…공모 조달은 '물음표'",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%82%B4%EB%85%84%20%EC%A3%BC%EC%9A%94%20%EA%B1%B4%EC%84%A4%EC%82%AC%20%EC%B0%A8%EC%9E%85%20%EB%A7%8C%EA%B8%B0%202.9%EC%A1%B0%20%EB%8F%84%EB%9E%98%E2%80%A6%EA%B3%B5%EB%AA%A8%20%EC%A1%B0%EB%8B%AC%EC%9D%80%20%27%EB%AC%BC%EC%9D%8C%ED%91%9C%27",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-28",
-   "time": "15:25",
-   "title": "'디에이치 반포124' 갤러리, 성탄 연휴 방문객 발길 이어져",
-   "source": "이데일리",
-   "summary": "현대건설이 지난 25일 개관한 서울 서초구 ‘디에이치 반포124’ 갤러리에 크리스마스 연휴 동안 방문객들의 발길이 이어졌다. 실내 아이스링크와 50m 수영장 등 대규모 커뮤니티 시설과 특화 평면에 관심이 집중됐다는 설명이다. ‘디에이치...",
-   "url": "https://n.news.naver.com/mnews/article/018/0006431714",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-28",
-   "time": "08:00",
-   "title": "서울 정비사업 91% 수의계약…공정위, 건설사 담합 겨눈 칼끝",
-   "source": "딜사이트",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%84%9C%EC%9A%B8%20%EC%A0%95%EB%B9%84%EC%82%AC%EC%97%85%2091%25%20%EC%88%98%EC%9D%98%EA%B3%84%EC%95%BD%E2%80%A6%EA%B3%B5%EC%A0%95%EC%9C%84%2C%20%EA%B1%B4%EC%84%A4%EC%82%AC%20%EB%8B%B4%ED%95%A9%20%EA%B2%A8%EB%88%88%20%EC%B9%BC%EB%81%9D",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "000720",
@@ -1146,9 +1147,9 @@
  "as_of": "2026-12-29",
  "disclosures": [
   {
-   "date": "2026-12-24",
+   "date": "2026-12-29",
    "title": "[기재정정]단일판매ㆍ공급계약체결",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800912",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229800823",
    "impact": "긍정"
   }
  ],

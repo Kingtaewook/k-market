@@ -1076,63 +1076,65 @@
  "news": [
   {
    "date": "2026-12-29",
+   "time": null,
+   "title": "유형자산취득결정(종속회사의주요경영사항)",
+   "source": "DART 공시",
+   "summary": "DL이앤씨",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229801087",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-29",
+   "time": null,
+   "title": "특수관계인과의내부거래",
+   "source": "DART 공시",
+   "summary": "DL이앤씨",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000770",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "18:57",
+   "title": "센텀시티·동래 생활권 품은 입지… 대규모 산단 개발 호재도",
+   "source": "파이낸셜뉴스",
+   "summary": "DL이앤씨가 부산 해운대구 반여동에 공급하는 'e편한세상 센텀 리버루체(조감도)'의 주택전시관이 문을 열었다. 계약은 내년 1월 진행한다. 29일 DL이앤씨에 따르면 단지는 반여4구역 재건축으로 조성하는 총 536가구 규모 단지로 지하 3층∼지상...",
+   "url": "https://n.news.naver.com/mnews/article/014/0005626262",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-29",
+   "time": "18:17",
+   "title": "DL이앤씨, 종속회사 주식회사 더파인더씨앤디, 2,425.66억원 규모 유형자산 취득 결정",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=DL%EC%9D%B4%EC%95%A4%EC%94%A8%2C%20%EC%A2%85%EC%86%8D%ED%9A%8C%EC%82%AC%20%EC%A3%BC%EC%8B%9D%ED%9A%8C%EC%82%AC%20%EB%8D%94%ED%8C%8C%EC%9D%B8%EB%8D%94%EC%94%A8%EC%95%A4%EB%94%94%2C%202%2C425.66%EC%96%B5%EC%9B%90%20%EA%B7%9C%EB%AA%A8%20%EC%9C%A0%ED%98%95%EC%9E%90%EC%82%B0%20%EC%B7%A8%EB%93%9D%20%EA%B2%B0%EC%A0%95",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "18:17",
+   "title": "디엘이앤씨 주식회사 유형자산 취득결정(종속회사의 주요경영사항)",
+   "source": "거래소 공시",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%94%94%EC%97%98%EC%9D%B4%EC%95%A4%EC%94%A8%20%EC%A3%BC%EC%8B%9D%ED%9A%8C%EC%82%AC%20%EC%9C%A0%ED%98%95%EC%9E%90%EC%82%B0%20%EC%B7%A8%EB%93%9D%EA%B2%B0%EC%A0%95%28%EC%A2%85%EC%86%8D%ED%9A%8C%EC%82%AC%EC%9D%98%20%EC%A3%BC%EC%9A%94%EA%B2%BD%EC%98%81%EC%82%AC%ED%95%AD%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-29",
    "time": "16:11",
    "title": "[분석] 9조원 에쓰오일 샤힌프로젝트 비상…DL이앤씨 현장 이틀 멈춘다",
    "source": "인포스탁",
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%B6%84%EC%84%9D%5D%209%EC%A1%B0%EC%9B%90%20%EC%97%90%EC%93%B0%EC%98%A4%EC%9D%BC%20%EC%83%A4%ED%9E%8C%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%EB%B9%84%EC%83%81%E2%80%A6DL%EC%9D%B4%EC%95%A4%EC%94%A8%20%ED%98%84%EC%9E%A5%20%EC%9D%B4%ED%8B%80%20%EB%A9%88%EC%B6%98%EB%8B%A4",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-29",
-   "time": "15:44",
-   "title": "[어바웃 C] 박상신 DL이앤씨 부회장, 재임기간 9할은 '사업본부장'",
-   "source": "블로터",
-   "summary": "박상신 DL이앤씨 대표이사 부회장이 대표 취임 후 2년여 만에 회사의 3대 사업본부장을 두루 역임한 것으로 나타났다. 주택·토목사업본부장 자리를 내려놓은 지 3개월 만에 플랜트사업본부장을 맡았다. 대표이사 재임 기간의 약 90% 동안...",
-   "url": "https://n.news.naver.com/mnews/article/293/0000095547",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-29",
-   "time": "15:11",
-   "title": "DL이앤씨, 해운대 ‘e편한세상 센텀 리버루체’ 30일 당첨 발표",
-   "source": "경향신문",
-   "summary": "부산 해운대구 반여동 일원에 들어서는 ‘e편한세상 센텀 리버루체’의 주택전시관을 개관한 DL이앤씨는 오는 30일 청약 당첨자를 발표한다고 29일 밝혔다. 이곳은 센텀시티와 동래 생활권이며 수영강, 옥봉산의 자연환경도 누릴 수 있는 입지다....",
-   "url": "https://n.news.naver.com/mnews/article/032/0003491926",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-29",
-   "time": "14:41",
-   "title": "DL이앤씨(375500) 소폭 상승세 +3.10%",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=DL%EC%9D%B4%EC%95%A4%EC%94%A8%28375500%29%20%EC%86%8C%ED%8F%AD%20%EC%83%81%EC%8A%B9%EC%84%B8%20%2B3.10%25",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-29",
-   "time": "14:19",
-   "title": "DL이앤씨 노조, '심야 소집 갑질' 이해욱 회장 고소…직접사과 요구",
-   "source": "SBS Biz",
-   "summary": "DL이앤씨 노동조합은 이해욱 DL그룹 회장의 '심야 소집 갑질 사태'과 관련해 이 회장을 경찰에 고소했습니다. 전국건설기업노동조합 DL이앤씨지부는 28일 서울 강서경찰서에 강요 등 혐의로 이 회장에 대한 고소장을 제출했습니다. DL이앤씨 노조는...",
-   "url": "https://n.news.naver.com/mnews/article/374/0000551891",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-29",
-   "time": "13:42",
-   "title": "DL㈜, 디타워?글래드 호텔?아크로 라운지 연말 시즌 연출",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=DL%E3%88%9C%2C%20%EB%94%94%ED%83%80%EC%9B%8C%3F%EA%B8%80%EB%9E%98%EB%93%9C%20%ED%98%B8%ED%85%94%3F%EC%95%84%ED%81%AC%EB%A1%9C%20%EB%9D%BC%EC%9A%B4%EC%A7%80%20%EC%97%B0%EB%A7%90%20%EC%8B%9C%EC%A6%8C%20%EC%97%B0%EC%B6%9C",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
@@ -1144,6 +1146,18 @@
  "as_of": "2026-12-29",
  "disclosures": [
   {
+   "date": "2026-12-29",
+   "title": "유형자산취득결정(종속회사의주요경영사항)",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229801087",
+   "impact": "중립"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "특수관계인과의내부거래",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000770",
+   "impact": "중립"
+  },
+  {
    "date": "2026-12-28",
    "title": "[기재정정]단일판매ㆍ공급계약체결",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800254",
@@ -1154,30 +1168,6 @@
    "title": "단일판매ㆍ공급계약체결",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800183",
    "impact": "긍정"
-  },
-  {
-   "date": "2026-12-24",
-   "title": "특수관계인과의내부거래",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000655",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-12-24",
-   "title": "[기재정정]특수관계인과의내부거래",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000654",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-12-24",
-   "title": "동일인등출자계열회사와의상품ㆍ용역거래",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000652",
-   "impact": "중립"
-  },
-  {
-   "date": "2026-12-24",
-   "title": "독립이사의선임ㆍ해임또는중도퇴임에관한신고",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000651",
-   "impact": "중립"
   }
  ],
  "flows": [

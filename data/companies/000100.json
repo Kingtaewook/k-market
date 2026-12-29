@@ -1075,6 +1075,49 @@
  "unit": "억원",
  "news": [
   {
+   "date": "2026-12-30",
+   "time": "07:10",
+   "title": "[미리 보는 2027]기술수출 넘어 '돈 버는 K-바이오'",
+   "source": "비즈워치",
+   "summary": "SK바이오팜과 유한양행, HK이노엔 등 주요 제약바이오 업체들이 국내가 아닌 해외에서 의미있는 재무 실적 확대를 기대하고 있다. 자체 개발 신약의 해외 직접 판매가 늘어나는 가운데, 글로벌 제약사에 기술수출한 제품의 상업화가 본격화되고...",
+   "url": "https://n.news.naver.com/mnews/article/648/0000053876",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-29",
+   "time": "17:54",
+   "title": "美직판?로열티 ‘본궤도’…신약 이익 R&D에 재투자",
+   "source": "서울경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E7%BE%8E%EC%A7%81%ED%8C%90%3F%EB%A1%9C%EC%97%B4%ED%8B%B0%20%E2%80%98%EB%B3%B8%EA%B6%A4%EB%8F%84%E2%80%99%E2%80%A6%EC%8B%A0%EC%95%BD%20%EC%9D%B4%EC%9D%B5%20R%26D%EC%97%90%20%EC%9E%AC%ED%88%AC%EC%9E%90",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "17:35",
+   "title": "한 달새 90% 폭등에 '관심 폭발'…증권사가 픽한 종목 뭐길래",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%20%EB%8B%AC%EC%83%88%2090%25%20%ED%8F%AD%EB%93%B1%EC%97%90%20%27%EA%B4%80%EC%8B%AC%20%ED%8F%AD%EB%B0%9C%27%E2%80%A6%EC%A6%9D%EA%B6%8C%EC%82%AC%EA%B0%80%20%ED%94%BD%ED%95%9C%20%EC%A2%85%EB%AA%A9%20%EB%AD%90%EA%B8%B8%EB%9E%98",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "17:05",
+   "title": "렉라자 다음은 알레르기?…유한양행, 5035억 규모 후보물질 3종 도입",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%A0%89%EB%9D%BC%EC%9E%90%20%EB%8B%A4%EC%9D%8C%EC%9D%80%20%EC%95%8C%EB%A0%88%EB%A5%B4%EA%B8%B0%3F%E2%80%A6%EC%9C%A0%ED%95%9C%EC%96%91%ED%96%89%2C%205035%EC%96%B5%20%EA%B7%9C%EB%AA%A8%20%ED%9B%84%EB%B3%B4%EB%AC%BC%EC%A7%88%203%EC%A2%85%20%EB%8F%84%EC%9E%85",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
    "date": "2026-12-29",
    "time": "15:54",
    "title": "지아이이노, 유한양행에 3종 추가 LO…GI-301 연계 수익배분 구조",
@@ -1094,49 +1137,6 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-29",
-   "time": "10:24",
-   "title": "지아이이노베이션 유한양행에 알레르기 신약 3종 기술이전",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A7%80%EC%95%84%EC%9D%B4%EC%9D%B4%EB%85%B8%EB%B2%A0%EC%9D%B4%EC%85%98%20%EC%9C%A0%ED%95%9C%EC%96%91%ED%96%89%EC%97%90%20%EC%95%8C%EB%A0%88%EB%A5%B4%EA%B8%B0%20%EC%8B%A0%EC%95%BD%203%EC%A2%85%20%EA%B8%B0%EC%88%A0%EC%9D%B4%EC%A0%84",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-29",
-   "time": "10:19",
-   "title": "유한양행, 알레르기 신약 키운다…5035억 기술도입",
-   "source": "머니투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%9C%A0%ED%95%9C%EC%96%91%ED%96%89%2C%20%EC%95%8C%EB%A0%88%EB%A5%B4%EA%B8%B0%20%EC%8B%A0%EC%95%BD%20%ED%82%A4%EC%9A%B4%EB%8B%A4%E2%80%A65035%EC%96%B5%20%EA%B8%B0%EC%88%A0%EB%8F%84%EC%9E%85",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-28",
-   "time": null,
-   "title": "투자판단관련주요경영사항",
-   "source": "DART 공시",
-   "summary": "유한양행",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800779",
-   "impact": "중립",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-12-28",
-   "time": "20:26",
-   "title": "유한양행, 알레르기 신약 후보 3종 도입⋯최대 5035억 규모",
-   "source": "아이뉴스24",
-   "summary": "유한양행이 지아이이노베이션으로부터 전임상 단계의 알레르기 신약 후보물질 3종을 도입한다. 선급금과 개발·상업화 단계별 기술료를 합한 계약 규모는 최대 5035억원이다. 유한양행은 지아이이노베이션과 'GI-305', 'GI-307', 'GI-308'의 기술도입...",
-   "url": "https://n.news.naver.com/mnews/article/031/0001087632",
-   "impact": "중립",
-   "auto": true
   }
  ],
  "code": "000100",

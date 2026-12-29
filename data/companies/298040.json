@@ -1076,6 +1076,17 @@
  "news": [
   {
    "date": "2026-12-29",
+   "time": "18:35",
+   "title": "29일, 거래소 외국인 순매수상위에 전기,전자 업종 9종목",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=29%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EC%88%98%EC%83%81%EC%9C%84%EC%97%90%20%EC%A0%84%EA%B8%B0%2C%EC%A0%84%EC%9E%90%20%EC%97%85%EC%A2%85%209%EC%A2%85%EB%AA%A9",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-29",
    "time": "15:51",
    "title": "코스피 외국인 순매수,도 상위20종목",
    "source": "인포스탁",
@@ -1127,17 +1138,6 @@
    "url": "https://n.news.naver.com/mnews/article/092/0002451190",
    "impact": "중립",
    "auto": true
-  },
-  {
-   "date": "2026-12-29",
-   "time": "07:07",
-   "title": "[2027 산업전망⑧] 에너지-전력, AI로 '초호황' 지속",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B2027%20%EC%82%B0%EC%97%85%EC%A0%84%EB%A7%9D%E2%91%A7%5D%20%EC%97%90%EB%84%88%EC%A7%80-%EC%A0%84%EB%A0%A5%2C%20AI%EB%A1%9C%20%27%EC%B4%88%ED%98%B8%ED%99%A9%27%20%EC%A7%80%EC%86%8D",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "298040",

@@ -1075,67 +1075,65 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-29",
-   "time": "16:06",
-   "title": "코스피, 쿠바 공습,배당락 부담 딛고 '5200선 탈환'…코스닥 3.27%↑",
-   "source": "인포스탁",
+   "date": "2026-12-30",
+   "time": "08:17",
+   "title": "[마켓뷰] '마지막 거래일' 코스피 마침표는?…뉴욕증시 하락 부담",
+   "source": "연합뉴스",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%BF%A0%EB%B0%94%20%EA%B3%B5%EC%8A%B5%2C%EB%B0%B0%EB%8B%B9%EB%9D%BD%20%EB%B6%80%EB%8B%B4%20%EB%94%9B%EA%B3%A0%20%275200%EC%84%A0%20%ED%83%88%ED%99%98%27%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%203.27%25%E2%86%91",
-   "impact": "중립",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%A7%88%EC%BC%93%EB%B7%B0%5D%20%27%EB%A7%88%EC%A7%80%EB%A7%89%20%EA%B1%B0%EB%9E%98%EC%9D%BC%27%20%EC%BD%94%EC%8A%A4%ED%94%BC%20%EB%A7%88%EC%B9%A8%ED%91%9C%EB%8A%94%3F%E2%80%A6%EB%89%B4%EC%9A%95%EC%A6%9D%EC%8B%9C%20%ED%95%98%EB%9D%BD%20%EB%B6%80%EB%8B%B4",
+   "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-29",
-   "time": "16:00",
-   "title": "코스피 2%ㆍ코스닥 3% 강세 마감?배당락·美 쿠바 공격에도 반등",
+   "date": "2026-12-30",
+   "time": "08:16",
+   "title": "폐장일 프리마켓 ‘파란불’…삼전 2.04%·SK하닉 2.5%대 급락",
+   "source": "디지털타임스",
+   "summary": "올해 증시 폐장일인 30일 정규장 개장을 앞둔 프리마켓에서 삼성전자와 SK하이닉스 등 시가총액 상위 종목이 일제히 약세를 보이고 있다. 간밤 뉴욕증시가 미국 장기 국채금리 상승과 메모리 반도체 업황 둔화 우려로 하락한 여파다....",
+   "url": "https://n.news.naver.com/mnews/article/029/0003066959",
+   "impact": "주의",
+   "auto": true
+  },
+  {
+   "date": "2026-12-30",
+   "time": "08:15",
+   "title": "폐장일 프리마켓 '찬바람'…마이크론 급락에 삼전·SK하닉 2%대↓",
+   "source": "뉴스1",
+   "summary": "올해 마지막 거래일인 30일 삼성전자와 SK하이닉스가 프리마켓에서 나란히 2%대 하락하고 있다. 간밤 미국 증시에서는 메모리 반도체 가격 상승세가 둔화할 것이란 전망에 마이크론이 4% 넘게 급락했다. 이날 오전 8시 2분 넥스트레이드(NXT)...",
+   "url": "https://n.news.naver.com/mnews/article/421/0009371635",
+   "impact": "주의",
+   "auto": true
+  },
+  {
+   "date": "2026-12-30",
+   "time": "08:12",
+   "title": "[증시키워드] 삼성전자 목표가 29% 낮춘 신한證?현대차 4분기 실적 눈높이↓",
    "source": "이투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%202%25%E3%86%8D%EC%BD%94%EC%8A%A4%EB%8B%A5%203%25%20%EA%B0%95%EC%84%B8%20%EB%A7%88%EA%B0%90%3F%EB%B0%B0%EB%8B%B9%EB%9D%BD%C2%B7%E7%BE%8E%20%EC%BF%A0%EB%B0%94%20%EA%B3%B5%EA%B2%A9%EC%97%90%EB%8F%84%20%EB%B0%98%EB%93%B1",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%A6%9D%EC%8B%9C%ED%82%A4%EC%9B%8C%EB%93%9C%5D%20%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EB%AA%A9%ED%91%9C%EA%B0%80%2029%25%20%EB%82%AE%EC%B6%98%20%EC%8B%A0%ED%95%9C%E8%AD%89%3F%ED%98%84%EB%8C%80%EC%B0%A8%204%EB%B6%84%EA%B8%B0%20%EC%8B%A4%EC%A0%81%20%EB%88%88%EB%86%92%EC%9D%B4%E2%86%93",
+   "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-29",
-   "time": "15:58",
-   "title": "코스피, 반등하며 5200선 마감…코스닥은 3% 상승",
-   "source": "아시아 경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EB%B0%98%EB%93%B1%ED%95%98%EB%A9%B0%205200%EC%84%A0%20%EB%A7%88%EA%B0%90%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%203%25%20%EC%83%81%EC%8A%B9",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-29",
-   "time": "15:57",
-   "title": "'삼전닉스' 美 빅딜에 국내 증권사 0곳…외국계 IB 독식",
-   "source": "머니투데이",
-   "summary": "SK하이닉스가 미국 ADR(주식예탁증서) 발행으로 39조8905억원을 조달하고 삼성전자가 창사 이래 최대인 19조198억원에 미국 모덱서스솔루션스 인수 계약을 맺었지만 두 거래에 참여한 국내 증권사는 한 곳도 없었다. 주관과 자문은 JP모건 등...",
-   "url": "https://n.news.naver.com/mnews/article/008/0005461518",
+   "date": "2026-12-30",
+   "time": "08:06",
+   "title": "\"SK하이닉스, 中 데이터센터 증설 차질 영향…목표가 190만원으로 하향...",
+   "source": "한국경제",
+   "summary": "신한투자증권은 30일 SK하이닉스에 대해 \"중국 클라우드 서비스업체(CSP)들의 데이터센터 증설 차질 영향이 불가피할 것\"이라고 판단했다. 이에 메모리 출하량 예상치를 낮추면서 목표주가를 기존 300만원에서 190만원으로 하향 조정했다....",
+   "url": "https://n.news.naver.com/mnews/article/015/0005371243",
    "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-12-29",
-   "time": "15:57",
-   "title": "개인 매수에 5200 회복한 코스피…코스닥도 3%대↑",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B0%9C%EC%9D%B8%20%EB%A7%A4%EC%88%98%EC%97%90%205200%20%ED%9A%8C%EB%B3%B5%ED%95%9C%20%EC%BD%94%EC%8A%A4%ED%94%BC%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EB%8F%84%203%25%EB%8C%80%E2%86%91",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-29",
-   "time": "15:55",
-   "title": "[오늘의증시] 美 '쿠바 공습'에도 버텼다...삼전닉스 '빨간불'에 5200피...",
-   "source": "이코노미스트",
-   "summary": "미국의 쿠바 공습과 대중국 반도체 수출 규제 우려에도 국내 증시가 상승 마감하며 5200선에 안착했다. 앞서 28일(현지시간) 도널드 트럼프 미국 대통령은 사회관계망서비스(SNS) 트루스소셜에 글을 올려 자신의 지시로 쿠바의 공격용 드론과...",
-   "url": "https://n.news.naver.com/mnews/article/243/0000107715",
-   "impact": "중립",
+   "date": "2026-12-30",
+   "time": "08:04",
+   "title": "삼전·SK하닉, 프리마켓서 2%대 동반 하락…美반도체 약세 여파",
+   "source": "뉴시스",
+   "summary": "삼성전자와 SK하이닉스가 올해 증시 폐장일인 30일 프리마켓에서 동반 하락하고 있다. 미국 장기 국채금리 상승과 메모리 반도체 가격 상승세 둔화 우려에 뉴욕증시에서 반도체주가 일제히 하락한 영향으로 풀이된다. 넥스트레이드에 따르면...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014413847",
+   "impact": "주의",
    "auto": true
   }
  ],
@@ -1146,39 +1144,33 @@
  "disclosures": [
   {
    "date": "2026-12-24",
-   "title": "동일인등출자계열회사와의상품ㆍ용역거래",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000239",
-   "impact": "중립"
+   "title": "에스케이하이닉스(주) 투자판단 관련 주요경영사항",
+   "id": 245396451
   },
   {
-   "date": "2026-12-24",
-   "title": "특수관계인과의내부거래",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000228",
-   "impact": "중립"
+   "date": "2026-12-17",
+   "title": "에스케이하이닉스(주) 조회공시 요구(풍문 또는 보도)에 대한 답변(미확정)",
+   "id": 235336814
   },
   {
-   "date": "2026-12-24",
-   "title": "동일인등출자계열회사와의상품ㆍ용역거래",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000217",
-   "impact": "중립"
+   "date": "2026-12-15",
+   "title": "에스케이하이닉스(주) 주주명부폐쇄기간 또는 기준일 설정",
+   "id": 227182372
   },
   {
-   "date": "2026-12-24",
-   "title": "특수관계인과의내부거래",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000206",
-   "impact": "중립"
+   "date": "2026-12-10",
+   "title": "에스케이하이닉스(주) 자기주식 처분 결정",
+   "id": 221516119
   },
   {
-   "date": "2026-12-24",
-   "title": "동일인등출자계열회사와의상품ㆍ용역거래",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000202",
-   "impact": "중립"
+   "date": "2026-12-08",
+   "title": "에스케이하이닉스(주) 조회공시 요구(풍문 또는 보도)에 대한 답변(부인)",
+   "id": 217846230
   },
   {
-   "date": "2026-12-24",
-   "title": "투자판단관련주요경영사항",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800001",
-   "impact": "중립"
+   "date": "2026-12-01",
+   "title": "에스케이하이닉스(주) 조회공시 요구(풍문 또는 보도)에 대한 답변(부인)",
+   "id": 209311057
   }
  ],
  "flows": [
