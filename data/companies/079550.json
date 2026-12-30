@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-19",
-   416000.0
-  ],
-  [
    "2025-12-22",
    418000.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-29",
-   455500.0
+   453500.0
+  ],
+  [
+   "2026-12-30",
+   457000.0
   ]
  ],
  "price": {
-  "close": 455500.0,
-  "r1m": 0.08711217183770881,
-  "r3m": -0.3311306901615272,
-  "pos52": 0.2094272076372315,
+  "close": 457000.0,
+  "r1m": 0.05057471264367819,
+  "r3m": -0.3299120234604106,
+  "pos52": 0.21121718377088305,
   "hi52": 1118000.0,
   "lo52": 280000.0,
-  "vol20": 129883.85,
-  "last_date": "2026-12-29"
+  "vol20": 128128.2,
+  "last_date": "2026-12-30"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 100210.0,
-  "per": 45.04,
-  "pbr": 6.32,
-  "dividend_yield": 0.0069,
+  "market_cap_eok": 100540.0,
+  "per": 45.18,
+  "pbr": 6.34,
+  "dividend_yield": 0.006500000000000001,
   "roe": 0.1491,
   "debt_ratio": 4.5409,
   "op_margin": 0.06309999999999999,
-  "cns_per": 37.35,
+  "cns_per": 37.47,
   "cns_eps": 12197.0,
   "target": 654000.0,
   "recomm": 4.0
@@ -1076,50 +1076,61 @@
  "news": [
   {
    "date": "2026-12-30",
-   "time": "07:10",
-   "title": "軍 로봇개 시장 열린다…현대로템·LIG D&A 선점 경쟁",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E8%BB%8D%20%EB%A1%9C%EB%B4%87%EA%B0%9C%20%EC%8B%9C%EC%9E%A5%20%EC%97%B4%EB%A6%B0%EB%8B%A4%E2%80%A6%ED%98%84%EB%8C%80%EB%A1%9C%ED%85%9C%C2%B7LIG%20D%26A%20%EC%84%A0%EC%A0%90%20%EA%B2%BD%EC%9F%81",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-29",
    "time": null,
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "title": "선급금지급결정",
    "source": "DART 공시",
-   "summary": "국민연금공단",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000493",
+   "summary": "LIG디펜스앤에어로스페이스",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800429",
    "impact": "중립",
    "auto": true,
    "kind": "공시"
   },
   {
-   "date": "2026-12-29",
-   "time": "18:35",
-   "title": "29일, 기관 거래소에서 SK하이닉스(+2.03%), 삼성전기(+0.44%) 등 순매도",
-   "source": "한국경제신문",
+   "date": "2026-12-30",
+   "time": null,
+   "title": "단일판매ㆍ공급계약체결",
+   "source": "DART 공시",
+   "summary": "LIG디펜스앤에어로스페이스",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800395",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "16:28",
+   "title": "LIG D&A, 장거리 공대공 유도탄 완성품 개발 계약... 1163억원 규모",
+   "source": "조선경제i",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=29%EC%9D%BC%2C%20%EA%B8%B0%EA%B4%80%20%EA%B1%B0%EB%9E%98%EC%86%8C%EC%97%90%EC%84%9C%20SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%28%2B2.03%25%29%2C%20%EC%82%BC%EC%84%B1%EC%A0%84%EA%B8%B0%28%2B0.44%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EB%8F%84",
-   "impact": "주의",
+   "url": "https://search.naver.com/search.naver?where=news&query=LIG%20D%26A%2C%20%EC%9E%A5%EA%B1%B0%EB%A6%AC%20%EA%B3%B5%EB%8C%80%EA%B3%B5%20%EC%9C%A0%EB%8F%84%ED%83%84%20%EC%99%84%EC%84%B1%ED%92%88%20%EA%B0%9C%EB%B0%9C%20%EA%B3%84%EC%95%BD...%201163%EC%96%B5%EC%9B%90%20%EA%B7%9C%EB%AA%A8",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-29",
-   "time": "16:05",
-   "title": "美 쿠바 공습 여파에 방산주 동반 급등…관련 ETF도 '껑충'(종합)",
-   "source": "연합뉴스",
+   "date": "2026-12-30",
+   "time": "15:58",
+   "title": "LIG D&A, KF-21 장거리공대공유도탄 개발 수주…1163억원 규모",
+   "source": "서울경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E7%BE%8E%20%EC%BF%A0%EB%B0%94%20%EA%B3%B5%EC%8A%B5%20%EC%97%AC%ED%8C%8C%EC%97%90%20%EB%B0%A9%EC%82%B0%EC%A3%BC%20%EB%8F%99%EB%B0%98%20%EA%B8%89%EB%93%B1%E2%80%A6%EA%B4%80%EB%A0%A8%20ETF%EB%8F%84%20%27%EA%BB%91%EC%B6%A9%27%28%EC%A2%85%ED%95%A9%29",
+   "url": "https://search.naver.com/search.naver?where=news&query=LIG%20D%26A%2C%20KF-21%20%EC%9E%A5%EA%B1%B0%EB%A6%AC%EA%B3%B5%EB%8C%80%EA%B3%B5%EC%9C%A0%EB%8F%84%ED%83%84%20%EA%B0%9C%EB%B0%9C%20%EC%88%98%EC%A3%BC%E2%80%A61163%EC%96%B5%EC%9B%90%20%EA%B7%9C%EB%AA%A8",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-29",
+   "date": "2026-12-30",
+   "time": "15:57",
+   "title": "쿠바發 불기둥에…방산주 경계령",
+   "source": "이데일리",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BF%A0%EB%B0%94%E7%99%BC%20%EB%B6%88%EA%B8%B0%EB%91%A5%EC%97%90%E2%80%A6%EB%B0%A9%EC%82%B0%EC%A3%BC%20%EA%B2%BD%EA%B3%84%EB%A0%B9",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-30",
    "time": "15:51",
    "title": "코스피 외국인 순매수,도 상위20종목",
    "source": "인포스탁",
@@ -1128,24 +1139,25 @@
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-29",
-   "time": "15:37",
-   "title": "LIG디펜스앤에어로스페이스, 임원ㆍ주요주주 특정증권등 소유주식수 변동",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=LIG%EB%94%94%ED%8E%9C%EC%8A%A4%EC%95%A4%EC%97%90%EC%96%B4%EB%A1%9C%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4%2C%20%EC%9E%84%EC%9B%90%E3%86%8D%EC%A3%BC%EC%9A%94%EC%A3%BC%EC%A3%BC%20%ED%8A%B9%EC%A0%95%EC%A6%9D%EA%B6%8C%EB%93%B1%20%EC%86%8C%EC%9C%A0%EC%A3%BC%EC%8B%9D%EC%88%98%20%EB%B3%80%EB%8F%99",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "079550",
  "name": "LIG넥스원",
  "market": "KOSPI",
- "as_of": "2026-12-29",
+ "as_of": "2026-12-30",
  "disclosures": [
+  {
+   "date": "2026-12-30",
+   "title": "선급금지급결정",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800429",
+   "impact": "중립"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "단일판매ㆍ공급계약체결",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800395",
+   "impact": "긍정"
+  },
   {
    "date": "2026-12-29",
    "title": "임원ㆍ주요주주특정증권등소유상황보고서",
@@ -1160,22 +1172,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-30",
-   16589.0,
-   -12031.0,
-   -3571.0,
-   435000.0,
-   0.2801
-  ],
-  [
-   "2026-12-01",
-   6441.0,
-   3340.0,
-   -10128.0,
-   457000.0,
-   0.2804
-  ],
   [
    "2026-12-02",
    15564.0,
@@ -1319,6 +1315,22 @@
    -186473.0,
    442000.0,
    0.2867
+  ],
+  [
+   "2026-12-29",
+   46458.0,
+   -31885.0,
+   -15395.0,
+   453500.0,
+   0.289
+  ],
+  [
+   "2026-12-30",
+   33313.0,
+   -26322.0,
+   -5372.0,
+   457000.0,
+   0.2905
   ]
  ],
  "tracked": true

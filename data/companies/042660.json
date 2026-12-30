@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-19",
-   109500.0
-  ],
-  [
    "2025-12-22",
    109700.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-29",
-   52600.0
+   52500.0
+  ],
+  [
+   "2026-12-30",
+   53000.0
   ]
  ],
  "price": {
-  "close": 52600.0,
-  "r1m": 0.18602029312288604,
-  "r3m": -0.33501896333754744,
-  "pos52": 0.11361665221162186,
+  "close": 53000.0,
+  "r1m": 0.13856068743286798,
+  "r3m": -0.3274111675126904,
+  "pos52": 0.1170858629661752,
   "hi52": 154800.0,
   "lo52": 39500.0,
-  "vol20": 800112.7,
-  "last_date": "2026-12-29"
+  "vol20": 777908.1,
+  "last_date": "2026-12-30"
  },
  "quarters": [
   {
@@ -1059,13 +1059,13 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 161173.0,
-  "per": 8.27,
-  "pbr": 2.17,
+  "market_cap_eok": 162399.0,
+  "per": 8.33,
+  "pbr": 2.19,
   "roe": 0.3023,
   "debt_ratio": 1.7412,
   "op_margin": 0.1423,
-  "cns_per": 9.58,
+  "cns_per": 9.65,
   "cns_eps": 5490.0,
   "target": 92826.0,
   "recomm": 4.0
@@ -1075,60 +1075,61 @@
  "news": [
   {
    "date": "2026-12-30",
-   "time": "07:00",
-   "title": "오스탈USA 공들인 한화...2000억 더 쓴 경쟁사 뒤엔 블랙록·칼라일 그림자",
-   "source": "인베스트조선",
+   "time": null,
+   "title": "[기재정정]생산중단",
+   "source": "DART 공시",
+   "summary": "한화오션",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800162",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "17:00",
+   "title": "LNG선 다음 먹거리는 FPSO…조선 3사, 조 단위 수주 총력전",
+   "source": "이투데이",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EC%8A%A4%ED%83%88USA%20%EA%B3%B5%EB%93%A4%EC%9D%B8%20%ED%95%9C%ED%99%94...2000%EC%96%B5%20%EB%8D%94%20%EC%93%B4%20%EA%B2%BD%EC%9F%81%EC%82%AC%20%EB%92%A4%EC%97%94%20%EB%B8%94%EB%9E%99%EB%A1%9D%C2%B7%EC%B9%BC%EB%9D%BC%EC%9D%BC%20%EA%B7%B8%EB%A6%BC%EC%9E%90",
+   "url": "https://search.naver.com/search.naver?where=news&query=LNG%EC%84%A0%20%EB%8B%A4%EC%9D%8C%20%EB%A8%B9%EA%B1%B0%EB%A6%AC%EB%8A%94%20FPSO%E2%80%A6%EC%A1%B0%EC%84%A0%203%EC%82%AC%2C%20%EC%A1%B0%20%EB%8B%A8%EC%9C%84%20%EC%88%98%EC%A3%BC%20%EC%B4%9D%EB%A0%A5%EC%A0%84",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "16:55",
+   "title": "중후장대 기업 수장들, 새해 첫 행보...'현장 직접 챙긴다'",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A4%91%ED%9B%84%EC%9E%A5%EB%8C%80%20%EA%B8%B0%EC%97%85%20%EC%88%98%EC%9E%A5%EB%93%A4%2C%20%EC%83%88%ED%95%B4%20%EC%B2%AB%20%ED%96%89%EB%B3%B4...%27%ED%98%84%EC%9E%A5%20%EC%A7%81%EC%A0%91%20%EC%B1%99%EA%B8%B4%EB%8B%A4%27",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
    "date": "2026-12-30",
-   "time": "07:00",
-   "title": "공정위 조사에도 달라지지 않은 ㈜한화의 '이름값'",
-   "source": "인베스트조선",
+   "time": "14:21",
+   "title": "한화, 창립 74년 만에 '재계 빅5' 도약…김동관 수석부회장 새해 과제...",
+   "source": "뉴시스",
+   "summary": "한화그룹이 방산 수출 호황과 조선 부문의 실적 개선에 힘입어 재계 5위에 올라섰다. 주력 계열사인 한화에어로스페이스와 한화오션이 그룹의 외형 성장을 이끈 가운데, 새해에는 김동관 수석부회장이 성장세를 이어가며 경영 능력을 입증할 수...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014415148",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-30",
+   "time": "11:15",
+   "title": "한화, 경남 소부장 경쟁력 키운다",
+   "source": "헤럴드경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B3%B5%EC%A0%95%EC%9C%84%20%EC%A1%B0%EC%82%AC%EC%97%90%EB%8F%84%20%EB%8B%AC%EB%9D%BC%EC%A7%80%EC%A7%80%20%EC%95%8A%EC%9D%80%20%E3%88%9C%ED%95%9C%ED%99%94%EC%9D%98%20%27%EC%9D%B4%EB%A6%84%EA%B0%92%27",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%2C%20%EA%B2%BD%EB%82%A8%20%EC%86%8C%EB%B6%80%EC%9E%A5%20%EA%B2%BD%EC%9F%81%EB%A0%A5%20%ED%82%A4%EC%9A%B4%EB%8B%A4",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-29",
-   "time": null,
-   "title": "[기재정정]생산중단",
-   "source": "DART 공시",
-   "summary": "한화오션",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229800819",
-   "impact": "중립",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-12-29",
-   "time": "18:54",
-   "title": "[기업] 한화, 이웃돕기 성금 40억 원 기탁...누적 660억 원",
-   "source": "YTN",
-   "summary": "한화그룹은 사회복지공동모금회에 이웃돕기 성금 40억 원을 기탁했다고 밝혔습니다. 올해 성금은 한화 에어로스페이스와 한화오션 등 8개 계열사가 함께 마련했고, 지난 2003년부터 누적된 성금은 모두 660억 원에 달합니다. 한화는 또 각 계열사가...",
-   "url": "https://n.news.naver.com/mnews/article/052/0002453628",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-29",
-   "time": "16:48",
-   "title": "정부, 핵잠 개발 속도낸다… “내년 상세설계·건조 착수”",
-   "source": "조선비즈",
-   "summary": "내년 3분기 협상 거쳐 연내 건조 계약 목표 한화오션·HD현대重, 첫 국산 핵잠 수주 경쟁 원자로 개발에 국내 원전업계 역량 총동원 美서 농축우라늄 들여와 연료봉도 자체 제작 정부가 내년부터 한국형 핵추진잠수함(핵잠) 상세설계와 건조에...",
-   "url": "https://n.news.naver.com/mnews/article/366/0001214682",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-29",
-   "time": "16:38",
+   "date": "2026-12-30",
+   "time": "10:44",
    "title": "한화오션(주) (정정)생산중단",
    "source": "거래소 공시",
    "summary": "",
@@ -1141,8 +1142,14 @@
  "code": "042660",
  "name": "한화오션",
  "market": "KOSPI",
- "as_of": "2026-12-29",
+ "as_of": "2026-12-30",
  "disclosures": [
+  {
+   "date": "2026-12-30",
+   "title": "[기재정정]생산중단",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800162",
+   "impact": "중립"
+  },
   {
    "date": "2026-12-29",
    "title": "[기재정정]생산중단",
@@ -1163,22 +1170,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-30",
-   58169.0,
-   36510.0,
-   -92958.0,
-   46550.0,
-   0.10490000000000001
-  ],
-  [
-   "2026-12-01",
-   -68095.0,
-   163536.0,
-   -94140.0,
-   48700.0,
-   0.1041
-  ],
   [
    "2026-12-02",
    79041.0,
@@ -1322,6 +1313,22 @@
    87091.0,
    50000.0,
    0.0968
+  ],
+  [
+   "2026-12-29",
+   205113.0,
+   80305.0,
+   -273301.0,
+   52500.0,
+   0.09759999999999999
+  ],
+  [
+   "2026-12-30",
+   76665.0,
+   -35623.0,
+   -35924.0,
+   53000.0,
+   0.0978
   ]
  ],
  "tracked": true

@@ -47,12 +47,12 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 25249.0,
-  "per": 29.31,
-  "cns_per": 23.85,
+  "market_cap_eok": 27318.0,
+  "per": 31.71,
+  "cns_per": 25.8,
   "cns_eps": 3275.0,
-  "pbr": 1.61,
-  "dividend_yield": 0.0066,
+  "pbr": 1.74,
+  "dividend_yield": 0.0063,
   "target": 93500.0,
   "recomm": 4.0,
   "roe": 0.0594,
@@ -289,10 +289,6 @@
  "tracked": true,
  "as_of": "2026-12-30",
  "history": [
-  [
-   "2025-12-19",
-   28800.0
-  ],
   [
    "2025-12-22",
    29450.0
@@ -1287,18 +1283,22 @@
   ],
   [
    "2026-12-29",
-   78100.0
+   78700.0
+  ],
+  [
+   "2026-12-30",
+   84500.0
   ]
  ],
  "price": {
-  "close": 78100.0,
-  "r1m": 0.30166666666666675,
-  "r3m": 0.42258652094717664,
-  "pos52": 0.8187808896210873,
+  "close": 84500.0,
+  "r1m": 0.3161993769470406,
+  "r3m": 0.5335753176043556,
+  "pos52": 0.9232053422370617,
   "hi52": 89100.0,
-  "lo52": 28400.0,
-  "vol20": 189369.95,
-  "last_date": "2026-12-29"
+  "lo52": 29200.0,
+  "vol20": 197137.45,
+  "last_date": "2026-12-30"
  },
  "disclosures": [
   {
@@ -1333,22 +1333,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-30",
-   -54235.0,
-   60571.0,
-   -4881.0,
-   64200.0,
-   0.145
-  ],
-  [
-   "2026-12-01",
-   -45119.0,
-   77901.0,
-   -32540.0,
-   65600.0,
-   0.1433
-  ],
   [
    "2026-12-02",
    67276.0,
@@ -1492,67 +1476,86 @@
    3092.0,
    75300.0,
    0.1356
+  ],
+  [
+   "2026-12-29",
+   -54767.0,
+   28698.0,
+   22278.0,
+   78700.0,
+   0.1341
+  ],
+  [
+   "2026-12-30",
+   -47440.0,
+   73529.0,
+   -26644.0,
+   84500.0,
+   0.1326
   ]
  ],
  "news": [
   {
    "date": "2026-12-30",
-   "time": "00:19",
-   "title": "토종 클라우드 4곳, 한 달 새 연쇄 ‘피습’… 정부, 업계 긴급 소집",
-   "source": "국민일보",
-   "summary": "NHN·KT·네이버에 이어 카카오클라우드도 해킹 공격을 당해 고객사 정보가 유출됐다. 국내 주요 클라우드가 연쇄 공격을 받자 정부는 운영사 보안 책임자들을 긴급 소집했다. 29일 카카오클라우드 운영사인 카카오엔터프라이즈에 따르면 지난 24일...",
-   "url": "https://n.news.naver.com/mnews/article/005/0001894183",
+   "time": "17:44",
+   "title": "줄줄이 뚫린 클라우드…공공기관 보안 ‘비상’",
+   "source": "서울경제",
+   "summary": "NHN·KT·네이버·카카오의 클라우드 관련 서비스에서 한 달 새 침해사고가 잇따르면서 기업과 공공기관의 데이터 관리에 경고등이 켜졌다. 클라우드 사업자의 보안 사고는 서비스를 이용하는 여러 기업과 기관의 피해로 번질 수 있어 파장이 크다....",
+   "url": "https://n.news.naver.com/mnews/article/011/0004698137",
    "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-12-29",
-   "time": "18:49",
-   "title": "NHN·KT·네이버 이어 카카오클라우드도 뚫렸다… 정부, 업계 긴급 소...",
-   "source": "국민일보",
-   "summary": "NHN·KT·네이버에 이어 카카오클라우드도 해킹 공격을 당해 고객사 정보가 유출됐다. 국내 주요 클라우드가 연쇄 공격을 받자 정부는 운영사 보안 책임자들을 긴급 소집했다. 29일 카카오클라우드 운영사인 카카오엔터프라이즈에 따르면 지난 24일...",
-   "url": "https://n.news.naver.com/mnews/article/005/0001894134",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-29",
-   "time": "16:20",
-   "title": "해킹 표적된 클라우드 기업들…정부 긴급 보안점검 회의 열어",
-   "source": "헤럴드경제",
+   "date": "2026-12-30",
+   "time": "12:59",
+   "title": "변동성완화장치(VI) 발동 종목, 발동횟수 기준",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%B4%ED%82%B9%20%ED%91%9C%EC%A0%81%EB%90%9C%20%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C%20%EA%B8%B0%EC%97%85%EB%93%A4%E2%80%A6%EC%A0%95%EB%B6%80%20%EA%B8%B4%EA%B8%89%20%EB%B3%B4%EC%95%88%EC%A0%90%EA%B2%80%20%ED%9A%8C%EC%9D%98%20%EC%97%B4%EC%96%B4",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B3%80%EB%8F%99%EC%84%B1%EC%99%84%ED%99%94%EC%9E%A5%EC%B9%98%28VI%29%20%EB%B0%9C%EB%8F%99%20%EC%A2%85%EB%AA%A9%2C%20%EB%B0%9C%EB%8F%99%ED%9A%9F%EC%88%98%20%EA%B8%B0%EC%A4%80",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-29",
-   "time": "16:17",
-   "title": "NHN·네이버 이어 카카오까지 뚫렸다…정부, 클라우드 보안책임자 긴...",
-   "source": "서울경제",
-   "summary": "NHN(181710)클라우드, 네이버클라우드에 이어 카카오(035720)클라우드에서도 해킹 사고가 터지자 정부가 각 사업자에 긴급 점검을 주문했다. 실효성 있는 보안 강화 방안과 재발 방지를 위한 기술적 보완 사항도 논의했다. 과학기술정보통신부는 29일...",
-   "url": "https://n.news.naver.com/mnews/article/011/0004697630",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-29",
-   "time": "15:17",
-   "title": "카카오클라우드, 고객 개인정보·접속 인증정보 유출",
-   "source": "더팩트",
-   "summary": "관리자 계정 탈취 정황…이메일·비밀번호 등 유출 NHN·네이버 이어 카카오까지…클라우드 보안 비상 카카오엔터프라이즈가 운영하는 클라우드 서비스 '카카오클라우드'가 해킹 공격을 받아 고객 개인정보가 유출됐다. 카카오엔터프라이즈는 지난...",
-   "url": "https://n.news.naver.com/mnews/article/629/0000566167",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-29",
-   "time": "14:30",
-   "title": "카카오클라우드도 해킹 공격당했다…고객사 인증정보 탈취",
-   "source": "헤럴드경제",
+   "date": "2026-12-30",
+   "time": "12:00",
+   "title": "코스피 상승률 상위 50종목",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%B9%B4%EC%B9%B4%EC%98%A4%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C%EB%8F%84%20%ED%95%B4%ED%82%B9%20%EA%B3%B5%EA%B2%A9%EB%8B%B9%ED%96%88%EB%8B%A4%E2%80%A6%EA%B3%A0%EA%B0%9D%EC%82%AC%20%EC%9D%B8%EC%A6%9D%EC%A0%95%EB%B3%B4%20%ED%83%88%EC%B7%A8",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%83%81%EC%8A%B9%EB%A5%A0%20%EC%83%81%EC%9C%84%2050%EC%A2%85%EB%AA%A9",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "11:30",
+   "title": "[장중수급포착] NHN, 외국인/기관 동시 순매수… 주가 +10.13%",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20NHN%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8/%EA%B8%B0%EA%B4%80%20%EB%8F%99%EC%8B%9C%20%EC%88%9C%EB%A7%A4%EC%88%98%E2%80%A6%20%EC%A3%BC%EA%B0%80%20%2B10.13%25",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "11:05",
+   "title": "코스피 상승률 상위 20종목(직전 30분 기준)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%83%81%EC%8A%B9%EB%A5%A0%20%EC%83%81%EC%9C%84%2020%EC%A2%85%EB%AA%A9%28%EC%A7%81%EC%A0%84%2030%EB%B6%84%20%EA%B8%B0%EC%A4%80%29",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "11:02",
+   "title": "변동성완화장치(VI) 발동 종목, 발동시간 기준",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B3%80%EB%8F%99%EC%84%B1%EC%99%84%ED%99%94%EC%9E%A5%EC%B9%98%28VI%29%20%EB%B0%9C%EB%8F%99%20%EC%A2%85%EB%AA%A9%2C%20%EB%B0%9C%EB%8F%99%EC%8B%9C%EA%B0%84%20%EA%B8%B0%EC%A4%80",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"

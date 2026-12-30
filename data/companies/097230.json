@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-19",
-   21950.0
-  ],
-  [
    "2025-12-22",
    21650.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-29",
-   12570.0
+   12540.0
+  ],
+  [
+   "2026-12-30",
+   12600.0
   ]
  ],
  "price": {
-  "close": 12570.0,
-  "r1m": 0.13961922030825025,
-  "r3m": -0.13608247422680408,
-  "pos52": 0.11504793664026677,
+  "close": 12600.0,
+  "r1m": 0.0966057441253263,
+  "r3m": -0.14343983684568318,
+  "pos52": 0.11629845769070446,
   "hi52": 33800.0,
   "lo52": 9810.0,
-  "vol20": 211874.4,
-  "last_date": "2026-12-29"
+  "vol20": 208093.8,
+  "last_date": "2026-12-30"
  },
  "quarters": [
   {
@@ -1059,8 +1059,8 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 11341.0,
-  "per": 6.33,
+  "market_cap_eok": 11377.0,
+  "per": 6.35,
   "pbr": 1.42,
   "roe": 0.3127,
   "debt_ratio": 2.3275,
@@ -1070,65 +1070,67 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "time": null,
-   "title": "단일판매ㆍ공급계약체결",
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
    "source": "DART 공시",
    "summary": "HJ중공업",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229801006",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800384",
    "impact": "긍정",
    "auto": true,
    "kind": "공시"
   },
   {
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "time": null,
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "title": "[기재정정]소송등의제기ㆍ신청(일정금액이상의청구)",
    "source": "DART 공시",
-   "summary": "정재진",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000165",
-   "impact": "중립",
+   "summary": "HJ중공업",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800378",
+   "impact": "주의",
    "auto": true,
    "kind": "공시"
   },
   {
-   "date": "2026-12-29",
-   "time": "19:18",
-   "title": "HJ重, 해군 신형고속정 4척 진수…연안 수호 강화",
-   "source": "국제신문",
-   "summary": "- 해역 방어할 첨단 방호체계 갖춰 - “해양 방위산업 발전 힘 보탤 것” HJ중공업이 우리 해군의 연안 방어 전력인 국산 신형고속정 4척의 통합진수식을 열었다. HJ중공업은 지난 28일 부산 영도조선소에서 곽광섭 해군 작전사령관, 최상덕...",
-   "url": "https://n.news.naver.com/mnews/article/658/0000165242",
+   "date": "2026-12-30",
+   "time": "14:59",
+   "title": "HJ중공업, 연말연시 맞아 이웃돕기성금 6000만원 기탁",
+   "source": "뉴스1",
+   "summary": "HJ중공업(097230)이 연말연시를 맞아 지역사회의 어려운 이웃을 돕기 위해 총 6000만 원의 성금을 기탁하며 나눔을 실천했다. HJ중공업은 지난 21일 구세군자선냄비본부에 이웃돕기 성금 1000만 원을 전달한 데 이어 29일 부산사회복지공동모금회에도...",
+   "url": "https://n.news.naver.com/mnews/article/421/0009372855",
    "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-12-29",
-   "time": "19:18",
-   "title": "참수리 대체할 신형고속정 4척 띄웠다",
-   "source": "파이낸셜뉴스",
-   "summary": "HJ중공업이 해군의 연안방어를 책임질 신형고속정 4척을 추가 진수하며 국산 고속정 건조 분야의 기술력과 경쟁력을 재차 입증했다. HJ중공업은 지난 28일 부산 영도조선소에서 해군 신형고속정(PKX-B Batch-II) 4척의 통합진수식을 개최했다고 29일...",
-   "url": "https://n.news.naver.com/mnews/article/014/0005626291",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-29",
-   "time": "17:55",
-   "title": "HJ중공업, 519억 규모 공사 수주",
-   "source": "뉴시스",
-   "summary": "HJ중공업은 519억원 규모의 안산장상 A-10BL 및 성남복정 1 B-2BL 통합형 민간참여 공공주택 건설사업 공사를 수주했다고 29일 공시했다. 이는 지난해 매출액 대비 2.60%에 해당하는 규모로 계약 기간은 오는 2030년 9월 30일까지다.",
-   "url": "https://n.news.naver.com/mnews/article/003/0014413339",
-   "impact": "긍정",
-   "auto": true
-  },
-  {
-   "date": "2026-12-29",
-   "time": "17:40",
-   "title": "HJ중공업 수주공시 - 안산장상 A-10BL 및 성남복정 1 B-2BL 통합형 민간참여 공공주택 건설사업 519.5억원 (매출액대비 2.60 %)",
-   "source": "한국경제신문",
+   "date": "2026-12-30",
+   "time": "14:09",
+   "title": "(주)에이치제이중공업 (정정)단일판매ㆍ공급계약체결",
+   "source": "거래소 공시",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=HJ%EC%A4%91%EA%B3%B5%EC%97%85%20%EC%88%98%EC%A3%BC%EA%B3%B5%EC%8B%9C%20-%20%EC%95%88%EC%82%B0%EC%9E%A5%EC%83%81%20A-10BL%20%EB%B0%8F%20%EC%84%B1%EB%82%A8%EB%B3%B5%EC%A0%95%201%20B-2BL%20%ED%86%B5%ED%95%A9%ED%98%95%20%EB%AF%BC%EA%B0%84%EC%B0%B8%EC%97%AC%20%EA%B3%B5%EA%B3%B5%EC%A3%BC%ED%83%9D%20%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%205",
+   "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EC%97%90%EC%9D%B4%EC%B9%98%EC%A0%9C%EC%9D%B4%EC%A4%91%EA%B3%B5%EC%97%85%20%28%EC%A0%95%EC%A0%95%29%EB%8B%A8%EC%9D%BC%ED%8C%90%EB%A7%A4%E3%86%8D%EA%B3%B5%EA%B8%89%EA%B3%84%EC%95%BD%EC%B2%B4%EA%B2%B0",
    "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "14:07",
+   "title": "(주)에이치제이중공업 (정정)소송등의제기ㆍ신청(일정금액 이상의 청구)",
+   "source": "거래소 공시",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EC%97%90%EC%9D%B4%EC%B9%98%EC%A0%9C%EC%9D%B4%EC%A4%91%EA%B3%B5%EC%97%85%20%28%EC%A0%95%EC%A0%95%29%EC%86%8C%EC%86%A1%EB%93%B1%EC%9D%98%EC%A0%9C%EA%B8%B0%E3%86%8D%EC%8B%A0%EC%B2%AD%28%EC%9D%BC%EC%A0%95%EA%B8%88%EC%95%A1%20%EC%9D%B4%EC%83%81%EC%9D%98%20%EC%B2%AD%EA%B5%AC%29",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "11:07",
+   "title": "HJ중공업, 연말연시 이웃돕기성금 6000만원 기탁",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=HJ%EC%A4%91%EA%B3%B5%EC%97%85%2C%20%EC%97%B0%EB%A7%90%EC%97%B0%EC%8B%9C%20%EC%9D%B4%EC%9B%83%EB%8F%95%EA%B8%B0%EC%84%B1%EA%B8%88%206000%EB%A7%8C%EC%9B%90%20%EA%B8%B0%ED%83%81",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1136,8 +1138,20 @@
  "code": "097230",
  "name": "HJ중공업",
  "market": "KOSPI",
- "as_of": "2026-12-29",
+ "as_of": "2026-12-30",
  "disclosures": [
+  {
+   "date": "2026-12-30",
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800384",
+   "impact": "긍정"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "[기재정정]소송등의제기ㆍ신청(일정금액이상의청구)",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800378",
+   "impact": "주의"
+  },
   {
    "date": "2026-12-29",
    "title": "단일판매ㆍ공급계약체결",
@@ -1158,22 +1172,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-30",
-   29466.0,
-   -7797.0,
-   -21767.0,
-   11490.0,
-   0.0665
-  ],
-  [
-   "2026-12-01",
-   6537.0,
-   -16903.0,
-   10592.0,
-   11740.0,
-   0.0665
-  ],
   [
    "2026-12-02",
    11305.0,
@@ -1317,6 +1315,22 @@
    -2369.0,
    12060.0,
    0.06559999999999999
+  ],
+  [
+   "2026-12-29",
+   52507.0,
+   -753.0,
+   -52590.0,
+   12540.0,
+   0.0662
+  ],
+  [
+   "2026-12-30",
+   49657.0,
+   -3859.0,
+   -56753.0,
+   12600.0,
+   0.0668
   ]
  ],
  "tracked": true

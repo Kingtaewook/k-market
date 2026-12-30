@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-19",
-   24950.0
-  ],
-  [
    "2025-12-22",
    25300.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-29",
-   71500.0
+   71600.0
+  ],
+  [
+   "2026-12-30",
+   68200.0
   ]
  ],
  "price": {
-  "close": 71500.0,
-  "r1m": 0.2201365187713311,
-  "r3m": 0.4973821989528795,
-  "pos52": 0.9545903257650543,
+  "close": 68200.0,
+  "r1m": 0.11074918566775249,
+  "r3m": 0.4237995824634655,
+  "pos52": 0.8894373149062191,
   "hi52": 73800.0,
   "lo52": 23150.0,
-  "vol20": 1697476.6,
-  "last_date": "2026-12-29"
+  "vol20": 1712579.65,
+  "last_date": "2026-12-30"
  },
  "quarters": [
   {
@@ -1059,81 +1059,84 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 140140.0,
-  "per": 18.96,
-  "pbr": 2.76,
-  "dividend_yield": 0.011399999999999999,
+  "market_cap_eok": 133672.0,
+  "per": 18.08,
+  "pbr": 2.63,
+  "dividend_yield": 0.011000000000000001,
   "roe": 0.1536,
   "debt_ratio": 1.2987,
   "op_margin": 0.172,
-  "cns_per": 16.05,
-  "cns_eps": 4454.0,
-  "target": 83182.0,
+  "cns_per": 15.33,
+  "cns_eps": 4448.0,
+  "target": 83455.0,
   "recomm": 4.0
  },
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "time": "18:35",
-   "title": "29일, 기관 거래소에서 SK하이닉스(+2.03%), 삼성전기(+0.44%) 등 순매도",
+   "title": "30일, 기관 거래소에서 삼성전자(-2.76%), SK하이닉스(-2.85%) 등 순매도",
    "source": "한국경제신문",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=29%EC%9D%BC%2C%20%EA%B8%B0%EA%B4%80%20%EA%B1%B0%EB%9E%98%EC%86%8C%EC%97%90%EC%84%9C%20SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%28%2B2.03%25%29%2C%20%EC%82%BC%EC%84%B1%EC%A0%84%EA%B8%B0%28%2B0.44%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EB%8F%84",
+   "url": "https://search.naver.com/search.naver?where=news&query=30%EC%9D%BC%2C%20%EA%B8%B0%EA%B4%80%20%EA%B1%B0%EB%9E%98%EC%86%8C%EC%97%90%EC%84%9C%20%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%28-2.76%25%29%2C%20SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%28-2.85%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EB%8F%84",
    "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-29",
-   "time": "15:01",
-   "title": "작년 5위서 해외 수주 1위로…삼성E&A, 내년엔 카타르·멕시코 노린다...",
-   "source": "헤럴드경제",
-   "summary": "삼성E&A의 올해 해외 수주액이 지난해보다 70% 넘게 증가했다. 해외 건설 순위는 1년 만에 1위로 올라섰다. 삼성E&A는 3대 축인 화공·첨단산업·뉴에너지 수주 역량을 확대, 해외 수주 릴레이를 이어간다는 계획이다. 29일 해외건설협회에...",
-   "url": "https://n.news.naver.com/mnews/article/016/0002742964",
-   "impact": "긍정",
-   "auto": true
-  },
-  {
-   "date": "2026-12-29",
-   "time": "10:44",
-   "title": "삼성E&A, 올해 주가 3배 뛰었어도 호재 남았다…이마트, 홈플러스 반사...",
-   "source": "파이낸셜뉴스",
-   "summary": "12월 29일 오전, 주요 증권사 리포트를 정리해드립니다. 삼성E&A는 올해 주가가 크게 올랐지만, 실적 개선과 주주환원 확대 가능성 등 남은 호재가 주가를 뒷받침할 것이라는 분석이 나왔습니다. 이마트는 경쟁사 홈플러스의 영업 악화에 따른...",
-   "url": "https://n.news.naver.com/mnews/article/014/0005625859",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-29",
-   "time": "10:17",
-   "title": "[장중수급포착] 삼성E&A, 외국인/기관 동시 순매수… 주가 +1.59%",
-   "source": "뉴스핌",
+   "date": "2026-12-30",
+   "time": "17:08",
+   "title": "증시요약(8) - 기술적 분석 특징주 B(코스피)",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20%EC%82%BC%EC%84%B1E%26A%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8/%EA%B8%B0%EA%B4%80%20%EB%8F%99%EC%8B%9C%20%EC%88%9C%EB%A7%A4%EC%88%98%E2%80%A6%20%EC%A3%BC%EA%B0%80%20%2B1.59%25",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%8B%9C%EC%9A%94%EC%95%BD%288%29%20-%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "15:36",
+   "title": "코스피 하락률 상위 50종목",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%ED%95%98%EB%9D%BD%EB%A5%A0%20%EC%83%81%EC%9C%84%2050%EC%A2%85%EB%AA%A9",
+   "impact": "주의",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "14:08",
+   "title": "오후장 기술적 분석 특징주 B(코스피)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%ED%9B%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "14:05",
+   "title": "코스피 상승률 상위 20종목(직전 30분 기준)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%83%81%EC%8A%B9%EB%A5%A0%20%EC%83%81%EC%9C%84%2020%EC%A2%85%EB%AA%A9%28%EC%A7%81%EC%A0%84%2030%EB%B6%84%20%EA%B8%B0%EC%A4%80%29",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-29",
-   "time": "09:59",
-   "title": "신한證 \"삼성E&A, 수익성·주주환원 확대 기대…목표가 7.6%↑\"",
-   "source": "뉴스1",
-   "summary": "신한투자증권은 29일 삼성E&A(028050)의 수익성 개선과 주주환원 확대가 추가 주가 상승을 뒷받침할 것으로 전망했다. 목표주가를 기존 7만 9000원에서 8만 5000원으로 7.6% 상향하고 투자의견 '매수'를 유지했다. 김선미 신한투자증권 연구위원은...",
-   "url": "https://n.news.naver.com/mnews/article/421/0009369494",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-29",
-   "time": "09:31",
-   "title": "삼성E&A, 수주 확대·주주환원 기대…목표가↑ [신한투자증권]",
+   "date": "2026-12-30",
+   "time": "12:08",
+   "title": "오전장 기술적 분석 특징주 B(코스피)",
    "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1E%26A%2C%20%EC%88%98%EC%A3%BC%20%ED%99%95%EB%8C%80%C2%B7%EC%A3%BC%EC%A3%BC%ED%99%98%EC%9B%90%20%EA%B8%B0%EB%8C%80%E2%80%A6%EB%AA%A9%ED%91%9C%EA%B0%80%E2%86%91%20%5B%EC%8B%A0%ED%95%9C%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C%5D",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%A4%EC%A0%84%EC%9E%A5%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1141,7 +1144,7 @@
  "code": "028050",
  "name": "삼성E&A",
  "market": "KOSPI",
- "as_of": "2026-12-29",
+ "as_of": "2026-12-30",
  "disclosures": [
   {
    "date": "2026-12-16",
@@ -1175,22 +1178,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-30",
-   115458.0,
-   -249954.0,
-   -115552.0,
-   61400.0,
-   0.40299999999999997
-  ],
-  [
-   "2026-12-01",
-   336663.0,
-   -528707.0,
-   -55797.0,
-   60900.0,
-   0.4044
-  ],
   [
    "2026-12-02",
    159601.0,
@@ -1334,6 +1321,22 @@
    -78882.0,
    68300.0,
    0.4061
+  ],
+  [
+   "2026-12-29",
+   49435.0,
+   -204319.0,
+   -121964.0,
+   71600.0,
+   0.40630000000000005
+  ],
+  [
+   "2026-12-30",
+   -13542.0,
+   -317546.0,
+   70441.0,
+   68200.0,
+   0.40630000000000005
   ]
  ],
  "tracked": true

@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-19",
-   25400.0
-  ],
-  [
    "2025-12-22",
    24850.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-29",
-   15840.0
+   15810.0
+  ],
+  [
+   "2026-12-30",
+   15910.0
   ]
  ],
  "price": {
-  "close": 15840.0,
-  "r1m": 0.08344733242134073,
-  "r3m": -0.1876923076923077,
-  "pos52": 0.10586617781851512,
+  "close": 15910.0,
+  "r1m": 0.05573988055739876,
+  "r3m": -0.19808467741935487,
+  "pos52": 0.10907424381301559,
   "hi52": 35350.0,
   "lo52": 13530.0,
-  "vol20": 3319880.05,
-  "last_date": "2026-12-29"
+  "vol20": 2943732.05,
+  "last_date": "2026-12-30"
  },
  "quarters": [
   {
@@ -1059,13 +1059,13 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 135279.0,
-  "per": 15.59,
-  "pbr": 3.24,
+  "market_cap_eok": 135877.0,
+  "per": 15.66,
+  "pbr": 3.25,
   "roe": 0.2187,
   "debt_ratio": 2.8879,
   "op_margin": 0.1074,
-  "cns_per": 12.7,
+  "cns_per": 12.76,
   "cns_eps": 1247.0,
   "target": 27957.0,
   "recomm": 4.0
@@ -1073,6 +1073,50 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-30",
+   "time": "18:35",
+   "title": "30일, 외국인 거래소에서 KODEX 200선물인버스2X(+3.85%), LG씨엔에스(+3.70%) 등 순매수",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=30%EC%9D%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EA%B1%B0%EB%9E%98%EC%86%8C%EC%97%90%EC%84%9C%20KODEX%20200%EC%84%A0%EB%AC%BC%EC%9D%B8%EB%B2%84%EC%8A%A42X%28%2B3.85%25%29%2C%20LG%EC%94%A8%EC%97%94%EC%97%90%EC%8A%A4%28%2B3.70%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "18:05",
+   "title": "주식대차거래 잔고증가 상위종목(코스피)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A3%BC%EC%8B%9D%EB%8C%80%EC%B0%A8%EA%B1%B0%EB%9E%98%20%EC%9E%94%EA%B3%A0%EC%A6%9D%EA%B0%80%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "17:03",
+   "title": "경남도, 투자유치 10조6000억 원…역대 최대",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B2%BD%EB%82%A8%EB%8F%84%2C%20%ED%88%AC%EC%9E%90%EC%9C%A0%EC%B9%98%2010%EC%A1%B06000%EC%96%B5%20%EC%9B%90%E2%80%A6%EC%97%AD%EB%8C%80%20%EC%B5%9C%EB%8C%80",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "17:00",
+   "title": "LNG선 다음 먹거리는 FPSO…조선 3사, 조 단위 수주 총력전",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=LNG%EC%84%A0%20%EB%8B%A4%EC%9D%8C%20%EB%A8%B9%EA%B1%B0%EB%A6%AC%EB%8A%94%20FPSO%E2%80%A6%EC%A1%B0%EC%84%A0%203%EC%82%AC%2C%20%EC%A1%B0%20%EB%8B%A8%EC%9C%84%20%EC%88%98%EC%A3%BC%20%EC%B4%9D%EB%A0%A5%EC%A0%84",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-29",
    "time": null,
@@ -1094,56 +1138,12 @@
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-29",
-   "time": "18:05",
-   "title": "주식대차거래 잔고감소 상위종목(코스피)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A3%BC%EC%8B%9D%EB%8C%80%EC%B0%A8%EA%B1%B0%EB%9E%98%20%EC%9E%94%EA%B3%A0%EA%B0%90%EC%86%8C%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-29",
-   "time": "15:30",
-   "title": "韓 결국 LNG선 선두 자리 지켰지만…中 위협은 고민 [비즈360]",
-   "source": "헤럴드경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E9%9F%93%20%EA%B2%B0%EA%B5%AD%20LNG%EC%84%A0%20%EC%84%A0%EB%91%90%20%EC%9E%90%EB%A6%AC%20%EC%A7%80%EC%BC%B0%EC%A7%80%EB%A7%8C%E2%80%A6%E4%B8%AD%20%EC%9C%84%ED%98%91%EC%9D%80%20%EA%B3%A0%EB%AF%BC%20%5B%EB%B9%84%EC%A6%88360%5D",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-29",
-   "time": "13:22",
-   "title": "삼성중공업, 임원ㆍ주요주주 특정증권등 소유주식수 변동",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85%2C%20%EC%9E%84%EC%9B%90%E3%86%8D%EC%A3%BC%EC%9A%94%EC%A3%BC%EC%A3%BC%20%ED%8A%B9%EC%A0%95%EC%A6%9D%EA%B6%8C%EB%93%B1%20%EC%86%8C%EC%9C%A0%EC%A3%BC%EC%8B%9D%EC%88%98%20%EB%B3%80%EB%8F%99",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-29",
-   "time": "12:14",
-   "title": "삼성중공업(010140) 소폭 상승세 +3.56%",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85%28010140%29%20%EC%86%8C%ED%8F%AD%20%EC%83%81%EC%8A%B9%EC%84%B8%20%2B3.56%25",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "010140",
  "name": "삼성중공업",
  "market": "KOSPI",
- "as_of": "2026-12-29",
+ "as_of": "2026-12-30",
  "disclosures": [
   {
    "date": "2026-12-29",
@@ -1153,22 +1153,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-30",
-   -223521.0,
-   -406058.0,
-   630847.0,
-   15070.0,
-   0.28800000000000003
-  ],
-  [
-   "2026-12-01",
-   -578891.0,
-   441832.0,
-   110343.0,
-   16370.0,
-   0.2864
-  ],
   [
    "2026-12-02",
    -150675.0,
@@ -1312,6 +1296,22 @@
    460141.0,
    15200.0,
    0.2867
+  ],
+  [
+   "2026-12-29",
+   774834.0,
+   414211.0,
+   -1185918.0,
+   15810.0,
+   0.2966
+  ],
+  [
+   "2026-12-30",
+   427252.0,
+   -324366.0,
+   -16300.0,
+   15910.0,
+   0.29710000000000003
   ]
  ],
  "tracked": true

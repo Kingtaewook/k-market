@@ -47,10 +47,10 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 42225.0,
-  "per": 94.33,
-  "pbr": 8.93,
-  "dividend_yield": 0.0034000000000000002,
+  "market_cap_eok": 42615.0,
+  "per": 95.2,
+  "pbr": 9.01,
+  "dividend_yield": 0.0037,
   "roe": 0.11689999999999999,
   "debt_ratio": 0.3397,
   "op_margin": 0.1376
@@ -285,10 +285,6 @@
  "tracked": true,
  "as_of": "2026-12-30",
  "history": [
-  [
-   "2025-12-19",
-   63000.0
-  ],
   [
    "2025-12-22",
    63500.0
@@ -1284,17 +1280,21 @@
   [
    "2026-12-29",
    379500.0
+  ],
+  [
+   "2026-12-30",
+   383000.0
   ]
  ],
  "price": {
-  "close": 379500.0,
-  "r1m": 1.1810344827586206,
-  "r3m": 3.9868593955321945,
-  "pos52": 0.8370257193786605,
+  "close": 383000.0,
+  "r1m": 1.162619988706945,
+  "r3m": 4.120320855614973,
+  "pos52": 0.84593837535014,
   "hi52": 443500.0,
   "lo52": 50800.0,
-  "vol20": 975433.9,
-  "last_date": "2026-12-29"
+  "vol20": 995107.85,
+  "last_date": "2026-12-30"
  },
  "disclosures": [
   {
@@ -1329,22 +1329,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-30",
-   86997.0,
-   53756.0,
-   -138382.0,
-   177100.0,
-   0.29359999999999997
-  ],
-  [
-   "2026-12-01",
-   79425.0,
-   -36644.0,
-   -41151.0,
-   184800.0,
-   0.3018
-  ],
   [
    "2026-12-02",
    -65043.0,
@@ -1488,71 +1472,85 @@
    -210960.0,
    410000.0,
    0.2957
+  ],
+  [
+   "2026-12-29",
+   -170836.0,
+   -109974.0,
+   296584.0,
+   379500.0,
+   0.2803
+  ],
+  [
+   "2026-12-30",
+   -22815.0,
+   -3748.0,
+   11511.0,
+   383000.0,
+   0.2782
   ]
  ],
  "news": [
   {
    "date": "2026-12-30",
-   "time": "08:12",
-   "title": "[증시키워드] 삼성전자 목표가 29% 낮춘 신한證?현대차 4분기 실적 눈높이↓",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%A6%9D%EC%8B%9C%ED%82%A4%EC%9B%8C%EB%93%9C%5D%20%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EB%AA%A9%ED%91%9C%EA%B0%80%2029%25%20%EB%82%AE%EC%B6%98%20%EC%8B%A0%ED%95%9C%E8%AD%89%3F%ED%98%84%EB%8C%80%EC%B0%A8%204%EB%B6%84%EA%B8%B0%20%EC%8B%A4%EC%A0%81%20%EB%88%88%EB%86%92%EC%9D%B4%E2%86%93",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-29",
-   "time": "18:42",
-   "title": "연초 코스닥 뛰어든 개미, 수익률 -37%…광통신?보안株 약진 [마켓시그널]",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%B0%EC%B4%88%20%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EB%9B%B0%EC%96%B4%EB%93%A0%20%EA%B0%9C%EB%AF%B8%2C%20%EC%88%98%EC%9D%B5%EB%A5%A0%20-37%25%E2%80%A6%EA%B4%91%ED%86%B5%EC%8B%A0%3F%EB%B3%B4%EC%95%88%E6%A0%AA%20%EC%95%BD%EC%A7%84%20%5B%EB%A7%88%EC%BC%93%EC%8B%9C%EA%B7%B8%EB%84%90%5D",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-29",
    "time": "18:35",
-   "title": "29일, 기관 코스닥에서 안랩(-7.44%), 엔키화이트햇(+4.09%) 등 순매도",
+   "title": "30일, 코스닥 외국인 순매도상위에 IT 서비스 업종 4종목",
    "source": "한국경제신문",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=29%EC%9D%BC%2C%20%EA%B8%B0%EA%B4%80%20%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%97%90%EC%84%9C%20%EC%95%88%EB%9E%A9%28-7.44%25%29%2C%20%EC%97%94%ED%82%A4%ED%99%94%EC%9D%B4%ED%8A%B8%ED%96%87%28%2B4.09%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EB%8F%84",
+   "url": "https://search.naver.com/search.naver?where=news&query=30%EC%9D%BC%2C%20%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EB%8F%84%EC%83%81%EC%9C%84%EC%97%90%20IT%20%EC%84%9C%EB%B9%84%EC%8A%A4%20%EC%97%85%EC%A2%85%204%EC%A2%85%EB%AA%A9",
    "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-29",
-   "time": "18:35",
-   "title": "29일, 코스닥 외국인 순매도상위에 기계·장비 업종 7종목",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=29%EC%9D%BC%2C%20%EC%BD%94%EC%8A%A4%EB%8B%A5%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EB%8F%84%EC%83%81%EC%9C%84%EC%97%90%20%EA%B8%B0%EA%B3%84%C2%B7%EC%9E%A5%EB%B9%84%20%EC%97%85%EC%A2%85%207%EC%A2%85%EB%AA%A9",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-29",
-   "time": "17:50",
-   "title": "개미들 심란한데 홀로 ‘1년새 500% 폭등’…안철수는 6100억 돈방석",
-   "source": "서울경제",
-   "summary": "보안주 투자 열풍에 급등했던 안랩이 29일 8거래일 만에 하락 마감했다. 차익을 실현하려는 매물이 쏟아진 영향으로 풀이된다. 이날 코스닥시장에서 안랩은 전장보다 7.44% 내린 37만 9500원으로 정규장을 마쳤다. 주가는 개장 직후 8.17% 급등한...",
-   "url": "https://n.news.naver.com/mnews/article/011/0004697704",
+   "date": "2026-12-30",
+   "time": "18:09",
+   "title": "주행경로 쫓아 사고 막는다… 안랩 '로봇 보안 솔루션' 주목",
+   "source": "파이낸셜뉴스",
+   "summary": "안랩이 로봇의 주행 경로와 AI 모델 변조를 차단하는 전용 보안 솔루션을 선보인다. 사이버 공격이 물리적 사고로 이어질 수 있는 피지컬 AI 환경에 대응해 보안 사업 영역을 로봇으로 넓힌다. 안랩은 로봇 전용 보안 솔루션 '안랩 EPS 포 ROS'를...",
+   "url": "https://n.news.naver.com/mnews/article/014/0005626818",
    "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-12-29",
-   "time": "17:11",
-   "title": "증시요약(10) - 기술적 분석 특징주 B(코스닥)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%8B%9C%EC%9A%94%EC%95%BD%2810%29%20-%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
+   "date": "2026-12-30",
+   "time": "18:07",
+   "title": "'구천피의 그림자' 삼전닉스·현대차 반토막…안랩 537% 상승률 2위",
+   "source": "뉴스1",
+   "summary": "올해 국내 증시에서 가장 많이 오른 종목은 광케이블 제조업체 대한광통신이었다. 하반기 폭발적으로 주가가 오른 사이버보안 기업 안랩은 불과 0.63%포인트 차이로 2위로 밀렸다. 코스피 9000시대를 이끌었던 삼성전자와 SK하이닉스...",
+   "url": "https://n.news.naver.com/mnews/article/421/0009373418",
+   "impact": "긍정",
+   "auto": true
+  },
+  {
+   "date": "2026-12-30",
+   "time": "17:03",
+   "title": "[비즈&] 안랩, 로봇용 보안 제품 출시…비인가 변경 차단 外",
+   "source": "연합뉴스TV",
+   "summary": "경제계 소식을 알아보는 비즈&(앤) 시간입니다. 오늘(30일)은 어떤 소식 있는지 살펴보겠습니다. ▶안랩, 로봇용 보안 제품 출시…비인가 변경 차단 안랩이 피지컬 AI 시대에 대응해서 로봇의 안전한 운영을 지원하는 솔루션 '안랩 EPS 포(for) ROS'를...",
+   "url": "https://n.news.naver.com/mnews/article/422/0000941252",
    "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-30",
+   "time": "16:34",
+   "title": "안랩, 로봇 해킹?오작동 막는 전용 보안 제품 출시[로보 인사이트]",
+   "source": "서울경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%95%88%EB%9E%A9%2C%20%EB%A1%9C%EB%B4%87%20%ED%95%B4%ED%82%B9%3F%EC%98%A4%EC%9E%91%EB%8F%99%20%EB%A7%89%EB%8A%94%20%EC%A0%84%EC%9A%A9%20%EB%B3%B4%EC%95%88%20%EC%A0%9C%ED%92%88%20%EC%B6%9C%EC%8B%9C%5B%EB%A1%9C%EB%B3%B4%20%EC%9D%B8%EC%82%AC%EC%9D%B4%ED%8A%B8%5D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "16:23",
+   "title": "9000피 신기록 뒤 43% 추락… 10종목 중 7개는 마이너스 [2027 증시 결산]",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=9000%ED%94%BC%20%EC%8B%A0%EA%B8%B0%EB%A1%9D%20%EB%92%A4%2043%25%20%EC%B6%94%EB%9D%BD%E2%80%A6%2010%EC%A2%85%EB%AA%A9%20%EC%A4%91%207%EA%B0%9C%EB%8A%94%20%EB%A7%88%EC%9D%B4%EB%84%88%EC%8A%A4%20%5B2027%20%EC%A6%9D%EC%8B%9C%20%EA%B2%B0%EC%82%B0%5D",
+   "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   }

@@ -1,0 +1,109 @@
+{
+ "quarters": [
+  {
+   "period": "2026.09",
+   "revenue": 332.0,
+   "op_income": 38.0,
+   "net_income": 28.0,
+   "op_margin": 0.1152,
+   "roe": null,
+   "debt_ratio": 0.7781
+  },
+  {
+   "period": "2026.06",
+   "revenue": 502.0,
+   "op_income": 102.0,
+   "net_income": 93.0,
+   "op_margin": 0.2036,
+   "roe": null,
+   "debt_ratio": 0.7322
+  },
+  {
+   "period": "2025.12",
+   "revenue": 410.0,
+   "op_income": 60.0,
+   "net_income": 33.0,
+   "op_margin": 0.147,
+   "roe": null,
+   "debt_ratio": 0.6698000000000001
+  },
+  {
+   "period": "2025.09",
+   "revenue": 391.0,
+   "op_income": 85.0,
+   "net_income": 61.0,
+   "op_margin": 0.2183,
+   "roe": null,
+   "debt_ratio": null
+  },
+  {
+   "period": "2025.06",
+   "revenue": 374.0,
+   "op_income": 69.0,
+   "net_income": 68.0,
+   "op_margin": 0.1857,
+   "roe": null,
+   "debt_ratio": null
+  }
+ ],
+ "fundamentals": {
+  "market_cap_eok": 2011.0,
+  "per": 8.69,
+  "pbr": 1.46,
+  "debt_ratio": 0.7781,
+  "op_margin": 0.1152
+ },
+ "source": "네이버 증권",
+ "unit": "억원",
+ "history_w": [
+  [
+   "2026-10-23",
+   26950.0
+  ],
+  [
+   "2026-10-30",
+   14970.0
+  ],
+  [
+   "2026-11-06",
+   12710.0
+  ],
+  [
+   "2026-11-13",
+   10630.0
+  ],
+  [
+   "2026-11-20",
+   7830.0
+  ],
+  [
+   "2026-11-27",
+   8090.0
+  ],
+  [
+   "2026-12-04",
+   8740.0
+  ],
+  [
+   "2026-12-11",
+   8350.0
+  ],
+  [
+   "2026-12-18",
+   11440.0
+  ],
+  [
+   "2026-12-24",
+   10460.0
+  ],
+  [
+   "2026-12-30",
+   13510.0
+  ]
+ ],
+ "code": "0015M0",
+ "name": "디티에스",
+ "market": "KOSDAQ",
+ "tracked": false,
+ "as_of": "2026-12-31"
+}

@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-19",
-   249000.0
-  ],
-  [
    "2025-12-22",
    244500.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-29",
-   310000.0
+   310500.0
+  ],
+  [
+   "2026-12-30",
+   298500.0
   ]
  ],
  "price": {
-  "close": 310000.0,
-  "r1m": 0.19691119691119696,
-  "r3m": -0.1079136690647482,
-  "pos52": 0.229607250755287,
+  "close": 298500.0,
+  "r1m": 0.08348457350272231,
+  "r3m": -0.1284671532846715,
+  "pos52": 0.19486404833836857,
   "hi52": 565000.0,
   "lo52": 234000.0,
-  "vol20": 281691.65,
-  "last_date": "2026-12-29"
+  "vol20": 282552.15,
+  "last_date": "2026-12-30"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 503530.0,
-  "per": 18.63,
-  "pbr": 0.58,
-  "dividend_yield": 0.0089,
+  "market_cap_eok": 484070.0,
+  "per": 17.91,
+  "pbr": 0.55,
+  "dividend_yield": 0.009000000000000001,
   "roe": 0.043,
   "debt_ratio": 0.45840000000000003,
   "op_margin": 0.09519999999999999,
-  "cns_per": 16.8,
+  "cns_per": 16.15,
   "cns_eps": 18478.0,
   "target": 479286.0,
   "recomm": 4.0
@@ -1087,54 +1087,54 @@
   },
   {
    "date": "2026-12-30",
-   "time": "08:04",
-   "title": "삼성물산, 2조 규모 광주 신가동 재개발 시공사 선정",
-   "source": "파이낸셜뉴스",
-   "summary": "삼성물산이 30일 광주 신가동 주택재개발정비사업의 시공사로 선정됐다고 공시했다. 공사 예정금액은 2조42억원으로 지난해 말 기준 연결 매출액의 4.92%에 해당하는 금액이다. 전남광주통합특별시 광산구 신가동 842-9번지 일원 공동주택과...",
-   "url": "https://n.news.naver.com/mnews/article/014/0005626378",
-   "impact": "긍정",
-   "auto": true
-  },
-  {
-   "date": "2026-12-30",
-   "time": "07:37",
-   "title": "삼성물산(주) 투자판단 관련 주요경영사항",
-   "source": "거래소 공시",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%EB%AC%BC%EC%82%B0%28%EC%A3%BC%29%20%ED%88%AC%EC%9E%90%ED%8C%90%EB%8B%A8%20%EA%B4%80%EB%A0%A8%20%EC%A3%BC%EC%9A%94%EA%B2%BD%EC%98%81%EC%82%AC%ED%95%AD",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-29",
    "time": "18:35",
-   "title": "29일, 기관 거래소에서 SK하이닉스(+2.03%), 삼성전기(+0.44%) 등 순매도",
+   "title": "30일, 기관 거래소에서 삼성전자(-2.76%), SK하이닉스(-2.85%) 등 순매도",
    "source": "한국경제신문",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=29%EC%9D%BC%2C%20%EA%B8%B0%EA%B4%80%20%EA%B1%B0%EB%9E%98%EC%86%8C%EC%97%90%EC%84%9C%20SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%28%2B2.03%25%29%2C%20%EC%82%BC%EC%84%B1%EC%A0%84%EA%B8%B0%28%2B0.44%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EB%8F%84",
+   "url": "https://search.naver.com/search.naver?where=news&query=30%EC%9D%BC%2C%20%EA%B8%B0%EA%B4%80%20%EA%B1%B0%EB%9E%98%EC%86%8C%EC%97%90%EC%84%9C%20%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%28-2.76%25%29%2C%20SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%28-2.85%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EB%8F%84",
    "impact": "주의",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "time": "18:35",
-   "title": "29일, 거래소 외국인 순매수상위에 전기,전자 업종 9종목",
+   "title": "30일, 외국인 거래소에서 KODEX 200선물인버스2X(+3.85%), LG씨엔에스(+3.70%) 등 순매수",
    "source": "한국경제신문",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=29%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EC%88%98%EC%83%81%EC%9C%84%EC%97%90%20%EC%A0%84%EA%B8%B0%2C%EC%A0%84%EC%9E%90%20%EC%97%85%EC%A2%85%209%EC%A2%85%EB%AA%A9",
+   "url": "https://search.naver.com/search.naver?where=news&query=30%EC%9D%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EA%B1%B0%EB%9E%98%EC%86%8C%EC%97%90%EC%84%9C%20KODEX%20200%EC%84%A0%EB%AC%BC%EC%9D%B8%EB%B2%84%EC%8A%A42X%28%2B3.85%25%29%2C%20LG%EC%94%A8%EC%97%94%EC%97%90%EC%8A%A4%28%2B3.70%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-29",
-   "time": "17:30",
-   "title": "고물가에도 100% 캐시미어 찾는다…200만원 넘는 코트는 왜 잘 팔릴까 [세모금]",
-   "source": "헤럴드경제",
+   "date": "2026-12-30",
+   "time": "17:56",
+   "title": "전남광주에 첫 래미안 짓는다…2조 규모 신가동 재개발 수주",
+   "source": "서울경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B3%A0%EB%AC%BC%EA%B0%80%EC%97%90%EB%8F%84%20100%25%20%EC%BA%90%EC%8B%9C%EB%AF%B8%EC%96%B4%20%EC%B0%BE%EB%8A%94%EB%8B%A4%E2%80%A6200%EB%A7%8C%EC%9B%90%20%EB%84%98%EB%8A%94%20%EC%BD%94%ED%8A%B8%EB%8A%94%20%EC%99%9C%20%EC%9E%98%20%ED%8C%94%EB%A6%B4%EA%B9%8C%20%5B%EC%84%B8%EB%AA%A8%EA%B8%88%5D",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A0%84%EB%82%A8%EA%B4%91%EC%A3%BC%EC%97%90%20%EC%B2%AB%20%EB%9E%98%EB%AF%B8%EC%95%88%20%EC%A7%93%EB%8A%94%EB%8B%A4%E2%80%A62%EC%A1%B0%20%EA%B7%9C%EB%AA%A8%20%EC%8B%A0%EA%B0%80%EB%8F%99%20%EC%9E%AC%EA%B0%9C%EB%B0%9C%20%EC%88%98%EC%A3%BC",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "17:18",
+   "title": "호남에 첫 래미안…삼성물산, 30년 만에 광주 입성",
+   "source": "한국경제",
+   "summary": "호남 첫 ‘래미안’ 아파트가 전남광주 광산구에 들어선다. 삼성물산 건설부문이 공사비 2조원 규모의 신가동 재개발 시공권을 확보했기 때문이다. 철거를 마치고도 3년간 착공하지 못한 광주권 대형 재개발 사업이 정상화의 발판을 마련했다....",
+   "url": "https://n.news.naver.com/mnews/article/015/0005371508",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-30",
+   "time": "17:08",
+   "title": "증시요약(8) - 기술적 분석 특징주 B(코스피)",
+   "source": "인포스탁",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%8B%9C%EC%9A%94%EC%95%BD%288%29%20-%20%EA%B8%B0%EC%88%A0%EC%A0%81%20%EB%B6%84%EC%84%9D%20%ED%8A%B9%EC%A7%95%EC%A3%BC%20B%28%EC%BD%94%EC%8A%A4%ED%94%BC%29",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
@@ -1143,7 +1143,7 @@
  "code": "028260",
  "name": "삼성물산",
  "market": "KOSPI",
- "as_of": "2026-12-29",
+ "as_of": "2026-12-30",
  "disclosures": [
   {
    "date": "2026-12-30",
@@ -1159,22 +1159,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-30",
-   41492.0,
-   -31680.0,
-   -9396.0,
-   275500.0,
-   0.3032
-  ],
-  [
-   "2026-12-01",
-   -5871.0,
-   28938.0,
-   -22093.0,
-   286500.0,
-   0.3032
-  ],
   [
    "2026-12-02",
    -20768.0,
@@ -1318,6 +1302,22 @@
    -31418.0,
    309500.0,
    0.2968
+  ],
+  [
+   "2026-12-29",
+   30738.0,
+   -59185.0,
+   28602.0,
+   310500.0,
+   0.2967
+  ],
+  [
+   "2026-12-30",
+   57668.0,
+   -84667.0,
+   26424.0,
+   298500.0,
+   0.29710000000000003
   ]
  ],
  "tracked": true

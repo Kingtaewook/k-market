@@ -1,0 +1,55 @@
+{
+ "quarters": [
+  {
+   "period": "2026.09",
+   "revenue": 80.0,
+   "op_income": 4.0,
+   "net_income": 5.0,
+   "op_margin": 0.0483,
+   "roe": null,
+   "debt_ratio": 0.7701
+  },
+  {
+   "period": "2025.12",
+   "revenue": 72.0,
+   "op_income": 33.0,
+   "net_income": 37.0,
+   "op_margin": 0.46149999999999997,
+   "roe": null,
+   "debt_ratio": -13.2796
+  },
+  {
+   "period": "2025.09",
+   "revenue": 18.0,
+   "op_income": -10.0,
+   "net_income": -11.0,
+   "op_margin": -0.542,
+   "roe": null,
+   "debt_ratio": null
+  }
+ ],
+ "fundamentals": {
+  "market_cap_eok": 6962.0,
+  "per": 439.47,
+  "pbr": 51.76,
+  "debt_ratio": 0.7701,
+  "op_margin": 0.0483
+ },
+ "source": "네이버 증권",
+ "unit": "억원",
+ "history_w": [
+  [
+   "2026-12-24",
+   24250.0
+  ],
+  [
+   "2026-12-30",
+   50100.0
+  ]
+ ],
+ "code": "0158J0",
+ "name": "제논",
+ "market": "KOSDAQ",
+ "tracked": false,
+ "as_of": "2026-12-31"
+}

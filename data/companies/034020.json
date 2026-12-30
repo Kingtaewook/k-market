@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-19",
-   77400.0
-  ],
-  [
    "2025-12-22",
    78000.0
   ],
@@ -999,17 +995,21 @@
   [
    "2026-12-29",
    55900.0
+  ],
+  [
+   "2026-12-30",
+   56100.0
   ]
  ],
  "price": {
-  "close": 55900.0,
-  "r1m": 0.2675736961451247,
-  "r3m": -0.3055900621118013,
-  "pos52": 0.1736111111111111,
+  "close": 56100.0,
+  "r1m": 0.18855932203389836,
+  "r3m": -0.315018315018315,
+  "pos52": 0.17559523809523808,
   "hi52": 139200.0,
   "lo52": 38400.0,
-  "vol20": 2510640.6,
-  "last_date": "2026-12-29"
+  "vol20": 2444199.7,
+  "last_date": "2026-12-30"
  },
  "quarters": [
   {
@@ -1059,13 +1059,13 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 358714.0,
-  "per": 165.19,
-  "pbr": 4.81,
+  "market_cap_eok": 359355.0,
+  "per": 165.49,
+  "pbr": 4.82,
   "roe": 0.0287,
   "debt_ratio": 1.456,
   "op_margin": 0.0587,
-  "cns_per": 140.0,
+  "cns_per": 140.25,
   "cns_eps": 400.0,
   "target": 98733.0,
   "recomm": 4.0
@@ -1075,67 +1075,67 @@
  "news": [
   {
    "date": "2026-12-30",
-   "time": "05:00",
-   "title": "발전소부터 국경 넘는 송전망까지?K-전력 '수출영토' 넓힌다[대한민국 전기국가 2035(22)]",
-   "source": "이투데이",
+   "time": "17:03",
+   "title": "경남도, 투자유치 10조6000억 원…역대 최대",
+   "source": "헤럴드경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%B0%9C%EC%A0%84%EC%86%8C%EB%B6%80%ED%84%B0%20%EA%B5%AD%EA%B2%BD%20%EB%84%98%EB%8A%94%20%EC%86%A1%EC%A0%84%EB%A7%9D%EA%B9%8C%EC%A7%80%3FK-%EC%A0%84%EB%A0%A5%20%27%EC%88%98%EC%B6%9C%EC%98%81%ED%86%A0%27%20%EB%84%93%ED%9E%8C%EB%8B%A4%5B%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%20%EC%A0%84%EA%B8%B0%EA%B5%AD%EA%B0%80%202035%2822%29%5D",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-29",
-   "time": "18:35",
-   "title": "29일, 거래소 기관 순매수상위에 전기,전자 업종 4종목",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=29%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EA%B8%B0%EA%B4%80%20%EC%88%9C%EB%A7%A4%EC%88%98%EC%83%81%EC%9C%84%EC%97%90%20%EC%A0%84%EA%B8%B0%2C%EC%A0%84%EC%9E%90%20%EC%97%85%EC%A2%85%204%EC%A2%85%EB%AA%A9",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B2%BD%EB%82%A8%EB%8F%84%2C%20%ED%88%AC%EC%9E%90%EC%9C%A0%EC%B9%98%2010%EC%A1%B06000%EC%96%B5%20%EC%9B%90%E2%80%A6%EC%97%AD%EB%8C%80%20%EC%B5%9C%EB%8C%80",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-29",
-   "time": "18:00",
-   "title": "[마켓인] 팔수록 적자 커졌다…두산퓨얼셀, 신용등급 ‘BBB-’로 강등",
-   "source": "이데일리",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%A7%88%EC%BC%93%EC%9D%B8%5D%20%ED%8C%94%EC%88%98%EB%A1%9D%20%EC%A0%81%EC%9E%90%20%EC%BB%A4%EC%A1%8C%EB%8B%A4%E2%80%A6%EB%91%90%EC%82%B0%ED%93%A8%EC%96%BC%EC%85%80%2C%20%EC%8B%A0%EC%9A%A9%EB%93%B1%EA%B8%89%20%E2%80%98BBB-%E2%80%99%EB%A1%9C%20%EA%B0%95%EB%93%B1",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-29",
-   "time": "17:09",
-   "title": "증시요약(1) - 코스피 마감시황",
+   "date": "2026-12-30",
+   "time": "15:03",
+   "title": "외국계 순매수,도 상위종목(코스피) 수량기준",
    "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%8B%9C%EC%9A%94%EC%95%BD%281%29%20-%20%EC%BD%94%EC%8A%A4%ED%94%BC%20%EB%A7%88%EA%B0%90%EC%8B%9C%ED%99%A9",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%99%B8%EA%B5%AD%EA%B3%84%20%EC%88%9C%EB%A7%A4%EC%88%98%2C%EB%8F%84%20%EC%83%81%EC%9C%84%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%ED%94%BC%29%20%EC%88%98%EB%9F%89%EA%B8%B0%EC%A4%80",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "11:30",
+   "title": "[주식포차] 연말 포트폴리오 교체 시점 ? 원전·히토류·자원(에너지) 섹터와 종목을 삼박자 기법으로 공략하기",
+   "source": "딜사이트",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%A3%BC%EC%8B%9D%ED%8F%AC%EC%B0%A8%5D%20%EC%97%B0%EB%A7%90%20%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4%20%EA%B5%90%EC%B2%B4%20%EC%8B%9C%EC%A0%90%20%3F%20%EC%9B%90%EC%A0%84%C2%B7%ED%9E%88%ED%86%A0%EB%A5%98%C2%B7%EC%9E%90%EC%9B%90%28%EC%97%90%EB%84%88%EC%A7%80%29%20%EC%84%B9%ED%84%B0%EC%99%80%20%EC%A2%85%EB%AA%A9%EC%9D%84%20%EC%82%BC%EB%B0%95%EC%9E%90%20%EA%B8%B0%EB%B2%95%EC%9C%BC%EB%A1%9C%20%EA%B3%B5%EB%9E%B5%ED%95%98%EA%B8%B0",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-29",
-   "time": "16:22",
-   "title": "개미 5000억 ‘사자’에 코스피 5200선 회복…코스닥도 3%대 급등 [마켓시그널]",
-   "source": "서울경제",
+   "date": "2026-12-30",
+   "time": "10:19",
+   "title": "해킹 막는 AI도 당했다…구글 제미나이 2종 코드 유출",
+   "source": "딜사이트",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B0%9C%EB%AF%B8%205000%EC%96%B5%20%E2%80%98%EC%82%AC%EC%9E%90%E2%80%99%EC%97%90%20%EC%BD%94%EC%8A%A4%ED%94%BC%205200%EC%84%A0%20%ED%9A%8C%EB%B3%B5%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EB%8F%84%203%25%EB%8C%80%20%EA%B8%89%EB%93%B1%20%5B%EB%A7%88%EC%BC%93%EC%8B%9C%EA%B7%B8%EB%84%90%5D",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%B4%ED%82%B9%20%EB%A7%89%EB%8A%94%20AI%EB%8F%84%20%EB%8B%B9%ED%96%88%EB%8B%A4%E2%80%A6%EA%B5%AC%EA%B8%80%20%EC%A0%9C%EB%AF%B8%EB%82%98%EC%9D%B4%202%EC%A2%85%20%EC%BD%94%EB%93%9C%20%EC%9C%A0%EC%B6%9C",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-29",
-   "time": "15:58",
-   "title": "코스피, 반등하며 5200선 마감…코스닥은 3% 상승",
-   "source": "아시아 경제",
+   "date": "2026-12-30",
+   "time": "10:02",
+   "title": "김성환 “가정용 전기요금, 현재까진 인상 계획 없어”",
+   "source": "헤럴드경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EB%B0%98%EB%93%B1%ED%95%98%EB%A9%B0%205200%EC%84%A0%20%EB%A7%88%EA%B0%90%E2%80%A6%EC%BD%94%EC%8A%A4%EB%8B%A5%EC%9D%80%203%25%20%EC%83%81%EC%8A%B9",
-   "impact": "긍정",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B9%80%EC%84%B1%ED%99%98%20%E2%80%9C%EA%B0%80%EC%A0%95%EC%9A%A9%20%EC%A0%84%EA%B8%B0%EC%9A%94%EA%B8%88%2C%20%ED%98%84%EC%9E%AC%EA%B9%8C%EC%A7%84%20%EC%9D%B8%EC%83%81%20%EA%B3%84%ED%9A%8D%20%EC%97%86%EC%96%B4%E2%80%9D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "09:10",
+   "title": "삼성 노태문 144억\u001aSK 곽노정 91억…전문경영인 자사주 1\u001a2위",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%84%B1%20%EB%85%B8%ED%83%9C%EB%AC%B8%20144%EC%96%B5%1ASK%20%EA%B3%BD%EB%85%B8%EC%A0%95%2091%EC%96%B5%E2%80%A6%EC%A0%84%EB%AC%B8%EA%B2%BD%EC%98%81%EC%9D%B8%20%EC%9E%90%EC%82%AC%EC%A3%BC%201%1A2%EC%9C%84",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   }
@@ -1143,7 +1143,7 @@
  "code": "034020",
  "name": "두산에너빌리티",
  "market": "KOSPI",
- "as_of": "2026-12-29",
+ "as_of": "2026-12-30",
  "disclosures": [
   {
    "date": "2026-12-23",
@@ -1177,22 +1177,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-30",
-   -50758.0,
-   -69574.0,
-   118889.0,
-   47200.0,
-   0.22329999999999997
-  ],
-  [
-   "2026-12-01",
-   -223906.0,
-   113807.0,
-   113383.0,
-   49200.0,
-   0.22149999999999997
-  ],
   [
    "2026-12-02",
    -39377.0,
@@ -1336,6 +1320,22 @@
    -250564.0,
    52600.0,
    0.21530000000000002
+  ],
+  [
+   "2026-12-29",
+   171791.0,
+   252991.0,
+   -422865.0,
+   55900.0,
+   0.21559999999999999
+  ],
+  [
+   "2026-12-30",
+   -77088.0,
+   -4018.0,
+   75473.0,
+   56100.0,
+   0.2155
   ]
  ],
  "tracked": true

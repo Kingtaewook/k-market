@@ -47,9 +47,9 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 7764.0,
-  "per": 132.68,
-  "pbr": 16.48,
+  "market_cap_eok": 7621.0,
+  "per": 130.24,
+  "pbr": 16.18,
   "roe": 0.1322,
   "debt_ratio": 0.4056,
   "op_margin": -0.1416
@@ -317,77 +317,72 @@
  ],
  "news": [
   {
-   "date": "2026-12-29",
-   "time": "13:02",
-   "title": "1억원 이상 매수체결 상위 20 종목(코스닥)",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EC%88%98%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
+   "date": "2026-12-30",
+   "time": "17:18",
+   "title": "가비아, EB 상환 자금 마련 완료…엑스게이트 주가 덕에 목표 초과",
+   "source": "블로터",
+   "summary": "가비아가 교환사채(EB) 조기상환 청구에 대응해 상장 자회사 두 곳의 지분을 팔아 275억원을 확보했다. 엑스게이트 주가가 오르면서 예정 물량의 절반가량만 처분하고도 당초 계획보다 많은 자금을 마련했다. 엑스게이트 매각 예정 물량 54%로...",
+   "url": "https://n.news.naver.com/mnews/article/293/0000095634",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
+   "auto": true
   },
   {
-   "date": "2026-12-29",
-   "time": "10:03",
-   "title": "[특징주] AI 해킹 여파에 보안주 연일 급등…엔키화이트햇 12% 상승",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%8A%B9%EC%A7%95%EC%A3%BC%5D%20AI%20%ED%95%B4%ED%82%B9%20%EC%97%AC%ED%8C%8C%EC%97%90%20%EB%B3%B4%EC%95%88%EC%A3%BC%20%EC%97%B0%EC%9D%BC%20%EA%B8%89%EB%93%B1%E2%80%A6%EC%97%94%ED%82%A4%ED%99%94%EC%9D%B4%ED%8A%B8%ED%96%87%2012%25%20%EC%83%81%EC%8A%B9",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-29",
-   "time": "09:52",
-   "title": "[특징주] 해킹 사고 잇따르자 보안주 강세…파라택시스이더리움 상한가",
+   "date": "2026-12-30",
+   "time": "10:18",
+   "title": "[장중수급포착] 엑스게이트, 외국인/기관 동시 순매수… 주가 +1.29%",
    "source": "뉴스핌",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%8A%B9%EC%A7%95%EC%A3%BC%5D%20%ED%95%B4%ED%82%B9%20%EC%82%AC%EA%B3%A0%20%EC%9E%87%EB%94%B0%EB%A5%B4%EC%9E%90%20%EB%B3%B4%EC%95%88%EC%A3%BC%20%EA%B0%95%EC%84%B8%E2%80%A6%ED%8C%8C%EB%9D%BC%ED%83%9D%EC%8B%9C%EC%8A%A4%EC%9D%B4%EB%8D%94%EB%A6%AC%EC%9B%80%20%EC%83%81%ED%95%9C%EA%B0%80",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%9E%A5%EC%A4%91%EC%88%98%EA%B8%89%ED%8F%AC%EC%B0%A9%5D%20%EC%97%91%EC%8A%A4%EA%B2%8C%EC%9D%B4%ED%8A%B8%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8/%EA%B8%B0%EA%B4%80%20%EB%8F%99%EC%8B%9C%20%EC%88%9C%EB%A7%A4%EC%88%98%E2%80%A6%20%EC%A3%BC%EA%B0%80%20%2B1.29%25",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-29",
-   "time": "09:05",
-   "title": "파라택시스이더리움(290560) +27.17%, 엔키화이트햇 +7.79%, 파수AI +5.89%, 엑스게이트 +5.26%, 휴네시온 +3.10%",
-   "source": "인포스탁",
+   "date": "2026-12-30",
+   "time": "10:09",
+   "title": "구글도 뚫렸다…지니언스 13%대 급등, 보안株 동반 강세[종목 NOW]",
+   "source": "파이낸셜",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%8C%8C%EB%9D%BC%ED%83%9D%EC%8B%9C%EC%8A%A4%EC%9D%B4%EB%8D%94%EB%A6%AC%EC%9B%80%28290560%29%20%2B27.17%25%2C%20%EC%97%94%ED%82%A4%ED%99%94%EC%9D%B4%ED%8A%B8%ED%96%87%20%2B7.79%25%2C%20%ED%8C%8C%EC%88%98AI%20%2B5.89%25%2C%20%EC%97%91%EC%8A%A4%EA%B2%8C%EC%9D%B4%ED%8A%B8",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B5%AC%EA%B8%80%EB%8F%84%20%EB%9A%AB%EB%A0%B8%EB%8B%A4%E2%80%A6%EC%A7%80%EB%8B%88%EC%96%B8%EC%8A%A4%2013%25%EB%8C%80%20%EA%B8%89%EB%93%B1%2C%20%EB%B3%B4%EC%95%88%E6%A0%AA%20%EB%8F%99%EB%B0%98%20%EA%B0%95%EC%84%B8%5B%EC%A2%85%EB%AA%A9%20NOW%5D",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "09:28",
+   "title": "연말까지 해킹 악재…구글 AI 기술 탈취에 보안주 '불기둥'",
+   "source": "한국경제신문",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%B0%EB%A7%90%EA%B9%8C%EC%A7%80%20%ED%95%B4%ED%82%B9%20%EC%95%85%EC%9E%AC%E2%80%A6%EA%B5%AC%EA%B8%80%20AI%20%EA%B8%B0%EC%88%A0%20%ED%83%88%EC%B7%A8%EC%97%90%20%EB%B3%B4%EC%95%88%EC%A3%BC%20%27%EB%B6%88%EA%B8%B0%EB%91%A5%27",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-28",
-   "time": "13:02",
-   "title": "1억원 이상 매도체결 상위 20 종목(코스닥)",
-   "source": "인포스탁",
+   "date": "2026-12-30",
+   "time": "09:28",
+   "title": "[특징주] 제미나이 코드도 해킹…보안株, 장 초반 급등",
+   "source": "조선경제i",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=1%EC%96%B5%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%A7%A4%EB%8F%84%EC%B2%B4%EA%B2%B0%20%EC%83%81%EC%9C%84%2020%20%EC%A2%85%EB%AA%A9%28%EC%BD%94%EC%8A%A4%EB%8B%A5%29",
-   "impact": "중립",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%8A%B9%EC%A7%95%EC%A3%BC%5D%20%EC%A0%9C%EB%AF%B8%EB%82%98%EC%9D%B4%20%EC%BD%94%EB%93%9C%EB%8F%84%20%ED%95%B4%ED%82%B9%E2%80%A6%EB%B3%B4%EC%95%88%E6%A0%AA%2C%20%EC%9E%A5%20%EC%B4%88%EB%B0%98%20%EA%B8%89%EB%93%B1",
+   "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-24",
-   "time": "20:11",
-   "title": "(주)엑스게이트 공매도 과열종목 연장(공매도 거래 금지 연장)",
-   "source": "코스닥 공시",
+   "date": "2026-12-30",
+   "time": "09:01",
+   "title": "케이씨에스(115500) +4.25%, 아이씨티케이 +4.11%, 한국정보인증 +4.65%, 엑스게이트 +3.87%, 한컴위드 +3.07%",
+   "source": "인포스탁",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EC%97%91%EC%8A%A4%EA%B2%8C%EC%9D%B4%ED%8A%B8%20%EA%B3%B5%EB%A7%A4%EB%8F%84%20%EA%B3%BC%EC%97%B4%EC%A2%85%EB%AA%A9%20%EC%97%B0%EC%9E%A5%28%EA%B3%B5%EB%A7%A4%EB%8F%84%20%EA%B1%B0%EB%9E%98%20%EA%B8%88%EC%A7%80%20%EC%97%B0%EC%9E%A5%29",
-   "impact": "주의",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%BC%80%EC%9D%B4%EC%94%A8%EC%97%90%EC%8A%A4%28115500%29%20%2B4.25%25%2C%20%EC%95%84%EC%9D%B4%EC%94%A8%ED%8B%B0%EC%BC%80%EC%9D%B4%20%2B4.11%25%2C%20%ED%95%9C%EA%B5%AD%EC%A0%95%EB%B3%B4%EC%9D%B8%EC%A6%9D%20%2B4.65%25%2C%20%EC%97%91%EC%8A%A4%EA%B2%8C%EC%9D%B4%ED%8A%B8%20%2B3",
+   "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   }
  ],
  "history": [
-  [
-   "2025-12-19",
-   7760.0
-  ],
   [
    "2025-12-22",
    8040.0
@@ -1382,36 +1377,24 @@
   ],
   [
    "2026-12-29",
-   27200.0
+   27750.0
+  ],
+  [
+   "2026-12-30",
+   26700.0
   ]
  ],
  "price": {
-  "close": 27200.0,
-  "r1m": 0.9034289713086074,
-  "r3m": 0.46630727762803237,
-  "pos52": 0.7164685908319185,
+  "close": 26700.0,
+  "r1m": 0.4393530997304582,
+  "r3m": 0.49245388485187247,
+  "pos52": 0.6994906621392191,
   "hi52": 35550.0,
   "lo52": 6100.0,
-  "vol20": 5673180.0,
-  "last_date": "2026-12-29"
+  "vol20": 5288220.7,
+  "last_date": "2026-12-30"
  },
  "flows": [
-  [
-   "2026-11-30",
-   -156735.0,
-   181460.0,
-   -50679.0,
-   18550.0,
-   0.014499999999999999
-  ],
-  [
-   "2026-12-01",
-   30901.0,
-   334476.0,
-   -353989.0,
-   19650.0,
-   0.0154
-  ],
   [
    "2026-12-02",
    259159.0,
@@ -1555,6 +1538,22 @@
    46717.0,
    25800.0,
    0.0385
+  ],
+  [
+   "2026-12-29",
+   198121.0,
+   -121986.0,
+   -79353.0,
+   27750.0,
+   0.0444
+  ],
+  [
+   "2026-12-30",
+   -204022.0,
+   68126.0,
+   514183.0,
+   26700.0,
+   0.0373
   ]
  ]
 }

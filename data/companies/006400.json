@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-19",
-   279500.0
-  ],
-  [
    "2025-12-22",
    282500.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-29",
-   467500.0
+   467000.0
+  ],
+  [
+   "2026-12-30",
+   472000.0
   ]
  ],
  "price": {
-  "close": 467500.0,
-  "r1m": 0.03314917127071815,
-  "r3m": -0.0957446808510638,
-  "pos52": 0.44935344827586204,
+  "close": 472000.0,
+  "r1m": 0.0010604453870626251,
+  "r3m": -0.0799220272904484,
+  "pos52": 0.45905172413793105,
   "hi52": 723000.0,
   "lo52": 259000.0,
-  "vol20": 500389.7,
-  "last_date": "2026-12-29"
+  "vol20": 494081.5,
+  "last_date": "2026-12-30"
  },
  "quarters": [
   {
@@ -1059,13 +1059,13 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 361163.0,
-  "per": 65.11,
-  "pbr": 1.61,
+  "market_cap_eok": 364640.0,
+  "per": 65.74,
+  "pbr": 1.62,
   "roe": 0.026600000000000002,
   "debt_ratio": 0.6653,
   "op_margin": 0.087,
-  "cns_per": 44.16,
+  "cns_per": 44.59,
   "cns_eps": 10586.0,
   "target": 761762.0,
   "recomm": 3.95
@@ -1074,124 +1074,95 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-30",
-   "time": "08:12",
-   "title": "[증시키워드] 삼성전자 목표가 29% 낮춘 신한證?현대차 4분기 실적 눈높이↓",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%A6%9D%EC%8B%9C%ED%82%A4%EC%9B%8C%EB%93%9C%5D%20%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EB%AA%A9%ED%91%9C%EA%B0%80%2029%25%20%EB%82%AE%EC%B6%98%20%EC%8B%A0%ED%95%9C%E8%AD%89%3F%ED%98%84%EB%8C%80%EC%B0%A8%204%EB%B6%84%EA%B8%B0%20%EC%8B%A4%EC%A0%81%20%EB%88%88%EB%86%92%EC%9D%B4%E2%86%93",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-30",
-   "time": "07:01",
-   "title": "삼전·하닉 7000억 판 외국인, 2차전지·바이오 담았다…증시 주도주 ...",
-   "source": "서울경제",
-   "summary": "외국인들이 올해 국내 증시의 상승세를 주도했던 반도체 대형주를 팔고 2차전지와 바이오주를 사들이고 있다. 삼성SDI(006400)가 외국인과 기관투자가의 순매수 종목 1위에 나란히 오르고 코스닥시장에서도 바이오주와 2차전지주가...",
-   "url": "https://n.news.naver.com/mnews/article/011/0004697813",
+   "date": "2026-12-31",
+   "time": "00:31",
+   "title": "삼성SDI, 1조원 들여 美배터리 합작법인 전량 인수",
+   "source": "동아일보",
+   "summary": "삼성SDI가 1조 원을 들여 글로벌 완성차 업체 스텔란티스와 세운 미국 배터리 합작법인 지분을 전량 인수해 완전 자회사로 편입한다. 합작 관계를 정리하고 해당 생산거점을 독자 운영함으로써 미국 에너지저장장치(ESS)용 배터리 공급에...",
+   "url": "https://n.news.naver.com/mnews/article/020/0003773618",
    "impact": "중립",
    "auto": true
   },
   {
    "date": "2026-12-30",
-   "time": "07:00",
-   "title": "LG엔솔·엘앤에프도 적신호…불어난 금융비용에 발목 잡힌 이차전지",
-   "source": "인베스트조선",
+   "time": null,
+   "title": "특수관계인과의내부거래",
+   "source": "DART 공시",
+   "summary": "삼성SDI",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000922",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-30",
+   "time": null,
+   "title": "특수관계인과의보험거래",
+   "source": "DART 공시",
+   "summary": "삼성SDI",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000917",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-30",
+   "time": null,
+   "title": "타법인주식및출자증권취득결정",
+   "source": "DART 공시",
+   "summary": "삼성SDI",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230801039",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "22:00",
+   "title": "개미들 버티길 잘했네…\"8만원 주식이 11만원 됐다\" 환호 [분석+]",
+   "source": "한국경제신문",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=LG%EC%97%94%EC%86%94%C2%B7%EC%97%98%EC%95%A4%EC%97%90%ED%94%84%EB%8F%84%20%EC%A0%81%EC%8B%A0%ED%98%B8%E2%80%A6%EB%B6%88%EC%96%B4%EB%82%9C%20%EA%B8%88%EC%9C%B5%EB%B9%84%EC%9A%A9%EC%97%90%20%EB%B0%9C%EB%AA%A9%20%EC%9E%A1%ED%9E%8C%20%EC%9D%B4%EC%B0%A8%EC%A0%84%EC%A7%80",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EA%B0%9C%EB%AF%B8%EB%93%A4%20%EB%B2%84%ED%8B%B0%EA%B8%B8%20%EC%9E%98%ED%96%88%EB%84%A4%E2%80%A6%228%EB%A7%8C%EC%9B%90%20%EC%A3%BC%EC%8B%9D%EC%9D%B4%2011%EB%A7%8C%EC%9B%90%20%EB%90%90%EB%8B%A4%22%20%ED%99%98%ED%98%B8%20%5B%EB%B6%84%EC%84%9D%2B%5D",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-29",
-   "time": "18:35",
-   "title": "29일, 거래소 기관 순매수상위에 전기,전자 업종 4종목",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=29%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EA%B8%B0%EA%B4%80%20%EC%88%9C%EB%A7%A4%EC%88%98%EC%83%81%EC%9C%84%EC%97%90%20%EC%A0%84%EA%B8%B0%2C%EC%A0%84%EC%9E%90%20%EC%97%85%EC%A2%85%204%EC%A2%85%EB%AA%A9",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-29",
-   "time": "18:35",
-   "title": "29일, 거래소 외국인 순매수상위에 전기,전자 업종 9종목",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=29%EC%9D%BC%2C%20%EA%B1%B0%EB%9E%98%EC%86%8C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%88%9C%EB%A7%A4%EC%88%98%EC%83%81%EC%9C%84%EC%97%90%20%EC%A0%84%EA%B8%B0%2C%EC%A0%84%EC%9E%90%20%EC%97%85%EC%A2%85%209%EC%A2%85%EB%AA%A9",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-29",
-   "time": "17:09",
-   "title": "증시요약(1) - 코스피 마감시황",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A6%9D%EC%8B%9C%EC%9A%94%EC%95%BD%281%29%20-%20%EC%BD%94%EC%8A%A4%ED%94%BC%20%EB%A7%88%EA%B0%90%EC%8B%9C%ED%99%A9",
+   "date": "2026-12-30",
+   "time": "21:59",
+   "title": "삼성SDI, 스텔란티스 합작 美 공장 단독 운영한다",
+   "source": "지디넷코리아",
+   "summary": "삼성SDI가 미국 내 배터리 생산거점의 단독 운영을 두 곳으로 늘리며 북미 에너지저장장치(ESS) 배터리 생산 기반 강화에 나선다. 삼성SDI는 미국 완성차 업체 스텔란티스가 보유한 배터리 합작법인 스타플러스에너지(SPE)의 지분 전량(49%)을...",
+   "url": "https://n.news.naver.com/mnews/article/092/0002451464",
    "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
+   "auto": true
   }
  ],
  "code": "006400",
  "name": "삼성SDI",
  "market": "KOSPI",
- "as_of": "2026-12-29",
+ "as_of": "2026-12-30",
  "disclosures": [
   {
-   "date": "2026-12-29",
-   "title": "삼성SDI(주) 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(상승)",
-   "id": 249488686
+   "date": "2026-12-30",
+   "title": "특수관계인과의내부거래",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000922",
+   "impact": "중립"
   },
   {
-   "date": "2026-12-14",
-   "title": "삼성SDI(주) 변경상장(주식소각)",
-   "id": 225622532
+   "date": "2026-12-30",
+   "title": "특수관계인과의보험거래",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000917",
+   "impact": "중립"
   },
   {
-   "date": "2026-11-26",
-   "title": "삼성SDI(주) 주식 소각 결정",
-   "id": 203191841
-  },
-  {
-   "date": "2026-11-24",
-   "title": "삼성SDI(주) 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(상승)",
-   "id": 199780843
-  },
-  {
-   "date": "2026-11-16",
-   "title": "삼성SDI(주) (정정)연결재무제표기준영업(잠정)실적(공정공시)",
-   "id": 192030278
-  },
-  {
-   "date": "2026-11-10",
-   "title": "삼성SDI(주) 주식선물ㆍ주식옵션 2단계 가격제한폭 확대요건 도달(상승)",
-   "id": 185003538
+   "date": "2026-12-30",
+   "title": "타법인주식및출자증권취득결정",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230801039",
+   "impact": "중립"
   }
  ],
  "flows": [
-  [
-   "2026-11-30",
-   22837.0,
-   15630.0,
-   -40945.0,
-   471500.0,
-   0.24539999999999998
-  ],
-  [
-   "2026-12-01",
-   -1466.0,
-   85743.0,
-   -81175.0,
-   480000.0,
-   0.2451
-  ],
   [
    "2026-12-02",
    20492.0,
@@ -1335,6 +1306,22 @@
    14710.0,
    418000.0,
    0.2576
+  ],
+  [
+   "2026-12-29",
+   305982.0,
+   125122.0,
+   -424946.0,
+   467000.0,
+   0.26280000000000003
+  ],
+  [
+   "2026-12-30",
+   10141.0,
+   -9141.0,
+   -203.0,
+   472000.0,
+   0.26289999999999997
   ]
  ],
  "tracked": true

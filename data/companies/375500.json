@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-19",
-   41750.0
-  ],
-  [
    "2025-12-22",
    42300.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-29",
-   51200.0
+   51300.0
+  ],
+  [
+   "2026-12-30",
+   50700.0
   ]
  ],
  "price": {
-  "close": 51200.0,
-  "r1m": 0.12403951701427007,
-  "r3m": -0.35025380710659904,
-  "pos52": 0.1762081784386617,
+  "close": 50700.0,
+  "r1m": 0.10097719869706845,
+  "r3m": -0.3483290488431876,
+  "pos52": 0.1687732342007435,
   "hi52": 106600.0,
   "lo52": 39350.0,
-  "vol20": 209601.55,
-  "last_date": "2026-12-29"
+  "vol20": 197457.5,
+  "last_date": "2026-12-30"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 19811.0,
-  "per": 4.69,
+  "market_cap_eok": 19618.0,
+  "per": 4.64,
   "pbr": 0.39,
-  "dividend_yield": 0.0179,
+  "dividend_yield": 0.0174,
   "roe": 0.0892,
   "debt_ratio": 0.7901,
   "op_margin": 0.0712,
-  "cns_per": 5.96,
+  "cns_per": 5.9,
   "cns_eps": 8587.0,
   "target": 81727.0,
   "recomm": 4.05
@@ -1074,6 +1074,49 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-30",
+   "time": "22:02",
+   "title": "샤힌 프로젝트 체불임금 50억 원 지급…작업 재개",
+   "source": "KBS",
+   "summary": "울산 에쓰오일 샤힌 프로젝트 건설 현장에서 일하는 DL이앤씨 하청업체 노동자 664명의 체불임금 50억 원가량이 모두 지급됐습니다. 전국플랜트건설노조 울산지부에 따르면 DL이앤씨는 발주처인 에쓰오일과 협의해 추가 공사비 정산에 앞서 자체...",
+   "url": "https://n.news.naver.com/mnews/article/056/0012323339",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-30",
+   "time": "13:12",
+   "title": "LH, 올해 직접시행 6808가구 착공…내년 2만3000가구 추진",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=LH%2C%20%EC%98%AC%ED%95%B4%20%EC%A7%81%EC%A0%91%EC%8B%9C%ED%96%89%206808%EA%B0%80%EA%B5%AC%20%EC%B0%A9%EA%B3%B5%E2%80%A6%EB%82%B4%EB%85%84%202%EB%A7%8C3000%EA%B0%80%EA%B5%AC%20%EC%B6%94%EC%A7%84",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "09:58",
+   "title": "LH, 올해 직접시행 주택 6808가구 착공… 내년 2.3만가구로 확대",
+   "source": "머니투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=LH%2C%20%EC%98%AC%ED%95%B4%20%EC%A7%81%EC%A0%91%EC%8B%9C%ED%96%89%20%EC%A3%BC%ED%83%9D%206808%EA%B0%80%EA%B5%AC%20%EC%B0%A9%EA%B3%B5%E2%80%A6%20%EB%82%B4%EB%85%84%202.3%EB%A7%8C%EA%B0%80%EA%B5%AC%EB%A1%9C%20%ED%99%95%EB%8C%80",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "09:34",
+   "title": "LH 직접시행 착공 목표 34% 초과 달성…내년엔 물량 3배 확대",
+   "source": "아시아 경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=LH%20%EC%A7%81%EC%A0%91%EC%8B%9C%ED%96%89%20%EC%B0%A9%EA%B3%B5%20%EB%AA%A9%ED%91%9C%2034%25%20%EC%B4%88%EA%B3%BC%20%EB%8B%AC%EC%84%B1%E2%80%A6%EB%82%B4%EB%85%84%EC%97%94%20%EB%AC%BC%EB%9F%89%203%EB%B0%B0%20%ED%99%95%EB%8C%80",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-29",
    "time": null,
@@ -1095,55 +1138,12 @@
    "impact": "중립",
    "auto": true,
    "kind": "공시"
-  },
-  {
-   "date": "2026-12-29",
-   "time": "18:57",
-   "title": "센텀시티·동래 생활권 품은 입지… 대규모 산단 개발 호재도",
-   "source": "파이낸셜뉴스",
-   "summary": "DL이앤씨가 부산 해운대구 반여동에 공급하는 'e편한세상 센텀 리버루체(조감도)'의 주택전시관이 문을 열었다. 계약은 내년 1월 진행한다. 29일 DL이앤씨에 따르면 단지는 반여4구역 재건축으로 조성하는 총 536가구 규모 단지로 지하 3층∼지상...",
-   "url": "https://n.news.naver.com/mnews/article/014/0005626262",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-29",
-   "time": "18:17",
-   "title": "DL이앤씨, 종속회사 주식회사 더파인더씨앤디, 2,425.66억원 규모 유형자산 취득 결정",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=DL%EC%9D%B4%EC%95%A4%EC%94%A8%2C%20%EC%A2%85%EC%86%8D%ED%9A%8C%EC%82%AC%20%EC%A3%BC%EC%8B%9D%ED%9A%8C%EC%82%AC%20%EB%8D%94%ED%8C%8C%EC%9D%B8%EB%8D%94%EC%94%A8%EC%95%A4%EB%94%94%2C%202%2C425.66%EC%96%B5%EC%9B%90%20%EA%B7%9C%EB%AA%A8%20%EC%9C%A0%ED%98%95%EC%9E%90%EC%82%B0%20%EC%B7%A8%EB%93%9D%20%EA%B2%B0%EC%A0%95",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-29",
-   "time": "18:17",
-   "title": "디엘이앤씨 주식회사 유형자산 취득결정(종속회사의 주요경영사항)",
-   "source": "거래소 공시",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EB%94%94%EC%97%98%EC%9D%B4%EC%95%A4%EC%94%A8%20%EC%A3%BC%EC%8B%9D%ED%9A%8C%EC%82%AC%20%EC%9C%A0%ED%98%95%EC%9E%90%EC%82%B0%20%EC%B7%A8%EB%93%9D%EA%B2%B0%EC%A0%95%28%EC%A2%85%EC%86%8D%ED%9A%8C%EC%82%AC%EC%9D%98%20%EC%A3%BC%EC%9A%94%EA%B2%BD%EC%98%81%EC%82%AC%ED%95%AD%29",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-29",
-   "time": "16:11",
-   "title": "[분석] 9조원 에쓰오일 샤힌프로젝트 비상…DL이앤씨 현장 이틀 멈춘다",
-   "source": "인포스탁",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%B6%84%EC%84%9D%5D%209%EC%A1%B0%EC%9B%90%20%EC%97%90%EC%93%B0%EC%98%A4%EC%9D%BC%20%EC%83%A4%ED%9E%8C%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%EB%B9%84%EC%83%81%E2%80%A6DL%EC%9D%B4%EC%95%A4%EC%94%A8%20%ED%98%84%EC%9E%A5%20%EC%9D%B4%ED%8B%80%20%EB%A9%88%EC%B6%98%EB%8B%A4",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
   }
  ],
  "code": "375500",
  "name": "DL이앤씨",
  "market": "KOSPI",
- "as_of": "2026-12-29",
+ "as_of": "2026-12-30",
  "disclosures": [
   {
    "date": "2026-12-29",
@@ -1171,22 +1171,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-30",
-   63200.0,
-   -94312.0,
-   30881.0,
-   46050.0,
-   0.2433
-  ],
-  [
-   "2026-12-01",
-   17369.0,
-   -17176.0,
-   -507.0,
-   46050.0,
-   0.244
-  ],
   [
    "2026-12-02",
    31615.0,
@@ -1330,6 +1314,22 @@
    -11451.0,
    49300.0,
    0.24350000000000002
+  ],
+  [
+   "2026-12-29",
+   10632.0,
+   -669.0,
+   -10080.0,
+   51300.0,
+   0.2437
+  ],
+  [
+   "2026-12-30",
+   5406.0,
+   -2736.0,
+   -2695.0,
+   50700.0,
+   0.2438
   ]
  ],
  "tracked": true

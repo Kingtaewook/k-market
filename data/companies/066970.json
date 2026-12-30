@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-19",
-   107000.0
-  ],
-  [
    "2025-12-22",
    107100.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-29",
-   73100.0
+   72900.0
+  ],
+  [
+   "2026-12-30",
+   75400.0
   ]
  ],
  "price": {
-  "close": 73100.0,
-  "r1m": -0.006793478260869512,
-  "r3m": -0.33666061705989114,
-  "pos52": 0.06292412091301666,
+  "close": 75400.0,
+  "r1m": 0.0026595744680850686,
+  "r3m": -0.32678571428571423,
+  "pos52": 0.07711289327575571,
   "hi52": 225000.0,
   "lo52": 62900.0,
-  "vol20": 384564.25,
-  "last_date": "2026-12-29"
+  "vol20": 388995.65,
+  "last_date": "2026-12-30"
  },
  "quarters": [
   {
@@ -1059,12 +1059,12 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 29743.0,
-  "pbr": 3.88,
+  "market_cap_eok": 30679.0,
+  "pbr": 4.0,
   "roe": -0.4279,
   "debt_ratio": 3.7232,
   "op_margin": -0.030299999999999997,
-  "cns_per": -29.4,
+  "cns_per": -30.33,
   "cns_eps": -2486.0,
   "target": 159438.0,
   "recomm": 3.94
@@ -1074,66 +1074,64 @@
  "news": [
   {
    "date": "2026-12-30",
-   "time": "07:49",
-   "title": "[전일 주요공시] 엘앤에프ㆍ강원랜드ㆍ삼성SDS 등",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%A0%84%EC%9D%BC%20%EC%A3%BC%EC%9A%94%EA%B3%B5%EC%8B%9C%5D%20%EC%97%98%EC%95%A4%EC%97%90%ED%94%84%E3%86%8D%EA%B0%95%EC%9B%90%EB%9E%9C%EB%93%9C%E3%86%8D%EC%82%BC%EC%84%B1SDS%20%EB%93%B1",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-30",
-   "time": "07:25",
-   "title": "[오늘의 증시일정] 엘앤에프ㆍ제주은행ㆍ위메이드 등",
-   "source": "이투데이",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%98%A4%EB%8A%98%EC%9D%98%20%EC%A6%9D%EC%8B%9C%EC%9D%BC%EC%A0%95%5D%20%EC%97%98%EC%95%A4%EC%97%90%ED%94%84%E3%86%8D%EC%A0%9C%EC%A3%BC%EC%9D%80%ED%96%89%E3%86%8D%EC%9C%84%EB%A9%94%EC%9D%B4%EB%93%9C%20%EB%93%B1",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-30",
-   "time": "07:00",
-   "title": "삼전?하닉 7000억 판 외국인, 2차전지?바이오 담았다…증시 주도주 바뀌나",
-   "source": "서울경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%EC%82%BC%EC%A0%84%3F%ED%95%98%EB%8B%89%207000%EC%96%B5%20%ED%8C%90%20%EC%99%B8%EA%B5%AD%EC%9D%B8%2C%202%EC%B0%A8%EC%A0%84%EC%A7%80%3F%EB%B0%94%EC%9D%B4%EC%98%A4%20%EB%8B%B4%EC%95%98%EB%8B%A4%E2%80%A6%EC%A6%9D%EC%8B%9C%20%EC%A3%BC%EB%8F%84%EC%A3%BC%20%EB%B0%94%EB%80%8C%EB%82%98",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-30",
-   "time": "07:00",
-   "title": "LG엔솔·엘앤에프도 적신호…불어난 금융비용에 발목 잡힌 이차전지",
-   "source": "인베스트조선",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=LG%EC%97%94%EC%86%94%C2%B7%EC%97%98%EC%95%A4%EC%97%90%ED%94%84%EB%8F%84%20%EC%A0%81%EC%8B%A0%ED%98%B8%E2%80%A6%EB%B6%88%EC%96%B4%EB%82%9C%20%EA%B8%88%EC%9C%B5%EB%B9%84%EC%9A%A9%EC%97%90%20%EB%B0%9C%EB%AA%A9%20%EC%9E%A1%ED%9E%8C%20%EC%9D%B4%EC%B0%A8%EC%A0%84%EC%A7%80",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-29",
    "time": null,
-   "title": "불성실공시법인지정",
+   "title": "타법인주식및출자증권취득결정",
    "source": "DART 공시",
-   "summary": "유가증권시장본부",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229800570",
-   "impact": "주의",
+   "summary": "엘앤에프",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800994",
+   "impact": "중립",
    "auto": true,
    "kind": "공시"
   },
   {
-   "date": "2026-12-29",
-   "time": "18:09",
-   "title": "풋옵션 ‘한파’ 덮친 코스닥社…빚내 빚 막기 급급 [시그널]",
-   "source": "서울경제",
+   "date": "2026-12-30",
+   "time": null,
+   "title": "금전대여결정",
+   "source": "DART 공시",
+   "summary": "엘앤에프",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800920",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-30",
+   "time": null,
+   "title": "[기재정정]금전대여결정",
+   "source": "DART 공시",
+   "summary": "엘앤에프",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800873",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "22:10",
+   "title": "엘앤에프, 인니 전구체 조달…현지 기업 지분 40% 인수",
+   "source": "지디넷코리아",
+   "summary": "엘앤에프가 인도네시아 소재 니켈코발트망간(NCM) 전구체 기업 화능신소재 지분 40%를 5980만 달러(약 800억원) 규모로 취득하기로 결정했다고 30일 밝혔다. 엘앤에프는 LS와 국내 전구체 합작법인 LS-엘앤에프배터리솔루션(LLBS)을 설립한 데 이어, 전구체...",
+   "url": "https://n.news.naver.com/mnews/article/092/0002451465",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-30",
+   "time": "19:04",
+   "title": "엘앤에프, 인니 전구체 업체 지분 40% 인수…797억 들여 조달처 다변화",
+   "source": "뉴스1",
+   "summary": "이차전지 소재 기업 엘앤에프(066970)는 인도네시아 전구체 생산법인 화능신소재 지분 40%(5200만 주)를 5980만 달러(약 797억 원)에 취득하기로 했다고 30일 밝혔다. 엘앤에프가 인도네시아 조달처를 확보한 건 미국 주요 고객사에 양극재를 안정적으로...",
+   "url": "https://n.news.naver.com/mnews/article/421/0009373492",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-30",
+   "time": "17:51",
+   "title": "엘앤에프, 印尼 전구체 법인 지분 40% 취득…797억 투자",
+   "source": "파이낸셜",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%ED%92%8B%EC%98%B5%EC%85%98%20%E2%80%98%ED%95%9C%ED%8C%8C%E2%80%99%20%EB%8D%AE%EC%B9%9C%20%EC%BD%94%EC%8A%A4%EB%8B%A5%E7%A4%BE%E2%80%A6%EB%B9%9A%EB%82%B4%20%EB%B9%9A%20%EB%A7%89%EA%B8%B0%20%EA%B8%89%EA%B8%89%20%5B%EC%8B%9C%EA%B7%B8%EB%84%90%5D",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%98%EC%95%A4%EC%97%90%ED%94%84%2C%20%E5%8D%B0%E5%B0%BC%20%EC%A0%84%EA%B5%AC%EC%B2%B4%20%EB%B2%95%EC%9D%B8%20%EC%A7%80%EB%B6%84%2040%25%20%EC%B7%A8%EB%93%9D%E2%80%A6797%EC%96%B5%20%ED%88%AC%EC%9E%90",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
@@ -1142,8 +1140,26 @@
  "code": "066970",
  "name": "엘앤에프",
  "market": "KOSPI",
- "as_of": "2026-12-29",
+ "as_of": "2026-12-30",
  "disclosures": [
+  {
+   "date": "2026-12-30",
+   "title": "타법인주식및출자증권취득결정",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800994",
+   "impact": "중립"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "금전대여결정",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800920",
+   "impact": "중립"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "[기재정정]금전대여결정",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800873",
+   "impact": "중립"
+  },
   {
    "date": "2026-12-29",
    "title": "불성실공시법인지정",
@@ -1158,22 +1174,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-30",
-   -6749.0,
-   -103916.0,
-   109358.0,
-   75200.0,
-   0.1547
-  ],
-  [
-   "2026-12-01",
-   32743.0,
-   -9499.0,
-   -23744.0,
-   76000.0,
-   0.1522
-  ],
   [
    "2026-12-02",
    -530151.0,
@@ -1317,6 +1317,22 @@
    -19150.0,
    66600.0,
    0.1408
+  ],
+  [
+   "2026-12-29",
+   137834.0,
+   59323.0,
+   -198699.0,
+   72900.0,
+   0.1471
+  ],
+  [
+   "2026-12-30",
+   51997.0,
+   19811.0,
+   -71744.0,
+   75400.0,
+   0.1484
   ]
  ],
  "tracked": true

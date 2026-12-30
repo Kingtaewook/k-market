@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-19",
-   108800.0
-  ],
-  [
    "2025-12-22",
    113000.0
   ],
@@ -999,17 +995,21 @@
   [
    "2026-12-29",
    113100.0
+  ],
+  [
+   "2026-12-30",
+   111600.0
   ]
  ],
  "price": {
-  "close": 113100.0,
-  "r1m": 0.09275362318840585,
-  "r3m": -0.1094488188976378,
-  "pos52": 0.16339869281045752,
+  "close": 111600.0,
+  "r1m": 0.05283018867924527,
+  "r3m": -0.11917916337805845,
+  "pos52": 0.1511437908496732,
   "hi52": 215500.0,
   "lo52": 93100.0,
-  "vol20": 255731.95,
-  "last_date": "2026-12-29"
+  "vol20": 254539.3,
+  "last_date": "2026-12-30"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 110244.0,
-  "per": 69.39,
-  "pbr": 5.76,
-  "dividend_yield": 0.004699999999999999,
+  "market_cap_eok": 108782.0,
+  "per": 68.47,
+  "pbr": 5.69,
+  "dividend_yield": 0.0044,
   "roe": 0.086,
   "debt_ratio": 4.5624,
   "op_margin": 0.0746,
-  "cns_per": 54.66,
+  "cns_per": 53.94,
   "cns_eps": 2069.0,
   "target": 157000.0,
   "recomm": 4.0
@@ -1075,74 +1075,75 @@
  "unit": "억원",
  "news": [
   {
-   "date": "2026-12-29",
-   "time": null,
-   "title": "[기재정정]단일판매ㆍ공급계약체결",
-   "source": "DART 공시",
-   "summary": "한국항공우주",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229800191",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "공시"
-  },
-  {
-   "date": "2026-12-29",
-   "time": "18:35",
-   "title": "29일, 외국인 거래소에서 삼성전자(+1.34%), SK하이닉스(+2.03%) 등 순매도",
-   "source": "한국경제신문",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=29%EC%9D%BC%2C%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EA%B1%B0%EB%9E%98%EC%86%8C%EC%97%90%EC%84%9C%20%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%28%2B1.34%25%29%2C%20SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%28%2B2.03%25%29%20%EB%93%B1%20%EC%88%9C%EB%A7%A4%EB%8F%84",
-   "impact": "주의",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-29",
-   "time": "16:10",
-   "title": "보잉 주문 줄자 KAI 꼬리날개 계약 45% 감액…후속 1.1조원도 증산이 ...",
-   "source": "아이뉴스24",
-   "summary": "보잉 B737의 생산 차질로 한국항공우주산업(KAI)의 5년짜리 꼬리날개 공급 계약이 당초 예상보다 45.2% 줄어든 약 2878억원에 마무리된다. 내년부터 시작되는 1조1268억원 규모의 후속 계약도 실제 발주에 따라 금액이 달라지는 구조여서 보잉의...",
-   "url": "https://n.news.naver.com/mnews/article/031/0001087943",
-   "impact": "긍정",
+   "date": "2026-12-30",
+   "time": "17:10",
+   "title": "폴란드서 FA-50 실효성 논란…개량형 인도도 2년 지연",
+   "source": "조세일보",
+   "summary": "한국항공우주산업(KAI)이 폴란드에 수출한 경공격기 FA-50이 기대만큼 역할을 하지 못하고 있다는 지적이 현지에서 나왔다. 기존 주력 전투기인 F-16의 부담을 줄이는 데 한계가 있다는 것이다. 성능을 높인 개량형의 첫 인도 시점도 당초...",
+   "url": "https://n.news.naver.com/mnews/article/123/0002397210",
+   "impact": "중립",
    "auto": true
   },
   {
-   "date": "2026-12-29",
-   "time": "16:05",
-   "title": "美 쿠바 공습 여파에 방산주 동반 급등…관련 ETF도 '껑충'(종합)",
-   "source": "연합뉴스",
+   "date": "2026-12-30",
+   "time": "15:04",
+   "title": "35조원 잠재 시장 잡아라…K-방산, 아부다비서 새해 수주전",
+   "source": "뉴스핌",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E7%BE%8E%20%EC%BF%A0%EB%B0%94%20%EA%B3%B5%EC%8A%B5%20%EC%97%AC%ED%8C%8C%EC%97%90%20%EB%B0%A9%EC%82%B0%EC%A3%BC%20%EB%8F%99%EB%B0%98%20%EA%B8%89%EB%93%B1%E2%80%A6%EA%B4%80%EB%A0%A8%20ETF%EB%8F%84%20%27%EA%BB%91%EC%B6%A9%27%28%EC%A2%85%ED%95%A9%29",
+   "url": "https://search.naver.com/search.naver?where=news&query=35%EC%A1%B0%EC%9B%90%20%EC%9E%A0%EC%9E%AC%20%EC%8B%9C%EC%9E%A5%20%EC%9E%A1%EC%95%84%EB%9D%BC%E2%80%A6K-%EB%B0%A9%EC%82%B0%2C%20%EC%95%84%EB%B6%80%EB%8B%A4%EB%B9%84%EC%84%9C%20%EC%83%88%ED%95%B4%20%EC%88%98%EC%A3%BC%EC%A0%84",
    "impact": "긍정",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-29",
-   "time": "16:01",
-   "title": "“개미가 끌어올렸다” 쿠바 공격도 배당락도 이겨내고 ‘5230선’ 회복 코스피 [투자360]",
+   "date": "2026-12-30",
+   "time": "14:21",
+   "title": "조원태 한진그룹 회장 \"다시 돌아가도 아시아나 인수할 것\"",
+   "source": "뉴스핌",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%A1%B0%EC%9B%90%ED%83%9C%20%ED%95%9C%EC%A7%84%EA%B7%B8%EB%A3%B9%20%ED%9A%8C%EC%9E%A5%20%22%EB%8B%A4%EC%8B%9C%20%EB%8F%8C%EC%95%84%EA%B0%80%EB%8F%84%20%EC%95%84%EC%8B%9C%EC%95%84%EB%82%98%20%EC%9D%B8%EC%88%98%ED%95%A0%20%EA%B2%83%22",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "11:40",
+   "title": "KF-21 비행훈련용 장비 930억규모 첫 계약 체결 [H-EXCLUSIVE]",
    "source": "헤럴드경제",
    "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%9C%EA%B0%9C%EB%AF%B8%EA%B0%80%20%EB%81%8C%EC%96%B4%EC%98%AC%EB%A0%B8%EB%8B%A4%E2%80%9D%20%EC%BF%A0%EB%B0%94%20%EA%B3%B5%EA%B2%A9%EB%8F%84%20%EB%B0%B0%EB%8B%B9%EB%9D%BD%EB%8F%84%20%EC%9D%B4%EA%B2%A8%EB%82%B4%EA%B3%A0%20%E2%80%985230%EC%84%A0%E2%80%99%20%ED%9A%8C%EB%B3%B5%20%EC%BD%94%EC%8A%A4%ED%94%BC%20%5B%ED%88%AC%EC%9E%90360%5D",
+   "url": "https://search.naver.com/search.naver?where=news&query=KF-21%20%EB%B9%84%ED%96%89%ED%9B%88%EB%A0%A8%EC%9A%A9%20%EC%9E%A5%EB%B9%84%20930%EC%96%B5%EA%B7%9C%EB%AA%A8%20%EC%B2%AB%20%EA%B3%84%EC%95%BD%20%EC%B2%B4%EA%B2%B0%20%5BH-EXCLUSIVE%5D",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
   },
   {
-   "date": "2026-12-29",
-   "time": "15:46",
-   "title": "한화, KAI 인수 숨고르기…수은 '우주항공 용역 결과' 주목",
-   "source": "데일리안",
-   "summary": "한국수출입은행(수은)이 발주한 '우주·항공산업 경쟁력 강화' 컨설팅 용역을 글로벌 컨설팅사 AT커니가 이달 둘째 주부터 본격적으로 수행하기 시작한 가운데, 결과물이 한국항공우주산업(KAI)의 지배구조 개편으로 이어질지 관심이 모아지고...",
-   "url": "https://n.news.naver.com/mnews/article/119/0003171842",
+   "date": "2026-12-30",
+   "time": "10:27",
+   "title": "[단독] KF-21 조종사 훈련장비 930억규모 계약…2028년 강릉 배치",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%5B%EB%8B%A8%EB%8F%85%5D%20KF-21%20%EC%A1%B0%EC%A2%85%EC%82%AC%20%ED%9B%88%EB%A0%A8%EC%9E%A5%EB%B9%84%20930%EC%96%B5%EA%B7%9C%EB%AA%A8%20%EA%B3%84%EC%95%BD%E2%80%A62028%EB%85%84%20%EA%B0%95%EB%A6%89%20%EB%B0%B0%EC%B9%98",
    "impact": "중립",
-   "auto": true
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "09:38",
+   "title": "美 쿠바 공습, 시장 영향 제한적이지만…KAI 내년 성장 본격화",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E7%BE%8E%20%EC%BF%A0%EB%B0%94%20%EA%B3%B5%EC%8A%B5%2C%20%EC%8B%9C%EC%9E%A5%20%EC%98%81%ED%96%A5%20%EC%A0%9C%ED%95%9C%EC%A0%81%EC%9D%B4%EC%A7%80%EB%A7%8C%E2%80%A6KAI%20%EB%82%B4%EB%85%84%20%EC%84%B1%EC%9E%A5%20%EB%B3%B8%EA%B2%A9%ED%99%94",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
   }
  ],
  "code": "047810",
  "name": "한국항공우주",
  "market": "KOSPI",
- "as_of": "2026-12-29",
+ "as_of": "2026-12-30",
  "disclosures": [
   {
    "date": "2026-12-29",
@@ -1152,22 +1153,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-30",
-   -14874.0,
-   6577.0,
-   9554.0,
-   106000.0,
-   0.23579999999999998
-  ],
-  [
-   "2026-12-01",
-   -25024.0,
-   63529.0,
-   -38128.0,
-   108800.0,
-   0.23550000000000001
-  ],
   [
    "2026-12-02",
    4811.0,
@@ -1311,6 +1296,22 @@
    -35920.0,
    107100.0,
    0.23370000000000002
+  ],
+  [
+   "2026-12-29",
+   -49440.0,
+   95244.0,
+   -46388.0,
+   113100.0,
+   0.23329999999999998
+  ],
+  [
+   "2026-12-30",
+   -38290.0,
+   13987.0,
+   32789.0,
+   111600.0,
+   0.2329
   ]
  ],
  "tracked": true

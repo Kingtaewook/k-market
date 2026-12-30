@@ -1,10 +1,6 @@
 {
  "history": [
   [
-   "2025-12-19",
-   179300.0
-  ],
-  [
    "2025-12-22",
    183000.0
   ],
@@ -998,18 +994,22 @@
   ],
   [
    "2026-12-29",
-   75400.0
+   75300.0
+  ],
+  [
+   "2026-12-30",
+   74200.0
   ]
  ],
  "price": {
-  "close": 75400.0,
-  "r1m": 0.2102728731942216,
-  "r3m": -0.3291814946619217,
-  "pos52": 0.08300044385264092,
+  "close": 74200.0,
+  "r1m": 0.11244377811094464,
+  "r3m": -0.34452296819787986,
+  "pos52": 0.07767421216156237,
   "hi52": 282000.0,
   "lo52": 56700.0,
-  "vol20": 392227.9,
-  "last_date": "2026-12-29"
+  "vol20": 382694.9,
+  "last_date": "2026-12-30"
  },
  "quarters": [
   {
@@ -1059,14 +1059,14 @@
   }
  ],
  "fundamentals": {
-  "market_cap_eok": 82293.0,
-  "per": 10.47,
-  "pbr": 2.3,
-  "dividend_yield": 0.0085,
+  "market_cap_eok": 80984.0,
+  "per": 10.31,
+  "pbr": 2.26,
+  "dividend_yield": 0.008,
   "roe": 0.243,
   "debt_ratio": 1.4816,
   "op_margin": 0.1525,
-  "cns_per": 10.4,
+  "cns_per": 10.24,
   "cns_eps": 7247.0,
   "target": 150410.0,
   "recomm": 4.0
@@ -1074,6 +1074,60 @@
  "source": "네이버 증권",
  "unit": "억원",
  "news": [
+  {
+   "date": "2026-12-30",
+   "time": null,
+   "title": "특수관계인으로부터기타유가증권매수",
+   "source": "DART 공시",
+   "summary": "현대로템",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000632",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-30",
+   "time": null,
+   "title": "특수관계인과의보험거래",
+   "source": "DART 공시",
+   "summary": "현대로템",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000628",
+   "impact": "중립",
+   "auto": true,
+   "kind": "공시"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "14:08",
+   "title": "드론·위성 분석해 작전 제시…한화·LIG·현대로템, 전장 AI 경쟁",
+   "source": "데일리안",
+   "summary": "방위산업의 경쟁 축이 개별 무기체계의 성능에서 인공지능(AI)과 소프트웨어(SW) 중심의 전장 운영 능력으로 이동하고 있다. 전차와 전투기, 함정 등 무기를 얼마나 잘 만드는지를 넘어 다양한 무기체계를 연결하고 전장 상황을 분석해 최적의...",
+   "url": "https://n.news.naver.com/mnews/article/119/0003172338",
+   "impact": "중립",
+   "auto": true
+  },
+  {
+   "date": "2026-12-30",
+   "time": "09:39",
+   "title": "한화시스템, 방사청서 1491억 수주…K1E2 전차 조준경 양산",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%ED%99%94%EC%8B%9C%EC%8A%A4%ED%85%9C%2C%20%EB%B0%A9%EC%82%AC%EC%B2%AD%EC%84%9C%201491%EC%96%B5%20%EC%88%98%EC%A3%BC%E2%80%A6K1E2%20%EC%A0%84%EC%B0%A8%20%EC%A1%B0%EC%A4%80%EA%B2%BD%20%EC%96%91%EC%82%B0",
+   "impact": "긍정",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "09:38",
+   "title": "美 쿠바 공습, 시장 영향 제한적이지만…KAI 내년 성장 본격화",
+   "source": "연합뉴스",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%E7%BE%8E%20%EC%BF%A0%EB%B0%94%20%EA%B3%B5%EC%8A%B5%2C%20%EC%8B%9C%EC%9E%A5%20%EC%98%81%ED%96%A5%20%EC%A0%9C%ED%95%9C%EC%A0%81%EC%9D%B4%EC%A7%80%EB%A7%8C%E2%80%A6KAI%20%EB%82%B4%EB%85%84%20%EC%84%B1%EC%9E%A5%20%EB%B3%B8%EA%B2%A9%ED%99%94",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
   {
    "date": "2026-12-30",
    "time": "07:10",
@@ -1084,66 +1138,25 @@
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-30",
-   "time": "06:02",
-   "title": "[2027 K-자동차, 성장의 해법] (完) AI 촉발 車원가 상승...현대차그룹 '피지컬 AI'로 돌파구 찾는다",
-   "source": "뉴스핌",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%5B2027%20K-%EC%9E%90%EB%8F%99%EC%B0%A8%2C%20%EC%84%B1%EC%9E%A5%EC%9D%98%20%ED%95%B4%EB%B2%95%5D%20%28%E5%AE%8C%29%20AI%20%EC%B4%89%EB%B0%9C%20%E8%BB%8A%EC%9B%90%EA%B0%80%20%EC%83%81%EC%8A%B9...%ED%98%84%EB%8C%80%EC%B0%A8%EA%B7%B8%EB%A3%B9%20%27%ED%94%BC%EC%A7%80%EC%BB%AC%20AI%27%EB%A1%9C%20%EB%8F%8C%ED%8C%8C%EA%B5%AC%20",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-30",
-   "time": "00:03",
-   "title": "해병대도 K2 ‘흑표’ 탄다",
-   "source": "중앙일보",
-   "summary": "해병대가 국산 주력 전차인 K2 ‘흑표’(사진)를 처음 도입한다. K2는 그간 국내에선 육군만 운용해왔다. 현대로템은 지난 28일 방위사업청과 3729억원 규모의 해병대용 K2 전차 양산 계약을 체결했다고 29일 밝혔다. 2030년까지 납품을 마칠 예정이다....",
-   "url": "https://n.news.naver.com/mnews/article/025/0003576055",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-29",
-   "time": "16:45",
-   "title": "“자비스, 다음 표적은 어디야?”…K방산 ‘AI 참모’ 개발 경쟁에 박차",
-   "source": "매일경제",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%9C%EC%9E%90%EB%B9%84%EC%8A%A4%2C%20%EB%8B%A4%EC%9D%8C%20%ED%91%9C%EC%A0%81%EC%9D%80%20%EC%96%B4%EB%94%94%EC%95%BC%3F%E2%80%9D%E2%80%A6K%EB%B0%A9%EC%82%B0%20%E2%80%98AI%20%EC%B0%B8%EB%AA%A8%E2%80%99%20%EA%B0%9C%EB%B0%9C%20%EA%B2%BD%EC%9F%81%EC%97%90%20%EB%B0%95%EC%B0%A8",
-   "impact": "중립",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-29",
-   "time": "16:05",
-   "title": "美 쿠바 공습 여파에 방산주 동반 급등…관련 ETF도 '껑충'(종합)",
-   "source": "연합뉴스",
-   "summary": "",
-   "url": "https://search.naver.com/search.naver?where=news&query=%E7%BE%8E%20%EC%BF%A0%EB%B0%94%20%EA%B3%B5%EC%8A%B5%20%EC%97%AC%ED%8C%8C%EC%97%90%20%EB%B0%A9%EC%82%B0%EC%A3%BC%20%EB%8F%99%EB%B0%98%20%EA%B8%89%EB%93%B1%E2%80%A6%EA%B4%80%EB%A0%A8%20ETF%EB%8F%84%20%27%EA%BB%91%EC%B6%A9%27%28%EC%A2%85%ED%95%A9%29",
-   "impact": "긍정",
-   "auto": true,
-   "kind": "뉴스"
-  },
-  {
-   "date": "2026-12-29",
-   "time": "15:54",
-   "title": "현대로템, 해병대용 K2 전차 첫 공급…해병대 기갑전력 현대화 주도",
-   "source": "동아일보",
-   "summary": "현대로템이 우리 군 해병대 임무에 투입되는 K2 전차를 공급한다. 현대로템은 방위사업청과 해병대용 K2 전차 양산 계약을 체결했다고 29일 밝혔다. 계약 금액은 약 3729억 원, 계약 기간은 오는 2030년까지다. 전차 대수 등 계약 규모는 군 보안상...",
-   "url": "https://n.news.naver.com/mnews/article/020/0003773195",
-   "impact": "중립",
-   "auto": true
   }
  ],
  "code": "064350",
  "name": "현대로템",
  "market": "KOSPI",
- "as_of": "2026-12-29",
+ "as_of": "2026-12-30",
  "disclosures": [
+  {
+   "date": "2026-12-30",
+   "title": "특수관계인으로부터기타유가증권매수",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000632",
+   "impact": "중립"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "특수관계인과의보험거래",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000628",
+   "impact": "중립"
+  },
   {
    "date": "2026-12-28",
    "title": "단일판매ㆍ공급계약체결",
@@ -1152,22 +1165,6 @@
   }
  ],
  "flows": [
-  [
-   "2026-11-30",
-   -47849.0,
-   41546.0,
-   6867.0,
-   66700.0,
-   0.3922
-  ],
-  [
-   "2026-12-01",
-   -66255.0,
-   58534.0,
-   12026.0,
-   68500.0,
-   0.3917
-  ],
   [
    "2026-12-02",
    -24341.0,
@@ -1311,6 +1308,22 @@
    16320.0,
    72200.0,
    0.38420000000000004
+  ],
+  [
+   "2026-12-29",
+   -6423.0,
+   76406.0,
+   -69240.0,
+   75300.0,
+   0.3843
+  ],
+  [
+   "2026-12-30",
+   -32422.0,
+   -607.0,
+   35916.0,
+   74200.0,
+   0.384
   ]
  ],
  "tracked": true
