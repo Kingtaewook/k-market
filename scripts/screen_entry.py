@@ -34,6 +34,17 @@
   - 기존 키(status · broken · pattern · patterns · rsi · stoch · macd · reason)는 그대로 유지한다.
 
 숫자를 바꿀 때는 아래 PARAMS 만 고치면 된다 (영웅문 수식 숫자가 오면 1줄씩 교체).
+
+■ v59 (2026-12-30) — 「내 조건으로 좁히기」용 필드 추가 (기존 키 그대로 · 하위 호환)
+  화면(assets/conditions.js)이 종목별 조건을 따로 판정할 수 있게 아래를 더한다. 기존 필드는 하나도 바꾸지 않는다.
+  - gold_bar.above_3ma : 황금봉이 「3선 위」(pos == "above_all": 종가 > 5·10·20선 최댓값이고 봉이 선을 관통하지 않음)에서 났는지
+  - bar_complete       : 마지막 60분봉이 기준 시각까지 완성됐는지 (09~14시 봉 = 다음 정시, 15시 봉 = 15:30 마감)
+  - pullback           : 일봉 종가 SMA 5·10·20 기준 눌림 정보 — 5≥현재가≥10 여부, 현재가와 각 선의 가격 차이·이격률
+  - orange             : 주황땡땡이 — 60분봉 RSI(14) 현재·최근 5봉 최저·최저가 났던 봉(min_ago)·기준 14 이하 여부 (일반 과매도 30과 구분)
+  - yellow             : 노란신호 근사 — 스토캐스틱·MACD 상향 교차 각각 여부, 같은 봉 동시(sync)·순차(seq) 구분,
+                         교차가 미완성 봉에서 났으면 provisional=True (음봉의달인 원본 수식 미확인 — K-Market 자체 근사)
+  - rsi.min_ago        : 최근 5봉 최저 RSI 가 몇 봉 전 봉에서 나왔는지 (0 = 마지막 봉)
+
 저장: data/entry.json  (화면 #/entry 가 읽음)
 실행: python scripts/screen_entry.py                 # 실제 스캔 → data/entry.json
       ENTRY_LIMIT=5 python scripts/screen_entry.py   # 시험용: 앞 5종목만
@@ -92,6 +103,7 @@ PARAMS = {
 ENTRY = DATA / "entry.json"
 LIVE_ROWS: dict = {}           # data/live.json rows {code: [close, chg, amount]}
 GOLD_DEF = {"60": (3.0, 2.0), "5": (3.0, 2.0)}   # 후보 풀을 고를 때 쓰는 키움 황금봉 수식
+NOW: dt.datetime | None = None  # 이번 스캔의 기준 시각 (run_scan 이 채움 — 봉 완성 여부 판정용)
 
 
 # ---------------------------------------------------------------- 수학 · 지표
@@ -213,6 +225,74 @@ def judge_states(is_a, below_ma20, a_broken, rsi_touch, rsi_strict_hit,
     return a_state, b_state, strict_trigger
 
 
+# ---------------------------------------------------------------- v59: 내 조건으로 좁히기용 판정 (순수 함수)
+def bar_complete(bar_key, now):
+    """60분봉 키("YYYYMMDDHH00") 가 now 기준으로 완성됐는지.
+    09~14시 봉은 다음 정시, 15시 봉은 15:30 마감. 날짜가 지났으면 완성."""
+    try:
+        y, m, d, hh = int(bar_key[:4]), int(bar_key[4:6]), int(bar_key[6:8]), int(bar_key[8:10])
+        if now.tzinfo is None:
+            now = now.replace(tzinfo=KST)
+        if not (9 <= hh <= 15):
+            return True
+        end = dt.datetime(y, m, d, 15, 30, tzinfo=KST) if hh == 15 else dt.datetime(y, m, d, hh + 1, 0, tzinfo=KST)
+        return now >= end
+    except Exception:  # noqa: BLE001
+        return False
+
+
+def pullback_info(price, ma5, ma10, ma20, below_ma20):
+    """눌림목 — 일봉 종가 SMA 5·10·20 기준 (60분봉 이평선 금지). 5일선 ≥ 현재가 ≥ 10일선."""
+    return {
+        "ma5": round(ma5), "ma10": round(ma10), "ma20": round(ma20),
+        "between_5_10": bool(ma5 >= price >= ma10),
+        "diff5": round(price - ma5), "diff10": round(price - ma10), "diff20": round(price - ma20),
+        "gap5_pct": round((price / ma5 - 1) * 100, 2) if ma5 else None,
+        "gap10_pct": round((price / ma10 - 1) * 100, 2) if ma10 else None,
+        "gap20_pct": round((price / ma20 - 1) * 100, 2) if ma20 else None,
+        "below_ma20": bool(below_ma20),
+    }
+
+
+def orange_info(rsi_now, rsi_min, rsi_min_ago, last_complete):
+    """주황땡땡이 — 60분봉 RSI(14) 최근 5봉 최저 ≤ 14. 일반 과매도(≤30)와 구분."""
+    hit = rsi_min is not None and rsi_min <= PARAMS["rsi_strict"]
+    provisional = bool(hit and rsi_min_ago == 0 and not last_complete)
+    return {
+        "rsi_period": PARAMS["rsi_period"],
+        "current": round(rsi_now, 1) if rsi_now is not None else None,
+        "min5": round(rsi_min, 1) if rsi_min is not None else None,
+        "min_ago": rsi_min_ago,
+        "threshold": PARAMS["rsi_strict"],
+        "hit": bool(hit),
+        "provisional": provisional,
+        "oversold30": bool(rsi_min is not None and rsi_min <= PARAMS["rsi_oversold"]),
+        "lookback_bars": PARAMS["rsi_touch_bars"],
+    }
+
+
+def yellow_info(stoch_ago, macd_ago, cross_mode, last_complete):
+    """노란신호 근사 — 스토캐스틱·MACD 상향 교차 (같은 봉 동시 sync · 1~2봉 차이 순차 seq).
+    교차가 미완성 봉(cross_ago == 0, 마지막 봉 미완성)에서 났으면 provisional=True (잠정).
+    ⚠ 음봉의달인 원본 수식 미확인 — K-Market 자체 근사 기준."""
+    cw = PARAMS["cross_within"]
+    s_ok = bool(stoch_ago is not None and stoch_ago <= cw)
+    m_ok = bool(macd_ago is not None and macd_ago <= cw)
+    both = s_ok and m_ok
+    sync = bool(both and stoch_ago == 0 and macd_ago == 0)
+    seq = bool(both and not sync)
+    provisional = bool(both and (stoch_ago == 0 or macd_ago == 0) and not last_complete)
+    return {
+        "stoch_cross": s_ok, "macd_cross": m_ok,
+        "stoch_ago": stoch_ago, "macd_ago": macd_ago,
+        "sync": sync, "seq": seq, "mode": "sync" if sync else ("seq" if seq else "none"),
+        "provisional": provisional,
+        "state": ("provisional" if provisional else "pass") if both else "fail",
+        "cross_within": cw,
+        "approx": True,
+    }
+
+
 # ---------------------------------------------------------------- 네이버 1분봉 → 60분봉
 def minutes_60(code):
     """네이버 1분봉(fchart) → [(YYYYMMDDHHMM, 종가, 그 분 거래량)] · 정규장 09:00~15:30만.
@@ -295,12 +375,15 @@ def analyze(pair):
 
     # ---- 60분봉 지표 (2단계)
     rsi_all = rsi_series(closes, PARAMS["rsi_period"])
-    rsi_win = [x for x in rsi_all[-PARAMS["rsi_touch_bars"]:] if x is not None]
+    rsi_win_idx = [i for i in range(max(0, n - PARAMS["rsi_touch_bars"]), n) if rsi_all[i] is not None]
+    rsi_win = [rsi_all[i] for i in rsi_win_idx]
     rsi_now = rsi_all[-1]
     rsi_min = min(rsi_win) if rsi_win else None
+    rsi_min_ago = (n - 1 - max(i for i in rsi_win_idx if rsi_all[i] == rsi_min)) if rsi_win else None   # v59: 최저가 난 봉
     rsi_prev = next((x for x in reversed(rsi_all[:-1]) if x is not None), None)
     rsi_touch = rsi_min is not None and rsi_min <= PARAMS["rsi_oversold"]
     rsi_strict_hit = rsi_min is not None and rsi_min <= PARAMS["rsi_strict"]
+    last_complete = bar_complete(b[-1]["k"], NOW or dt.datetime.now(KST))   # v59: 마지막 봉 완성 여부
 
     slowk, slowd = stoch_slow(highs, lows, closes, PARAMS["stoch_k"], PARAMS["stoch_slow_k"], PARAMS["stoch_slow_d"])
     stoch_ago = last_golden_cross(slowk, slowd, PARAMS["cross_lookback"])
@@ -349,6 +432,7 @@ def analyze(pair):
             "vx": round(vx, 2), "rise": round(rise, 2),
             "amt": round((cur["o"] + cur["h"] + cur["l"] + cur["c"]) / 4 * cur["v"]),
             "above_all": above, "in_band": in_band, "pos": pos,
+            "above_3ma": bool(pos == "above_all"),   # v59: 「3선 위」 — 종가가 3선 모두 위이고 봉이 선을 관통하지 않음
             "band": "3선 안" if in_band else ("3선 위" if above else "3선 아래"),
             "ma_at_gold": {"ma5": round(g5), "ma10": round(g10), "ma20": round(g20), "ma_min": round(gmin), "ma_max": round(gmax)},
             "qualifies": bool(above or in_band),
@@ -457,6 +541,7 @@ def analyze(pair):
                      "vs_ma20": round((cur_price / ma20 - 1) * 100, 2)},
         "rsi": {"value": round(rsi_now, 1) if rsi_now is not None else None,
                 "rsi_min": round(rsi_min, 1) if rsi_min is not None else None,
+                "min_ago": rsi_min_ago,   # v59: 최근 5봉 최저 RSI 가 난 봉까지의 거리 (0 = 마지막 봉)
                 "prev": round(rsi_prev, 1) if rsi_prev is not None else None,
                 "touch": rsi_touch, "strict_hit": rsi_strict_hit,
                 "period": PARAMS["rsi_period"], "strict_threshold": PARAMS["rsi_strict"],
@@ -467,6 +552,11 @@ def analyze(pair):
         "macd": {"macd": round(macd[-1], 2), "signal": round(signal[-1], 2),
                  "cross_ago": macd_ago, "recent": macd_recent},
         "last_bar": b[-1]["k"], "last_close": round(last60),
+        # ---- v59: 「내 조건으로 좁히기」용 필드 (기존 키 그대로 · 하위 호환) ----
+        "bar_complete": bool(last_complete),
+        "pullback": pullback_info(cur_price, ma5, ma10, ma20, below_ma20),
+        "orange": orange_info(rsi_now, rsi_min, rsi_min_ago, last_complete),
+        "yellow": yellow_info(stoch_ago, macd_ago, cross_mode, last_complete),
         "reason": reason,
     }
     r["item"] = item
@@ -548,7 +638,8 @@ def count_all(items):
 def run_scan(now=None, save_file=True):
     t0 = time.time()
     now = now or dt.datetime.now(KST)
-    global LIVE_ROWS
+    global LIVE_ROWS, NOW
+    NOW = now
     LIVE_ROWS = (load(DATA / "live.json", {}) or {}).get("rows") or {}
     pool, pinfo = build_pool()
     limit = int(os.environ.get("ENTRY_LIMIT", "0") or 0)

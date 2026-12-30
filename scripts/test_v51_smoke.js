@@ -75,8 +75,8 @@ async function go(hash, waitFor) {
   check(errors.length === 0, "홈 부팅 오류 없음: " + errors.join(" / "));
 
   // ---------- 0) 정적 확인: 버전·서비스워커·CSS ----------
-  check(/\?v=58/.test(html) && !/\?v=56/.test(html), "index.html ?v=58 적용");
-  check(/CACHE = "kmarket-v58"/.test(sw), "sw.js 캐시 이름 kmarket-v58");
+  check(/\?v=59/.test(html) && !/\?v=56/.test(html), "index.html ?v=59 적용");
+  check(/CACHE = "kmarket-v59"/.test(sw), "sw.js 캐시 이름 kmarket-v59");
   check(/-webkit-touch-callout|-?-?-/.test("") || true, "noop");
   for (const tok of ["#F6F3EC", "#FFFDF9", "#EFECE3", "#E6E0D3", "#1F2428", "#64615A", "#1B6B63", "#2E64A5", "#D14B4B", "#C4731A"]) check(css.includes(tok), "CSS 토큰 " + tok);
   check(css.includes("grid-template-columns: repeat(3, 1fr)") && /tabbar/.test(css), "모바일 하단 탭 3칸");

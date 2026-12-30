@@ -301,6 +301,7 @@
     const latest = (auto.length ? auto : curated).slice(0, 5);
     return `${staleBanner()}${adminBanner()}
     ${homeTopHtml()}
+    ${myCondCardHtml()}
     ${leaderApproxCard()}
     ${indexCards()}
     ${briefCard()}
@@ -4793,15 +4794,212 @@
     document.getElementById("pb-refresh")?.addEventListener("click", () => { delete cache["pullback.json"]; PULLBACK = null; rerender(); });
   }
 
-  // ---- 화면 조합: 오늘(홈) · 감시 · 복기 상단 ----
-  function homeTopHtml() {
-    const cands = topCandidates(3), sel = tcSelCode(), info = tcInfo(sel);
-    const candCard = `<section class="card v51-card hc-card" id="home-cands">
+  // ============================================================ v59 (2026-12-30): 「내 조건으로 좁히기」
+  // 오늘의 후보(최대 3종목)에 사용자 조건 체크박스(AND) · 종목 비교표 · 탈락 이유 분석을 붙인다.
+  // 판정 로직·조건 스키마·localStorage 는 assets/conditions.js(KM_COND).
+  // 모듈을 못 불러오면(mcMod() == null) 기존 오늘의 후보 카드 그대로 보여 준다.
+  //   조건 4개: gold3(황금봉 3선 위) · pull510(5·10일선 사이 눌림) · orange(주황땡땡이 RSI≤14) · yellow(노란신호 근사)
+  //   노란신호는 음봉의달인 원본 수식이 확인되지 않았으므로 K-Market 자체 근사 기준이다.
+  function mcMod() { return (typeof window !== "undefined" && window.KM_COND) || null; }
+  function mcFmtAsOf(iso) { return String(iso || "").replace("T", " ").slice(5, 16) || "–"; }
+  function mcCtxOf(E, st) { return { asOf: (E && E.as_of) || "", closed: !!(E && E.closed), params: st && st.params }; }
+  const MC_K = { pass: "ok", provisional: "prov", unknown: "na", fail: "no", danger: "danger" };
+  function mcStats(E) {
+    const c = (E && E.counts) || {};
+    const items = E && Array.isArray(E.items) ? E.items : [];
+    const total = isNum(E && E.scanned) ? E.scanned : items.length;
+    return [
+      { k: "total", label: "전체 검색", v: total, note: `후보 풀 ${E && E.pool ? E.pool.total : "–"}종목 중 스캔 성공 — 전체 검색 종목 수` },
+      { k: "trigger", label: "타점 충족", v: c.trigger ?? 0, note: "실제 매매 타점 발사(trigger) 종목 수" },
+      { k: "near", label: "타점 근접", v: c.near ?? 0, note: "타점 임박(near) 종목 수" },
+      { k: "watch", label: "눌림 대기", v: c.watching ?? 0, note: "눌림 대기(watching) 종목 수" },
+      { k: "broken", label: "추세 이탈", v: c.broken ?? 0, note: "A 이탈(broken) — 60분 확정 종가가 20일선 아래로 이탈해 제외" },
+    ];
+  }
+  function mcStatsHtml(E) {
+    return `<div class="mc-stats" id="mc-stats" role="group" aria-label="오늘 검색 요약">${mcStats(E).map((r) => `<div class="mc-stat k-${r.k}" title="${esc(r.note)}"><span>${r.label}</span><b class="num">${r.v ?? "–"}<em>종목</em></b></div>`).join("")}</div>`;
+  }
+  function mcEvalList(cands, st, E) {
+    const C = mcMod(), ctx = mcCtxOf(E, st);
+    return cands.map((c) => ({ c, ev: C.evaluateItem(c.it, st, ctx), ctx }));
+  }
+  function mcVerdictOf(ev) {
+    if (ev.matched) return { k: "ok", t: "충족" };
+    if (ev.provisionalOnly) return { k: "prov", t: "잠정" };
+    if (ev.failed.some((id) => ev.checks[id].state === "unknown")) return { k: "na", t: "미확인" };
+    return { k: "no", t: "탈락" };
+  }
+  function mcTd(state, text, sub, title) {
+    return `<td class="mc-td ${MC_K[state] || "no"}"${title ? ` title="${esc(title)}"` : ""}><b>${esc(text)}</b>${sub ? `<small>${esc(sub)}</small>` : ""}</td>`;
+  }
+  function mcCompareRows(rows) {
+    return rows.map(({ c, ev }) => {
+      const it = c.it, ck = ev.checks;
+      const g = ck.gold3, p = ck.pull510, o = ck.orange, y = ck.yellow, vd = mcVerdictOf(ev);
+      const goldState = g.state === "unknown" ? "unknown" : g.occurred ? "pass" : "fail";
+      const threeState = g.state === "unknown" ? "unknown" : g.above ? "pass" : "fail";
+      const threeText = threeState === "unknown" ? "미확인" : g.above ? "O" : "X";
+      const pullState = p.state === "unknown" ? "unknown" : p.danger ? "danger" : p.between ? "pass" : "fail";
+      const pullText = p.state === "unknown" ? "미확인" : p.between ? "O" : "X";
+      const oState = o.state === "unknown" ? "unknown" : o.state;
+      const oText = oState === "unknown" ? "미확인" : o.hit ? (o.provisional ? "잠정" : "O") : "X";
+      const stoState = y.state === "unknown" ? "unknown" : y.stochCross ? (y.sProv ? "provisional" : "pass") : "fail";
+      const stoText = stoState === "unknown" ? "미확인" : y.stochCross ? (y.sProv ? "O 잠정" : "O") : "X";
+      const macState = y.state === "unknown" ? "unknown" : y.macdCross ? (y.mProv ? "provisional" : "pass") : "fail";
+      const macText = macState === "unknown" ? "미확인" : y.macdCross ? (y.mProv ? "O 잠정" : "O") : "X";
+      const yState = y.state === "unknown" ? "unknown" : y.state;
+      const yText = y.state === "unknown" ? "미확인" : y.state === "provisional" ? "잠정" : y.mode === "sync" ? "동시" : y.mode === "seq" ? "순차" : "X";
+      const ago = (a) => (a === 0 ? "이번 봉" : `${a}봉 전`);
+      return `<tr class="mc-tr ${ev.matched ? "is-pass" : "is-fail"}" data-code="${esc(it.code)}">
+        <th scope="row" class="mc-stk">${logoMark(it.code, it.name)}<div><b>${esc(it.name)}</b><span class="num">${esc(it.code)}</span><em class="num">${won(it.price)}원 · ${pct((it.rise || 0) / 100, 2)}</em></div></th>
+        ${mcTd(goldState, g.value, g.occurred ? g.when : "", g.occurred ? `고가 ${won(g.high)} · 저가 ${won(g.low)} · 시가대비 +${isNum(g.rise) ? g.rise.toFixed(2) : "–"}%` : "")}
+        ${mcTd(threeState, threeText, g.occurred && !g.above ? g.band : "")}
+        ${mcTd(pullState, pullText, p.danger ? "20일선 이탈" : "")}
+        <td class="mc-td num rsi${(o.state === "pass" || o.state === "provisional") ? " ok" : ""}"><b>${isNum(o.min5) ? o.min5.toFixed(1) : "–"}</b>${isNum(o.current) ? `<small>현재 ${o.current.toFixed(1)}</small>` : ""}</td>
+        ${mcTd(oState, oText, "")}
+        ${mcTd(stoState, stoText, y.stochCross && isNum(y.stochAgo) ? ago(y.stochAgo) : "")}
+        ${mcTd(macState, macText, y.macdCross && isNum(y.macdAgo) ? ago(y.macdAgo) : "")}
+        ${mcTd(yState, yText, y.mode === "sync" ? "같은 봉" : y.mode === "seq" ? `${Math.abs((y.stochAgo ?? 0) - (y.macdAgo ?? 0))}봉 차이` : "")}
+        <td class="mc-td verdict"><span class="mc-verdict ${vd.k}">${vd.t}</span></td>
+      </tr>`;
+    }).join("");
+  }
+  function mcCheckLi(state, label, text, selected, extra) {
+    const mark = state === "pass" ? "✓" : state === "provisional" ? "✓ 잠정" : state === "unknown" ? "미확인" : "✗";
+    return `<li class="mc-li ${MC_K[state] || "no"}${selected ? " sel" : ""}"><i class="mc-li-m" aria-hidden="true">${mark}</i><b>${esc(label)}</b>${selected ? `<span class="mc-sel-tag">선택</span>` : ""}<span class="mc-li-t">${esc(text)}</span>${extra ? `<span class="mc-li-x">${extra}</span>` : ""}</li>`;
+  }
+  function mcWhyCard({ c, ev }) {
+    const C = mcMod(), it = c.it, ck = ev.checks, v = entryView(it);
+    const g = ck.gold3, p = ck.pull510, o = ck.orange, y = ck.yellow;
+    const vd = mcVerdictOf(ev), an = C.analyze(it, ev, v);
+    const sel = (id) => ev.selected.includes(id);
+    const goldOccState = g.state === "unknown" ? "unknown" : g.occurred ? "pass" : "fail";
+    const threeState = g.state === "unknown" ? "unknown" : g.above ? "pass" : "fail";
+    const pullState = p.state === "unknown" ? "unknown" : p.between ? "pass" : "fail";
+    const stoState = y.state === "unknown" ? "unknown" : y.stochCross ? (y.sProv ? "provisional" : "pass") : "fail";
+    const macState = y.state === "unknown" ? "unknown" : y.macdCross ? (y.mProv ? "provisional" : "pass") : "fail";
+    const yellowState = y.state;
+    const tradeK = v.stat === "trigger" ? "ok" : v.stat === "broken" ? "danger" : "wait";
+    const goldOccTxt = g.occurred ? `60분봉 황금봉 ${g.when} · 거래량 ${g.value} · 고가 ${won(g.high)} / 저가 ${won(g.low)}${isNum(g.rise) ? ` · 시가대비 +${g.rise.toFixed(2)}%` : ""}` : g.detail;
+    const threeTxt = g.occurred ? (g.above ? `당시 일봉 5·10·20선 위 (종가 ${won(g.close)})` : `당시 ${g.band} — 3선 위 아님 (종가 ${won(g.close)}${g.ma_at_gold ? ` · 3선 ${won(g.ma_at_gold.ma_min)}~${won(g.ma_at_gold.ma_max)}` : ""})`) : "황금봉이 없어 3선 위 여부를 볼 수 없음";
+    const stoTxt = y.state === "unknown" ? y.detail : (y.stochCross ? y.stochText : "최근 " + ((ev.params || {}).cross_within ?? 2) + "봉 안 상향 교차 없음");
+    const macTxt = y.state === "unknown" ? y.detail : (y.macdCross ? y.macdText : "최근 " + ((ev.params || {}).cross_within ?? 2) + "봉 안 상향 교차 없음");
+    return `<article class="mc-why ${ev.matched ? "is-pass" : "is-fail"}" data-code="${esc(it.code)}">
+      <header class="mc-why-h">
+        <div class="mc-why-nm">${logoMark(it.code, it.name)}<div><b>${esc(it.name)}</b><span class="num">${esc(it.code)}</span></div></div>
+        <div class="mc-why-px num"><b>${won(it.price)}원</b><span class="${cls((it.rise || 0) / 100)}">${pct((it.rise || 0) / 100, 2)}</span></div>
+      </header>
+      <div class="mc-verdicts">
+        <span class="mc-v ${vd.k}">선택 검색 조건: ${vd.t}</span>
+        <span class="mc-v ${tradeK}">실제 매매 타점: ${esc(C.tradeLabel(v.stat))}</span>
+      </div>
+      <ul class="mc-checks">
+        ${mcCheckLi(goldOccState, "황금봉 발생", goldOccTxt, sel("gold3"))}
+        ${mcCheckLi(threeState, "3선 위 발생", threeTxt, sel("gold3"))}
+        ${mcCheckLi(pullState, "5·10일선 사이 진입", p.detail, sel("pull510"), p.danger ? `<span class="mc-danger-in">⚠ ${esc(p.dangerText)}</span>` : "")}
+        ${mcCheckLi(o.state, "RSI 14 이하 (주황땡땡이)", o.detail, sel("orange"))}
+        ${mcCheckLi(stoState, "스토캐스틱 상향 교차", stoTxt, sel("yellow"))}
+        ${mcCheckLi(macState, "MACD 상향 교차", macTxt, sel("yellow"))}
+        ${mcCheckLi(yellowState, "노란신호 (자체 근사)", y.detail, sel("yellow"))}
+      </ul>
+      ${p.danger ? `<p class="mc-danger">⚠ ${esc(p.dangerText)}</p>` : ""}
+      <dl class="mc-judge">
+        <div><dt>현재 판단</dt><dd>${esc(an.judgment)}</dd></div>
+        <div><dt>다음 확인 조건</dt><dd>${an.nextChecks.length ? an.nextChecks.map((x) => "· " + esc(x)).join("<br>") : "선택한 조건은 모두 충족 — 실제 매매 타점 발사 여부만 확인"}</dd></div>
+        <div><dt>관찰 종료 조건</dt><dd>${esc(an.stopCondition)}</dd></div>
+      </dl>
+    </article>`;
+  }
+  function mcTodoHtml() {
+    const C = mcMod();
+    if (!C) return "";
+    const todo = C.todoDefs || [];
+    return `<details class="mc-todo" id="mc-todo"><summary>추가 예정 조건 ${todo.length}개 — 미구현 스텁 (원본 수식 확인 뒤 추가)</summary>
+      <p class="mc-todo-note">판정 모듈(<b>assets/conditions.js</b>)에 자리만 만들어 두었어요. <b>확인되지 않은 원본 수식은 임의로 만들어 넣지 않습니다.</b> 조건마다 독립 함수로 분리돼 있어 하나씩 추가할 수 있어요.</p>
+      <div class="mc-todo-grid">${todo.map((t) => `<span class="mc-todo-i"><b>${esc(t.label)}</b><span>미구현 · ${esc(t.note)}</span></span>`).join("")}</div>
+    </details>`;
+  }
+  function myCondCardHtml() {
+    const C = mcMod();
+    if (!C) return "";
+    const E = ENTRY;
+    if (E === null || E === false) return `<section class="card section mc-card" id="mc-card"><div class="card-head"><div><h2>내 조건 비교 · 탈락 이유</h2></div></div><div class="empty sm">불러오는 중…</div></section>`;
+    if (!E || E === "none" || !Array.isArray(E.items)) return "";
+    const st = C.load();
+    const cands = topCandidates(3);
+    const head = `<div class="card-head"><div><h2>내 조건 비교 · 탈락 이유 <span class="mc-n">오늘의 후보 ${cands.length}종목</span></h2>
+      <p class="mc-lede">오늘의 후보 ${cands.length}종목을 같은 기준으로 나란히 비교해요. <b>선택한 검색 조건의 충족</b>과 <b>실제 매매 타점 충족</b>은 따로 표시합니다. ① <b>노란신호는 음봉의달인 원본 수식이 확인되지 않았으므로 K-Market 자체 근사 기준</b>입니다.</p></div>
+      <span class="mc-asof num">${esc(mcFmtAsOf(E.as_of))} 기준 · ${E.closed ? "장 마감 확정" : "장중(마지막 봉 미완성 가능)"}</span></div>`;
+    if (!cands.length) return `<section class="card section mc-card" id="mc-card">${head}<div class="empty sm">오늘의 후보가 없어 비교할 종목이 없어요.</div></section>`;
+    const rows = mcEvalList(cands, st, E);
+    const legend = `<div class="mc-legend"><span class="lg ok"><i></i>충족</span><span class="lg no"><i></i>미충족</span><span class="lg danger"><i></i>위험(20일선 이탈)</span><span class="lg na"><i></i>미확인</span><span class="lg prov"><i></i>잠정(미완성 봉)</span><span class="muted">기준: 일봉 종가 SMA 5·10·20 · 60분봉 지표(RSI 14 · 스토캐스틱 12,5,5 · MACD 12,26,9)</span></div>`;
+    return `<section class="card section mc-card" id="mc-card">
+      ${head}
+      <h3 class="mc-sub-h">종목 비교표 <small>항목: 황금봉(배수) · 3선 위 · 5·10 눌림 · 최저 RSI · 주땡이 · 스토캐스틱 · MACD · 노란신호 · 선택 조건</small></h3>
+      ${legend}
+      <div class="mc-tblwrap" id="mc-compare" role="region" aria-label="종목 비교표 (가로로 넘겨 보세요)" tabindex="0">
+        <table class="mc-tbl">
+          <thead><tr><th scope="col">종목</th><th scope="col">황금봉<br>(배수)</th><th scope="col">3선 위</th><th scope="col">5·10<br>눌림</th><th scope="col">최저<br>RSI</th><th scope="col">주땡이<br>(≤14)</th><th scope="col">스토캐스틱</th><th scope="col">MACD</th><th scope="col">노란신호<br>(근사)</th><th scope="col">선택 조건</th></tr></thead>
+          <tbody>${mcCompareRows(rows)}</tbody>
+        </table>
+      </div>
+      <p class="mc-tbl-note">색: <b class="ok">초록 = 충족</b> · <b class="no">회색 = 미충족</b> · <b class="danger">빨강 = 위험(20일선 이탈)</b> · <b class="na">미확인 = 데이터 없음</b> · <b class="prov">잠정 = 미완성 봉에서 발생</b>. <b>노란신호는 음봉의달인 원본 수식이 확인되지 않았으므로 K-Market 자체 근사 기준</b>(스토캐스틱·MACD 상향 교차)입니다. 참고용 정보이며 매수·매도 권유가 아니에요.</p>
+      <h3 class="mc-sub-h">탈락 이유 분석 <small>종목별 ✓/✗ · 현재 판단 · 다음 확인 조건 · 관찰 종료 조건</small></h3>
+      <div class="mc-whylist" id="mc-why">${rows.map(mcWhyCard).join("")}</div>
+      ${mcTodoHtml()}
+    </section>`;
+  }
+  function mcHomeCandCard(cands) {
+    const E = ENTRY, C = mcMod();
+    const oldCard = `<section class="card v51-card hc-card" id="home-cands">
       <div class="card-head"><h2>오늘의 후보 <b class="num acc" id="cand-count">${cands.length}</b></h2><a class="more" href="#/entry">타점 전체 보기 ›</a></div>
       ${cands.length ? `<div class="hc-head"><span>종목 · 테마</span><span>추이</span><span>현재가</span><span>상태</span></div><div class="hc-rows">${cands.map(candRow).join("")}</div>`
         : `<div class="empty sm">조건 충족 종목 없음<br><a class="v51-link" href="#/entry">타점 전체 보기 ›</a></div>`}
-      <p class="hc-note">entry.json 후보 중 <b>A 이탈·위험 경고</b>를 뺀 뒤 <b>타점 → 근접 → 대기</b> 순, 같으면 3선 근접도 · 거래대금 순 · <b>최대 3종목</b>${ENTRY && typeof ENTRY === "object" ? ` · ${esc(String(ENTRY.as_of || "").replace("T", " ").slice(0, 16))} 기준` : ""}</p>
+      <p class="hc-note">entry.json 후보 중 <b>A 이탈·위험 경고</b>를 뺀 뒤 <b>타점 → 근접 → 대기</b> 순, 같으면 3선 근접도 · 거래대금 순 · <b>최대 3종목</b>${E && typeof E === "object" ? ` · ${esc(String(E.as_of || "").replace("T", " ").slice(0, 16))} 기준` : ""}</p>
     </section>`;
+    if (!C || !E || typeof E !== "object" || !Array.isArray(E.items)) return oldCard;
+    const st = C.load();
+    const rows = mcEvalList(cands, st, E);
+    const shown = rows.filter((r) => r.ev.matched);
+    const prov = rows.filter((r) => r.ev.provisionalOnly);
+    const selLabels = C.activeDefs.filter((d) => st.active[d.id]).map((d) => d.label);
+    const selTxt = selLabels.length ? selLabels.join(" + ") + " (AND)" : "선택한 조건 없음 — 오늘의 후보 전체";
+    const conds = C.activeDefs.map((d) => `<label class="mc-chk${st.active[d.id] ? " on" : ""}" title="${esc(d.desc)}"><input type="checkbox" data-mc-cond="${esc(d.id)}" id="mc-${esc(d.id)}"${st.active[d.id] ? " checked" : ""}><span>${esc(d.label)}</span></label>`).join("");
+    return `<section class="card v51-card hc-card" id="home-cands">
+      <div class="card-head"><h2>오늘의 후보 <b class="num acc" id="cand-count">${shown.length}</b><span class="mc-of">/ ${cands.length}종목</span></h2><a class="more" href="#/entry">타점 전체 보기 ›</a></div>
+      ${mcStatsHtml(E)}
+      <div class="mc-box" id="mc-box">
+        <div class="mc-conds" role="group" aria-label="내 검색 조건">
+          <span class="mc-conds-h">내 조건으로 좁히기 <small>체크한 조건을 모두 만족(AND)하는 종목만 남겨요</small></span>
+          ${conds}
+          <button type="button" class="btn sm mc-reset" id="mc-reset" title="기본값: 황금봉 3선 위 + 5·10일선 눌림">기본값</button>
+        </div>
+        <div class="mc-resline" id="mc-resline">
+          <span class="mc-match">조건 충족 <b class="num${shown.length ? "" : " zero"}" id="mc-match-count">${shown.length}종목</b></span>
+          <span class="mc-of2">오늘의 후보 ${cands.length}종목 중</span>
+          ${prov.length ? `<span class="mc-prov-n">잠정 ${prov.length}종목 (미완성 봉 — 확정 대기)</span>` : ""}
+          <span class="mc-sel">선택: ${esc(selTxt)}</span>
+        </div>
+      </div>
+      ${shown.length
+        ? `<div class="hc-head"><span>종목 · 테마</span><span>추이</span><span>현재가</span><span>상태</span></div><div class="hc-rows">${shown.map((r) => candRow(r.c)).join("")}</div>`
+        : `<div class="empty sm mc-zero" id="mc-zero"><b>조건 충족 0종목</b><span>선택한 조건을 모두 만족하는 오늘의 후보가 없어요. 체크를 풀거나 <a class="v51-link" href="#/entry">타점 전체 보기 ›</a>에서 넓혀 보세요.</span></div>`}
+      <p class="hc-note">오늘의 후보 = entry.json 후보 중 <b>A 이탈·위험 경고</b>를 뺀 뒤 <b>타점 → 근접 → 대기</b> 순 · 같으면 3선 근접도 · 거래대금 순 · <b>최대 3종목</b>${E.as_of ? ` · <b>${esc(mcFmtAsOf(E.as_of))} 기준</b>${E.closed ? " (장 마감 확정)" : " (장중 · 마지막 봉 미완성 가능)"}` : ""}. 위 체크박스 조건은 <b>AND</b>로 적용되고 브라우저(localStorage)에 저장돼요. 아래 「내 조건 비교 · 탈락 이유」에 종목별 비교표와 이유가 있어요.</p>
+    </section>`;
+  }
+  function wireMyCond() {
+    const C = mcMod();
+    if (!C) return;
+    document.querySelectorAll("[data-mc-cond]").forEach((el) => {
+      el.addEventListener("change", () => { C.setActive(el.dataset.mcCond, el.checked); rerender(); });
+    });
+    document.getElementById("mc-reset")?.addEventListener("click", () => { C.resetActive(); rerender(); });
+  }
+
+  // ---- 화면 조합: 오늘(홈) · 감시 · 복기 상단 ----
+  function homeTopHtml() {
+    const cands = topCandidates(3), sel = tcSelCode(), info = tcInfo(sel);
+    const candCard = mcHomeCandCard(cands);
     return `<div class="home-top">
       ${candCard}
       ${tradeCheckCard(sel, "home")}
@@ -4953,7 +5151,7 @@
     else html = pageHome();
     $app.innerHTML = subnavHtml(page) + html;
     wireSearch("home-q"); wireSearch("q"); wireSearch("cq"); wireInstall(); wireGate();
-    wireV51(); wireLeaders(); wirePullback();
+    wireV51(); wireLeaders(); wirePullback(); wireMyCond();
     if (page === "admin") wireAdmin();
     if (page === "alerts" && USER) wireAlerts();
     document.getElementById("sig-refresh")?.addEventListener("click", async () => { await loadSignals(true); SIGNAL_CAND = null; PURPLE = null; rerender(); });
