@@ -1117,21 +1117,22 @@
   },
   {
    "date": "2026-12-30",
-   "time": "19:04",
-   "title": "엘앤에프, 인니 전구체 업체 지분 40% 인수…797억 들여 조달처 다변화",
-   "source": "뉴스1",
-   "summary": "이차전지 소재 기업 엘앤에프(066970)는 인도네시아 전구체 생산법인 화능신소재 지분 40%(5200만 주)를 5980만 달러(약 797억 원)에 취득하기로 했다고 30일 밝혔다. 엘앤에프가 인도네시아 조달처를 확보한 건 미국 주요 고객사에 양극재를 안정적으로...",
-   "url": "https://n.news.naver.com/mnews/article/421/0009373492",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-30",
    "time": "17:51",
    "title": "엘앤에프, 印尼 전구체 법인 지분 40% 취득…797억 투자",
    "source": "파이낸셜",
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%98%EC%95%A4%EC%97%90%ED%94%84%2C%20%E5%8D%B0%E5%B0%BC%20%EC%A0%84%EA%B5%AC%EC%B2%B4%20%EB%B2%95%EC%9D%B8%20%EC%A7%80%EB%B6%84%2040%25%20%EC%B7%A8%EB%93%9D%E2%80%A6797%EC%96%B5%20%ED%88%AC%EC%9E%90",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "17:05",
+   "title": "엘앤에프, 인도네시아 전구체 기업 지분 40% 인수…5980만달러 투자",
+   "source": "이투데이",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%EC%97%98%EC%95%A4%EC%97%90%ED%94%84%2C%20%EC%9D%B8%EB%8F%84%EB%84%A4%EC%8B%9C%EC%95%84%20%EC%A0%84%EA%B5%AC%EC%B2%B4%20%EA%B8%B0%EC%97%85%20%EC%A7%80%EB%B6%84%2040%25%20%EC%9D%B8%EC%88%98%E2%80%A65980%EB%A7%8C%EB%8B%AC%EB%9F%AC%20%ED%88%AC%EC%9E%90",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"

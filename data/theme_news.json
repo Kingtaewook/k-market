@@ -541,22 +541,23 @@
    },
    {
     "date": "2026-12-30",
-    "time": "16:28",
-    "title": "ESS로 반등 나선 K배터리…전기차 의존도 낮춘다",
-    "source": "블로터",
-    "summary": "내년 LG에너지솔루션과 삼성SDI, SK온 등 국내 배터리 3사가 에너지저장장치(ESS)를 앞세워 수익성 회복에 속도를 낸다. 미국에서 AI(인공지능) 데이터센터 투자 확대에 중국산 배터리를 대체할 수요까지 더해지면서 국내 업체들의 ESS용 배터리...",
-    "url": "https://n.news.naver.com/mnews/article/293/0000095627",
-    "impact": "중립",
-    "auto": true,
-    "stock": "LG에너지솔루션"
-   },
-   {
-    "date": "2026-12-30",
     "time": "16:07",
     "title": "'9천' 찍었던 코스피, 5,177로 올해 마감…연간 상승률 22.9%(종합)",
     "source": "연합뉴스",
     "summary": "",
     "url": "https://search.naver.com/search.naver?where=news&query=%279%EC%B2%9C%27%20%EC%B0%8D%EC%97%88%EB%8D%98%20%EC%BD%94%EC%8A%A4%ED%94%BC%2C%205%2C177%EB%A1%9C%20%EC%98%AC%ED%95%B4%20%EB%A7%88%EA%B0%90%E2%80%A6%EC%97%B0%EA%B0%84%20%EC%83%81%EC%8A%B9%EB%A5%A0%2022.9%25%28%EC%A2%85%ED%95%A9%29",
+    "impact": "긍정",
+    "auto": true,
+    "kind": "뉴스",
+    "stock": "LG에너지솔루션"
+   },
+   {
+    "date": "2026-12-30",
+    "time": "16:02",
+    "title": "“1만피는 헛된 꿈이었나” 코스피 5100선 마감…올해 상승분 80% 반납",
+    "source": "매일경제",
+    "summary": "",
+    "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%9C1%EB%A7%8C%ED%94%BC%EB%8A%94%20%ED%97%9B%EB%90%9C%20%EA%BF%88%EC%9D%B4%EC%97%88%EB%82%98%E2%80%9D%20%EC%BD%94%EC%8A%A4%ED%94%BC%205100%EC%84%A0%20%EB%A7%88%EA%B0%90%E2%80%A6%EC%98%AC%ED%95%B4%20%EC%83%81%EC%8A%B9%EB%B6%84%2080%25%20%EB%B0%98%EB%82%A9",
     "impact": "긍정",
     "auto": true,
     "kind": "뉴스",
@@ -646,13 +647,14 @@
    },
    {
     "date": "2026-12-30",
-    "time": "17:56",
+    "time": "17:55",
     "title": "이한우 현대건설 대표 “만드는 안전서 지키는 안전으로”",
     "source": "서울경제",
-    "summary": "현대건설(000720)이 2027년 정미년 새해 안전 기조를 ‘만드는 안전’에서 ‘지키는 안전’으로 전환하고 무재해 달성을 목표로 내걸었다. 이한우 현대건설 대표는 30일 서울 종로구 계동 본사 대강당에서 열린 ‘2027 안전품질 전략회의’를...",
-    "url": "https://n.news.naver.com/mnews/article/011/0004698162",
+    "summary": "",
+    "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%ED%95%9C%EC%9A%B0%20%ED%98%84%EB%8C%80%EA%B1%B4%EC%84%A4%20%EB%8C%80%ED%91%9C%20%E2%80%9C%EB%A7%8C%EB%93%9C%EB%8A%94%20%EC%95%88%EC%A0%84%EC%84%9C%20%EC%A7%80%ED%82%A4%EB%8A%94%20%EC%95%88%EC%A0%84%EC%9C%BC%EB%A1%9C%E2%80%9D",
     "impact": "중립",
     "auto": true,
+    "kind": "뉴스",
     "stock": "현대건설"
    }
   ]

@@ -1108,16 +1108,6 @@
   },
   {
    "date": "2026-12-30",
-   "time": "18:21",
-   "title": "에코프로 \"전고체·반도체·ESS사업 확장… 내년 흑자 굳힌다\"",
-   "source": "파이낸셜뉴스",
-   "summary": "올해 3·4분기까지 영업이익 1011억원을 낸 에코프로가 내년에도 흑자를 이어가기 위한 체질 개선에 나선다. 니켈 확보부터 양극재 생산까지 수직계열화해 원가를 낮추고, 전고체 배터리·에너지저장장치(ESS)·반도체 등으로 수요처를 넓힌다는...",
-   "url": "https://n.news.naver.com/mnews/article/014/0005626882",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-30",
    "time": "17:06",
    "title": "증시요약(2) - 코스닥 마감시황",
    "source": "인포스탁",
@@ -1134,6 +1124,17 @@
    "source": "코스닥 공시",
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=%28%EC%A3%BC%29%EC%97%90%EC%BD%94%ED%94%84%EB%A1%9C%EB%B9%84%EC%97%A0%20%28%EC%A0%95%EC%A0%95%29%EC%88%98%EC%8B%9C%EA%B3%B5%EC%8B%9C%EC%9D%98%EB%AC%B4%EA%B4%80%EB%A0%A8%EC%82%AC%ED%95%AD%28%EA%B3%B5%EC%A0%95%EA%B3%B5%EC%8B%9C%29",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "16:17",
+   "title": "9천피에 웃고 5천피에 울었다…‘롤러코스피’ 5177로 한 해 마감 [투자360]",
+   "source": "헤럴드경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=9%EC%B2%9C%ED%94%BC%EC%97%90%20%EC%9B%83%EA%B3%A0%205%EC%B2%9C%ED%94%BC%EC%97%90%20%EC%9A%B8%EC%97%88%EB%8B%A4%E2%80%A6%E2%80%98%EB%A1%A4%EB%9F%AC%EC%BD%94%EC%8A%A4%ED%94%BC%E2%80%99%205177%EB%A1%9C%20%ED%95%9C%20%ED%95%B4%20%EB%A7%88%EA%B0%90%20%5B%ED%88%AC%EC%9E%90360%5D",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"

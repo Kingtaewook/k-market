@@ -1104,16 +1104,6 @@
   },
   {
    "date": "2026-12-30",
-   "time": "18:21",
-   "title": "에코프로 \"전고체·반도체·ESS사업 확장… 내년 흑자 굳힌다\"",
-   "source": "파이낸셜뉴스",
-   "summary": "올해 3·4분기까지 영업이익 1011억원을 낸 에코프로가 내년에도 흑자를 이어가기 위한 체질 개선에 나선다. 니켈 확보부터 양극재 생산까지 수직계열화해 원가를 낮추고, 전고체 배터리·에너지저장장치(ESS)·반도체 등으로 수요처를 넓힌다는...",
-   "url": "https://n.news.naver.com/mnews/article/014/0005626882",
-   "impact": "중립",
-   "auto": true
-  },
-  {
-   "date": "2026-12-30",
    "time": "18:05",
    "title": "주식대차거래 체결 상위종목(코스닥)",
    "source": "인포스탁",
@@ -1130,6 +1120,17 @@
    "source": "헤럴드경제",
    "summary": "",
    "url": "https://search.naver.com/search.naver?where=news&query=9%EC%B2%9C%ED%94%BC%EC%97%90%20%EC%9B%83%EA%B3%A0%205%EC%B2%9C%ED%94%BC%EC%97%90%20%EC%9A%B8%EC%97%88%EB%8B%A4%E2%80%A6%E2%80%98%EB%A1%A4%EB%9F%AC%EC%BD%94%EC%8A%A4%ED%94%BC%E2%80%99%205177%EB%A1%9C%20%ED%95%9C%20%ED%95%B4%20%EB%A7%88%EA%B0%90%20%5B%ED%88%AC%EC%9E%90360%5D",
+   "impact": "중립",
+   "auto": true,
+   "kind": "뉴스"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "16:01",
+   "title": "'구천피' 역사 쓴 코스피, 올해 마지막 5100선 마감",
+   "source": "아시아 경제",
+   "summary": "",
+   "url": "https://search.naver.com/search.naver?where=news&query=%27%EA%B5%AC%EC%B2%9C%ED%94%BC%27%20%EC%97%AD%EC%82%AC%20%EC%93%B4%20%EC%BD%94%EC%8A%A4%ED%94%BC%2C%20%EC%98%AC%ED%95%B4%20%EB%A7%88%EC%A7%80%EB%A7%89%205100%EC%84%A0%20%EB%A7%88%EA%B0%90",
    "impact": "중립",
    "auto": true,
    "kind": "뉴스"
