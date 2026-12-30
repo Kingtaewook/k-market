@@ -214,9 +214,9 @@ const clickChk = async (w, id, on) => {
 
 async function ui() {
   // ---------- 정적 ----------
-  check(/\?v=60/.test(html) && /assets\/conditions\.js\?v=60/.test(html), "index.html v60 · conditions.js 로드");
-  check(/CACHE = "kmarket-v60"/.test(sw) && /assets\/conditions\.js\?v=60/.test(sw), "sw.js 캐시 kmarket-v60 · conditions.js 포함");
-  check(/assets\/conditions\.js\?v=60[\s\S]{0,120}assets\/formula-review\.js\?v=60[\s\S]{0,120}assets\/app\.js\?v=60/.test(html), "conditions.js → formula-review.js → app.js 순서 로드");
+  check(/\?v=61/.test(html) && /assets\/conditions\.js\?v=61/.test(html), "index.html v60 · conditions.js 로드");
+  check(/CACHE = "kmarket-v61"/.test(sw) && /assets\/conditions\.js\?v=61/.test(sw), "sw.js 캐시 kmarket-v61 · conditions.js 포함");
+  check(/assets\/conditions\.js\?v=61[\s\S]{0,120}assets\/formula-review\.js\?v=61[\s\S]{0,120}assets\/app\.js\?v=61/.test(html), "conditions.js → formula-review.js → app.js 순서 로드");
   check(css.includes(".mc-stats") && css.includes(".mc-tbl") && css.includes(".mc-why"), "style.css v59 스타일");
 
   // ---------- 10:35 스냅샷 (3종목 고정) ----------

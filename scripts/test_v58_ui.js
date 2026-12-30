@@ -3,7 +3,7 @@
  * 실행(저장소 루트에서):
  *   NODE_PATH=/workspace/work/.tools/jsdom/node_modules /workspace/work/.tools/node22/bin/node scripts/test_v58_ui.js
  *
- * 1) 정적 — index.html ?v=60 · sw.js kmarket-v60 · style.css .jb-row · app.js jawsbar 라우트
+ * 1) 정적 — index.html ?v=61 · sw.js kmarket-v61 · style.css .jb-row · app.js jawsbar 라우트
  * 2) #/jawsbar — 감시 서브탭 · 요약 카드 · 종목줄(종목명·상한가 날짜·D+·죠/스/바/매도+10%·현재가·위치 배지)
  *               · D/위치 필터 · 경고·스팩 제외 접기 · 새로고침 · 오류 0
  * 3) #/history (합성 golden.json) — 5분봉 확정 수식 goldStrict: hit5 우선 · 없으면 vx>2·2~10%·90억 초과
@@ -77,8 +77,8 @@ async function waitText(w, pred, ms = 6000) {
 
 (async () => {
   // ---------- 1) 정적 ----------
-  check(/\?v=60/.test(html) && !/\?v=57/.test(html), "index.html ?v=60 적용");
-  check(/CACHE = "kmarket-v60"/.test(sw) && /\?v=60/.test(sw) && !/\?v=57/.test(sw), "sw.js 캐시 이름 kmarket-v60");
+  check(/\?v=61/.test(html) && !/\?v=57/.test(html), "index.html ?v=61 적용");
+  check(/CACHE = "kmarket-v61"/.test(sw) && /\?v=61/.test(sw) && !/\?v=57/.test(sw), "sw.js 캐시 이름 kmarket-v61");
   check(css.includes(".jb-row") && css.includes(".jb-badge.st-near") && css.includes(".jb-lv"), "style.css 죠스바 스타일");
   check(/"jawsbar", "죠스바", "#\/jawsbar"/.test(app), "app.js 감시 서브탭에 죠스바");
   check(/GOLD5 = \{ vx: 2\.0, rise: 2\.0, cap: 10\.0, amt: 9e9/.test(app), "app.js GOLD5 확정 수식 상수");

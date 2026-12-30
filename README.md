@@ -35,7 +35,7 @@ GitHub Pages로 무료 호스팅되고, GitHub Actions가 평일 16:20(KST)에 �
 | 09:05 ~ 15:35 (15분마다) | 전 종목 시세 → `data/live.json` (사이트는 5분마다 새 값 확인) + 🟡 황금봉(60분·5분) 검색 + 뉴스 종합·주요속보(마지막 수집 후 13분 지나면 새로 수집) |
 | 09:10 ~ 15:30 (5분마다 · 15분 주기와 안 겹치는 :10·:15·:25·:30·:40·:45·:55·:00) | ⚡ 황금봉 고속 스캔 — 🟣 보라봉 500억↑ ∪ 💰 거래대금 상위 50/500억↑ 종목만 다시 봄 (풀 밖 종목 줄은 그대로) |
 | 11:02 | 10초 브리핑 스냅샷 |
-| 15:47 | 장 마감 후 전체 갱신(시세·재무·뉴스·일지·알람) + 브리핑 + 🟡 일봉 황금봉 확정 → `data/golden.json` + 주도주 근사 필터 → `data/leaders.json` (v55) + 5·10일선 눌림 모의 → `data/pullback.json` (v56) + 죠스바 → `data/jawsbar.json` (v58) + 검색식 자동 복기 종가 정산 → `data/formula_review.json` (v60) |
+| 15:47 | 장 마감 후 전체 갱신(시세·재무·뉴스·일지·알람) + 브리핑 + 🟡 일봉 황금봉 확정 → `data/golden.json` + 주도주 근사 필터 → `data/leaders.json` (v55) + 5·10일선 눌림 모의 → `data/pullback.json` (v56) + 죠스바 → `data/jawsbar.json` (v58) + 검색식 자동 복기 종가 정산 → `data/formula_review.json` (v60) + 홈 후보 기업분석 수집 → `data/home_analysis.json`·`data/companies/*.json` (v61) |
 | 16:05 | 🟣 보라봉(최근 60거래일) 저장 |
 | 20:12 | 넥스트레이드(NXT) 마감 가격 + 브리핑 — 한국투자증권 키 필요 |
 
@@ -43,6 +43,7 @@ GitHub 자동 실행은 붐비면 몇 분 늦어질 수 있습니다.
 
 ### 한국투자증권(KIS) 연결
 - GitHub Secrets: `KIS_APP_KEY`, `KIS_APP_SECRET` → 15분 시세·NXT 가격을 KIS 멀티종목 시세(30종목/회)로 받음. 없으면 네이버로 대신.
+- **연결 타임아웃 대비(2026-12-31)**: GitHub Actions 에서 KIS(`openapi.koreainvestment.com:9443`) 연결이 간헐적으로 ConnectTimeout 에 걸려 15분 시세가 33~55분을 기다리다 실패했다. 이제 연결 타임아웃을 **4초**로 짧게 잡고 **1회만 재시도**하며, 연속 실패 시 **회로를 차단**해 남은 호출을 즉시 건너뛴다. 정규장은 **네이버 금융 공개 시세로 자동 대체**해 저장하고, NXT(20:12)처럼 대체 소스가 없으면 **직전 `live.json` 유지 + 경고(`::warning::`)** 만 남기고 정상 종료한다(워크플로 실패 아님). `scripts/sources.py` · `scripts/live_update.py` · 테스트 `python scripts/test_kis_timeout.py`.
 - 실시간(종목 화면·내 투자 10초): `supabase/functions/kis-quote` 를 Edge Function 으로 배포하고 같은 두 값을 Edge Function Secrets 에 넣은 뒤,
   `supabase/2026-11-27_실시간_KIS.sql` 실행 → `assets/config.js` 의 `realtime: true`.
 - KIS 앱키는 계좌 권한이 있으니 절대 공개하지 말고, 시세 조회용으로 잔고 없는 계좌를 쓰는 것을 권장.
@@ -115,6 +116,23 @@ GitHub 자동 실행은 붐비면 몇 분 늦어질 수 있습니다.
 - **자동 실행**: 장중 `scripts/live_update.py` → `pullback510.collect_and_save_if_stale(now)` (45분 쿨다운, 단 60분봉 마감 정시+2분 뒤 새 봉이 아직 안 찍혔으면 쿨다운 무시), 장 마감 `scripts/update_data.py`(close) · `scripts/screen_golden.py`(close, leaders 저장 뒤) → `force=True`. 모두 try/except 로 기존 시세·황금봉·뉴스 갱신을 막지 않습니다(`G_PULLBACK=0` 으로 끔).
 - 결과는 `data/pullback.json` — `scripts/pullback510.py`. 단위 테스트: `python scripts/test_pullback.py` · 스모크: `scripts/test_pullback_v56.js`.
 - ~~알려진 한계: 영문 혼합 코드(예: 페스카로 `0015S0`)는 종목 목록에 없어 포착되지 않음~~ → **v57(2026-12-29)에서 수정** · 수익성 미검증 · 매수·매도 비용/세금 근거값 없어 `비용 미반영`.
+
+## v61 (2026-12-31 · 홈·기업분석) — 「홈 후보 기업분석」: 수급·뉴스·공시 자동 수집 및 상태 분리
+
+관심 종목 등록 없이도 **홈 후보(최대 3종목)** 가 바뀌면 수급·뉴스·공시 수집 대상이 자동으로 따라갑니다. 버전 v61(`?v=61` · `kmarket-v61`). 기존 기능·아이보리/딥 틸 톤은 그대로입니다.
+
+- **자동 수집 대상 전환** — `scripts/home_analysis.py`
+  - 선정은 홈 화면 「오늘의 후보」와 같은 규칙(`formula_journal.top_candidates`)을 그대로 씁니다. 2026-12-30 10:35 스냅샷(fixture) → 라온시큐어·한컴위드·현대해상, 저녁 20:12 실데이터 → SFA반도체·현대해상·유니온.
+  - `scripts/screen_entry.py` 가 `entry.json` 을 새로 저장하면(15분 장중 · 20:12 NXT · 장 마감) 바로 `home_analysis.maybe_collect()` 가 따라 돕니다. `scripts/update_data.py` 는 홈 후보를 상세 수집 대상(`watch`)에 넣고, 아침(news) 실행은 수급을 건드리지 않고 뉴스·공시만 갱신합니다.
+  - 대상이 그대로이고 오늘 자료면 건너뜀(같은 날 3시간 `REFRESH_MINUTES` 뒤에는 다시 조회). 대상이 바뀐 시점은 `data/home_analysis.json` `history` 에 남고 홈 화면 「기업분석 자동 수집 대상」 카드에 두 시점까지 보여 줍니다.
+- **4가지 상태 분리** — `data/companies/{code}.json` 의 `analysis.items.{flows|news|disclosures}`
+  - `ok` 정상 자료: `20거래일` 수급 · 최근 뉴스 · 최근 공시 + 각 **기준일**(`as_of`).
+  - `fail` 일부 실패: 실패한 항목만 경고 배지 · **조회 시각**(`fetched_at`) + **이전 자료 표시 · 저장 시각**(`saved_at`)·기준일 유지 (직전 자료는 지우지 않음).
+  - `zero` 결과 0건: 조회는 정상 완료했으나 자료 없음 → 순매수량 등은 `미확인` 안내.
+  - `미수집`: 아직 수집 기록·자료가 없는 종목 → 안내 문구(홈 후보 자동 수집 / 네이버 뉴스 / DART).
+  - 종목 상세 「기업분석 수집 상태」 카드(`#company-analysis-status`)가 **시세 기준일과 각 자료 기준일을 따로** 표시하고 전체 상태(정상 자료 / 일부 실패 / 결과 0건 / 미수집)를 뱃지로 보여 줍니다. 악재 뉴스 가림(회원 전용) 등 기존 뉴스 처리 유지.
+- **검증**: `python scripts/test_home_analysis_v61.py` (12) · `node scripts/test_analysis_v61.js` (UI 49 checks) · `python scripts/test_kis_timeout.py` (8).
+- **한계**: 홈 후보 3종목만 자동 수집(관심 종목은 기존 경로 그대로) · 15분 시세·NXT 는 KIS 키 필요(타임아웃 시 NXT 는 직전 자료 유지).
 
 ## v59 (2026-12-30 · 홈 화면) — 「내 조건으로 좁히기」: 조건 체크박스(AND) · 종목 비교표 · 탈락 이유 분석
 
@@ -260,6 +278,9 @@ A = ValueWhen(1, 전상(), PreDayHigh());   B = ValueWhen(1, 전상(), PreDayLow
 | `assets/conditions.js` | 「내 조건으로 좁히기」 판정 모듈 — 조건 스키마·레지스트리(4개 + 미구현 11개 스텁)·판정 엔진·localStorage (v59) |
 | `scripts/fixtures/entry_20261230_1035.json` | v59 검증용 2026-12-30 10:35 `entry.json` 스냅샷 (테스트 전용 fixture — 화면·프로덕션 데이터 아님) |
 | `scripts/test_mycond_v59.js` · `test_mycond_v59.py` | v59 단위·UI 테스트 (조건 조합·잠정·localStorage·비교표·탈락 이유) |
+| `scripts/home_analysis.py` · `data/home_analysis.json` | v61 홈 후보 기업분석 자동 수집(수급·뉴스·공시)·상태 4종·수집 대상 이력 |
+| `scripts/test_home_analysis_v61.py` · `test_analysis_v61.js` | v61 단위·UI 테스트 (대상 선정·대상 전환·4상태) |
+| `scripts/test_kis_timeout.py` | KIS 연결 타임아웃 복구 테스트 (짧은 타임아웃·재시도·회로 차단·네이버 대체·직전 자료 유지) |
 | `scripts/update_data.py` | 수집 스크립트 |
 
 ## 계산 방식

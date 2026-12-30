@@ -719,6 +719,18 @@ def run_scan(now=None, save_file=True):
             formula_journal.record(out, live=load(DATA / "live.json", {}) or {}, now=now)
         except Exception as e:  # noqa: BLE001
             print(f"  [검색식 복기] 기록 건너뜀: {e}")
+        # v61: 홈 후보(최대 3종목)가 바뀌면 그 종목의 수급·뉴스·공시를 자동으로 따라가 수집한다.
+        #    관심 종목 등록과 무관 · 대상이 그대로이고 오늘이면 건너뜀 · 실패해도 스캔은 정상.
+        try:
+            import home_analysis
+            if getattr(home_analysis, "suspended", False):
+                pass  # update_data.main 이 직접(더 넓은 자료로) 수집한다
+            else:
+                r = home_analysis.maybe_collect(now, entry=out)
+                if r and not r.get("skipped"):
+                    print(f"  [기업분석] 홈 후보 {len(r['targets'])}종목 수집 — " + ", ".join(t["code"] for t in r["targets"]))
+        except Exception as e:  # noqa: BLE001
+            print(f"  [기업분석] 자동 수집 건너뜀: {e}")
     print(f"[타점] 결과 — 활성 {counts['total']}종목 · 타점(trigger) {counts['trigger']} · 임박(near) {counts['near']}"
           f" · 대기(watching) {counts['watching']} · 제외(broken) {counts['broken']}"
           f" | 패턴 A {counts['A']['total']} (타점 {counts['A']['trigger']}·임박 {counts['A']['near']}·대기 {counts['A']['watching']}·제외 {counts['A']['broken']})"

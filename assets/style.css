@@ -2365,3 +2365,54 @@ body { max-width: 100%; }
   .mc-todo-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .mc-todo-i { padding: 6px 7px; }
 }
+
+/* ==============================================================   v61 (2026-12-31): 홈 후보 기업분석 —
+   자동 수집 대상(홈) · 수집 상태 4가지(정상 자료 / 일부 실패 / 결과 0건 / 미수집) · 시세 시각과 자료 기준일 분리
+   기존 아이보리·딥 틸 토큰만 사용한다. */
+.detail-note { margin: 0 0 14px; line-height: 1.55; color: var(--ink-2); font-size: 13px; word-break: keep-all; overflow-wrap: anywhere; }
+.detail-note:last-child { margin-bottom: 0; }
+.detail-note .detail-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 5px 10px; font-variant-numeric: tabular-nums; }
+.detail-note .detail-meta strong { padding: 3px 9px; background: var(--surface-2); border-radius: 8px; color: var(--ink-2); font-weight: 750; }
+.detail-note.is-good strong { background: var(--accent-soft); color: var(--accent-ink); }
+.detail-note.is-warn strong { background: var(--warn-soft); color: var(--warn-ink); }
+.detail-note p { margin: 8px 0 0; font-size: 14px; }
+.detail-note + .news-list:empty { display: none; }
+.ana-status .card-head { margin-bottom: 10px; flex-wrap: wrap; }
+.ana-ov { display: inline-flex; align-items: center; margin-left: 6px; padding: 2px 9px; border-radius: 999px; font-size: 12px; font-weight: 800; vertical-align: middle; }
+.ana-ov.good { background: var(--accent-soft); color: var(--accent-ink); }
+.ana-ov.warn { background: var(--warn-soft); color: var(--warn-ink); }
+.ana-ov.muted, .ana-ov.none { background: var(--surface-2); color: var(--ink-2); }
+.ana-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+.ana-cell { display: grid; gap: 2px; padding: 10px 12px; border-radius: 12px; background: var(--surface-2); border: 1px solid transparent; min-width: 0; }
+.ana-cell.k-ok, .ana-cell.k-quote { border-color: var(--line); }
+.ana-cell.k-fail { background: var(--warn-soft); }
+.ana-cell.k-zero, .ana-cell.k-none { background: var(--surface-2); }
+.ana-cell .ana-k { font-size: 12px; font-weight: 700; color: var(--ink-3); }
+.ana-cell .ana-v { font-size: 15px; font-weight: 800; color: var(--ink); letter-spacing: -.02em; }
+.ana-cell.k-fail .ana-v { color: var(--warn-ink); }
+.ana-cell.k-zero .ana-v, .ana-cell.k-none .ana-v { color: var(--ink-2); }
+.ana-cell .ana-d { font-size: 12px; color: var(--ink-3); }
+.ana-foot { margin: 10px 0 0; font-size: 12.5px; color: var(--ink-3); line-height: 1.55; }
+/* 홈: 기업분석 자동 수집 대상 */
+.ha-card .card-head { margin-bottom: 10px; flex-wrap: wrap; }
+.ha-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.ha-block { padding: 10px 12px 6px; border-radius: 12px; background: var(--surface-2); }
+.ha-time { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; font-size: 12.5px; color: var(--ink-3); font-weight: 700; }
+.ha-time b { color: var(--ink-2); font-weight: 800; }
+.ha-pick { display: flex; align-items: center; justify-content: space-between; gap: 7px; padding: 8px 0; border-bottom: 1px solid var(--line); }
+.ha-pick:last-child { border-bottom: 0; }
+.ha-pick b { font-size: 14.5px; font-weight: 800; color: var(--ink); }
+.ha-pick small { font-size: 12px; color: var(--ink-3); }
+.ha-pick:hover b { color: var(--accent-ink); }
+.ha-note { margin: 10px 0 0; font-size: 12.5px; color: var(--ink-3); line-height: 1.55; }
+@media (max-width: 700px) {
+  .ana-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+  .ana-cell { padding: 8px 10px; }
+  .ana-cell .ana-v { font-size: 14px; }
+  .ha-grid { gap: 8px; }
+  .ha-pick { display: block; line-height: 1.35; }
+  .ha-pick small { display: block; margin-top: 2px; }
+}
+@media (max-width: 360px) {
+  .ha-grid { grid-template-columns: 1fr; }
+}

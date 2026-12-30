@@ -795,6 +795,7 @@
       </div>
       <div class="strategy">${strategy}</div>
     </div>`}
+    ${anaStatusCard(c, price)}
     <div class="grid g2 section">
       <div class="card">
         <div class="card-head"><h2>분기 실적</h2><span class="muted" style="font-size:12.5px">단위 ${esc(c.unit || "억원")}</span></div>
@@ -807,9 +808,10 @@
     <div class="grid g-main section">
       <div class="card">
         <div class="card-head"><h2>최근 뉴스</h2><a class="more" href="https://search.naver.com/search.naver?where=news&query=${encodeURIComponent(c.name || "")}" target="_blank" rel="noopener">네이버 뉴스 ↗</a></div>
-        ${newsItems(c.news)}
+        ${anaNote(c, "news")}
+        ${(c.news || []).length ? newsItems(c.news) : `<div class="news-list"></div>`}
       </div>
-      ${disclosureCard(c) || `<div class="card"><div class="card-head"><h2>최근 공시</h2></div><div class="empty">공시는 매일 자동 수집 종목에 표시돼요.</div></div>`}
+      ${disclosureCard(c)}
     </div>
     ${notes ? `<div class="card section notes">
       <div class="card-head"><h2>내 분석 메모</h2><span class="muted" style="font-size:12.5px">${esc(notes.as_of || "")} 작성 · config.json</span></div>
@@ -1199,6 +1201,90 @@
   }
 
   // ------------------------------------------------------------ 수급·컨센서스·공시
+  // v61 (2026-12-31): 기업분석 수집 상태 4가지 — 정상 자료 / 일부 실패 / 결과 0건 / 미수집
+  //  - 상태는 companies/{code}.json 의 analysis.items.{flows|news|disclosures} (scripts/home_analysis.py 가 기록)
+  //  - 기록이 없는 예전 자료는 자료 유무로만 판정한다 (자료 있으면 정상, 없으면 미수집).
+  //  - 시세 시각(price.last_date)과 각 자료의 기준일(as_of)을 항상 따로 표시한다.
+  const ANA_KEYS = ["flows", "news", "disclosures"];
+  const ANA_LABEL = { flows: "수급", news: "뉴스", disclosures: "공시" };
+  const ANA_ASLABEL = { flows: "수급 기준일", news: "최근 기사", disclosures: "최근 공시" };
+  function anaTs(iso) { return iso ? String(iso).replace("T", " ").slice(0, 16) : ""; }
+  function anaItem(c, key) {
+    const st = c && c.analysis && c.analysis.items ? c.analysis.items[key] : null;
+    const arr = Array.isArray(c && c[key]) ? c[key] : [];
+    const days = arr.map((r) => (key === "flows" ? (Array.isArray(r) ? r[0] : null) : (r && r.date) || null)).filter(Boolean).sort();
+    const fromData = days.length ? days[days.length - 1] : null;
+    let status;
+    if (st && ["ok", "zero", "fail"].includes(st.status)) status = st.status;
+    else status = arr.length ? "ok" : "none";
+    return {
+      status, hasOld: arr.length > 0,
+      fetchedAt: (st && st.fetched_at) || null,
+      savedAt: (st && st.saved_at) || (status === "ok" && c && c.analysis ? c.analysis.updated_at || null : null),
+      asOf: (st && st.as_of) || fromData,
+      count: st && isNum(st.count) ? st.count : arr.length,
+      error: (st && st.error) || "",
+    };
+  }
+  function anaOverall(c) {
+    const s = ANA_KEYS.map((k) => anaItem(c, k).status);
+    if (s.every((x) => x === "none")) return { k: "none", t: "미수집" };
+    if (s.some((x) => x === "fail")) return { k: "warn", t: "일부 실패" };
+    if (s.every((x) => x === "zero")) return { k: "muted", t: "결과 0건" };
+    if (s.every((x) => x === "ok")) return { k: "good", t: "정상 자료" };
+    return { k: "muted", t: "일부 0건" };
+  }
+  function anaNote(c, key) {
+    const a = anaItem(c, key), label = ANA_LABEL[key];
+    const ts = anaTs(a.fetchedAt);
+    let cls = "is-muted", strong = "미수집", meta = [], p = "";
+    if (a.status === "ok") {
+      cls = "is-good";
+      strong = key === "flows" ? `${a.count}거래일` : `${a.count}건`;
+      if (a.asOf) meta = [`${ANA_ASLABEL[key]} ${a.asOf}`];
+    } else if (a.status === "fail") {
+      cls = "is-warn"; strong = "수집 실패";
+      if (ts) meta.push(`${ts} 조회`);
+      if (a.hasOld) meta.push(`이전 자료 표시${a.savedAt ? ` · ${anaTs(a.savedAt)} 저장` : ""}`);
+      if (a.asOf) meta.push(`${label} 기준일 ${a.asOf}`);
+      if (!a.hasOld) p = "수집에 실패했고 표시할 이전 자료도 없어요. 다음 갱신에서 다시 시도합니다.";
+    } else if (a.status === "zero") {
+      cls = "is-muted"; strong = "이번 조회 0건";
+      if (ts) meta.push(`${ts} 조회`);
+      p = key === "flows" ? "조회된 수급 자료가 없어 순매수량은 미확인입니다."
+        : key === "news" ? "종목과 관련된 기사를 찾지 못했습니다."
+        : "이번에 확인된 공시가 없습니다.";
+    } else {
+      p = key === "flows" ? "홈 후보는 자동 수집됩니다. 계속 보려면 승인 계정에서 관심 종목에 추가하세요."
+        : key === "news" ? "네이버 뉴스에서 관련 기사를 바로 확인할 수 있습니다."
+        : "DART에서 공시 원문을 확인할 수 있습니다.";
+    }
+    return `<div class="detail-note ${cls}" data-detail="${key}"><div class="detail-meta"><strong>${esc(strong)}</strong>${meta.map((m) => `<span>${esc(m)}</span>`).join("")}</div>${p ? `<p>${esc(p)}</p>` : ""}</div>`;
+  }
+  function anaShort(a, key) {
+    if (a.status === "ok") return key === "flows" ? `${a.count}거래일` : `${a.count}건`;
+    if (a.status === "fail") return a.hasOld ? "이전 자료" : "수집 실패";
+    if (a.status === "zero") return "이번 조회 0건";
+    return "미수집";
+  }
+  function anaStatusCard(c, price) {
+    const ov = anaOverall(c);
+    const cells = ANA_KEYS.map((k) => {
+      const a = anaItem(c, k);
+      const d = a.status === "ok" || a.status === "fail" ? (a.asOf || "–") : (a.fetchedAt ? anaTs(a.fetchedAt) : "–");
+      return `<div class="ana-cell k-${a.status}" data-ana="${k}"><span class="ana-k">${ANA_LABEL[k]}</span><b class="ana-v">${esc(anaShort(a, k))}</b><span class="ana-d num">${esc(d)}${a.status === "zero" || (a.status === "fail" && !a.hasOld) ? " 조회" : (a.asOf && (a.status === "ok" || a.status === "fail") ? ` ${k === "flows" ? "기준일" : (k === "news" ? "기사" : "공시")}` : "")}</span></div>`;
+    }).join("");
+    const qd = price && price.last_date ? `${price.last_date} 기준` : "기준일 없음";
+    const updated = c.analysis && c.analysis.updated_at ? `자동 수집 ${anaTs(c.analysis.updated_at)} · 홈 후보` : "홈 후보 자동 수집";
+    return `<section class="card section ana-status" id="company-analysis-status" data-state="${ov.k}">
+      <div class="card-head"><h2>기업분석 수집 상태 <span class="ana-ov ${ov.k}">${esc(ov.t)}</span></h2><span class="muted num" style="font-size:12.5px">${esc(updated)}</span></div>
+      <div class="ana-grid">
+        <div class="ana-cell k-quote" data-ana="quote"><span class="ana-k">시세</span><b class="ana-v">${isNum(price && price.close) ? won(price.close) + "원" : "–"}</b><span class="ana-d num">${esc(qd)}</span></div>
+        ${cells}
+      </div>
+      <p class="ana-foot">시세 시각과 각 자료의 기준일은 따로 표시합니다. 수급·뉴스·공시는 홈 후보(최대 3종목)가 바뀌면 자동으로 수집됩니다.</p>
+    </section>`;
+  }
   const shares = (v) => {
     if (!isNum(v)) return "–";
     const a = Math.abs(v), sgn = v > 0 ? "+" : v < 0 ? "−" : "";
@@ -1206,13 +1292,14 @@
   };
   function flowCard(c) {
     const f = (c.flows || []).slice(-20);
-    if (!f.length) return `<div class="card"><div class="card-head"><h2>외국인·기관 수급</h2></div><div class="empty">수급은 매일 자동 수집 종목(관심 테마·보유·관심 종목)에 표시돼요.</div></div>`;
+    const head = `<div class="card-head"><h2>외국인·기관 수급</h2><span class="muted" style="font-size:12.5px">${f.length && isNum(f[f.length - 1][5]) ? `외국인 보유 ${pct(f[f.length - 1][5], 2, false)}` : ""}</span></div>`;
+    const note = anaNote(c, "flows");
+    if (!f.length) return `<div class="card">${head}${note}</div>`;
     const sum = (k, n) => f.slice(-n).reduce((a, r) => a + (r[k] || 0), 0);
     const max = Math.max(1, ...f.flatMap((r) => [Math.abs(r[1] || 0), Math.abs(r[2] || 0)]));
     const bar = (v) => `<span class="fbar ${v >= 0 ? "buy" : "sell"}" style="width:${Math.abs(v || 0) / max * 50}%;${v >= 0 ? "left:50%" : `right:50%`}"></span>`;
-    const hold = f[f.length - 1][5];
     const streak = (k) => { let n = 0; const s = Math.sign(f[f.length - 1][k] || 0); for (let i = f.length - 1; i >= 0 && Math.sign(f[i][k] || 0) === s && s; i--) n++; return s ? `${n}일 연속 ${s > 0 ? "순매수" : "순매도"}` : ""; };
-    return `<div class="card"><div class="card-head"><h2>외국인·기관 수급</h2><span class="muted" style="font-size:12.5px">${isNum(hold) ? `외국인 보유 ${pct(hold, 2, false)}` : ""}</span></div>
+    return `<div class="card">${head}${note}
       <div class="grid g2" style="gap:10px;margin-bottom:12px">
         <div class="flow-sum"><span class="sub">외국인</span><b class="num ${cls(sum(1, 5))}">5일 ${shares(sum(1, 5))}</b><span class="num ${cls(sum(1, 20))}">20일 ${shares(sum(1, 20))}</span><span class="muted">${streak(1)}</span></div>
         <div class="flow-sum"><span class="sub">기관</span><b class="num ${cls(sum(2, 5))}">5일 ${shares(sum(2, 5))}</b><span class="num ${cls(sum(2, 20))}">20일 ${shares(sum(2, 20))}</span><span class="muted">${streak(2)}</span></div>
@@ -1250,9 +1337,11 @@
   }
   function disclosureCard(c) {
     const d = c.disclosures || [];
-    if (!d.length) return "";
+    const head = `<div class="card-head"><h2>최근 공시</h2><a class="more" href="https://dart.fss.or.kr/dsab007/main.do?textCrpNm=${encodeURIComponent(c.name || "")}" target="_blank" rel="noopener">DART ↗</a></div>`;
+    const note = anaNote(c, "disclosures");
+    if (!d.length) return `<div class="card">${head}${note}<div class="news-list"></div></div>`;
     const tag = (x) => (!x.impact || x.impact === "중립" ? "" : posLocked(x.impact) ? `<span class="badge">회원 전용</span>` : impactBadge(x.impact));
-    return `<div class="card"><div class="card-head"><h2>최근 공시</h2><a class="more" href="https://dart.fss.or.kr/dsab007/main.do?textCrpNm=${encodeURIComponent(c.name || "")}" target="_blank" rel="noopener">DART ↗</a></div>
+    return `<div class="card">${head}${note}
       <div class="news-list">${d.map((x) => `<div class="news-item">${x.url ? `<a class="t" style="font-weight:600" href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a>` : `<div class="t" style="font-weight:600">${esc(x.title)}</div>`}<div class="meta num">${tag(x)} ${esc(x.date)}${x.url ? " · DART 원문" : ""}</div></div>`).join("")}</div></div>`;
   }
 
@@ -3192,6 +3281,7 @@
   //   패턴 A: 일봉 5·10·20선 "안/위"에서 60분봉 황금봉 → 60분봉 RSI 과매도 + 스토캐스틱·MACD 골든크로스
   //   패턴 B: 일봉 20일선 "아래"에서 60분봉 RSI 과매도 + 반등 골든크로스
   let ENTRY = null, entryPat = "all", entryStat = "all";
+  let HOME_ANA = null;   // v61: 홈 후보 자동 수집 대상 data/home_analysis.json
   let FORMULA = null;    // v60: 공통 포착·종가 복기 자료 data/formula_review.json
   let PULLBACK = null;   // v56: 「5·10일선 눌림 | K-Market 모의」 data/pullback.json
   const EN_ST = { trigger: "타점", near: "임박", watching: "대기", broken: "A 이탈", observe: "B 관찰" };
@@ -5026,12 +5116,33 @@
     try { F.bind($app, rerender, frModel()); } catch { /* 버튼 연결 실패해도 화면은 그대로 */ }
   }
 
+  // ---- v61: 홈 후보 기업분석 자동 수집 대상 (data/home_analysis.json) ----
+  function haWhen(iso) {
+    const hm = String(iso || "").slice(11, 16);
+    if (!hm) return "";
+    return parseInt(hm.slice(0, 2), 10) < 12 ? `오전 ${hm}` : `저녁 ${hm}`;
+  }
+  function homeAnaCard() {
+    if (HOME_ANA === null || HOME_ANA === false) return "";
+    if (!HOME_ANA || HOME_ANA === "none" || !Array.isArray(HOME_ANA.targets) || !HOME_ANA.targets.length) return "";
+    const H = (Array.isArray(HOME_ANA.history) ? HOME_ANA.history : []).filter((h) => h && Array.isArray(h.targets) && h.targets.length).slice(-2);
+    if (!H.length) return "";
+    const day = String(H[H.length - 1].at || HOME_ANA.updated_at || "").slice(0, 10).replace(/-/g, ".");
+    const blocks = H.map((h) => `<div class="ha-block"><div class="ha-time"><span>${esc(haWhen(h.at))}</span><b>${h.targets.length}종목</b></div><div class="ha-list">${h.targets.map((t) => `<a class="ha-pick" href="#/company/${esc(t.code)}"><b>${esc(t.name)}</b><small class="num">${esc(t.code)}</small></a>`).join("")}</div></div>`).join("");
+    return `<section class="card section ha-card" id="home-analysis" data-count="${HOME_ANA.targets.length}">
+      <div class="card-head"><h2>기업분석 자동 수집 대상</h2><span class="muted num" style="font-size:12.5px">${esc(day)} · 한국 시간</span></div>
+      <div class="ha-grid">${blocks}</div>
+      <p class="ha-note">홈 후보가 바뀌면 수급·뉴스·공시 수집 대상도 자동으로 바뀝니다. 관심 종목에 추가하지 않아도 홈 후보 최대 3종목을 수집해요.</p>
+    </section>`;
+  }
+
   // ---- 화면 조합: 오늘(홈) · 감시 · 복기 상단 ----
   function homeTopHtml() {
     const cands = topCandidates(3), sel = tcSelCode(), info = tcInfo(sel);
     const candCard = mcHomeCandCard(cands);
     return `<div class="home-top">
       ${candCard}
+      ${homeAnaCard()}
       ${tradeCheckCard(sel, "home")}
       ${chartPreviewCard(info.it)}
       ${banCard()}
@@ -5139,6 +5250,11 @@
     if (page === "home" && LEADERS === null) {
       LEADERS = false;
       getJSON("leaders.json").then((j) => { LEADERS = j || "none"; rerender(); });
+    }
+    // v61: 홈 후보 자동 수집 대상·이력 (data/home_analysis.json · scripts/home_analysis.py)
+    if (page === "home" && HOME_ANA === null) {
+      HOME_ANA = false;
+      getJSON("home_analysis.json").then((j) => { HOME_ANA = j || "none"; rerender(); });
     }
     // v56: 「5·10일선 눌림 | K-Market 모의」 — 홈(주도주 근사 필터 요약 배너) · 감시→타점 섹션
     if ((page === "home" || page === "entry") && PULLBACK === null) {

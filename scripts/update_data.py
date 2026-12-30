@@ -757,6 +757,15 @@ def main():
     for c in list(config.get("extra_companies", [])) + sorted(user_codes()):
         if c in lmap:
             watch.setdefault(c, {"name": lmap[c][0], "theme": None})
+    # v61: 홈 후보(최대 3종목)도 자동 수집 대상 — 관심 종목 등록과 무관하게 수급·뉴스·공시를 따라간다.
+    try:
+        import home_analysis
+        for t in home_analysis.select_targets(entry=load(DATA / "entry.json", {}) or {}):
+            if t["code"] in lmap:
+                watch.setdefault(t["code"], {"name": lmap[t["code"]][0], "theme": None})
+                print(f"[기업분석] 홈 후보 {t['name']}({t['code']}) 수집 대상에 포함")
+    except Exception as e:  # noqa: BLE001
+        print(f"[기업분석] 홈 후보 확인 실패: {e}")
 
     # ---- 전 종목 시세 (오후 실행)
     hist = {}
@@ -930,7 +939,12 @@ def main():
     if not morning:
         try:
             import screen_entry
-            screen_entry.collect_and_save_if_stale(now, force=True)
+            import home_analysis
+            home_analysis.suspended = True   # v61: screen_entry 훅의 기본 수집은 건너뛰고, 아래에서 이 실행의 자료로 직접 수집
+            try:
+                screen_entry.collect_and_save_if_stale(now, force=True)
+            finally:
+                home_analysis.suspended = False
         except Exception as e:
             print(f"  [타점] 건너뜀(전체 갱신은 정상): {e}")
         # ---- 5·10일선 눌림 | K-Market 모의 (v56) — D+1 마지막(15:00~15:30 짧은 봉 포함) 상태를 장 마감 뒤 확정.
@@ -946,6 +960,23 @@ def main():
             formula_journal.settle(hist=hist, sessions=[r.get("date") for r in (krows or []) if r.get("date")], now=now)
         except Exception as e:
             print(f"  [검색식 복기] 정산 건너뜀(전체 갱신은 정상): {e}")
+
+    # ---- v61: 홈 후보 기업분석 자동 수집 — 홈 후보가 바뀌었거나 오늘 자료가 없으면 수급·뉴스·공시를 새로 받는다.
+    #      아침(news) 실행은 수급을 건드리지 않고 뉴스·공시만 갱신한다. 실패해도 전체 갱신은 그대로.
+    try:
+        import home_analysis
+        hf = {"news": lambda c, n=None: news(c, name=n), "disclosures": lambda c, n=None: disclosures(c)}
+        if not morning:
+            hf["flows"] = lambda c, n=None: flows(c)
+        hr = home_analysis.maybe_collect(now, fetchers=hf)
+        if hr is None:
+            print("[기업분석] 홈 후보 없음 — 건너뜀")
+        elif hr.get("skipped"):
+            print("[기업분석] 홈 후보 " + ", ".join(t["code"] for t in hr.get("targets", [])) + " — 오늘 자료 최신, 건너뜀")
+        else:
+            print(f"[기업분석] 홈 후보 {len(hr['targets'])}종목 수집 · 결과 {len(hr['results'])}건 → data/home_analysis.json")
+    except Exception as e:  # noqa: BLE001
+        print(f"  [기업분석] 건너뜀(전체 갱신은 정상): {e}")
 
     if not morning:
         dates = [s.get("last_date") for s in stocks.values() if s.get("last_date")]
