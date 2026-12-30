@@ -93,6 +93,52 @@ def dart_recent(days=5, max_pages=20):
 # ---------------------------------------------------------------- 한국투자증권 공통
 _TOKEN = None
 
+# 2026-12-31 (v61 복구): GitHub Actions 에서 KIS(openapi.koreainvestment.com:9443) 연결이
+# 간헐적으로 ConnectTimeout(기본 20초)에 걸린다. 한 묶음마다 20초씩 기다리면 전체 갱신이 30~55분을
+# 버리고 실패했다. 연결 타임아웃을 짧게(4초) 잡고 한 번만 다시 시도한 뒤, 그래도 안 되면
+# 이번 실행에서는 KIS 를 아예 건너뛴다(회로 차단 5분) → 나머지 호출은 즉시 실패하고 무료 소스로 넘어간다.
+KIS_TIMEOUT = (4, 12)          # (연결 타임아웃, 응답 타임아웃) 초
+KIS_DOWN_SECONDS = 300
+_KIS_DOWN_UNTIL = 0.0
+
+def kis_tripped():
+    return time.time() < _KIS_DOWN_UNTIL
+
+
+def kis_trip(seconds=KIS_DOWN_SECONDS):
+    """KIS 연결 시간 초과 — 이번 실행에서 남은 KIS 호출을 즉시 건너뛰게 한다."""
+    global _KIS_DOWN_UNTIL
+    _KIS_DOWN_UNTIL = time.time() + seconds
+
+
+def kis_reset():
+    """테스트·새 실행용 회로 초기화."""
+    global _KIS_DOWN_UNTIL
+    _KIS_DOWN_UNTIL = 0.0
+
+
+def kis_request(method, url, tries=2, trip=True, **kw):
+    """KIS HTTP 요청 — 짧은 연결 타임아웃 · 연결 오류 한 번 재시도.
+    trip=True(기본)면 최종 실패 때 바로 회로를 차단한다. live_update 처럼 묶음 반복 호출부는
+    trip=False 로 두고 연속 실패 횟수를 세어 조기 중단·차단한다."""
+    last = None
+    for i in range(tries):
+        try:
+            return S.request(method, url, timeout=KIS_TIMEOUT, **kw)
+        except (requests.exceptions.ConnectionError, requests.exceptions.Timeout) as e:
+            last = e
+            if i + 1 < tries:
+                time.sleep(1.0)
+    if trip:
+        if not kis_tripped():
+            print(f"[KIS] 연결 시간 초과({last}) — 이번 실행에서는 한국투자증권 호출을 건너뜀")
+        kis_trip()
+    raise last
+
+
+def kis_is_conn_error(e):
+    return isinstance(e, (requests.exceptions.ConnectionError, requests.exceptions.Timeout))
+
 
 def kis_ready():
     return bool(os.environ.get("KIS_APP_KEY") and os.environ.get("KIS_APP_SECRET"))
@@ -103,6 +149,8 @@ def kis_token():
     토큰은 하루 1번 발급이 원칙이라(잦으면 이용 제한 + 카톡 알림), 남은 시간이 10분 넘게 있으면 그대로 재사용.
     없거나 곧 끝나면 새로 받아서 표에 저장 → 다른 작업도 이 토큰을 씀."""
     global _TOKEN
+    if kis_tripped():
+        raise RuntimeError("KIS 연결 불가 — 이번 실행에서는 건너뜀")
     if _TOKEN:
         return _TOKEN
     import json
@@ -130,8 +178,8 @@ def kis_token():
                     return _TOKEN
         except Exception as e:  # noqa: BLE001
             print(f"[KIS] 함께 쓰는 토큰 읽기 실패: {e}")
-    r = S.post(f"{KIS}/oauth2/tokenP", json={"grant_type": "client_credentials", "appkey": os.environ["KIS_APP_KEY"],
-                                            "appsecret": os.environ["KIS_APP_SECRET"]}, timeout=20)
+    r = kis_request("POST", f"{KIS}/oauth2/tokenP", json={"grant_type": "client_credentials", "appkey": os.environ["KIS_APP_KEY"],
+                                                         "appsecret": os.environ["KIS_APP_SECRET"]})
     j = r.json()
     if not j.get("access_token"):
         raise RuntimeError(f"KIS 토큰 실패: {str(j)[:200]}")
@@ -149,11 +197,13 @@ def kis_token():
 
 
 def kis_call(path, tr_id, params, tr_cont=""):
-    """(본문, 다음 페이지 있음?)"""
+    """(본문, 다음 페이지 있음?) — 연결 타임아웃이면 짧게 재시도 후 회로를 차단한다."""
+    if kis_tripped():
+        raise RuntimeError("KIS 연결 불가 — 이번 실행에서는 건너뜀")
     h = {"authorization": f"Bearer {kis_token()}", "appkey": os.environ["KIS_APP_KEY"], "appsecret": os.environ["KIS_APP_SECRET"],
          "tr_id": tr_id, "custtype": "P", "tr_cont": tr_cont, "content-type": "application/json; charset=utf-8"}
     for i in range(4):
-        r = S.get(f"{KIS}{path}", headers=h, params=params, timeout=20)
+        r = kis_request("GET", f"{KIS}{path}", headers=h, params=params)
         j = r.json()
         if j.get("rt_cd") == "0":
             return j, r.headers.get("tr_cont") in ("M", "F")
@@ -183,6 +233,8 @@ def kis_news(classify, code="", pages=1):
     out: dict[str, list] = {}
     cont = ""
     for _ in range(pages):
+        if kis_tripped():
+            break
         try:
             j, more = kis_call("/uapi/domestic-stock/v1/quotations/news-title", "FHKST01011800", p, cont)
         except Exception as e:
@@ -213,6 +265,9 @@ def kis_warnings(codes, per_sec=8, budget=600):
         return None
     out, fails, t0, done = {}, 0, time.time(), 0
     for i, c in enumerate(codes):
+        if kis_tripped():
+            print(f"[경고] KIS 연결 불가 → {i}/{len(codes)} 에서 멈춤")
+            break
         if time.time() - t0 > budget:
             print(f"[경고] 시간 초과로 {i}/{len(codes)} 에서 멈춤")
             break
