@@ -726,7 +726,10 @@ def run_scan(now=None, save_file=True):
             if getattr(home_analysis, "suspended", False):
                 pass  # update_data.main 이 직접(더 넓은 자료로) 수집한다
             else:
-                r = home_analysis.maybe_collect(now, entry=out)
+                # 저장 위치는 ENTRY 와 같은 폴더 기준 — 보통 data/companies · data/home_analysis.json,
+                # 테스트에서 ENTRY 를 임시 파일로 바꿔도 실제 data/ 를 건드리지 않는다.
+                r = home_analysis.maybe_collect(now, entry=out, comp_dir=ENTRY.parent / "companies",
+                                                state_path=ENTRY.parent / "home_analysis.json")
                 if r and not r.get("skipped"):
                     print(f"  [기업분석] 홈 후보 {len(r['targets'])}종목 수집 — " + ", ".join(t["code"] for t in r["targets"]))
         except Exception as e:  # noqa: BLE001
