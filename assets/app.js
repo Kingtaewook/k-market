@@ -3192,6 +3192,7 @@
   //   패턴 A: 일봉 5·10·20선 "안/위"에서 60분봉 황금봉 → 60분봉 RSI 과매도 + 스토캐스틱·MACD 골든크로스
   //   패턴 B: 일봉 20일선 "아래"에서 60분봉 RSI 과매도 + 반등 골든크로스
   let ENTRY = null, entryPat = "all", entryStat = "all";
+  let FORMULA = null;    // v60: 공통 포착·종가 복기 자료 data/formula_review.json
   let PULLBACK = null;   // v56: 「5·10일선 눌림 | K-Market 모의」 data/pullback.json
   const EN_ST = { trigger: "타점", near: "임박", watching: "대기", broken: "A 이탈", observe: "B 관찰" };
   function entryBadge(it) {
@@ -4143,17 +4144,17 @@
   const NAV_GROUPS = {
     today: [["home", "요약", "#/"], ["market", "시장", "#/market"], ["themes", "테마", "#/themes"], ["sectors", "섹터", "#/sector"], ["news", "뉴스", "#/news"], ["research", "기업분석", "#/research"]],
     watch: [["watch", "관심", "#/watch"], ["entry", "타점", "#/entry"], ["jawsbar", "죠스바", "#/jawsbar"], ["golden", "황금봉", "#/golden"], ["purple", "보라봉", "#/purple"]],
-    review: [["routine", "매매 체크", "#/routine"], ["sim", "시뮬레이터", "#/sim"], ["history", "알림 내역", "#/history"], ["digest", "하루 정리", "#/digest"]],
+    review: [["routine", "매매 체크", "#/routine"], ["formula", "검색식 복기", "#/formula"], ["sim", "시뮬레이터", "#/sim"], ["history", "알림 내역", "#/history"], ["digest", "하루 정리", "#/digest"]],
   };
   const PAGE_GROUP = {
     home: "today", market: "today", themes: "today", sectors: "today", news: "today", company: "today", brief: "today",
     watch: "watch", entry: "watch", jawsbar: "watch", golden: "watch", purple: "watch", signals: "watch",
-    routine: "review", sim: "review", history: "review",
+    routine: "review", sim: "review", history: "review", formula: "review",
   };
   const PAGE_SUB = {
     home: "home", market: "market", themes: "themes", sectors: "sectors", news: "news", company: "research", brief: "digest",
     watch: "watch", entry: "entry", jawsbar: "jawsbar", golden: "golden", purple: "purple", signals: "purple",
-    routine: "routine", sim: "sim", history: "history",
+    routine: "routine", sim: "sim", history: "history", formula: "formula",
   };
   const groupOf = (page) => PAGE_GROUP[page] || "";
   function subnavHtml(page) {
@@ -4981,6 +4982,7 @@
           <span class="mc-sel">선택: ${esc(selTxt)}</span>
         </div>
       </div>
+      ${frHomeHtml(cands, st, E)}
       ${shown.length
         ? `<div class="hc-head"><span>종목 · 테마</span><span>추이</span><span>현재가</span><span>상태</span></div><div class="hc-rows">${shown.map((r) => candRow(r.c)).join("")}</div>`
         : `<div class="empty sm mc-zero" id="mc-zero"><b>조건 충족 0종목</b><span>선택한 조건을 모두 만족하는 오늘의 후보가 없어요. 체크를 풀거나 <a class="v51-link" href="#/entry">타점 전체 보기 ›</a>에서 넓혀 보세요.</span></div>`}
@@ -4988,12 +4990,40 @@
     </section>`;
   }
   function wireMyCond() {
-    const C = mcMod();
+    const C = mcMod(), F = frMod();
+    if (F && document.querySelector("[data-fr-home]")) { try { F.bind($app, rerender); } catch { /* 이번 화면만 저장 상자 없이 */ } }
     if (!C) return;
     document.querySelectorAll("[data-mc-cond]").forEach((el) => {
       el.addEventListener("change", () => { C.setActive(el.dataset.mcCond, el.checked); rerender(); });
     });
     document.getElementById("mc-reset")?.addEventListener("click", () => { C.resetActive(); rerender(); });
+  }
+
+  // ============================================================ v60 (2026-12-30): 「내 검색식과 자동 복기」
+  //  - 개인 검색식(A/B/C 기본식 + 직접 저장 최대 20개)과 설정은 이 브라우저 localStorage(km-mycond-v1)에만 둔다.
+  //  - 공통 포착·종가 기록은 공개 자료 data/formula_review.json (scripts/formula_journal.py) — 개인 검색식 이름은 들어가지 않는다.
+  //  - 화면 조각과 복기 계산은 assets/formula-review.js(KM_FORMULAS) · 판정은 assets/conditions.js(KM_COND).
+  function frMod() { return (typeof window !== "undefined" && window.KM_FORMULAS) || null; }
+  function frHomeHtml(cands, st, E) {
+    const F = frMod();
+    if (!F || !E || typeof E !== "object") return "";
+    try { return F.home(cands.map((c) => c.it), E.as_of, st); } catch { return ""; }
+  }
+  function frModel() {
+    const F = frMod();
+    if (!F || !FORMULA || FORMULA === "none") return null;
+    try { return F.evaluate(FORMULA); } catch { return null; }
+  }
+  function pageFormula() {
+    const F = frMod();
+    if (!F) return `<div id="formula-view"><section class="card section fr"><div class="fr-empty">복기 모듈을 불러오지 못했어요. 잠시 뒤 다시 열어 주세요.</div></section></div>`;
+    if (FORMULA === null || FORMULA === false) return `<div id="formula-view"><section class="card section fr fr-review"><div class="empty sm">불러오는 중…</div></section></div>`;
+    return `<div id="formula-view">${F.review(frModel())}</div>`;
+  }
+  function wireFormula() {
+    const F = frMod();
+    if (!F) return;
+    try { F.bind($app, rerender, frModel()); } catch { /* 버튼 연결 실패해도 화면은 그대로 */ }
   }
 
   // ---- 화면 조합: 오늘(홈) · 감시 · 복기 상단 ----
@@ -5120,6 +5150,11 @@
       JAWS = false;
       getJSON("jawsbar.json").then((j) => { JAWS = j || "none"; rerender(); });
     }
+    // v60: 검색식 자동 복기 자료 — scripts/formula_journal.py 가 screen_entry 저장 때 포착을 쌓고 장 마감에 종가를 채운다
+    if (page === "formula" && FORMULA === null) {
+      FORMULA = false;
+      getJSON("formula_review.json").then((j) => { FORMULA = j || "none"; rerender(); });
+    }
     // v51: 오늘의 후보·선택 종목의 실제 종가 시계열(companies/*.json history·history_w)을 미니 스파크라인용으로 미리 읽어 둔다 (코드당 1회)
     if (ENTRY && typeof ENTRY === "object" && (page === "home" || page === "watch" || page === "routine" || page === "entry")) {
       const codes = new Set(topCandidates(3).map((c) => c.it.code));
@@ -5141,6 +5176,7 @@
     else if (page === "entry") html = pageEntry(parts);
     else if (page === "jawsbar") html = pageJawsbar();
     else if (page === "routine") html = pageRoutine();
+    else if (page === "formula") html = pageFormula();
     else if (page === "sim") html = pageSim();
     else if (page === "watch") html = pageWatch();
     else if (page === "history") html = pageHistory();
@@ -5152,6 +5188,7 @@
     $app.innerHTML = subnavHtml(page) + html;
     wireSearch("home-q"); wireSearch("q"); wireSearch("cq"); wireInstall(); wireGate();
     wireV51(); wireLeaders(); wirePullback(); wireMyCond();
+    if (page === "formula") wireFormula();
     if (page === "admin") wireAdmin();
     if (page === "alerts" && USER) wireAlerts();
     document.getElementById("sig-refresh")?.addEventListener("click", async () => { await loadSignals(true); SIGNAL_CAND = null; PURPLE = null; rerender(); });

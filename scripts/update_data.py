@@ -723,6 +723,7 @@ def main():
             failures.append({"code": "*", "step": "테마·업종", "error": str(e)[:200]})
 
     kospi, kospi_chg = prev.get("kospi"), None
+    krows = []          # v60: 지수 일봉 거래일(formula_journal.settle 기준일 순서)
     try:
         krows = history("KOSPI")
         ks = price_stats(krows)
@@ -939,6 +940,12 @@ def main():
             pullback510.collect_and_save_if_stale(now, force=True)
         except Exception as e:
             print(f"  [눌림510] 건너뜀(전체 갱신은 정상): {e}")
+        # ---- v60: 검색식 자동 복기 — D+1·D+3·D+5 거래일 종가 정산 (기준 거래일 = KOSPI 일봉, 종가 = 기존 종목 일봉)
+        try:
+            import formula_journal
+            formula_journal.settle(hist=hist, sessions=[r.get("date") for r in (krows or []) if r.get("date")], now=now)
+        except Exception as e:
+            print(f"  [검색식 복기] 정산 건너뜀(전체 갱신은 정상): {e}")
 
     if not morning:
         dates = [s.get("last_date") for s in stocks.values() if s.get("last_date")]

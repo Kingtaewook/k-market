@@ -45,6 +45,13 @@
                          교차가 미완성 봉에서 났으면 provisional=True (음봉의달인 원본 수식 미확인 — K-Market 자체 근사)
   - rsi.min_ago        : 최근 5봉 최저 RSI 가 몇 봉 전 봉에서 나왔는지 (0 = 마지막 봉)
 
+■ v60 (2026-12-30) — 노란신호 동시 교차 엄격화 · 복기 기록 연결
+  - yellow: 최근 마감한 같은 60분봉에서 스토캐스틱·MACD 가 동시 상향 교차할 때만 확정(pass).
+            미완성 봉 교차 = provisional · 순차 교차(seq) = 제외(fail) · 봉이 끝 분까지 안 찼으면 unknown.
+  - last_minute / prev_minute : 마지막 봉·직전 봉의 끝 1분 시각(YYYYMMDDHHMM). conditions.js 가 봉 마감을 확인.
+  - entry.json 을 저장할 때 scripts/formula_journal.py 가 홈 후보 최대 3종목을 data/formula_review.json 에 기록.
+            기존 타점 분류(a_state·b_state·cross_mode·strict_trigger)는 그대로다.
+
 저장: data/entry.json  (화면 #/entry 가 읽음)
 실행: python scripts/screen_entry.py                 # 실제 스캔 → data/entry.json
       ENTRY_LIMIT=5 python scripts/screen_entry.py   # 시험용: 앞 5종목만
@@ -271,26 +278,47 @@ def orange_info(rsi_now, rsi_min, rsi_min_ago, last_complete):
     }
 
 
-def yellow_info(stoch_ago, macd_ago, cross_mode, last_complete):
-    """노란신호 근사 — 스토캐스틱·MACD 상향 교차 (같은 봉 동시 sync · 1~2봉 차이 순차 seq).
-    교차가 미완성 봉(cross_ago == 0, 마지막 봉 미완성)에서 났으면 provisional=True (잠정).
+def yellow_info(stoch_ago, macd_ago, cross_mode, last_complete, end_known=True):
+    """노란신호 근사 (v60 확정 엄격화) — 스토캐스틱(12,5,5)과 MACD(12,26,9)의 상향 교차가
+    **최근 마감한 같은 60분봉**에서 동시에 나야 확정.
+    - 장중 새 봉이 진행 중이면 직전 마감봉(cross_ago == 1)의 동시 교차를 본다. 진행 중인 봉(cross_ago == 0, 미완성)은 「잠정」.
+    - 1~2봉 차이의 순차 교차(seq)는 확정 충족이 아니다(제외).
+    - end_known: 그 봉의 1분봉이 끝 분(:59 · 15시 봉은 15:30)까지 찼는지 (last_minute/prev_minute).
+      false 면 「unknown(마감 미확인)」. 기본 True.
     ⚠ 음봉의달인 원본 수식 미확인 — K-Market 자체 근사 기준."""
     cw = PARAMS["cross_within"]
     s_ok = bool(stoch_ago is not None and stoch_ago <= cw)
     m_ok = bool(macd_ago is not None and macd_ago <= cw)
     both = s_ok and m_ok
-    sync = bool(both and stoch_ago == 0 and macd_ago == 0)
+    sync = bool(both and stoch_ago == macd_ago)
     seq = bool(both and not sync)
-    provisional = bool(both and (stoch_ago == 0 or macd_ago == 0) and not last_complete)
+    sync_ago = stoch_ago if sync else None
+    provisional = bool(sync and sync_ago == 0 and last_complete is False)
+    eligible = bool(sync and sync_ago == (0 if last_complete else 1))
+    if provisional:
+        state = "provisional"
+    elif sync and (last_complete is None or (eligible and not end_known)):
+        state = "unknown"
+    elif eligible:
+        state = "pass"
+    else:
+        state = "fail"
     return {
         "stoch_cross": s_ok, "macd_cross": m_ok,
         "stoch_ago": stoch_ago, "macd_ago": macd_ago,
         "sync": sync, "seq": seq, "mode": "sync" if sync else ("seq" if seq else "none"),
-        "provisional": provisional,
-        "state": ("provisional" if provisional else "pass") if both else "fail",
+        "provisional": provisional, "state": state,
         "cross_within": cw,
         "approx": True,
     }
+
+
+def minute_tail_ok(stamp):
+    """v60: 1분봉 시각(YYYYMMDDHHMM)이 그 60분봉의 마지막 분인지 — 09~14시 봉은 :59, 15시 봉은 15:30."""
+    s = str(stamp or "")
+    if not re.fullmatch(r"\d{12}", s):
+        return False
+    return s[-2:] == ("30" if s[8:10] == "15" else "59")
 
 
 # ---------------------------------------------------------------- 네이버 1분봉 → 60분봉
@@ -318,19 +346,21 @@ def minutes_60(code):
 
 def bars60(mins):
     """1분봉 → 60분봉 (09시대, 10시대 … 15시대 7봉/일).
-    시가 = 그 봉 첫 1분 종가, 고·저 = 봉 안 1분 종가의 최대·최소, 거래량 = 봉 안 거래량 합."""
+    시가 = 그 봉 첫 1분 종가, 고·저 = 봉 안 1분 종가의 최대·최소, 거래량 = 봉 안 거래량 합.
+    t = 그 봉의 마지막 1분 시각(YYYYMMDDHHMM) — v60: 봉이 끝 분까지 찼는지 확인용."""
     out, order = {}, []
     for ts, c, v in mins:
         k = ts[:8] + ts[8:10] + "00"
         b = out.get(k)
         if b is None:
-            out[k] = {"k": k, "o": c, "h": c, "l": c, "c": c, "v": v}
+            out[k] = {"k": k, "o": c, "h": c, "l": c, "c": c, "v": v, "t": ts}
             order.append(k)
         else:
             b["h"] = max(b["h"], c)
             b["l"] = min(b["l"], c)
             b["c"] = c
             b["v"] += v
+            b["t"] = ts
     return [out[k] for k in order]
 
 
@@ -384,6 +414,8 @@ def analyze(pair):
     rsi_touch = rsi_min is not None and rsi_min <= PARAMS["rsi_oversold"]
     rsi_strict_hit = rsi_min is not None and rsi_min <= PARAMS["rsi_strict"]
     last_complete = bar_complete(b[-1]["k"], NOW or dt.datetime.now(KST))   # v59: 마지막 봉 완성 여부
+    last_minute = b[-1].get("t")                      # v60: 마지막 봉의 끝 1분 시각
+    prev_minute = b[-2].get("t") if n > 1 else None   # v60: 직전 봉의 끝 1분 시각
 
     slowk, slowd = stoch_slow(highs, lows, closes, PARAMS["stoch_k"], PARAMS["stoch_slow_k"], PARAMS["stoch_slow_d"])
     stoch_ago = last_golden_cross(slowk, slowd, PARAMS["cross_lookback"])
@@ -393,6 +425,14 @@ def analyze(pair):
     macd_recent = macd_ago is not None and macd_ago <= PARAMS["cross_within"]
     cross_mode = judge_cross(stoch_ago, macd_ago)          # (v50) sync / seq / none
     both_cross = cross_mode != "none"
+    # v60 노란신호 엄격화 — 최근 마감한 같은 봉(동시 교차)만 확정. 봉이 끝 분까지 찼는지(end_known)도 본다.
+    sync_ago = stoch_ago if (stoch_ago is not None and macd_ago is not None and stoch_ago == macd_ago) else None
+    if sync_ago == 0:
+        y_end_known = True if last_minute is None else minute_tail_ok(last_minute)   # t 가 없는 합성·구형 봉은 예전처럼 통과
+    elif sync_ago == 1:
+        y_end_known = minute_tail_ok(prev_minute)
+    else:
+        y_end_known = False
 
     # ---- 1단계 · 60분봉 황금봉 (최근 valid_days 거래일 · valid_bars 봉 안)
     #      모든 황금봉을 gold_bars 에 누적(gold_count · first_gold_bar)하고,
@@ -556,7 +596,10 @@ def analyze(pair):
         "bar_complete": bool(last_complete),
         "pullback": pullback_info(cur_price, ma5, ma10, ma20, below_ma20),
         "orange": orange_info(rsi_now, rsi_min, rsi_min_ago, last_complete),
-        "yellow": yellow_info(stoch_ago, macd_ago, cross_mode, last_complete),
+        "yellow": yellow_info(stoch_ago, macd_ago, cross_mode, last_complete, end_known=y_end_known),
+        # ---- v60: 마지막 봉·직전 봉의 끝 1분 시각 (있을 때만 — conditions.js endKnown 확인용) ----
+        **({"last_minute": last_minute} if last_minute else {}),
+        **({"prev_minute": prev_minute} if prev_minute else {}),
         "reason": reason,
     }
     r["item"] = item
@@ -670,6 +713,12 @@ def run_scan(now=None, save_file=True):
     }
     if save_file:
         save(ENTRY, out, compact=True)
+        # v60: entry.json 을 새로 저장한 시점의 홈 후보(최대 3)를 공통 복기 기록에 남긴다 — 실패해도 스캔은 정상.
+        try:
+            import formula_journal
+            formula_journal.record(out, live=load(DATA / "live.json", {}) or {}, now=now)
+        except Exception as e:  # noqa: BLE001
+            print(f"  [검색식 복기] 기록 건너뜀: {e}")
     print(f"[타점] 결과 — 활성 {counts['total']}종목 · 타점(trigger) {counts['trigger']} · 임박(near) {counts['near']}"
           f" · 대기(watching) {counts['watching']} · 제외(broken) {counts['broken']}"
           f" | 패턴 A {counts['A']['total']} (타점 {counts['A']['trigger']}·임박 {counts['A']['near']}·대기 {counts['A']['watching']}·제외 {counts['A']['broken']})"

@@ -1,0 +1,81 @@
+/* K-Market v60 (2026-12-30) — 「내 검색식과 자동 복기」 화면 스타일
+   v52 아이보리 + 딥 틸 토큰(--bg #F6F3EC · --surface #FFFDF9 · --accent #1B6B63) 그대로 · 이모지 없이 · Pretendard 단일 글꼴.
+   홈의 「내 검색식」 저장 상자(.fr-home)와 #/formula 복기 화면(.fr-review)이 함께 쓴다. */
+/* v60 · 내 검색식 / 자동 복기 */
+.fr { color:var(--ink); font-size:14px; line-height:1.5; font-variant-numeric:tabular-nums; word-break:keep-all; overflow-wrap:anywhere; min-width:0 }
+.fr * { box-sizing:border-box }
+.fr button,.fr select,.fr input { font:inherit; color:inherit; border:1px solid var(--line); background:var(--surface); border-radius:10px; min-width:0; padding:8px; min-height:42px }
+.fr :is(button,summary,select) { cursor:pointer; -webkit-tap-highlight-color:transparent }
+.fr :is(button,input,summary,select):focus-visible { outline:2px solid var(--accent); outline-offset:2px }
+.fr :is(button,summary):hover { background:var(--surface-2) }
+.fr a,.fr-editor summary,.fr .fr-more { color:var(--accent-ink); font-weight:700 }
+.fr :is(h2,p) { margin:0 }
+.fr h2 { font-size:19px; letter-spacing:-.03em }
+.fr small,.fr-caption { color:var(--ink-2); font-weight:500; font-size:12px }
+.fr-head { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:5px }
+.fr-head a { font-size:13px }
+.fr-home { margin-top:12px }
+.fr-presets,.fr-period { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:7px; margin:7px 0 }
+.fr-presets button { padding:10px; display:grid; text-align:left; gap:5px }
+.fr-presets button span { display:flex; justify-content:space-between; align-items:center; gap:2px; flex-wrap:wrap }
+.fr-presets b { font-size:16px; font-weight:800; color:var(--accent-ink) }
+.fr-presets strong { font-size:14px }
+.fr-presets button[aria-pressed=true],.fr-period button[aria-pressed=true] { background:var(--accent-ink); border-color:var(--accent-ink); color:#fff }
+.fr-presets button[aria-pressed=true] :is(b,small) { color:#fff }
+.fr-caption b { color:var(--accent-ink) }
+.fr-saved,.fr-editor form { display:flex; gap:6px; margin:9px 0; align-items:center; flex-wrap:wrap; font-size:13px }
+.fr-saved select,.fr-editor input[name=name] { flex:1 1 126px; width:100% }
+.fr-editor input[name=rsi] { width:67px }
+.fr-editor form button,.fr-detail button { background:var(--accent-soft); color:var(--accent-ink); border-color:transparent; font-weight:700; padding-inline:13px }
+.fr-editor summary,.fr-info summary { font-size:13px; padding:10px 0; list-style:none }
+.fr-editor summary::-webkit-details-marker,.fr-record summary::-webkit-details-marker { display:none }
+.fr [role=alert] { font-size:12px; color:var(--warn-ink); width:100% }
+.fr [role=alert]:empty { display:none }
+.fr-review { max-width:840px; margin:0 auto 16px; padding:20px }
+.fr-review .fr-caption { margin:6px 0 10px; line-height:1.6 }
+.fr-period { margin:16px 0 10px }
+.fr-period button { font-weight:700; font-size:13px }
+.fr .fr-grid { display:grid; grid-template-columns:1.3fr .75fr .75fr 1fr 1fr; gap:4px; align-items:center; width:100%; text-align:right; font-size:13px; padding:11px 9px; border:0; border-bottom:1px solid var(--line); border-radius:0; min-height:46px; font-weight:600 }
+.fr .fr-grid span:first-child { text-align:left; font-weight:750 }
+.fr .fr-grid span:not(:first-child) { white-space:nowrap }
+.fr .fr-th { color:var(--ink-2); background:var(--surface-2); font-size:12px; min-height:36px; padding-block:7px }
+.fr .fr-grid[aria-pressed=true] { background:var(--accent-soft); color:var(--accent-ink); box-shadow:inset 3px 0 var(--accent) }
+.fr .fr-up { color:var(--up-ink) }
+.fr .fr-down { color:var(--down-ink) }
+.fr-detail { padding:11px 14px; border-radius:13px; background:var(--surface-2); color:var(--ink-2); font-size:13px; margin:10px 0 2px }
+.fr-detail b { color:var(--ink); font-size:15px }
+.fr-detail p { margin:4px 0 0 }
+.fr-record { border-bottom:1px solid var(--line) }
+.fr-record summary { list-style:none; padding:14px 4px }
+.fr-record .fr-head b::after { content:" ⌄"; color:var(--accent-ink) }
+.fr-record[open] .fr-head b::after { content:" ⌃" }
+.fr-flow { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); margin-top:9px; gap:3px }
+.fr-flow span { font-size:12px; color:var(--ink-2); text-align:right }
+.fr-flow span:first-child { text-align:left }
+.fr-flow b { display:block; font-size:14px; color:var(--ink) }
+.fr-body,.fr-info { font-size:13px; color:var(--ink-2); line-height:1.6 }
+.fr-body { padding:0 4px 8px }
+.fr-body p,.fr-info p { margin:5px 0 }
+.fr .fr-more { width:100%; margin:12px 0 }
+.fr-info summary { font-weight:700 }
+@media(max-width:520px) {
+  .fr-review { padding:15px 12px }
+  .fr .fr-grid { padding-inline:5px; gap:2px; font-size:12px; grid-template-columns:1.12fr .66fr .66fr 1fr 1.12fr }
+  .fr .fr-th { font-size:11px }
+  .fr-presets button { padding:8px 7px }
+  .fr-presets small { font-size:11.5px }
+  .fr-flow b { font-size:13px }
+  .fr-period button { font-size:12px; padding:7px 2px }
+}
+@media(max-width:370px) {
+  .fr .fr-grid { font-size:11px; letter-spacing:-.03em; padding-inline:4px }
+  .fr-flow b,.fr-presets strong { font-size:12px }
+  .fr .fr-grid span:not(:first-child) { white-space:normal; overflow-wrap:anywhere }
+  .fr-presets small { font-size:11px }
+  .fr-presets { gap:4px }
+}
+/* #/formula 페이지 감싸개 — 서브내비 아래 카드 폭을 복기 카드(840px)에 맞춘다 */
+.fr-page { max-width: 880px; margin: 0 auto; }
+.fr-page > .fr-review { margin-top: 14px; }
+.fr-empty { padding: 22px 18px; color: var(--ink-2); font-size: 13.5px; }
+#formula-view > .fr-review { margin-top: 14px; }

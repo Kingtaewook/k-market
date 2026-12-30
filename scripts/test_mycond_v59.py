@@ -84,10 +84,20 @@ class PureHelpers(unittest.TestCase):
         y3 = se.yellow_info(0, 0, "sync", True)
         self.assertEqual(y3["state"], "pass")
         self.assertFalse(y3["provisional"])
-        # 1~2봉 차이 순차 교차
+        # 1~2봉 차이 순차 교차 — v60부터 확정 충족이 아니다(제외)
         y4 = se.yellow_info(2, 1, "seq", True)
-        self.assertTrue(y4["seq"] and y4["state"] == "pass")
+        self.assertTrue(y4["seq"] and y4["state"] == "fail")
         self.assertEqual(y4["mode"], "seq")
+        # 같은 봉(과거 1봉 전) 동시 교차 + 마지막 봉 미완성 → 직전 마감봉의 동시 교차 = 확정
+        y6 = se.yellow_info(1, 1, "sync", False, end_known=True)
+        self.assertTrue(y6["sync"] and y6["mode"] == "sync")
+        self.assertEqual(y6["state"], "pass")
+        # 같은 봉 동시 교차(이번 봉)인데 마지막 봉이 끝 분까지 안 찼으면 마감 미확인
+        y7 = se.yellow_info(0, 0, "sync", True, end_known=False)
+        self.assertEqual(y7["state"], "unknown")
+        # 확정 봉 기준 지난(2봉 전) 동시 교차는 과거 — 충족 아님
+        y8 = se.yellow_info(2, 2, "sync", True)
+        self.assertEqual(y8["state"], "fail")
         # 3봉 전 교차는 최근 2봉 밖
         y5 = se.yellow_info(3, None, "none", True)
         self.assertFalse(y5["stoch_cross"])
@@ -181,7 +191,7 @@ class AnalyzeCompat(unittest.TestCase):
         self.assertEqual(y["macd_cross"], it["macd"]["recent"])
         self.assertEqual(y["cross_within"], 2)
         self.assertTrue(y["approx"])
-        self.assertIn(y["state"], ("pass", "fail", "provisional"))
+        self.assertIn(y["state"], ("pass", "fail", "provisional", "unknown"))
 
     def test_incomplete_last_bar_not_complete(self):
         # 10:35 기준 — 마지막 10:00 봉은 미완성

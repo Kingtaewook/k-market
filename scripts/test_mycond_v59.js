@@ -108,9 +108,11 @@ function run() {
   const conf = C.evaluateItem(mk({}), st4, { asOf: "2026-12-30T11:00:00+09:00" });
   check(conf.checks.yellow.state === "pass" && conf.matched === true, "확정 봉이 되면 노란신호 충족 (11:00 이후)");
   const seq = C.evaluateItem(mk({ stoch: { cross_ago: 1 }, macd: { cross_ago: 0 } }), st4, { asOf: "2026-12-30T11:05:00+09:00" });
-  check(seq.checks.yellow.mode === "seq" && seq.checks.yellow.state === "pass", "노란신호: 1봉 차이 순차 교차 구분");
+  check(seq.checks.yellow.mode === "seq" && seq.checks.yellow.state === "fail", "노란신호 v60: 1봉 차이 순차 교차는 제외(확정 충족 아님)");
   const oProvOld = C.evaluateItem(mk({ rsi: { value: 11.0, rsi_min: 11.0 } }), st4, { asOf: "2026-12-30T10:35:00+09:00" });
-  check(oProvOld.checks.orange.hit === true && oProvOld.checks.orange.state === "pass", "주땡이: 최저 RSI ≤14 충족 · min_ago 없는 구버전 데이터는 잠정 처리하지 않음");
+  check(oProvOld.checks.orange.hit === true && oProvOld.checks.orange.state === "unknown", "주땡이 v60: 최저 RSI ≤14 이지만 min_ago 없는 데이터 · 미완성 봉이면 마감 미확인");
+  const oProvOld2 = C.evaluateItem(mk({ rsi: { value: 11.0, rsi_min: 11.0 } }), st4, { asOf: "2026-12-30T11:10:00+09:00" });
+  check(oProvOld2.checks.orange.hit === true && oProvOld2.checks.orange.state === "pass", "주땡이: min_ago 없는 데이터도 마감된 봉이면 충족");
   const oProv = C.evalOrange(mk({ rsi: { value: 11.0, rsi_min: 11.0, min_ago: 0 } }), { ...C.SCHEMA.params }, false);
   check(oProv.state === "provisional" && oProv.provisional === true, "주땡이: 최저 RSI(min_ago 0)가 미완성 마지막 봉이면 잠정");
   const oConf = C.evalOrange({ rsi: { value: 11.0, rsi_min: 11.0, min_ago: 0 } }, { ...C.SCHEMA.params }, true);
@@ -146,6 +148,7 @@ function run() {
 const html = fs.readFileSync(path.join(root, "index.html"), "utf8");
 const cfg = fs.readFileSync(path.join(root, "assets/config.js"), "utf8");
 const condJs = fs.readFileSync(path.join(root, "assets/conditions.js"), "utf8");
+const frJs = fs.readFileSync(path.join(root, "assets/formula-review.js"), "utf8");
 const app = fs.readFileSync(path.join(root, "assets/app.js"), "utf8");
 const css = fs.readFileSync(path.join(root, "assets/style.css"), "utf8");
 const sw = fs.readFileSync(path.join(root, "sw.js"), "utf8");
@@ -182,6 +185,7 @@ function boot(hash, overrides = {}, preset = null) {
   w.addEventListener("error", (e) => errors.push("window error: " + (e.message || e.error)));
   w.eval(cfg);
   w.eval(condJs);
+  w.eval(frJs);
   if (preset) for (const [k, v] of Object.entries(preset)) w.localStorage.setItem(k, v);
   w.eval(app);
   return { dom, w, errors };
@@ -210,9 +214,9 @@ const clickChk = async (w, id, on) => {
 
 async function ui() {
   // ---------- 정적 ----------
-  check(/\?v=59/.test(html) && /assets\/conditions\.js\?v=59/.test(html), "index.html v59 · conditions.js 로드");
-  check(/CACHE = "kmarket-v59"/.test(sw) && /assets\/conditions\.js\?v=59/.test(sw), "sw.js 캐시 kmarket-v59 · conditions.js 포함");
-  check(/assets\/conditions\.js\?v=59[\s\S]{0,120}assets\/app\.js\?v=59/.test(html), "conditions.js 가 app.js 보다 먼저 로드");
+  check(/\?v=60/.test(html) && /assets\/conditions\.js\?v=60/.test(html), "index.html v60 · conditions.js 로드");
+  check(/CACHE = "kmarket-v60"/.test(sw) && /assets\/conditions\.js\?v=60/.test(sw), "sw.js 캐시 kmarket-v60 · conditions.js 포함");
+  check(/assets\/conditions\.js\?v=60[\s\S]{0,120}assets\/formula-review\.js\?v=60[\s\S]{0,120}assets\/app\.js\?v=60/.test(html), "conditions.js → formula-review.js → app.js 순서 로드");
   check(css.includes(".mc-stats") && css.includes(".mc-tbl") && css.includes(".mc-why"), "style.css v59 스타일");
 
   // ---------- 10:35 스냅샷 (3종목 고정) ----------
