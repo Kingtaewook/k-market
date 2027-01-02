@@ -1,0 +1,168 @@
+/* K-Market v62 (2027-01-02) 1단계 — 「수식 연구실」 화면 스타일
+   v52 아이보리 + 딥 틸 토큰(--bg #F6F3EC · --surface #FFFDF9 · --accent #1B6B63)만 사용 · 이모지 없음 · Pretendard 단일 글꼴.
+   ① #/formula 내 수식 검색식(.lb-formula) ② 홈 홈형/보드형 스위치(.lb-viewsw · .lb-board)
+   ③ 복기 노트(.lb-notes) ④ 워치 알림 미리보기 모달(.lb-watchmodal · .lb-bezel) */
+/* 헤더 워치 미리보기 버튼 — 기존 .tool-ic 모양과 같지만 클래스는 따로 둔다(v51 스모크 테스트가 .tool-ic 3개를 셈) */
+.top-tools .lb-watchbtn { display: inline-grid; place-items: center; width: 34px; height: 34px; border-radius: 10px; border: 0; background: transparent; color: var(--ink-3); cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.top-tools .lb-watchbtn:hover { color: var(--ink); background: var(--surface-2); }
+.top-tools .lb-watchbtn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+@media (max-width: 700px) { .top-tools .lb-watchbtn { width: 32px; height: 32px; } }
+
+.lb-homebar { display: flex; justify-content: flex-end; margin: 0 0 12px; }
+.lb-viewsw { display: inline-flex; padding: 3px; border-radius: 11px; background: var(--surface-2); border: 1px solid var(--line); gap: 2px; }
+.lb-viewsw button { border: 0; background: transparent; min-height: 36px; padding: 0 16px; border-radius: 9px; font-size: 13px; font-weight: 700; color: var(--ink-2); cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.lb-viewsw button.on { background: var(--accent); color: #fff; }
+.lb-viewsw button:focus-visible, .lb-card button:focus-visible, .lb-card a:focus-visible, .lb-card summary:focus-visible,
+.lb-modal button:focus-visible, .lb-modal a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.lb-card { color: var(--ink); font-variant-numeric: tabular-nums; word-break: keep-all; overflow-wrap: anywhere; }
+.lb-card .card-head { align-items: flex-start; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }
+.lb-card h2 { font-size: 18px; letter-spacing: -.03em; }
+.lb-lede { margin: 6px 0 0; font-size: 13px; line-height: 1.6; color: var(--ink-2); }
+.lb-asof { display: inline-block; margin-left: 6px; font-size: 12px; font-weight: 700; color: var(--accent-ink); background: var(--accent-soft); border-radius: 999px; padding: 2px 8px; vertical-align: 2px; letter-spacing: 0; }
+.lb-expr { display: block; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 12.5px; line-height: 1.6; color: var(--accent-ink); word-break: break-word; white-space: pre-wrap; }
+.lb-foot { margin: 10px 0 0; font-size: 12px; line-height: 1.6; color: var(--ink-3); }
+.lb-muted { font-size: 12.5px; color: var(--ink-2); line-height: 1.6; margin: 6px 0 0; }
+.lb-of { font-size: 12.5px; font-weight: 600; color: var(--ink-3); margin-left: 4px; }
+.lb-n { font-size: 12px; font-weight: 700; color: var(--ink-2); margin-left: 4px; }
+.lb-ok { margin: 0 0 8px; padding: 9px 12px; border-radius: 11px; background: var(--accent-soft); color: var(--accent-ink); font-size: 13px; font-weight: 700; }
+.lb-err { display: block; font-size: 12.5px; font-weight: 700; color: var(--warn-ink); }
+.lb-err:empty { display: none; }
+.lb-tint, .lb-msg { padding: 11px 13px; border-radius: 12px; background: var(--surface-2); color: var(--ink-2); font-size: 13px; line-height: 1.6; }
+.lb-link { color: var(--link); font-size: 13px; font-weight: 700; white-space: nowrap; }
+
+/* 홈 보기 스위치 아래 보드형 */
+.lb-totals { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; margin: 4px 0 12px; }
+.lb-total { display: grid; gap: 2px; padding: 9px 4px; border-radius: 11px; background: var(--surface-2); text-align: center; min-width: 0; }
+.lb-total small { font-size: 11.5px; font-weight: 700; color: var(--ink-3); }
+.lb-total b { font-size: 17px; font-weight: 800; color: var(--ink); letter-spacing: -.02em; }
+.lb-total b i { font-style: normal; font-size: 10.5px; font-weight: 600; color: var(--ink-3); margin-left: 2px; }
+.lb-total.k-trigger b { color: var(--accent-ink); }
+.lb-total.k-near b { color: var(--warn-ink); }
+.lb-total.k-broken b { color: var(--up-ink); }
+.lb-exprrow { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; padding: 9px 11px; border-radius: 11px; background: var(--surface-2); margin-bottom: 10px; }
+.lb-exprrow .lb-expr { flex: 1 1 160px; }
+.lb-tag { flex: none; font-size: 11.5px; font-weight: 800; color: var(--accent-ink); background: var(--accent-soft); border-radius: 7px; padding: 3px 8px; }
+.lb-listhead { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin: 8px 0 6px; font-size: 14px; }
+.lb-listhead b { font-size: 15px; }
+.lb-listhead .acc { color: var(--accent-ink); font-size: 18px; }
+.lb-chip { display: inline-flex; align-items: center; justify-content: center; min-height: 38px; padding: 6px 12px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); color: var(--ink-2); font-size: 12.5px; font-weight: 700; cursor: pointer; -webkit-tap-highlight-color: transparent; text-decoration: none; white-space: nowrap; }
+.lb-chip:hover { background: var(--surface-2); }
+.lb-chip.on { background: var(--accent-soft); border-color: var(--accent); color: var(--accent-ink); }
+.lb-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+
+.lb-table { border-top: 1px solid var(--line); }
+.lb-brow { display: grid; grid-template-columns: minmax(0, 2.1fr) .8fr .7fr .95fr .7fr; align-items: center; gap: 2px; width: 100%; padding: 9px 2px; border: 0; border-bottom: 1px solid var(--line); background: transparent; text-align: center; font-size: 13px; color: var(--ink); cursor: pointer; -webkit-tap-highlight-color: transparent; }
+button.lb-brow:hover { background: var(--surface-2); }
+.lb-bhead { cursor: default; font-size: 11.5px; font-weight: 700; color: var(--ink-3); padding: 7px 2px; }
+.lb-bhead span:first-child { text-align: left; }
+.lb-bname { display: grid; text-align: left; min-width: 0; }
+.lb-bname b { font-size: 14px; font-weight: 800; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.lb-bname small { font-size: 11.5px; color: var(--ink-3); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.lb-rmin { font-size: 13px; font-weight: 600; }
+.lb-mk { display: inline-grid; place-items: center; width: 22px; height: 22px; border-radius: 7px; font-style: normal; font-size: 13px; font-weight: 800; line-height: 1; }
+.lb-mk.yes { background: var(--accent-soft); color: var(--accent-ink); }
+.lb-mk.no { background: var(--surface-2); color: var(--ink-3); }
+.lb-mk.unk { background: var(--warn-soft); color: var(--warn-ink); }
+.lb-unk { font-size: 11.5px; font-weight: 700; color: var(--warn-ink); white-space: nowrap; }
+.lb-actions { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-top: 12px; }
+
+/* 내 수식 검색식 · 복기 노트 (#/formula) */
+.lb-page { max-width: 840px; margin: 0 auto 16px; }
+.lb-label { font-size: 12.5px; font-weight: 700; color: var(--ink-2); margin: 12px 0 6px; }
+.lb-label small { font-weight: 500; color: var(--ink-3); margin-left: 4px; }
+.lb-textarea { display: block; width: 100%; min-height: 66px; margin-top: 10px; padding: 11px 12px; border-radius: 12px; border: 1px solid var(--line); background: var(--surface-2); color: var(--ink); font: 600 15px/1.6 ui-monospace, SFMono-Regular, Consolas, monospace; letter-spacing: 0; resize: vertical; }
+.lb-textarea[data-lb-note-input] { font: inherit; font-size: 15px; line-height: 1.6; letter-spacing: -.02em; }
+.lb-textarea:focus { outline: none; border-color: var(--accent); background: var(--surface); }
+.lb-feedback { margin-top: 8px; }
+.lb-fb { padding: 10px 12px; border-radius: 12px; font-size: 13px; line-height: 1.6; background: var(--surface-2); color: var(--ink-2); }
+.lb-fb.ok { background: var(--accent-soft); color: var(--accent-ink); }
+.lb-fb.err { background: var(--warn-soft); color: var(--warn-ink); }
+.lb-fb.warn { background: var(--surface-2); color: var(--ink-2); }
+.lb-fb-t { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+.lb-fb-t strong { font-size: 15px; font-weight: 800; }
+.lb-fb p { margin: 5px 0 0; }
+.lb-fb-sub { font-size: 12.5px; }
+.lb-dict { margin-top: 10px; border-top: 1px solid var(--line); padding-top: 4px; }
+.lb-dict summary { cursor: pointer; font-size: 13px; font-weight: 700; color: var(--accent-ink); padding: 8px 0; }
+.lb-tokenrow { display: flex; flex-wrap: wrap; gap: 5px; margin: 4px 0 8px; }
+.lb-token { min-height: 34px; padding: 4px 10px; border-radius: 8px; border: 1px solid var(--line); background: var(--surface-2); color: var(--ink-2); font: 700 12.5px ui-monospace, SFMono-Regular, Consolas, monospace; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.lb-token.var { background: var(--accent-soft); border-color: transparent; color: var(--accent-ink); }
+.lb-dictrow { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 8px; padding: 6px 0; border-top: 1px solid var(--line); font-size: 12.5px; color: var(--ink-2); line-height: 1.55; }
+.lb-dictrow code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-weight: 700; color: var(--accent-ink); }
+.lb-dictrow.lb-later code { color: var(--ink-3); }
+.lb-save { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-top: 12px; }
+.lb-name { flex: 1 1 160px; min-width: 0; min-height: 46px; padding: 9px 12px; border-radius: 12px; border: 1px solid var(--line); background: var(--surface-2); color: var(--ink); font-size: 15px; }
+.lb-name:focus { outline: none; border-color: var(--accent); background: var(--surface); }
+.lb-cta { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: 9px 16px; border: 0; border-radius: 12px; background: var(--accent); color: #fff; font-size: 14px; font-weight: 750; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.lb-cta:active { opacity: .82; }
+.lb-saved { margin-top: 14px; border-top: 1px solid var(--line); padding-top: 4px; }
+.lb-sitem { display: flex; align-items: center; gap: 6px; padding: 9px 0; border-bottom: 1px solid var(--line); }
+.lb-sitem-t { flex: 1 1 auto; min-width: 0; display: grid; gap: 2px; }
+.lb-sitem-t b { font-size: 14px; }
+.lb-note-ctx { padding: 10px 12px; border-radius: 12px; background: var(--surface-2); font-size: 12.5px; color: var(--ink-2); margin-bottom: 4px; }
+.lb-note-ctx .lb-expr { margin-top: 3px; }
+.lb-note { padding: 12px 0 4px; border-top: 1px solid var(--line); margin-top: 12px; }
+.lb-note-h { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.lb-note-h b { font-size: 13px; color: var(--ink-2); }
+.lb-note-sum { margin: 6px 0 0; font-size: 12.5px; font-weight: 700; color: var(--accent-ink); }
+.lb-note-t { margin: 6px 0; font-size: 14px; line-height: 1.65; white-space: pre-wrap; color: var(--ink); }
+.lb-note .lb-expr { padding: 7px 9px; border-radius: 9px; background: var(--surface-2); margin: 6px 0; }
+.lb-restore { margin-top: 2px; }
+
+/* 모달 (자체 오버레이) */
+.lb-modal-bg { position: fixed; inset: 0; z-index: 60; display: flex; align-items: flex-end; justify-content: center; background: rgba(16, 26, 28, .42); backdrop-filter: blur(2px); }
+.lb-modal { width: 100%; max-width: 560px; max-height: 90vh; overflow: auto; overscroll-behavior: contain; background: var(--surface); border-radius: 22px 22px 0 0; padding: 0 18px calc(18px + env(safe-area-inset-bottom)); box-shadow: 0 -10px 30px rgba(16, 26, 28, .18); }
+.lb-modal-h { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 14px 0 10px; background: var(--surface); }
+.lb-modal-h h2 { font-size: 18px; letter-spacing: -.03em; margin: 0; }
+.lb-x { width: 38px; height: 38px; border-radius: 50%; border: 0; background: var(--surface-2); color: var(--ink-2); font-size: 20px; line-height: 1; cursor: pointer; }
+.lb-modal h3 { margin: 14px 0 6px; font-size: 15px; }
+.lb-modal .lb-cta { width: 100%; margin-top: 14px; }
+.lb-preview-note { background: var(--warn-soft); color: var(--warn-ink); }
+.lb-checks { display: grid; gap: 0; }
+.lb-check { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 12px 2px; border-bottom: 1px solid var(--line); font-size: 14px; font-weight: 600; cursor: pointer; }
+.lb-check input { width: 22px; height: 22px; accent-color: var(--accent); margin: 0; }
+.lb-sample { margin-top: 12px; padding: 10px 12px; border-radius: 12px; background: var(--surface-2); }
+.lb-sample h3 { margin-top: 0; }
+.lb-alerts { list-style: none; margin: 4px 0 0; padding: 0; display: grid; gap: 6px; }
+.lb-alerts li { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; font-size: 13px; }
+.lb-alerts b { color: var(--accent-ink); font-weight: 800; }
+.lb-alerts small { color: var(--ink-3); font-weight: 500; }
+
+/* 원형 베젤 (갤럭시 워치 미리보기) */
+.lb-bezelwrap { display: flex; justify-content: center; padding: 8px 0 4px; }
+.lb-bezel { position: relative; width: 196px; max-width: 78%; aspect-ratio: 1 / 1; border-radius: 50%; background: linear-gradient(130deg, #c3c9c8, #474e53 45%, #7a8081 90%); box-shadow: 0 8px 16px rgba(15, 32, 35, .18), 0 0 0 1px rgba(19, 29, 33, .4); }
+.lb-bezel::after { content: ""; position: absolute; right: -1.6%; top: 30%; width: 3%; height: 14%; border-radius: 3px; background: #7c8382; transform: rotate(-13deg); }
+.lb-watchface { position: absolute; inset: 4%; border-radius: 50%; border: 4px solid #0a0d11; background: #0c1215; color: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px; text-align: center; padding: 10px; font-size: 12px; line-height: 1.5; letter-spacing: -.02em; overflow: hidden; }
+.lb-watchface svg { color: #6fe0bd; margin-bottom: 2px; width: 22px; height: 22px; }
+.lb-watchface strong { font-size: 15px; font-weight: 800; color: #6fe0bd; }
+.lb-watchface b { font-size: 13px; font-weight: 700; color: #fff; }
+.lb-watchface span { font-size: 13px; font-weight: 600; color: #dbe7e4; font-variant-numeric: tabular-nums; }
+.lb-watchface small { font-size: 11px; color: #9fb0b4; }
+
+/* 비교표 */
+.lb-cmpwrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin-top: 8px; }
+.lb-cmp { width: 100%; border-collapse: collapse; font-size: 13px; text-align: center; font-variant-numeric: tabular-nums; }
+.lb-cmp th, .lb-cmp td { padding: 9px 4px; border-bottom: 1px solid var(--line); }
+.lb-cmp thead th { font-size: 12px; font-weight: 800; color: var(--ink); white-space: nowrap; }
+.lb-cmp th[scope="row"] { text-align: left; font-weight: 700; color: var(--ink-2); font-size: 12.5px; white-space: nowrap; }
+.lb-cmp td { font-weight: 700; color: var(--ink); }
+.lb-cmp.lb-rows { text-align: left; }
+.lb-cmp.lb-rows th[scope="row"] { white-space: normal; width: 34%; }
+.lb-cmp.lb-rows td.lb-v { width: 22%; white-space: nowrap; }
+.lb-cmp.lb-rows td.lb-note { font-size: 12px; font-weight: 500; color: var(--ink-3); text-align: left; word-break: break-word; }
+
+@media (max-width: 430px) {
+  .lb-card { padding: 14px 12px; }
+  .lb-totals { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; }
+  .lb-total { padding: 7px 2px; }
+  .lb-total small { font-size: 10.5px; letter-spacing: -.03em; }
+  .lb-total b { font-size: 15px; }
+  .lb-brow { grid-template-columns: minmax(0, 1.9fr) .72fr .62fr .86fr .62fr; font-size: 12px; }
+  .lb-bname b { font-size: 13px; }
+  .lb-cmp { font-size: 12px; }
+  .lb-cmp th[scope="row"] { font-size: 11.5px; }
+}
+@media (max-width: 350px) {
+  .lb-totals { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}

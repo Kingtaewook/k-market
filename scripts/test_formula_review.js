@@ -487,10 +487,10 @@ const $$ = (w, sel) => Array.from(w.document.querySelectorAll(sel));
 
 test("12) jsdom UI — 홈 내 검색식 저장 → #/formula 복기 → 종목 상세 이유", async () => {
   // 정적: v60 자산 연결
-  assert.match(html, /assets\/conditions\.js\?v=61[\s\S]{0,120}assets\/formula-review\.js\?v=61[\s\S]{0,120}assets\/app\.js\?v=61/);
-  assert.match(html, /assets\/formula-review\.css\?v=61/);
-  assert.match(sw, /CACHE = "kmarket-v61"/);
-  assert.ok(sw.includes("assets/formula-review.js?v=61") && sw.includes("assets/formula-review.css?v=61"));
+  assert.match(html, /assets\/conditions\.js\?v=62[\s\S]{0,120}assets\/formula-review\.js\?v=62[\s\S]{0,120}assets\/app\.js\?v=62/);
+  assert.match(html, /assets\/formula-review\.css\?v=62/);
+  assert.match(sw, /CACHE = "kmarket-v62"/);
+  assert.ok(sw.includes("assets/formula-review.js?v=62") && sw.includes("assets/formula-review.css?v=62"));
   assert.ok(css.includes("--accent: #1B6B63") && frCss.includes(".fr-presets") && frCss.includes(".fr-review") && frCss.includes(".fr-flow"));
   assert.ok(!/#5b4bdb|#6d5efc/i.test(frCss), "복기 CSS 는 옛 보라색이 아니라 아이보리·딥 틸 토큰만 쓴다");
   assert.ok(/\"formula\", \"검색식 복기\", \"#\/formula\"/.test(appJs));

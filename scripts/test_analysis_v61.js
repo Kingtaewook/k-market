@@ -3,7 +3,7 @@
  * 실행(저장소 루트에서):
  *   NODE_PATH=/workspace/work/.tools/jsdom/node_modules /workspace/work/.tools/node22/bin/node scripts/test_analysis_v61.js
  *
- * 1) 정적 — index.html ?v=61 · sw.js kmarket-v61 · style.css v61 상태 스타일
+ * 1) 정적 — index.html ?v=62 · sw.js kmarket-v62 · style.css v61 상태 스타일
  * 2) 홈 — data/home_analysis.json 의 「기업분석 자동 수집 대상」 카드(10:35 → 20:12 두 시점) · 파일이 없으면 숨김
  * 3) 종목 상세 4가지 상태 (실제 화면 렌더링 · 모의 응답 fixture)
  *    - 정상 자료 : 20거래일 수급·최근 뉴스·최근 공시 + 각 기준일 · 시세 기준일 분리
@@ -160,8 +160,8 @@ async function companyPage(company) {
 
 async function main() {
   // ---------- 1) 정적 ----------
-  check(/\?v=61/.test(html) && /assets\/app\.js\?v=61/.test(html), "index.html ?v=61");
-  check(/CACHE = "kmarket-v61"/.test(sw) && /assets\/app\.js\?v=61/.test(sw), "sw.js 캐시 kmarket-v61");
+  check(/\?v=62/.test(html) && /assets\/app\.js\?v=62/.test(html), "index.html ?v=62");
+  check(/CACHE = "kmarket-v62"/.test(sw) && /assets\/app\.js\?v=62/.test(sw), "sw.js 캐시 kmarket-v62");
   check(css.includes(".detail-note.is-warn") && css.includes(".ana-grid") && css.includes(".ha-card"), "style.css v61 상태 스타일");
 
   // ---------- 2) 홈: 기업분석 자동 수집 대상 ----------

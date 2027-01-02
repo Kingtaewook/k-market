@@ -290,7 +290,16 @@
   }
 
   // ------------------------------------------------------------ 홈
+  // v62: 홈형 / 보드형 전환 — assets/formula-lab.js(KM_LAB)가 있으면 홈 맨 위에 스위치를 놓는다.
+  //       모듈을 못 불러오면(lbMod() == null) 기존 홈 그대로.
   function pageHome() {
+    const L = lbMod();
+    if (!L) return homeBody();
+    const v = L.view(), bar = L.viewSwitchHtml(v);
+    if (v === "board") return `${staleBanner()}${adminBanner()}${bar}${L.boardHtml(v62Model("home"))}`;
+    return `${bar}${homeBody()}`;
+  }
+  function homeBody() {
     const T = MK.themes;
     const top = T[0], low = [...T].filter((t) => isNum(t.score)).sort((a, b) => a.score - b.score)[0];
     const all = Object.values(MK.stocks);
@@ -5105,10 +5114,11 @@
     try { return F.evaluate(FORMULA); } catch { return null; }
   }
   function pageFormula() {
-    const F = frMod();
+    const F = frMod(), L = lbMod();
     if (!F) return `<div id="formula-view"><section class="card section fr"><div class="fr-empty">복기 모듈을 불러오지 못했어요. 잠시 뒤 다시 열어 주세요.</div></section></div>`;
     if (FORMULA === null || FORMULA === false) return `<div id="formula-view"><section class="card section fr fr-review"><div class="empty sm">불러오는 중…</div></section></div>`;
-    return `<div id="formula-view">${F.review(frModel())}</div>`;
+    const lab = L ? L.formulaPageHtml(v62Model("formula")) : "";
+    return `<div id="formula-view">${lab}${F.review(frModel())}</div>`;
   }
   function wireFormula() {
     const F = frMod();
@@ -5116,6 +5126,35 @@
     try { F.bind($app, rerender, frModel()); } catch { /* 버튼 연결 실패해도 화면은 그대로 */ }
   }
 
+  // ============================================================ v62 (2027-01-02): 시안 1단계 이식 — 「수식 연구실」
+  //  - assets/formula-lab.js(KM_LAB): 안전한 수식 파서 · 홈 보드형 · 복기 노트 · 워치 알림 미리보기(체험용)
+  //  - 개인 데이터는 브라우저 localStorage(km-formula-v62 · km-home-view-v62 · km-review-notes-v62 · km-watch-preview-v62)에만 둔다.
+  //  - 모듈을 못 불러오면(lbMod() == null) 기존 화면 그대로 — v61 기능은 바뀌지 않는다.
+  function lbMod() { return (typeof window !== "undefined" && window.KM_LAB) || null; }
+  function v62Model(page) {
+    const E = ENTRY && typeof ENTRY === "object" && Array.isArray(ENTRY.items) ? ENTRY : null;
+    let cands = [];
+    try { cands = topCandidates(3).map((c) => c.it); } catch { cands = []; }
+    return { page, entry: E, candidates: cands, formula: FORMULA && typeof FORMULA === "object" ? FORMULA : null };
+  }
+  function wireV62(page) {
+    const L = lbMod();
+    if (!L) return;
+    try { L.bind($app, { page, redraw: rerender, model: () => v62Model(page) }); } catch { /* 연결 실패해도 화면은 그대로 */ }
+  }
+  let WP_PENDING = false;
+  // 헤더 워치 버튼 → 워치 알림 미리보기 모달(체험용). entry.json 이 아직 없으면 한 번 불러온 뒤 연다.
+  function openWatchPreview() {
+    const L = lbMod();
+    if (!L) return;
+    if (ENTRY === null || ENTRY === false) {
+      if (WP_PENDING) return;
+      WP_PENDING = true;
+      getJSON("entry.json").then((j) => { if (ENTRY === null || ENTRY === false) ENTRY = j || "none"; WP_PENDING = false; L.openWatchModal(v62Model(location.hash.startsWith("#/formula") ? "formula" : "watch-preview")); }).catch(() => { WP_PENDING = false; });
+      return;
+    }
+    L.openWatchModal(v62Model("watch-preview"));
+  }
   // ---- v61: 홈 후보 기업분석 자동 수집 대상 (data/home_analysis.json) ----
   function haWhen(iso) {
     const hm = String(iso || "").slice(11, 16);
@@ -5242,7 +5281,7 @@
       GOLDEN = false;
       loadGolden().then(() => rerender()).catch(() => { GOLDEN = "none"; });
     }
-    if ((page === "watch" || page === "entry" || page === "sim" || page === "home" || page === "routine") && ENTRY === null) {
+    if ((page === "watch" || page === "entry" || page === "sim" || page === "home" || page === "routine" || page === "formula") && ENTRY === null) {
       ENTRY = false;
       getJSON("entry.json").then((j) => { ENTRY = j || "none"; rerender(); });
     }
@@ -5303,7 +5342,7 @@
     else html = pageHome();
     $app.innerHTML = subnavHtml(page) + html;
     wireSearch("home-q"); wireSearch("q"); wireSearch("cq"); wireInstall(); wireGate();
-    wireV51(); wireLeaders(); wirePullback(); wireMyCond();
+    wireV51(); wireLeaders(); wirePullback(); wireMyCond(); wireV62(page);
     if (page === "formula") wireFormula();
     if (page === "admin") wireAdmin();
     if (page === "alerts" && USER) wireAlerts();
@@ -5423,6 +5462,7 @@
     }
     renderAuthButton();
     renderTabbar();
+    document.getElementById("watch-preview")?.addEventListener("click", openWatchPreview);   // v62: 워치 알림 미리보기(체험용)
     if ("serviceWorker" in navigator && location.protocol === "https:") {
       // 새 버전이 배포되면 sw.js 가 바로 skipWaiting→clients.claim → 여기서 한 번 새로고침해 새 화면으로 바꾼다
       const hadCtrl = !!navigator.serviceWorker.controller;
